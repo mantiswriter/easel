@@ -49,6 +49,10 @@ REJECTED = [
      "url": "https://crisisconnections.org/wp-content/uploads/2026/04/ESB-Seattle-Food-Services_Q2_2026_DESKTOP-PRINT.pdf",
      "reason": "Current (Q2 2026) and useful, but Crisis Connections runs King County 2-1-1 and the brochure gives no "
                "source or reuse terms, so it may be 211-derived. Link out for navigators; do not import."},
+    {"name": "PantryMap (UW research map of community fridges and micro-pantries)", "url": "https://www.pantrymap.org/map",
+     "reason": "Official and current (UW researchers, KUOW May 2026), but no export, API or reuse terms, and many "
+               "micro-pantries sit at private homes; it also lists a site on the Port Madison Reservation (tribal, link-only). "
+               "Link out for navigators. To import, ask the UW team for a data agreement and drop home-hosted sites."},
     {"name": "Little Free Pantries (thelittlefreepantries.org)", "url": "https://www.thelittlefreepantries.org",
      "reason": "Site says it is no longer actively maintained; many hosts are private homes. Not listed."},
     {"name": "City Fruit, Harvest Against Hunger, UW Farm, Tilth Alliance", "url": "https://www.cityfruit.org",
