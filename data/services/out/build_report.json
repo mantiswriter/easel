@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-04T23:21:54+00:00",
+ "built_at": "2026-12-04T23:38:49+00:00",
  "total_records": 3844,
  "per_source": [
   {
@@ -176,6 +176,42 @@
   "waitlist_status": 0,
   "accepts_apple_health": 79,
   "community_feedback": 0
+ },
+ "evidence": {
+  "accepted": 0,
+  "pending_review": 0,
+  "rejected": [],
+  "rejected_count": 0,
+  "coverage_before": {
+   "cost": 733,
+   "access_mode": 10,
+   "id_required": 2,
+   "languages": 68,
+   "populations_served": 0,
+   "eligibility_requirements": 0,
+   "hours": 446,
+   "fit_tags": 1,
+   "waitlist_status": 0
+  },
+  "coverage_after": {
+   "cost": 733,
+   "access_mode": 10,
+   "id_required": 2,
+   "languages": 68,
+   "populations_served": 0,
+   "eligibility_requirements": 0,
+   "hours": 446,
+   "fit_tags": 1,
+   "waitlist_status": 0
+  }
+ },
+ "burden_score_mean": 2.9,
+ "badges": {
+  "Free or sliding fee": 733,
+  "Can start by phone": 45,
+  "Walk-in, no appointment": 8,
+  "Evening or weekend hours": 4,
+  "No ID needed": 2
  },
  "referrals": {
   "rows": 0,

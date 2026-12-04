@@ -40,6 +40,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -67,9 +78,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://parenttrust.org/",
     "source_name": "Hand-checked entry from https://parenttrust.org/",
-    "score": 140
+    "score": 141.4
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -96,9 +119,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 140
+    "score": 141.4
    }
   ],
   "excluded": [
@@ -192,36 +227,59 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
    },
    {
-    "service_id": "seattle_food_committee:b4182bff4b3c",
-    "name": "North Seattle Food Connection – Bitter Lake Food Bank",
-    "org": null,
-    "sector": "nonprofit",
-    "why": "you asked for help with food",
+    "service_id": "curated:32d21c28b2e5",
+    "name": "Seattle Community Fridge - Phinney Ridge",
+    "org": "Seattle Community Fridge",
+    "sector": "mutual_aid",
+    "why": "you asked for help with food; free",
     "needs_met": [
      "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 29.7,
+    "distance_km": 36.4,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "13000 Linden Ave N, Seattle",
-    "phone": "(206) 367-3477",
-    "url": "https://www.northhelpline.org/",
+    "address": "225 N 70th St, Seattle",
+    "phone": null,
+    "url": "https://www.seattlecommunityfridge.org/",
     "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://www.seattlefoodcommittee.org/food_bank/north-helpline-bitter-lake-food-bank/",
-    "source_name": "Seattle Food Committee food bank list",
-    "score": 127.7
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.seattlecommunityfridge.org/locations",
+    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
+    "score": 130.6
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -252,9 +310,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 100
+    "score": 102.9
    }
   ],
   "excluded": [
@@ -340,6 +411,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -369,9 +451,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 100
+    "score": 101.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-005555",
@@ -400,9 +494,21 @@
     "hours": "60 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 93.4
+    "score": 94.8
    }
   ],
   "excluded": [
@@ -473,6 +579,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -509,9 +626,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    },
    {
     "service_id": "headstart_locator:132909",
@@ -539,9 +668,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 149.8
+    "score": 151.2
    }
   ],
   "excluded": [
@@ -609,9 +750,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
    },
    {
     "service_id": "dcyf_child_care:2200241",
@@ -638,6 +791,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -668,9 +832,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 143.0
+    "score": 144.4
    }
   ],
   "excluded": [],
@@ -726,9 +902,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
    },
    {
     "service_id": "nppes_perinatal:1073057089",
@@ -753,6 +941,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1073057089",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 80.0
@@ -782,6 +981,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 80.0
@@ -862,9 +1072,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    },
    {
     "service_id": "dcyf_child_care:2087237",
@@ -891,6 +1113,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
@@ -918,6 +1151,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1467098145",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 80.0
@@ -970,6 +1214,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -1001,9 +1256,21 @@
     "hours": "75 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 93.8
+    "score": 95.2
    },
    {
     "service_id": "doh_wic_clinics:250",
@@ -1031,6 +1298,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 89.0
@@ -1090,6 +1368,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -1120,9 +1409,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 144.8
+    "score": 146.2
    },
    {
     "service_id": "doh_wic_clinics:94",
@@ -1150,6 +1451,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 119.0
@@ -1205,9 +1517,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 115
+    "score": 117.9
    },
    {
     "service_id": "dcyf_child_care:2151206",
@@ -1234,6 +1558,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 80.0
@@ -1264,9 +1599,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 76.0
+    "score": 77.4
    }
   ],
   "excluded": [],
@@ -1313,9 +1660,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 75
+    "score": 77.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -1342,9 +1701,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 70
+    "score": 71.4
    },
    {
     "service_id": "curated:2180f38d0455",
@@ -1369,9 +1740,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://postpartum.net/get-help/",
     "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 70
+    "score": 71.4
    }
   ],
   "excluded": [],
@@ -1423,6 +1806,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 159.5
@@ -1459,9 +1853,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    },
    {
     "service_id": "curated:c4873970ccd6",
@@ -1488,9 +1894,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 147.8
+    "score": 150.7
    }
   ],
   "excluded": [
@@ -1558,6 +1975,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -1591,9 +2019,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 100
+    "score": 102.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -1620,9 +2061,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 85
+    "score": 86.4
    }
   ],
   "excluded": [
@@ -1696,9 +2150,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 230
+    "score": 232.9
    },
    {
     "service_id": "curated:793261b1a7ab",
@@ -1727,6 +2194,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://www.familyworksseattle.org/",
     "source_name": "Hand-checked entry from https://www.familyworksseattle.org/",
     "score": 124.3
@@ -1756,6 +2234,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
@@ -1818,36 +2307,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
-   },
-   {
-    "service_id": "nppes_perinatal:1417091638",
-    "name": "Bellingham Birth Center, Inc, Ps",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "2430 Cornwall Ave, Bellingham",
-    "phone": "(360) 752-2229",
-    "url": null,
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1417091638",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 150.0
+    "score": 217.9
    },
    {
     "service_id": "headstart_locator:128774",
@@ -1875,9 +2349,62 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 149.6
+    "score": 151.0
+   },
+   {
+    "service_id": "hca_nemt_brokers:6e0035a4cabb",
+    "name": "Northwest Regional Council/Area Agency on Aging",
+    "org": null,
+    "sector": null,
+    "why": "you qualify for help with transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(800) 860-6812",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 81.4
    }
   ],
   "excluded": [
@@ -1954,6 +2481,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 158.8
@@ -1989,9 +2527,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -2018,9 +2568,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 100
+    "score": 101.4
    }
   ],
   "excluded": [
@@ -2090,9 +2652,21 @@
     "hours": "30 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 162.8
+    "score": 164.2
    },
    {
     "service_id": "commerce_coordinated_entry:dfc31d7912d8",
@@ -2119,36 +2693,61 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 132.2
    },
    {
-    "service_id": "nppes_perinatal:1306065214",
-    "name": "Gentle Hands, LLC",
+    "service_id": "hca_nemt_brokers:f7ab8d8b4dab",
+    "name": "People for People",
     "org": null,
     "sector": null,
-    "why": "you qualify for help with pregnancy and parenting support",
+    "why": "you qualify for help with transportation",
     "needs_met": [
-     "pregnancy_and_parenting_support"
+     "transportation"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "1901 N 20th Ave, Pasco",
-    "phone": "(509) 543-9777",
-    "url": null,
+    "address": null,
+    "phone": "(509) 248-6793",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1306065214",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 80.0
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 81.4
    }
   ],
   "excluded": [
@@ -2232,9 +2831,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 70
+    "score": 71.4
    },
    {
     "service_id": "curated:2180f38d0455",
@@ -2259,9 +2870,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://postpartum.net/get-help/",
     "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 70
+    "score": 71.4
    }
   ],
   "excluded": [],
@@ -2308,6 +2931,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -2335,6 +2969,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1467098145",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 150.0
@@ -2364,9 +3009,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 70
+    "score": 71.4
    }
   ],
   "excluded": [
@@ -2417,36 +3074,6 @@
   ],
   "top": [
    {
-    "service_id": "doh_wic_clinics:30",
-    "name": "Comm Action Skagit Co-Mt Vernon",
-    "org": "Comm Action of Skagit County",
-    "sector": null,
-    "why": "you asked for help with baby supplies",
-    "needs_met": [
-     "baby_supplies",
-     "food"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "wic: eligible_now"
-    ],
-    "distance_km": 1.7,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "330 Pacific Pl, Mount Vernon",
-    "phone": "(360) 416-7595",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 217.4
-   },
-   {
     "service_id": "curated:855a43831041",
     "name": "Help Me Grow Skagit",
     "org": "WithinReach",
@@ -2478,36 +3105,103 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
    },
    {
-    "service_id": "nppes_perinatal:1952279515",
-    "name": "Community Birth Group",
-    "org": null,
+    "service_id": "doh_wic_clinics:30",
+    "name": "Comm Action Skagit Co-Mt Vernon",
+    "org": "Comm Action of Skagit County",
     "sector": null,
-    "why": "you qualify for help with pregnancy and parenting support",
+    "why": "you asked for help with baby supplies",
     "needs_met": [
-     "pregnancy_and_parenting_support"
+     "baby_supplies",
+     "food"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 1.7,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "13875 Best Rd, Mount Vernon",
-    "phone": "(210) 464-3611",
-    "url": null,
+    "address": "330 Pacific Pl, Mount Vernon",
+    "phone": "(360) 416-7595",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1952279515",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 80.0
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 217.4
+   },
+   {
+    "service_id": "hca_nemt_brokers:7bd1a907a1ec",
+    "name": "Northwest Regional Council/Area Agency on Aging",
+    "org": null,
+    "sector": null,
+    "why": "you qualify for help with transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(800) 860-6812",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 81.4
    }
   ],
   "excluded": [],
@@ -2555,6 +3249,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 119.4
@@ -2591,9 +3296,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 115
+    "score": 117.9
    },
    {
     "service_id": "hca_nemt_brokers:6fa2ac20c61e",
@@ -2620,9 +3337,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 110
+    "score": 111.4
    }
   ],
   "excluded": [],
@@ -2643,35 +3372,6 @@
    "housing"
   ],
   "top": [
-   {
-    "service_id": "commerce_coordinated_entry:cf64db3b9dc7",
-    "name": "Benton County Department of Human Services",
-    "org": null,
-    "sector": null,
-    "why": "your answers suggest housing",
-    "needs_met": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 12.9,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "7102 W Okanogan Pl Ste 201, Kennewick",
-    "phone": "(509) 737-3946",
-    "url": "https://www.bentoncountywa.gov/human_services/housing_resource_center/index.php",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 95.3
-   },
    {
     "service_id": "hrsa_health_centers:BPS-H80-013420",
     "name": "TCCH Kennewick - Medical & Dental",
@@ -2699,9 +3399,61 @@
     "hours": "54.5 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 94.8
+    "score": 96.2
+   },
+   {
+    "service_id": "commerce_coordinated_entry:cf64db3b9dc7",
+    "name": "Benton County Department of Human Services",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest housing",
+    "needs_met": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 12.9,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "7102 W Okanogan Pl Ste 201, Kennewick",
+    "phone": "(509) 737-3946",
+    "url": "https://www.bentoncountywa.gov/human_services/housing_resource_center/index.php",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 95.3
    },
    {
     "service_id": "dcyf_child_care:2074204",
@@ -2728,6 +3480,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
@@ -2786,6 +3549,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -2814,9 +3588,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 140.0
+    "score": 142.9
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -2847,9 +3632,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 100
+    "score": 102.9
    }
   ],
   "excluded": [
@@ -2939,9 +3737,62 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
+   },
+   {
+    "service_id": "hca_nemt_brokers:7e101816163c",
+    "name": "Hopelink",
+    "org": null,
+    "sector": null,
+    "why": "you qualify for help with transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(855) 766-7433",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 81.4
    },
    {
     "service_id": "nppes_perinatal:1073057089",
@@ -2966,37 +3817,19 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1073057089",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 80.0
-   },
-   {
-    "service_id": "dcyf_child_care:2092179",
-    "name": "Bezos Academy",
-    "org": "Bezos Academy Everett-Downtown",
-    "sector": null,
-    "why": "you qualify for help with childcare; not eligible for working connections child care; may cost money",
-    "needs_met": [
-     "childcare"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "working_connections_child_care: not_eligible"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "3201 Smith Ave, Everett",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 80.0
    }
   ],
@@ -3064,6 +3897,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -3091,9 +3935,21 @@
     "hours": null,
     "access_mode": "walk_in",
     "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://www.seattlecommunityfridge.org/locations",
     "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 155.0
+    "score": 157.9
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -3126,9 +3982,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    }
   ],
   "excluded": [
@@ -3202,9 +4070,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 160
+    "score": 162.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -3231,9 +4112,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 115
+    "score": 116.4
    },
    {
     "service_id": "curated:2180f38d0455",
@@ -3258,9 +4152,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://postpartum.net/get-help/",
     "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 115
+    "score": 116.4
    }
   ],
   "excluded": [
@@ -3343,9 +4250,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
    },
    {
     "service_id": "curated:793261b1a7ab",
@@ -3374,6 +4293,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://www.familyworksseattle.org/",
     "source_name": "Hand-checked entry from https://www.familyworksseattle.org/",
     "score": 124.3
@@ -3403,6 +4333,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 80.0
@@ -3473,9 +4414,21 @@
     "hours": "45 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 154.8
+    "score": 156.2
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -3502,9 +4455,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 140
+    "score": 141.4
    },
    {
     "service_id": "hca_nemt_brokers:481902ec14ea",
@@ -3531,9 +4496,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 125
+    "score": 126.4
    }
   ],
   "excluded": [
@@ -3588,9 +4565,21 @@
     "hours": "75 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 94.5
+    "score": 96.0
    },
    {
     "service_id": "dcyf_child_care:2995194",
@@ -3617,6 +4606,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
@@ -3644,9 +4644,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 83.1
+    "score": 86.0
    }
   ],
   "excluded": [],
@@ -3694,6 +4705,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 119.2
@@ -3730,9 +4752,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 115
+    "score": 117.9
    },
    {
     "service_id": "curated:c4873970ccd6",
@@ -3759,9 +4793,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 99.2
+    "score": 102.1
    }
   ],
   "excluded": [
@@ -3819,9 +4864,21 @@
     "hours": "40 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 154.3
+    "score": 155.7
    },
    {
     "service_id": "dcyf_child_care:128201",
@@ -3848,6 +4905,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 149.2
@@ -3877,9 +4945,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 70
+    "score": 71.4
    }
   ],
   "excluded": [
@@ -3994,9 +5074,21 @@
     "hours": "63 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 164.5
+    "score": 165.9
    },
    {
     "service_id": "dcyf_child_care:2151206",
@@ -4023,6 +5115,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -4053,9 +5156,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 138.5
+    "score": 139.9
    }
   ],
   "excluded": [],
@@ -4105,6 +5220,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -4141,9 +5267,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 130
+    "score": 132.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -4170,9 +5309,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 85
+    "score": 86.4
    }
   ],
   "excluded": [
@@ -4229,9 +5381,21 @@
     "hours": "40 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 163.4
+    "score": 164.8
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -4265,38 +5429,62 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    },
    {
-    "service_id": "dcyf_child_care:2087237",
-    "name": "Capitol Childcare Center",
-    "org": "Capitol Childcare Center",
+    "service_id": "hca_nemt_brokers:dfb59f0c8ff9",
+    "name": "Paratransit Services",
+    "org": null,
     "sector": null,
-    "why": "you qualify for help with childcare; not eligible for working connections child care; may cost money",
+    "why": "you qualify for help with transportation",
     "needs_met": [
-     "childcare"
+     "transportation"
     ],
-    "eligibility": "open to anyone",
+    "eligibility": "eligible_now",
     "programs": [
-     "working_connections_child_care: not_eligible"
+     "apple_health_rides: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "106 Maple Park Ave SE, Olympia",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(360) 377-7007",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 80.0
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 81.4
    }
   ],
   "excluded": [],
@@ -4320,31 +5508,43 @@
   ],
   "top": [
    {
-    "service_id": "seattle_food_committee:b4182bff4b3c",
-    "name": "North Seattle Food Connection – Bitter Lake Food Bank",
-    "org": null,
-    "sector": "nonprofit",
-    "why": "you asked for help with food",
+    "service_id": "curated:32d21c28b2e5",
+    "name": "Seattle Community Fridge - Phinney Ridge",
+    "org": "Seattle Community Fridge",
+    "sector": "mutual_aid",
+    "why": "you asked for help with food; free",
     "needs_met": [
      "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 29.7,
+    "distance_km": 36.4,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "13000 Linden Ave N, Seattle",
-    "phone": "(206) 367-3477",
-    "url": "https://www.northhelpline.org/",
+    "address": "225 N 70th St, Seattle",
+    "phone": null,
+    "url": "https://www.seattlecommunityfridge.org/",
     "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://www.seattlefoodcommittee.org/food_bank/north-helpline-bitter-lake-food-bank/",
-    "source_name": "Seattle Food Committee food bank list",
-    "score": 127.7
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.seattlecommunityfridge.org/locations",
+    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
+    "score": 130.6
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -4371,35 +5571,58 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 100
+    "score": 101.4
    },
    {
-    "service_id": "curated:32d21c28b2e5",
-    "name": "Seattle Community Fridge - Phinney Ridge",
-    "org": "Seattle Community Fridge",
-    "sector": "mutual_aid",
-    "why": "you asked for help with food; free",
+    "service_id": "seattle_food_committee:b4182bff4b3c",
+    "name": "North Seattle Food Connection – Bitter Lake Food Bank",
+    "org": null,
+    "sector": "nonprofit",
+    "why": "you asked for help with food",
     "needs_met": [
      "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 36.4,
+    "distance_km": 29.7,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "225 N 70th St, Seattle",
-    "phone": null,
-    "url": "https://www.seattlecommunityfridge.org/",
+    "address": "13000 Linden Ave N, Seattle",
+    "phone": "(206) 367-3477",
+    "url": "https://www.northhelpline.org/",
     "hours": null,
-    "access_mode": "walk_in",
-    "cost": "free",
-    "source_url": "https://www.seattlecommunityfridge.org/locations",
-    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.seattlefoodcommittee.org/food_bank/north-helpline-bitter-lake-food-bank/",
+    "source_name": "Seattle Food Committee food bank list",
     "score": 127.7
    }
   ],
@@ -4470,9 +5693,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 105
+    "score": 107.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -4499,9 +5734,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 70
+    "score": 71.4
    },
    {
     "service_id": "doh_wic_clinics:30",
@@ -4528,6 +5775,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 84.8
@@ -4578,9 +5836,21 @@
     "hours": "50 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 94.1
+    "score": 95.5
    },
    {
     "service_id": "dcyf_child_care:2496183",
@@ -4607,6 +5877,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
@@ -4634,6 +5915,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1861333684",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 80.0
@@ -4693,6 +5985,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -4724,9 +6027,21 @@
     "hours": "50 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 94.5
+    "score": 96.0
    },
    {
     "service_id": "hca_nemt_brokers:481902ec14ea",
@@ -4753,9 +6068,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 80
+    "score": 81.4
    }
   ],
   "excluded": [
@@ -4822,9 +6149,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 230
+    "score": 232.9
    },
    {
     "service_id": "dcyf_child_care:128201",
@@ -4851,6 +6191,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 144.0
@@ -4880,9 +6231,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 115
+    "score": 116.4
    }
   ],
   "excluded": [],
@@ -4928,9 +6292,21 @@
     "hours": "43.5 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 94.7
+    "score": 96.1
    },
    {
     "service_id": "dcyf_child_care:49134",
@@ -4957,36 +6333,61 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 89.8
    },
    {
-    "service_id": "nppes_perinatal:1619890431",
-    "name": "Loula Perinatal Health Services LLC",
+    "service_id": "hca_nemt_brokers:481902ec14ea",
+    "name": "Hopelink",
     "org": null,
     "sector": null,
-    "why": "you qualify for help with pregnancy and parenting support",
+    "why": "you qualify for help with transportation",
     "needs_met": [
-     "pregnancy_and_parenting_support"
+     "transportation"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "1522 Western Ave Ste 82659, Seattle",
-    "phone": "(516) 518-5063",
-    "url": null,
+    "address": null,
+    "phone": "(800) 923-7433",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1619890431",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 80.0
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 81.4
    }
   ],
   "excluded": [],
@@ -5032,9 +6433,21 @@
     "hours": "49 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 93.6
+    "score": 95.0
    },
    {
     "service_id": "doh_wic_clinics:94",
@@ -5062,6 +6475,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 88.6
@@ -5091,6 +6515,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 80.0
@@ -5142,9 +6577,21 @@
     "hours": "50 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 154.6
+    "score": 156.0
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -5175,9 +6622,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 145
+    "score": 147.9
    },
    {
     "service_id": "hca_nemt_brokers:481902ec14ea",
@@ -5204,9 +6663,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 85
+    "score": 86.4
    }
   ],
   "excluded": [],
@@ -5254,6 +6725,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -5283,9 +6765,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 150
+    "score": 151.4
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -5319,9 +6813,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 100
+    "score": 102.9
    }
   ],
   "excluded": [
@@ -5378,6 +6885,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1073057089",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 150.0
@@ -5407,9 +6925,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 70
+    "score": 71.4
    },
    {
     "service_id": "nppes_perinatal:1336407089",
@@ -5434,6 +6964,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1336407089",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 150.0
@@ -5509,6 +7050,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -5538,9 +7090,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 140
+    "score": 141.4
    },
    {
     "service_id": "curated:2180f38d0455",
@@ -5565,9 +7129,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://postpartum.net/get-help/",
     "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 140
+    "score": 141.4
    }
   ],
   "excluded": [
@@ -5617,33 +7193,6 @@
   ],
   "top": [
    {
-    "service_id": "nppes_perinatal:1619890431",
-    "name": "Loula Perinatal Health Services LLC",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "1522 Western Ave Ste 82659, Seattle",
-    "phone": "(516) 518-5063",
-    "url": null,
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1619890431",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 150.0
-   },
-   {
     "service_id": "headstart_locator:142073",
     "name": "Yesler Terrace",
     "org": "DENISE LOUIE EDUCATION CENTER",
@@ -5669,9 +7218,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 148.7
+    "score": 150.1
    },
    {
     "service_id": "curated:793261b1a7ab",
@@ -5700,16 +7261,73 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://www.familyworksseattle.org/",
     "source_name": "Hand-checked entry from https://www.familyworksseattle.org/",
     "score": 143.6
+   },
+   {
+    "service_id": "curated:bdfc561e97bc",
+    "name": "Help Me Grow Washington Hotline",
+    "org": "WithinReach",
+    "sector": "nonprofit",
+    "why": "your answers suggest food; staff speak Spanish; free",
+    "needs_met": [
+     "baby_supplies",
+     "child_health",
+     "food",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_later",
+     "wic: eligible_now",
+     "basic_food: needs_review"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(800) 322-2588",
+    "url": "https://helpmegrowwa.org/hotline",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://helpmegrowwa.org/hotline",
+    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
+    "score": 132.9
    }
   ],
   "excluded": [],
   "n_candidates": 1327,
-  "unmet_needs": [
-   "food"
-  ],
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -5748,6 +7366,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1285553024",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 150.0
@@ -5778,9 +7407,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 148.0
+    "score": 149.4
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -5814,9 +7455,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 100
+    "score": 102.9
    }
   ],
   "excluded": [
@@ -5871,9 +7525,21 @@
     "hours": "54.5 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 94.4
+    "score": 95.8
    },
    {
     "service_id": "doh_wic_clinics:6",
@@ -5901,6 +7567,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 82.2
@@ -5930,6 +7607,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 80.0
@@ -5979,6 +7667,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 119.5
@@ -6015,9 +7714,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 115
+    "score": 117.9
    },
    {
     "service_id": "dcyf_child_care:2496183",
@@ -6044,6 +7755,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
@@ -6097,9 +7819,21 @@
     "hours": "5 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 164.6
+    "score": 166.0
    },
    {
     "service_id": "dcyf_child_care:1703183",
@@ -6126,6 +7860,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -6153,6 +7898,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1487650636",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 150.0
@@ -6255,6 +8011,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 101.7
@@ -6286,39 +8053,60 @@
     "hours": "63 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 94.5
+    "score": 95.9
    },
    {
-    "service_id": "doh_wic_clinics:136",
-    "name": "Pregnancy Aid WIC-Silver Lake",
-    "org": "Pregnancy Aid of Snohomish County",
-    "sector": null,
-    "why": "you qualify for help with baby supplies, food",
+    "service_id": "curated:c4873970ccd6",
+    "name": "Global Solidarity Network Seattle",
+    "org": "Global Solidarity Network Seattle",
+    "sector": "mutual_aid",
+    "why": "your answers suggest housing; free",
     "needs_met": [
-     "baby_supplies",
-     "food"
+     "food",
+     "housing"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "wic: eligible_now"
-    ],
-    "distance_km": 2.9,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 39.5,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "1819 100th Pl SE Ste B, Everett",
-    "phone": "(425) 316-8929",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "address": "Shoreline",
+    "phone": null,
+    "url": "https://gsnseattle.org/",
     "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 87.8
+    "access_mode": "appointment",
+    "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://gsnseattle.org/",
+    "source_name": "Hand-checked entry from https://gsnseattle.org/",
+    "score": 88.3
    }
   ],
   "excluded": [
@@ -6376,6 +8164,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 158.8
@@ -6412,9 +8211,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    },
    {
     "service_id": "curated:c4873970ccd6",
@@ -6441,9 +8252,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 127.8
+    "score": 130.7
    }
   ],
   "excluded": [],
@@ -6494,9 +8316,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 100
+    "score": 101.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-005555",
@@ -6525,9 +8359,21 @@
     "hours": "60 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 93.8
+    "score": 95.2
    },
    {
     "service_id": "hca_nemt_brokers:6fa2ac20c61e",
@@ -6554,9 +8400,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 60
+    "score": 61.4
    }
   ],
   "excluded": [
@@ -6644,6 +8502,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 101.7
@@ -6673,9 +8542,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 100
+    "score": 101.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-002221",
@@ -6704,9 +8585,21 @@
     "hours": "61.25 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 94.8
+    "score": 96.2
    }
   ],
   "excluded": [
@@ -6770,9 +8663,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 130
+    "score": 132.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -6799,9 +8705,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 115
+    "score": 116.4
    },
    {
     "service_id": "curated:c4873970ccd6",
@@ -6828,9 +8747,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 109.1
+    "score": 112.0
    }
   ],
   "excluded": [],
@@ -6888,9 +8818,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 170
+    "score": 172.9
    },
    {
     "service_id": "nppes_perinatal:1619890431",
@@ -6915,6 +8858,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1619890431",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 150.0
@@ -6945,9 +8899,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 146.4
+    "score": 147.8
    }
   ],
   "excluded": [
@@ -7014,9 +8980,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 70
+    "score": 71.4
    },
    {
     "service_id": "curated:2180f38d0455",
@@ -7041,9 +9019,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://postpartum.net/get-help/",
     "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 70
+    "score": 71.4
    }
   ],
   "excluded": [],
@@ -7095,9 +9085,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 160
+    "score": 162.9
    },
    {
     "service_id": "nppes_perinatal:1871716324",
@@ -7122,6 +9125,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1871716324",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 150.0
@@ -7151,9 +9165,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 85
+    "score": 86.4
    }
   ],
   "excluded": [],
@@ -7202,6 +9229,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1447198445",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 150.0
@@ -7231,9 +9269,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 140
+    "score": 141.4
    },
    {
     "service_id": "samhsa_findtreatment:b0bfd55f7a7a",
@@ -7258,6 +9308,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://findtreatment.gov/locator/exportsAsJson/v2?sAddr=%22-122.33%2C47.61%22&limitType=0&limitValue=15&pageSize=2000&page=1",
     "source_name": "FindTreatment.gov locator export (WA, pregnant/postpartum programs)",
     "score": 149.1
@@ -7335,9 +9396,21 @@
     "hours": "54.5 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 164.6
+    "score": 166.0
    },
    {
     "service_id": "doh_wic_clinics:6",
@@ -7365,6 +9438,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 154.2
@@ -7401,9 +9485,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    }
   ],
   "excluded": [],
@@ -7455,9 +9551,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 90
+    "score": 92.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -7484,9 +9593,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 85
+    "score": 86.4
    },
    {
     "service_id": "hca_nemt_brokers:2c4256676acc",
@@ -7513,9 +9635,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 60
+    "score": 61.4
    }
   ],
   "excluded": [],
@@ -7563,6 +9697,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 119.4
@@ -7598,9 +9743,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 115
+    "score": 117.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -7627,9 +9784,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 100
+    "score": 101.4
    }
   ],
   "excluded": [
@@ -7693,38 +9862,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 115
-   },
-   {
-    "service_id": "dcyf_child_care:2626198",
-    "name": "Educational Opportunities For Children & Families",
-    "org": "Eocf Selway Early Learning Center",
-    "sector": null,
-    "why": "you qualify for help with childcare; not eligible for working connections child care; may cost money",
-    "needs_met": [
-     "childcare"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "working_connections_child_care: not_eligible"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "4404 NE 124th Ave, Vancouver",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 80.0
+    "score": 117.9
    },
    {
     "service_id": "hca_nemt_brokers:2c4256676acc",
@@ -7751,9 +9903,61 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 80
+    "score": 81.4
+   },
+   {
+    "service_id": "dcyf_child_care:2626198",
+    "name": "Educational Opportunities For Children & Families",
+    "org": "Eocf Selway Early Learning Center",
+    "sector": null,
+    "why": "you qualify for help with childcare; not eligible for working connections child care; may cost money",
+    "needs_met": [
+     "childcare"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "working_connections_child_care: not_eligible"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "4404 NE 124th Ave, Vancouver",
+    "phone": null,
+    "url": "https://www.findchildcarewa.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
+    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
+    "score": 80.0
    }
   ],
   "excluded": [],
@@ -7799,6 +10003,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -7828,9 +10043,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 85
+    "score": 86.4
    },
    {
     "service_id": "dcyf_child_care:3031195",
@@ -7857,6 +10085,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -7927,9 +10166,21 @@
     "hours": "42.5 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 162.0
+    "score": 163.4
    },
    {
     "service_id": "nppes_perinatal:1013662105",
@@ -7954,6 +10205,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1013662105",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 150.0
@@ -7984,9 +10246,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 148.4
+    "score": 149.8
    }
   ],
   "excluded": [
@@ -8069,65 +10343,98 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
    },
    {
-    "service_id": "seattle_food_committee:b4182bff4b3c",
-    "name": "North Seattle Food Connection – Bitter Lake Food Bank",
-    "org": null,
-    "sector": "nonprofit",
-    "why": "your answers suggest food",
+    "service_id": "curated:32d21c28b2e5",
+    "name": "Seattle Community Fridge - Phinney Ridge",
+    "org": "Seattle Community Fridge",
+    "sector": "mutual_aid",
+    "why": "your answers suggest food; free",
     "needs_met": [
      "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 20.2,
+    "distance_km": 26.9,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "13000 Linden Ave N, Seattle",
-    "phone": "(206) 367-3477",
-    "url": "https://www.northhelpline.org/",
+    "address": "225 N 70th St, Seattle",
+    "phone": null,
+    "url": "https://www.seattlecommunityfridge.org/",
     "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://www.seattlefoodcommittee.org/food_bank/north-helpline-bitter-lake-food-bank/",
-    "source_name": "Seattle Food Committee food bank list",
-    "score": 94.8
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.seattlecommunityfridge.org/locations",
+    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
+    "score": 97.7
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support",
+    "service_id": "curated:c4873970ccd6",
+    "name": "Global Solidarity Network Seattle",
+    "org": "Global Solidarity Network Seattle",
+    "sector": "mutual_aid",
+    "why": "your answers suggest food; free",
     "needs_met": [
-     "emotional_support"
+     "food",
+     "money"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "programs": [],
+    "distance_km": 39.5,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "address": "Shoreline",
+    "phone": null,
+    "url": "https://gsnseattle.org/",
     "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 70
+    "access_mode": "appointment",
+    "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://gsnseattle.org/",
+    "source_name": "Hand-checked entry from https://gsnseattle.org/",
+    "score": 88.3
    }
   ],
   "excluded": [],
@@ -8176,9 +10483,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 150
+    "score": 151.4
    },
    {
     "service_id": "samhsa_findtreatment:d09bbe0f299b",
@@ -8203,6 +10522,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://findtreatment.gov/locator/exportsAsJson/v2?sAddr=%22-122.33%2C47.61%22&limitType=0&limitValue=15&pageSize=2000&page=1",
     "source_name": "FindTreatment.gov locator export (WA, pregnant/postpartum programs)",
     "score": 148.0
@@ -8230,9 +10560,21 @@
     "hours": null,
     "access_mode": "walk_in",
     "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://www.seattlecommunityfridge.org/locations",
     "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 126.6
+    "score": 129.5
    }
   ],
   "excluded": [
@@ -8313,9 +10655,21 @@
     "hours": null,
     "access_mode": "walk_in",
     "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://www.gaycity.org/mutual-aid-closet-and-pantry/",
     "source_name": "Hand-checked entry from https://www.gaycity.org/mutual-aid-closet-and-pantry/",
-    "score": 130.2
+    "score": 133.1
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -8342,9 +10696,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 70
+    "score": 71.4
    },
    {
     "service_id": "curated:c4873970ccd6",
@@ -8370,9 +10736,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 95.8
+    "score": 98.7
    }
   ],
   "excluded": [
@@ -8438,9 +10815,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 100
+    "score": 101.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-001599",
@@ -8469,9 +10858,21 @@
     "hours": "74 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 93.9
+    "score": 95.3
    },
    {
     "service_id": "doh_wic_clinics:68",
@@ -8499,6 +10900,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 88.9
@@ -8550,9 +10962,21 @@
     "hours": "49 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 160.8
+    "score": 162.2
    },
    {
     "service_id": "doh_wic_clinics:94",
@@ -8580,6 +11004,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 155.8
@@ -8616,9 +11051,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    }
   ],
   "excluded": [],
@@ -8666,6 +11113,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -8693,6 +11151,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1861333684",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 150.0
@@ -8724,9 +11193,21 @@
     "hours": "50 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 93.8
+    "score": 95.2
    }
   ],
   "excluded": [
@@ -8810,9 +11291,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 100
+    "score": 102.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -8839,9 +11333,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 85
+    "score": 86.4
    },
    {
     "service_id": "hca_nemt_brokers:481902ec14ea",
@@ -8868,9 +11375,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 80
+    "score": 81.4
    }
   ],
   "excluded": [],
@@ -8925,9 +11444,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
    },
    {
     "service_id": "curated:c4873970ccd6",
@@ -8954,9 +11485,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 210.0
+    "score": 212.9
    },
    {
     "service_id": "dcyf_child_care:2995194",
@@ -8983,6 +11525,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
@@ -9053,6 +11606,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -9083,6 +11647,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 158.8
@@ -9119,9 +11694,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    }
   ],
   "excluded": [
@@ -9198,6 +11785,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -9227,9 +11825,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 70
+    "score": 71.4
    },
    {
     "service_id": "headstart_locator:143208",
@@ -9256,9 +11866,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 138.5
+    "score": 139.9
    }
   ],
   "excluded": [],
@@ -9305,6 +11927,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -9330,6 +11963,16 @@
     "hours": null,
     "access_mode": "referral_only",
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://westsidebaby.org/resources",
     "source_name": "Hand-checked entry from https://westsidebaby.org/resources",
     "score": 138.2
@@ -9361,9 +12004,21 @@
     "hours": "45 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 94.5
+    "score": 96.0
    }
   ],
   "excluded": [
@@ -9444,9 +12099,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 230
+    "score": 232.9
    },
    {
     "service_id": "hca_nemt_brokers:6fa2ac20c61e",
@@ -9473,9 +12141,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 125
+    "score": 126.4
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -9502,9 +12182,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 85
+    "score": 86.4
    }
   ],
   "excluded": [],
@@ -9565,9 +12258,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 230
+    "score": 232.9
    },
    {
     "service_id": "headstart_locator:148993",
@@ -9595,9 +12301,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 151.2
+    "score": 152.6
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -9624,9 +12342,22 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 85
+    "score": 86.4
    }
   ],
   "excluded": [
@@ -9663,36 +12394,6 @@
   ],
   "top": [
    {
-    "service_id": "doh_wic_clinics:153",
-    "name": "Sea Mar CHC-Vancouver",
-    "org": "Sea Mar Comm Health Centers",
-    "sector": null,
-    "why": "you asked for help with baby supplies",
-    "needs_met": [
-     "baby_supplies",
-     "food"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "wic: eligible_now"
-    ],
-    "distance_km": 2.9,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "2502 E Fourth Plain Blvd, Vancouver",
-    "phone": "(360) 397-8459",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 217.8
-   },
-   {
     "service_id": "curated:bdfc561e97bc",
     "name": "Help Me Grow Washington Hotline",
     "org": "WithinReach",
@@ -9724,9 +12425,62 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
+   },
+   {
+    "service_id": "doh_wic_clinics:153",
+    "name": "Sea Mar CHC-Vancouver",
+    "org": "Sea Mar Comm Health Centers",
+    "sector": null,
+    "why": "you asked for help with baby supplies",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 2.9,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "2502 E Fourth Plain Blvd, Vancouver",
+    "phone": "(360) 397-8459",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 217.8
    },
    {
     "service_id": "dcyf_child_care:2155248",
@@ -9753,6 +12507,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
@@ -9815,9 +12580,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    },
    {
     "service_id": "dcyf_child_care:128201",
@@ -9844,6 +12621,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 144.0
@@ -9873,6 +12661,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 85.8
@@ -9933,6 +12732,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -9963,9 +12773,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 147.4
+    "score": 148.8
    },
    {
     "service_id": "doh_wic_clinics:94",
@@ -9993,6 +12815,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 119.5
@@ -10062,9 +12895,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
    },
    {
     "service_id": "curated:c4873970ccd6",
@@ -10091,9 +12936,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 145
+    "score": 147.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -10120,9 +12976,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 100
+    "score": 101.4
    }
   ],
   "excluded": [
@@ -10188,6 +13056,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 219.4
@@ -10224,9 +13103,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
    },
    {
     "service_id": "dcyf_child_care:2675175",
@@ -10253,6 +13144,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -10325,6 +13227,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 128.0
@@ -10355,6 +13268,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 118.9
@@ -10390,9 +13314,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 115
+    "score": 117.9
    }
   ],
   "excluded": [],
@@ -10444,6 +13380,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -10480,9 +13427,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    },
    {
     "service_id": "headstart_locator:145893",
@@ -10510,9 +13469,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 148.5
+    "score": 149.9
    }
   ],
   "excluded": [],
@@ -10571,9 +13542,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 230
+    "score": 232.9
    },
    {
     "service_id": "dcyf_child_care:2074204",
@@ -10600,6 +13584,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
@@ -10627,6 +13622,19 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "staff speak Spanish"
+    ],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://findtreatment.gov/locator/exportsAsJson/v2?sAddr=%22-122.33%2C47.61%22&limitType=0&limitValue=15&pageSize=2000&page=1",
     "source_name": "FindTreatment.gov locator export (WA, pregnant/postpartum programs)",
     "score": 86.6
@@ -10687,33 +13695,6 @@
   ],
   "top": [
    {
-    "service_id": "nppes_perinatal:1871716324",
-    "name": "Spokane Midwives, Pllc",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "127 E. Euclid Ave, Spokane",
-    "phone": "(509) 326-4366",
-    "url": null,
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1871716324",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 150.0
-   },
-   {
     "service_id": "headstart_locator:154986",
     "name": "Logan Lidgerwood Center",
     "org": "Spokane Early Head Start",
@@ -10739,9 +13720,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 149.6
+    "score": 151.0
    },
    {
     "service_id": "commerce_coordinated_entry:e0004eb3c22e",
@@ -10768,9 +13761,68 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 143.4
+   },
+   {
+    "service_id": "curated:bdfc561e97bc",
+    "name": "Help Me Grow Washington Hotline",
+    "org": "WithinReach",
+    "sector": "nonprofit",
+    "why": "your answers suggest food; staff speak Spanish; free",
+    "needs_met": [
+     "baby_supplies",
+     "child_health",
+     "food",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now",
+     "wic: eligible_now",
+     "basic_food: declined"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(800) 322-2588",
+    "url": "https://helpmegrowwa.org/hotline",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://helpmegrowwa.org/hotline",
+    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
+    "score": 132.9
    }
   ],
   "excluded": [
@@ -10785,7 +13837,6 @@
   ],
   "n_candidates": 241,
   "unmet_needs": [
-   "food",
    "utilities"
   ],
   "no_eligible_site": [
@@ -10836,9 +13887,22 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 100
+    "score": 102.9
    },
    {
     "service_id": "samhsa_findtreatment:c96bc5b93587",
@@ -10863,6 +13927,19 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "staff speak Spanish"
+    ],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://findtreatment.gov/locator/exportsAsJson/v2?sAddr=%22-122.33%2C47.61%22&limitType=0&limitValue=15&pageSize=2000&page=1",
     "source_name": "FindTreatment.gov locator export (WA, pregnant/postpartum programs)",
     "score": 94.4
@@ -10892,6 +13969,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
@@ -10952,6 +14040,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -10987,9 +14086,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -11016,9 +14127,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 70
+    "score": 71.4
    }
   ],
   "excluded": [
@@ -11076,9 +14199,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 185.4
+    "score": 188.3
    },
    {
     "service_id": "dcyf_child_care:2151206",
@@ -11105,6 +14239,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -11135,9 +14280,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 148.5
+    "score": 149.9
    }
   ],
   "excluded": [
@@ -11195,9 +14352,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 207.8
+    "score": 210.7
    },
    {
     "service_id": "doh_wic_clinics:129",
@@ -11225,6 +14393,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 119.5
@@ -11261,9 +14440,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 115
+    "score": 117.9
    }
   ],
   "excluded": [],
@@ -11313,9 +14504,21 @@
     "hours": "43.5 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 164.7
+    "score": 166.1
    },
    {
     "service_id": "doh_wic_clinics:129",
@@ -11343,6 +14546,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 159.5
@@ -11372,9 +14586,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 147.8
+    "score": 150.7
    }
   ],
   "excluded": [],
@@ -11434,9 +14659,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
    },
    {
     "service_id": "dcyf_child_care:49134",
@@ -11463,6 +14700,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 159.8
@@ -11493,9 +14741,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 148.7
+    "score": 150.1
    }
   ],
   "excluded": [],
@@ -11546,9 +14806,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 145
+    "score": 147.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -11575,9 +14846,21 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 140
+    "score": 141.4
    },
    {
     "service_id": "doh_wic_clinics:108",
@@ -11605,6 +14888,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 118.8
@@ -11681,6 +14975,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 219.1
@@ -11717,9 +15022,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
    },
    {
     "service_id": "dcyf_child_care:2647183",
@@ -11746,6 +15063,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
@@ -11771,36 +15099,6 @@
   ],
   "needs_screened": [],
   "top": [
-   {
-    "service_id": "doh_wic_clinics:250",
-    "name": "PHSKC-Odessa Brown-Othello",
-    "org": "Public Health Seattle King County",
-    "sector": null,
-    "why": "you asked for help with food",
-    "needs_met": [
-     "baby_supplies",
-     "food"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "wic: eligible_now"
-    ],
-    "distance_km": 0.5,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "3939 S Othello St Ste 101, Seattle",
-    "phone": "(206) 987-7235",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 157.0
-   },
    {
     "service_id": "curated:bdfc561e97bc",
     "name": "Help Me Grow Washington Hotline",
@@ -11833,9 +15131,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 155
+    "score": 157.9
    },
    {
     "service_id": "nppes_perinatal:1285553024",
@@ -11860,9 +15170,62 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1285553024",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 150.0
+   },
+   {
+    "service_id": "headstart_locator:143208",
+    "name": "New Holly",
+    "org": "NEIGHBORHOOD HOUSE, INC",
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support; free",
+    "needs_met": [
+     "childcare",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "early_head_start: likely_fit"
+    ],
+    "distance_km": 1.0,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "7054 32nd Ave S, Suite 107, Seattle",
+    "phone": "(206) 461-8430",
+    "url": null,
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
+    "source_name": "Head Start Center Locator (WA)",
+    "score": 145.4
    }
   ],
   "excluded": [
@@ -11924,9 +15287,21 @@
     "hours": "42 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 164.6
+    "score": 166.0
    },
    {
     "service_id": "doh_wic_clinics:149",
@@ -11954,6 +15329,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 159.6
@@ -11983,6 +15369,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 134.2
@@ -12045,6 +15442,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 119.5
@@ -12080,9 +15488,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 115
+    "score": 117.9
    },
    {
     "service_id": "curated:c4873970ccd6",
@@ -12108,9 +15528,20 @@
     "hours": null,
     "access_mode": "appointment",
     "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 107.8
+    "score": 110.7
    }
   ],
   "excluded": [],
@@ -12162,6 +15593,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 219.7
@@ -12198,9 +15640,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
    },
    {
     "service_id": "dcyf_child_care:2331200",
@@ -12227,6 +15681,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
@@ -12302,9 +15767,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 215
+    "score": 217.9
    },
    {
     "service_id": "headstart_locator:152462",
@@ -12332,9 +15809,21 @@
     "hours": null,
     "access_mode": null,
     "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
-    "score": 150.0
+    "score": 151.4
    },
    {
     "service_id": "commerce_coordinated_entry:42b4764cb537",
@@ -12361,6 +15850,17 @@
     "hours": null,
     "access_mode": null,
     "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 139.9
