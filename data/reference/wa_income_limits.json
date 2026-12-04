@@ -5,7 +5,16 @@
     "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00755.htm",
     "effective_date": "2026-01-13",
     "unit": "annual_usd",
-    "by_household_size": {"1": 15960, "2": 21640, "3": 27320, "4": 33000, "5": 38680, "6": 44360, "7": 50040, "8": 55720},
+    "by_household_size": {
+      "1": 15960,
+      "2": 21640,
+      "3": 27320,
+      "4": 33000,
+      "5": 38680,
+      "6": 44360,
+      "7": 50040,
+      "8": 55720
+    },
     "each_additional_person": 5680
   },
   "apple_health_pregnancy_and_apc": {
@@ -15,7 +24,14 @@
     "percent_fpl_on_chart": 215,
     "caveat": "Statutory limit is 210% FPL (since 2024-11-01); chart's 215% likely includes the 5% MAGI disregard. Include unborn child(ren) in household size.",
     "unit": "monthly_usd",
-    "by_household_size": {"1": 2860, "2": 3879, "3": 4896, "4": 5913, "5": 6932, "6": 7949}
+    "by_household_size": {
+      "1": 2860,
+      "2": 3879,
+      "3": 4896,
+      "4": 5913,
+      "5": 6932,
+      "6": 7949
+    }
   },
   "wic": {
     "source_id": "doh-wic-eligibility",
@@ -24,16 +40,67 @@
     "percent_fpl": 185,
     "caveat": "Adjunctively income-eligible if on Basic Food, TANF, or Medicaid, or in a family where a pregnant woman or infant is on Medicaid (7 CFR 246.7(d)(2)(vi)). Count each unborn child.",
     "unit": "monthly_usd",
-    "by_household_size": {"1": 2461, "2": 3337, "3": 4212, "4": 5088, "5": 5964, "6": 6839, "7": 7715}
+    "by_household_size": {
+      "1": 2461,
+      "2": 3337,
+      "3": 4212,
+      "4": 5088,
+      "5": 5964,
+      "6": 6839,
+      "7": 7715
+    }
   },
   "basic_food": {
-    "source_id": "wac-388-478-0060",
-    "source_url": "https://app.leg.wa.gov/wac/default.aspx?cite=388-478-0060",
-    "effective_date": "2025-10-01",
-    "caveat": "May be superseded by the federal FY2027 adjustment effective 2026-10-01; recheck before demo.",
-    "unit": "monthly_usd",
-    "gross_130pct_fpl": {"1": 1696, "2": 2292, "3": 2888, "4": 3483, "5": 4079, "6": 4675, "7": 5271, "8": 5867},
-    "net_100pct_fpl": {"1": 1305, "2": 1763, "3": 2221, "4": 2680, "5": 3138, "6": 3596, "7": 4055, "8": 4513}
+    "summary": "Most households qualify through categorical eligibility (CE): countable income at or under 200% FPL waives the gross, net and resource tests (WAC 388-414-0001). The 130% gross / 100% net limits in WAC 388-478-0060 apply only to households that are not CE, e.g. a member disqualified for an IPV or the head of household disqualified for work requirements.",
+    "categorical_eligibility_200pct_fpl": {
+      "source_id": "dshs-eaz-basic-food-ce",
+      "source_url": "https://www.dshs.wa.gov/book/export/html/823",
+      "rule_source_id": "wac-388-414-0001",
+      "rule_source_url": "https://app.leg.wa.gov/wac/default.aspx?cite=388-414-0001",
+      "effective_period": "2026-04-01 to 2027-03-31",
+      "unit": "monthly_usd",
+      "by_household_size": {
+        "1": 2660,
+        "2": 3607,
+        "3": 4553,
+        "4": 5500,
+        "5": 6447,
+        "6": 7393,
+        "7": 8340,
+        "8": 9287,
+        "9": 10233,
+        "10": 11180
+      },
+      "each_additional_person_over_10": 947,
+      "caveat": "CE does not guarantee benefits; other Basic Food rules (e.g. citizenship/immigrant status, work requirements) still apply and income still sets the benefit amount."
+    },
+    "non_ce_limits": {
+      "source_id": "wac-388-478-0060",
+      "source_url": "https://app.leg.wa.gov/wac/default.aspx?cite=388-478-0060",
+      "effective_date": "2025-10-01",
+      "caveat": "Only for households that are NOT categorically eligible. May be superseded by the federal FY2027 adjustment effective 2026-10-01; recheck before demo.",
+      "unit": "monthly_usd",
+      "gross_130pct_fpl": {
+        "1": 1696,
+        "2": 2292,
+        "3": 2888,
+        "4": 3483,
+        "5": 4079,
+        "6": 4675,
+        "7": 5271,
+        "8": 5867
+      },
+      "net_100pct_fpl": {
+        "1": 1305,
+        "2": 1763,
+        "3": 2221,
+        "4": 2680,
+        "5": 3138,
+        "6": 3596,
+        "7": 4055,
+        "8": 4513
+      }
+    }
   },
   "paid_family_medical_leave": {
     "source_id": "rcw-50a-15-010",
