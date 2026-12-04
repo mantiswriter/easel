@@ -187,6 +187,9 @@ def main(argv=None):
         except Exception as e:
             recs, meta["build_status"] = [], f"normalize error: {e}"
             traceback.print_exc()
+        for r in recs:  # say where every row came from, in words
+            r["source_name"] = r.get("source_name") or meta["name"]
+            r["source_publisher"] = r.get("source_publisher") or meta["publisher"]
         meta["normalized"] = len(recs)
         records += recs
         src_rows.append(meta)

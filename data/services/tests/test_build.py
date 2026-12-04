@@ -24,7 +24,7 @@ TODAY = dt.date(2026, 12, 5)
 def rec(**kw):
     base = dict(id="t:1", name="Test", service_tags=["wic_clinic"], address="1 Main St", city="Olympia",
                 zip="98501", county="Thurston", lat=47.0, lon=-122.9, phone="(360) 555-0100",
-                source_id="t", source_url="https://example.org", retrieved_at="2026-12-04", license="x")
+                source_id="t", source_name="Test data", source_publisher="Test agency", source_url="https://example.org", retrieved_at="2026-12-04", license="x")
     base.update(kw)
     return make_record(**base)
 
