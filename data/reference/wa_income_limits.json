@@ -1,0 +1,43 @@
+{
+  "_note": "Monthly gross income limits in whole USD, as read from official sources on 2026-12-04. Reference only: rules must still cite verbatim source text. See data/SOURCES.md and data/VERIFICATION.md.",
+  "hhs_poverty_guidelines_2026": {
+    "source_id": "hhs-fpl-2026",
+    "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00755.htm",
+    "effective_date": "2026-01-13",
+    "unit": "annual_usd",
+    "by_household_size": {"1": 15960, "2": 21640, "3": 27320, "4": 33000, "5": 38680, "6": 44360, "7": 50040, "8": 55720},
+    "each_additional_person": 5680
+  },
+  "apple_health_pregnancy_and_apc": {
+    "source_id": "hca-income-standards-2026-04",
+    "source_url": "https://www.hca.wa.gov/assets/free-or-low-cost/income-standards-20260401.pdf",
+    "effective_date": "2026-04-01",
+    "percent_fpl_on_chart": 215,
+    "caveat": "Statutory limit is 210% FPL (since 2024-11-01); chart's 215% likely includes the 5% MAGI disregard. Include unborn child(ren) in household size.",
+    "unit": "monthly_usd",
+    "by_household_size": {"1": 2860, "2": 3879, "3": 4896, "4": 5913, "5": 6932, "6": 7949}
+  },
+  "wic": {
+    "source_id": "doh-wic-eligibility",
+    "source_url": "https://www.doh.wa.gov/WICEligibility",
+    "effective_date": "2026-07-01",
+    "percent_fpl": 185,
+    "caveat": "Adjunctively income-eligible if on Basic Food, TANF, or Medicaid, or in a family where a pregnant woman or infant is on Medicaid (7 CFR 246.7(d)(2)(vi)). Count each unborn child.",
+    "unit": "monthly_usd",
+    "by_household_size": {"1": 2461, "2": 3337, "3": 4212, "4": 5088, "5": 5964, "6": 6839, "7": 7715}
+  },
+  "basic_food": {
+    "source_id": "wac-388-478-0060",
+    "source_url": "https://app.leg.wa.gov/wac/default.aspx?cite=388-478-0060",
+    "effective_date": "2025-10-01",
+    "caveat": "May be superseded by the federal FY2027 adjustment effective 2026-10-01; recheck before demo.",
+    "unit": "monthly_usd",
+    "gross_130pct_fpl": {"1": 1696, "2": 2292, "3": 2888, "4": 3483, "5": 4079, "6": 4675, "7": 5271, "8": 5867},
+    "net_100pct_fpl": {"1": 1305, "2": 1763, "3": 2221, "4": 2680, "5": 3138, "6": 3596, "7": 4055, "8": 4513}
+  },
+  "paid_family_medical_leave": {
+    "source_id": "rcw-50a-15-010",
+    "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=50A.15.010",
+    "min_hours_in_qualifying_period": 820
+  }
+}
