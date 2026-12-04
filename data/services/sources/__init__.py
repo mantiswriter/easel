@@ -54,8 +54,6 @@ REJECTED = [
     {"name": "City Fruit, Harvest Against Hunger, UW Farm, Tilth Alliance", "url": "https://www.cityfruit.org",
      "reason": "Nonprofit food-system groups that supply food banks, farmers or paid CSAs/farm stands; none lists a free "
                "direct service for families with a place and time. Not service locations."},
-    {"name": "'Free Food For All' (Seattle)", "url": "",
-     "reason": "No organization site found under this name; the closest match is the SPS 'Food for All' guide above."},
     {"name": "Mary's Place family shelter; Open Arms Perinatal Services", "url": "https://www.marysplacewa.org/",
      "reason": "Pending: both sites refused automated reads on 2026-12-04, so the facts could not be checked."},
     {"name": "WA Diaper Program 2026-2027 grantees (Commerce)", "url": "https://www.commerce.wa.gov/",
