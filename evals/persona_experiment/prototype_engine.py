@@ -27,15 +27,17 @@ WIC_185 = {1: 2461, 2: 3337, 3: 4212, 4: 5088, 5: 5964, 6: 6839, 7: 7715}      #
 BF_130_FY2026 = {1: 1696, 2: 2292, 3: 2888, 4: 3483, 5: 4079, 6: 4675, 7: 5271, 8: 5867}  # wac-388-478-0060 (10/1/2025)
 BF_130_FY2027 = {1: 1729, 2: 2345, 3: 2960, 4: 3575, 5: 4191, 6: 4806, 7: 5421, 8: 6037}  # usda-snap-cola-fy2027
 BF_130_FY2027_EACH_ADDITIONAL = 616
+BF_CE_200 = {1: 2660, 2: 3607, 3: 4553, 4: 5500, 5: 6447, 6: 7393, 7: 8340, 8: 9287, 9: 10233, 10: 11180}  # dshs-eaz-basic-food-ce (PR 5)
+BF_CE_200_EACH_ADDITIONAL = 947
 PFML_MIN_HOURS = 820                                                            # rcw-50a-15-010
 
 SCENARIOS = {
-    "baseline": dict(ah="chart_215", bf="wac_130_fy2026", hr1="review"),
-    "ah_210": dict(ah="statutory_210", bf="wac_130_fy2026", hr1="review"),
-    "bf_fy2027_130": dict(ah="chart_215", bf="usda_130_fy2027", hr1="review"),
-    "bf_bbce_200": dict(ah="chart_215", bf="bbce_200", hr1="review"),
-    "hr1_lawfully_present_ok": dict(ah="chart_215", bf="wac_130_fy2026", hr1="eligible"),
-    "hr1_lawfully_present_out": dict(ah="chart_215", bf="wac_130_fy2026", hr1="ineligible"),
+    "baseline": dict(ah="chart_215", bf="ce_200", hr1="review"),
+    "ah_210": dict(ah="statutory_210", bf="ce_200", hr1="review"),
+    "bf_non_ce_130": dict(ah="chart_215", bf="wac_130_fy2026", hr1="review"),
+    "bf_non_ce_130_fy2027": dict(ah="chart_215", bf="usda_130_fy2027", hr1="review"),
+    "hr1_lawfully_present_ok": dict(ah="chart_215", bf="ce_200", hr1="eligible"),
+    "hr1_lawfully_present_out": dict(ah="chart_215", bf="ce_200", hr1="ineligible"),
 }
 
 SRC = {
@@ -46,7 +48,8 @@ SRC = {
     "cfr-7-246-7": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-A/part-246/subpart-C/section-246.7",
     "wac-388-478-0060": "https://app.leg.wa.gov/wac/default.aspx?cite=388-478-0060",
     "usda-snap-cola-fy2027": "https://www.usda.gov/sites/default/files/guidance-documents/fna.snap-cola2027.pdf",
-    "dshs-eaz-categorical-eligibility": "https://www.dshs.wa.gov/book/export/html/823",
+    "dshs-eaz-basic-food-ce": "https://www.dshs.wa.gov/book/export/html/823",
+    "wac-388-414-0001": "https://app.leg.wa.gov/wac/default.aspx?cite=388-414-0001",
     "dshs-hr1-impact-2025": "https://www.dshs.wa.gov/sites/default/files/H.R.1%20Impact%20Infographics%20for%20DSHS%20%2810.21.25%29.pdf",
     "rcw-50a-15-010": "https://app.leg.wa.gov/RCW/default.aspx?cite=50A.15.010",
     "pfml-faq-eligibility": "https://paidleave.wa.gov/question/who-is-eligible-for-paid-family-and-medical-leave-can-part-time-or-seasonal-employees-take-leave/",
@@ -145,8 +148,10 @@ def bf_limit(hh, mode):
         if hh in BF_130_FY2027:
             return BF_130_FY2027[hh], []
         return BF_130_FY2027[8] + BF_130_FY2027_EACH_ADDITIONAL * (hh - 8), []
-    if mode == "bbce_200":
-        return round(fpl_monthly(hh) * 2.00), ["bbce_200_derived_from_2026_fpl"]
+    if mode == "ce_200":
+        if hh in BF_CE_200:
+            return BF_CE_200[hh], []
+        return BF_CE_200[10] + BF_CE_200_EACH_ADDITIONAL * (hh - 10), []
     raise ValueError(mode)
 
 
@@ -247,13 +252,13 @@ def wic(p, sc, ah_res):
 def basic_food(p, sc):
     prog = "basic_food"
     st, imm = p["pregnancy_status"], p.get("immigration_status", "")
-    rules = [("bf-wa-income-001", "wac-388-478-0060")]
+    rules = [("bf-wa-ce-001", "wac-388-414-0001"), ("bf-wa-ce-002", "dshs-eaz-basic-food-ce")]
     ben = _list(p.get("current_benefits"))
     flags = ["already_enrolled"] if "snap" in ben else []
     if sc["bf"] == "usda_130_fy2027":
         rules = [("bf-wa-income-001", "usda-snap-cola-fy2027")]
-    elif sc["bf"] == "bbce_200":
-        rules = [("bf-wa-bbce-001", "dshs-eaz-categorical-eligibility")]
+    elif sc["bf"] == "wac_130_fy2026":
+        rules = [("bf-wa-income-001", "wac-388-478-0060")]
     inc = _int(p.get("household_income_monthly"))
     hh, inf = resolve_hh(p, inc, lambda n: bf_limit(n, sc["bf"]), count_unborn=False)
     if inf and st == "pregnant":
@@ -272,7 +277,9 @@ def basic_food(p, sc):
     income_ok = inc <= lim
     income_note = (f"Gross ${inc} {'<=' if income_ok else '>'} ${lim} for SNAP household of {snap_hh}"
                    f"{' (unborn not counted)' if st == 'pregnant' else ''}.")
-    if sc["bf"] != "bbce_200" and income_ok:
+    if sc["bf"] == "ce_200" and income_ok:
+        income_note += " Categorically eligible: gross/net/resource tests waived; income still sets the benefit amount."
+    elif income_ok:
         income_note += " Net income test not evaluated (deductions not collected)."
     if imm == "undocumented":
         rules.append(("bf-immigration-001", "dshs-hr1-impact-2025"))

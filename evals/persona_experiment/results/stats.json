@@ -1,15 +1,15 @@
 {
-  "results_sha256_16": "c979757c724c68d9",
+  "results_sha256_16": "e12581454717e652",
   "scenarios": {
     "baseline": {
       "counts": {
         "AH:eligible_now": 52,
         "AH:missing_info": 9,
         "AH:not_eligible": 39,
-        "BF:eligible_now": 23,
+        "BF:eligible_now": 33,
         "BF:missing_info": 20,
-        "BF:needs_review": 3,
-        "BF:not_eligible": 54,
+        "BF:needs_review": 6,
+        "BF:not_eligible": 41,
         "FS:eligible_later": 25,
         "FS:eligible_now": 27,
         "FS:missing_info": 9,
@@ -33,10 +33,10 @@
         "AH:eligible_now": 47,
         "AH:missing_info": 9,
         "AH:not_eligible": 44,
-        "BF:eligible_now": 23,
+        "BF:eligible_now": 33,
         "BF:missing_info": 20,
-        "BF:needs_review": 3,
-        "BF:not_eligible": 54,
+        "BF:needs_review": 6,
+        "BF:not_eligible": 41,
         "FS:eligible_later": 20,
         "FS:eligible_now": 27,
         "FS:missing_info": 9,
@@ -59,7 +59,7 @@
         "FS: eligible_later -> not_eligible": 5
       }
     },
-    "bf_fy2027_130": {
+    "bf_non_ce_130": {
       "counts": {
         "AH:eligible_now": 52,
         "AH:missing_info": 9,
@@ -82,19 +82,22 @@
         "WIC:missing_info": 16,
         "WIC:not_eligible": 23
       },
-      "changed_vs_baseline": 0,
-      "personas_changed": 0,
-      "changes": {}
+      "changed_vs_baseline": 13,
+      "personas_changed": 13,
+      "changes": {
+        "BF: needs_review -> not_eligible": 3,
+        "BF: eligible_now -> not_eligible": 10
+      }
     },
-    "bf_bbce_200": {
+    "bf_non_ce_130_fy2027": {
       "counts": {
         "AH:eligible_now": 52,
         "AH:missing_info": 9,
         "AH:not_eligible": 39,
-        "BF:eligible_now": 33,
+        "BF:eligible_now": 23,
         "BF:missing_info": 20,
-        "BF:needs_review": 6,
-        "BF:not_eligible": 41,
+        "BF:needs_review": 3,
+        "BF:not_eligible": 54,
         "FS:eligible_later": 25,
         "FS:eligible_now": 27,
         "FS:missing_info": 9,
@@ -112,8 +115,8 @@
       "changed_vs_baseline": 13,
       "personas_changed": 13,
       "changes": {
-        "BF: not_eligible -> needs_review": 3,
-        "BF: not_eligible -> eligible_now": 10
+        "BF: needs_review -> not_eligible": 3,
+        "BF: eligible_now -> not_eligible": 10
       }
     },
     "hr1_lawfully_present_ok": {
@@ -121,9 +124,10 @@
         "AH:eligible_now": 52,
         "AH:missing_info": 9,
         "AH:not_eligible": 39,
-        "BF:eligible_now": 26,
+        "BF:eligible_now": 38,
         "BF:missing_info": 20,
-        "BF:not_eligible": 54,
+        "BF:needs_review": 1,
+        "BF:not_eligible": 41,
         "FS:eligible_later": 25,
         "FS:eligible_now": 27,
         "FS:missing_info": 9,
@@ -138,10 +142,10 @@
         "WIC:missing_info": 16,
         "WIC:not_eligible": 23
       },
-      "changed_vs_baseline": 3,
-      "personas_changed": 3,
+      "changed_vs_baseline": 5,
+      "personas_changed": 5,
       "changes": {
-        "BF: needs_review -> eligible_now": 3
+        "BF: needs_review -> eligible_now": 5
       }
     },
     "hr1_lawfully_present_out": {
@@ -149,9 +153,10 @@
         "AH:eligible_now": 52,
         "AH:missing_info": 9,
         "AH:not_eligible": 39,
-        "BF:eligible_now": 23,
+        "BF:eligible_now": 33,
         "BF:missing_info": 20,
-        "BF:not_eligible": 57,
+        "BF:needs_review": 1,
+        "BF:not_eligible": 46,
         "FS:eligible_later": 25,
         "FS:eligible_now": 27,
         "FS:missing_info": 9,
@@ -166,10 +171,10 @@
         "WIC:missing_info": 16,
         "WIC:not_eligible": 23
       },
-      "changed_vs_baseline": 3,
-      "personas_changed": 3,
+      "changed_vs_baseline": 5,
+      "personas_changed": 5,
       "changes": {
-        "BF: needs_review -> not_eligible": 3
+        "BF: needs_review -> not_eligible": 5
       }
     }
   },
@@ -186,10 +191,10 @@
       "not_eligible": 23
     },
     "BF": {
-      "not_eligible": 54,
-      "eligible_now": 23,
-      "missing_info": 20,
-      "needs_review": 3
+      "not_eligible": 41,
+      "eligible_now": 33,
+      "needs_review": 6,
+      "missing_info": 20
     },
     "PFML": {
       "missing_info": 22,
@@ -206,15 +211,15 @@
     }
   },
   "now_count_hist": {
-    "0": 36,
-    "1": 15,
-    "2": 12,
-    "3": 25,
-    "4": 12
+    "0": 35,
+    "1": 13,
+    "2": 11,
+    "3": 27,
+    "4": 14
   },
   "personas_with_any_later": 45,
   "personas_with_any_missing": 44,
-  "personas_with_any_review": 8,
+  "personas_with_any_review": 11,
   "personas_zero_now_zero_later": [
     "SYN-WA-007",
     "SYN-WA-009",
@@ -232,7 +237,6 @@
     "SYN-WA-054",
     "SYN-WA-055",
     "SYN-WA-063",
-    "SYN-WA-065",
     "SYN-WA-066",
     "SYN-WA-068",
     "SYN-WA-069",
@@ -252,7 +256,6 @@
   },
   "flags_freq": {
     "qualifying_period_approximated_as_last_12mo": 100,
-    "bf_table_may_be_stale": 79,
     "already_enrolled": 73,
     "eligibility_chain": 32,
     "categorical_windows_not_verified_in_pr5": 27,
@@ -260,13 +263,14 @@
     "minor_household_composition_unclear": 16,
     "bonding_window_not_verified_in_pr5": 10,
     "projected_hours": 7,
+    "hr1_unverified": 5,
     "infant_coverage_not_modeled": 5,
     "household_size_not_needed": 3,
-    "hr1_unverified": 3,
     "rules_say_missing_info": 3,
     "rules_say_eligible_later": 3,
     "rules_say_not_eligible": 3,
-    "ah_chart_stops_at_6_derived": 2
+    "ah_chart_stops_at_6_derived": 2,
+    "mixed_status_household": 1
   },
   "later_reasons": {
     "WIC: after Apple Health enrollment": 4,
@@ -650,23 +654,6 @@
       "FS": "not_eligible"
     },
     {
-      "persona_id": "SYN-WA-065",
-      "pregnancy_status": "not_pregnant",
-      "birth_date": "",
-      "household_income_monthly": "2500",
-      "_income_pct_fpl": "188",
-      "immigration_status": "us_citizen",
-      "insurance": "private",
-      "employment": "full_time",
-      "hours_worked_last_12mo": "2340",
-      "_missing": "",
-      "AH": "not_eligible",
-      "WIC": "missing_info",
-      "BF": "not_eligible",
-      "PFML": "not_eligible",
-      "FS": "not_eligible"
-    },
-    {
       "persona_id": "SYN-WA-066",
       "pregnancy_status": "postpartum",
       "birth_date": "2026-01-21",
@@ -889,9 +876,9 @@
     }
   ],
   "blank_field_decision_changes": {
-    "pregnancy_status": 240,
+    "pregnancy_status": 243,
     "household_income_monthly": 198,
-    "household_size": 156,
+    "household_size": 142,
     "birth_date": 88,
     "immigration_status": 69,
     "hours_worked_last_12mo": 60,
@@ -907,6 +894,14 @@
   },
   "fit_pref_invariance_violations": 0,
   "cliff_100": [
+    {
+      "persona_id": "SYN-WA-001",
+      "delta": -100,
+      "changes": [
+        "BF:not_eligible->eligible_now"
+      ],
+      "stratum": "random"
+    },
     {
       "persona_id": "SYN-WA-002",
       "delta": 100,
@@ -945,28 +940,12 @@
       "stratum": "random"
     },
     {
-      "persona_id": "SYN-WA-060",
-      "delta": 100,
-      "changes": [
-        "BF:eligible_now->not_eligible"
-      ],
-      "stratum": "random"
-    },
-    {
       "persona_id": "SYN-WA-064",
       "delta": 100,
       "changes": [
         "AH:eligible_now->not_eligible",
         "WIC:eligible_later->not_eligible",
         "FS:eligible_later->not_eligible"
-      ],
-      "stratum": "random"
-    },
-    {
-      "persona_id": "SYN-WA-072",
-      "delta": 100,
-      "changes": [
-        "BF:needs_review->not_eligible"
       ],
       "stratum": "random"
     },
@@ -1003,7 +982,7 @@
       "review": []
     },
     {
-      "income": 2300,
+      "income": 3610,
       "now": [
         "AH",
         "WIC"

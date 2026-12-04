@@ -30,8 +30,8 @@ The scripts use only the Python 3 standard library. The seed is `20261204` and t
 
 | Name | What changes |
 |---|---|
-| `baseline` | Apple Health at the HCA chart's 215% dollars, Basic Food at the WAC 130% table (10/1/2025), H.R.1 immigrant SNAP shown as `needs_review`. |
+| `baseline` | Apple Health at the HCA chart's 215% dollars. Basic Food at PR #5's 200% FPL categorical-eligibility table. H.R.1 immigrant SNAP rules shown as `needs_review`. |
 | `ah_210` | Apple Health at the statutory 210% FPL, computed. |
-| `bf_fy2027_130` | Basic Food at the USDA FY2027 130% line. |
-| `bf_bbce_200` | Basic Food at 200% FPL (broad-based categorical eligibility per the DSHS manual). The dollar amounts are derived. |
+| `bf_non_ce_130` | Basic Food at the WAC 130% table (10/1/2025), which applies only to non-CE households. |
+| `bf_non_ce_130_fy2027` | Basic Food at the USDA FY2027 130% line. |
 | `hr1_lawfully_present_ok` / `_out` | Lawfully present non-citizens treated as eligible or ineligible for Basic Food. |
