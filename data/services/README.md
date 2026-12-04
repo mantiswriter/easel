@@ -49,7 +49,8 @@ WHERE p.program_id = 'wic' AND s.county = 'King';
 
 Defined in [`lib/schema.py`](lib/schema.py): `id, name, org, sector, service_tags[], programs[{program_id, relation}],
 address, city, state, zip, county, county_inferred, service_area[], lat, lon, phone, url, languages[], hours,
-eligibility_notes, attributes{}, review_links{}, community_feedback, source_id, source_name, source_publisher, source_record_id, source_url, retrieved_at, source_updated_at, license`.
+eligibility_notes, attributes{}, modality[], fit_tags[], culturally_specific_for[], access_mode, cost, id_required,
+transit_access, waitlist_status, accepts_apple_health, access_basis, review_links{}, community_feedback, source_id, source_name, source_publisher, source_record_id, source_url, retrieved_at, source_updated_at, license`.
 
 - `service_tags` come from [`lib/taxonomy.py`](lib/taxonomy.py); `programs[].program_id` are the engine's
   program keys (same list as the persona experiment). `relation` says how the place relates to the program
@@ -61,12 +62,34 @@ eligibility_notes, attributes{}, review_links{}, community_feedback, source_id, 
 - Mutual aid rows are curated from each group's own site and kept only when there is a public site, a
   public meeting place or fridge, and some sign the group is still active. Groups reachable only by a
   personal account or DM are not listed.
+- **Access and fit fields are filled only from a source or a cited program rule, never guessed**
+  ([`lib/enrich.py`](lib/enrich.py) lists each rule; `access_basis` says which one applied):
+  - `modality`: `in_person` when the source gives a street address, `phone` for HCA ride brokers and phone lines.
+  - `cost`: `sliding_scale` for HRSA health centers (HRSA compliance manual ch. 9) and `free` for Head Start
+    (45 CFR 1302.18). Curated rows use what their page says.
+  - `accepts_apple_health = yes` when FindTreatment.gov lists Medicaid.
+  - `fit_tags` (`lgbtq_affirming`, `culturally_specific`, `faith_based`) only when the organization says so
+    itself. A church hosting a fridge is not `faith_based`.
+  - `transit_access` and `waitlist_status` stay blank until a transit dataset or a dated waitlist source is joined.
+  - `build_report.json` → `field_coverage` shows how many rows have each field.
 - `review_links` holds Google Maps, Yelp and Reddit search links built from the name and city, so a
   navigator can read public reviews there. We store links only: Google's Places policies forbid caching
   anything but the place ID, Yelp's allow 24 hours at most, and Reddit posts belong to their authors.
-- `community_feedback` is for short notes we are allowed to reuse (for example our own navigators',
-  with who and when). Fill it in `curated/services.csv`; it is empty for now.
+- `community_feedback` comes from the **referrals** log ([`lib/referrals.py`](lib/referrals.py)): who was sent
+  where, status (`sent`, `contacted`, `waitlisted`, `enrolled`, `dropped`), next check date, outcome, and a
+  navigator's feedback note. `build.py --referrals <csv>` loads it into the `referrals` table (and the
+  `service_referral_stats` view) and copies the latest notes into `community_feedback`. Only synthetic
+  `person_id`s (`SYN...`) are accepted; real referrals live in the app's protected store, never in git. The
+  published build passes no referrals file, so `community_feedback` stays empty.
 - `county` is filled from ZIP when a source lacks it (`county_inferred = true`).
+
+## Recommendations
+
+[`recommend.py`](recommend.py) ranks the top 3 nearby sites for a person from the engine's program results.
+See [`evals/site_recs/README.md`](../../evals/site_recs/README.md) for the scoring rules and the run 3 results.
+
+`build.py --reuse-out` rebuilds on a machine without the raw downloads: sources with no raw cache reuse their
+rows from the previous `out/services.json`, and derived fields are recomputed.
 
 ## Validation (every build)
 

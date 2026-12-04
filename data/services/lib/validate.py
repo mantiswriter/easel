@@ -7,7 +7,8 @@ from collections import Counter, defaultdict
 
 from lib.common import WA_BBOX, WA_COUNTIES
 from lib.schema import REQUIRED
-from lib.taxonomy import PROGRAM_IDS, PROGRAM_RELATIONS, SECTORS, SERVICE_TAGS
+from lib.taxonomy import (ACCESS_MODES, COSTS, FIT_TAGS, MODALITIES, PROGRAM_IDS, PROGRAM_RELATIONS, SECTORS,
+                          SERVICE_TAGS)
 
 STALE_RETRIEVED_DAYS = 30      # re-run fetch at least monthly
 STALE_SOURCE_DAYS = 365        # source's own update date
@@ -70,6 +71,16 @@ def validate(records, today=None):
             _issue(issues, r, "error", "no_contact", "no phone, url or address")
         if r.get("sector") and r["sector"] not in SECTORS:
             _issue(issues, r, "error", "unknown_sector", r["sector"])
+        for field, vocab in (("modality", MODALITIES), ("fit_tags", FIT_TAGS)):
+            for v in r.get(field) or []:
+                if v not in vocab:
+                    _issue(issues, r, "error", f"unknown_{field}", v)
+        for field, vocab in (("access_mode", ACCESS_MODES), ("cost", COSTS), ("id_required", {"yes", "no"}),
+                             ("waitlist_status", {"open", "waitlist", "closed"}), ("accepts_apple_health", {"yes", "no"})):
+            if r.get(field) and r[field] not in vocab:
+                _issue(issues, r, "error", f"unknown_{field}", r[field])
+        if "culturally_specific" in (r.get("fit_tags") or []) and not r.get("culturally_specific_for"):
+            _issue(issues, r, "error", "culturally_specific_without_community", "say which community")
         for t in r["service_tags"]:
             if t not in SERVICE_TAGS:
                 _issue(issues, r, "error", "unknown_tag", t)

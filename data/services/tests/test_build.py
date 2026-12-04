@@ -94,7 +94,8 @@ class TestFixtureBuild(unittest.TestCase):
     def setUpClass(cls):
         cls.tmp = tempfile.TemporaryDirectory()
         out = Path(cls.tmp.name)
-        rc = build.main(["--raw-dir", str(FIXTURES), "--out-dir", str(out), "--no-sources-md"])
+        rc = build.main(["--raw-dir", str(FIXTURES), "--out-dir", str(out), "--no-sources-md",
+                         "--referrals", str(FIXTURES / "referrals_synthetic.csv")])
         assert rc == 0
         cls.records = json.loads((out / "services.json").read_text())
         cls.report = json.loads((out / "build_report.json").read_text())
@@ -163,7 +164,28 @@ class TestFixtureBuild(unittest.TestCase):
         for r in self.records:
             self.assertEqual(set(r["review_links"]), {"google_maps", "yelp", "reddit"})
             self.assertTrue(all(u.startswith("https://") for u in r["review_links"].values()))
-            self.assertIsNone(r["community_feedback"])
+            if r["id"] != self.FEEDBACK_ID:
+                self.assertIsNone(r["community_feedback"])
+
+    FEEDBACK_ID = "seattle_food_committee:dbc0f0048544"  # FAME fixture row
+
+    def test_referrals_feed_community_feedback(self):
+        r = next(r for r in self.records if r["id"] == self.FEEDBACK_ID)
+        self.assertEqual(r["community_feedback"], "2026-12-01 navigator: Short line on Tuesdays. (synthetic)")
+        self.assertEqual(self.report["referrals"]["rows"], 2)
+        self.assertEqual(len(self.report["referrals"]["problems"]), 1)   # real-looking person_id rejected
+        n, = self.db.execute("SELECT referrals FROM service_referral_stats WHERE service_id = ?", (r["id"],)).fetchone()
+        self.assertEqual(n, 2)
+
+    def test_access_fields(self):
+        hrsa = self.ids("hrsa_health_centers")[0]
+        self.assertEqual((hrsa["cost"], hrsa["modality"]), ("sliding_scale", ["in_person"]))
+        self.assertIn("chapter9", hrsa["access_basis"])
+        self.assertTrue(all(r["cost"] == "free" for r in self.ids("headstart_locator")))
+        self.assertTrue(all(r["modality"] == ["phone"] for r in self.ids("hca_nemt_brokers")))
+        gay_city = next(r for r in self.ids("curated") if r["name"].startswith("Gay City"))
+        self.assertEqual((gay_city["fit_tags"], gay_city["access_mode"]), (["lgbtq_affirming"], "walk_in"))
+        self.assertTrue(all(not r["transit_access"] and not r["waitlist_status"] for r in self.records))
 
     def test_county_view_includes_statewide(self):
         names = {n for (n,) in self.db.execute(

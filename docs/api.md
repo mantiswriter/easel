@@ -33,4 +33,26 @@
 }
 ```
 
+### Optional: `sites` (proposed, Lane D)
+
+When the request includes `county` and `zip` (and optionally `help_wanted`, `language`, `transport`,
+`lgbtq_affirming`), the response can add nearby service sites ranked by `data/services/recommend.py`:
+
+```json
+"sites": {
+  "top": [
+    { "service_id": "hrsa_health_centers:…", "name": "…", "why": "you asked for help with health coverage; sliding fee",
+      "needs_met": ["health_coverage"], "eligibility": "eligible_now", "distance_km": 0.8, "modality": ["in_person"],
+      "phone": "(509) 454-4143", "source_url": "…" }
+  ],
+  "excluded": [
+    { "program": "wic", "sites": 12, "reason": "Income $6430 > $5088 for 4.", "rule_ids": ["cfr-7-246-7", "doh-wic-eligibility"] }
+  ],
+  "unmet_needs": ["baby_supplies"]
+}
+```
+
+`excluded` lists only clearly-ineligible programs tied to the person's needs, with the same rule ids as `not_eligible`.
+Affects Lane B (API adds the block) and Lane C (results page). Not wired into the API yet.
+
 TBD: error format, versioning, rule-set version in response.

@@ -74,3 +74,12 @@ SECTORS = {
     "government": "Public agency",
     "tribal": "Tribal government or tribal organization (link-level only)",
 }
+
+MODALITIES = {"in_person": "Go to a site", "phone": "Call or text", "virtual": "Online or video",
+              "home_visit": "Staff come to the home"}
+FIT_TAGS = {"lgbtq_affirming": "The organization says it focuses on or affirms LGBTQ+ people",
+            "culturally_specific": "Serves a named cultural or language community (see culturally_specific_for)",
+            "faith_based": "Run by a faith community and says faith is part of the service"}
+ACCESS_MODES = {"walk_in": "No appointment needed", "appointment": "Appointment needed",
+                "walk_in_or_appointment": "Either", "referral_only": "Families are referred by a partner agency"}
+COSTS = {"free": "No cost to the client", "sliding_scale": "Fees based on income; nobody turned away for inability to pay"}

@@ -24,19 +24,21 @@ import json
 import sqlite3
 import sys
 import traceback
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 from lib.common import OUT_DIR, RAW_DIR, WA_COUNTIES, now_iso, review_links  # noqa: E402
-from lib.schema import FIELDS  # noqa: E402
+from lib import referrals as referrals_lib  # noqa: E402
+from lib.enrich import enrich  # noqa: E402
+from lib.schema import FIELDS, make_record  # noqa: E402
 from lib.taxonomy import PROGRAM_IDS, PROGRAM_RELATIONS, SERVICE_TAGS  # noqa: E402
 from lib.validate import find_possible_duplicates, infer_counties, validate  # noqa: E402
 from sources import ORDER, REJECTED  # noqa: E402
 
-LIST_FIELDS = ("service_tags", "service_area", "languages")
+LIST_FIELDS = ("service_tags", "service_area", "languages", "modality", "fit_tags", "culturally_specific_for")
 
 
 def load_sources(only=None):
@@ -47,7 +49,7 @@ def load_sources(only=None):
     return [(n, importlib.import_module(f"sources.{n}")) for n in names]
 
 
-def write_sqlite(path, records, issues, dups, sources, info):
+def write_sqlite(path, records, issues, dups, sources, info, referrals=()):
     if path.exists():
         path.unlink()
     db = sqlite3.connect(path)
@@ -109,6 +111,9 @@ def write_sqlite(path, records, issues, dups, sources, info):
     db.executemany("INSERT INTO possible_duplicates VALUES (?,?,?,?)",
                    [(d["service_id_a"], d["service_id_b"], int(d["same_source"]), d["reason"]) for d in dups])
     db.executemany("INSERT INTO build_info VALUES (?, ?)", [(k, str(v)) for k, v in info.items()])
+    db.executescript(referrals_lib.SQL)
+    db.executemany(f"INSERT INTO referrals VALUES ({', '.join('?' * len(referrals_lib.FIELDS))})",
+                   [[r[k] for k in referrals_lib.FIELDS] for r in referrals])
     db.commit()
     db.close()
 
@@ -156,6 +161,12 @@ def main(argv=None):
     ap.add_argument("--only", help="comma-separated source ids")
     ap.add_argument("--raw-dir", type=Path, default=RAW_DIR)
     ap.add_argument("--out-dir", type=Path, default=OUT_DIR)
+    ap.add_argument("--referrals", type=Path, default=None,
+                    help="referral follow-up CSV (lib/referrals.py FIELDS); its feedback_note fills community_feedback. "
+                         "The published build passes none, so no synthetic notes leak into real outputs")
+    ap.add_argument("--reuse-out", action="store_true",
+                    help="for a source with no raw cache, reuse its records from the previous out/services.json "
+                         "(lets a machine without the raw downloads rebuild after a schema or curated change)")
     ap.add_argument("--strict", action="store_true", help="exit 1 if any record fails validation or a source fails")
     ap.add_argument("--no-sources-md", action="store_true", help="don't rewrite SOURCES.md")
     ap.add_argument("--sources-md-only", action="store_true", help="only regenerate SOURCES.md from the registry")
@@ -168,6 +179,11 @@ def main(argv=None):
     import lib.common as common
     common.RAW_DIR = a.raw_dir
     a.out_dir.mkdir(parents=True, exist_ok=True)
+
+    previous = defaultdict(list)
+    if a.reuse_out and (a.out_dir / "services.json").exists():
+        for r in json.loads((a.out_dir / "services.json").read_text()):
+            previous[r["source_id"]].append(r)
 
     records, src_rows, fetch_errors = [], [], {}
     for name, mod in load_sources(only):
@@ -183,8 +199,15 @@ def main(argv=None):
             recs = mod.normalize(a.raw_dir)
             meta["build_status"] = "ok" if name not in fetch_errors else "fetch failed; used cached raw"
         except FileNotFoundError as e:
-            recs, meta["build_status"] = [], "no raw data"
-            print(f"  skip {name}: {e}", file=sys.stderr)
+            if previous.get(name):
+                derived = ("sector", "review_links", "community_feedback", "modality", "access_basis", "cost",
+                           "accepts_apple_health")  # recomputed below
+                recs = [make_record(**{k: v for k, v in r.items() if k in FIELDS and k not in derived})
+                        for r in previous[name]]
+                meta["build_status"] = "reused previous build"
+            else:
+                recs, meta["build_status"] = [], "no raw data"
+                print(f"  skip {name}: {e}", file=sys.stderr)
         except Exception as e:
             recs, meta["build_status"] = [], f"normalize error: {e}"
             traceback.print_exc()
@@ -193,9 +216,17 @@ def main(argv=None):
             r["source_publisher"] = r.get("source_publisher") or meta["publisher"]
             r["sector"] = r.get("sector") or meta.get("sector")
             r["review_links"] = r.get("review_links") or review_links(r.get("name"), r.get("city"))
+            enrich(r)
         meta["normalized"] = len(recs)
         records += recs
         src_rows.append(meta)
+
+    refs, ref_problems = referrals_lib.load(a.referrals)
+    for p in ref_problems:
+        print(f"  referrals: {p}", file=sys.stderr)
+    fb = referrals_lib.feedback_by_service(refs)
+    for r in records:
+        r["community_feedback"] = r.get("community_feedback") or fb.get(r["id"])
 
     infer_counties(records)
     kept, issues = validate(records)
@@ -205,7 +236,7 @@ def main(argv=None):
         s["record_count"] = kept_by_src.get(s["id"], 0)
 
     info = {"built_at": now_iso(), "record_count": len(kept), "sources": ",".join(s["id"] for s in src_rows)}
-    write_sqlite(a.out_dir / "services.sqlite", kept, issues, dups, src_rows, info)
+    write_sqlite(a.out_dir / "services.sqlite", kept, issues, dups, src_rows, info, refs)
     (a.out_dir / "services.json").write_text(json.dumps(kept, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     write_csv(a.out_dir / "services.csv", kept)
 
@@ -223,6 +254,10 @@ def main(argv=None):
         "possible_duplicates": len(dups),
         "per_program": dict(Counter(p["program_id"] for r in kept for p in r["programs"]).most_common()),
         "per_tag": dict(Counter(t for r in kept for t in r["service_tags"]).most_common()),
+        "field_coverage": {f: sum(1 for r in kept if r.get(f)) for f in
+                           ("lat", "languages", "hours", "modality", "fit_tags", "access_mode", "cost", "id_required",
+                            "transit_access", "waitlist_status", "accepts_apple_health", "community_feedback")},
+        "referrals": {"rows": len(refs), "problems": ref_problems},
         "counties_covered": len({r["county"] for r in kept if r["county"]}),
         "errors": [i for i in issues if i["level"] == "error"][:200],
     }
