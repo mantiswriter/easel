@@ -22,7 +22,8 @@ SOURCE = {
     "checked_on": "2026-12-04",
     "check_notes": "2,543 active licenses incl. school-age programs. We keep centers that are not school-age only, "
                    "tag infant care from the starting age, and link Working Connections as 'ask about subsidy' "
-                   "(WCCC is used at licensed providers; the dataset does not say who has open subsidy slots).",
+                   "(WCCC is used at licensed providers; the dataset does not say who has open subsidy slots). "
+                   "Lat/lon 0.0000/0.0000 (about 700 rows) means not geocoded and is kept as no coordinates.",
     "status": "PASS",
 }
 FILE = "providers.json"
@@ -60,6 +61,9 @@ def normalize(raw_dir):
         tags = ["child_care_center"] + (["infant_care"] if start is not None and start < 12 else [])
         ssps = clean(r.get("sspsprovidernumber"))
         rid = clean(r.get("famlinkid")) or clean(r.get("wacompassid"))
+        lat, lon = to_float(r.get("physciallatitude")), to_float(r.get("physicallongitude"))
+        if not lat and not lon:  # source uses 0.0000/0.0000 for "not geocoded"
+            lat = lon = None
         out.append(make_record(
             id=f"{SOURCE['id']}:{rid}",
             name=title_case(r.get("doingbusinessas") or r.get("providername")),
@@ -70,8 +74,8 @@ def normalize(raw_dir):
             city=title_case(r.get("physicalcity")),
             zip=norm_zip(r.get("physicalzip")),
             county=norm_county(r.get("physicalcounty")),
-            lat=to_float(r.get("physciallatitude")),
-            lon=to_float(r.get("physicallongitude")),
+            lat=lat,
+            lon=lon,
             url="https://www.findchildcarewa.org/",
             attributes={
                 "facility_type": clean(r.get("facilitytypegeneric")),

@@ -108,10 +108,23 @@ class TestFixtureBuild(unittest.TestCase):
     def test_filters(self):
         self.assertEqual(len(self.ids("hrsa_health_centers")), 2)       # NY row dropped
         self.assertEqual(len(self.ids("samhsa_findtreatment")), 2)      # non-PW row dropped
-        self.assertEqual(len(self.ids("headstart_locator")), 2)         # Closed center dropped
-        self.assertEqual(len(self.ids("dcyf_child_care")), 1)           # school-age program dropped
+        self.assertEqual(len(self.ids("headstart_locator")), 3)         # Closed dropped, Omak HS+EHS merged
+        self.assertEqual(len(self.ids("dcyf_child_care")), 2)           # school-age program dropped
         self.assertEqual(len(self.ids("nppes_perinatal")), 1)           # individual (NPI-1) dropped
         self.assertEqual(len(self.ids("hca_nemt_brokers")), 3)          # Mason N/S merged
+
+    def test_headstart_types_merged(self):
+        omak = [r for r in self.ids("headstart_locator") if r["name"] == "Omak"]
+        self.assertEqual(len(omak), 1)
+        r = omak[0]
+        self.assertEqual(set(r["service_tags"]), {"head_start", "early_head_start"})
+        self.assertEqual([p["program_id"] for p in r["programs"]], ["early_head_start"])
+        self.assertEqual(r["attributes"]["slots"], 46)
+
+    def test_zero_coords_are_missing(self):
+        r = next(r for r in self.ids("dcyf_child_care") if r["source_record_id"] == "2088220")
+        self.assertIsNone(r["lat"])
+        self.assertIsNone(r["lon"])
 
     def test_program_links(self):
         progs = {p["program_id"] for r in self.records for p in r["programs"]}

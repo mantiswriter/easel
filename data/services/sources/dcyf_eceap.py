@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 
 from lib.common import (clean, http_get, norm_county, norm_phone, norm_zip, qs, read_raw,
                         save_raw, stable_id, title_case, to_float)
@@ -39,17 +40,23 @@ def normalize(raw_dir):
         if r.get("physicalstate", "WA") != "WA":
             continue
         rid = clean(r.get("organizationrelationshipid")) or clean(r.get("organizationid"))
+        lat, lon = to_float(r.get("latitude")), to_float(r.get("longitude"))
+        if not lat and not lon:  # source uses 0.0000/0.0000 for "not geocoded"
+            lat = lon = None
+        alt = clean(r.get("alternatesitename"))
+        if alt and re.search(r"\S+@\S+\.\w+", alt):  # some rows hold a staff email here; never output it
+            alt = None
         out.append(make_record(
             id=f"{SOURCE['id']}:{rid}" if rid else stable_id(SOURCE["id"], r.get("sitename"), r.get("physicalstreetaddress1")),
-            name=clean(r.get("alternatesitename")) or clean(r.get("sitename")),
+            name=alt or clean(r.get("sitename")),
             org=clean(r.get("subcontractorname")) or clean(r.get("contractorname")),
             service_tags=["eceap"],
             address=title_case(r.get("physicalstreetaddress1")),
             city=title_case(r.get("physicalcity")),
             zip=norm_zip(r.get("physicalzipcode")),
             county=norm_county(r.get("physicalcounty")),
-            lat=to_float(r.get("latitude")),
-            lon=to_float(r.get("longitude")),
+            lat=lat,
+            lon=lon,
             phone=norm_phone(r.get("siteenrollmentphonenumber") or r.get("primarycontactphonenumber")),
             url="https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
             attributes={"slots": r.get("totaleceapslots"), "school_year": r.get("schoolyear"),
