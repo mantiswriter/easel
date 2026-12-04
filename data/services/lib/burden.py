@@ -17,8 +17,19 @@ BADGES = {
     "no_waitlist": "No waitlist",
     "phone_option": "Can start by phone",
 }
-_WEEKEND = re.compile(r"\b(sat|sun)(urday|day)?s?\b|weekend|24/7|24 hours|7 days", re.I)
-_EVENING = re.compile(r"24/7|24 hours|\b([5-9]|1[01])(:\d\d)?\s*(pm|p\.m\.)", re.I)
+_ALWAYS = re.compile(r"24/7|24 hours a day|7 days a week", re.I)
+_CLOSED = re.compile(r"closed[^;.]*", re.I)
+_WEEKEND = re.compile(r"\b(sat|sun)(urday|day)?s?\b|weekend", re.I)
+_PM = re.compile(r"\b(\d{1,2})(?::(\d\d))?\s*(?:pm|p\.m\.)", re.I)
+
+
+def _evening(h: str) -> bool:
+    """Open after 5 pm: any 'H(:MM) pm' later than 5:00 pm (so a '2-5 pm' slot is not evening)."""
+    for hh, mm in _PM.findall(h):
+        hh, mm = int(hh), int(mm or 0)
+        if 5 <= hh <= 11 and (hh > 5 or mm > 0):
+            return True
+    return False
 
 
 def factors(r: dict) -> dict:
@@ -33,7 +44,8 @@ def factors(r: dict) -> dict:
     ta = r.get("transit_access")
     f["near_transit"] = ("yes" if ta == "yes" else "no" if ta == "no" else "unknown", "transit_access")
     h = r.get("hours") or ""
-    if _WEEKEND.search(h) or _EVENING.search(h):
+    open_text = _CLOSED.sub(" ", h)
+    if _ALWAYS.search(h) or _WEEKEND.search(open_text) or _evening(open_text):
         f["evening_weekend"] = ("yes", "hours")
     else:
         f["evening_weekend"] = ("unknown", "hours" if h else "no hours listed")

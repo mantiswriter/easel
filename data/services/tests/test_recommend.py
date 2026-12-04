@@ -39,6 +39,10 @@ class TestBurden(unittest.TestCase):
         self.assertEqual(set(r["access_badges"]), {"Walk-in, no appointment", "No ID needed", "Free or sliding fee",
                                                    "Evening or weekend hours"})
         self.assertEqual(r["burden_score"], round(100 * 4 / 7))
+        for h, want in [("24 hours/week", "unknown"), ("Wed 2-5 pm", "unknown"), ("Mon 9am-3pm; closed Sat, Sun", "unknown"),
+                        ("Wed 12pm-7pm", "yes"), ("Saturday 9 am-1 pm", "yes"), ("24 hours a day, 7 days a week", "yes"),
+                        ("Thursday 4:00-6:45 pm", "yes")]:
+            self.assertEqual(burden.factors(site("h", ["food_bank"], hours=h))["evening_weekend"][0], want, h)
         r = burden.apply(site("z", ["food_bank"], access_mode="referral_only"))
         self.assertEqual(r["burden_inputs"]["walk_in"]["value"], "no")
 

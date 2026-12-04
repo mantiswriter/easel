@@ -21478,10 +21478,9 @@
   "eligibility_requirements": null,
   "evidence": {},
   "access_badges": [
-   "Free or sliding fee",
-   "Evening or weekend hours"
+   "Free or sliding fee"
   ],
-  "burden_score": 29,
+  "burden_score": 14,
   "burden_inputs": {
    "walk_in": {
     "value": "unknown",
@@ -21500,7 +21499,7 @@
     "based_on": "transit_access"
    },
    "evening_weekend": {
-    "value": "yes",
+    "value": "unknown",
     "based_on": "hours"
    },
    "no_waitlist": {
@@ -375166,10 +375165,8 @@
     }
    ]
   },
-  "access_badges": [
-   "Evening or weekend hours"
-  ],
-  "burden_score": 14,
+  "access_badges": [],
+  "burden_score": 0,
   "burden_inputs": {
    "walk_in": {
     "value": "unknown",
@@ -375188,7 +375185,7 @@
     "based_on": "transit_access"
    },
    "evening_weekend": {
-    "value": "yes",
+    "value": "unknown",
     "based_on": "hours"
    },
    "no_waitlist": {
