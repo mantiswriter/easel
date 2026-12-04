@@ -42,6 +42,7 @@ class TestHelpers(unittest.TestCase):
         self.assertEqual(norm_url("www.seamar.org"), "https://www.seamar.org")
         self.assertEqual(title_case("902 7TH ST STE 103"), "902 7th St Ste 103")
         self.assertEqual(title_case("Mixed Case Stays"), "Mixed Case Stays")
+        self.assertEqual(title_case("KID'S PLACE CHILDREN'S CENTER"), "Kid's Place Children's Center")
 
 
 class TestValidate(unittest.TestCase):

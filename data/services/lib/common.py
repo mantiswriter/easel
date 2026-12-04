@@ -154,7 +154,7 @@ def title_case(s) -> str | None:
     """Turn ALL CAPS source text into Title Case; leave mixed case alone."""
     s = clean(s)
     if s and s.isupper():
-        s = re.sub(r"\b([a-z])", lambda m: m.group(1).upper(), s.lower())  # '7TH ST' -> '7th St'
+        s = re.sub(r"(?<![\w'’])([a-z])", lambda m: m.group(1).upper(), s.lower())  # '7TH ST' -> '7th St'
         s = re.sub(r"\b(Ne|Nw|Se|Sw|Po|Wa|Llc|Ymca|Ywca|Mlk|Chc|Hd)\b", lambda m: m.group(1).upper(), s)
     return s
 
