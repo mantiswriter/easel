@@ -24,6 +24,8 @@ FIELDS = {
     "eligibility_notes": ("str", False, "Short plain-language note from the source"),
     "attributes": ("dict", False, "Source-specific extras (slots, payment types, ...)"),
     "source_id": ("str", True, "Key in sources registry"),
+    "source_name": ("str", True, "Human-readable dataset name the row came from"),
+    "source_publisher": ("str", True, "Agency or organization that publishes that dataset"),
     "source_record_id": ("str", False, "ID in the source system, if any"),
     "source_url": ("str", True, "URL the record was fetched from"),
     "retrieved_at": ("str", True, "ISO 8601 time we downloaded it"),
