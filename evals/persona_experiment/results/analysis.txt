@@ -1,0 +1,17 @@
+pregnancy_status: {'postpartum': 27, 'pregnant': 65, 'not_pregnant': 8}
+ages <20: 18, minors <18: 10
+strata: {'random': 85, 'near_ah_215': 10, 'near_wic_185': 5}
+programs eligible now per persona: {0: 36, 1: 15, 2: 12, 3: 25, 4: 12}
+personas with >=1 eligible_later: 45; only-later (0 now): 11
+personas with >=1 missing_info: 44; with >=1 needs_review: 8
+personas with each missing field: {'hours_worked_last_12mo': 13, 'immigration_status': 12, 'household_income_monthly': 10, 'pfml_elective_coverage': 9, 'children_ages': 8, 'household_size': 2}
+Apple Health eligible now but not enrolled: 25 (uninsured 14, private 9)
+personas where WIC or First Steps waits on Apple Health enrollment: 25
+zero eligible_now: 36 -> {'income over 300% FPL': 11, 'income 215-300% FPL': 9, "not pregnant (no pregnancy-end date or children's ages collected)": 7, 'postpartum past the 12-month windows': 3, 'blocked by missing info': 6}
+zero now AND zero later: 25 -> {'income 215-300% FPL': 6, "not pregnant (no pregnancy-end date or children's ages collected)": 7, 'postpartum past the 12-month windows': 3, 'income over 300% FPL': 6, 'blocked by missing info': 3}
+postpartum past 12 months: 10 of 27 postpartum
+pregnant & PFML not_eligible by employment: {'student': 7, 'not_working': 8, 'full_time': 1, 'part_time': 4}
+first-time pregnant (home-visiting candidates, unscored): 31
+enrolled but rules disagree: [('SYN-WA-026', 'WIC'), ('SYN-WA-031', 'WIC'), ('SYN-WA-033', 'BF'), ('SYN-WA-053', 'WIC'), ('SYN-WA-057', 'WIC'), ('SYN-WA-074', 'WIC'), ('SYN-WA-080', 'WIC'), ('SYN-WA-091', 'BF'), ('SYN-WA-100', 'BF')]
+needs_review: {'FS': 5, 'BF': 3}
+undocumented: [('SYN-WA-009', 'not_pregnant', 'not_eligible', 'missing_info', 'not_eligible', 'not_eligible', 'not_eligible'), ('SYN-WA-042', 'pregnant', 'not_eligible', 'not_eligible', 'not_eligible', 'eligible_later', 'not_eligible'), ('SYN-WA-044', 'pregnant', 'eligible_now', 'eligible_now', 'not_eligible', 'missing_info', 'eligible_now'), ('SYN-WA-057', 'pregnant', 'missing_info', 'eligible_now', 'missing_info', 'eligible_later', 'missing_info'), ('SYN-WA-059', 'postpartum', 'eligible_now', 'eligible_now', 'not_eligible', 'eligible_now', 'eligible_later'), ('SYN-WA-074', 'postpartum', 'not_eligible', 'eligible_now', 'not_eligible', 'not_eligible', 'not_eligible'), ('SYN-WA-085', 'pregnant', 'eligible_now', 'eligible_now', 'not_eligible', 'missing_info', 'eligible_now')]
