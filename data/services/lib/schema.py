@@ -1,0 +1,52 @@
+"""The common service-location record. Every source normalizes into this shape."""
+from __future__ import annotations
+
+# name -> (type, required, description)
+FIELDS = {
+    "id": ("str", True, "Stable ID: '<source_id>:<source record id or hash>'"),
+    "name": ("str", True, "Site or service name as the public would recognize it"),
+    "org": ("str", False, "Operating organization, if different from name"),
+    "service_tags": ("list[str]", True, "Tags from lib/taxonomy.py SERVICE_TAGS"),
+    "programs": ("list[dict]", False, "[{program_id, relation}] linking to engine program IDs"),
+    "address": ("str", False, "Street address (null for phone-only / county-wide services)"),
+    "city": ("str", False, ""),
+    "state": ("str", True, "Always 'WA' after validation"),
+    "zip": ("str", False, "5-digit ZIP"),
+    "county": ("str", False, "WA county name without 'County'"),
+    "county_inferred": ("bool", False, "True if county was filled from ZIP by the builder"),
+    "service_area": ("list[str]", False, "Counties served, or ['statewide']"),
+    "lat": ("float", False, "WGS84"),
+    "lon": ("float", False, "WGS84"),
+    "phone": ("str", False, "(XXX) XXX-XXXX"),
+    "url": ("str", False, ""),
+    "languages": ("list[str]", False, "Languages other than English, if the source lists them"),
+    "hours": ("str", False, "Free text, only if the source gives it"),
+    "eligibility_notes": ("str", False, "Short plain-language note from the source"),
+    "attributes": ("dict", False, "Source-specific extras (slots, payment types, ...)"),
+    "source_id": ("str", True, "Key in sources registry"),
+    "source_record_id": ("str", False, "ID in the source system, if any"),
+    "source_url": ("str", True, "URL the record was fetched from"),
+    "retrieved_at": ("str", True, "ISO 8601 time we downloaded it"),
+    "source_updated_at": ("str", False, "Date the source says the data was last updated"),
+    "license": ("str", True, "Short license / terms label"),
+}
+
+REQUIRED = [k for k, v in FIELDS.items() if v[1]]
+
+
+def make_record(**kw) -> dict:
+    unknown = set(kw) - set(FIELDS)
+    if unknown:
+        raise KeyError(f"unknown record fields: {sorted(unknown)}")
+    rec = {k: None for k in FIELDS}
+    rec.update(kw)
+    for k in ("service_tags", "programs", "service_area", "languages"):
+        rec[k] = rec[k] or []
+    rec["attributes"] = rec["attributes"] or {}
+    rec["state"] = rec["state"] or "WA"
+    rec["county_inferred"] = bool(rec["county_inferred"])
+    return rec
+
+
+def prog(program_id: str, relation: str) -> dict:
+    return {"program_id": program_id, "relation": relation}

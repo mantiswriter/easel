@@ -1,0 +1,88 @@
+# WA local services database (Lane D)
+
+An open, rebuildable directory of Washington service locations (clinics, WIC, Early Head Start,
+child care, housing entry points, ride brokers, perinatal support) linked to our program IDs, so a
+result can say "here's where to go." Built only from sources whose terms allow reuse.
+**WA 211 data is not used** (its terms, and those of the DOH directory licensed from it, forbid reuse);
+linking people to wa211.org is fine.
+
+See [`SOURCES.md`](SOURCES.md) for every source, its checks, and what we rejected.
+
+## Run it
+
+Python 3.8+ and the standard library only. From the repo root:
+
+```bash
+python3 data/services/build.py --fetch            # download all sources, then build (needs internet to .gov hosts)
+python3 data/services/build.py                    # rebuild from the cached downloads in data/services/raw/
+python3 data/services/build.py --fetch --only doh_wic_clinics,headstart_locator
+python3 -m unittest discover -s data/services/tests   # tests run on fixtures, no network
+```
+
+`--fetch` must run somewhere that can reach the sources (a laptop works; some cloud sandboxes block
+`.wa.gov` and `.hhs.gov`). A failed source is reported and the rest still build. Add `--strict` in CI
+to exit non-zero on any fetch failure or rejected record.
+
+## Outputs (`data/services/out/`)
+
+| File | What |
+|---|---|
+| `services.sqlite` | Tables `services`, `service_tags`, `service_programs`, `service_areas`, `sources`, `build_issues`, `possible_duplicates`, `tags`, `counties`, `build_info`; view `services_for_county` |
+| `services.json` | All records in the common schema |
+| `services.csv` | Same, flattened (lists joined with `;`, `programs` as `program_id:relation`) |
+| `build_report.json` | Counts per source/program/tag, issue counts, fetch errors |
+
+Handy queries:
+
+```sql
+-- Everything for a client in Yakima County (sited there, serving it, or statewide)
+SELECT name, address, city, phone FROM services_for_county WHERE for_county = 'Yakima';
+
+-- Where to go for WIC in King County
+SELECT s.name, s.address, s.city, s.phone FROM services s
+JOIN service_programs p ON p.service_id = s.id
+WHERE p.program_id = 'wic' AND s.county = 'King';
+```
+
+## Record schema
+
+Defined in [`lib/schema.py`](lib/schema.py): `id, name, org, service_tags[], programs[{program_id, relation}],
+address, city, state, zip, county, county_inferred, service_area[], lat, lon, phone, url, languages[], hours,
+eligibility_notes, attributes{}, source_id, source_record_id, source_url, retrieved_at, source_updated_at, license`.
+
+- `service_tags` come from [`lib/taxonomy.py`](lib/taxonomy.py); `programs[].program_id` are the engine's
+  program keys (same list as the persona experiment). `relation` says how the place relates to the program
+  (`delivers`, `enrollment_help`, `ask_about_subsidy`, `refers`).
+- County-wide or phone-only services (ride brokers, warm lines) have no address and use `service_area`.
+- `county` is filled from ZIP when a source lacks it (`county_inferred = true`).
+
+## Validation (every build)
+
+Records with an **error** are dropped and listed in `build_report.json` and the `build_issues` table:
+missing required field, not WA (state, ZIP not 98xxx/99xxx, or coordinates outside WA), unknown county/tag/
+program, no way to contact, duplicate id or duplicate row within a source.
+**Warnings** keep the record: no coordinates, no county, download older than 30 days (curated rows: 180),
+source's own update date older than a year (the DOH WIC layer trips this today).
+Same-address records from different sources go to `possible_duplicates` and are **not** merged, since they
+are usually different services in one building (e.g. WIC inside a health center).
+
+## Add a source
+
+1. Check it first (project rule): official publisher, current, terms allow reuse, and it says what we claim.
+   If it fails, add it to `REJECTED` in `sources/__init__.py` with the reason.
+2. Copy a module in `sources/` (e.g. `doh_wic_clinics.py`). Fill in `SOURCE` (publisher, URL, license,
+   terms note, currency, what you checked, status), `fetch()` (download to `raw/` with `save_raw`), and
+   `normalize()` (return `make_record(...)` rows). Don't cache or output personal names or emails.
+3. Add new tags to `lib/taxonomy.py`, add the module name to `ORDER` in `sources/__init__.py`.
+4. Put a few real sample rows in `tests/fixtures/<source_id>/` (with a `.meta.json`), add a test, run the
+   tests, then `--fetch --only <source_id>` and look at `build_report.json`.
+5. Rebuild without `--only` so `SOURCES.md` is regenerated, and commit `out/` + `SOURCES.md`.
+
+One-off organizations (statewide lines) go in [`curated/services.csv`](curated/services.csv) with their own
+`source_url` and `checked_on` date.
+
+## Privacy
+
+Only organizations and public sites. DCYF/ECEAP contact names and emails are dropped at download time.
+NPPES individual providers (solo doulas/midwives, often home addresses) are excluded unless
+`NPPES_INCLUDE_INDIVIDUALS=1`, and that output should not be committed without a team decision.
