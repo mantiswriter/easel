@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-04T22:34:17+00:00",
- "total_records": 3798,
+ "built_at": "2026-12-04T23:06:47+00:00",
+ "total_records": 3841,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -84,33 +84,52 @@
    "warnings": 0
   },
   {
+   "id": "planned_parenthood_wa",
+   "status": "PENDING (blocked)",
+   "build_status": "no raw data",
+   "normalized": 0,
+   "kept": 0,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "id": "seattle_food_committee",
+   "status": "PASS (caveat)",
+   "build_status": "ok",
+   "normalized": 29,
+   "kept": 29,
+   "errors": 0,
+   "warnings": 49
+  },
+  {
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 1,
-   "kept": 1,
+   "normalized": 15,
+   "kept": 15,
    "errors": 0,
-   "warnings": 0
+   "warnings": 8
   }
  ],
  "issue_counts": {
   "error:coords_outside_wa": 6,
   "error:duplicate_id": 3,
   "error:duplicate_row": 2,
-  "warning:no_coords": 890,
-  "warning:no_county": 9,
-  "warning:stale_source": 448
+  "warning:no_coords": 925,
+  "warning:no_county": 10,
+  "warning:stale_source": 469
  },
  "fetch_errors": {},
- "possible_duplicates": 688,
+ "possible_duplicates": 690,
  "per_program": {
   "working_connections_child_care": 1886,
-  "apple_health_pregnancy": 443,
-  "apple_health_kids": 443,
-  "wic": 207,
+  "apple_health_pregnancy": 446,
+  "apple_health_kids": 446,
+  "wic": 210,
   "early_head_start": 104,
   "housing_coordinated_entry": 96,
   "apple_health_rides": 39,
+  "basic_food": 3,
   "perinatal_support_wa": 1
  },
  "per_tag": {
@@ -131,11 +150,20 @@
   "doula": 62,
   "lactation": 50,
   "nemt_broker": 39,
+  "food_bank": 31,
   "migrant_seasonal_head_start": 30,
   "aian_head_start": 27,
-  "perinatal_mental_health": 1,
-  "peer_support": 1,
-  "statewide": 1
+  "mutual_aid": 8,
+  "community_fridge": 5,
+  "statewide": 4,
+  "resource_navigation": 3,
+  "perinatal_mental_health": 2,
+  "peer_support": 2,
+  "free_store": 2,
+  "rent_utility_help": 1,
+  "meal_program": 1,
+  "parenting_support": 1,
+  "diaper_bank": 1
  },
  "counties_covered": 39,
  "errors": [

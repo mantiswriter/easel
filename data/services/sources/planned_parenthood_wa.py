@@ -34,8 +34,11 @@ SOURCE = {
     "check_notes": "Official affiliate pages. Three affiliates cover WA: Great Northwest/Hawaii/Alaska/Indiana/Kentucky "
                    "(western WA), Greater Washington and North Idaho (eastern WA, Skagit, San Juans), Columbia "
                    "Willamette (Vancouver). Center pages carry schema.org MedicalClinic JSON-LD. Virtual/telehealth "
-                   "entries are skipped.",
-    "status": "PASS (caveat)",
+                   "entries are skipped. 2026-12-04: plannedparenthood.org answered the builder's "
+                   "self-identified client with HTTP 403 (bot protection) on the state and center pages, so no rows "
+                   "are in the build. We do not disguise the client to get past it; link out to "
+                   "plannedparenthood.org/health-center until PPFA gives a feed or a person checks each page.",
+    "status": "PENDING (blocked)",
     "sector": "nonprofit",
 }
 INDEX = "centers.json"
