@@ -17,7 +17,7 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [`hca_nemt_brokers`](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency) Transportation broker directory (Apple Health nonemergency transportation) | WA Health Care Authority | **PASS** | 39  | 2026-12-04 | Public state web page (facts: broker names and phones). Attribute WA HCA. | No date on page; table read 2026-12-04. |
 | [`planned_parenthood_wa`](https://www.plannedparenthood.org/health-center) Planned Parenthood health center pages (Washington) | Planned Parenthood Federation of America and its WA affiliates | **PENDING (blocked)** | 0 (no raw data) | 2026-12-04 | Facts only from plannedparenthood.org; non-commercial; each row links to its center page | Monthly. Pages are live; centers open, close and move. |
 | [`seattle_food_committee`](https://www.seattlefoodcommittee.org/) Seattle Food Committee food bank list | Seattle Food Committee (hosted by Solid Ground) | **PASS (caveat)** | 29  | 2026-12-04 | Facts from seattlefoodcommittee.org; no reuse restriction found ('All Rights Reserved' footer) | Monthly. Each post carries a 'modified' date, kept as source_updated_at. |
-| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 17  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
+| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 18  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
 
 ## What each check found
 
