@@ -1,4 +1,53 @@
-# What 100 synthetic personas tell us
+# Run 2: 14 programs, 100 new personas, better workflow
+
+**All personas are synthetic.** Run 2 is new code in [`v2/`](v2/). It uses a new set of 100 personas (seed 20261205, `evals/personas/synthetic_wa_personas_run2_100.csv`). Run 1 below is unchanged. Results hash: `4e84d9f59f6cbcde`.
+
+## What changed between run 1 and run 2
+
+| | Run 1 | Run 2 |
+|---|---|---|
+| Programs | 5 government programs | 14 programs. Added: Apple Health for Kids, Pregnant Women Assistance, TANF, Lifeline, LIHEAP, Early Head Start, Nurse-Family Partnership, Perinatal Support Washington, WA Diaper Program. Food banks and the WithinReach hotline appear as resources everyone gets. |
+| Sources | PR #5 | PR #5 plus 16 sources checked today, listed in [`v2/SOURCES_RUN2.md`](v2/SOURCES_RUN2.md). Six programs were considered and left out, with reasons (Working Connections Child Care, DCYF home visiting, Early ECEAP, Planned Parenthood/Healthy Start/doula programs, WA 211). |
+| Statuses | now / later / missing info / needs review / not eligible | Adds **likely fit (contact to confirm)** for programs that are nonprofit, funding-limited or limited by open slots. These are never shown as a hard "eligible". |
+| Pregnancy | pregnant / postpartum / not pregnant | Adds **pregnancy ended without a birth** (with an end date) and **not sure** |
+| Household | a single `household_size` | Adults, children's ages and expected babies are collected separately. Each program counts the household its own way (Apple Health and WIC count the unborn child, Basic Food doesn't). If income is low enough that household size can't change the answer, the question is skipped. |
+| New questions | none | Breastfeeding, self-employed PFML opt-in, baby's insurance, whether a minor lives with parents, housing status, earned vs. other income, and how sure the client is about income |
+| Workflow | results only | Each persona gets an **action plan**: apply for Apple Health first (and what that unlocks), apply now, plan ahead, contact to confirm, ask a specialist, which question to ask next, double-check income near a line, and resources everyone gets |
+| Question flow | all questions asked | **Skip logic** asks a question only if some answer to it could change a result, given the answers so far. Immigration status is asked last and is optional. |
+
+## What run 2 tells us
+
+**1. The added programs mostly deepen help for people already covered rather than reaching new people.** The 77 personas who qualify for at least one of the original five programs pick up **3.5 more programs on average** (not counting the peer-support line, which is open to everyone). Lifeline, LIHEAP, Early Head Start, diapers and TANF all use income lines at or below 200% FPL, so they reach the same households. Of the 23 personas with nothing from the original five, **11 now get a real program, and all 11 get it through Apple Health for Kids.** That's because the baby's coverage goes up to 317% FPL with a small premium, a far higher line than the parent's 215%. The other 12 get only the open resources: Perinatal Support Washington, food banks and the hotline.
+
+**2. Coverage for the baby is the best way to close the gap.** Apple Health for Kids is now or later for 73 personas. For 21 of them it starts at birth. It also settles the run-1 question about First Steps Infant Case Management: a parent over the income line can get it through the baby's Apple Health.
+
+**3. Adding "pregnancy ended" recovers people who were invisible in run 1.** 8 personas had a pregnancy end without a birth. Run 1 would have filed them as "not pregnant" with nothing. In run 2 they can get 12 months of after-pregnancy Apple Health, 6 months of WIC, and Perinatal Support Washington as a priority referral. SYN2-WA-026 qualifies for Apple Health, WIC, Basic Food and Lifeline.
+
+**4. Nonprofits need their own status.** Some programs depend on open slots, funding or discretion: Early Head Start (43), LIHEAP (30), Diapers (53), NFP (9), TANF (9). Showing them as "likely fit, contact to confirm" keeps the hard "eligible now" list trustworthy. NFP publishes "first-time, ≤28 weeks, income requirement" but no income line, so 6 first-time parents above the Apple Health line come out as *needs review*.
+
+**5. Skip logic halves the form.** On average a navigator asks **10.6 of 22 eligibility questions** (8 to 13), and the 6 fit-preference questions are optional. Assuming every later answer were known would still give 10.6, so asking in order costs nothing. Questions that never changed a result in this sample: **age, breastfeeding, risk factors and number of expected babies**. They're still useful for ranking, flags and the explanation, but they don't need to be asked up front. **Immigration status was needed for only 33 of 100**, and only for Basic Food, PWA and TANF.
+
+**6. Missing info dropped.** Personas with a missing result in the original five fell from 44 in run 1 to 27 in run 2. The rates of "not sure" answers were similar by design, so most of the drop comes from three changes: the household split, the self-employed opt-in question, and skipping household size when it doesn't matter. These are different personas, so read the drop as directional.
+
+**7. Cliffs got denser.** With 14 programs there are more income lines. 29 personas are within 5% of at least one line, most often Basic Food's 200% (11) and LIHEAP's 150% (9). Moving income by ±$100 changed results in 14 persona-moves. The action plan now says "double-check income" when a result is near a line.
+
+**8. Fit preferences changed 0 of 1,400 decisions.** Results are deterministic.
+
+## What's still unsettled (run 2)
+
+- **TANF:** the basic rule ("needy family with a child") wasn't read, so TANF is screened only on earned income and shown as *likely fit*. PWA also needs its resource limit and unearned-income rules.
+- **LIHEAP** uses *net* income and we only have gross, so 58 "not eligible" results may be too strict near the line. Early Head Start's household-counting rule is assumed.
+- **Lifeline at 135% FPL and EHS at 100%/130%** use dollar amounts we computed ourselves (`derived_*` flags) rather than a published table.
+- **Working Connections Child Care** stays out until we save DCYF's 60% SMI dollar table (effective 2026-10-01).
+- **Run-2 demo picks:**
+  - SYN2-WA-004: pregnant, homeless, 190% FPL. Apple Health unlocks WIC, First Steps and Lifeline, and Early Head Start applies because they're homeless.
+  - SYN2-WA-005: postpartum, 92% FPL. 10 programs, which shows the "depth" pattern.
+  - SYN2-WA-026: pregnancy loss.
+  - SYN2-WA-009: 275% FPL, where only the baby's coverage applies.
+
+---
+
+# Run 1: what 100 synthetic personas tell us
 
 **All personas are synthetic.** They were generated by a seeded script and describe no real person. Results come from a prototype rules evaluator (`prototype_engine.py`) using the thresholds verified in PR #5, including its Basic Food categorical-eligibility (200% FPL) table, plus one source checked for this experiment (listed at the end). Nothing here is a benefits determination.
 
