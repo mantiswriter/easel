@@ -1,0 +1,348 @@
+{
+ "results_sha256_16": "4e84d9f59f6cbcde",
+ "mix": {
+  "pregnancy_status": {
+   "pregnant": 51,
+   "postpartum": 36,
+   "pregnancy_ended_no_birth": 8,
+   "not_pregnant": 3,
+   "not_sure": 2
+  },
+  "immigration_status": {
+   "us_citizen": 70,
+   "prefer_not_to_say": 10,
+   "other_lawfully_present": 2,
+   "undocumented": 5,
+   "lpr_5yr_plus": 6,
+   "lpr_under_5yr": 3,
+   "refugee_asylee": 3,
+   "daca": 1
+  },
+  "employment": {
+   "full_time": 33,
+   "part_time": 21,
+   "multiple_jobs": 9,
+   "not_working": 20,
+   "self_employed": 7,
+   "student": 10
+  },
+  "_stratum": {
+   "random": 85,
+   "near_wic_185": 1,
+   "near_ah_215": 3,
+   "near_bf_200": 9,
+   "near_lifeline_135": 2
+  }
+ },
+ "counts": {
+  "AH": {
+   "missing_info": 8,
+   "not_eligible": 38,
+   "eligible_now": 54
+  },
+  "AHK": {
+   "missing_info": 10,
+   "not_eligible": 17,
+   "eligible_later": 21,
+   "eligible_now": 52
+  },
+  "WIC": {
+   "missing_info": 8,
+   "not_eligible": 33,
+   "eligible_later": 5,
+   "eligible_now": 54
+  },
+  "BF": {
+   "missing_info": 18,
+   "not_eligible": 31,
+   "eligible_now": 46,
+   "needs_review": 5
+  },
+  "PFML": {
+   "eligible_later": 27,
+   "missing_info": 10,
+   "not_eligible": 53,
+   "eligible_now": 10
+  },
+  "FS": {
+   "missing_info": 8,
+   "not_eligible": 40,
+   "eligible_later": 28,
+   "eligible_now": 24
+  },
+  "PWA": {
+   "not_eligible": 83,
+   "missing_info": 13,
+   "eligible_now": 4
+  },
+  "TANF": {
+   "missing_info": 13,
+   "not_eligible": 77,
+   "likely_fit": 9,
+   "eligible_now": 1
+  },
+  "LIFELINE": {
+   "missing_info": 8,
+   "not_eligible": 32,
+   "eligible_later": 13,
+   "eligible_now": 47
+  },
+  "LIHEAP": {
+   "missing_info": 12,
+   "not_eligible": 58,
+   "likely_fit": 30
+  },
+  "EHS": {
+   "missing_info": 8,
+   "not_eligible": 49,
+   "likely_fit": 43
+  },
+  "NFP": {
+   "not_eligible": 82,
+   "needs_review": 6,
+   "likely_fit": 9,
+   "missing_info": 3
+  },
+  "PSW": {
+   "likely_fit": 95,
+   "not_eligible": 5
+  },
+  "DIAPER": {
+   "missing_info": 5,
+   "not_eligible": 42,
+   "likely_fit": 53
+  }
+ },
+ "per_persona_good": {
+  "0": 4,
+  "1": 9,
+  "2": 19,
+  "3": 7,
+  "4": 1,
+  "5": 4,
+  "6": 1,
+  "7": 6,
+  "8": 10,
+  "9": 13,
+  "10": 7,
+  "11": 10,
+  "12": 9
+ },
+ "zero_good": [
+  "SYN2-WA-028",
+  "SYN2-WA-055",
+  "SYN2-WA-069",
+  "SYN2-WA-072"
+ ],
+ "core5_zero_but_expanded_some": [
+  "SYN2-WA-008",
+  "SYN2-WA-009",
+  "SYN2-WA-013",
+  "SYN2-WA-014",
+  "SYN2-WA-020",
+  "SYN2-WA-030",
+  "SYN2-WA-032",
+  "SYN2-WA-040",
+  "SYN2-WA-042",
+  "SYN2-WA-047",
+  "SYN2-WA-052",
+  "SYN2-WA-053",
+  "SYN2-WA-063",
+  "SYN2-WA-066",
+  "SYN2-WA-073",
+  "SYN2-WA-081",
+  "SYN2-WA-085",
+  "SYN2-WA-098",
+  "SYN2-WA-099"
+ ],
+ "core5_zero_expanded_only_universal": [
+  "SYN2-WA-008",
+  "SYN2-WA-028",
+  "SYN2-WA-030",
+  "SYN2-WA-032",
+  "SYN2-WA-040",
+  "SYN2-WA-047",
+  "SYN2-WA-055",
+  "SYN2-WA-066",
+  "SYN2-WA-069",
+  "SYN2-WA-072",
+  "SYN2-WA-085",
+  "SYN2-WA-099"
+ ],
+ "core5_zero_now_or_later": 23,
+ "personas_any": {
+  "eligible_now": 75,
+  "eligible_later": 53,
+  "likely_fit": 95,
+  "needs_review": 11,
+  "missing_info": 28
+ },
+ "missing_fields_personas": {
+  "immigration_status": 10,
+  "income": 7,
+  "hours_worked_last_12mo": 7,
+  "household (adults / children_ages)": 6,
+  "children_ages": 5,
+  "pregnancy_status": 2,
+  "pfml_self_employed_opt_in": 1,
+  "due_date": 1
+ },
+ "flags": {
+  "qualifying_period_approximated": 100,
+  "no_published_criteria": 100,
+  "already_enrolled": 99,
+  "tanf_category_rule_not_verified": 95,
+  "derived_150pct": 88,
+  "resources_and_unearned_income_not_tested": 87,
+  "slot_limited": 82,
+  "gross_vs_net": 58,
+  "derived_fpl": 52,
+  "household_counting_unverified": 52,
+  "eligibility_chain": 46,
+  "categorical_windows_not_verified": 44,
+  "derived_135pct": 38,
+  "maternity_cycle_unverified": 34,
+  "borderline_income": 33,
+  "soft_cutoff_assumed": 32,
+  "priority_referral": 27,
+  "assistance_unit_size_assumed": 26,
+  "income_line_unpublished": 15,
+  "local_availability": 9,
+  "minor_household_rules_unclear": 9,
+  "hr1_unverified": 6,
+  "lower_priority": 6,
+  "opt_in_rule_not_verified": 5,
+  "rules_say_needs_review": 4,
+  "projected_hours": 4,
+  "mixed_status_household": 3,
+  "rules_say_missing_info": 3,
+  "rules_say_not_eligible": 3,
+  "expected_babies_assumed_1": 1
+ },
+ "borderline_personas": 29,
+ "chain_personas": 29,
+ "questions": {
+  "total_possible": 28,
+  "eligibility_questions": 22,
+  "mean_asked": 10.6,
+  "mean_asked_oracle": 10.6,
+  "min": 8,
+  "max": 13,
+  "skip_rate_by_field": {
+   "expected_babies": 100,
+   "breastfeeding": 100,
+   "age": 100,
+   "risk_factors": 100,
+   "pfml_self_employed_opt_in": 96,
+   "minor_lives_with_parents": 94,
+   "infant_insurance": 93,
+   "pregnancy_end_date": 92,
+   "first_pregnancy": 69,
+   "immigration_status": 67,
+   "birth_date": 64,
+   "housing_status": 53,
+   "due_date": 49,
+   "hours_worked_last_12mo": 37,
+   "insurance": 30
+  }
+ },
+ "fit_pref_violations": 0,
+ "blank_field_decision_changes": {
+  "pregnancy_status": 660,
+  "income_earned_monthly": 576,
+  "adults_in_household": 474,
+  "children_ages": 134,
+  "birth_date": 128,
+  "immigration_status": 124,
+  "hours_worked_last_12mo": 64,
+  "first_pregnancy": 50,
+  "current_benefits": 48,
+  "due_date": 29,
+  "pregnancy_end_date": 16,
+  "income_other_monthly": 11,
+  "pfml_self_employed_opt_in": 5,
+  "employment": 4,
+  "infant_insurance": 3,
+  "housing_status": 1,
+  "expected_babies": 0,
+  "insurance": 0,
+  "breastfeeding": 0,
+  "age": 0,
+  "minor_lives_with_parents": 0,
+  "risk_factors": 0
+ },
+ "cliff_100_persona_moves": 14,
+ "run1_vs_run2_core5": {
+  "AH": {
+   "run1": {
+    "eligible_now": 52,
+    "not_eligible": 39,
+    "missing_info": 9
+   },
+   "run2": {
+    "missing_info": 8,
+    "not_eligible": 38,
+    "eligible_now": 54
+   }
+  },
+  "WIC": {
+   "run1": {
+    "eligible_now": 57,
+    "eligible_later": 4,
+    "missing_info": 16,
+    "not_eligible": 23
+   },
+   "run2": {
+    "missing_info": 8,
+    "not_eligible": 33,
+    "eligible_later": 5,
+    "eligible_now": 54
+   }
+  },
+  "BF": {
+   "run1": {
+    "not_eligible": 41,
+    "eligible_now": 33,
+    "needs_review": 6,
+    "missing_info": 20
+   },
+   "run2": {
+    "missing_info": 18,
+    "not_eligible": 31,
+    "eligible_now": 46,
+    "needs_review": 5
+   }
+  },
+  "PFML": {
+   "run1": {
+    "missing_info": 22,
+    "eligible_later": 28,
+    "eligible_now": 3,
+    "not_eligible": 47
+   },
+   "run2": {
+    "eligible_later": 27,
+    "missing_info": 10,
+    "not_eligible": 53,
+    "eligible_now": 10
+   }
+  },
+  "FS": {
+   "run1": {
+    "eligible_now": 27,
+    "eligible_later": 25,
+    "not_eligible": 34,
+    "needs_review": 5,
+    "missing_info": 9
+   },
+   "run2": {
+    "missing_info": 8,
+    "not_eligible": 40,
+    "eligible_later": 28,
+    "eligible_now": 24
+   }
+  }
+ },
+ "run1_missing_personas": 44,
+ "run2_core5_missing_personas": 27
+}

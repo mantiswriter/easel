@@ -1,0 +1,37 @@
+# Sources checked for run 2 (2026-12-04)
+
+These sources are in addition to PR #5's `data/SOURCES.md`. Each was checked to see whether it is official (or the program's own publisher, for nonprofits), current, publicly readable, and says what we use it for. Every source was read through a web fetcher. The container could not download the files, so Lane A must still confirm verbatim quotes against downloaded copies before any rule JSON cites them.
+
+**Terms:** government pages are public. Nonprofit pages are used only to describe and link to their services. We copy no data from them. WA 211 listings showed up in search but were **not used** (its terms prohibit reuse). We linked to official or publisher pages instead.
+
+## Used in run 2
+
+| ID | Program | Publisher | URL | Date / currency | What we use | Status |
+|---|---|---|---|---|---|---|
+| `hca-income-standards-2026-04` | Apple Health for Kids (infant) | HCA | https://www.hca.wa.gov/assets/free-or-low-cost/income-standards-20260401.pdf | Effective 2026-04-01 | Children's line: 215% FPL, no premium ($2,860–$7,949 for 1 to 6). CHIP 317% with a $30 premium ($4,216–$11,719). Same chart as PR #5. | **PASS** |
+| `wac-388-400-0055` | Pregnant Women Assistance | WA Legislature | https://app.leg.wa.gov/wac/default.aspx?cite=388-400-0055 | Effective 2020-10-04 (PR #5) | Must be pregnant, not TANF-eligible, meet TANF income rules and citizenship/alien-status rules | **PASS** (PR #5) |
+| `wac-388-478-0035` | TANF / SFA / PWA maximum earned income | WA Legislature (lawfilesext current WAC folder) | https://lawfilesext.leg.wa.gov/law/WAC/WAC%20388%20%20TITLE/WAC%20388%20-478%20%20CHAPTER/WAC%20388%20-478%20-0035.htm | WSR 24-11-019, effective 2024-08-01 | Max earned income by family size: 1 is $1,400, 2 is $1,640, 3 is $1,912, 4 is $2,166, 5 is $2,418, 6 is $2,680, 7 is $3,016, 8 is $3,284 | **PASS (caveat)**: from the current-WAC folder, not app.leg.wa.gov; recheck. Only earned income is tested. Resources and unearned income aren't modeled. |
+| `wac-388-478-0020` | TANF payment standards | WA Legislature (archive copy) | https://lawfilesext.leg.wa.gov/Law/WACArchive/2024/htm/WAC%20388%20-478%20%20CHAPTER/WAC%20388%20-478%20-0020.htm | WSR 23-23-054, effective 2024-01-01 | Context only (grant size). It is not used as an income test. | **LINK ONLY** |
+| `dshs-eaz-pwa` | PWA program summary | DSHS EA-Z manual | https://www.dshs.wa.gov/book/export/html/662 | Revised 2020-06-11 | People ineligible for TANF due to sanction are not eligible for PWA. Coverage runs from verification through the end of pregnancy. | **PASS (caveat)**: older than the WAC; cite the WAC for rules |
+| `cfr-47-54-409` | Lifeline (phone/internet discount) | eCFR (FCC rule) | https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-54/subpart-E/section-54.409 | Up to date as of 2026-10-15 | At or below 135% of the poverty guidelines, OR in the household gets Medicaid, SNAP, SSI, federal public housing, or a Veterans pension | **PASS** |
+| `usac-lifeline-eligibility` | Lifeline consumer page | USAC (FCC administrator) | https://www.usac.org/lifeline/consumer-eligibility/ | 2026 table | "Only one Lifeline benefit is allowed per household." | **PASS** |
+| `commerce-liheap` | LIHEAP energy assistance | WA Commerce | https://www.commerce.wa.gov/liheap | Program year Oct 1 to Sep 30 | "The income limits are set at 150% of the federal poverty level (FPL)." Net income. Local agencies determine eligibility. Apply once per year. | **PASS (caveat)**: funding-limited and decided by the local agency, so modeled as *likely fit* |
+| `dcyf-head-start` | Early Head Start (expectant families) | DCYF | https://dcyf.wa.gov/services/earlylearning-childcare/headstart | No date shown | Serves "children birth through age 3 or expectant families". Income ≤130% FPL with priority ≤100%, OR TANF, SSI or Basic Food, OR homeless | **PASS (caveat)**: undated. Consistent with `cfr-45-1302-12` in PR #5. Enrollment depends on slots, so modeled as *likely fit*. |
+| `changent-nfp` | Nurse-Family Partnership | Changent (the 501(c)(3) that runs NFP) | https://changent.org/nfp-moms/ | Live page | "You must be a first-time mom that is pregnant 28 weeks or less", plus "an income eligibility requirement" (threshold not stated) | **PASS (caveat)**: income line not published. Local availability varies; Clark County, for example, offers it. |
+| `clark-nfp` | NFP local example | Clark County Public Health | https://clark.wa.gov/public-health/nurse-family-partnership | Live page | Serves "low-income, pregnant individuals" in Clark and Cowlitz counties | **LINK ONLY** |
+| `psw-warm-line` | Perinatal Support Washington Warm Line (PSI WA chapter) | Perinatal Support Washington (nonprofit) | https://perinatalsupport.org/warm-line/ | Live page | "free telephone support for all parents and their family members". 1-888-404-7763, Spanish, interpreters. No income or insurance limits. | **PASS** |
+| `psw-about` | PSI WA chapter confirmation | Perinatal Support Washington | https://perinatalsupport.org/about-us/ | Live page | "the official state chapter of Postpartum Support International (PSI) in WA" | **PASS** |
+| `commerce-diaper-program` | WA Diaper Program (state-funded distributors) | WA Commerce | https://www.commerce.wa.gov/community-initiatives/wa-diaper-program/ | Updated 2025-09-02. Lists 2026–27 grantees. | Funds community organizations that give diapers to "families in need". No family eligibility rules are published. | **PASS (caveat)**: soft criteria, so modeled as *likely fit, contact a distributor* |
+| `wa-gov-find-food` | Food banks (Food Lifeline map, Northwest Harvest network) | WA.gov | https://wa.gov/how-to-guides/get-help-finding-food | No date | "Pick up free groceries today at a nearby food bank." No income or ID requirements are stated. | **PASS (caveat)**: modeled as an open resource for everyone |
+| `doh-family-resources` | WithinReach Family Health Hotline / ParentHelp123 | WA DOH | https://doh.wa.gov/es/node/8968 | No date | 1-800-322-2588, "consumer information, referral for maternity care". Helps families check eligibility for state programs. | **PASS (caveat)**: the page may be dated. Used as a referral resource only. |
+
+## Considered and not used
+
+| Program | Why |
+|---|---|
+| Working Connections Child Care | DCYF confirms the limit stays at **60% SMI** ("planned expansion ... to 75% and 85% ... has been canceled"), with new limits from 2026-10-01. We could not get the dollar table (the RCW page blocks fetchers and the bulletin only links it). The 2021 budget flyer showing 75% SMI is **outdated**. **UNCERTAIN.** Add once the copay/income table is saved. |
+| TANF (WorkFirst) as its own program | The categorical rule (a needy family with a child) in WAC 388-400-0005 was not read. We screen TANF with the same earned-income table as PWA, mark it *needs review*, and cite the PWA rule's TANF reference. |
+| DCYF home visiting (besides NFP) | The only current DCYF document (HVSA FAQ, 2024-11-12) covers SB 6109 child-welfare-referral funding, not general eligibility. Still **REJECTED** for rules. |
+| Early ECEAP | The only fact sheet is from 2019 and gives no income line. **REJECTED.** |
+| Planned Parenthood, Healthy Start, March of Dimes, local doula programs | We found no official page stating services or eligibility that we could verify today. Search results pointed to WA 211 listings, which we can't reuse. **Not added.** |
+| WA 211 | Link out only. Its terms bar reuse. |
