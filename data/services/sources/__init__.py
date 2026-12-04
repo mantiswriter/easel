@@ -45,6 +45,15 @@ REJECTED = [
     {"name": "(North) Beacon Hill Mutual Aid", "url": "https://sites.google.com/view/beaconhillma",
      "reason": "Street outreach for unhoused neighbors with no public site or phone (personal Gmail contact) and no "
                "update date. The North Beacon Hill community fridge is listed instead."},
+    {"name": "Crisis Connections 'Emergency Services Brochure: Seattle Food Resources' (quarterly PDF, by weekday)",
+     "url": "https://crisisconnections.org/wp-content/uploads/2026/04/ESB-Seattle-Food-Services_Q2_2026_DESKTOP-PRINT.pdf",
+     "reason": "Current (Q2 2026) and useful, but Crisis Connections runs King County 2-1-1 and the brochure gives no "
+               "source or reuse terms, so it may be 211-derived. Link out for navigators; do not import."},
+    {"name": "Little Free Pantries (thelittlefreepantries.org)", "url": "https://www.thelittlefreepantries.org",
+     "reason": "Site says it is no longer actively maintained; many hosts are private homes. Not listed."},
+    {"name": "City Fruit, Harvest Against Hunger, UW Farm, Tilth Alliance", "url": "https://www.cityfruit.org",
+     "reason": "Nonprofit food-system groups that supply food banks, farmers or paid CSAs/farm stands; none lists a free "
+               "direct service for families with a place and time. Not service locations."},
     {"name": "'Free Food For All' (Seattle)", "url": "",
      "reason": "No organization site found under this name; the closest match is the SPS 'Food for All' guide above."},
     {"name": "Mary's Place family shelter; Open Arms Perinatal Services", "url": "https://www.marysplacewa.org/",
