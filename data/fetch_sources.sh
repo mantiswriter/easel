@@ -31,3 +31,5 @@ fetch hca-mss-icm-bg-2026-01      "https://www.hca.wa.gov/assets/billers-and-pro
 fetch hhs-fpl-2026                "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00755.htm" html
 fetch wac-388-400-0055            "https://app.leg.wa.gov/wac/default.aspx?cite=388-400-0055&pdf=true" pdf
 fetch cfr-45-1302-12              "https://headstart.gov/policy/45-cfr-chap-xiii/1302-12-determining-verifying-documenting-eligibility" html
+fetch wac-388-414-0001            "https://app.leg.wa.gov/wac/default.aspx?cite=388-414-0001&pdf=true" pdf
+fetch dshs-eaz-basic-food-ce      "https://www.dshs.wa.gov/book/export/html/823" html
