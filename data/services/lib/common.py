@@ -173,3 +173,16 @@ def epoch_ms_to_date(ms) -> str | None:
 
 def qs(params: dict) -> str:
     return urllib.parse.urlencode(params)
+
+
+def review_links(name, city=None, state="WA") -> dict:
+    """Search links where people can read public reviews. We store links only, never review content."""
+    if not name:
+        return {}
+    q = " ".join(x for x in (name, city, state) if x)
+    enc = urllib.parse.quote_plus
+    return {
+        "google_maps": "https://www.google.com/maps/search/?api=1&query=" + enc(q),
+        "yelp": "https://www.yelp.com/search?find_desc=" + enc(name) + "&find_loc=" + enc(", ".join(x for x in (city, state) if x)),
+        "reddit": "https://www.reddit.com/search/?q=" + enc('"' + name + '"' + (" " + city if city else "")),
+    }

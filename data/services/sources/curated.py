@@ -58,6 +58,7 @@ def normalize(raw_dir):
                 hours=clean(r.get("hours")),
                 eligibility_notes=clean(r.get("eligibility_notes")),
                 attributes=json.loads(r["attributes"]) if clean(r.get("attributes")) else {},
+                community_feedback=clean(r.get("community_feedback")),
                 source_id=SOURCE["id"],
                 source_name="Hand-checked entry from " + clean(r["source_url"]),
                 source_publisher=clean(r.get("publisher")) or clean(r.get("org")),

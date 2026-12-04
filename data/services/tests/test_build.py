@@ -159,6 +159,12 @@ class TestFixtureBuild(unittest.TestCase):
         for needle in ("primarycontact", "licensor", "@", "authorized_official"):
             self.assertNotIn(needle, blob)
 
+    def test_review_links_only(self):
+        for r in self.records:
+            self.assertEqual(set(r["review_links"]), {"google_maps", "yelp", "reddit"})
+            self.assertTrue(all(u.startswith("https://") for u in r["review_links"].values()))
+            self.assertIsNone(r["community_feedback"])
+
     def test_county_view_includes_statewide(self):
         names = {n for (n,) in self.db.execute(
             "SELECT name FROM services_for_county WHERE for_county = 'Chelan'")}

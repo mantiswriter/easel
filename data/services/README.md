@@ -49,7 +49,7 @@ WHERE p.program_id = 'wic' AND s.county = 'King';
 
 Defined in [`lib/schema.py`](lib/schema.py): `id, name, org, sector, service_tags[], programs[{program_id, relation}],
 address, city, state, zip, county, county_inferred, service_area[], lat, lon, phone, url, languages[], hours,
-eligibility_notes, attributes{}, source_id, source_name, source_publisher, source_record_id, source_url, retrieved_at, source_updated_at, license`.
+eligibility_notes, attributes{}, review_links{}, community_feedback, source_id, source_name, source_publisher, source_record_id, source_url, retrieved_at, source_updated_at, license`.
 
 - `service_tags` come from [`lib/taxonomy.py`](lib/taxonomy.py); `programs[].program_id` are the engine's
   program keys (same list as the persona experiment). `relation` says how the place relates to the program
@@ -61,6 +61,11 @@ eligibility_notes, attributes{}, source_id, source_name, source_publisher, sourc
 - Mutual aid rows are curated from each group's own site and kept only when there is a public site, a
   public meeting place or fridge, and some sign the group is still active. Groups reachable only by a
   personal account or DM are not listed.
+- `review_links` holds Google Maps, Yelp and Reddit search links built from the name and city, so a
+  navigator can read public reviews there. We store links only: Google's Places policies forbid caching
+  anything but the place ID, Yelp's allow 24 hours at most, and Reddit posts belong to their authors.
+- `community_feedback` is for short notes we are allowed to reuse (for example our own navigators',
+  with who and when). Fill it in `curated/services.csv`; it is empty for now.
 - `county` is filled from ZIP when a source lacks it (`county_inferred = true`).
 
 ## Validation (every build)
