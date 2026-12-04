@@ -6,6 +6,8 @@ FIELDS = {
     "id": ("str", True, "Stable ID: '<source_id>:<source record id or hash>'"),
     "name": ("str", True, "Site or service name as the public would recognize it"),
     "org": ("str", False, "Operating organization, if different from name"),
+    "sector": ("str", False, "Who runs it, from lib/taxonomy.py SECTORS. Null when the source is a "
+                             "government directory that mixes public, nonprofit and private operators"),
     "service_tags": ("list[str]", True, "Tags from lib/taxonomy.py SERVICE_TAGS"),
     "programs": ("list[dict]", False, "[{program_id, relation}] linking to engine program IDs"),
     "address": ("str", False, "Street address (null for phone-only / county-wide services)"),

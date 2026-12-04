@@ -190,6 +190,7 @@ def main(argv=None):
         for r in recs:  # say where every row came from, in words
             r["source_name"] = r.get("source_name") or meta["name"]
             r["source_publisher"] = r.get("source_publisher") or meta["publisher"]
+            r["sector"] = r.get("sector") or meta.get("sector")
         meta["normalized"] = len(recs)
         records += recs
         src_rows.append(meta)

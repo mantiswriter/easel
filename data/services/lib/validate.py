@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 
 from lib.common import WA_BBOX, WA_COUNTIES
 from lib.schema import REQUIRED
-from lib.taxonomy import PROGRAM_IDS, PROGRAM_RELATIONS, SERVICE_TAGS
+from lib.taxonomy import PROGRAM_IDS, PROGRAM_RELATIONS, SECTORS, SERVICE_TAGS
 
 STALE_RETRIEVED_DAYS = 30      # re-run fetch at least monthly
 STALE_SOURCE_DAYS = 365        # source's own update date
@@ -68,6 +68,8 @@ def validate(records, today=None):
             _issue(issues, r, "warning", "no_county", "no county or service area")
         if not (r["phone"] or r["url"] or r["address"]):
             _issue(issues, r, "error", "no_contact", "no phone, url or address")
+        if r.get("sector") and r["sector"] not in SECTORS:
+            _issue(issues, r, "error", "unknown_sector", r["sector"])
         for t in r["service_tags"]:
             if t not in SERVICE_TAGS:
                 _issue(issues, r, "error", "unknown_tag", t)
