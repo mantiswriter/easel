@@ -1,0 +1,149 @@
+"""Run: python3 -m unittest discover -s data/services/tests -v   (from the repo root)"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import sqlite3
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+
+import build  # noqa: E402
+from lib.common import norm_phone, norm_url, title_case  # noqa: E402
+from lib.schema import make_record, prog  # noqa: E402
+from lib.validate import find_possible_duplicates, validate  # noqa: E402
+
+FIXTURES = HERE / "fixtures"
+TODAY = dt.date(2026, 12, 5)
+
+
+def rec(**kw):
+    base = dict(id="t:1", name="Test", service_tags=["wic_clinic"], address="1 Main St", city="Olympia",
+                zip="98501", county="Thurston", lat=47.0, lon=-122.9, phone="(360) 555-0100",
+                source_id="t", source_url="https://example.org", retrieved_at="2026-12-04", license="x")
+    base.update(kw)
+    return make_record(**base)
+
+
+class TestHelpers(unittest.TestCase):
+    def test_phone(self):
+        self.assertEqual(norm_phone("509-534-9760"), "(509) 534-9760")
+        self.assertEqual(norm_phone("1-800-923-7433"), "(800) 923-7433")
+        self.assertEqual(norm_phone(5094604202), "(509) 460-4202")
+        self.assertEqual(norm_phone("(509)578-5212 - 202"), "(509) 578-5212")
+        self.assertIsNone(norm_phone("call us"))
+
+    def test_url_and_case(self):
+        self.assertIsNone(norm_url("https://"))
+        self.assertEqual(norm_url("www.seamar.org"), "https://www.seamar.org")
+        self.assertEqual(title_case("902 7TH ST STE 103"), "902 7th St Ste 103")
+        self.assertEqual(title_case("Mixed Case Stays"), "Mixed Case Stays")
+        self.assertEqual(title_case("KID'S PLACE CHILDREN'S CENTER"), "Kid's Place Children's Center")
+
+
+class TestValidate(unittest.TestCase):
+    def test_good_record_kept(self):
+        kept, issues = validate([rec()], today=TODAY)
+        self.assertEqual(len(kept), 1)
+        self.assertFalse([i for i in issues if i["level"] == "error"])
+
+    def test_wa_only(self):
+        for bad in (rec(zip="97201"), rec(state="OR"), rec(lat=40.8, lon=-73.9)):
+            kept, issues = validate([bad], today=TODAY)
+            self.assertEqual(kept, [], issues)
+
+    def test_vocab(self):
+        kept, _ = validate([rec(service_tags=["made_up"])], today=TODAY)
+        self.assertEqual(kept, [])
+        kept, _ = validate([rec(programs=[prog("not_a_program", "delivers")])], today=TODAY)
+        self.assertEqual(kept, [])
+
+    def test_required_and_contact(self):
+        kept, _ = validate([rec(source_url=None)], today=TODAY)
+        self.assertEqual(kept, [])
+        kept, _ = validate([rec(phone=None, address=None, url=None)], today=TODAY)
+        self.assertEqual(kept, [])
+
+    def test_duplicates(self):
+        kept, issues = validate([rec(), rec()], today=TODAY)
+        self.assertEqual(len(kept), 1)
+        self.assertTrue(any(i["code"] == "duplicate_id" for i in issues))
+        kept, issues = validate([rec(), rec(id="t:2")], today=TODAY)
+        self.assertEqual(len(kept), 1)
+        a, b = rec(id="a:1", source_id="a", address="1 Main Street"), rec(id="b:1", source_id="b", address="1 MAIN ST, Suite 4")
+        self.assertEqual(len(find_possible_duplicates([a, b])), 1)
+
+    def test_stale(self):
+        _, issues = validate([rec(retrieved_at="2026-01-01", source_updated_at="2024-07-04")], today=TODAY)
+        codes = {i["code"] for i in issues}
+        self.assertIn("stale_fetch", codes)
+        self.assertIn("stale_source", codes)
+
+
+class TestFixtureBuild(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = tempfile.TemporaryDirectory()
+        out = Path(cls.tmp.name)
+        rc = build.main(["--raw-dir", str(FIXTURES), "--out-dir", str(out), "--no-sources-md"])
+        assert rc == 0
+        cls.records = json.loads((out / "services.json").read_text())
+        cls.report = json.loads((out / "build_report.json").read_text())
+        cls.db = sqlite3.connect(out / "services.sqlite")
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.db.close()
+        cls.tmp.cleanup()
+
+    def ids(self, source):
+        return [r for r in self.records if r["source_id"] == source]
+
+    def test_no_errors(self):
+        self.assertEqual(self.report["errors"], [])
+
+    def test_filters(self):
+        self.assertEqual(len(self.ids("hrsa_health_centers")), 2)       # NY row dropped
+        self.assertEqual(len(self.ids("samhsa_findtreatment")), 2)      # non-PW row dropped
+        self.assertEqual(len(self.ids("headstart_locator")), 3)         # Closed dropped, Omak HS+EHS merged
+        self.assertEqual(len(self.ids("dcyf_child_care")), 2)           # school-age program dropped
+        self.assertEqual(len(self.ids("nppes_perinatal")), 1)           # individual (NPI-1) dropped
+        self.assertEqual(len(self.ids("hca_nemt_brokers")), 3)          # Mason N/S merged
+
+    def test_headstart_types_merged(self):
+        omak = [r for r in self.ids("headstart_locator") if r["name"] == "Omak"]
+        self.assertEqual(len(omak), 1)
+        r = omak[0]
+        self.assertEqual(set(r["service_tags"]), {"head_start", "early_head_start"})
+        self.assertEqual([p["program_id"] for p in r["programs"]], ["early_head_start"])
+        self.assertEqual(r["attributes"]["slots"], 46)
+
+    def test_zero_coords_are_missing(self):
+        r = next(r for r in self.ids("dcyf_child_care") if r["source_record_id"] == "2088220")
+        self.assertIsNone(r["lat"])
+        self.assertIsNone(r["lon"])
+
+    def test_program_links(self):
+        progs = {p["program_id"] for r in self.records for p in r["programs"]}
+        for pid in ("wic", "early_head_start", "apple_health_rides", "housing_coordinated_entry",
+                    "perinatal_support_wa", "working_connections_child_care", "apple_health_pregnancy"):
+            self.assertIn(pid, progs)
+
+    def test_no_personal_fields(self):
+        blob = json.dumps(self.records).lower()
+        for needle in ("primarycontact", "licensor", "@", "authorized_official"):
+            self.assertNotIn(needle, blob)
+
+    def test_county_view_includes_statewide(self):
+        names = {n for (n,) in self.db.execute(
+            "SELECT name FROM services_for_county WHERE for_county = 'Chelan'")}
+        self.assertIn("Perinatal Support Washington Warm Line", names)
+        self.assertIn("SAGE Family Advocacy Center", names)
+
+
+if __name__ == "__main__":
+    unittest.main()
