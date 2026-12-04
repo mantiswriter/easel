@@ -58,6 +58,9 @@ SERVICE_TAGS = {
     "diaper_bank": "Diaper bank (diapers, wipes, baby basics)",
     "mutual_aid": "Volunteer mutual aid group",
     "free_store": "Free store (clothing, household goods)",
+    "baby_supplies": "Free baby items (clothing, gear, hygiene) beyond diapers",
+    "emergency_shelter": "Emergency shelter beds",
+    "domestic_violence": "Domestic violence advocacy, helpline or shelter (location kept confidential)",
     "rent_utility_help": "Emergency rent or utility help",
     # family support / navigation
     "parenting_support": "Parenting help line or classes",

@@ -40,11 +40,9 @@ Clearly not eligible (sites hidden):
 
 Asked for: baby supplies, housing. Screening suggests: emotional support.
 
-1. **Perinatal Support Washington Warm Line** (by phone). Why: your answers suggest emotional support. Contact: (888) 404-7763. Source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
-2. **Yakima Neighborhood Health Services - Anita Monoian Campus** (0.8 km). Why: you qualify for help with child health, health coverage; sliding fee. Contact: (509) 454-4143. Source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
-3. **People for People** (by phone). Why: you qualify for help with transportation. Contact: (509) 248-6793. Source: [Transportation broker directory (Apple Health nonemergency transportation)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency)
-
-Not covered by these 3: baby supplies, housing (no site they qualify for in our data: baby supplies, housing).
+1. **Yakima Union Gospel Mission Family Shelter** (0.0 km (same ZIP area)). Why: you asked for help with housing; free. Contact: (509) 853-4330. Source: [Hand-checked entry from https://yugm.org/programs/](https://yugm.org/programs/)
+2. **St. Vincent Center Food Bank and Resource Center** (6.6 km (approximate (site has no map point))). Why: you asked for help with baby supplies. Contact: https://catholiccharitiescw.org/st-vincent. Source: [Hand-checked entry from https://catholiccharitiescw.org/st-vincent](https://catholiccharitiescw.org/st-vincent)
+3. **Perinatal Support Washington Warm Line** (by phone). Why: your answers suggest emotional support. Contact: (888) 404-7763. Source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
 
 Clearly not eligible (sites hidden):
 

@@ -61,7 +61,7 @@ NEED_PROGRAMS = {
 # Service tags that meet a need without any program gate.
 NEED_TAGS = {
     "food": {"food_bank", "community_fridge", "meal_program"},
-    "baby_supplies": {"diaper_bank"},
+    "baby_supplies": {"diaper_bank", "baby_supplies"},
     "emotional_support": {"perinatal_mental_health", "peer_support"},
     "pregnancy_and_parenting_support": {"parenting_support", "prenatal_care", "midwife", "doula", "lactation",
                                         "birth_center", "pregnant_postpartum_program"},
@@ -69,7 +69,7 @@ NEED_TAGS = {
     "childcare": {"child_care_center", "infant_care"},
     "child_health": {"health_center", "primary_care"},
     "money": {"rent_utility_help"},
-    "housing": {"rent_utility_help"},
+    "housing": {"rent_utility_help", "emergency_shelter", "domestic_violence"},
 }
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
@@ -164,6 +164,10 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     if tags == {"head_start"}:  # preschool for ages 3-5 only
         if not any(3 <= a <= 5 for a in (int(x) for x in lst(p.get("children_ages")) if x.isdigit())):
             return "skip", "Head Start preschool is for ages 3 to 5"
+    attrs = s.get("attributes") or {}
+    amin, amax, age = attrs.get("age_min"), attrs.get("age_max"), str(p.get("age") or "")
+    if (amin or amax) and age.isdigit() and ((amin and int(age) < amin) or (amax and int(age) > amax)):
+        return "skip", f"site serves ages {amin or 0}-{amax or 'up'} only"
     linked = [(x["program_id"], x["relation"]) for x in s["programs"] if x["program_id"] in PREFIX]
     gated = [GATED_TAGS[t] for t in tags if t in GATED_TAGS]
     statuses = {pid: res[pid] for pid, _ in linked}

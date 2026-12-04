@@ -267,11 +267,11 @@
     "cost": "free",
     "access_badges": [
      "Walk-in, no appointment",
+     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
-     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
@@ -279,7 +279,7 @@
     ],
     "source_url": "https://www.seattlecommunityfridge.org/locations",
     "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 130.6
+    "score": 132.0
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -530,7 +530,7 @@
     ]
    }
   ],
-  "n_candidates": 157,
+  "n_candidates": 160,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -1732,7 +1732,8 @@
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "phone",
+     "virtual"
     ],
     "address": null,
     "phone": "(800) 944-4773",
@@ -2191,23 +2192,24 @@
     "address": "1005 NE 67th St, Seattle",
     "phone": "(206) 647-1770",
     "url": "https://www.familyworksseattle.org/",
-    "hours": null,
+    "hours": "Family Resource Center drop-in: Tue 11 am-1 pm, Wed 2-5 pm, Thu 2-4 pm, Fri 11 am-2 pm",
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Evening or weekend hours"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
     "source_url": "https://www.familyworksseattle.org/",
     "source_name": "Hand-checked entry from https://www.familyworksseattle.org/",
-    "score": 124.3
+    "score": 125.7
    },
    {
     "service_id": "dcyf_child_care:2092179",
@@ -2862,7 +2864,8 @@
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "phone",
+     "virtual"
     ],
     "address": null,
     "phone": "(800) 944-4773",
@@ -3313,50 +3316,51 @@
     "score": 117.9
    },
    {
-    "service_id": "hca_nemt_brokers:6fa2ac20c61e",
-    "name": "People for People",
-    "org": null,
-    "sector": null,
-    "why": "your answers suggest transportation",
+    "service_id": "curated:64f5d138a893",
+    "name": "Yakima Union Gospel Mission Family Shelter",
+    "org": "Yakima Union Gospel Mission",
+    "sector": "nonprofit",
+    "why": "your answers suggest food; free",
     "needs_met": [
-     "transportation"
+     "food",
+     "housing"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_rides: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(509) 248-6793",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "address": "1300 N. 1st St., Yakima",
+    "phone": "(509) 853-4330",
+    "url": "https://yugm.org/programs/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
-     "Can start by phone"
+     "Free or sliding fee"
     ],
     "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 111.4
+    "source_url": "https://yugm.org/programs/",
+    "source_name": "Hand-checked entry from https://yugm.org/programs/",
+    "score": 116.4
    }
   ],
   "excluded": [],
-  "n_candidates": 165,
-  "unmet_needs": [],
+  "n_candidates": 169,
+  "unmet_needs": [
+   "transportation"
+  ],
   "no_eligible_site": []
  },
  {
@@ -3937,11 +3941,11 @@
     "cost": "free",
     "access_badges": [
      "Walk-in, no appointment",
+     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
-     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
@@ -3949,7 +3953,7 @@
     ],
     "source_url": "https://www.seattlecommunityfridge.org/locations",
     "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 157.9
+    "score": 159.3
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -4130,44 +4134,43 @@
     "score": 116.4
    },
    {
-    "service_id": "curated:2180f38d0455",
-    "name": "Postpartum Support International HelpLine",
-    "org": "Postpartum Support International",
+    "service_id": "curated:5bd837b72747",
+    "name": "Rod's House Resource Center (ages 13-24)",
+    "org": "Rod's House",
     "sector": "nonprofit",
-    "why": "your answers suggest emotional support; staff speak Spanish",
+    "why": "you asked for help with health coverage; free",
     "needs_met": [
-     "emotional_support"
+     "health_coverage"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "distance_km": 3.6,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(800) 944-4773",
-    "url": "https://postpartum.net/get-help/",
-    "hours": null,
+    "address": "204 S Naches Ave, Yakima",
+    "phone": "(509) 895-2665",
+    "url": "https://rodshouse.org/2-all-locations/",
+    "hours": "Mon, Tue, Thu, Fri: ages 18-24 9:30am-12:30pm, ages 13-17 1:30-4:30pm. Wed: ages 18-24 10am-12pm, ages 13-17 12:30-3pm.",
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
-     "Can start by phone",
-     "staff speak Spanish"
+     "Free or sliding fee"
     ],
     "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://postpartum.net/get-help/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 116.4
+    "source_url": "https://rodshouse.org/2-all-locations/",
+    "source_name": "Hand-checked entry from https://rodshouse.org/2-all-locations/",
+    "score": 153.7
    }
   ],
   "excluded": [
@@ -4198,7 +4201,7 @@
     ]
    }
   ],
-  "n_candidates": 41,
+  "n_candidates": 42,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4290,23 +4293,24 @@
     "address": "1005 NE 67th St, Seattle",
     "phone": "(206) 647-1770",
     "url": "https://www.familyworksseattle.org/",
-    "hours": null,
+    "hours": "Family Resource Center drop-in: Tue 11 am-1 pm, Wed 2-5 pm, Thu 2-4 pm, Fri 11 am-2 pm",
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Evening or weekend hours"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
     "source_url": "https://www.familyworksseattle.org/",
     "source_name": "Hand-checked entry from https://www.familyworksseattle.org/",
-    "score": 124.3
+    "score": 125.7
    },
    {
     "service_id": "dcyf_child_care:2092179",
@@ -4680,6 +4684,45 @@
   ],
   "top": [
    {
+    "service_id": "curated:29dfc1e57c68",
+    "name": "Seattle Community Fridge - Burien",
+    "org": "Seattle Community Fridge",
+    "sector": "mutual_aid",
+    "why": "your answers suggest food; free",
+    "needs_met": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "11860 12th Ave S, Burien",
+    "phone": null,
+    "url": "https://www.seattlecommunityfridge.org/",
+    "hours": null,
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.seattlecommunityfridge.org/locations",
+    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
+    "score": 119.3
+   },
+   {
     "service_id": "doh_wic_clinics:228",
     "name": "Virginia Mason Franciscan Health-Highline",
     "org": "Virginia Mason Franciscan Health",
@@ -4767,46 +4810,6 @@
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
     "score": 117.9
-   },
-   {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "your answers suggest food, housing; free",
-    "needs_met": [
-     "food",
-     "housing",
-     "money"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 7.9,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 102.1
    }
   ],
   "excluded": [
@@ -4820,7 +4823,9 @@
    }
   ],
   "n_candidates": 1441,
-  "unmet_needs": [],
+  "unmet_needs": [
+   "housing"
+  ],
   "no_eligible_site": []
  },
  {
@@ -5337,7 +5342,7 @@
     ]
    }
   ],
-  "n_candidates": 157,
+  "n_candidates": 160,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5532,11 +5537,11 @@
     "cost": "free",
     "access_badges": [
      "Walk-in, no appointment",
+     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
-     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
@@ -5544,7 +5549,7 @@
     ],
     "source_url": "https://www.seattlecommunityfridge.org/locations",
     "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 130.6
+    "score": 132.0
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -5607,23 +5612,24 @@
     "address": "13000 Linden Ave N, Seattle",
     "phone": "(206) 367-3477",
     "url": "https://www.northhelpline.org/",
-    "hours": null,
+    "hours": "Saturday 9:00 am-1:45 pm",
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "No ID needed",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
-     "no_id",
      "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
     "source_url": "https://www.seattlefoodcommittee.org/food_bank/north-helpline-bitter-lake-food-bank/",
     "source_name": "Seattle Food Committee food bank list",
-    "score": 127.7
+    "score": 130.6
    }
   ],
   "excluded": [
@@ -7121,7 +7127,8 @@
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "phone",
+     "virtual"
     ],
     "address": null,
     "phone": "(800) 944-4773",
@@ -7258,23 +7265,24 @@
     "address": "1005 NE 67th St, Seattle",
     "phone": "(206) 647-1770",
     "url": "https://www.familyworksseattle.org/",
-    "hours": null,
+    "hours": "Family Resource Center drop-in: Tue 11 am-1 pm, Wed 2-5 pm, Thu 2-4 pm, Fri 11 am-2 pm",
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Evening or weekend hours"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
     "source_url": "https://www.familyworksseattle.org/",
     "source_name": "Hand-checked entry from https://www.familyworksseattle.org/",
-    "score": 143.6
+    "score": 145.0
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -8292,6 +8300,84 @@
   ],
   "top": [
    {
+    "service_id": "curated:64f5d138a893",
+    "name": "Yakima Union Gospel Mission Family Shelter",
+    "org": "Yakima Union Gospel Mission",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
+    "needs_met": [
+     "housing"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1300 N. 1st St., Yakima",
+    "phone": "(509) 853-4330",
+    "url": "https://yugm.org/programs/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://yugm.org/programs/",
+    "source_name": "Hand-checked entry from https://yugm.org/programs/",
+    "score": 156.4
+   },
+   {
+    "service_id": "curated:f42effcdafa9",
+    "name": "St. Vincent Center Food Bank and Resource Center",
+    "org": "Catholic Charities Serving Central Washington",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies",
+    "needs_met": [
+     "baby_supplies"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 6.6,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "2629 Main Street, Union Gap",
+    "phone": null,
+    "url": "https://catholiccharitiescw.org/st-vincent",
+    "hours": "Food bank: Tuesday and Friday 8am-11am. Store: Monday-Saturday 9am-7pm. Hours may vary on holidays.",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Evening or weekend hours"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://catholiccharitiescw.org/st-vincent",
+    "source_name": "Hand-checked entry from https://catholiccharitiescw.org/st-vincent",
+    "score": 141.5
+   },
+   {
     "service_id": "curated:c63cafe14367",
     "name": "Perinatal Support Washington Warm Line",
     "org": "Perinatal Support Washington",
@@ -8331,90 +8417,6 @@
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
     "score": 101.4
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-005555",
-    "name": "Yakima Neighborhood Health Services - Anita Monoian Campus",
-    "org": "Yakima Neighborhood Health Services",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 0.8,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "12 S 8th St, Yakima",
-    "phone": "(509) 454-4143",
-    "url": "https://www.ynhs.org",
-    "hours": "60 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.2
-   },
-   {
-    "service_id": "hca_nemt_brokers:6fa2ac20c61e",
-    "name": "People for People",
-    "org": null,
-    "sector": null,
-    "why": "you qualify for help with transportation",
-    "needs_met": [
-     "transportation"
-    ],
-    "eligibility": "eligible_later",
-    "programs": [
-     "apple_health_rides: eligible_later"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(509) 248-6793",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 61.4
    }
   ],
   "excluded": [
@@ -8453,15 +8455,9 @@
     ]
    }
   ],
-  "n_candidates": 42,
-  "unmet_needs": [
-   "baby_supplies",
-   "housing"
-  ],
-  "no_eligible_site": [
-   "baby_supplies",
-   "housing"
-  ]
+  "n_candidates": 45,
+  "unmet_needs": [],
+  "no_eligible_site": []
  },
  {
   "persona_id": "SYN3-WA-054",
@@ -9011,7 +9007,8 @@
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "phone",
+     "virtual"
     ],
     "address": null,
     "phone": "(800) 944-4773",
@@ -10383,11 +10380,11 @@
     "cost": "free",
     "access_badges": [
      "Walk-in, no appointment",
+     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
-     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
@@ -10395,7 +10392,7 @@
     ],
     "source_url": "https://www.seattlecommunityfridge.org/locations",
     "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 97.7
+    "score": 99.1
    },
    {
     "service_id": "curated:c4873970ccd6",
@@ -10562,11 +10559,11 @@
     "cost": "free",
     "access_badges": [
      "Walk-in, no appointment",
+     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
-     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
@@ -10574,7 +10571,7 @@
     ],
     "source_url": "https://www.seattlecommunityfridge.org/locations",
     "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 129.5
+    "score": 130.9
    }
   ],
   "excluded": [
@@ -10652,7 +10649,7 @@
     "address": "400 E Pine St #100, Seattle",
     "phone": null,
     "url": "https://www.gaycity.org/mutual-aid-closet-and-pantry/",
-    "hours": null,
+    "hours": "Tuesday, Wednesday and Friday 10 AM-1 PM",
     "access_mode": "walk_in",
     "cost": "free",
     "access_badges": [
@@ -12201,7 +12198,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 54,
+  "n_candidates": 57,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -12318,46 +12315,44 @@
     "score": 152.6
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:64f5d138a893",
+    "name": "Yakima Union Gospel Mission Family Shelter",
+    "org": "Yakima Union Gospel Mission",
     "sector": "nonprofit",
-    "why": "you qualify for help with emotional support; staff speak Spanish",
+    "why": "your answers suggest food, housing; free",
     "needs_met": [
-     "emotional_support"
+     "food",
+     "housing"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "programs": [],
+    "distance_km": 3.6,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "address": "1300 N. 1st St., Yakima",
+    "phone": "(509) 853-4330",
+    "url": "https://yugm.org/programs/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
-     "Can start by phone",
-     "staff speak Spanish"
+     "Free or sliding fee"
     ],
     "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 86.4
+    "source_url": "https://yugm.org/programs/",
+    "source_name": "Hand-checked entry from https://yugm.org/programs/",
+    "score": 109.2
    }
   ],
   "excluded": [
@@ -12371,10 +12366,8 @@
     ]
    }
   ],
-  "n_candidates": 169,
-  "unmet_needs": [
-   "housing"
-  ],
+  "n_candidates": 173,
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -13120,44 +13113,44 @@
     "score": 217.9
    },
    {
-    "service_id": "dcyf_child_care:2675175",
-    "name": "Blossoms Early Learning Center Ii",
-    "org": "Esd 105 Early Learning East Yakima",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "curated:64f5d138a893",
+    "name": "Yakima Union Gospel Mission Family Shelter",
+    "org": "Yakima Union Gospel Mission",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
     "needs_met": [
-     "childcare"
+     "food",
+     "housing"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "working_connections_child_care: eligible_now"
-    ],
+    "eligibility": "open to anyone",
+    "programs": [],
     "distance_km": 0.0,
     "distance_precision": "zip",
     "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "1604 E Race St, Yakima",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": "1300 N. 1st St., Yakima",
+    "phone": "(509) 853-4330",
+    "url": "https://yugm.org/programs/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://yugm.org/programs/",
+    "source_name": "Hand-checked entry from https://yugm.org/programs/",
+    "score": 216.4
    }
   ],
   "excluded": [
@@ -13180,9 +13173,9 @@
     ]
    }
   ],
-  "n_candidates": 169,
+  "n_candidates": 173,
   "unmet_needs": [
-   "housing"
+   "childcare"
   ],
   "no_eligible_site": []
  },
