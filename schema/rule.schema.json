@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mantiswriter/eligibility-navigator/schema/rule.schema.json",
+  "title": "EligibilityRule",
+  "description": "DRAFT. One eligibility criterion for one program, linked to its source text.",
+  "type": "object",
+  "required": ["id", "program", "criterion", "operator", "value", "source_quote", "source_doc", "page"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "description": "Stable id, e.g. wic-ca-income-001" },
+    "program": { "type": "string", "description": "Program key, e.g. medicaid_pregnancy, wic, snap, home_visiting, paid_family_leave" },
+    "jurisdiction": { "type": "string", "description": "State code or 'federal'" },
+    "criterion": { "type": "string", "description": "Intake field this rule tests (see docs/intake-fields.md), e.g. household_income_monthly" },
+    "operator": { "type": "string", "enum": ["eq", "neq", "lt", "lte", "gt", "gte", "in", "not_in", "between", "exists"] },
+    "value": { "description": "Comparison value; type depends on criterion and operator" },
+    "time_window": {
+      "type": ["object", "null"],
+      "description": "When the rule applies relative to pregnancy/birth, e.g. postpartum up to 12 months",
+      "properties": {
+        "anchor": { "type": "string", "enum": ["due_date", "birth_date", "application_date"] },
+        "start_days": { "type": ["integer", "null"] },
+        "end_days": { "type": ["integer", "null"] }
+      }
+    },
+    "source_quote": { "type": "string", "description": "Exact text from the source document" },
+    "source_doc": { "type": "string", "description": "Path under /data or URL of the source document" },
+    "page": { "type": ["integer", "string"], "description": "Page number or anchor id" },
+    "notes": { "type": "string" },
+    "review_status": { "type": "string", "enum": ["extracted", "approved", "rejected"], "default": "extracted" }
+  }
+}
