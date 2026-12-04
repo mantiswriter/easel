@@ -4,3 +4,4 @@
 
 - `synthetic_wa_personas_100.csv`: 100 random Washington personas from `evals/persona_experiment/generate_personas.py` (seed 20261204). These personas have no reviewed "expected outcome" yet. The prototype's outputs are in `evals/persona_experiment/results/`.
 - `synthetic_wa_personas_run2_100.csv`: 100 new run-2 personas using intake v2 fields, from `evals/persona_experiment/v2/generate_personas_v2.py` (seed 20261205).
+- `synthetic_wa_personas_run3_100.csv`: 100 run-3 personas with survey v3 fields (needs, Hunger Vital Sign, doubled-up housing, rides, child health), from `evals/persona_experiment/v3/generate_personas_v3.py` (seed 20261206). The last 25 match the families navigators described (age 30 to 42, several kids, one income).

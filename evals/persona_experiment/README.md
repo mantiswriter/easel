@@ -4,6 +4,8 @@
 
 The experiment runs 100 random Washington personas through a **prototype** deterministic evaluator for the five demo programs (Apple Health pregnancy/after-pregnancy, WIC, Basic Food, PFML, First Steps). It also runs sensitivity scenarios for the known source caveats. Findings are in [FINDINGS.md](FINDINGS.md).
 
+Later runs live in their own folders: [`v2/`](v2/README.md) (14 programs) and [`v3/`](v3/README.md) (18 programs, needs-first survey, top 3 steps, follow-ups).
+
 ## Run
 
 ```bash

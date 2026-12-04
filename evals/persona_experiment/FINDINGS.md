@@ -1,3 +1,53 @@
+# Run 3: needs-first survey, follow-ups, 18 programs
+
+**All personas are synthetic.** Run 3 is new code in [`v3/`](v3/), with 100 new personas (seed 20261206, `evals/personas/synthetic_wa_personas_run3_100.csv`). Runs 1 and 2 below are unchanged. Results hash: `bcd55002d68cf4fa`.
+
+Run 3 applies what navigator interviews taught us. The interview summary itself is **not** in the repo because it names real people. Only the design lessons are used here.
+
+## What changed between run 2 and run 3
+
+| | Run 2 | Run 3 |
+|---|---|---|
+| Programs | 14 | 18. Added **Working Connections Child Care**, **Apple Health rides (NEMT)**, **housing help through county coordinated entry**, and **Children with Special Health Care Needs** coordinators. Sources in [`v3/SOURCES_RUN3.md`](v3/SOURCES_RUN3.md). |
+| Survey | eligibility questions only | A written survey ([`v3/SURVEY_V3.md`](v3/SURVEY_V3.md), from `survey_v3.json`) that opens with consent and "What would you like help with?". It adds the 2 Hunger Vital Sign food items (cited, adapted to spoken form), a ride question, a child health question, and every question has "why we ask" and "Prefer not to answer". |
+| Housing | stable / at risk / homeless | Own place, at risk, **staying with family or friends because I can't afford my own place (doubled-up)**, shelter, hotel/motel, no steady place. Doubled-up counts as homeless for Early Head Start under the McKinney-Vento definition the Head Start FAQ uses. |
+| "Prefer not to answer" | treated like missing info | A new **declined** status. The tool doesn't ask again and doesn't count it as a gap. |
+| Results | a long action plan | **Top 3 next steps**, ranked by what the client asked for, then by how sure the result is. The rest go under "also available". The top 3 are spread across the client's needs. |
+| Follow-up | none | A dated **navigator follow-up schedule**: check on waitlist programs after 2 weeks, ask missing questions after 1 week, and dated events (PFML claim 30 days before the due date, add the baby to Apple Health, re-screen after birth, coverage ending, bonding leave closing). |
+| Client text | none | A short text with the top 3 and an official consumer page for each. |
+| Personas | random plus near-threshold | 25 of the 100 now match the families the navigators described: **age 30 to 42, 3 to 5 kids, mostly one income, many doubled-up, 70% with a chronic condition**. |
+
+## What run 3 tells us
+
+**1. The families navigators described qualify for much more, and the new programs reach them.** The 25 interview-profile personas average **8.7 programs they can act on** versus 5.5 for the 63 random personas. Housing help fits 15 of 25 versus 7 of 63. These are the households most likely to be missed by a form that asks only about income.
+
+**2. Doubled-up housing is the single most valuable new answer.** 16 personas live with family or friends because they can't afford their own place. All 16 get Early Head Start as a likely fit through the homeless rule, with no income test. A "homeless: yes/no" question would have missed every one of them. One caveat: the Head Start FAQ doesn't say how this applies to *expectant* families, so those results carry the flag `expectant_family_homeless_rule_unverified`.
+
+**3. Child care is the need people ask for most, and the hardest to meet.** 36 personas picked child care, more than any other need. Working Connections fits 39 personas now or later. But **14 people who asked for child care get no child-care program**. 11 of them are above both income lines (60% of state median income for WCCC, 130% FPL for Early Head Start), at 236–491% FPL. The navigator needs a non-subsidy child-care referral for this group, which we haven't sourced yet.
+
+**4. The needs question changes the order, never the answer.** Scrambling every persona's needs and preferences changed **0 eligibility statuses** but changed the top 3 for **76 personas**. Spreading the top 3 across needs means 55 of 57 personas get a step for as many of their asked needs as can fit in 3, up from 46 with plain score order. For example, SYN3-WA-083 asked for housing, money, child care and baby supplies. Their top 3 are now WIC, Working Connections and housing help, instead of two child-care programs.
+
+**5. Food need is hidden unless you screen for it.** Only 18 personas asked for food help, but the Hunger Vital Sign was positive for **52**. 37 people had a food need that only the screener found. Rides were similar but smaller (4 asked, 5 more found by the ride question).
+
+**6. Follow-ups stay short.** Each persona gets 2.1 follow-ups on average (max 5). Contact checks are made only for top-3 programs with a waitlist, because the interviews said too many contacts make families drop off. The most common follow-ups are dated: re-screen after birth (46), prepare the PFML claim (26) and check Apple Health approval (20).
+
+**7. The survey is longer but reads easily.** A navigator asks **15.3 of 27 questions** on average (10 to 18), up from 10.6 of 22 in run 2. About 3.3 of these are the new needs questions. The rest is mostly because the 4 new programs need child health and work answers. This is above the interview target of about 14. The second food question is skipped if the first is already positive, because either answer makes the screen positive. The text reads at about **grade 3** overall, and no question is above grade 8 (Flesch-Kincaid, approximate).
+
+**8. "Prefer not to answer" is used, and respected.** 15 personas declined something, which affected 33 decisions. Those show as *declined*, not as missing, and the tool never asks again. Missing info still affects 26 personas (28 in run 2). The most common gaps are income, household and children's health needs.
+
+**9. Questions that still never change a result:** age, risk factors, number of expected babies and breastfeeding were skipped for all 100. Immigration was needed for 32. These still help with flags and the explanation, so they move to the optional end of the survey.
+
+## What's still unsettled (run 3)
+
+- **Expectant families and the homeless rule** for Early Head Start: needs the Head Start performance standards or a DCYF answer.
+- **WCCC for students:** approved-activity rules for school weren't read in detail, so students are flagged rather than decided.
+- **NEMT:** the WAC says Apple Health pays for rides, but the HCA consumer page couldn't be read, so how to book a ride isn't sourced.
+- **Validated wording:** PRAPARE's housing and transportation items need NACHC to be notified before use. We wrote our own instead. If the team wants the exact items, someone should email NACHC first.
+- **Translations:** each question has a stable id for translation, but no translation is included. Translations need a qualified translator.
+- **Contract changes for Lanes B and C:** `help_wanted`, the Hunger Vital Sign items, the new housing values, the `declined` status, top 3 and follow-ups aren't in `schema/` or `docs/api.md` yet. Those need their own docs PR, agreed with Lanes B and C.
+
+---
+
 # Run 2: 14 programs, 100 new personas, better workflow
 
 **All personas are synthetic.** Run 2 is new code in [`v2/`](v2/). It uses a new set of 100 personas (seed 20261205, `evals/personas/synthetic_wa_personas_run2_100.csv`). Run 1 below is unchanged. Results hash: `4e84d9f59f6cbcde`.
