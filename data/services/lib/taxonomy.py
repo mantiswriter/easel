@@ -9,6 +9,7 @@ PROGRAM_IDS = {
     "first_steps", "pregnant_women_assistance", "tanf", "lifeline", "liheap",
     "early_head_start", "nurse_family_partnership", "perinatal_support_wa", "diaper_program",
     "working_connections_child_care", "apple_health_rides", "housing_coordinated_entry", "cyshcn",
+    "family_planning_only",
 }
 
 # How a service location relates to a program. Shown to users, so keep it plain.

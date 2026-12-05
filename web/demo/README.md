@@ -26,7 +26,7 @@ Stdlib Python, no install needed. It reads `data/services/out/services.json` and
      Ask at follow-up (adds a dated "Ask:" task to step 5), More context.
    - **Visit summary** tab (`summary.py`): a note built only from confirmed answers, no AI. Each line can show its
      exact quote in the transcript; Copy gives plain text.
-3. **Eligibility.** The deterministic rules engine (`engine_v3.py`, no AI) sorts all 18 programs into eligible now,
+3. **Eligibility.** The deterministic rules engine (`engine_v3.py`, no AI) sorts all 19 programs into eligible now,
    later, missing info and not eligible. Each card shows the engine's reason, its rule ids and the official source
    each cites. The top 3 next steps follow the needs the client asked for.
 4. **Top 3 places.** `data/services/recommend.py` picks nearby sites with access burden badges. Badges only show

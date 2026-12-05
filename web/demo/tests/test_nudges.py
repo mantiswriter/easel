@@ -120,7 +120,7 @@ class AllSamples(unittest.TestCase):
                     values[f] = "declined"
             plan = P.run(values, s["visit_date"])  # the engine accepts 'declined' in every key field
             self.assertEqual(N.gaps(values, s["transcript"], plan), [], s["id"])
-            self.assertEqual(len(plan["programs"]), 18)
+            self.assertEqual(len(plan["programs"]), 19)
 
 
 if __name__ == "__main__":
