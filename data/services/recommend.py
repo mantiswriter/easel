@@ -204,6 +204,11 @@ _HOMELESS_ONLY = re.compile(r"\bfor (?:[\w-]+ ){0,4}?(?:families|people|individu
 # HRSA lists dental-only sites with the same tags as medical clinics; a dental clinic doesn't meet child health.
 _DENTAL_ONLY = re.compile(r"\bdental\b", re.I)
 _MEDICAL = re.compile(r"\b(medical|health center|family medicine|pediatric|clinic and|primary care)\b", re.I)
+# Groups for LGBTQIA+ people (not just affirming of them): offered only when the person asks for LGBTQ+ affirming care.
+_LGBTQ_TERM = r"(?:LGBTQ\w*\+?|queer|trans(?:gender)?|gender nonconforming)"
+_LGBTQ_FOR = re.compile(r"\bfor (?:[\w-]+ ){0,3}?" + _LGBTQ_TERM + r"\b|\bcentering\b[^.]*\btrans\b", re.I)
+_LGBTQ_NAME = re.compile(r"\b(?:queer|trans|LGBTQ\w*|gender center)\b", re.I)
+_LGBTQ_POP = re.compile(_LGBTQ_TERM + r"|\ballies\b", re.I)
 _HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
 _LANG_ONLY = re.compile(r"\b(Spanish|Russian|Vietnamese|Somali|Chinese|Korean|Ukrainian)-language\b")
 _DADS_ONLY = re.compile(r"\b(?:fatherhood group|group for dads|for dads-to-be and dads)\b", re.I)
@@ -229,6 +234,10 @@ def stated_restrictions(s):
     nm = s.get("name") or ""
     if _DENTAL_ONLY.search(nm) and not _MEDICAL.search(nm):
         r["dental_only"] = True
+    pops = list(s.get("populations_served") or [])
+    if (_LGBTQ_FOR.search(s.get("eligibility_notes") or "") or _LGBTQ_NAME.search(nm)
+            or (pops and all(_LGBTQ_POP.search(x) for x in pops))):
+        r["lgbtq_only"] = True
     if _HOMELESS_ONLY.search(t):
         r["homeless_only"] = True
     lims = [int(x) for x in _CHILD_LIMIT.findall(t)]
@@ -268,6 +277,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
             return "skip", f"for families with a child under {lim['child_under']}"
     if lim.get("child_disability") and p.get("child_special_health_needs") != "yes":
         return "skip", "for parents of a child with a disability"
+    if lim.get("lgbtq_only") and p.get("lgbtq_affirming") != "required":
+        return "skip", "for LGBTQIA+ people (offered when the person asks for LGBTQ+ affirming care)"
     if lim.get("homeless_only") and p.get("housing_status") not in HOMELESS | {"at_risk"}:
         return "skip", "for families facing homelessness"
     if (any(pg["program_id"] == "first_steps" and pg["relation"] == "delivers" for pg in s["programs"])
