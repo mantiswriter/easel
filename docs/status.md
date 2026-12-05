@@ -6,7 +6,7 @@ As of **2026-12-05 ~07:00 UTC**, main at PR 25. Update this page when something 
 
 | What | Where | State |
 |---|---|---|
-| Google place IDs and live ratings (`data/services/places/`, `web/demo/google_places.py`) | this PR | Matcher, review step, live fetch and the demo's reviews panel built and tested offline. Run 2026-12-05 for the focus ZIPs (Meagan's key), after PR 52 removed child care centers: 75 of 89 sites matched (15 auto, 60 confirmed by hand), 13 rejected, 1 no listing; 64 have a Google review, 56 have five or more. Run `prune` after any rebuild that removes sites |
+| Google place IDs and live ratings (`data/services/places/`, `web/demo/google_places.py`) | this PR | Matcher, review step, live fetch and the demo's reviews panel built and tested offline. Run 2026-12-05 for the focus ZIPs (Meagan's key), after PR 52 removed child care centers: 77 of 92 sites matched (15 auto, 62 confirmed by hand), 14 rejected, 1 no listing; 66 have a Google review, 57 have five or more (after round 16). Run `prune` after any rebuild that removes sites |
 | Verified WA program source manifest (`data/SOURCES.md`, `VERIFICATION.md`, `fetch_sources.sh`, income limits JSON) | PR 5 | Merged. The engine's source ids point at it |
 | Live Claude extraction check (`web/demo/live_check.py`) | PR 17 | Merged. Live mode is **untested**: needs an Anthropic API key (`ant auth login` or `ANTHROPIC_API_KEY`) |
 | Resources round 4 (KCSC food bank and parenting, ECS social services, WSHRC pregnancy job complaints; EDGE-51 to 100) | PR 25 | **Merged** after benchmark v7; benchmark not yet re-scored (v8). Further resource rounds may run on `claude/resources-round*` branches: check before editing `data/services/` |
