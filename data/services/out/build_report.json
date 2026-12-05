@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T23:33:03+00:00",
- "total_records": 3730,
+ "built_at": "2026-12-05T23:35:10+00:00",
+ "total_records": 3731,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -195,8 +195,8 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 1207,
-   "kept": 1207,
+   "normalized": 1208,
+   "kept": 1208,
    "errors": 0,
    "warnings": 926
   }
@@ -247,7 +247,7 @@
   "coordinated_entry": 96,
   "social_connection": 96,
   "peer_support": 94,
-  "family_planning": 89,
+  "family_planning": 90,
   "pregnancy_testing": 88,
   "substance_use_treatment": 87,
   "lactation": 74,
@@ -255,7 +255,7 @@
   "birth_center": 69,
   "doula": 63,
   "benefits_office": 63,
-  "statewide": 56,
+  "statewide": 57,
   "adult_education": 55,
   "diaper_bank": 51,
   "dental_care": 50,
@@ -312,7 +312,7 @@
   "lat": 1525,
   "languages": 179,
   "hours": 998,
-  "modality": 3618,
+  "modality": 3619,
   "fit_tags": 70,
   "access_mode": 182,
   "cost": 1342,
@@ -323,7 +323,7 @@
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 2539,
+  "accepted": 2540,
   "pending_review": 3,
   "rejected": [
    {
@@ -1127,7 +1127,7 @@
     ]
    }
   ],
-  "rejected_count": 2287,
+  "rejected_count": 2292,
   "coverage_before": {
    "cost": 1324,
    "access_mode": 174,

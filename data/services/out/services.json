@@ -382388,5 +382388,105 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from doh.wa.gov"
+ },
+ {
+  "id": "curated:d8cc472c309f",
+  "name": "Emergency contraception and over-the-counter birth control at any pharmacy (Washington)",
+  "org": "Washington State Department of Health",
+  "sector": null,
+  "service_tags": [
+   "family_planning",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://doh.wa.gov/birth-control-and-emergency-contraception",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Morning-after pills with levonorgestrel (Plan B One-Step and generics) are sold at most pharmacies without a prescription and with no age limit; emergency contraception works up to 5 days after unprotected sex. The Opill birth control pill is also sold over the counter. Ella and other emergency pills need a prescription, which any Sexual and Reproductive Health Network clinic can give. Apple Health covers over-the-counter emergency contraception and birth control supplies at the pharmacy counter (not the retail counter): bring your ProviderOne card.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "family_planning",
+     "quote": "Available at most pharmacies, usually in the family planning aisle, without a prescription and age restrictions.",
+     "url": "https://doh.wa.gov/birth-control-and-emergency-contraception",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:33:43+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Emergency+contraception+and+over-the-counter+birth+control+at+any+pharmacy+%28Washington%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Emergency+contraception+and+over-the-counter+birth+control+at+any+pharmacy+%28Washington%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Emergency+contraception+and+over-the-counter+birth+control+at+any+pharmacy+%28Washington%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://doh.wa.gov/birth-control-and-emergency-contraception",
+  "source_publisher": "Washington State Department of Health",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/birth-control-and-emergency-contraception",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from doh.wa.gov"
  }
 ]

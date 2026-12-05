@@ -4337,10 +4337,10 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Columbia City Center for Health dental clinic (Public Health) (dental, 2.8 km)
-   - Source quote (service tags): "Call the dental clinic at 206-263-1505 to make an appointment." ([page](https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city))
-   - Source quote (hours): "Specific hours: Monday - Friday, 8 am to 5 pm" ([page](https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city))
-   - Record source: [Hand-checked entry from https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city](https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city)
+1. Sea Mar Seattle Dental Clinic (Seattle) (dental, 0.0 km)
+   - Source quote (service tags): "Oral exams and consultations" ([page](https://seamar.org/king-dental-seattle.html))
+   - Source quote (cost): "Sea Mar provides sliding fee scale discounts for eligible patients, dependent on household size and annual income." ([page](https://seamar.org/sliding-fee.html))
+   - Record source: [Hand-checked entry from https://seamar.org/king-dental-seattle.html](https://seamar.org/king-dental-seattle.html)
 2. Neighborcare Health at Georgetown (child health, health coverage, 0.8 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
@@ -7228,3 +7228,103 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 3. Sea Mar Community Health Centers – Washougal MSS (pregnancy and parenting support, 0.0 km)
    - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
    - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
+
+## EDGE-292: Selam (King County)
+
+**Case:** Rainier Valley 98118, 3 months postpartum, wants birth control before Apple Health after-pregnancy coverage ends
+
+**Profile:** Age 24; postpartum, birth 2026-09-01; 1 child (age 0); King County (ZIP 98118); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** family planning
+
+> I had my baby in September. I need family planning.
+
+**Checks:** must meet family planning
+
+**Our top 3 today (pass):**
+
+1. Apple Health Family Planning Only: apply by phone (family_planning)
+   - Source note (our summary, not a quote): Free birth control and family planning visits for people who are not pregnant, with income at or below 260% of the federal poverty level, and not on other Apple Health; insured people 26 or younger can use it for confidential care. Immigration status does not matter. Apply at an Apple Health provider's clinic, by phone (translation available), or by fax or mail on form HCA 13-781 (13-0058 for non-citizens). Coverage lasts 12 months.
+   - Source: Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/family-planning-only ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/family-planning-only))
+2. Rainier Community Services Office (food, money, 0.9 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Ichs - Holly Park Medical & Dental Clinic (child health, health coverage, 0.6 km)
+   - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+
+## EDGE-293: Dalia (King County)
+
+**Case:** Federal Way 98003, postpartum, uninsured, wants birth control
+
+**Profile:** Age 30; postpartum, birth 2026-08-20; 2 children (ages 0, 4); King County (ZIP 98003); speaks English; works full time; no insurance; stable housing; has a car.
+
+**Needs asked:** family planning
+
+> I had my baby in August. I need family planning.
+
+**Checks:** must meet family planning
+
+**Our top 3 today (pass):**
+
+1. Federal Way Public Health Center (family planning, Federal Way) (family_planning, 0.0 km)
+   - Source quote (service tags): "Federal Way Public Health Center 206-477-6800 33431 13th Place South Federal Way, WA, 98003" ([page](https://doh.wa.gov/srhpclinicfinder))
+   - Source quote (cost): "provide sexual and reproductive health services on a sliding fee scale or free for those who qualify" ([page](https://doh.wa.gov/srhpclinicfinder))
+   - Record source: [Hand-checked entry from https://doh.wa.gov/srhpclinicfinder](https://doh.wa.gov/srhpclinicfinder)
+2. Federal Way Community Services Office (food, money, 1.9 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Catholic Community Services Federal Way Day Center (child health, health coverage, 0.7 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-294: Yesenia (Yakima County)
+
+**Case:** Toppenish 98948, postpartum, wants birth control; no clinic on our list within 10 miles
+
+**Profile:** Age 22; postpartum, birth 2026-10-01; 1 child (age 0); Yakima County (ZIP 98948); speaks English; seasonal; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** family planning
+
+> I had my baby in October. I need family planning.
+
+**Checks:** must meet family planning
+
+**Our top 3 today (pass):**
+
+1. Apple Health Family Planning Only: apply by phone (family_planning)
+   - Source note (our summary, not a quote): Free birth control and family planning visits for people who are not pregnant, with income at or below 260% of the federal poverty level, and not on other Apple Health; insured people 26 or younger can use it for confidential care. Immigration status does not matter. Apply at an Apple Health provider's clinic, by phone (translation available), or by fax or mail on form HCA 13-781 (13-0058 for non-citizens). Coverage lasts 12 months.
+   - Source: Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/family-planning-only ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/family-planning-only))
+2. Toppenish Community Services Office (food, money, 1.8 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Yvfwc - Toppenish (child health, health coverage, 1.1 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-295: Brooke (Skagit County)
+
+**Case:** Mount Vernon 98273, pregnant, tooth pain, Apple Health
+
+**Profile:** Age 27; pregnant, due 2027-05-15; Skagit County (ZIP 98273); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** dental
+
+> I'm pregnant, due in May. I need dental.
+
+**Checks:** must meet dental
+
+**Our top 3 today (pass, warning):**
+
+1. Sea Mar Mount Vernon Dental Clinic (Mount Vernon) (dental, 0.0 km)
+   - Source quote (service tags): "Oral exams and consultations" ([page](https://seamar.org/skagit-dental-mountvernon.html))
+   - Source quote (cost): "Sea Mar provides sliding fee scale discounts for eligible patients, dependent on household size and annual income." ([page](https://seamar.org/sliding-fee.html))
+   - Record source: [Hand-checked entry from https://seamar.org/skagit-dental-mountvernon.html](https://seamar.org/skagit-dental-mountvernon.html)
+2. Mount Vernon Community Services Office (food, money, 1.5 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Sea Mar CHC - Mt. Vernon N. LaVenture Rd. (child health, health coverage, 0.6 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+Notes: warning: same organization twice: Sea Mar Community Health Centers
