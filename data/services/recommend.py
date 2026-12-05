@@ -195,6 +195,7 @@ _NO_KIDS = re.compile(r"non-parenting|(?<!with or )without children", re.I)
 _SCHOOL_BASED = re.compile(r"\b(school[- ]based|SBHC|(elementary|middle|junior high|high|secondary) school|school district)\b", re.I)
 # "from pregnancy to the child's 5th birthday", "children up to their 4th birthday"
 _CHILD_LIMIT = re.compile(r"(?:to|until|up to)\s+(?:the|their|a)?\s*(?:child'?s?|children'?s?|baby'?s?)?\s*(\d+)(?:st|nd|rd|th) birthday", re.I)
+_DISABILITY_FAMILIES = re.compile(r"(?:parents|families) of (?:a )?(?:child|children|kids) with (?:a )?(?:disabilit|special)", re.I)
 _HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
 
 
@@ -213,6 +214,8 @@ def stated_restrictions(s):
         r["veterans"] = True
     if _SCHOOL_BASED.search(s.get("name") or "") or (s.get("attributes") or {}).get("location_setting") == "Co-located with School":
         r["school_based"] = True
+    if _DISABILITY_FAMILIES.search(" ".join([t] + list(s.get("populations_served") or []))):
+        r["child_disability"] = True
     lims = [int(x) for x in _CHILD_LIMIT.findall(t)]
     if lims:
         r["child_under"] = max(lims)
@@ -243,6 +246,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
               or (lim["pregnancy_ok"] and p.get("pregnancy_status") == "pregnant"))
         if not ok:
             return "skip", f"for families with a child under {lim['child_under']}"
+    if lim.get("child_disability") and p.get("child_special_health_needs") != "yes":
+        return "skip", "for parents of a child with a disability"
     if lim.get("school_based"):  # we don't know which school the children attend
         return "skip", "school-based clinic, mainly for its own students"
     if lim.get("hen_only") and p.get("hen_referral") not in ("yes", True):
