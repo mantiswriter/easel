@@ -49,7 +49,7 @@
             "Health insurance",
             "Money for bills",
             "Child care",
-            "Rides to appointments",
+            "Rides (to appointments, work or errands)",
             "Diapers and baby supplies",
             "Heat or electric bills",
             "Phone or internet",
@@ -66,11 +66,14 @@
             "Trouble paying for basics, budgeting or free tax help",
             "Legal help",
             "Clothing or household items",
+            "Repairs or safety problems at home",
+            "Nothing right now",
             "Prefer not to answer"
           ],
           "why": "So we show you the help you asked for first.",
           "affects": "order of results only",
-          "ask_if": "always"
+          "ask_if": "always",
+          "note_for_navigator": "'Nothing right now' (none_right_now) is a real answer, not missing info, and is different from 'Prefer not to answer'. It can't be picked together with other needs."
         }
       ]
     },
@@ -185,6 +188,21 @@
           "ask_if": "always"
         },
         {
+          "id": "financial_strain",
+          "field": "financial_strain",
+          "text": "How hard is it for you to pay for the very basics like food, housing, medical care, and heating? Would you say it is very hard, somewhat hard, or not hard at all?",
+          "answers": {
+            "very_hard": "Very hard",
+            "somewhat_hard": "Somewhat hard",
+            "not_hard": "Not hard at all",
+            "declined": "Prefer not to answer"
+          },
+          "why": "So we can show help with money and bills first.",
+          "affects": "order of results only",
+          "ask_if": "'Money for bills' not already picked",
+          "wording_source": "AHC HRSN financial strain item, used as published (Hall et al., 'Race and Financial Strain are Independent Correlates of Sleep in Midlife Women: The SWAN Sleep Study', Sleep 2009). Positive (screened need financial_strain) if very hard or somewhat hard. AHC HRSN Screening Tool citation table, CMS (cms.gov/priorities/innovation/media/document/ahcm-screening-tool-citation): use outside the AHC Model is allowed 'as long as they cite the item appropriately'; no notification required."
+        },
+        {
           "id": "hvs_worried_food",
           "field": "hvs_worried_food",
           "text": "In the last 12 months, did you worry that your food would run out before you got money to buy more? Was that often true, sometimes true, or never true?",
@@ -239,15 +257,66 @@
           "wording_source": "Our own wording. The answer categories follow the McKinney-Vento definition used by Head Start ('sharing the housing of other persons due to loss of housing, economic hardship, or a similar reason'). We did not copy PRAPARE's housing item: its use requires notifying NACHC first."
         },
         {
+          "id": "rent_late_12mo",
+          "field": "rent_late_12mo",
+          "text": "In the last 12 months, was there a time you could not pay your rent or mortgage on time?",
+          "answers": {
+            "yes": "Yes",
+            "no": "No",
+            "not_applicable": "I don't pay rent or a mortgage",
+            "declined": "Prefer not to answer"
+          },
+          "why": "Some programs help with back rent and can stop an eviction.",
+          "affects": "order of results only",
+          "ask_if": "housing_status is stable or at_risk, and 'A safe place to live' not already picked",
+          "wording_source": "Our own wording, written for this survey."
+        },
+        {
+          "id": "home_problems",
+          "field": "home_problems",
+          "type": "multi",
+          "text": "Think about the place you live. Do you have problems with any of the following? Pick all that apply.",
+          "answers": {
+            "pests": "Pests such as bugs, ants, or mice",
+            "mold": "Mold",
+            "lead": "Lead paint or pipes",
+            "no_heat": "Lack of heat",
+            "stove": "Oven or stove not working",
+            "smoke_alarm": "Smoke detectors missing or not working",
+            "water_leaks": "Water leaks",
+            "none": "None of the above",
+            "declined": "Prefer not to answer"
+          },
+          "why": "Some programs fix homes for free, and lead or no heat can harm a baby.",
+          "affects": "order of results only",
+          "ask_if": "housing_status is not shelter or no_steady_place",
+          "wording_source": "AHC HRSN living situation item 2, used as published (Nuruzzaman et al., 'Making the Social Determinants of Health a Routine Part of Medical Care', J Health Care Poor Underserved 2015). Any answer other than none/declined adds screened need home_repair_safety. AHC HRSN Screening Tool citation table, CMS (cms.gov/priorities/innovation/media/document/ahcm-screening-tool-citation): use outside the AHC Model is allowed 'as long as they cite the item appropriately'; no notification required.",
+          "note_for_navigator": "If lead is picked and there is a child under 6 or a pregnancy, mention that a doctor can order a blood lead test."
+        },
+        {
           "id": "transport_barrier",
           "field": "transport_barrier",
-          "text": "In the last 12 months, did you miss a doctor visit or other trip you needed because you had no ride?",
+          "text": "In the last 12 months, did you miss a doctor visit or get your medicine late because you had no ride?",
           "answers": [
             "yes",
             "no",
             "declined"
           ],
           "why": "Apple Health can cover rides to medical visits. Many people don't know this.",
+          "affects": "order of results only",
+          "ask_if": "'Rides' not already picked",
+          "wording_source": "Our own wording. PRAPARE's transportation item needs NACHC notification before use, so we did not copy it."
+        },
+        {
+          "id": "transport_barrier_daily",
+          "field": "transport_barrier_daily",
+          "text": "In the last 12 months, did you miss work, school, or a trip for things you need, like groceries, because you had no ride?",
+          "answers": [
+            "yes",
+            "no",
+            "declined"
+          ],
+          "why": "Some places give free or low-cost bus passes and rides.",
           "affects": "order of results only",
           "ask_if": "'Rides' not already picked",
           "wording_source": "Our own wording. PRAPARE's transportation item needs NACHC notification before use, so we did not copy it."
@@ -457,6 +526,29 @@
           "why": "It matters only for Basic Food and cash help. We never share it.",
           "affects": "eligibility (Basic Food, PWA, TANF only)",
           "ask_if": "only if the answer could change a result; always last"
+        }
+      ]
+    },
+    {
+      "id": "follow_up",
+      "title": "How you want help",
+      "questions": [
+        {
+          "id": "followup_preference",
+          "field": "followup_preference",
+          "text": "How would you like to get help with this?",
+          "answers": {
+            "navigator_call": "I'd like someone to call me",
+            "text": "Text me the next steps",
+            "client_calls": "I'll call the places myself",
+            "self_serve_online": "I'll look online myself",
+            "declined": "Prefer not to answer"
+          },
+          "why": "So we follow up the way that works for you.",
+          "affects": "follow-up only; never eligibility or order",
+          "ask_if": "help_wanted is not none_right_now",
+          "wording_source": "Our own wording.",
+          "note_for_navigator": "Ask for a phone number only in a real deployment. This project stores no real contact details."
         }
       ]
     },
