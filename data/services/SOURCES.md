@@ -28,7 +28,7 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [`commerce_liheap`](https://www.commerce.wa.gov/community-opportunities/liheap/) LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page) | WA Department of Commerce; each local agency | **PASS** | 30  | 2026-12-05 | Public state web page and agency pages (facts: agency names, phones, addresses, hours). Attribute WA Commerce. | Commerce page last updated 2026-11-18; agency pages read 2026-12-05. Re-check each heating season (October). |
 | [`dshs_cso`](https://www.dshs.wa.gov/office-locations) DSHS Community Services Office locations | WA Department of Social and Health Services | **PASS** | 51  | 2026-12-05 | Public state web page (facts: office names, addresses, phone, hours, coordinates). Attribute WA DSHS. | Read 2026-12-05 from the locator (Service = Community Services Office) and each office's own page. |
 | [`statewide_lines`](manual/statewide_lines.csv) Statewide program lines (see data/services/manual/statewide_lines.csv) | Each row cites its own official page | **PASS** | 2  | 2026-12-05 | Facts from each row's official page | Manual. Re-check rows older than 180 days. |
-| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 864  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
+| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 890  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
 
 ## What each check found
 
@@ -176,3 +176,32 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [Free crib programs in Washington]() | No Washington crib program with its own current page found; cribs stay a known gap. |
 | [Raising Girls]() | School-age youth program, not perinatal or parenting support. |
 | [WSDOT transportation provider directory (PDF)]() | Lists staff personal contacts; reason from earlier rounds stands even though PDFs can now be checked. |
+| [Northwest Harvest and Second Harvest food finders]() | JavaScript map apps with no reuse terms; used for discovery only, each pantry added from its lead agency's or its own page. |
+| [Second Harvest mobile markets]() | Date-specific one-off events, not standing sites. |
+| [Tri-Cities Food Bank (Benton and Franklin pantries)]() | Site failed TLS certificate check at fetch time; not fetched. Benton County food stays a known gap. |
+| [WSDA COVID-era preferred food sites PDF]() | Dated 2021; outdated. |
+| [Blue Mountain Action Council Walla Walla food flyer (PDF)]() | Pantry names do not extract from the PDF, so nothing could be quoted. |
+| [Food banks in Adams, Asotin, Columbia and Garfield counties (Othello, Clarkston, Dayton, Pomeroy)]() | Found only via 2-1-1, DOH (211-licensed), third-party directories and news; no page of their own and listings disagree on hours. Known gap; their lead agency (Blue Mountain Action Council / Second Harvest) does not list them. |
+| [Odessa Record, Daily World, Skamokawa Eagle, Columbia Basin Herald food bank notices]() | News sources, not the provider. |
+| [SUN Bucks (Summer EBT)]() | Seasonal and applications closed now; would need school-age child gating. |
+| [Kalispel Kupboard, Colville Tribes meal sites, Shoalwater, Quinault, Queets, Taholah, Squaxin and Nespelem food banks]() | Tribal programs are link-only (data sovereignty). |
+| [Rock Island and Waterville food bank phones; Harvest Celebration Church dinner]() | Contacts look like personal cell or home lines; dropped (rows kept without phone where an address and hours exist). |
+| [Trinity UMC Second Helping (Colville)]() | For unhoused youth only. |
+| [Connections Recovery Cafe]() | For people in recovery only. |
+| [Senior-only and paid meals (Hub Senior Center, Northport Bible dinner, Skagit and Grays Harbor senior centers, FISH Senior Nutrition)]() | Seniors only or paid; not for pregnant or postpartum clients in general. |
+| [Saints Pantry Food Bank (Shelton) on the Coastal Harvest list]() | Listed address is a copy of another agency's address; not used. |
+| [Lewis County food banks without hours or phone (HUB-City, Pe Ell, SOMMA, Toledo, Winlock-Vader, White Pass)]() | Coastal Harvest list gives no hours or phone; not actionable, left out. |
+| [Grays Harbor College Harbor Landing pantry]() | For students. |
+| [Community Covenant Food Bank (Clear Lake)]() | No address; by appointment through another agency. |
+| [Port Angeles Food Bank market hours]() | Row already exists from an earlier source; hours not changed this round. |
+| [Yakima Valley Farm Workers Clinic pages (Toppenish dental, behavioral health, NCAC)](https://www.yvfwc.com/) | The site refuses automated requests (HTTP 403), so quotes cannot be checked; its Toppenish clinic stays as the HRSA record. NCAC housing and classes were taken from the Yakima County resource list instead. |
+| [Astria Toppenish Hospital maternity](https://www.astria.health/) | Labor and delivery closed in January 2023; no current prenatal, lactation or birth class page for Toppenish. Nearest birth center is Sunnyside (about 28 km), outside the 10-mile check. |
+| [Pahto Public Passage (Yakama Nation transit) and Yakama Nation food distribution]() | Tribal programs are link-only (data sovereignty); the transit contact page also returned 404. |
+| [Noah's Ark shelter address (Wapato) and Iniitnu't winter shelter (Toppenish)]() | No shelter addresses; Noah's Ark day services kept without an address. |
+| [Lower Valley Community Resource Guide (YVCC PDF)](https://www.yvcc.edu/) | robots.txt disallows fetching. |
+| [FUSION Federal Way housing](https://fusionhousing.org/) | Page came back in an encoding the checker cannot read; nothing to quote. |
+| [St. Theresa's emergency services (Federal Way)](https://www.sttheresafw.org/) | The parish site no longer describes the rent, utility and motel help the city list names. |
+| [MSC Baby Cupboard (diapers) and Federal Way Senior Center food bank]() | Diapers found only in 2-1-1 or county directory listings; the senior center food bank is for seniors. |
+| [City of Federal Way 'Guide to Human Services' PDF]() | Undated older guide; the city's current Where to Find Help page and providers' own pages used instead. |
+| [East African Community Services, Vietnamese Friendship Association, Seattle utility discount program, SPL hotspot lending, NeighborCare Rainier Beach, ICHS Holly Park]() | Site unreachable (DNS failure, refused connection) or page not found (404) at fetch time; nothing to quote. |
+| [KWA staff direct lines]() | Personal staff numbers dropped; main office line used. |

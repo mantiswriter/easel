@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-218 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+233 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -72,6 +72,13 @@ EDGE-207 to 218 (round 9) ask for food in rural towns that had no food site of t
 Republic, Davenport, Goldendale, Port Townsend, Friday Harbor, Cathlamet, Omak, Waterville and Newport (most with no
 car), plus Spanish with diapers in Ellensburg (FISH, translators sometimes) and a halal diet in Mount Vernon. Each must
 get a pick that hands out food. Many new food rows have no map point, so their distance is approximate.
+
+EDGE-219 to 233 (round 10) cover three ZIP codes: Rainier Valley 98118 (Somali and Eritrean community picks, dental,
+reduced bus fare, a computer, Vietnamese food), Federal Way 98003 (food with no car, Korean citizenship help, a
+Ukrainian parolee, a Pacific Islander family, rent help) and Toppenish 98948 (Spanish food, GED, free bus, housing, and
+prenatal care, which has no site within 18 miles). Since round 10 a site for a broader group (East African, communities
+of color) gets a smaller bonus than one for the exact community chosen, so it no longer pushes out a site in the
+person's language; EDGE-56 now checks for a Chinese-speaking pick instead of a broad "families of color" group.
 
 - Per-profile checks are in `personas_src.py` (`expect`): needs that must be met (or met directly), tags and
   programs that must not appear, and fit or language a pick must have.

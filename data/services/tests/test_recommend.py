@@ -297,6 +297,15 @@ class TestRecommend(unittest.TestCase):
         self.assertNotIn("fs2", ids(dict(p, insurance="private")))
         self.assertIn("fs2", ids(dict(p, insurance="medicaid")))
 
+    def test_zip_service_area(self):
+        # FWCCN serves "ZIP 98003 or 98023 (and parts of 98001 and 98422)": skip a person whose ZIP is elsewhere
+        fw = site("fw", ["food_bank"], eligibility_notes="For ZIP 98003 or 98023 (and parts of 98001 and 98422), income at or below 50%.")
+        self.assertEqual(rc.stated_restrictions(fw)["zips"], {"98003", "98023", "98001", "98422"})
+        p = persona(help_wanted="food")
+        self.assertEqual(rc.evaluate_site(fw, dict(p, zip="98032"), {}, {"food"}, set())[0], "skip")
+        self.assertNotEqual(rc.evaluate_site(fw, dict(p, zip="98003"), {}, {"food"}, set())[0], "skip")
+        self.assertNotEqual(rc.evaluate_site(fw, dict(p, zip=""), {}, {"food"}, set())[0], "skip")  # no ZIP never excludes
+
     def test_stated_area_and_dental_only(self):
         king_only = site("king_only", ["diaper_bank"], lat=47.58, lon=-122.40, service_area=["King"])
         dental = site("Kids Dental Clinic", ["health_center", "primary_care"], lat=47.61, lon=-122.33, county="Kitsap", zip="98312")
@@ -595,6 +604,18 @@ class TestRecommend(unittest.TestCase):
         pm_top = [t for t in r["top"] if t["service_id"] == "pm"][0]
         self.assertEqual(pm_top["needs_met_directly"], [])
         self.assertEqual(pm_top["needs_met"], ["food"])
+
+    def test_broad_community_does_not_push_out_own_language(self):
+        # A site for "East African" people gets a smaller bonus for someone who chose Somali than a site in Somali gets
+        # for language plus need; for someone who chose African it counts in full.
+        ea = site("ea", ["resource_navigation"], culturally_specific_for=["East African Refugees and Immigrants"])
+        so = site("so", ["resource_navigation"], languages=["Somali"], lat=47.62)
+        services = [ea, so]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="health_coverage", language="Somali", community="somali"), services, places)
+        self.assertEqual(r["top"][0]["service_id"], "so")
+        r = rc.recommend(persona(help_wanted="health_coverage", community="african"), services, places)
+        self.assertEqual(r["top"][0]["service_id"], "ea")
 
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)

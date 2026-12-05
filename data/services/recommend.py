@@ -262,6 +262,9 @@ _LGBTQ_NAME = re.compile(r"\b(?:queer|trans|LGBTQ\w*|gender center)\b", re.I)
 _LGBTQ_POP = re.compile(_LGBTQ_TERM + r"|\ballies\b", re.I)
 _HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
 _LANG_ONLY = re.compile(r"\b(Spanish|Russian|Vietnamese|Somali|Chinese|Korean|Ukrainian)-language\b")
+# A service area the provider states as ZIP codes ("For ZIP 98003 or 98023 (and parts of 98001 and 98422)").
+# Partly served ZIPs count as served; a person with no ZIP is never excluded.
+_ZIP_ONLY = re.compile(r"\bfor ZIPs? (\d{5}(?:[^.;]{0,40}?\b\d{5})*)", re.I)
 _DADS_ONLY = re.compile(r"\b(?:fatherhood group|group for dads|for dads-to-be and dads)\b", re.I)
 
 
@@ -297,6 +300,9 @@ def stated_restrictions(s):
         r["pregnancy_ok"] = bool(re.search(r"pregnan", t, re.I))
     if _HEN_ONLY.search(t):
         r["hen_only"] = True  # Housing and Essential Needs referral required (DSHS incapacity criteria)
+    m = _ZIP_ONLY.search(t)
+    if m:
+        r["zips"] = set(re.findall(r"\d{5}", m.group(1)))
     if _DADS_ONLY.search(t):
         r["dads_only"] = True  # intake is for the pregnant or postpartum person
     m = _LANG_ONLY.search(t)
@@ -356,6 +362,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         return "skip", "Housing and Essential Needs clients only"
     if lim.get("dads_only"):
         return "skip", "group for fathers"
+    if lim.get("zips") and p.get("zip") and str(p["zip"])[:5] not in lim["zips"]:
+        return "skip", "serves only ZIP " + ", ".join(sorted(lim["zips"]))
     if lim.get("language_only") and (p.get("language") or "English") != lim["language_only"]:
         return "skip", f"held in {lim['language_only']}"
     if ((s.get("attributes") or {}).get("dshs_category") == "Culturally and Community Specific"
@@ -463,6 +471,18 @@ def person_communities(p):
     return expand_communities({x for x in v if x in COMMUNITIES})
 
 
+def expand_down(codes):
+    """The codes plus every community inside them (African -> Ethiopian, Eritrean, Somali)."""
+    out = set(codes)
+    for k, (_, parent) in COMMUNITIES.items():
+        c = parent
+        while c:
+            if c in codes:
+                out.add(k)
+            c = COMMUNITIES[c][1] if c in COMMUNITIES else None
+    return out
+
+
 def person_disabilities(p):
     """Disability codes the person chose on the optional `disability` question (plus Deaf if they chose the Deaf
     community). Skipped, declined or none = empty. Never inferred from anything else."""
@@ -485,6 +505,7 @@ def recommend(p, services, places, top_n=3):
     lang = p.get("language") or "English"
     want_lgbtq = p.get("lgbtq_affirming") or "no_preference"
     want_comm = person_communities(p)
+    own_comm = {x for x in lst(p.get("community")) if x in COMMUNITIES} if isinstance(p.get("community"), str) else set(p.get("community") or []) & set(COMMUNITIES)
     want_dis = person_disabilities(p)
     cands, excluded = [], defaultdict(lambda: {"sites": 0})
     for s in services:
@@ -535,7 +556,9 @@ def recommend(p, services, places, top_n=3):
             why.append("LGBTQ+ affirming")
         comm = site_communities(s) & want_comm
         if comm:  # a preference: adds points, never removes a site and never lowers one that names no community
-            score += 25
+            # the community the person chose, or one inside it, counts in full; a broader group it belongs to
+            # (East African for Somali, communities of color) counts less, so it does not push out a site in their language
+            score += 25 if site_communities(s) & expand_down(own_comm) else 10
             why.append("run for your community (" + "; ".join(s["culturally_specific_for"]) + ")")
         sdis = site_disabilities(s.get("attributes"))
         pref = bool(comm) + bool(want_dis and sdis & want_dis)  # how many of the person's preferences it matches
