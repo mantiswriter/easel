@@ -27,6 +27,79 @@ def persona(**kw):
     return p
 
 
+class TestBurden(unittest.TestCase):
+    def test_unknown_is_not_easy(self):
+        from lib import burden
+        r = burden.apply(site("x", ["food_bank"]))
+        self.assertEqual(r["burden_score"], 0)
+        self.assertEqual(r["access_badges"], [])
+        self.assertEqual(r["burden_inputs"]["walk_in"]["value"], "unknown")
+        r = burden.apply(site("y", ["food_bank"], access_mode="walk_in", id_required="no", cost="free",
+                              hours="Saturdays and Sundays, 5:30 pm"))
+        self.assertEqual(set(r["access_badges"]), {"Walk-in, no appointment", "No ID needed", "Free or sliding fee",
+                                                   "Evening or weekend hours"})
+        self.assertEqual(r["burden_score"], round(100 * 4 / 7))
+        for h, want in [("24 hours/week", "unknown"), ("Wed 2-5 pm", "unknown"), ("Mon 9am-3pm; closed Sat, Sun", "unknown"),
+                        ("Wed 12pm-7pm", "yes"), ("Saturday 9 am-1 pm", "yes"), ("24 hours a day, 7 days a week", "yes"),
+                        ("Thursday 4:00-6:45 pm", "yes")]:
+            self.assertEqual(burden.factors(site("h", ["food_bank"], hours=h))["evening_weekend"][0], want, h)
+        r = burden.apply(site("z", ["food_bank"], access_mode="referral_only"))
+        self.assertEqual(r["burden_inputs"]["walk_in"]["value"], "no")
+
+
+class TestEvidence(unittest.TestCase):
+    def claim(self, **kw):
+        c = {"service_id": "fb", "field": "id_required", "value": "no", "quote": "No ID required.",
+             "url": "https://foodbank.example/visit", "confidence": "high", "_line": 1,
+             "check": {"quote_found": True, "robots_ok": True, "checked_at": "2026-12-04"}}
+        c.update(kw)
+        return c
+
+    def rec(self):
+        return site("fb", ["food_bank"], url="https://www.foodbank.example/")
+
+    def test_accept_only_verified_own_site_claims(self):
+        from lib import evidence
+        cases = [
+            (self.claim(), "no"),
+            (self.claim(check={"quote_found": False, "robots_ok": True}), None),
+            (self.claim(check=None), None),
+            (self.claim(url="https://directory.example/fb"), None),
+            (self.claim(check={"quote_found": True, "robots_ok": False}), None),
+            (self.claim(value="maybe"), None),
+            (self.claim(confidence="low"), None),
+        ]
+        for c, want in cases:
+            r = self.rec()
+            rep = evidence.apply([r], [c])
+            self.assertEqual(r["id_required"], want, c)
+            if want is None and c["confidence"] != "low":
+                self.assertEqual(len(rep["rejected"]), 1, c)
+
+    def test_low_confidence_kept_as_pending_evidence(self):
+        from lib import evidence
+        r = self.rec()
+        rep = evidence.apply([r], [self.claim(confidence="low")])
+        self.assertEqual(rep["pending_review"], 1)
+        self.assertTrue(r["evidence"]["id_required"][0]["needs_human_review"])
+
+    def test_list_merge_and_no_overwrite(self):
+        from lib import evidence
+        r = self.rec()
+        r["cost"] = "sliding_scale"
+        evidence.apply([r], [self.claim(field="languages", value=["Spanish", "Somali"], quote="Hablamos español"),
+                             self.claim(field="cost", value="free", quote="free")])
+        self.assertEqual(r["languages"], ["Spanish", "Somali"])
+        self.assertEqual(r["cost"], "sliding_scale")  # source value wins
+        r2 = evidence.strip_applied(r)
+        self.assertEqual(r2["languages"], [])
+
+    def test_quote_normalizer(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "evidence"))
+        import check
+        self.assertIn(check.norm("We don’t   ask for ID"), check.page_text(b"<p>We don&#8217;t <b>ask</b>\n for ID</p>"))
+
+
 class TestRecommend(unittest.TestCase):
     def setUp(self):
         self.services = [
@@ -65,6 +138,15 @@ class TestRecommend(unittest.TestCase):
         self.assertNotIn("aian", ids)
         self.assertIn("line", ids)
         self.assertIn("childcare", r["no_eligible_site"])
+
+    def test_survivor_services_only_with_safety_need(self):
+        dv = site("dv", ["domestic_violence", "emergency_shelter"], cost="free")
+        services = self.services + [dv]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="housing"), services, places)
+        self.assertNotIn("dv", [t["service_id"] for t in r["top"]])
+        r = rc.recommend(persona(help_wanted="housing", risk_factors="intimate_partner_violence"), services, places)
+        self.assertEqual(r["top"][0]["service_id"], "dv")
 
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)

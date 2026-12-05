@@ -117,7 +117,7 @@ def normalize(raw_dir):
             address=street, city=f.get("city") or "Seattle", zip=norm_zip(f.get("zip")),
             service_area=["King"],
             phone=phone,
-            url=norm_url(f.get("website")) or it.get("link"),
+            url=norm_url((f.get("website") or "").split(" ")[0] or None) or it.get("link"),
             source_id=SOURCE["id"],
             source_record_id=str(it.get("id")),
             source_url=it.get("link") or SOURCE["url"],
