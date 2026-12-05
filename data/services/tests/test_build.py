@@ -209,6 +209,16 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertTrue(all({"program_id": "nurse_family_partnership", "relation": "delivers"} in r["programs"]
                             for r in nfp))
 
+    def test_efap_leads(self):
+        efap = {r["name"]: r for r in self.ids("wsda_efap_leads")}
+        bmac = efap["Blue Mountain Action Council"]
+        self.assertEqual(bmac["service_area"], ["Asotin", "Columbia", "Garfield", "Walla Walla"])
+        self.assertEqual((bmac["phone"], bmac["url"]), ("(509) 529-4980", "https://www.bmacww.org"))
+        skagit = efap["Skagit County Community Action Agency"]
+        self.assertEqual(skagit["org"], "Community Action of Skagit County")
+        self.assertIsNone(skagit["address"])  # PO Box is not a site address
+        self.assertEqual(efap["South King County Food Coalition"]["service_area"], ["King"])
+
     def test_gap_sources(self):
         liheap = self.ids("commerce_liheap")
         covered = {c for r in liheap for c in r["service_area"]}
