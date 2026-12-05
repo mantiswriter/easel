@@ -188,7 +188,7 @@
     ]
    }
   ],
-  "n_candidates": 1089,
+  "n_candidates": 1085,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -356,7 +356,7 @@
     ]
    },
    {
-    "sites": 13,
+    "sites": 12,
     "program": "early_head_start",
     "reason": "Income $8440 > 130% FPL $4190.",
     "rule_ids": [
@@ -383,7 +383,7 @@
     ]
    }
   ],
-  "n_candidates": 500,
+  "n_candidates": 489,
   "unmet_needs": [
    "safety"
   ],
@@ -559,7 +559,7 @@
     ]
    }
   ],
-  "n_candidates": 164,
+  "n_candidates": 163,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -728,7 +728,7 @@
     ]
    }
   ],
-  "n_candidates": 102,
+  "n_candidates": 101,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -890,7 +890,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1381,
+  "n_candidates": 1339,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1004,8 +1004,8 @@
     "score": 159.3
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-040134",
-    "name": "Everett High School",
+    "service_id": "hrsa_health_centers:BPS-H80-003011",
+    "name": "Everett-North Clinic",
     "org": "Community Health Center Of Snohomish County",
     "sector": null,
     "why": "you qualify for help with child health, health coverage; sliding fee",
@@ -1022,16 +1022,16 @@
      "apple_health_pregnancy: eligible_now",
      "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.4,
+    "distance_km": 1.5,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "2416 Colby Ave, Everett",
-    "phone": "(425) 385-4400",
-    "url": "https://www.chcsno.org",
-    "hours": "37.5 hours/week",
+    "address": "1424 Broadway, Everett",
+    "phone": "(425) 789-2000",
+    "url": "https://chcsno.org",
+    "hours": "63 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -1048,7 +1048,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 96.1
+    "score": 95.3
    }
   ],
   "excluded": [
@@ -1071,7 +1071,7 @@
     ]
    }
   ],
-  "n_candidates": 603,
+  "n_candidates": 591,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1226,7 +1226,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 245,
+  "n_candidates": 243,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1394,7 +1394,7 @@
     ]
    }
   ],
-  "n_candidates": 1376,
+  "n_candidates": 1330,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1549,7 +1549,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1364,
+  "n_candidates": 1322,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1703,7 +1703,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 916,
+  "n_candidates": 894,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1882,51 +1882,97 @@
   ],
   "top": [
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with food, housing, money; free",
+    "service_id": "dshs_cso:672a9c346d41",
+    "name": "Belltown Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you asked for help with food, money; not eligible for tanf, pregnant women assistance; may cost money; free",
     "needs_met": [
      "food",
-     "housing",
-     "money",
-     "utilities"
+     "money"
     ],
     "needs_met_directly": [
      "food",
-     "housing",
-     "money",
-     "utilities"
+     "money"
     ],
     "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 15.7,
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: needs_review"
+    ],
+    "distance_km": 0.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "2106 2nd Ave, Seattle",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 157.5
+   },
+   {
+    "service_id": "commerce_coordinated_entry:9e4d41a07d60",
+    "name": "North King County: Solid Ground - North Seattle",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 0.9,
     "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
+    "address": "1501 N 45th St, Seattle",
+    "phone": "(206) 694-6833",
+    "url": null,
     "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 146.1
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 144.3
    },
    {
     "service_id": "hca_nemt_brokers:481902ec14ea",
@@ -1971,54 +2017,6 @@
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
     "score": 111.4
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-004690",
-    "name": "ICHS - International District Medical & Dental Clinic",
-    "org": "International Community Health Services",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; staff speak Russian; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 1.9,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "720 8th Ave S, Seattle",
-    "phone": "(206) 788-3700",
-    "url": "https://www.ichs.com",
-    "hours": "60 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee",
-     "staff speak Russian"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 110.0
    }
   ],
   "excluded": [
@@ -2041,7 +2039,7 @@
     ]
    }
   ],
-  "n_candidates": 1362,
+  "n_candidates": 1317,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -2216,7 +2214,7 @@
     ]
    }
   ],
-  "n_candidates": 1165,
+  "n_candidates": 1120,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2237,8 +2235,8 @@
   ],
   "top": [
    {
-    "service_id": "hrsa_health_centers:BPS-H80-040134",
-    "name": "Everett High School",
+    "service_id": "hrsa_health_centers:BPS-H80-003011",
+    "name": "Everett-North Clinic",
     "org": "Community Health Center Of Snohomish County",
     "sector": null,
     "why": "you asked for help with health coverage; sliding fee",
@@ -2255,16 +2253,16 @@
      "apple_health_pregnancy: eligible_now",
      "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.4,
+    "distance_km": 1.5,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "2416 Colby Ave, Everett",
-    "phone": "(425) 385-4400",
-    "url": "https://www.chcsno.org",
-    "hours": "37.5 hours/week",
+    "address": "1424 Broadway, Everett",
+    "phone": "(425) 789-2000",
+    "url": "https://chcsno.org",
+    "hours": "63 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -2281,7 +2279,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 166.1
+    "score": 165.3
    },
    {
     "service_id": "statewide_lines:6e8e5d662284",
@@ -2377,7 +2375,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 599,
+  "n_candidates": 587,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2493,28 +2491,32 @@
     "score": 217.9
    },
    {
-    "service_id": "nppes_perinatal:1417091638",
-    "name": "Bellingham Birth Center, Inc, Ps",
-    "org": null,
+    "service_id": "doh_wic_clinics:238",
+    "name": "Sea Mar CHC-Downtown Bellingham",
+    "org": "Sea Mar Comm Health Centers",
     "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
+    "why": "your answers suggest food",
     "needs_met": [
-     "pregnancy_and_parenting_support"
+     "baby_supplies",
+     "food"
     ],
     "needs_met_directly": [
-     "pregnancy_and_parenting_support"
+     "baby_supplies",
+     "food"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 2.4,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "2430 Cornwall Ave, Bellingham",
-    "phone": "(360) 752-2229",
-    "url": null,
+    "address": "1764 Iowa St, Bellingham",
+    "phone": "(360) 778-4280",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -2529,9 +2531,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1417091638",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 150.0
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 118.2
    }
   ],
   "excluded": [
@@ -2562,7 +2564,7 @@
     ]
    }
   ],
-  "n_candidates": 154,
+  "n_candidates": 148,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2737,7 +2739,7 @@
     ]
    }
   ],
-  "n_candidates": 837,
+  "n_candidates": 805,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -2899,7 +2901,7 @@
   ],
   "excluded": [
    {
-    "sites": 7,
+    "sites": 6,
     "program": "wic",
     "reason": "Income $8180 > $4212 for 3.",
     "rule_ids": [
@@ -3423,7 +3425,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 166,
+  "n_candidates": 162,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3579,7 +3581,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 172,
+  "n_candidates": 171,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3740,7 +3742,7 @@
     ]
    }
   ],
-  "n_candidates": 106,
+  "n_candidates": 105,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3850,46 +3852,50 @@
     "score": 107.8
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with housing; free",
+    "service_id": "statewide_lines:6e8e5d662284",
+    "name": "Paid Family and Medical Leave customer care",
+    "org": "WA Employment Security Department",
+    "sector": "government",
+    "why": "you qualify for help with money, time off work; free",
     "needs_met": [
-     "housing",
-     "money"
+     "money",
+     "time_off_work"
     ],
     "needs_met_directly": [
-     "housing",
-     "money"
+     "money",
+     "time_off_work"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 23.8,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "eligible_now",
+    "programs": [
+     "paid_family_leave: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
+    "address": null,
+    "phone": "(833) 717-2273",
+    "url": "https://paidleave.wa.gov/",
+    "hours": "Mon-Fri 8:30am-4:30pm (closed holidays)",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
     "burden_score": 29,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
+    "source_url": "https://paidleave.wa.gov/get-help/",
+    "source_name": "Hand-checked entry from https://paidleave.wa.gov/get-help/",
     "score": 87.9
    }
   ],
@@ -3929,8 +3935,10 @@
     ]
    }
   ],
-  "n_candidates": 1246,
-  "unmet_needs": [],
+  "n_candidates": 1201,
+  "unmet_needs": [
+   "housing"
+  ],
   "no_eligible_site": []
  },
  {
@@ -3999,8 +4007,8 @@
     "score": 226.9
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-040134",
-    "name": "Everett High School",
+    "service_id": "hrsa_health_centers:BPS-H80-003011",
+    "name": "Everett-North Clinic",
     "org": "Community Health Center Of Snohomish County",
     "sector": null,
     "why": "you qualify for help with child health, health coverage; sliding fee",
@@ -4017,16 +4025,16 @@
      "apple_health_pregnancy: eligible_now",
      "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.4,
+    "distance_km": 1.5,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "2416 Colby Ave, Everett",
-    "phone": "(425) 385-4400",
-    "url": "https://www.chcsno.org",
-    "hours": "37.5 hours/week",
+    "address": "1424 Broadway, Everett",
+    "phone": "(425) 789-2000",
+    "url": "https://chcsno.org",
+    "hours": "63 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -4043,7 +4051,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 96.1
+    "score": 95.3
    },
    {
     "service_id": "statewide_lines:e3d3a26ed7bf",
@@ -4109,7 +4117,7 @@
     ]
    }
   ],
-  "n_candidates": 603,
+  "n_candidates": 591,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4276,7 +4284,7 @@
     ]
    }
   ],
-  "n_candidates": 1401,
+  "n_candidates": 1355,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -4460,7 +4468,7 @@
     ]
    }
   ],
-  "n_candidates": 42,
+  "n_candidates": 41,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4530,8 +4538,8 @@
     "score": 216.9
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-040134",
-    "name": "Everett High School",
+    "service_id": "hrsa_health_centers:BPS-H80-003011",
+    "name": "Everett-North Clinic",
     "org": "Community Health Center Of Snohomish County",
     "sector": null,
     "why": "you asked for help with health coverage; sliding fee",
@@ -4548,16 +4556,16 @@
      "apple_health_pregnancy: eligible_now",
      "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.4,
+    "distance_km": 1.5,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "2416 Colby Ave, Everett",
-    "phone": "(425) 385-4400",
-    "url": "https://www.chcsno.org",
-    "hours": "37.5 hours/week",
+    "address": "1424 Broadway, Everett",
+    "phone": "(425) 789-2000",
+    "url": "https://chcsno.org",
+    "hours": "63 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -4574,7 +4582,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 166.1
+    "score": 165.3
    },
    {
     "service_id": "statewide_lines:e3d3a26ed7bf",
@@ -4640,7 +4648,7 @@
     ]
    }
   ],
-  "n_candidates": 615,
+  "n_candidates": 603,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4802,7 +4810,7 @@
     ]
    }
   ],
-  "n_candidates": 208,
+  "n_candidates": 167,
   "unmet_needs": [
    "safety"
   ],
@@ -4958,7 +4966,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1245,
+  "n_candidates": 1200,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5121,7 +5129,7 @@
     ]
    }
   ],
-  "n_candidates": 1463,
+  "n_candidates": 1417,
   "unmet_needs": [
    "housing"
   ],
@@ -5143,8 +5151,8 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "hrsa_health_centers:BPS-H80-031733",
-    "name": "HealthPoint TAF@Saghalie Campus Health Center",
+    "service_id": "hrsa_health_centers:BPS-H80-000388",
+    "name": "HealthPoint Federal Way",
     "org": "Healthpoint",
     "sector": null,
     "why": "you asked for help with health coverage; LGBTQ+ affirming; not eligible for apple health pregnancy, apple health kids; may cost money; sliding fee",
@@ -5159,15 +5167,15 @@
      "apple_health_pregnancy: not_eligible",
      "apple_health_kids: not_eligible"
     ],
-    "distance_km": 16.7,
+    "distance_km": 18.4,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "33914 19th Ave SW, Federal Way",
-    "phone": "(425) 277-1311",
-    "url": null,
+    "address": "33431 13th Pl S, Federal Way",
+    "phone": "(253) 874-7634",
+    "url": "https://www.healthpointchc.org",
     "hours": "40 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
@@ -5185,7 +5193,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 163.9
+    "score": 162.6
    },
    {
     "service_id": "dcyf_child_care:128201",
@@ -5334,7 +5342,7 @@
     ]
    }
   ],
-  "n_candidates": 481,
+  "n_candidates": 467,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5490,7 +5498,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 877,
+  "n_candidates": 855,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5657,7 +5665,7 @@
     ]
    }
   ],
-  "n_candidates": 166,
+  "n_candidates": 165,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5816,7 +5824,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 260,
+  "n_candidates": 258,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6304,7 +6312,7 @@
     ]
    }
   ],
-  "n_candidates": 1240,
+  "n_candidates": 1200,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6466,7 +6474,7 @@
     ]
    }
   ],
-  "n_candidates": 1084,
+  "n_candidates": 1044,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6628,7 +6636,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 620,
+  "n_candidates": 605,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6778,7 +6786,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1205,
+  "n_candidates": 1160,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6930,7 +6938,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1364,
+  "n_candidates": 1322,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7088,7 +7096,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 195,
+  "n_candidates": 160,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7250,7 +7258,7 @@
     ]
    }
   ],
-  "n_candidates": 1334,
+  "n_candidates": 1293,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7394,7 +7402,7 @@
   ],
   "excluded": [
    {
-    "sites": 13,
+    "sites": 12,
     "program": "early_head_start",
     "reason": "Income $6440 > 130% FPL $2344.",
     "rule_ids": [
@@ -7751,7 +7759,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1350,
+  "n_candidates": 1305,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7912,7 +7920,7 @@
     ]
    }
   ],
-  "n_candidates": 1379,
+  "n_candidates": 1333,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8064,7 +8072,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 96,
+  "n_candidates": 95,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8218,7 +8226,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1338,
+  "n_candidates": 1297,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8239,8 +8247,8 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "hrsa_health_centers:BPS-H80-024577",
-    "name": "CVCH Orchard Middle School Health Center",
+    "service_id": "hrsa_health_centers:BPS-H80-019749",
+    "name": "CVCH New Path",
     "org": "Columbia Valley Community Health",
     "sector": null,
     "why": "you asked for help with child health; sliding fee",
@@ -8257,16 +8265,16 @@
      "apple_health_pregnancy: not_eligible",
      "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.2,
+    "distance_km": 0.6,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "1024 Orchard Ave, Wenatchee",
-    "phone": "(509) 662-6000",
+    "address": "819 N Miller St, Ste 1B, Wenatchee",
+    "phone": "(509) 664-4592",
     "url": "https://www.cvch.org",
-    "hours": "5 hours/week",
+    "hours": "40 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -8283,7 +8291,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 166.0
+    "score": 165.2
    },
    {
     "service_id": "dcyf_child_care:1703183",
@@ -8421,7 +8429,7 @@
     ]
    }
   ],
-  "n_candidates": 64,
+  "n_candidates": 53,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -8490,49 +8498,47 @@
     "score": 104.2
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "your answers suggest housing; free",
+    "service_id": "commerce_coordinated_entry:8cf1d48b1cc9",
+    "name": "Centralized Intake",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest housing",
     "needs_met": [
-     "food",
-     "housing",
-     "utilities"
+     "housing"
     ],
     "needs_met_directly": [
-     "food",
-     "housing",
-     "utilities"
+     "housing"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 18.4,
-    "distance_precision": "city",
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 4.5,
+    "distance_precision": "county",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
+    "address": "n/a",
+    "phone": "(360) 862-4357",
+    "url": "https://snohomishcountywa.gov/2238/Coordinated-Entry",
     "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 104.1
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 101.6
    },
    {
     "service_id": "doh_wic_clinics:136",
@@ -8590,7 +8596,7 @@
     ]
    }
   ],
-  "n_candidates": 898,
+  "n_candidates": 877,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8655,8 +8661,8 @@
     "score": 158.8
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-031733",
-    "name": "HealthPoint TAF@Saghalie Campus Health Center",
+    "service_id": "hrsa_health_centers:BPS-H80-000388",
+    "name": "HealthPoint Federal Way",
     "org": "Healthpoint",
     "sector": null,
     "why": "you qualify for help with child health, health coverage; LGBTQ+ affirming; sliding fee",
@@ -8673,15 +8679,15 @@
      "apple_health_pregnancy: eligible_now",
      "apple_health_kids: eligible_later"
     ],
-    "distance_km": 8.2,
+    "distance_km": 10.8,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "33914 19th Ave SW, Federal Way",
-    "phone": "(425) 277-1311",
-    "url": null,
+    "address": "33431 13th Pl S, Federal Way",
+    "phone": "(253) 874-7634",
+    "url": "https://www.healthpointchc.org",
     "hours": "40 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
@@ -8699,7 +8705,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 110.2
+    "score": 108.3
    },
    {
     "service_id": "curated:e9750400136d",
@@ -8745,7 +8751,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 838,
+  "n_candidates": 806,
   "unmet_needs": [
    "transportation"
   ],
@@ -8932,7 +8938,7 @@
     ]
    }
   ],
-  "n_candidates": 45,
+  "n_candidates": 44,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9091,7 +9097,7 @@
     ]
    }
   ],
-  "n_candidates": 1071,
+  "n_candidates": 1029,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9250,7 +9256,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1442,
+  "n_candidates": 1396,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9426,7 +9432,7 @@
     ]
    }
   ],
-  "n_candidates": 1352,
+  "n_candidates": 1307,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -9724,7 +9730,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 61,
+  "n_candidates": 60,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10055,7 +10061,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 101,
+  "n_candidates": 100,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10208,7 +10214,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 18,
+  "n_candidates": 17,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10375,7 +10381,7 @@
     ]
    }
   ],
-  "n_candidates": 295,
+  "n_candidates": 266,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10529,7 +10535,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 140,
+  "n_candidates": 139,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10681,7 +10687,7 @@
   ],
   "excluded": [
    {
-    "sites": 15,
+    "sites": 14,
     "program": "early_head_start",
     "reason": "Income $8470 > 130% FPL $2960.",
     "rule_ids": [
@@ -10698,7 +10704,7 @@
     ]
    }
   ],
-  "n_candidates": 628,
+  "n_candidates": 627,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10883,7 +10889,7 @@
     ]
    }
   ],
-  "n_candidates": 141,
+  "n_candidates": 140,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11036,7 +11042,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 666,
+  "n_candidates": 665,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11186,7 +11192,7 @@
   ],
   "excluded": [
    {
-    "sites": 37,
+    "sites": 36,
     "program": "wic",
     "reason": "No pregnant, postpartum, infant or under-5 household member.",
     "rule_ids": [
@@ -11540,7 +11546,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 57,
+  "n_candidates": 56,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11695,7 +11701,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 317,
+  "n_candidates": 280,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11875,7 +11881,7 @@
     ]
    }
   ],
-  "n_candidates": 1220,
+  "n_candidates": 1180,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12028,7 +12034,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 137,
+  "n_candidates": 109,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12208,7 +12214,7 @@
     ]
    }
   ],
-  "n_candidates": 1394,
+  "n_candidates": 1348,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12240,9 +12246,7 @@
      "utilities"
     ],
     "needs_met_directly": [
-     "food",
-     "money",
-     "utilities"
+     "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -12392,7 +12396,7 @@
     ]
    }
   ],
-  "n_candidates": 1337,
+  "n_candidates": 1296,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12537,7 +12541,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 959,
+  "n_candidates": 955,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12686,7 +12690,7 @@
   ],
   "excluded": [
    {
-    "sites": 58,
+    "sites": 57,
     "program": "wic",
     "reason": "Income $8220 > $6839 for 6.",
     "rule_ids": [
@@ -12711,7 +12715,7 @@
     ]
    }
   ],
-  "n_candidates": 1287,
+  "n_candidates": 1242,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12868,7 +12872,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 68,
+  "n_candidates": 67,
   "unmet_needs": [
    "food"
   ],
@@ -13043,7 +13047,7 @@
     ]
    }
   ],
-  "n_candidates": 178,
+  "n_candidates": 177,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13200,7 +13204,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 142,
+  "n_candidates": 141,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13368,7 +13372,7 @@
     ]
    }
   ],
-  "n_candidates": 631,
+  "n_candidates": 616,
   "unmet_needs": [
    "housing"
   ],
@@ -13535,7 +13539,7 @@
     ]
    }
   ],
-  "n_candidates": 1364,
+  "n_candidates": 1322,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13556,53 +13560,6 @@
    "food"
   ],
   "top": [
-   {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with money, utilities; free",
-    "needs_met": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "needs_met_directly": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 49.3,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 147.9
-   },
    {
     "service_id": "dshs_cso:c9114a5d9190",
     "name": "Federal Way Community Services Office",
@@ -13695,6 +13652,50 @@
     "source_url": "https://mschelps.org/ill_resources/energy-assistance/",
     "source_name": "LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page)",
     "score": 151.4
+   },
+   {
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
+    "sector": "nonprofit",
+    "why": "your answers suggest emotional support",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "perinatal_support_wa: likely_fit"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 101.4
    }
   ],
   "excluded": [
@@ -13708,10 +13709,8 @@
     ]
    }
   ],
-  "n_candidates": 1381,
-  "unmet_needs": [
-   "emotional_support"
-  ],
+  "n_candidates": 1339,
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -13885,7 +13884,7 @@
     ]
    }
   ],
-  "n_candidates": 178,
+  "n_candidates": 177,
   "unmet_needs": [
    "money"
   ],
@@ -14041,7 +14040,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 37,
+  "n_candidates": 36,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14196,7 +14195,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 142,
+  "n_candidates": 141,
   "unmet_needs": [
    "housing"
   ],
@@ -14388,7 +14387,7 @@
     ]
    }
   ],
-  "n_candidates": 100,
+  "n_candidates": 99,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14554,7 +14553,7 @@
     ]
    }
   ],
-  "n_candidates": 238,
+  "n_candidates": 232,
   "unmet_needs": [
    "food"
   ],
@@ -14719,7 +14718,7 @@
     ]
    }
   ],
-  "n_candidates": 100,
+  "n_candidates": 99,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14878,7 +14877,7 @@
     ]
    }
   ],
-  "n_candidates": 119,
+  "n_candidates": 113,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14898,53 +14897,6 @@
    "food"
   ],
   "top": [
-   {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with housing; free",
-    "needs_met": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "needs_met_directly": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 18.4,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 204.1
-   },
    {
     "service_id": "dcyf_child_care:2151206",
     "name": "Little Discovery Childcare",
@@ -14989,50 +14941,91 @@
     "score": 150.0
    },
    {
-    "service_id": "headstart_locator:153182",
-    "name": "Centrepointe Green",
-    "org": "Edmonds College - Head Start & Early Head Start",
-    "sector": null,
-    "why": "you asked for help with childcare; free",
+    "service_id": "curated:c4873970ccd6",
+    "name": "Global Solidarity Network Seattle",
+    "org": "Global Solidarity Network Seattle",
+    "sector": "mutual_aid",
+    "why": "you asked for help with housing; free",
     "needs_met": [
-     "childcare",
-     "pregnancy_and_parenting_support"
+     "food",
+     "housing",
+     "money",
+     "utilities"
     ],
     "needs_met_directly": [
-     "childcare",
-     "pregnancy_and_parenting_support"
+     "food"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "early_head_start: likely_fit"
-    ],
-    "distance_km": 2.0,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 18.4,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "8600 18th Ave W, Everett",
-    "phone": "(425) 712-9000",
-    "url": null,
+    "address": "Shoreline",
+    "phone": null,
+    "url": "https://gsnseattle.org/",
     "hours": null,
-    "access_mode": null,
+    "access_mode": "appointment",
     "cost": "free",
     "access_badges": [
+     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
-     "walk_in",
-     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
-    "source_name": "Head Start Center Locator (WA)",
-    "score": 149.9
+    "source_url": "https://gsnseattle.org/",
+    "source_name": "Hand-checked entry from https://gsnseattle.org/",
+    "score": 204.1
+   },
+   {
+    "service_id": "commerce_coordinated_entry:8cf1d48b1cc9",
+    "name": "Centralized Intake",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 4.5,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "n/a",
+    "phone": "(360) 862-4357",
+    "url": "https://snohomishcountywa.gov/2238/Coordinated-Entry",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 141.6
    }
   ],
   "excluded": [
@@ -15046,7 +15039,7 @@
     ]
    }
   ],
-  "n_candidates": 922,
+  "n_candidates": 900,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15078,10 +15071,7 @@
      "utilities"
     ],
     "needs_met_directly": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
+     "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -15111,6 +15101,49 @@
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
     "score": 206.1
+   },
+   {
+    "service_id": "commerce_coordinated_entry:9e4d41a07d60",
+    "name": "North King County: Solid Ground - North Seattle",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 0.9,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1501 N 45th St, Seattle",
+    "phone": "(206) 694-6833",
+    "url": null,
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 144.3
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-040622",
@@ -15158,50 +15191,10 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 107.7
-   },
-   {
-    "service_id": "curated:3b25da612847",
-    "name": "Ingersoll Gender Center peer support groups",
-    "org": "Ingersoll Gender Center",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support, health coverage; LGBTQ+ affirming",
-    "needs_met": [
-     "emotional_support",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.9,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Seattle",
-    "phone": null,
-    "url": "https://ingersollgendercenter.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://ingersollgendercenter.org/",
-    "source_name": "Hand-checked entry from https://ingersollgendercenter.org/",
-    "score": 99.3
    }
   ],
   "excluded": [],
-  "n_candidates": 1376,
+  "n_candidates": 1331,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15356,7 +15349,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1338,
+  "n_candidates": 1293,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -15516,7 +15509,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1337,
+  "n_candidates": 1292,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15538,53 +15531,6 @@
    "food"
   ],
   "top": [
-   {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with housing; free",
-    "needs_met": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "needs_met_directly": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 43.8,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 147.9
-   },
    {
     "service_id": "curated:c63cafe14367",
     "name": "Perinatal Support Washington Warm Line",
@@ -15630,47 +15576,90 @@
     "score": 141.4
    },
    {
-    "service_id": "statewide_lines:e3d3a26ed7bf",
-    "name": "Lifeline Support Center (phone and internet discount)",
-    "org": "Universal Service Administrative Company (USAC)",
-    "sector": "government",
-    "why": "you asked for help with phone internet; free",
+    "service_id": "curated:d5e0d049e1e2",
+    "name": "St. Stephen Housing Association family housing",
+    "org": "St Stephen Housing Association",
+    "sector": null,
+    "why": "you asked for help with housing",
     "needs_met": [
-     "phone_internet"
+     "housing"
     ],
-    "needs_met_directly": [],
-    "eligibility": "eligible_now",
-    "programs": [
-     "lifeline: eligible_now"
+    "needs_met_directly": [
+     "housing"
     ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.9,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone",
-     "virtual"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(800) 234-9473",
-    "url": "https://www.lifelinesupport.org/",
-    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "address": "13055 SE 192nd Street, Renton",
+    "phone": "(253) 638-9798",
+    "url": "https://ststephenhousing.org/family-housing-program/",
+    "hours": null,
     "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Evening or weekend hours",
-     "Can start by phone"
-    ],
-    "burden_score": 43,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
-     "no_waitlist"
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.lifelinesupport.org/get-help/",
-    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
-    "score": 159.3
+    "source_url": "https://ststephenhousing.org/family-housing-program/",
+    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
+    "score": 130.2
+   },
+   {
+    "service_id": "doh_wic_clinics:108",
+    "name": "PHSKC-Kent PHC-East Hill",
+    "org": "Public Health Seattle King County",
+    "sector": null,
+    "why": "your answers suggest food",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "baby_supplies",
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 0.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "25742 104th Ave SE, Kent",
+    "phone": "(206) 477-6950",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": "Monday - Friday: 8 am to 5 pm",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 118.8
    }
   ],
   "excluded": [
@@ -15692,8 +15681,9 @@
     ]
    }
   ],
-  "n_candidates": 1354,
+  "n_candidates": 1313,
   "unmet_needs": [
+   "phone_internet",
    "time_off_work"
   ],
   "no_eligible_site": [
@@ -15872,94 +15862,6 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with food, housing; free",
-    "needs_met": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "needs_met_directly": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 23.8,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 87.9
-   },
-   {
-    "service_id": "nppes_perinatal:1285553024",
-    "name": "Fresh Fruit Doula LLC",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "needs_met_directly": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "4527 Rainier Ave S Apt 403s, Seattle",
-    "phone": "(206) 229-5184",
-    "url": null,
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1285553024",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 150.0
-   },
-   {
     "service_id": "doh_wic_clinics:250",
     "name": "PHSKC-Odessa Brown-Othello",
     "org": "Public Health Seattle King County",
@@ -16003,6 +15905,90 @@
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 157.0
+   },
+   {
+    "service_id": "nppes_perinatal:1285553024",
+    "name": "Fresh Fruit Doula LLC",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "4527 Rainier Ave S Apt 403s, Seattle",
+    "phone": "(206) 229-5184",
+    "url": null,
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1285553024",
+    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
+    "score": 150.0
+   },
+   {
+    "service_id": "commerce_coordinated_entry:08216f988c6e",
+    "name": "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 2.5,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Multiple Regional Access Points - see website",
+    "phone": "(206) 245-1026",
+    "url": "https://search.wa211.org/search/65991dfa-4392-5a7e-9d6d-21025dc420e8",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 130.0
    }
   ],
   "excluded": [
@@ -16015,7 +16001,7 @@
     ]
    }
   ],
-  "n_candidates": 1407,
+  "n_candidates": 1361,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16184,7 +16170,7 @@
     ]
    }
   ],
-  "n_candidates": 838,
+  "n_candidates": 806,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16214,9 +16200,7 @@
      "utilities"
     ],
     "needs_met_directly": [
-     "food",
-     "housing",
-     "utilities"
+     "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -16341,7 +16325,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1348,
+  "n_candidates": 1303,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16363,53 +16347,6 @@
    "housing"
   ],
   "top": [
-   {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with utilities; free",
-    "needs_met": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "needs_met_directly": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 29.5,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 195.8
-   },
    {
     "service_id": "doh_wic_clinics:228",
     "name": "Virginia Mason Franciscan Health-Highline",
@@ -16497,6 +16434,51 @@
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
+   },
+   {
+    "service_id": "commerce_liheap:f573ffc89090",
+    "name": "Energy assistance (LIHEAP) - Hopelink",
+    "org": "Hopelink",
+    "sector": null,
+    "why": "you asked for help with utilities",
+    "needs_met": [
+     "utilities"
+    ],
+    "needs_met_directly": [
+     "utilities"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "liheap: likely_fit"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(425) 658-2592",
+    "url": "https://www.hopelink.org/programs/energy/",
+    "hours": "Appointment line and online scheduler 24/7; new appointments open Mondays 9am",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hopelink.org/programs/energy/",
+    "source_name": "LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page)",
+    "score": 142.9
    }
   ],
   "excluded": [
@@ -16510,8 +16492,10 @@
     ]
    }
   ],
-  "n_candidates": 1444,
-  "unmet_needs": [],
+  "n_candidates": 1398,
+  "unmet_needs": [
+   "housing"
+  ],
   "no_eligible_site": []
  },
  {
@@ -16700,7 +16684,7 @@
     ]
    }
   ],
-  "n_candidates": 851,
+  "n_candidates": 819,
   "unmet_needs": [],
   "no_eligible_site": []
  }

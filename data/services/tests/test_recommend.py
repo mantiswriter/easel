@@ -204,6 +204,22 @@ class TestRecommend(unittest.TestCase):
         self.assertIn("hotline", [t["service_id"] for t in r["top"]])
         self.assertNotIn("food", r["unmet_needs"])
 
+    def test_school_clinics_and_mutual_aid_housing(self):
+        sbhc = site("X Middle School Health Center", ["health_center", "primary_care"])
+        sbhc2 = site("sbhc2", ["health_center"], attributes={"location_setting": "Co-located with School"})
+        clinic = site("clinic", ["health_center", "primary_care"], lat=47.65, lon=-122.33)
+        ma = site("ma", ["mutual_aid", "food_bank", "rent_utility_help"], cost="free")
+        shelter = site("shelter", ["emergency_shelter"], lat=47.63, lon=-122.33)
+        services = self.services + [sbhc, sbhc2, clinic, ma, shelter]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="child_health;food;housing", children_ages="0;8"), services, places)
+        ids = [t["service_id"] for t in r["top"]]
+        self.assertNotIn("X Middle School Health Center", ids)
+        self.assertNotIn("sbhc2", ids)
+        self.assertIn("clinic", ids)
+        self.assertIn("shelter", ids)  # mutual aid rent help is indirect, so a shelter still gets the housing slot
+        self.assertNotIn("housing", next((t["needs_met_directly"] for t in r["top"] if t["service_id"] == "ma"), []))
+
     def test_treatment_only_with_substance_use(self):
         sud = site("sud", ["substance_use_treatment", "perinatal_mental_health"])
         services = self.services + [sud]
