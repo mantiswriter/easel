@@ -437,6 +437,9 @@ def recommend(p, services, places, top_n=3):
     # Pick top N spread across needs and kinds of place.
     top, cov_direct, cov_any, kinds = [], set(), set(), set()
     pool = list(cands)
+    # Urgent needs come first when three picks can't cover everything: safety, and housing for someone without a
+    # steady place or at risk of losing one.
+    urgent = (asked | screened) & ({"safety"} | ({"housing"} if p.get("housing_status") in HOMELESS | {"at_risk"} else set()))
     while pool and len(top) < top_n:
         def eff(c):
             # Marginal value: each asked need this pick would newly cover is worth 100, each screened need 60.
@@ -449,7 +452,8 @@ def recommend(p, services, places, top_n=3):
             fu = (d & cov_any) - cov_direct
             fi = set(c["met"]) - d - cov_any
             gain = (100 * len(fd & asked) + 60 * len(fd & screened) + 70 * len(fu & asked) + 42 * len(fu & screened)
-                    + 40 * len(fi & asked) + 24 * len(fi & screened))
+                    + 40 * len(fi & asked) + 24 * len(fi & screened)
+                    + 40 * len((fd | fu) & urgent) + 15 * len(fi & urgent))
             if not gain and d & asked:
                 gain = 30  # a second direct option for something they asked for beats an unasked need,
                 # but not a first (even indirect) option for another asked need (40)

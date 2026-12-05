@@ -2743,6 +2743,49 @@
   ],
   "top": [
    {
+    "service_id": "commerce_coordinated_entry:dfc31d7912d8",
+    "name": "Benton County Department of Human Services",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 5.5,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "7102 W Okanogan Pl Ste 201, Kennewick",
+    "phone": "(509) 737-3946",
+    "url": "https://www.bentoncountywa.gov/pview.aspx?id=20883",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 136.8
+   },
+   {
     "service_id": "hrsa_health_centers:BPS-H80-032317",
     "name": "TCCH - Mobile Unit #1",
     "org": "Tri-Cities Community Health",
@@ -2788,49 +2831,6 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 164.0
-   },
-   {
-    "service_id": "commerce_coordinated_entry:dfc31d7912d8",
-    "name": "Benton County Department of Human Services",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 5.5,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "7102 W Okanogan Pl Ste 201, Kennewick",
-    "phone": "(509) 737-3946",
-    "url": "https://www.bentoncountywa.gov/pview.aspx?id=20883",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 136.8
    },
    {
     "service_id": "wsda_efap_leads:972704821a94",
@@ -4675,6 +4675,49 @@
     "score": 167.1
    },
    {
+    "service_id": "curated:f1baa031faf1",
+    "name": "KCSARC 24-hour resource line and family services",
+    "org": "King County Sexual Assault Resource Center",
+    "sector": "nonprofit",
+    "why": "your answers suggest safety; free",
+    "needs_met": [
+     "safety"
+    ],
+    "needs_met_directly": [
+     "safety"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 7.9,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "phone",
+     "in_person"
+    ],
+    "address": null,
+    "phone": "(888) 998-6423",
+    "url": "https://www.kcsarc.org/en/services/family-services/",
+    "hours": "24 hours a day, 7 days a week",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.kcsarc.org/en/services/family-services/",
+    "source_name": "Hand-checked entry from https://www.kcsarc.org/en/services/family-services/",
+    "score": 113.4
+   },
+   {
     "service_id": "curated:bc2d0936ddf0",
     "name": "ORCA LIFT reduced transit fare (King County Metro)",
     "org": "King County Metro",
@@ -4712,50 +4755,6 @@
     "source_url": "https://kingcounty.gov/en/dept/metro/fares-and-payment/reduced-fares/orca-lift",
     "source_name": "Hand-checked entry from https://kingcounty.gov/en/dept/metro/fares-and-payment/reduced-fares/orca-lift",
     "score": 144.1
-   },
-   {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support; not eligible for perinatal support wa; may cost money",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: not_eligible"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 141.4
    }
   ],
   "excluded": [
@@ -4770,7 +4769,7 @@
   ],
   "n_candidates": 181,
   "unmet_needs": [
-   "safety"
+   "emotional_support"
   ],
   "no_eligible_site": []
  },
@@ -4943,6 +4942,49 @@
   ],
   "top": [
    {
+    "service_id": "commerce_coordinated_entry:08216f988c6e",
+    "name": "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 7.9,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Multiple Regional Access Points - see website",
+    "phone": "(206) 245-1026",
+    "url": "https://search.wa211.org/search/65991dfa-4392-5a7e-9d6d-21025dc420e8",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 89.2
+   },
+   {
     "service_id": "curated:29dfc1e57c68",
     "name": "Seattle Community Fridge - Burien",
     "org": "Seattle Community Fridge",
@@ -5030,49 +5072,6 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 115.8
-   },
-   {
-    "service_id": "commerce_coordinated_entry:08216f988c6e",
-    "name": "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
-    "org": null,
-    "sector": null,
-    "why": "your answers suggest housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 7.9,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Multiple Regional Access Points - see website",
-    "phone": "(206) 245-1026",
-    "url": "https://search.wa211.org/search/65991dfa-4392-5a7e-9d6d-21025dc420e8",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 89.2
    }
   ],
   "excluded": [
@@ -8896,6 +8895,45 @@
   ],
   "top": [
    {
+    "service_id": "wscap_caa:7c050040359d",
+    "name": "Kitsap Community Resources",
+    "org": "Kitsap Community Resources",
+    "sector": null,
+    "why": "your answers suggest housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 4.3,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": null,
+    "phone": "(360) 478-2301",
+    "url": "https://www.wapartnership.org/agencies",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.wapartnership.org/agencies",
+    "source_name": "Find Your Community Action Agency (WA community action agencies by county)",
+    "score": 106.8
+   },
+   {
     "service_id": "curated:413aa4e8d0ee",
     "name": "PSI Queer & Trans Parent Support Group (online)",
     "org": "Postpartum Support International",
@@ -8936,45 +8974,6 @@
     "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
     "score": 127.9
-   },
-   {
-    "service_id": "wscap_caa:7c050040359d",
-    "name": "Kitsap Community Resources",
-    "org": "Kitsap Community Resources",
-    "sector": null,
-    "why": "your answers suggest housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 4.3,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": null,
-    "phone": "(360) 478-2301",
-    "url": "https://www.wapartnership.org/agencies",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.wapartnership.org/agencies",
-    "source_name": "Find Your Community Action Agency (WA community action agencies by county)",
-    "score": 106.8
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-040622",
@@ -10653,6 +10652,49 @@
   "needs_screened": [],
   "top": [
    {
+    "service_id": "commerce_coordinated_entry:c5b53e110921",
+    "name": "Council for the Homeless Housing Hotline",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 6.7,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "2306 NE Andresen RD, Vancouver",
+    "phone": "(360) 695-9677",
+    "url": "https://www.councilforthehomeless.org/emergency-shelter/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 131.6
+   },
+   {
     "service_id": "hrsa_health_centers:BPS-H80-027107",
     "name": "Sea Mar CHC - Vancouver 317 E 39th St",
     "org": "Sea Mar Community Health Centers",
@@ -10744,49 +10786,6 @@
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
     "score": 149.8
-   },
-   {
-    "service_id": "commerce_coordinated_entry:c5b53e110921",
-    "name": "Council for the Homeless Housing Hotline",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 6.7,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "2306 NE Andresen RD, Vancouver",
-    "phone": "(360) 695-9677",
-    "url": "https://www.councilforthehomeless.org/emergency-shelter/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 131.6
    }
   ],
   "excluded": [
@@ -11652,6 +11651,47 @@
   "needs_screened": [],
   "top": [
    {
+    "service_id": "curated:d5e0d049e1e2",
+    "name": "St. Stephen Housing Association family housing",
+    "org": "St Stephen Housing Association",
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.9,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "13055 SE 192nd Street, Renton",
+    "phone": "(253) 638-9798",
+    "url": "https://ststephenhousing.org/family-housing-program/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://ststephenhousing.org/family-housing-program/",
+    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
+    "score": 130.2
+   },
+   {
     "service_id": "dcyf_child_care:2496183",
     "name": "Inspire Childcare Center",
     "org": "Inspire Child Care",
@@ -11735,47 +11775,6 @@
     "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
     "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
     "score": 146.4
-   },
-   {
-    "service_id": "curated:d5e0d049e1e2",
-    "name": "St. Stephen Housing Association family housing",
-    "org": "St Stephen Housing Association",
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 9.9,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "13055 SE 192nd Street, Renton",
-    "phone": "(253) 638-9798",
-    "url": "https://ststephenhousing.org/family-housing-program/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://ststephenhousing.org/family-housing-program/",
-    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
-    "score": 130.2
    }
   ],
   "excluded": [
@@ -14072,54 +14071,53 @@
     "score": 153.3
    },
    {
-    "service_id": "hca_nemt_brokers:2c4256676acc",
-    "name": "Community in Motion (formerly Human Services Council)",
+    "service_id": "commerce_coordinated_entry:c5b53e110921",
+    "name": "Council for the Homeless Housing Hotline",
     "org": null,
     "sector": null,
-    "why": "your answers suggest transportation",
+    "why": "your answers suggest housing",
     "needs_met": [
-     "transportation"
+     "housing"
     ],
     "needs_met_directly": [
-     "transportation"
+     "housing"
     ],
-    "eligibility": "eligible_now",
+    "eligibility": "likely_fit",
     "programs": [
-     "apple_health_rides: eligible_now"
+     "housing_coordinated_entry: likely_fit"
     ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "distance_km": 5.1,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(360) 694-9997",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "address": "2306 NE Andresen RD, Vancouver",
+    "phone": "(360) 695-9677",
+    "url": "https://www.councilforthehomeless.org/emergency-shelter/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 111.4
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 101.2
    }
   ],
   "excluded": [],
   "n_candidates": 148,
   "unmet_needs": [
-   "housing"
+   "transportation"
   ],
   "no_eligible_site": []
  },
@@ -14322,6 +14320,49 @@
   ],
   "top": [
    {
+    "service_id": "commerce_coordinated_entry:e0004eb3c22e",
+    "name": "Catholic Charities of Eastern Washington (CCEW) - Adult Families w/ Children",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 2.2,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "101 E Hartson, Spokane",
+    "phone": "(509) 325-5005",
+    "url": "https://www.cceasternwa.org/homeless-resources",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 143.3
+   },
+   {
     "service_id": "curated:419fef207dfc",
     "name": "PREPARES (Catholic Charities Eastern Washington)",
     "org": "Catholic Charities Eastern Washington",
@@ -14364,49 +14405,6 @@
     "source_url": "https://www.cceasternwa.org/capa",
     "source_name": "Hand-checked entry from https://www.cceasternwa.org/capa",
     "score": 156.2
-   },
-   {
-    "service_id": "commerce_coordinated_entry:e0004eb3c22e",
-    "name": "Catholic Charities of Eastern Washington (CCEW) - Adult Families w/ Children",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 2.2,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "101 E Hartson, Spokane",
-    "phone": "(509) 325-5005",
-    "url": "https://www.cceasternwa.org/homeless-resources",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 143.3
    },
    {
     "service_id": "commerce_liheap:bb4d04b3f314",
@@ -14811,49 +14809,6 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:174070",
-    "name": "Kids Country Inc/Everett",
-    "org": "Kids Country Inc/Everett",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
-    "needs_met": [
-     "childcare"
-    ],
-    "needs_met_directly": [
-     "childcare"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "working_connections_child_care: not_eligible"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "12625 4th Ave W, Suite 100, Everett",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
-   },
-   {
     "service_id": "commerce_coordinated_entry:8cf1d48b1cc9",
     "name": "Centralized Intake",
     "org": null,
@@ -14895,6 +14850,49 @@
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 141.6
+   },
+   {
+    "service_id": "dcyf_child_care:174070",
+    "name": "Kids Country Inc/Everett",
+    "org": "Kids Country Inc/Everett",
+    "sector": null,
+    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "needs_met": [
+     "childcare"
+    ],
+    "needs_met_directly": [
+     "childcare"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "working_connections_child_care: not_eligible"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "12625 4th Ave W, Suite 100, Everett",
+    "phone": null,
+    "url": "https://www.findchildcarewa.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
+    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
+    "score": 150.0
    },
    {
     "service_id": "dshs_cso:6f3dd786a2f3",
@@ -14978,50 +14976,6 @@
   ],
   "top": [
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with housing; free",
-    "needs_met": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "needs_met_directly": [
-     "food"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 15.7,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 206.1
-   },
-   {
     "service_id": "commerce_coordinated_entry:9e4d41a07d60",
     "name": "North King County: Solid Ground - North Seattle",
     "org": null,
@@ -15063,6 +15017,48 @@
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 144.3
+   },
+   {
+    "service_id": "curated:0f92e8aad0c8",
+    "name": "Gay City Mutual Aid Closet and Pantry",
+    "org": "Gay City: Seattle's LGBTQ+ Center",
+    "sector": "nonprofit",
+    "why": "your answers suggest food; LGBTQ+ affirming; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.4,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "400 E Pine St #100, Seattle",
+    "phone": null,
+    "url": "https://www.gaycity.org/mutual-aid-closet-and-pantry/",
+    "hours": "Tuesday, Wednesday and Friday 10 AM-1 PM",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.gaycity.org/mutual-aid-closet-and-pantry/",
+    "source_name": "Hand-checked entry from https://www.gaycity.org/mutual-aid-closet-and-pantry/",
+    "score": 136.1
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-040622",
@@ -15448,6 +15444,47 @@
   ],
   "top": [
    {
+    "service_id": "curated:d5e0d049e1e2",
+    "name": "St. Stephen Housing Association family housing",
+    "org": "St Stephen Housing Association",
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.9,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "13055 SE 192nd Street, Renton",
+    "phone": "(253) 638-9798",
+    "url": "https://ststephenhousing.org/family-housing-program/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://ststephenhousing.org/family-housing-program/",
+    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
+    "score": 130.2
+   },
+   {
     "service_id": "curated:c63cafe14367",
     "name": "Perinatal Support Washington Warm Line",
     "org": "Perinatal Support Washington",
@@ -15490,47 +15527,6 @@
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
     "score": 141.4
-   },
-   {
-    "service_id": "curated:d5e0d049e1e2",
-    "name": "St. Stephen Housing Association family housing",
-    "org": "St Stephen Housing Association",
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 9.9,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "13055 SE 192nd Street, Renton",
-    "phone": "(253) 638-9798",
-    "url": "https://ststephenhousing.org/family-housing-program/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://ststephenhousing.org/family-housing-program/",
-    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
-    "score": 130.2
    },
    {
     "service_id": "doh_wic_clinics:108",
@@ -15771,6 +15767,49 @@
   "needs_screened": [],
   "top": [
    {
+    "service_id": "commerce_coordinated_entry:08216f988c6e",
+    "name": "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 2.5,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Multiple Regional Access Points - see website",
+    "phone": "(206) 245-1026",
+    "url": "https://search.wa211.org/search/65991dfa-4392-5a7e-9d6d-21025dc420e8",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 130.0
+   },
+   {
     "service_id": "hca_first_steps_mss:7ae148e1704c",
     "name": "International Community Health Services - Holly Park Medical and Dental Clinic",
     "org": "International Community Health Services",
@@ -15856,49 +15895,6 @@
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 157.0
-   },
-   {
-    "service_id": "commerce_coordinated_entry:08216f988c6e",
-    "name": "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 2.5,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Multiple Regional Access Points - see website",
-    "phone": "(206) 245-1026",
-    "url": "https://search.wa211.org/search/65991dfa-4392-5a7e-9d6d-21025dc420e8",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 130.0
    }
   ],
   "excluded": [
@@ -15931,6 +15927,49 @@
   ],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "commerce_coordinated_entry:860ace4e5604",
+    "name": "Catholic Community Services - Family Housing Network",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 3.1,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "5050 South Tacoma Way, Tacoma",
+    "phone": "(253) 471-5340",
+    "url": "https://pchomeless.org/Screenings/Create",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 140.3
+   },
    {
     "service_id": "curated:bdfc561e97bc",
     "name": "Help Me Grow Washington Hotline",
@@ -15979,49 +16018,6 @@
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
     "score": 157.9
-   },
-   {
-    "service_id": "commerce_coordinated_entry:860ace4e5604",
-    "name": "Catholic Community Services - Family Housing Network",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 3.1,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "5050 South Tacoma Way, Tacoma",
-    "phone": "(253) 471-5340",
-    "url": "https://pchomeless.org/Screenings/Create",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 140.3
    },
    {
     "service_id": "doh_wic_clinics:149",
@@ -16423,6 +16419,49 @@
   ],
   "top": [
    {
+    "service_id": "commerce_coordinated_entry:860ace4e5604",
+    "name": "Catholic Community Services - Family Housing Network",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 3.3,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "5050 South Tacoma Way, Tacoma",
+    "phone": "(253) 471-5340",
+    "url": "https://pchomeless.org/Screenings/Create",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 142.5
+   },
+   {
     "service_id": "curated:bdfc561e97bc",
     "name": "Help Me Grow Washington Hotline",
     "org": "WithinReach",
@@ -16516,49 +16555,6 @@
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
     "score": 151.4
-   },
-   {
-    "service_id": "commerce_coordinated_entry:860ace4e5604",
-    "name": "Catholic Community Services - Family Housing Network",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 3.3,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "5050 South Tacoma Way, Tacoma",
-    "phone": "(253) 471-5340",
-    "url": "https://pchomeless.org/Screenings/Create",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 142.5
    }
   ],
   "excluded": [
