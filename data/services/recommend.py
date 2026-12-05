@@ -61,7 +61,15 @@ NEED_PROGRAMS = {
     "child_health": ["cyshcn", "apple_health_kids"],
     "safety": [],  # no program; met by advocacy sites below
     "disability_support": [],  # no program here; met by disability services (independent living, Parent to Parent, DDA)
+    # Round 6: met by service sites only (no engine program)
+    "social_connection": [], "caregiver_support": [], "pet_care": [], "employment": [], "education": [],
+    "financial_strain": [], "legal_help": [], "clothing_household": [], "home_repair_safety": [],
 }
+# Optional `home_problems` answers (Kaiser social health screener): each screens in home_repair_safety and is met
+# by these tags. Heat is also met by heating-bill help and weatherization.
+HOME_PROBLEM_TAGS = {"pests": {"home_repair"}, "mold": {"home_repair"}, "water_leaks": {"home_repair"},
+                     "stove": {"home_repair"}, "lead": {"lead_hazard"}, "smoke_alarm": {"smoke_alarm"},
+                     "no_heat": {"weatherization", "home_repair"}}  # no_heat also screens utilities (heating-bill help)
 # Service tags that meet a need without any program gate.
 NEED_TAGS = {
     "food": {"food_bank", "community_fridge", "meal_program"},
@@ -76,12 +84,21 @@ NEED_TAGS = {
     "utilities": {"energy_assistance", "rent_utility_help"},
     "housing": {"rent_utility_help", "emergency_shelter"},
     "safety": {"domestic_violence", "sexual_assault"},
-    "transportation": {"transit_fare_help"},
+    "transportation": {"transit_fare_help", "rides_general"},
     "disability_support": {"disability_services"},
+    "social_connection": {"social_connection"},
+    "caregiver_support": {"caregiver_support"},
+    "pet_care": {"pet_care"},
+    "employment": {"employment_services", "bfet"},
+    "education": {"adult_education", "bfet"},
+    "financial_strain": {"financial_counseling", "tax_prep"},
+    "legal_help": {"legal_aid", "tenant_rights"},
+    "home_repair_safety": {"home_repair", "weatherization", "lead_hazard", "smoke_alarm"},
+    "clothing_household": {"free_store"},
 }
 # Sites that deliver a program the engine links to several needs still serve only these needs (a LIHEAP agency
 # pays heating bills, it does not solve housing; Lifeline is a phone/internet discount, not utility help).
-TAG_NEEDS = {"energy_assistance": {"utilities"}, "phone_internet_help": {"phone_internet"},
+TAG_NEEDS = {"energy_assistance": {"utilities"}, "bfet": {"employment", "education"}, "tenant_rights": {"legal_help"}, "phone_internet_help": {"phone_internet"},
              "paid_leave": {"time_off_work", "money"}, "benefits_office": {"money", "food"}}
 # A benefits office is where you apply; skip programs the person already receives (current_benefits values).
 RECEIVING = {"snap": "basic_food", "tanf": "tanf"}
@@ -98,7 +115,7 @@ HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
 NO_RENTAL = {"shelter", "no_steady_place"}  # no lease or rent to help with
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
 GATED_TAGS = {"wic_clinic": "wic", "paid_leave": "paid_family_leave", "phone_internet_help": "lifeline", "nemt_broker": "apple_health_rides", "coordinated_entry": "housing_coordinated_entry",
-              "early_head_start": "early_head_start"}
+              "early_head_start": "early_head_start", "bfet": "basic_food"}
 # Programs whose sites exist only to deliver them (First Steps MSS/ICM providers, Nurse-Family Partnership teams):
 # a site linked to one with relation "delivers" is excluded when the person is not eligible for it.
 PRIVATE_PRACTICE_TAGS = {"doula", "midwife", "lactation", "birth_center", "prenatal_care"}
@@ -179,6 +196,12 @@ def needs(p):
         screened.add("emotional_support")
     if person_disabilities(p) or p.get("child_special_health_needs") == "yes":
         screened.add("disability_support")
+    if [x for x in lst(p.get("home_problems")) if x in HOME_PROBLEM_TAGS]:
+        screened.add("home_repair_safety")
+    if "no_heat" in lst(p.get("home_problems")):
+        screened.add("utilities")
+    if p.get("housing_status") == "at_risk":  # a renter worried about eviction: tenant legal help
+        screened.add("legal_help")
     return asked, screened - asked
 
 
@@ -358,6 +381,10 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
             and not any(pid in NEED_PROGRAMS["housing"] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
                         for pid in statuses)):
         met.remove("housing")
+    # Home problems (Kaiser screener): a site meets home_repair_safety only if it fixes one of the problems named.
+    probs = [x for x in lst(p.get("home_problems")) if x in HOME_PROBLEM_TAGS]
+    if "home_repair_safety" in met and probs and not tags & set().union(*(HOME_PROBLEM_TAGS[x] for x in probs)):
+        met.remove("home_repair_safety")
     limits = [TAG_NEEDS[t] for t in tags if t in TAG_NEEDS]
     if limits:
         met = [n for n in met if n in set().union(*limits)]
@@ -494,6 +521,8 @@ def recommend(p, services, places, top_n=3):
         no_subsidy = [pid for pid, v in info["statuses"].items() if v["status"] == "not_eligible"]
         if no_subsidy and info["elig_label"] == "open to anyone":
             why.append("not eligible for " + ", ".join(x.replace("_", " ") for x in no_subsidy) + "; may cost money")
+        if "transportation" in met & asked and {"rides_general", "transit_fare_help"} & set(s["service_tags"]):
+            score += 40  # asked for rides: a bus, dial-a-ride or fare help goes anywhere; Apple Health rides only to medical visits
         if s["cost"] in ("free", "sliding_scale"):
             score += 5
             why.append("free" if s["cost"] == "free" else "sliding fee")

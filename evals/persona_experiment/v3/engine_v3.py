@@ -719,6 +719,9 @@ NEED_PROGRAMS = {
     "pregnancy_and_parenting_support": ["nurse_family_partnership", "first_steps", "early_head_start"],
     "child_health": ["cyshcn", "apple_health_kids"],
     "disability_support": [],  # met by disability services sites (data/services/recommend.py), no program here
+    # Round 6 needs, met by service sites only (passthrough so help_wanted keeps them)
+    "social_connection": [], "caregiver_support": [], "pet_care": [], "employment": [], "education": [],
+    "financial_strain": [], "legal_help": [], "clothing_household": [], "home_repair_safety": [],
 }
 
 

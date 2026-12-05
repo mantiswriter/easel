@@ -36,7 +36,7 @@ field as **missing info**, never as "no". Source of the v3 fields: `evals/person
 
 | Field | Type | Notes |
 |-------|------|-------|
-| `help_wanted` | list: food, housing, health_insurance, bills, child_care, rides, baby_supplies, utilities, phone_internet, emotional_support, time_off_work, pregnancy_baby_support, child_health_needs, disability_support, declined | Asked first, always |
+| `help_wanted` | list: food, housing, health_insurance, bills, child_care, rides, baby_supplies, utilities, phone_internet, emotional_support, time_off_work, pregnancy_baby_support, child_health_needs, disability_support, social_connection, caregiver_support, pet_care, employment, education, financial_strain, legal_help, clothing_household, declined | Asked first, always |
 | `hvs_worried_food`, `hvs_food_ran_out` | enum: often, sometimes, never, declined | Hunger Vital Sign (Hager et al., Pediatrics 2010); positive if either is often or sometimes. Cite when used |
 | `transport_barrier` | enum: yes, no, declined | Asked if rides not already picked |
 | `risk_factors` | list: high_blood_pressure, diabetes, high_risk_pregnancy, depression_anxiety, substance_use, declined | Treatment programs are suggested only when substance_use is present |
