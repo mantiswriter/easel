@@ -218,4 +218,19 @@ REJECTED = [
                "counseling languages (Dari, Pashto) are stated on a City of Tukwila resource page, not ReWA's own; ReWA's "
                "own page only offers a Dari/Pashto download. Lincoln County Family Resource Center: only a library "
                "links page. Babies in Need (Clark-based): service area unclear on any official page."},
+    {"name": "Seattle mutual aid poster leads (Barn Sour map, Winter 2025), checked 2026-12-05", "url": "",
+     "reason": "Poster used as a lead list only; none of the 12 groups has a current own page stating what it offers, where "
+               "and when. Black Star Farmers: own site (blackstarfarmers.org) names mutual aid as part of its mission but "
+               "gives no distribution, place or time. Green Light Project: no own site (Awesome Foundation grant page and "
+               "guides only). West Seattle Mutual Aid Party: Patreon only; describes propane, water and survival goods "
+               "for unhoused neighbors but no place, time or way to ask for help. White Center Solidarity: Action Network "
+               "group page states a mission only. Single Spark Seattle: Patreon posts and the Mutual Aid Hub Seattle "
+               "directory only. ChuMinh Tofu / The Eggrolls Sunday meals: news articles, a college flyer and directories "
+               "with conflicting addresses and times; no own page. South King County & Eastside Mutual Aid: request form "
+               "marked paused and GoFundMe retired. Long Haul Mutual Aid Kitchen: Instagram, email and directories only. "
+               "Auburn Mutual Aid: its own Open Collective page says it is archived and no longer active. Redmond Food "
+               "Not Bombs: directory listings only, with conflicting days. Mask Bloc Seattle and WashMasks: no own site "
+               "found (a Google Doc and Instagram for Mask Bloc; nothing for WashMasks), and free masks match no need in "
+               "our taxonomy (out of scope). The Mutual Aid Hub Seattle distro calendar is itself a directory of other "
+               "groups, so it is not used as their source."},
 ]
