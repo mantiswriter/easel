@@ -6946,7 +6946,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 94,
+  "n_candidates": 97,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14879,7 +14879,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 75,
+  "n_candidates": 78,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15040,7 +15040,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 72,
+  "n_candidates": 75,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18412,7 +18412,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 132,
+  "n_candidates": 135,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25146,7 +25146,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 96,
+  "n_candidates": 99,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29350,7 +29350,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 98,
+  "n_candidates": 101,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39238,7 +39238,7 @@
     ]
    }
   ],
-  "n_candidates": 107,
+  "n_candidates": 110,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -46500,6 +46500,475 @@
   ],
   "excluded": [],
   "n_candidates": 507,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-287",
+  "county": "Kitsap",
+  "zip": "98337",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "immunizations"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:7c31aaed7115",
+    "name": "Kitsap Public Health free children's vaccine clinics (Bremerton)",
+    "org": "Kitsap Public Health District",
+    "sector": "government",
+    "why": "you asked for help with immunizations; free",
+    "needs_met": [
+     "immunizations"
+    ],
+    "needs_met_directly": [
+     "immunizations"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "345 6th St, Suite 300, Bremerton",
+    "phone": "(360) 728-2007",
+    "url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+    "hours": null,
+    "access_mode": "appointment",
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+    "source_name": "Hand-checked entry from https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+    "score": 156.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-002221",
+    "name": "PCHS-Bremerton Clinic",
+    "org": "Peninsula Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "616 6th St, Bremerton",
+    "phone": "(360) 377-3776",
+    "url": "https://www.pchsweb.org",
+    "hours": "61.25 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 96.2
+   },
+   {
+    "service_id": "dshs_cso:83902e87a989",
+    "name": "Bremerton Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 3.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "4710 Auto Center Blvd, Bremerton",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 95.1
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 475,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-288",
+  "county": "Kitsap",
+  "zip": "98366",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "car_seat"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:adbc4abfbe44",
+    "name": "South Kitsap Fire & Rescue child car seat inspections (Port Orchard)",
+    "org": "South Kitsap Fire and Rescue",
+    "sector": "government",
+    "why": "you asked for help with car seat",
+    "needs_met": [
+     "car_seat"
+    ],
+    "needs_met_directly": [
+     "car_seat"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 1.0,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Port Orchard",
+    "phone": "(360) 871-2411",
+    "url": "https://skfr.org/child-car-seat-inspections/",
+    "hours": null,
+    "access_mode": "appointment",
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://skfr.org/child-car-seat-inspections/",
+    "source_name": "Hand-checked entry from https://skfr.org/child-car-seat-inspections/",
+    "score": 149.2
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-039785",
+    "name": "Peninsula Community Health Services - Pacific Building",
+    "org": "Peninsula Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; not eligible for apple health pregnancy; may cost money; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "apple_health_pregnancy: not_eligible",
+     "apple_health_kids: eligible_later"
+    ],
+    "distance_km": 2.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "4459 SE Mile Hill Dr, Port Orchard",
+    "phone": "(360) 377-3776",
+    "url": null,
+    "hours": "8 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 84.7
+   },
+   {
+    "service_id": "curated:049f542af202",
+    "name": "WA Warm Line (peer support line, Crisis Connections)",
+    "org": "Crisis Connections",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": "Seattle",
+    "phone": "(877) 500-9276",
+    "url": "https://crisisconnections.org/wa-warm-line",
+    "hours": "Every day 2pm-9pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://crisisconnections.org/wa-warm-line",
+    "source_name": "Hand-checked entry from https://crisisconnections.org/wa-warm-line",
+    "score": 79.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 150,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-289",
+  "county": "Whatcom",
+  "zip": "98225",
+  "location_precision": "zip",
+  "transport": "none",
+  "travel_limit_km": 5,
+  "language": "English",
+  "needs_asked": [
+   "food"
+  ],
+  "needs_screened": [
+   "transportation"
+  ],
+  "top": [
+   {
+    "service_id": "curated:8595f3ee1d52",
+    "name": "Community Freedge behind The RE Store (Bellingham)",
+    "org": "Sustainable Connections",
+    "sector": null,
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "2316 Kulshan St., Bellingham",
+    "phone": null,
+    "url": "https://sustainableconnections.org/freedge",
+    "hours": "Monday-Saturday 10 am-6 pm",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://sustainableconnections.org/freedge",
+    "source_name": "Hand-checked entry from https://sustainableconnections.org/freedge",
+    "score": 159.3
+   },
+   {
+    "service_id": "hca_nemt_brokers:fefa2a870d98",
+    "name": "Northwest Regional Council/Area Agency on Aging",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "needs_met_directly": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(360) 738-4554",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 111.4
+   },
+   {
+    "service_id": "curated:d8b449dad2bc",
+    "name": "Bellingham Food Bank Free Grocery Program",
+    "org": "Bellingham Food Bank",
+    "sector": "nonprofit",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1824 Ellis St, Bellingham",
+    "phone": "(360) 676-0392",
+    "url": "https://www.bellinghamfoodbank.org/get-food/",
+    "hours": "Mon, Wed, Fri 10:00-6:00; Tue 3:30-6:30",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.bellinghamfoodbank.org/get-food/",
+    "source_name": "Hand-checked entry from https://www.bellinghamfoodbank.org/get-food/",
+    "score": 157.9
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 97,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {

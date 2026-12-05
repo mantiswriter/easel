@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T23:00:12+00:00",
- "total_records": 3647,
+ "built_at": "2026-12-05T23:06:50+00:00",
+ "total_records": 3653,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -195,19 +195,19 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 1125,
-   "kept": 1125,
+   "normalized": 1131,
+   "kept": 1131,
    "errors": 0,
-   "warnings": 846
+   "warnings": 851
   }
  ],
  "issue_counts": {
-  "warning:no_coords": 1568,
+  "warning:no_coords": 1573,
   "warning:no_county": 24,
   "warning:stale_source": 466
  },
  "fetch_errors": {},
- "possible_duplicates": 701,
+ "possible_duplicates": 702,
  "per_program": {
   "apple_health_pregnancy": 446,
   "apple_health_kids": 446,
@@ -277,20 +277,20 @@
   "rides_general": 20,
   "transit_fare_help": 19,
   "dental_care": 19,
-  "free_store": 17,
+  "free_store": 18,
   "medication_help": 17,
   "tax_prep": 16,
   "pet_care": 15,
   "smoke_alarm": 15,
   "child_support": 15,
   "pcap": 15,
+  "mutual_aid": 14,
   "mental_health": 14,
   "emergency_shelter": 13,
-  "immunization": 12,
+  "immunization": 13,
   "recovery_support": 12,
-  "mutual_aid": 10,
-  "car_seat": 7,
-  "community_fridge": 6,
+  "community_fridge": 9,
+  "car_seat": 8,
   "diabetes_education": 6,
   "internet_device": 4,
   "immigration_legal": 4,
@@ -311,11 +311,11 @@
  "field_coverage": {
   "lat": 1525,
   "languages": 179,
-  "hours": 962,
-  "modality": 3535,
+  "hours": 966,
+  "modality": 3541,
   "fit_tags": 70,
-  "access_mode": 175,
-  "cost": 1270,
+  "access_mode": 181,
+  "cost": 1275,
   "id_required": 44,
   "transit_access": 0,
   "waitlist_status": 6,
@@ -323,7 +323,7 @@
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 2334,
+  "accepted": 2351,
   "pending_review": 3,
   "rejected": [
    {
@@ -1127,36 +1127,36 @@
     ]
    }
   ],
-  "rejected_count": 2006,
+  "rejected_count": 2013,
   "coverage_before": {
-   "cost": 1252,
-   "access_mode": 167,
+   "cost": 1257,
+   "access_mode": 173,
    "id_required": 34,
    "languages": 113,
    "populations_served": 0,
    "eligibility_requirements": 0,
-   "hours": 909,
+   "hours": 912,
    "fit_tags": 41,
    "waitlist_status": 6
   },
   "coverage_after": {
-   "cost": 1270,
-   "access_mode": 175,
+   "cost": 1275,
+   "access_mode": 181,
    "id_required": 44,
    "languages": 179,
    "populations_served": 68,
    "eligibility_requirements": 260,
-   "hours": 962,
+   "hours": 966,
    "fit_tags": 70,
    "waitlist_status": 6
   }
  },
- "burden_score_mean": 8.7,
+ "burden_score_mean": 8.8,
  "badges": {
-  "Free or sliding fee": 1270,
+  "Free or sliding fee": 1275,
   "Can start by phone": 717,
-  "Evening or weekend hours": 155,
-  "Walk-in, no appointment": 80,
+  "Evening or weekend hours": 158,
+  "Walk-in, no appointment": 84,
   "No ID needed": 29
  },
  "referrals": {

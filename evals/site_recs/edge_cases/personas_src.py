@@ -1020,4 +1020,13 @@ P = [
     dict(id="EDGE-286", why="Tacoma 98402, pregnant, asked only for food: free museum nights and theatre must not take a slot",
          row=dict(pregnancy_status="pregnant", due_date="2027-04-11", children_ages="4", age="24", employment="part_time", household_income_monthly="1500", insurance="medicaid", housing_status="stable", county="Pierce", zip="98402", help_wanted="food", transport="bus"),
          expect=dict(cover=["food"], forbid_tags=["free_recreation"])),
+    dict(id="EDGE-287", why="Bremerton 98337, postpartum, uninsured toddler needs school-required shots",
+         row=dict(pregnancy_status="postpartum", birth_date="2026-08-20", children_ages="0;4", age="30", employment="part_time", household_income_monthly="2600", insurance="medicaid", housing_status="stable", county="Kitsap", zip="98337", help_wanted="immunizations", transport="car"),
+         expect=dict(cover=["immunizations"])),
+    dict(id="EDGE-288", why="Port Orchard 98366, pregnant, wants her new infant seat checked before the birth",
+         row=dict(pregnancy_status="pregnant", due_date="2027-01-30", children_ages="", age="27", employment="full_time", household_income_monthly="3900", insurance="private", housing_status="stable", county="Kitsap", zip="98366", help_wanted="car_seat", transport="car"),
+         expect=dict(cover=["car_seat"])),
+    dict(id="EDGE-289", why="Bellingham 98225, postpartum, food runs out before payday, walks everywhere",
+         row=dict(pregnancy_status="postpartum", birth_date="2026-10-05", children_ages="0", age="23", employment="not_working", household_income_monthly="900", insurance="medicaid", housing_status="stable", county="Whatcom", zip="98225", help_wanted="food", transport="none"),
+         expect=dict(cover=["food"])),
 ]

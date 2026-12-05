@@ -372746,5 +372746,730 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from museumofglass.org"
+ },
+ {
+  "id": "curated:7c31aaed7115",
+  "name": "Kitsap Public Health free children's vaccine clinics (Bremerton)",
+  "org": "Kitsap Public Health District",
+  "sector": "government",
+  "service_tags": [
+   "immunization"
+  ],
+  "programs": [],
+  "address": "345 6th St, Suite 300",
+  "city": "Bremerton",
+  "state": "WA",
+  "zip": "98337",
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 728-2007",
+  "url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free routine and school-required vaccines for children 18 and younger, no insurance needed, at the health district office. Clinics are held on set dates (next: December 16, 2026, 9 am-3 pm); appointments required, book online or call.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "Free, routine vaccines available for children 18 years and younger. No insurance needed. Appointment required.",
+     "url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:40+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Free, routine vaccines available for children 18 years and younger. No insurance needed. Appointment required.",
+     "url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:06:41+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Appointments are required. Book an appointment online .",
+     "url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:41+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Kitsap+Public+Health+free+children%27s+vaccine+clinics+%28Bremerton%29+Bremerton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Kitsap+Public+Health+free+children%27s+vaccine+clinics+%28Bremerton%29&find_loc=Bremerton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Kitsap+Public+Health+free+children%27s+vaccine+clinics+%28Bremerton%29%22+Bremerton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+  "source_publisher": "Kitsap Public Health District",
+  "source_record_id": null,
+  "source_url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from kitsappublichealth.org"
+ },
+ {
+  "id": "curated:adbc4abfbe44",
+  "name": "South Kitsap Fire & Rescue child car seat inspections (Port Orchard)",
+  "org": "South Kitsap Fire and Rescue",
+  "sector": "government",
+  "service_tags": [
+   "car_seat"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Port Orchard",
+  "state": "WA",
+  "zip": null,
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 871-2411",
+  "url": "https://skfr.org/child-car-seat-inspections/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Car seat inspections by appointment: request one on the online form at least 7 days ahead if you can, and bring the car seat instructions and the vehicle owner's manual. Expecting parents can request a check before the baby arrives.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "car_seat",
+     "quote": "Please request Car Seat Inspections 7 days in advance, if possible.",
+     "url": "https://skfr.org/child-car-seat-inspections/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:41+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "I have read the information above and understand that I will bring my car seat instructions and vehicle owner's manual to the appointment.",
+     "url": "https://skfr.org/child-car-seat-inspections/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:44+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=South+Kitsap+Fire+%26+Rescue+child+car+seat+inspections+%28Port+Orchard%29+Port+Orchard+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=South+Kitsap+Fire+%26+Rescue+child+car+seat+inspections+%28Port+Orchard%29&find_loc=Port+Orchard%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22South+Kitsap+Fire+%26+Rescue+child+car+seat+inspections+%28Port+Orchard%29%22+Port+Orchard"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://skfr.org/child-car-seat-inspections/",
+  "source_publisher": "South Kitsap Fire and Rescue",
+  "source_record_id": null,
+  "source_url": "https://skfr.org/child-car-seat-inspections/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from skfr.org"
+ },
+ {
+  "id": "curated:8595f3ee1d52",
+  "name": "Community Freedge behind The RE Store (Bellingham)",
+  "org": "Sustainable Connections",
+  "sector": null,
+  "service_tags": [
+   "community_fridge",
+   "mutual_aid"
+  ],
+  "programs": [],
+  "address": "2316 Kulshan St.",
+  "city": "Bellingham",
+  "state": "WA",
+  "zip": "98225",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://sustainableconnections.org/freedge",
+  "languages": [],
+  "hours": "Monday-Saturday 10 am-6 pm",
+  "eligibility_notes": "Free community refrigerator open to all: individual portions of surplus restaurant food, garden produce and shelf-stable pantry items. Take what you need. Run by Sustainable Connections' Food Recovery Program with local partners. Open Monday-Saturday 10 am-6 pm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "community_fridge",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:44+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Saturday 10 am-6 pm",
+     "quote": "Monday – Saturday: 10am – 6pm",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Freedge+behind+The+RE+Store+%28Bellingham%29+Bellingham+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Freedge+behind+The+RE+Store+%28Bellingham%29&find_loc=Bellingham%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Freedge+behind+The+RE+Store+%28Bellingham%29%22+Bellingham"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://sustainableconnections.org/freedge",
+  "source_publisher": "Sustainable Connections",
+  "source_record_id": null,
+  "source_url": "https://sustainableconnections.org/freedge",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from sustainableconnections.org"
+ },
+ {
+  "id": "curated:a63667e3f882",
+  "name": "Community Freedge at the North Fork Library (Maple Falls)",
+  "org": "Sustainable Connections",
+  "sector": null,
+  "service_tags": [
+   "community_fridge",
+   "mutual_aid"
+  ],
+  "programs": [],
+  "address": "7506 Kendall Road",
+  "city": "Maple Falls",
+  "state": "WA",
+  "zip": "98266",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://sustainableconnections.org/freedge",
+  "languages": [],
+  "hours": "Tuesday and Thursday 10 am-8 pm, Wednesday and Friday 10 am-6 pm, Saturday 10 am-5 pm (library hours)",
+  "eligibility_notes": "Free community refrigerator open to all: individual portions of surplus restaurant food, garden produce and shelf-stable pantry items. Take what you need. Run by Sustainable Connections' Food Recovery Program with local partners. Open Tuesday and Thursday 10 am-8 pm, Wednesday and Friday 10 am-6 pm, Saturday 10 am-5 pm (library hours).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "community_fridge",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tuesday and Thursday 10 am-8 pm, Wednesday and Friday 10 am-6 pm, Saturday 10 am-5 pm (library hours)",
+     "quote": "Tuesday and Thursday: 10am-8pm",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Freedge+at+the+North+Fork+Library+%28Maple+Falls%29+Maple+Falls+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Freedge+at+the+North+Fork+Library+%28Maple+Falls%29&find_loc=Maple+Falls%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Freedge+at+the+North+Fork+Library+%28Maple+Falls%29%22+Maple+Falls"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://sustainableconnections.org/freedge",
+  "source_publisher": "Sustainable Connections",
+  "source_record_id": null,
+  "source_url": "https://sustainableconnections.org/freedge",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from sustainableconnections.org"
+ },
+ {
+  "id": "curated:3f012acada4b",
+  "name": "Community Freedge at the Sumas Library",
+  "org": "Sustainable Connections",
+  "sector": null,
+  "service_tags": [
+   "community_fridge",
+   "mutual_aid"
+  ],
+  "programs": [],
+  "address": "461 Second Street",
+  "city": "Sumas",
+  "state": "WA",
+  "zip": "98295",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://sustainableconnections.org/freedge",
+  "languages": [],
+  "hours": "Monday and Wednesday 10 am-6 pm, Saturday 10 am-5 pm (library hours)",
+  "eligibility_notes": "Free community refrigerator open to all: individual portions of surplus restaurant food, garden produce and shelf-stable pantry items. Take what you need. Run by Sustainable Connections' Food Recovery Program with local partners. Open Monday and Wednesday 10 am-6 pm, Saturday 10 am-5 pm (library hours).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "community_fridge",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday and Wednesday 10 am-6 pm, Saturday 10 am-5 pm (library hours)",
+     "quote": "Saturday: 10am – 5pm",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Freedge+at+the+Sumas+Library+Sumas+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Freedge+at+the+Sumas+Library&find_loc=Sumas%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Freedge+at+the+Sumas+Library%22+Sumas"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://sustainableconnections.org/freedge",
+  "source_publisher": "Sustainable Connections",
+  "source_record_id": null,
+  "source_url": "https://sustainableconnections.org/freedge",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from sustainableconnections.org"
+ },
+ {
+  "id": "curated:f264fd5b9714",
+  "name": "Olympia Food Co-op Free Store (Westside)",
+  "org": "Olympia Food Co-op Free Store volunteers",
+  "sector": null,
+  "service_tags": [
+   "free_store",
+   "mutual_aid"
+  ],
+  "programs": [],
+  "address": "921 Rogers St",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": null,
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://olympiafood.coop/the-freestore/",
+  "languages": [],
+  "hours": "limited volunteer hours",
+  "eligibility_notes": "A volunteer-run free store in front of the Olympia Food Co-op Westside store: totally free items for anyone who wants them, and a place to drop off things to share. Open limited hours; the current schedule is posted on its website and on the store wall.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_store",
+     "quote": "you can help us provide this wonderful community service which offers totally free items to anyone who wishes to take them!",
+     "url": "https://olympiafood.coop/the-freestore/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "offers totally free items to anyone who wishes to take them!",
+     "url": "https://olympiafood.coop/the-freestore/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:06:48+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "limited volunteer hours",
+     "quote": "We are open limited hours and entirely volunteer run.",
+     "url": "https://olympiafood.coop/the-freestore/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:48+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Olympia+Food+Co-op+Free+Store+%28Westside%29+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Olympia+Food+Co-op+Free+Store+%28Westside%29&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Olympia+Food+Co-op+Free+Store+%28Westside%29%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://olympiafood.coop/the-freestore/",
+  "source_publisher": "Olympia Food Co-op Free Store volunteers",
+  "source_record_id": null,
+  "source_url": "https://olympiafood.coop/the-freestore/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from olympiafood.coop"
  }
 ]
