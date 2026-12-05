@@ -158,7 +158,39 @@ def checks(x):
     return "; ".join(out) or "general rules only"
 
 
+SERVICES = HERE.parents[2] / "data" / "services" / "out" / "services.json"
+QUOTE_ORDER = ["eligibility_requirements", "populations_served", "service_tags", "cost", "access_mode",
+               "languages", "culturally_specific_for", "id_required", "modality", "fit_tags", "hours",
+               "waitlist_status"]
+
+
+def one_line(t):
+    return " ".join(str(t).split()).replace("|", "/")
+
+
+def source_lines(svc):
+    """Up to two verbatim quotes (each one was found word for word on the live page by evidence/check.py), or
+    the source name and our note when no checked quote exists. Notes are labelled as summaries, never as quotes."""
+    out, seen = [], set()
+    ev = svc.get("evidence") or {}
+    for f in QUOTE_ORDER:
+        for e in ev.get(f, []):
+            q = one_line(e.get("quote") or "")
+            if q and q not in seen and len(out) < 2:
+                seen.add(q)
+                out.append(f'   - Source quote ({f.replace("_", " ")}): "{q}" ([page]({e["url"]}))')
+    if not out:
+        if svc.get("eligibility_notes"):
+            out.append(f"   - Source note (our summary, not a quote): {one_line(svc['eligibility_notes'])}")
+        out.append(f"   - Source: {one_line(svc.get('source_name') or 'unknown')}"
+                   + (f" ([link]({svc['source_url']}))" if svc.get("source_url") else ""))
+    elif svc.get("source_url"):
+        out.append(f"   - Record source: [{one_line(svc.get('source_name') or 'link')}]({svc['source_url']})")
+    return out
+
+
 def main():
+    svcs = {s["id"]: s for s in json.loads(SERVICES.read_text())}
     rows = {r["persona_id"]: r for r in csv.DictReader((HERE / "intake.csv").open())}
     recs = {r["persona_id"]: r for r in json.loads((HERE / "recs.json").read_text())}
     md = ["# The 100 edge-case profiles", "",
@@ -171,7 +203,10 @@ def main():
           "only. Nobody said it. Non-English speakers are marked with the language they would say it in.",
           "- **Checks:** what `run.py` requires of our top 3 (the general rules apply to every case too).",
           "- **Our top 3 today:** the sites recommended, the needs each meets and the distance, plus the check "
-          "result.", ""]
+          "result.",
+          "- **Source text under each pick:** a *Source quote* is copied word for word from the program's own page "
+          "and was found there by `data/services/evidence/check.py`. Where no checked quote exists yet, the pick "
+          "shows our *Source note* (a summary, not a quote) and the dataset it came from.", ""]
     for c in P:
         pid = "SYN-" + c["id"]
         r, rec = rows[pid], recs[pid]
@@ -189,6 +224,7 @@ def main():
         for i, t in enumerate(rec["top"], 1):
             d = f", {t['distance_km']} km" if t["distance_km"] is not None else ""
             md.append(f"{i}. {t['name']} ({', '.join(NEED_PLAIN.get(n, n) for n in t['needs_met']) or 'no asked need'}{d})")
+            md += source_lines(svcs.get(t["service_id"], {}))
         if not rec["top"]:
             md.append("No site recommended.")
         probs = ch["fail"] + ch["known_gap"] + ["warning: " + w for w in ch["warn"]]
