@@ -101,6 +101,14 @@ class MatchPlacesTest(unittest.TestCase):
         self.assertEqual(rows["b"]["distance_m"], "")
         self.assertEqual(rows["c"]["distance_m"], "")
 
+    def test_stale_ids_are_the_deleted_services(self):
+        rows = {"a": {}, "b": {}, "c": {}}
+        self.assertEqual(M.stale_ids(rows, [{"id": "a"}, {"id": "c"}, {"id": "z"}]), ["b"])
+
+    def test_committed_matches_point_at_live_services(self):
+        services = M.json.loads(M.SERVICES_JSON.read_text(encoding="utf-8"))
+        self.assertEqual(M.stale_ids(M.read_matches(), services), [])   # run `prune` after a rebuild
+
     def test_focus_zips_have_sites(self):
         sites = M.load_services(M.FOCUS_ZIPS)
         self.assertEqual({s["zip"] for s in sites}, set(M.FOCUS_ZIPS))

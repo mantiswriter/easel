@@ -15,9 +15,10 @@ You need a Google Places API (New) key in an environment variable. Never put the
 
 ```bash
 export GOOGLE_PLACES_API_KEY=...                                 # or: export GOOGLE_PLACES_API_KEY=$(cat /path/outside/repo/key.txt)
-python3 data/services/places/match_places.py match               # focus ZIPs 98118, 98003, 98948 (135 sites)
+python3 data/services/places/match_places.py match               # focus ZIPs 98118, 98003, 98948 (88 sites after PR 52)
 python3 data/services/places/match_places.py review --by <initials>   # a person checks every weak match
 python3 data/services/places/match_places.py coverage            # live review counts, printed only
+python3 data/services/places/match_places.py prune               # after a rebuild removes sites (no key)
 python3 -m unittest discover -s data/services/places/tests       # no network
 ```
 

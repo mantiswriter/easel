@@ -13,6 +13,7 @@ The key comes only from the GOOGLE_PLACES_API_KEY environment variable. Never co
     python3 data/services/places/match_places.py match --zips 98118
     python3 data/services/places/match_places.py review --by MB     # check weak matches by hand
     python3 data/services/places/match_places.py coverage           # live review counts, printed only
+    python3 data/services/places/match_places.py prune              # drop rows for deleted service ids (no key)
     python3 -m unittest discover -s data/services/places/tests      # no network
 
 Statuses in out/place_matches.csv:
@@ -264,10 +265,26 @@ def coverage(args) -> None:
           "\nPending matches are not counted until a person checks them.")
 
 
+def stale_ids(rows: dict, services: list) -> list:
+    """Matches whose service id is no longer in the services database (e.g. a source was removed)."""
+    live = {s["id"] for s in services}
+    return sorted(k for k in rows if k not in live)
+
+
+def prune(args) -> None:
+    rows = read_matches()
+    gone = stale_ids(rows, json.loads(SERVICES_JSON.read_text(encoding="utf-8")))
+    for k in gone:
+        del rows[k]
+    write_matches(rows)
+    print(f"Removed {len(gone)} matches for service ids no longer in services.json.")
+    summary(rows, args.zips)
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name, fn in (("match", match), ("review", review), ("coverage", coverage)):
+    for name, fn in (("match", match), ("review", review), ("coverage", coverage), ("prune", prune)):
         p = sub.add_parser(name)
         p.add_argument("--zips", type=lambda v: tuple(v.split(",")), default=FOCUS_ZIPS)
         p.set_defaults(fn=fn)
