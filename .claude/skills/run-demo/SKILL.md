@@ -16,7 +16,7 @@ Synthetic transcripts only. Never paste a real visit.
 1. **Transcript**: pick `DEMO-01` or any of the 26 benchmark visits (`AMB-01`...`AMB-26`).
 2. **Confirm**: Claude's draft intake; every answer shows the exact transcript words (substring-checked).
    Orange = estimated, inferred, sensitive or not discussed: tick each before continuing.
-3. **Eligibility**: `engine_v3.py` sorts 18 programs into now / later / missing info / not eligible with rule ids
+3. **Eligibility**: `engine_v3.py` sorts 19 programs into now / later / missing info / not eligible with rule ids
    and sources; top 3 next steps follow the needs the client asked for.
 4. **Top 3 places**: `recommend.py` with burden badges (only confirmed facts; unknowns struck through) and unmet needs.
 5. **Follow-up**: dated navigator tasks, 7-day "did they reach it?" calls and a plain client text.

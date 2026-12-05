@@ -42,7 +42,7 @@ PREFIX = {
     "paid_family_leave": "PFML", "first_steps": "FS", "pregnant_women_assistance": "PWA", "tanf": "TANF",
     "lifeline": "LIFELINE", "liheap": "LIHEAP", "early_head_start": "EHS", "nurse_family_partnership": "NFP",
     "perinatal_support_wa": "PSW", "diaper_program": "DIAPER", "working_connections_child_care": "WCCC",
-    "apple_health_rides": "NEMT", "housing_coordinated_entry": "HOUSING", "cyshcn": "CYSHCN",
+    "apple_health_rides": "NEMT", "housing_coordinated_entry": "HOUSING", "cyshcn": "CYSHCN", "family_planning_only": "FPO",
 }
 # Needs layer, same as evals/persona_experiment/v3/engine_v3.py NEED_PROGRAMS (PR 6).
 NEED_PROGRAMS = {
@@ -65,7 +65,7 @@ NEED_PROGRAMS = {
     "social_connection": [], "caregiver_support": [], "pet_care": [], "employment": [], "education": [],
     "financial_strain": [], "legal_help": [], "clothing_household": [], "home_repair_safety": [],
     # Round 7: health and paperwork needs, met by service sites only
-    "medications": [], "dental": [], "family_planning": [], "quit_tobacco": [], "immunizations": [],
+    "medications": [], "dental": [], "family_planning": ["family_planning_only"], "quit_tobacco": [], "immunizations": [],
     "child_support": [], "id_documents": [], "car_seat": [], "breast_pump": [],
     # Round 8
     "hygiene": [], "diabetes": [],
