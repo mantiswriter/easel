@@ -71,6 +71,14 @@ REJECTED = [
      "reason": "Current (8th ed., June 2026) and useful, but no reuse terms or export, and Real Change has said King "
                "County 2-1-1 helped identify its listings, so bulk import could carry 211 data. Link out; use it only to "
                "discover orgs, then add each from its own site. To import, ask Real Change for permission."},
+    {"name": "Coverage pass 2026-12-05: orgs and pages not used", "url": "",
+     "reason": "Languages: Sea Mar, Neighborcare (says 55+ languages but names none), CVCH (Spanish for behavioral health "
+               "only) give no usable staff-language list on pages read; YVFWC and Peninsula CHS refused automated reads (HTTP "
+               "403); Country Doctor timed out. Rows not added: Kandelia (school-based youth programs), Helping Link (classes, no "
+               "family service details), Lavender Rights Project (intake closed, at capacity), Seattle Counseling Service and "
+               "Somali Family Safety Task Force (site unreadable / not found), ukrainiancommunitycenter.org (a New Jersey org), "
+               "Marshallese American Network (no official site found). Child care, Head Start and ECEAP hours not filled: "
+               "findchildcarewa.org failed TLS verification and its provider pages load by script; dcyf.wa.gov has no per-site hours."},
     {"name": "Emerald City guide orgs added without a stated sector", "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
      "reason": "THS Pregnant & Parenting Program, New Traditions, Consejo, New Beginnings, St. Stephen Housing and Northwest "
                "Justice Project (CLEAR line) were added from their own sites on 2026-12-05, but none of the pages read says "

@@ -178,7 +178,7 @@
     ]
    }
   ],
-  "n_candidates": 1087,
+  "n_candidates": 1090,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -845,7 +845,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1372,
+  "n_candidates": 1377,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1331,7 +1331,7 @@
     ]
    }
   ],
-  "n_candidates": 1368,
+  "n_candidates": 1373,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1413,7 +1413,7 @@
     "address": "33431 13th Pl S, Federal Way",
     "phone": "(206) 477-6800",
     "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
+    "hours": "Monday - Friday: 8 am to 5 pm",
     "access_mode": null,
     "cost": null,
     "access_badges": [],
@@ -1475,7 +1475,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1355,
+  "n_candidates": 1360,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1624,7 +1624,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 910,
+  "n_candidates": 912,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1875,45 +1875,48 @@
     "score": 111.4
    },
    {
-    "service_id": "doh_wic_clinics:129",
-    "name": "PHSKC-Downtown PHC-Seattle",
-    "org": "Public Health Seattle King County",
+    "service_id": "hrsa_health_centers:BPS-H80-004690",
+    "name": "ICHS - International District Medical & Dental Clinic",
+    "org": "International Community Health Services",
     "sector": null,
-    "why": "you asked for help with food",
+    "why": "you qualify for help with child health, health coverage; staff speak Russian; sliding fee",
     "needs_met": [
-     "baby_supplies",
-     "food"
+     "child_health",
+     "health_coverage"
     ],
     "eligibility": "eligible_now",
     "programs": [
-     "wic: eligible_now"
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.7,
+    "distance_km": 1.9,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "2124 4th Ave Ste 400, Seattle",
-    "phone": "(206) 477-2335",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
+    "address": "720 8th Ave S, Seattle",
+    "phone": "(206) 788-3700",
+    "url": "https://www.ichs.com",
+    "hours": "60 hours/week",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee",
+     "staff speak Russian"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 159.5
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 110.0
    }
   ],
   "excluded": [
@@ -1936,7 +1939,7 @@
     ]
    }
   ],
-  "n_candidates": 1361,
+  "n_candidates": 1366,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -1996,11 +1999,11 @@
     "score": 150.0
    },
    {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "you qualify for help with child health, health coverage; staff speak Spanish; free",
+    "service_id": "hrsa_health_centers:BPS-H80-005436",
+    "name": "Ichs - Holly Park Medical & Dental Clinic",
+    "org": "International Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; staff speak Spanish; sliding fee",
     "needs_met": [
      "child_health",
      "health_coverage"
@@ -2008,38 +2011,36 @@
     "eligibility": "eligible_now",
     "programs": [
      "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now",
-     "wic: not_eligible",
-     "basic_food: not_eligible"
+     "apple_health_kids: eligible_now"
     ],
-    "distance_km": null,
-    "distance_precision": null,
+    "distance_km": 5.7,
+    "distance_precision": "exact",
     "distance_note": null,
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
-    "hours": null,
+    "address": "3815 S Othello St, Seattle",
+    "phone": "(206) 788-3500",
+    "url": "https://www.ichs.com",
+    "hours": "75 hours/week",
     "access_mode": null,
-    "cost": "free",
+    "cost": "sliding_scale",
     "access_badges": [
      "Free or sliding fee",
-     "Can start by phone",
      "staff speak Spanish"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 102.9
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 107.1
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -2103,7 +2104,7 @@
     ]
    }
   ],
-  "n_candidates": 1162,
+  "n_candidates": 1166,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2610,7 +2611,7 @@
     ]
    }
   ],
-  "n_candidates": 830,
+  "n_candidates": 832,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -3611,11 +3612,11 @@
     "score": 150.0
    },
    {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "you qualify for help with child health, health coverage; staff speak Spanish; free",
+    "service_id": "hrsa_health_centers:BPS-H80-005436",
+    "name": "Ichs - Holly Park Medical & Dental Clinic",
+    "org": "International Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; staff speak Spanish; sliding fee",
     "needs_met": [
      "child_health",
      "health_coverage"
@@ -3623,38 +3624,36 @@
     "eligibility": "eligible_now",
     "programs": [
      "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now",
-     "wic: not_eligible",
-     "basic_food: declined"
+     "apple_health_kids: eligible_now"
     ],
-    "distance_km": null,
-    "distance_precision": null,
+    "distance_km": 0.6,
+    "distance_precision": "exact",
     "distance_note": null,
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
-    "hours": null,
+    "address": "3815 S Othello St, Seattle",
+    "phone": "(206) 788-3500",
+    "url": "https://www.ichs.com",
+    "hours": "75 hours/week",
     "access_mode": null,
-    "cost": "free",
+    "cost": "sliding_scale",
     "access_badges": [
      "Free or sliding fee",
-     "Can start by phone",
      "staff speak Spanish"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 102.9
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 107.8
    },
    {
     "service_id": "curated:c4873970ccd6",
@@ -3732,7 +3731,7 @@
     ]
    }
   ],
-  "n_candidates": 1243,
+  "n_candidates": 1247,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4069,7 +4068,7 @@
     ]
    }
   ],
-  "n_candidates": 1391,
+  "n_candidates": 1395,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4441,87 +4440,41 @@
   ],
   "top": [
    {
-    "service_id": "hrsa_health_centers:BPS-H80-013856",
-    "name": "HealthPoint Tukwila",
-    "org": "Healthpoint",
-    "sector": null,
-    "why": "you asked for help with health coverage; sliding fee",
+    "service_id": "curated:3b25da612847",
+    "name": "Ingersoll Gender Center peer support groups",
+    "org": "Ingersoll Gender Center",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support, health coverage",
     "needs_met": [
+     "emotional_support",
      "health_coverage"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "apple_health_pregnancy: missing_info",
-     "apple_health_kids: missing_info"
-    ],
-    "distance_km": 0.3,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "13030 Military Rd S, Ste 200, Tukwila",
-    "phone": "(425) 277-1311",
-    "url": "https://www.healthpointchc.org",
-    "hours": "45 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 156.2
-   },
-   {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support; not eligible for perinatal support wa; may cost money",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: not_eligible"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "programs": [],
+    "distance_km": 13.5,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://ingersollgendercenter.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 141.4
+    "source_url": "https://ingersollgendercenter.org/",
+    "source_name": "Hand-checked entry from https://ingersollgendercenter.org/",
+    "score": 139.9
    },
    {
     "service_id": "hca_nemt_brokers:481902ec14ea",
@@ -4563,6 +4516,49 @@
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
     "score": 126.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-005436",
+    "name": "Ichs - Holly Park Medical & Dental Clinic",
+    "org": "International Community Health Services",
+    "sector": null,
+    "why": "you asked for help with health coverage; staff speak Russian; sliding fee",
+    "needs_met": [
+     "health_coverage"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "apple_health_pregnancy: missing_info",
+     "apple_health_kids: missing_info"
+    ],
+    "distance_km": 5.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "3815 S Othello St, Seattle",
+    "phone": "(206) 788-3500",
+    "url": "https://www.ichs.com",
+    "hours": "75 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee",
+     "staff speak Russian"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 167.1
    }
   ],
   "excluded": [
@@ -4575,7 +4571,7 @@
     ]
    }
   ],
-  "n_candidates": 205,
+  "n_candidates": 209,
   "unmet_needs": [
    "safety"
   ],
@@ -4720,7 +4716,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1243,
+  "n_candidates": 1246,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4782,7 +4778,7 @@
     "name": "HealthPoint Tukwila",
     "org": "Healthpoint",
     "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "why": "you qualify for help with child health, health coverage; LGBTQ+ affirming; sliding fee",
     "needs_met": [
      "child_health",
      "health_coverage"
@@ -4818,7 +4814,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.8
+    "score": 115.8
    },
    {
     "service_id": "doh_wic_clinics:228",
@@ -4872,7 +4868,7 @@
     ]
    }
   ],
-  "n_candidates": 1457,
+  "n_candidates": 1462,
   "unmet_needs": [
    "housing"
   ],
@@ -4894,11 +4890,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "hrsa_health_centers:BPS-H80-001065",
-    "name": "Parkland Clinic",
-    "org": "Community Health Care",
+    "service_id": "hrsa_health_centers:BPS-H80-031733",
+    "name": "HealthPoint TAF@Saghalie Campus Health Center",
+    "org": "Healthpoint",
     "sector": null,
-    "why": "you asked for help with health coverage; not eligible for apple health pregnancy, apple health kids; may cost money; sliding fee",
+    "why": "you asked for help with health coverage; LGBTQ+ affirming; not eligible for apple health pregnancy, apple health kids; may cost money; sliding fee",
     "needs_met": [
      "health_coverage"
     ],
@@ -4907,15 +4903,15 @@
      "apple_health_pregnancy: not_eligible",
      "apple_health_kids: not_eligible"
     ],
-    "distance_km": 0.9,
+    "distance_km": 16.7,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "11225 Pacific Ave S, Tacoma",
-    "phone": "(253) 536-2020",
-    "url": "https://www.commhealth.org",
+    "address": "33914 19th Ave SW, Federal Way",
+    "phone": "(425) 277-1311",
+    "url": null,
     "hours": "40 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
@@ -4933,7 +4929,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 155.7
+    "score": 163.9
    },
    {
     "service_id": "dcyf_child_care:128201",
@@ -5076,7 +5072,7 @@
     ]
    }
   ],
-  "n_candidates": 479,
+  "n_candidates": 481,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5226,7 +5222,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 875,
+  "n_candidates": 877,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5913,8 +5909,7 @@
     "sector": null,
     "why": "your answers suggest housing",
     "needs_met": [
-     "housing",
-     "money"
+     "housing"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -5996,7 +5991,7 @@
     ]
    }
   ],
-  "n_candidates": 1242,
+  "n_candidates": 1246,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6148,7 +6143,7 @@
     ]
    }
   ],
-  "n_candidates": 1081,
+  "n_candidates": 1085,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6303,7 +6298,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 612,
+  "n_candidates": 613,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6443,7 +6438,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1202,
+  "n_candidates": 1206,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6566,7 +6561,7 @@
     "address": "33431 13th Pl S, Federal Way",
     "phone": "(206) 477-6800",
     "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
+    "hours": "Monday - Friday: 8 am to 5 pm",
     "access_mode": null,
     "cost": null,
     "access_badges": [],
@@ -6586,7 +6581,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1356,
+  "n_candidates": 1360,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6648,6 +6643,46 @@
     "score": 156.0
    },
    {
+    "service_id": "curated:f3e31fb41bbf",
+    "name": "Afghan Health Initiative family programs",
+    "org": "Afghan Health Initiative",
+    "sector": "nonprofit",
+    "why": "you asked for help with health coverage",
+    "needs_met": [
+     "health_coverage"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 5.5,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person",
+     "home_visit"
+    ],
+    "address": "16720 SE 271st St, Suite #204, Covington",
+    "phone": null,
+    "url": "https://www.afghanhealth.org/programs-and-services",
+    "hours": "Walk-in Mon & Fri 10am-2pm, Tue 11am-12pm; other times by appointment",
+    "access_mode": "walk_in_or_appointment",
+    "cost": null,
+    "access_badges": [
+     "Walk-in, no appointment"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.afghanhealth.org/programs-and-services",
+    "source_name": "Hand-checked entry from https://www.afghanhealth.org/programs-and-services",
+    "score": 147.3
+   },
+   {
     "service_id": "curated:a27afd5a6555",
     "name": "Southwest Youth & Family Services",
     "org": "Southwest Youth & Family Services",
@@ -6686,49 +6721,10 @@
     "source_url": "https://swyfs.org",
     "source_name": "Hand-checked entry from https://swyfs.org",
     "score": 141.5
-   },
-   {
-    "service_id": "curated:e8cf29d250e4",
-    "name": "Mary's Place Allen Family Center",
-    "org": "Mary's Place",
-    "sector": "nonprofit",
-    "why": "you asked for help with health coverage; free",
-    "needs_met": [
-     "health_coverage"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 28.1,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "3190 South Martin Luther King Jr. Way, Seattle",
-    "phone": "(206) 584-2832",
-    "url": "https://marysplaceseattle.org/get-help/family-resource-center",
-    "hours": "Monday-Friday 9 am-4:30 pm",
-    "access_mode": "walk_in",
-    "cost": "free",
-    "access_badges": [
-     "Walk-in, no appointment",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
-    "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
-    "score": 136.8
    }
   ],
   "excluded": [],
-  "n_candidates": 193,
+  "n_candidates": 196,
   "unmet_needs": [
    "transportation"
   ],
@@ -6883,7 +6879,7 @@
     ]
    }
   ],
-  "n_candidates": 1325,
+  "n_candidates": 1330,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7363,7 +7359,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1344,
+  "n_candidates": 1349,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7419,6 +7415,50 @@
     "score": 150.0
    },
    {
+    "service_id": "hrsa_health_centers:BPS-H80-005436",
+    "name": "Ichs - Holly Park Medical & Dental Clinic",
+    "org": "International Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; staff speak Spanish; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "3815 S Othello St, Seattle",
+    "phone": "(206) 788-3500",
+    "url": "https://www.ichs.com",
+    "hours": "75 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 110.2
+   },
+   {
     "service_id": "statewide_lines:e3d3a26ed7bf",
     "name": "Lifeline Support Center (phone and internet discount)",
     "org": "Universal Service Administrative Company (USAC)",
@@ -7460,55 +7500,6 @@
     "source_url": "https://www.lifelinesupport.org/get-help/",
     "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
     "score": 104.3
-   },
-   {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "you qualify for help with baby supplies, child health, food, health coverage, money; staff speak Spanish; free",
-    "needs_met": [
-     "baby_supplies",
-     "child_health",
-     "food",
-     "health_coverage",
-     "money"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now",
-     "wic: eligible_now",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone",
-     "staff speak Spanish"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 102.9
    }
   ],
   "excluded": [
@@ -7521,7 +7512,7 @@
     ]
    }
   ],
-  "n_candidates": 1372,
+  "n_candidates": 1376,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7702,7 +7693,7 @@
     "address": "25742 104th Ave SE, Kent",
     "phone": "(206) 477-6950",
     "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
+    "hours": "Monday - Friday: 8 am to 5 pm",
     "access_mode": null,
     "cost": null,
     "access_badges": [],
@@ -7721,11 +7712,11 @@
     "score": 119.5
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-013991",
-    "name": "Kent Public Health Center",
-    "org": "King County",
+    "service_id": "hrsa_health_centers:BPS-H80-041907",
+    "name": "HealthPoint Kent East Hill",
+    "org": "Healthpoint",
     "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "why": "you qualify for help with child health, health coverage; LGBTQ+ affirming; sliding fee",
     "needs_met": [
      "child_health",
      "health_coverage"
@@ -7735,16 +7726,16 @@
      "apple_health_pregnancy: eligible_now",
      "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.6,
+    "distance_km": 1.2,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "25742 104th Ave SE, Kent",
-    "phone": "(206) 477-6950",
+    "address": "24920 104th Ave SE, Kent",
+    "phone": "(425) 277-1311",
     "url": null,
-    "hours": "50 hours/week",
+    "hours": "65 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -7761,7 +7752,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 96.0
+    "score": 115.5
    },
    {
     "service_id": "dcyf_child_care:2496183",
@@ -7805,7 +7796,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1330,
+  "n_candidates": 1334,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8020,6 +8011,49 @@
   ],
   "top": [
    {
+    "service_id": "hrsa_health_centers:BPS-H80-010145",
+    "name": "HealthPoint Bothell",
+    "org": "Healthpoint",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; LGBTQ+ affirming; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_later"
+    ],
+    "distance_km": 16.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "10414 Beardslee Blvd, Bothell",
+    "phone": "(425) 486-0658",
+    "url": "https://www.healthpointchc.org",
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 104.2
+   },
+   {
     "service_id": "curated:c4873970ccd6",
     "name": "Global Solidarity Network Seattle",
     "org": "Global Solidarity Network Seattle",
@@ -8058,49 +8092,6 @@
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
     "score": 104.1
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-001750",
-    "name": "Everett-South Clinic",
-    "org": "Community Health Center Of Snohomish County",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_later"
-    ],
-    "distance_km": 0.7,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "1019 112th St SW, Everett",
-    "phone": "(425) 551-6001",
-    "url": "https://chcsno.org",
-    "hours": "63 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.9
    },
    {
     "service_id": "doh_wic_clinics:136",
@@ -8154,7 +8145,7 @@
     ]
    }
   ],
-  "n_candidates": 895,
+  "n_candidates": 897,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8215,35 +8206,74 @@
     "score": 158.8
    },
    {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "you asked for help with food; free",
+    "service_id": "hrsa_health_centers:BPS-H80-031733",
+    "name": "HealthPoint TAF@Saghalie Campus Health Center",
+    "org": "Healthpoint",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; LGBTQ+ affirming; sliding fee",
     "needs_met": [
-     "baby_supplies",
      "child_health",
-     "food",
-     "health_coverage",
-     "money"
+     "health_coverage"
     ],
     "eligibility": "eligible_now",
     "programs": [
      "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_later",
-     "wic: eligible_now",
-     "basic_food: eligible_now"
+     "apple_health_kids: eligible_later"
     ],
-    "distance_km": null,
-    "distance_precision": null,
+    "distance_km": 8.2,
+    "distance_precision": "exact",
     "distance_note": null,
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
-    "hours": null,
+    "address": "33914 19th Ave SW, Federal Way",
+    "phone": "(425) 277-1311",
+    "url": null,
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 110.2
+   },
+   {
+    "service_id": "dshs_cso:0b14912ae31c",
+    "name": "Pierce North Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with money; free",
+    "needs_met": [
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: eligible_now"
+    ],
+    "distance_km": 2.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1949 S State St, Tacoma",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
     "access_mode": null,
     "cost": "free",
     "access_badges": [
@@ -8258,55 +8288,16 @@
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 157.9
-   },
-   {
-    "service_id": "hca_nemt_brokers:481902ec14ea",
-    "name": "Hopelink",
-    "org": null,
-    "sector": null,
-    "why": "your answers suggest transportation",
-    "needs_met": [
-     "transportation"
-    ],
-    "eligibility": "eligible_later",
-    "programs": [
-     "apple_health_rides: eligible_later"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(800) 923-7433",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 91.4
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 96.2
    }
   ],
   "excluded": [],
-  "n_candidates": 830,
-  "unmet_needs": [],
+  "n_candidates": 833,
+  "unmet_needs": [
+   "transportation"
+  ],
   "no_eligible_site": []
  },
  {
@@ -8500,6 +8491,43 @@
   ],
   "top": [
    {
+    "service_id": "curated:3b25da612847",
+    "name": "Ingersoll Gender Center peer support groups",
+    "org": "Ingersoll Gender Center",
+    "sector": "nonprofit",
+    "why": "your answers suggest emotional support; LGBTQ+ affirming",
+    "needs_met": [
+     "emotional_support",
+     "health_coverage"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 23.2,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://ingersollgendercenter.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://ingersollgendercenter.org/",
+    "source_name": "Hand-checked entry from https://ingersollgendercenter.org/",
+    "score": 112.6
+   },
+   {
     "service_id": "commerce_coordinated_entry:86c56753deed",
     "name": "Catholic Community Services - HEN Clients Only",
     "org": null,
@@ -8540,52 +8568,11 @@
     "score": 103.4
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "your answers suggest emotional support",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 101.4
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-002221",
-    "name": "PCHS-Bremerton Clinic",
-    "org": "Peninsula Community Health Services",
+    "service_id": "hrsa_health_centers:BPS-H80-040622",
+    "name": "HealthPoint White Center",
+    "org": "Healthpoint",
     "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "why": "you qualify for help with child health, health coverage; LGBTQ+ affirming; sliding fee",
     "needs_met": [
      "child_health",
      "health_coverage"
@@ -8595,16 +8582,16 @@
      "apple_health_pregnancy: not_eligible",
      "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.2,
+    "distance_km": 22.6,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "616 6th St, Bremerton",
-    "phone": "(360) 377-3776",
-    "url": "https://www.pchsweb.org",
-    "hours": "61.25 hours/week",
+    "address": "10829 8th Ave SW, Seattle",
+    "phone": "(425) 277-1311",
+    "url": null,
+    "hours": "45 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -8621,7 +8608,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 96.2
+    "score": 99.5
    }
   ],
   "excluded": [
@@ -8634,7 +8621,7 @@
     ]
    }
   ],
-  "n_candidates": 1075,
+  "n_candidates": 1078,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8789,7 +8776,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1431,
+  "n_candidates": 1436,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8920,7 +8907,7 @@
     "address": "2124 4th Ave Ste 400, Seattle",
     "phone": "(206) 477-2335",
     "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
+    "hours": "2nd and 4th Tuesdays of the month: 8 am to 5 pm",
     "access_mode": null,
     "cost": null,
     "access_badges": [],
@@ -8958,7 +8945,7 @@
     ]
    }
   ],
-  "n_candidates": 1346,
+  "n_candidates": 1350,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -9096,7 +9083,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 3,
+  "n_candidates": 4,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9406,7 +9393,7 @@
     ]
    }
   ],
-  "n_candidates": 81,
+  "n_candidates": 82,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9861,7 +9848,7 @@
     ]
    }
   ],
-  "n_candidates": 287,
+  "n_candidates": 289,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10171,7 +10158,7 @@
     ]
    }
   ],
-  "n_candidates": 627,
+  "n_candidates": 628,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10489,7 +10476,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 661,
+  "n_candidates": 662,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10724,11 +10711,11 @@
     "score": 133.1
    },
    {
-    "service_id": "curated:ae6be5b3e495",
-    "name": "Families of Color Seattle (FOCS) parent groups",
-    "org": "Families of Color Seattle",
+    "service_id": "curated:3b25da612847",
+    "name": "Ingersoll Gender Center peer support groups",
+    "org": "Ingersoll Gender Center",
     "sector": "nonprofit",
-    "why": "you qualify for help with emotional support",
+    "why": "you qualify for help with emotional support; LGBTQ+ affirming",
     "needs_met": [
      "emotional_support"
     ],
@@ -10740,7 +10727,7 @@
     "modality": [],
     "address": "Seattle",
     "phone": null,
-    "url": "https://www.focseattle.org/",
+    "url": "https://ingersollgendercenter.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -10755,9 +10742,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.focseattle.org/",
-    "source_name": "Hand-checked entry from https://www.focseattle.org/",
-    "score": 78.2
+    "source_url": "https://ingersollgendercenter.org/",
+    "source_name": "Hand-checked entry from https://ingersollgendercenter.org/",
+    "score": 98.2
    },
    {
     "service_id": "statewide_lines:6e8e5d662284",
@@ -10824,7 +10811,7 @@
     ]
    }
   ],
-  "n_candidates": 48,
+  "n_candidates": 49,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11058,7 +11045,7 @@
     "address": "33431 13th Pl S, Federal Way",
     "phone": "(206) 477-6800",
     "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
+    "hours": "Monday - Friday: 8 am to 5 pm",
     "access_mode": null,
     "cost": null,
     "access_badges": [],
@@ -11120,7 +11107,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 308,
+  "n_candidates": 313,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11224,8 +11211,7 @@
     "sector": null,
     "why": "you asked for help with housing",
     "needs_met": [
-     "housing",
-     "money"
+     "housing"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -11292,7 +11278,7 @@
     ]
    }
   ],
-  "n_candidates": 1222,
+  "n_candidates": 1226,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11438,7 +11424,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 136,
+  "n_candidates": 138,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11612,7 +11598,7 @@
     ]
    }
   ],
-  "n_candidates": 1386,
+  "n_candidates": 1391,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11713,45 +11699,47 @@
     "score": 160.0
    },
    {
-    "service_id": "doh_wic_clinics:108",
-    "name": "PHSKC-Kent PHC-East Hill",
-    "org": "Public Health Seattle King County",
+    "service_id": "hrsa_health_centers:BPS-H80-041907",
+    "name": "HealthPoint Kent East Hill",
+    "org": "Healthpoint",
     "sector": null,
-    "why": "you asked for help with food",
+    "why": "you qualify for help with child health, health coverage; LGBTQ+ affirming; sliding fee",
     "needs_met": [
-     "baby_supplies",
-     "food"
+     "child_health",
+     "health_coverage"
     ],
     "eligibility": "eligible_now",
     "programs": [
-     "wic: eligible_now"
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.6,
+    "distance_km": 1.2,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "25742 104th Ave SE, Kent",
-    "phone": "(206) 477-6950",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
+    "address": "24920 104th Ave SE, Kent",
+    "phone": "(425) 277-1311",
+    "url": null,
+    "hours": "65 hours/week",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 158.8
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 114.0
    }
   ],
   "excluded": [
@@ -11782,7 +11770,7 @@
     ]
    }
   ],
-  "n_candidates": 1329,
+  "n_candidates": 1333,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11881,49 +11869,44 @@
     "score": 140.1
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:3b25da612847",
+    "name": "Ingersoll Gender Center peer support groups",
+    "org": "Ingersoll Gender Center",
     "sector": "nonprofit",
-    "why": "you qualify for help with emotional support",
+    "why": "you qualify for help with emotional support; LGBTQ+ affirming",
     "needs_met": [
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "programs": [],
+    "distance_km": 8.1,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://ingersollgendercenter.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 71.4
+    "source_url": "https://ingersollgendercenter.org/",
+    "source_name": "Hand-checked entry from https://ingersollgendercenter.org/",
+    "score": 87.8
    }
   ],
   "excluded": [],
-  "n_candidates": 958,
+  "n_candidates": 959,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12087,7 +12070,7 @@
     ]
    }
   ],
-  "n_candidates": 1285,
+  "n_candidates": 1288,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12718,7 +12701,7 @@
     ]
    }
   ],
-  "n_candidates": 626,
+  "n_candidates": 628,
   "unmet_needs": [
    "housing"
   ],
@@ -12802,7 +12785,7 @@
     "address": "33431 13th Pl S, Federal Way",
     "phone": "(206) 477-6800",
     "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
+    "hours": "Monday - Friday: 8 am to 5 pm",
     "access_mode": null,
     "cost": null,
     "access_badges": [],
@@ -12874,7 +12857,7 @@
     ]
    }
   ],
-  "n_candidates": 1355,
+  "n_candidates": 1360,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13041,7 +13024,7 @@
     ]
    }
   ],
-  "n_candidates": 1372,
+  "n_candidates": 1377,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -14323,7 +14306,7 @@
     ]
    }
   ],
-  "n_candidates": 919,
+  "n_candidates": 921,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14384,11 +14367,11 @@
     "score": 206.1
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-001300",
-    "name": "Neighborcare Health at Pike Place Market",
-    "org": "Neighborcare Health",
+    "service_id": "hrsa_health_centers:BPS-H80-040622",
+    "name": "HealthPoint White Center",
+    "org": "Healthpoint",
     "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "why": "you qualify for help with child health, health coverage; LGBTQ+ affirming; sliding fee",
     "needs_met": [
      "child_health",
      "health_coverage"
@@ -14398,16 +14381,16 @@
      "apple_health_pregnancy: not_eligible",
      "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.4,
+    "distance_km": 11.6,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "1930 Post Aly, Seattle",
-    "phone": "(206) 728-4143",
-    "url": "https://www.neighborcare.org",
-    "hours": "43.5 hours/week",
+    "address": "10829 8th Ave SW, Seattle",
+    "phone": "(425) 277-1311",
+    "url": null,
+    "hours": "45 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -14424,30 +14407,27 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 96.1
+    "score": 107.7
    },
    {
-    "service_id": "commerce_coordinated_entry:ca1b70ba43ea",
-    "name": "Catholic Community Services - Phoenix Center - HEN Clients Only (New Intakes & Essential Needs Bag Pick-up)",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
+    "service_id": "curated:3b25da612847",
+    "name": "Ingersoll Gender Center peer support groups",
+    "org": "Ingersoll Gender Center",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support, health coverage; LGBTQ+ affirming",
     "needs_met": [
-     "housing"
+     "emotional_support",
+     "health_coverage"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
+    "eligibility": "open to anyone",
+    "programs": [],
     "distance_km": 0.9,
     "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "2329 Rainier Ave S, Seattle",
-    "phone": "(206) 328-5755",
-    "url": "https://ccsww.org/services/housing-and-essential-needs-hen-king-county/",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://ingersollgendercenter.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -14462,13 +14442,13 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 144.3
+    "source_url": "https://ingersollgendercenter.org/",
+    "source_name": "Hand-checked entry from https://ingersollgendercenter.org/",
+    "score": 99.3
    }
   ],
   "excluded": [],
-  "n_candidates": 1375,
+  "n_candidates": 1380,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14600,7 +14580,7 @@
     "address": "2124 4th Ave Ste 400, Seattle",
     "phone": "(206) 477-2335",
     "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
+    "hours": "2nd and 4th Tuesdays of the month: 8 am to 5 pm",
     "access_mode": null,
     "cost": null,
     "access_badges": [],
@@ -14620,7 +14600,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1332,
+  "n_candidates": 1337,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14751,7 +14731,7 @@
     "address": "2124 4th Ave Ste 400, Seattle",
     "phone": "(206) 477-2335",
     "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
+    "hours": "2nd and 4th Tuesdays of the month: 8 am to 5 pm",
     "access_mode": null,
     "cost": null,
     "access_badges": [],
@@ -14771,7 +14751,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1332,
+  "n_candidates": 1336,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14937,7 +14917,7 @@
     ]
    }
   ],
-  "n_candidates": 1350,
+  "n_candidates": 1355,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -15249,7 +15229,7 @@
     ]
    }
   ],
-  "n_candidates": 1405,
+  "n_candidates": 1410,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15410,7 +15390,7 @@
     ]
    }
   ],
-  "n_candidates": 839,
+  "n_candidates": 842,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15534,7 +15514,7 @@
     "address": "2124 4th Ave Ste 400, Seattle",
     "phone": "(206) 477-2335",
     "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
+    "hours": "2nd and 4th Tuesdays of the month: 8 am to 5 pm",
     "access_mode": null,
     "cost": null,
     "access_badges": [],
@@ -15554,7 +15534,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1347,
+  "n_candidates": 1352,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15710,7 +15690,7 @@
     ]
    }
   ],
-  "n_candidates": 1440,
+  "n_candidates": 1445,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15892,7 +15872,7 @@
     ]
    }
   ],
-  "n_candidates": 848,
+  "n_candidates": 851,
   "unmet_needs": [],
   "no_eligible_site": []
  }

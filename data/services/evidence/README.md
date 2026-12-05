@@ -32,7 +32,7 @@ database can be traced to the exact words on the org's own page.
    robots.txt, 1 s between requests) and records whether the quote appears verbatim. Pages are not stored,
    only their hash.
 3. **Build.** `build.py` applies a claim only if the quote was found, robots allowed it, the URL is on the
-   org's own site (same host as the row's `url` or `source_url`), the value is valid, and confidence is high
+   org's own site (same host as the row's `url` or `source_url`, or a host listed for the row's `org` in `org_sites.csv`, e.g. kingcounty.gov for the county's WIC clinics whose dataset url is the state WIC page), the value is valid, and confidence is high
    or medium. It never overwrites a value from the source dataset. Each applied value appears in the row's
    `evidence` column with its quote and URL. `build_report.json` → `evidence` shows accepted, pending and
    rejected claims and field coverage before/after.
