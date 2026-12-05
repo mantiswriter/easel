@@ -16,6 +16,7 @@ ORDER = [
     "wscap_caa",
     "dshs_dv_programs",
     "aoc_csap",
+    "cms_rhc",
     "planned_parenthood_wa",
     "seattle_food_committee",
     "commerce_liheap",
@@ -184,4 +185,7 @@ REJECTED = [
                "Step perinatal group: no location or schedule stated. Skagit County perinatal resources PDF did not download. "
                "Yakima: no current perinatal group found on an official page. Private therapists and directories (Zencare, "
                "Psychology Today, PSI directory, Parent Trust search) not used."},
+    {"name": "CMS Provider of Services file (QIES, 2026 releases)", "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-hospital-non-hospital-facilities",
+     "reason": "Checked 2026-12-05: the Q3 2026 file holds only hospitals for WA (219 rows, category 01); rural health "
+               "clinics are no longer in it. Used CMS Rural Health Clinic Enrollments instead (sources/cms_rhc.py)."},
 ]
