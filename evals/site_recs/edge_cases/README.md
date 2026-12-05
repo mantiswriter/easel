@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-276 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+280 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -114,3 +114,5 @@ EDGE-263 to 267 (round 14) check new coverage: Sea Mar WIC breast pumps in Tacom
 EDGE-268 to 272 (round 15) check new coverage: free child vaccines in Everett and Tacoma, an ICHS clinic pharmacy for an uninsured Vietnamese speaker in Rainier Valley, the Spokane Fire smoke alarm program, and a free congregation dinner near Queen Anne.
 
 EDGE-273 to 276 (round 16) check utility bill help in Everett, Spokane (Avista) and Vancouver (Clark Public Utilities past-due plan), and low-cost dental care in Olympia.
+
+EDGE-277 to 280 (round 17) check help paying for medicines in Spokane and Vancouver (uninsured), a toddler's shots in Spokane, and free tax filing in Tacoma.

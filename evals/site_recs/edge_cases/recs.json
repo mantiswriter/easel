@@ -28728,10 +28728,10 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:11dedeb0d3f7",
-    "name": "Washington Childhood and Adult Vaccine Programs (free vaccines)",
-    "org": "Washington State Department of Health",
-    "sector": "government",
+    "service_id": "curated:915b6443821e",
+    "name": "CHAS Health immunizations for children and adults (Spokane area)",
+    "org": "CHAS Health",
+    "sector": null,
     "why": "you asked for help with immunizations",
     "needs_met": [
      "immunizations"
@@ -28741,80 +28741,31 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "virtual"
-    ],
-    "address": null,
-    "phone": null,
-    "url": "https://doh.wa.gov/vaccines",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://doh.wa.gov/vaccines",
-    "source_name": "Hand-checked entry from https://doh.wa.gov/vaccines",
-    "score": 141.4
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-000673",
-    "name": "Maple Street Clinic",
-    "org": "Community Health Association Of Spokane",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 0.5,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "distance_km": 3.1,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "3919 N Maple St, Spokane",
+    "address": "Spokane",
     "phone": "(509) 444-8200",
-    "url": "http://www.chas.org/",
-    "hours": "61.5 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
+    "url": "https://chas.org/get-care/medical/immunizations/",
+    "hours": null,
+    "access_mode": "appointment",
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
-     "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.4
+    "source_url": "https://chas.org/get-care/medical/immunizations/",
+    "source_name": "Hand-checked entry from https://chas.org/get-care/medical/immunizations/",
+    "score": 143.8
    },
    {
     "service_id": "dshs_cso:2983bad310a3",
@@ -28865,10 +28816,57 @@
     "source_url": "https://www.dshs.wa.gov/office-locations",
     "source_name": "DSHS Community Services Office locations",
     "score": 93.5
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-013252",
+    "name": "NATIVE Project",
+    "org": "The NATIVE Project",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 2.1,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1803 W Maxwell Ave, Spokane",
+    "phone": "(509) 483-7535",
+    "url": "https://www.nativeproject.org",
+    "hours": "45.75 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 92.2
    }
   ],
   "excluded": [],
-  "n_candidates": 133,
+  "n_candidates": 134,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -44881,6 +44879,654 @@
   ],
   "excluded": [],
   "n_candidates": 96,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-277",
+  "county": "Spokane",
+  "zip": "99202",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "medications"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:4b8fda172b47",
+    "name": "CHAS Health clinic pharmacies (Spokane area)",
+    "org": "CHAS Health",
+    "sector": null,
+    "why": "you asked for help with medications",
+    "needs_met": [
+     "medications"
+    ],
+    "needs_met_directly": [
+     "medications"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.6,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Spokane",
+    "phone": "(509) 444-8200",
+    "url": "https://chas.org/get-care/pharmacy/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://chas.org/get-care/pharmacy/",
+    "source_name": "Hand-checked entry from https://chas.org/get-care/pharmacy/",
+    "score": 144.8
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-039518",
+    "name": "Spokane Pediatrics, a CHAS Health Clinic",
+    "org": "Community Health Association Of Spokane",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 2.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "601 W 5th Ave, Suite 200, Spokane",
+    "phone": "(509) 444-8888",
+    "url": null,
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 91.4
+   },
+   {
+    "service_id": "dshs_cso:2983bad310a3",
+    "name": "Spokane Maple Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 4.0,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1313 N Maple St, Spokane",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 89.9
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 213,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-278",
+  "county": "Spokane",
+  "zip": "99207",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "immunizations"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:915b6443821e",
+    "name": "CHAS Health immunizations for children and adults (Spokane area)",
+    "org": "CHAS Health",
+    "sector": null,
+    "why": "you asked for help with immunizations",
+    "needs_met": [
+     "immunizations"
+    ],
+    "needs_met_directly": [
+     "immunizations"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.2,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Spokane",
+    "phone": "(509) 444-8200",
+    "url": "https://chas.org/get-care/medical/immunizations/",
+    "hours": null,
+    "access_mode": "appointment",
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://chas.org/get-care/medical/immunizations/",
+    "source_name": "Hand-checked entry from https://chas.org/get-care/medical/immunizations/",
+    "score": 148.3
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-011122",
+    "name": "Unify Community Health, Northeast",
+    "org": "Yakima Valley Farm Workers Clinic",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.0,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "4001 N Cook St, Spokane",
+    "phone": "(509) 326-4343",
+    "url": "https://yvfwc.org",
+    "hours": "61.25 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.7
+   },
+   {
+    "service_id": "dshs_cso:2983bad310a3",
+    "name": "Spokane Maple Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 4.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1313 N Maple St, Spokane",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 94.5
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 135,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-279",
+  "county": "Clark",
+  "zip": "98661",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "medications"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:48246db9c7db",
+    "name": "ArrayRx prescription discount card (WA Prescription Drug Program)",
+    "org": "Washington State Health Care Authority",
+    "sector": "government",
+    "why": "you asked for help with medications",
+    "needs_met": [
+     "medications"
+    ],
+    "needs_met_directly": [
+     "medications"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions",
+    "source_name": "Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions",
+    "score": 141.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-035153",
+    "name": "Sea Mar CHC - 2502 E. Fourth Plain Blvd.",
+    "org": "Sea Mar Community Health Centers",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: not_eligible",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.4,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "2502 E Fourth Plain Blvd, Vancouver",
+    "phone": "(360) 831-0904",
+    "url": null,
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.4
+   },
+   {
+    "service_id": "dshs_cso:ea5e508482af",
+    "name": "Columbia River Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 7.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "800 NE 136th Ave, Vancouver",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 92.4
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 46,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-280",
+  "county": "Pierce",
+  "zip": "98409",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "financial_strain"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:24456f9e5805",
+    "name": "Goodwill VITA Tax Center free tax filing (Tacoma)",
+    "org": "Goodwill of the Olympics and Rainier Region",
+    "sector": null,
+    "why": "you asked for help with financial strain; free",
+    "needs_met": [
+     "financial_strain"
+    ],
+    "needs_met_directly": [
+     "financial_strain"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "714 South 27th Street, Tacoma",
+    "phone": "(253) 573-6750",
+    "url": "https://goodwillwa.org/vita/",
+    "hours": null,
+    "access_mode": "appointment",
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://goodwillwa.org/vita/",
+    "source_name": "Hand-checked entry from https://goodwillwa.org/vita/",
+    "score": 156.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-018504",
+    "name": "Sea Mar CHC - Tacoma S. Cedar St.",
+    "org": "Sea Mar Community Health Centers",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "3712 S Cedar St, Tacoma",
+    "phone": "(253) 682-2860",
+    "url": "https://www.seamar.org",
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 93.2
+   },
+   {
+    "service_id": "dshs_cso:0b14912ae31c",
+    "name": "Pierce North Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 3.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1949 S State St, Tacoma",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 90.5
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 299,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
