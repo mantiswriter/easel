@@ -29,7 +29,9 @@ class TestPdfText(unittest.TestCase):
         self.assertEqual(pdftext.pdf_text(b"<html>hi</html>"), (None, None))
 
     def test_quote_matching(self):
-        text = check.page_text(TINY)
+        # The built-in reader's text: pypdf or pdftotext, when installed, lay out this hand-made fixture's
+        # positioned glyphs differently, and this test is about the matching rules, not the extractor.
+        text = check.norm(pdftext._Reader(TINY).text())
         self.assertTrue(check.quote_in("Call the office line", text, True))
         self.assertTrue(check.quote_in("per supply for a month", text, True))  # line-break hyphen joined
         self.assertFalse(check.quote_in("per supply for a year", text, True))
