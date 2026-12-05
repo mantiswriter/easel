@@ -159,6 +159,37 @@ and AMB-09 (a second midwifery practice replaced the hotline, 9.00 to 8.67, now 
 per slot. The main remaining gap is still direct need match (63% vs 88%), and the Help Me Grow hotline as a
 generic third pick is the largest single cause.
 
+## v4: after PR 18 (2026-12-05)
+
+PR 18 (other data thread) ranks sites that give help directly above hotlines that only help people apply, and adds
+24 food banks outside Seattle. Same Unite Us lists, rubric and judging; 10 new items are judged at the end of
+`judgments.py`. Files: `ours_top3_v4.json`, `items_v4.json`, `scores_v4.csv`, `results_v4.json`.
+
+| Ours | v3 | v4 (PR 18) | Unite Us as-is | Unite Us navigator-picked |
+|---|---|---|---|---|
+| Core fit per slot (/10) | 7.87 | **8.05** | 6.40 | 6.87 |
+| Asked needs covered | 81% | **84%** | 52% | 83% |
+| Cases with every asked need covered | 15 | **16** | 6 | 16 |
+| Items that directly match an asked need | 63% | **67%** | 42% | 88% |
+| Items the person clearly can't use | 3% | 3% | 41% | 3% |
+| Location fit (/2) | 1.56 | 1.60 | 1.23 | 1.22 |
+| Contact details shown (/2) | 1.17 | 1.27 | 1.37 | 1.45 |
+| Case wins / ties / losses vs navigator-picked | 15 / 1 / 10 | **16 / 2 / 8** | | |
+| Case wins / ties / losses vs Unite Us as-is | 24 / 1 / 1 | 23 / 1 / 2 | | |
+
+Help Me Grow is no longer in any of our top 3 lists (it was in 13 of 26 in v3). We now match the navigator on
+coverage (84% vs 83% of asked needs, 16 vs 16 cases fully covered) and beat it on fit in 16 cases. Direct need
+match rose only 4 points (63% to 67% vs 88%): many slots freed from the hotline went to a second site for a need
+already covered, or to an unasked need, rather than to a missing one.
+
+Two regressions, both in the recommender (reported to its owner):
+
+- **AMB-25** (pregnant, unsheltered, Seattle) lost the family shelter intake line. Global Solidarity Network, a
+  mutual-aid group 23.5 km away, is marked as meeting housing directly and outranks it. It is not a shelter.
+- **AMB-11** (infant with Down syndrome, Wenatchee) lost child health. A middle school health centre is marked as
+  meeting child health directly and replaced Help Me Grow, which refers to ESIT and CYSHCN. A school clinic likely
+  serves its students, and the case needs early intervention, not primary care.
+
 ## Caveats (read before quoting the numbers)
 
 - **One rater, not blind.** Need match and eligibility were judged by Claude, the same session that ran the

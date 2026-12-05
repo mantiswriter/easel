@@ -291,3 +291,17 @@ J.update({
  ("AMB-01", FS): (2, 2, "housing", "pregnant, doubled up with 4 children: family shelter intake applies"),
  ("AMB-25", FS): (2, 2, "housing", "pregnant and unsheltered: shelter for pregnant people applies"),
 })
+
+# v4: after PR 18 (direct-match ranking, food banks outside Seattle). Judged from case facts and item text.
+J.update({
+ ("AMB-02", "Central Washington Family Medicine"): (2, 2, "health_coverage", "health centre with enrollment help and sliding fee regardless of status"),
+ ("AMB-02", "Yakima Valley FWC-Lincoln Ave Yakima"): (1, 2, "", "WIC clinic; already on WIC, food not asked"),
+ ("AMB-06", "ICHS at Sound Auburn"): (1, 2, "", "health centre with Vietnamese; not asked for"),
+ ("AMB-08", "Benton Franklin HD-New Horizons High School"): (2, 2, "food", "WIC clinic; pregnant, on Apple Health"),
+ ("AMB-11", "CVCH Orchard Middle School Health Center"): (1, 1, "", "school-based clinic; may serve students only, infant with Down syndrome needs ESIT/specialist"),
+ ("AMB-14", "Spokane Trent Community Services Office"): (2, 1, "money", "cash help likely over TANF income for 4 on $3,100; Basic Food may apply"),
+ ("AMB-15", "Thurston County Food Bank Olympia Pantry"): (2, 2, "food", ""),
+ ("AMB-21", "Kennewick Community Services Office"): (2, 2, "money", "TANF/DCA likely: $2,100/month for 6, pregnant"),
+ ("AMB-22", "Port Angeles Community Services Office"): (2, 2, "food", "Basic Food; on SSI, $1,350/month for 4"),
+ ("AMB-23", "Seattle Community Fridge - Burien"): (2, 2, "food", "free community fridge, no requirements; halal unknown"),
+})
