@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T22:27:21+00:00",
- "total_records": 3617,
+ "built_at": "2026-12-05T22:34:18+00:00",
+ "total_records": 3622,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -195,8 +195,8 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 1095,
-   "kept": 1095,
+   "normalized": 1100,
+   "kept": 1100,
    "errors": 0,
    "warnings": 837
   }
@@ -263,8 +263,8 @@
   "meal_program": 38,
   "caregiver_support": 37,
   "legal_aid": 35,
+  "energy_assistance": 34,
   "migrant_seasonal_head_start": 30,
-  "energy_assistance": 30,
   "perinatal_mental_health": 28,
   "baby_supplies": 28,
   "aian_head_start": 27,
@@ -272,12 +272,12 @@
   "weatherization": 24,
   "hygiene_center": 24,
   "employment_services": 23,
+  "rent_utility_help": 22,
   "home_repair": 22,
   "rides_general": 20,
   "transit_fare_help": 19,
-  "rent_utility_help": 18,
+  "dental_care": 18,
   "free_store": 17,
-  "dental_care": 17,
   "smoke_alarm": 15,
   "child_support": 15,
   "pcap": 15,
@@ -309,19 +309,19 @@
  "field_coverage": {
   "lat": 1525,
   "languages": 178,
-  "hours": 956,
-  "modality": 3505,
+  "hours": 957,
+  "modality": 3510,
   "fit_tags": 70,
-  "access_mode": 162,
+  "access_mode": 164,
   "cost": 1249,
-  "id_required": 42,
+  "id_required": 43,
   "transit_access": 0,
   "waitlist_status": 6,
   "accepts_apple_health": 212,
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 2276,
+  "accepted": 2283,
   "pending_review": 3,
   "rejected": [
    {
@@ -1125,26 +1125,26 @@
     ]
    }
   ],
-  "rejected_count": 1932,
+  "rejected_count": 1943,
   "coverage_before": {
    "cost": 1231,
-   "access_mode": 154,
-   "id_required": 32,
+   "access_mode": 156,
+   "id_required": 33,
    "languages": 112,
    "populations_served": 0,
    "eligibility_requirements": 0,
-   "hours": 903,
+   "hours": 904,
    "fit_tags": 41,
    "waitlist_status": 6
   },
   "coverage_after": {
    "cost": 1249,
-   "access_mode": 162,
-   "id_required": 42,
+   "access_mode": 164,
+   "id_required": 43,
    "languages": 178,
    "populations_served": 68,
-   "eligibility_requirements": 259,
-   "hours": 956,
+   "eligibility_requirements": 260,
+   "hours": 957,
    "fit_tags": 70,
    "waitlist_status": 6
   }
@@ -1152,7 +1152,7 @@
  "burden_score_mean": 8.6,
  "badges": {
   "Free or sliding fee": 1249,
-  "Can start by phone": 701,
+  "Can start by phone": 705,
   "Evening or weekend hours": 152,
   "Walk-in, no appointment": 75,
   "No ID needed": 29

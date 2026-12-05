@@ -519,4 +519,10 @@ REJECTED = [
      "reason": "No page states Marshallese, Mam, Mixteco, Punjabi, Arabic or Tagalog service for the profile areas: PICA-WA (pantry added; navigation referrals closed for the year), World Relief Thurston, LCSNW Tri-Cities, CISC (homepage names no languages). Sea Mar promotores page names Mam and Mixtec communities but not interpretation."},
     {"name": "Round 15: listing-only or third-party leads", "url": "",
      "reason": "Othello Station Pharmacy and Intergalactic Pediatrics are named on the King County vaccine page without an address; HRSA 340B contract pharmacy entries list drug pricing, not a patient service. Discovery only."},
+    {"name": "Round 16: Discord and online leads", "url": "https://familyequality.org/?p=16119",
+     "reason": "Family Equality's Discord help page (an org-run server with a New Parents channel) now returns 404, so its rules and audience cannot be checked; the National PTA server is for parents of teens. Disboard and discord.me listings are discovery only."},
+    {"name": "Round 16: fetch failures", "url": "",
+     "reason": "Seattle Utility Discount Program page (fetch failed), Tacoma Public Utilities assistance page (404), Spokane Transit reduced fare (403), C-TRAN reduced fares (404), South County Fire car seats (403), Lynnwood police car seat page (fetch failed)."},
+    {"name": "Round 16: leads checked and not added", "url": "",
+     "reason": "EWU Dental Hygiene Clinic (its own FAQ gives $230-$480 for a visit, not low cost); Clark College dental hygiene clinic (already in the data); Sno-Isle and Fort Vancouver library hotspots (no lending page found on their sites); Marshallese Women's Education and Health Network (no location, schedule or contact for its classes on its site); no Mam, Mixteco or Triqui service page found for King or Yakima counties."},
 ]

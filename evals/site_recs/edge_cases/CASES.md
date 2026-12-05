@@ -1962,9 +1962,9 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Energy assistance (LIHEAP) - Spokane Neighborhood Action Partners (SNAP) (utility bills)
-   - Source note (our summary, not a quote): Must meet income guidelines. Past due or facing shut-off: call 509-456-7627 (456-SNAP) for an emergency appointment.
-   - Source: LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page) ([link](https://www.snapwa.org/energy-assistance/))
+1. Avista My Energy Discount (Washington customers) (utility bills)
+   - Source quote (service tags): "a personalized energy bill discount program for our Washington customers." ([page](https://www.myavista.com/your-account/power-of-compassion/washington-assistance/my-energy-discount))
+   - Record source: [Hand-checked entry from https://www.myavista.com/your-account/power-of-compassion/washington-assistance/my-energy-discount](https://www.myavista.com/your-account/power-of-compassion/washington-assistance/my-energy-discount)
 2. North County Clinic (child health, health coverage, 0.8 km)
    - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
@@ -6761,3 +6761,100 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
    - Source quote (eligibility requirements): "We serve everyone who comes to our door with a smile, with respect, and without discrimination." ([page](https://ccsww.org/services/the-queen-anne-food-bank/))
    - Source quote (cost): "we open up our space to allow people to come in and shop for free" ([page](https://ccsww.org/services/the-queen-anne-food-bank/))
    - Record source: [Seattle Food Committee food bank list](https://www.seattlefoodcommittee.org/food_bank/queen-anne-food-bank-at-sacred-heart/)
+
+## EDGE-273: Shantel (Snohomish County)
+
+**Case:** Everett 98204, postpartum, on SNAP, electric bill keeps climbing: a PUD bill discount
+
+**Profile:** Age 27; postpartum, birth 2026-10-20; 2 children (ages 0, 3); Snohomish County (ZIP 98204); speaks English; not working; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** utility bills
+
+> I had my baby in October. I need help with the power and heating bills.
+
+**Checks:** must meet utility bills
+
+**Our top 3 today (pass):**
+
+1. Energy assistance (LIHEAP) - Snohomish County Human Services (utility bills, 9.6 km)
+   - Source note (our summary, not a quote): LIHEAP at 150% of the federal poverty guidelines; SHEAP and PSE HELP at 80% of area median income. One-time per heating season.
+   - Source: LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page) ([link](https://snohomishcountywa.gov/552/Energy-Assistance))
+2. Everett-South Clinic (child health, health coverage, 0.7 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Alderwood Community Services Office (food, money, 10.8 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-274: Brynn (Spokane County)
+
+**Case:** Spokane 99207, pregnant, Avista customer struggling with winter heating bills
+
+**Profile:** Age 25; pregnant, due 2027-04-25; 1 child (age 2); Spokane County (ZIP 99207); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** utility bills
+
+> I'm pregnant, due in April. I need help with the power and heating bills.
+
+**Checks:** must meet utility bills
+
+**Our top 3 today (pass):**
+
+1. Avista My Energy Discount (Washington customers) (utility bills)
+   - Source quote (service tags): "a personalized energy bill discount program for our Washington customers." ([page](https://www.myavista.com/your-account/power-of-compassion/washington-assistance/my-energy-discount))
+   - Record source: [Hand-checked entry from https://www.myavista.com/your-account/power-of-compassion/washington-assistance/my-energy-discount](https://www.myavista.com/your-account/power-of-compassion/washington-assistance/my-energy-discount)
+2. Unify Community Health, Northeast (child health, health coverage, 1.0 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+
+## EDGE-275: Cheyenne (Clark County)
+
+**Case:** Vancouver 98661, postpartum, two months behind on the electric bill
+
+**Profile:** Age 30; postpartum, birth 2026-09-30; 2 children (ages 0, 5); Clark County (ZIP 98661); speaks English; works part time; Apple Health (Medicaid); at risk of losing housing; has a car.
+
+**Needs asked:** utility bills. **Also screened:** housing, legal_help
+
+> I had my baby in September. I might lose our place soon. I need help with the power and heating bills.
+
+**Checks:** must meet utility bills
+
+**Our top 3 today (pass):**
+
+1. Council for the Homeless Housing Hotline (housing, 2.6 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+2. Clark Public Utilities Guarantee of Service Plan (past-due bill help) (utility bills)
+   - Source quote (eligibility requirements): "Eligibility for GOSP is based on household income and the person applying for GOSP must be listed on an active Clark Public Utilities account." ([page](https://clarkpublicutilities.com/residential-customers/financial-assistance/all-financial-assistance-programs/guarantee-of-service-plan-gosp))
+   - Source quote (service tags): "If you’ve fallen behind on your energy bills, the Guarantee of Service Plan can get you back on track." ([page](https://clarkpublicutilities.com/residential-customers/financial-assistance/all-financial-assistance-programs/guarantee-of-service-plan-gosp))
+   - Record source: [Hand-checked entry from https://clarkpublicutilities.com/residential-customers/financial-assistance/all-financial-assistance-programs/guarantee-of-service-plan-gosp](https://clarkpublicutilities.com/residential-customers/financial-assistance/all-financial-assistance-programs/guarantee-of-service-plan-gosp)
+3. Clark County Volunteer Lawyers Program (legal_help, 4.5 km)
+   - Source quote (populations served): "We support our low-income community members in their civil (non-criminal) legal problems in Clark County." ([page](https://ccvlp.org/get-help/))
+   - Source quote (languages): "Get help with your debt today by calling 360.695.5313. ( Nosotros hablamos español)" ([page](https://ccvlp.org/get-help/))
+   - Record source: [Hand-checked entry from https://ccvlp.org/get-help/](https://ccvlp.org/get-help/)
+
+## EDGE-276: Ileana (Thurston County)
+
+**Case:** Olympia 98512, pregnant, uninsured for dental, cracked filling: low-cost dental care
+
+**Profile:** Age 29; pregnant, due 2027-05-12; Thurston County (ZIP 98512); speaks English; works full time; private insurance; stable housing; has a car.
+
+**Needs asked:** dental
+
+> I'm pregnant, due in May. I need dental.
+
+**Checks:** must meet dental
+
+**Our top 3 today (pass):**
+
+1. Olympia Union Gospel Mission No-Fee Dental Clinic (dental, 3.3 km)
+   - Source quote (service tags): "The clinic serves over 1,800 patients who are low-income and without the financial resources to pay for care." ([page](https://ougm.org/our-programs/dental-clinic/))
+   - Source quote (fit tags): "Our commitment is to respect each person we meet and to demonstrate God’s love in practical ways." ([page](https://www.ougm.org/))
+   - Record source: [Hand-checked entry from https://ougm.org/our-programs/dental-clinic/](https://ougm.org/our-programs/dental-clinic/)
+2. Sea Mar CHC - Tumwater 6334 Littlerock Rd. SW (child health, health coverage, 2.1 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Sea Mar CHC-Olympia (baby supplies, food, 2.2 km)
+   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))

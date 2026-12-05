@@ -369410,5 +369410,535 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from picawa.org"
+ },
+ {
+  "id": "curated:91ce71931aee",
+  "name": "Snohomish County PUD income-qualified bill discount",
+  "org": "Snohomish County PUD",
+  "sector": "government",
+  "service_tags": [
+   "energy_assistance",
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Everett",
+  "state": "WA",
+  "zip": null,
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 783-1000",
+  "url": "https://www.snopud.com/account/financial-assistance/bill-assistance/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "25% or 50% off PUD electric and water rates for income-qualified households. Streamlined approval if anyone in the home gets SNAP Basic Food, free or reduced school lunch, or an income-qualified housing program. Apply online (translates to your browser language) or on a paper form in English, Spanish or Ukrainian; call Customer Service for a printed copy.",
+  "attributes": {},
+  "modality": [
+   "virtual",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "energy_assistance",
+     "quote": "we offer electric rate and water rate discounts of 25% or 50% off to income-qualified households.",
+     "url": "https://www.snopud.com/account/financial-assistance/bill-assistance/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:31:44+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Snohomish+County+PUD+income-qualified+bill+discount+Everett+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Snohomish+County+PUD+income-qualified+bill+discount&find_loc=Everett%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Snohomish+County+PUD+income-qualified+bill+discount%22+Everett"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.snopud.com/account/financial-assistance/bill-assistance/",
+  "source_publisher": "Snohomish County PUD",
+  "source_record_id": null,
+  "source_url": "https://www.snopud.com/account/financial-assistance/bill-assistance/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from snopud.com"
+ },
+ {
+  "id": "curated:d8c80716d843",
+  "name": "PSE Bill Discount Rate and Home Energy Lifeline Program (HELP)",
+  "org": "Puget Sound Energy",
+  "sector": null,
+  "service_tags": [
+   "energy_assistance",
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Bellevue",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(888) 225-5773",
+  "url": "https://www.pse.com/en/account-and-billing/assistance-programs/bill-discount-rate",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "For PSE electric or gas customers who qualify by income: the Bill Discount Rate takes 5-45% off for a 13-month term, and HELP is a $250-$1,000 grant once per program year (October-September). Check income and apply online; phone help available.",
+  "attributes": {},
+  "modality": [
+   "virtual",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "energy_assistance",
+     "quote": "PSE's Home Energy Lifeline Program and Bill Discount Rate can lower your PSE electric and/or gas bills if",
+     "url": "https://www.pse.com/en/account-and-billing/assistance-programs/bill-discount-rate",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:31:45+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=PSE+Bill+Discount+Rate+and+Home+Energy+Lifeline+Program+%28HELP%29+Bellevue+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=PSE+Bill+Discount+Rate+and+Home+Energy+Lifeline+Program+%28HELP%29&find_loc=Bellevue%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22PSE+Bill+Discount+Rate+and+Home+Energy+Lifeline+Program+%28HELP%29%22+Bellevue"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.pse.com/en/account-and-billing/assistance-programs/bill-discount-rate",
+  "source_publisher": "Puget Sound Energy",
+  "source_record_id": null,
+  "source_url": "https://www.pse.com/en/account-and-billing/assistance-programs/bill-discount-rate",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pse.com"
+ },
+ {
+  "id": "curated:d4d706f813a4",
+  "name": "Avista My Energy Discount (Washington customers)",
+  "org": "Avista Utilities",
+  "sector": null,
+  "service_tags": [
+   "energy_assistance",
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Spokane",
+  "state": "WA",
+  "zip": null,
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 227-9187",
+  "url": "https://www.myavista.com/your-account/power-of-compassion/washington-assistance/my-energy-discount",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "A personalized monthly energy bill discount for income-qualified Avista customers at Washington addresses. Apply online with your account number or as a guest, or call.",
+  "attributes": {},
+  "modality": [
+   "virtual",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "energy_assistance",
+     "quote": "a personalized energy bill discount program for our Washington customers.",
+     "url": "https://www.myavista.com/your-account/power-of-compassion/washington-assistance/my-energy-discount",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:31:46+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Avista+My+Energy+Discount+%28Washington+customers%29+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Avista+My+Energy+Discount+%28Washington+customers%29&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Avista+My+Energy+Discount+%28Washington+customers%29%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.myavista.com/your-account/power-of-compassion/washington-assistance/my-energy-discount",
+  "source_publisher": "Avista Utilities",
+  "source_record_id": null,
+  "source_url": "https://www.myavista.com/your-account/power-of-compassion/washington-assistance/my-energy-discount",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from myavista.com"
+ },
+ {
+  "id": "curated:6c491f8eba5d",
+  "name": "Clark Public Utilities Guarantee of Service Plan (past-due bill help)",
+  "org": "Clark Public Utilities",
+  "sector": "government",
+  "service_tags": [
+   "energy_assistance",
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": null,
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 992-3000",
+  "url": "https://clarkpublicutilities.com/residential-customers/financial-assistance/all-financial-assistance-programs/guarantee-of-service-plan-gosp",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "For income-qualified customers behind on their electric bill: a plan to clear built-up debt and keep bills manageable. The applicant must be on an active Clark Public Utilities account. Call any time to check eligibility; at the appointment bring proof of four months of household income, Social Security cards for everyone in the home, and a fuel bill with your address.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "income; active account",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "energy_assistance",
+     "quote": "If you’ve fallen behind on your energy bills, the Guarantee of Service Plan can get you back on track.",
+     "url": "https://clarkpublicutilities.com/residential-customers/financial-assistance/all-financial-assistance-programs/guarantee-of-service-plan-gosp",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:31:47+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "income; active account",
+     "quote": "Eligibility for GOSP is based on household income and the person applying for GOSP must be listed on an active Clark Public Utilities account.",
+     "url": "https://clarkpublicutilities.com/residential-customers/financial-assistance/all-financial-assistance-programs/guarantee-of-service-plan-gosp",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:31:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Clark+Public+Utilities+Guarantee+of+Service+Plan+%28past-due+bill+help%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Clark+Public+Utilities+Guarantee+of+Service+Plan+%28past-due+bill+help%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Clark+Public+Utilities+Guarantee+of+Service+Plan+%28past-due+bill+help%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://clarkpublicutilities.com/residential-customers/financial-assistance/all-financial-assistance-programs/guarantee-of-service-plan-gosp",
+  "source_publisher": "Clark Public Utilities",
+  "source_record_id": null,
+  "source_url": "https://clarkpublicutilities.com/residential-customers/financial-assistance/all-financial-assistance-programs/guarantee-of-service-plan-gosp",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from clarkpublicutilities.com"
+ },
+ {
+  "id": "curated:f324c55df8de",
+  "name": "SPSCC Campus Dental Clinic (Olympia)",
+  "org": "South Puget Sound Community College",
+  "sector": "government",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Olympia",
+  "state": "WA",
+  "zip": null,
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 596-5478",
+  "url": "https://spscc.edu/community-business/clinics-services/dental",
+  "languages": [],
+  "hours": "Monday-Wednesday 8 am-noon (closed between quarters)",
+  "eligibility_notes": "Exams, X-rays, fillings and crowns, limited extractions and root canals at 30-40% less than private clinics, with dental assisting students and licensed dentists and hygienists. Most insurance accepted. Building 34, 2nd floor, Olympia campus. Clinic Monday-Wednesday 8 am-noon; closed between quarters.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "We offer services for 30 to 40% less than other private clinics. We accept most insurance plans.",
+     "url": "https://spscc.edu/community-business/clinics-services/dental",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:31:49+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Mon-Wed 8-12",
+     "quote": "Clinic Hours: Monday to Wednesday, 8am to 12pm",
+     "url": "https://spscc.edu/community-business/clinics-services/dental",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:31:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=SPSCC+Campus+Dental+Clinic+%28Olympia%29+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=SPSCC+Campus+Dental+Clinic+%28Olympia%29&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22SPSCC+Campus+Dental+Clinic+%28Olympia%29%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://spscc.edu/community-business/clinics-services/dental",
+  "source_publisher": "South Puget Sound Community College",
+  "source_record_id": null,
+  "source_url": "https://spscc.edu/community-business/clinics-services/dental",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from spscc.edu"
  }
 ]

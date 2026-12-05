@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-272 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+276 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -112,3 +112,5 @@ EDGE-255 to 262 (round 13) check new coverage: a Seattle Children's car seat che
 EDGE-263 to 267 (round 14) check new coverage: Sea Mar WIC breast pumps in Tacoma and Battle Ground, a Seattle library hotspot, Sea Mar diabetes education in Everett, and the PSI Black Moms Connect group for a Black mother in Spokane who names her community. The autistic-parent profiles (EDGE-108, 126, 130) and the Garfield child care profile (EDGE-01) are no longer known gaps.
 
 EDGE-268 to 272 (round 15) check new coverage: free child vaccines in Everett and Tacoma, an ICHS clinic pharmacy for an uninsured Vietnamese speaker in Rainier Valley, the Spokane Fire smoke alarm program, and a free congregation dinner near Queen Anne.
+
+EDGE-273 to 276 (round 16) check utility bill help in Everett, Spokane (Avista) and Vancouver (Clark Public Utilities past-due plan), and low-cost dental care in Olympia.
