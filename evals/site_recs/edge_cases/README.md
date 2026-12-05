@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-100 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+107 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -25,6 +25,11 @@ declined housing; undocumented, DACA, recent green card, refugee, parole and dec
 students, self-employed with and without paid leave opt-in; a 17-year-old on her own, ages 40+, twins and triplets,
 high-risk pregnancy, recovery, partner violence with women-only staff, LGBTQ+ preferred and required, halal and
 kosher diets; and profiles with five needs, none asked but positive screens, or mostly declined answers.
+
+EDGE-101 to 107 test the optional `community` question (ranking only): someone who chose a community should get
+a pick whose own page names it (`expect.community`), and anyone who skipped it must never get the community bonus.
+Deaf (EDGE-106) and Latino safety near Kent (EDGE-105) are known gaps until more services carry checked community
+quotes.
 
 - Per-profile checks are in `personas_src.py` (`expect`): needs that must be met (or met directly), tags and
   programs that must not appear, and fit or language a pick must have.

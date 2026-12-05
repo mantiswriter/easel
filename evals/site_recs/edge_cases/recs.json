@@ -16317,5 +16317,1140 @@
     "phone_internet met only by a hotline or navigator"
    ]
   }
+ },
+ {
+  "persona_id": "SYN-EDGE-101",
+  "county": "King",
+  "zip": "98118",
+  "location_precision": "zip",
+  "transport": "public_transit",
+  "travel_limit_km": 15,
+  "language": "Amharic",
+  "needs_asked": [
+   "food",
+   "pregnancy_and_parenting_support"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "hca_first_steps_mss:7ae148e1704c",
+    "name": "International Community Health Services - Holly Park Medical and Dental Clinic",
+    "org": "International Community Health Services",
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support; staff speak Amharic",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "first_steps: eligible_now"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "3815 S. Othello St., Seattle",
+    "phone": "(206) 788-3548",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "staff speak Amharic"
+    ],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
+    "score": 175.0
+   },
+   {
+    "service_id": "doh_wic_clinics:250",
+    "name": "PHSKC-Odessa Brown-Othello",
+    "org": "Public Health Seattle King County",
+    "sector": null,
+    "why": "you asked for help with food",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 0.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "3939 S Othello St Ste 101, Seattle",
+    "phone": "(206) 987-7235",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 159.0
+   },
+   {
+    "service_id": "curated:60501c76d45e",
+    "name": "Ethiopian Community in Seattle (social services)",
+    "org": "Ethiopian Community in Seattle",
+    "sector": "nonprofit",
+    "why": "you qualify for help with health coverage; run for your community (Ethiopian community)",
+    "needs_met": [
+     "health_coverage"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "8323 Rainier Ave S, Suite A, Seattle",
+    "phone": "(206) 325-0304",
+    "url": "https://ecseattle.org/",
+    "hours": "Mon-Fri 10:00 AM-5:00 PM",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://ecseattle.org/social-services/",
+    "source_name": "Hand-checked entry from https://ecseattle.org/social-services/",
+    "score": 105.0
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 1415,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-102",
+  "county": "King",
+  "zip": "98144",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "emotional_support",
+   "pregnancy_and_parenting_support"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support, pregnancy and parenting support; run for your community (BIPOC families)",
+    "needs_met": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.4,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 173.2
+   },
+   {
+    "service_id": "curated:e73644646782",
+    "name": "Atlantic Street Center",
+    "org": "Atlantic Street Center",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; run for your community (African American families)",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "2103 S. Atlantic St., Seattle",
+    "phone": "(206) 329-2050",
+    "url": "https://atlanticstreetcenter.org",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://atlanticstreetcenter.org",
+    "source_name": "Hand-checked entry from https://atlanticstreetcenter.org",
+    "score": 175.0
+   },
+   {
+    "service_id": "hca_first_steps_mss:83b3b4d68266",
+    "name": "International Community Health Services - International District Medical and Dental Clinic",
+    "org": "International Community Health Services",
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "first_steps: eligible_now"
+    ],
+    "distance_km": 2.0,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "720 8th Ave. S, Seattle",
+    "phone": "(206) 788-3754",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
+    "score": 158.5
+   }
+  ],
+  "excluded": [
+   {
+    "sites": 28,
+    "program": "early_head_start",
+    "reason": "Income $3600 > 130% FPL $2344.",
+    "rule_ids": [
+     "dcyf-head-start"
+    ]
+   },
+   {
+    "sites": 1,
+    "program": "nurse_family_partnership",
+    "reason": "Enrolls first-time pregnant people by 28 weeks.",
+    "rule_ids": [
+     "changent-nfp"
+    ]
+   }
+  ],
+  "n_candidates": 1368,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-103",
+  "county": "Snohomish",
+  "zip": "98036",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "Korean",
+  "needs_asked": [
+   "food",
+   "pregnancy_and_parenting_support"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:372fbb500cbc",
+    "name": "KCSC Parenting Programs and Family Counseling",
+    "org": "Korean Community Service Center",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; run for your community (Korean and Korean American families)",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person",
+     "virtual"
+    ],
+    "address": "19509 64th Ave W. Suite 270, Lynnwood",
+    "phone": "(425) 776-2400",
+    "url": "https://www.kcsc-seattle.org/parenting-programs",
+    "hours": "Office Mon-Fri 9:30 AM-4:30 PM (call to make an appointment)",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.kcsc-seattle.org/parenting-programs",
+    "source_name": "Hand-checked entry from https://www.kcsc-seattle.org/parenting-programs",
+    "score": 176.4
+   },
+   {
+    "service_id": "dshs_cso:6f3dd786a2f3",
+    "name": "Alderwood Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 0.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "20311 52nd Ave W, Lynnwood",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 167.7
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-014064",
+    "name": "ICHS Shoreline Medical and Dental Clinic",
+    "org": "International Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; staff speak Korean; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 8.0,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "16549 Aurora Ave N, Shoreline",
+    "phone": "(206) 533-2600",
+    "url": "https://www.ichs.com",
+    "hours": "59 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee",
+     "staff speak Korean"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 105.4
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 1111,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-104",
+  "county": "Spokane",
+  "zip": "99207",
+  "location_precision": "zip",
+  "transport": "public_transit",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "baby_supplies"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:d17711e812a7",
+    "name": "Shades of Motherhood Network - diaper access",
+    "org": "Shades of Motherhood Network",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; run for your community (Black mothers; mothers of color); free",
+    "needs_met": [
+     "baby_supplies"
+    ],
+    "needs_met_directly": [
+     "baby_supplies"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "4750 North Division, Spokane",
+    "phone": "(509) 824-6753",
+    "url": "https://www.theshadesofmotherhoodnetwork.org/",
+    "hours": "Tue-Thu 11 am-4 pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.theshadesofmotherhoodnetwork.org/",
+    "source_name": "Hand-checked entry from https://www.theshadesofmotherhoodnetwork.org/",
+    "score": 181.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-011122",
+    "name": "Unify Community Health, Northeast",
+    "org": "Yakima Valley Farm Workers Clinic",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.0,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "4001 N Cook St, Spokane",
+    "phone": "(509) 326-4343",
+    "url": "https://yvfwc.org",
+    "hours": "61.25 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 94.4
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 89.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 260,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-105",
+  "county": "King",
+  "zip": "98032",
+  "location_precision": "zip",
+  "transport": "public_transit",
+  "travel_limit_km": 15,
+  "language": "Spanish",
+  "needs_asked": [
+   "safety"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:166a542516eb",
+    "name": "API Chaya helpline and survivor services",
+    "org": "API Chaya",
+    "sector": "nonprofit",
+    "why": "you asked for help with safety; free",
+    "needs_met": [
+     "safety"
+    ],
+    "needs_met_directly": [
+     "safety"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": "Seattle",
+    "phone": "(206) 325-0325",
+    "url": "https://apichaya.org/get-help",
+    "hours": "Helpline Monday-Friday 10am-4pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://apichaya.org/get-help",
+    "source_name": "Hand-checked entry from https://apichaya.org/get-help",
+    "score": 147.9
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; staff speak Spanish; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 104.3
+   },
+   {
+    "service_id": "curated:bdfc561e97bc",
+    "name": "Help Me Grow Washington Hotline",
+    "org": "WithinReach",
+    "sector": "nonprofit",
+    "why": "you qualify for help with baby supplies, child health, food, health coverage, money; staff speak Spanish; free",
+    "needs_met": [
+     "baby_supplies",
+     "child_health",
+     "food",
+     "health_coverage",
+     "money"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now",
+     "wic: eligible_now",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(800) 322-2588",
+    "url": "https://helpmegrowwa.org/hotline",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://helpmegrowwa.org/hotline",
+    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
+    "score": 102.9
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 1429,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [
+    "no pick run for the latino community (known data gap)"
+   ],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-106",
+  "county": "King",
+  "zip": "98122",
+  "location_precision": "zip",
+  "transport": "public_transit",
+  "travel_limit_km": 15,
+  "language": "Sign language",
+  "needs_asked": [
+   "emotional_support"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support",
+    "needs_met": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 1.5,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 147.0
+   },
+   {
+    "service_id": "dshs_cso:8fd03afb2981",
+    "name": "Capitol Hill Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 0.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1700 E Cherry St, Seattle",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 97.3
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-002833",
+    "name": "Seattle Roots at Carolyn Downs",
+    "org": "Seattle Roots Community Health",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.8,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "2101 E Yesler Way, Seattle",
+    "phone": "(206) 299-1900",
+    "url": "http://www.cdchc.org",
+    "hours": "66 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 94.8
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 1371,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [
+    "no pick run for the deaf community (known data gap)"
+   ],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-107",
+  "county": "Spokane",
+  "zip": "99205",
+  "location_precision": "zip",
+  "transport": "public_transit",
+  "travel_limit_km": 15,
+  "language": "Ukrainian",
+  "needs_asked": [
+   "pregnancy_and_parenting_support"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:c60461aa0860",
+    "name": "Refugee and Immigrant Connections Spokane - Growing Connections",
+    "org": "Refugee and Immigrant Connections Spokane",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; run for your community (refugees; immigrants)",
+    "needs_met": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 3.0,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "35 W. Main Ste. 205, Spokane",
+    "phone": "(509) 209-2384",
+    "url": "https://www.ricspokane.org/our-programs.html",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.ricspokane.org/our-programs.html",
+    "source_name": "Hand-checked entry from https://www.ricspokane.org/our-programs.html",
+    "score": 169.0
+   },
+   {
+    "service_id": "hca_first_steps_mss:0a2788ac38c6",
+    "name": "Community Health Association of Spokane - Maple Street Clinic",
+    "org": "Community Health Association of Spokane",
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "first_steps: eligible_now"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person",
+     "home_visit"
+    ],
+    "address": "3919 N Maple St., Spokane",
+    "phone": "(509) 444-8200",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
+    "score": 160.0
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-013252",
+    "name": "NATIVE Project",
+    "org": "The NATIVE Project",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 2.1,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1803 W Maxwell Ave, Spokane",
+    "phone": "(509) 483-7535",
+    "url": "https://www.nativeproject.org",
+    "hours": "45.75 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 92.2
+   }
+  ],
+  "excluded": [
+   {
+    "sites": 1,
+    "program": "nurse_family_partnership",
+    "reason": "Enrolls first-time pregnant people by 28 weeks.",
+    "rule_ids": [
+     "changent-nfp"
+    ]
+   }
+  ],
+  "n_candidates": 260,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
  }
 ]

@@ -41,4 +41,6 @@ field as **missing info**, never as "no". Source of the v3 fields: `evals/person
 | `transport_barrier` | enum: yes, no, declined | Asked if rides not already picked |
 | `risk_factors` | list: high_blood_pressure, diabetes, high_risk_pregnancy, depression_anxiety, substance_use, declined | Treatment programs are suggested only when substance_use is present |
 
-Optional fit preferences (for ranking, not eligibility): `language`, `transport`, `religion`, `lgbtq_affirming`, `diet`, `safety`.
+Optional fit preferences (for ranking, not eligibility): `language`, `transport`, `religion`, `lgbtq_affirming`, `diet`, `safety`, `community`.
+
+`community` (optional list, blank or `declined` = no preference): black, african, latino, indigenous_latin_american, american_indian_alaska_native, asian, pacific_islander, middle_eastern_north_african, immigrant_refugee, deaf. Asked as "Would you like services run by or for a specific community?" It only raises services whose own page names that community (`culturally_specific_for`), and lets DSHS community-specific domestic violence programs be offered. It never affects eligibility, never lowers or removes a site, and is never inferred from language, name or anything else. There is no race or ethnicity question.

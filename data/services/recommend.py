@@ -292,9 +292,10 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         return "skip", "group for fathers"
     if lim.get("language_only") and (p.get("language") or "English") != lim["language_only"]:
         return "skip", f"held in {lim['language_only']}"
-    if (s.get("attributes") or {}).get("dshs_category") == "Culturally and Community Specific":
+    if ((s.get("attributes") or {}).get("dshs_category") == "Culturally and Community Specific"
+            and not site_communities(s) & person_communities(p)):
         # DSHS lists these DV programs for particular communities (e.g. Deaf survivors, one immigrant community);
-        # intake does not ask which community a person belongs to, so a navigator offers them by hand.
+        # offered only when the person chose that community on the optional question; otherwise a navigator offers them.
         return "skip", "culturally specific program; offered by a navigator"
     tags = set(s["service_tags"])
     for t, why in NOT_SCREENED_TAGS.items():
@@ -368,6 +369,59 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     return "candidate", {"met": sorted(met), "direct": sorted(direct), "elig": elig, "elig_label": elig_label, "statuses": statuses}
 
 
+# Optional intake question `community` ("Would you like services run for a specific community?"): ranking only,
+# never eligibility, never inferred from language, name or anything else. Each choice is matched against the
+# communities a service names on its own page (culturally_specific_for, checked verbatim by evidence/check.py).
+COMMUNITY_CHOICES = {
+    "black": "Black or African American",
+    "african": "African immigrant or refugee",
+    "latino": "Latino/a/x or Hispanic",
+    "indigenous_latin_american": "Indigenous from Mexico or Central America (e.g. Mam, Mixteco)",
+    "american_indian_alaska_native": "American Indian or Alaska Native",
+    "asian": "Asian or Asian American",
+    "pacific_islander": "Native Hawaiian or Pacific Islander (incl. Marshallese)",
+    "middle_eastern_north_african": "Middle Eastern or North African",
+    "immigrant_refugee": "Immigrant or refugee (any country)",
+    "deaf": "Deaf or hard of hearing",
+}
+_POC = {"black", "african", "latino", "indigenous_latin_american", "american_indian_alaska_native", "asian",
+        "pacific_islander", "middle_eastern_north_african"}
+_COMMUNITY_WORDS = [
+    (re.compile(r"\bblack\b|african[- ]american", re.I), {"black"}),
+    (re.compile(r"\bafrica\b|\bafrican (immigrant|refugee|communit|families)|ethiopian|eritrean|somali|east african|"
+                r"oromo|congolese", re.I), {"african"}),
+    (re.compile(r"latin[oaxe]|hispanic", re.I), {"latino"}),
+    (re.compile(r"mixtec|\bmam\b|\bmaya|indigenous (people |communities |families )?(from|of) "
+                r"(mexico|guatemala|central america|latin america)", re.I), {"indigenous_latin_american"}),
+    (re.compile(r"american indian|alaska native|native american|\bai/ ?an\b", re.I), {"american_indian_alaska_native"}),
+    (re.compile(r"\basian|korean|chinese|vietnamese|filipin|cambodian|khmer|\blao|japanese|punjabi|sikh|hmong|"
+                r"mien", re.I), {"asian"}),
+    (re.compile(r"pacific islander|native hawaiian|marshallese|micronesian|samoan|chuukese|tongan|palauan", re.I),
+     {"pacific_islander"}),
+    (re.compile(r"\barab|middle east|north african", re.I), {"middle_eastern_north_african"}),
+    (re.compile(r"immigra|refugee|asylum|asylee|newcomer|afghan", re.I), {"immigrant_refugee"}),
+    (re.compile(r"\bdeaf|hard of hearing", re.I), {"deaf"}),
+    (re.compile(r"(people|communities|families|mothers|women) of color|\bbipoc\b", re.I), _POC),
+]
+
+
+def site_communities(s):
+    """Choices a service is run for, from the communities its own page names (blank = none known)."""
+    out = set()
+    for w in s.get("culturally_specific_for") or []:
+        for rx, keys in _COMMUNITY_WORDS:
+            if rx.search(w):
+                out |= keys
+    return out
+
+
+def person_communities(p):
+    v = p.get("community") or []
+    if isinstance(v, str):
+        v = [x for x in v.split(";") if x]
+    return {x for x in v if x in COMMUNITY_CHOICES}
+
+
 def recommend(p, services, places, top_n=3):
     res = {prog: program_result(p, prog) for prog in PREFIX}
     asked, screened = needs(p)
@@ -377,6 +431,7 @@ def recommend(p, services, places, top_n=3):
     limit = TRAVEL_KM.get(p.get("transport") or "", 15)
     lang = p.get("language") or "English"
     want_lgbtq = p.get("lgbtq_affirming") or "no_preference"
+    want_comm = person_communities(p)
     cands, excluded = [], defaultdict(lambda: {"sites": 0})
     for s in services:
         if not serves_area(s, p.get("county")):
@@ -416,6 +471,10 @@ def recommend(p, services, places, top_n=3):
         if "lgbtq_affirming" in s["fit_tags"] and want_lgbtq in ("required", "preferred"):
             score += 20 if want_lgbtq == "required" else 10
             why.append("LGBTQ+ affirming")
+        comm = site_communities(s) & want_comm
+        if comm:  # a preference: adds points, never removes a site and never lowers one that names no community
+            score += 25
+            why.append("run for your community (" + "; ".join(s["culturally_specific_for"]) + ")")
         no_subsidy = [pid for pid, v in info["statuses"].items() if v["status"] == "not_eligible"]
         if no_subsidy and info["elig_label"] == "open to anyone":
             why.append("not eligible for " + ", ".join(x.replace("_", " ") for x in no_subsidy) + "; may cost money")

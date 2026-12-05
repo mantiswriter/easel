@@ -468,6 +468,17 @@
           "why": "To sort programs. It never changes what you qualify for.",
           "affects": "ranking only",
           "ask_if": "optional"
+        },
+        {
+          "id": "community",
+          "fields": [
+            "community"
+          ],
+          "text": "Would you like services run by or for a specific community? You can pick more than one, or skip.",
+          "answers": "pick any: Black or African American | African immigrant or refugee | Latino/a/x or Hispanic | Indigenous from Mexico or Central America (e.g. Mam, Mixteco) | American Indian or Alaska Native | Asian or Asian American | Native Hawaiian or Pacific Islander (incl. Marshallese) | Middle Eastern or North African | Immigrant or refugee (any country) | Deaf or hard of hearing | skip",
+          "why": "Some programs are run for a particular community. This only moves those programs up your list. It never changes what you qualify for, and we never guess it.",
+          "affects": "ranking only",
+          "ask_if": "optional"
         }
       ]
     }

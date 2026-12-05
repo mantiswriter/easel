@@ -29,7 +29,7 @@ HEADER = ("persona_id,synthetic,pregnancy_status,due_date,birth_date,pregnancy_e
           "pfml_self_employed_opt_in,income_earned_monthly,income_other_monthly,income_confidence,insurance,"
           "infant_insurance,current_benefits,breastfeeding,risk_factors,housing_status,hvs_worried_food,"
           "hvs_food_ran_out,transport_barrier,child_special_health_needs,help_wanted,language,transport,religion,"
-          "lgbtq_affirming,diet,safety,veteran").split(",")
+          "lgbtq_affirming,diet,safety,veteran,community").split(",")
 DEFAULTS = dict(synthetic="TRUE", state="WA", religion="no_preference", lgbtq_affirming="no_preference", diet="none",
                 safety="no_preference", income_confidence="estimate", immigration_status="us_citizen",
                 language="English", adults_in_household="1", hvs_worried_food="never", hvs_food_ran_out="never",
@@ -118,6 +118,13 @@ def check(c, p, rec, by_id):
     for lang in x.get("speaks", []):
         if not any(lang in (s.get("languages") or []) for s in sites):
             miss(f"speaks:{lang}", f"no pick lists {lang}")
+    for k in x.get("community", []):
+        if not any(k in rc.site_communities(s) for s in sites):
+            miss(f"community:{k}", f"no pick run for the {k.replace('_', ' ')} community")
+    if not rc.person_communities(p):  # no answer: the preference must not show up
+        for t in rec["top"]:
+            if "run for your community" in t["why"]:
+                fails.append(f"{t['name']}: community bonus without a community answer")
     # Warnings: worth a look, not failures.
     names = [s["org"] or s["name"] for s in sites]
     for n in sorted({n for n in names if names.count(n) > 1}):

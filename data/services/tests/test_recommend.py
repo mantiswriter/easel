@@ -318,6 +318,24 @@ class TestRecommend(unittest.TestCase):
         self.assertIn("qt_group", ids(persona(help_wanted="emotional_support;food", lgbtq_affirming="required")))
         self.assertIn("affirming_pantry", ids(persona(help_wanted="food")))  # affirming and open to all
 
+    def test_community_preference(self):
+        far_comm = site("comm_pantry", ["food_bank"], lat=47.66, lon=-122.33,
+                        culturally_specific_for=["Somali and East African families"])
+        dv_comm = site("dv_comm", ["domestic_violence"], attributes={"dshs_category": "Culturally and Community Specific"},
+                       culturally_specific_for=["Latinx communities"])
+        dv_open = site("dv_open", ["domestic_violence"], lat=47.70, lon=-122.33)
+        services = self.services + [far_comm, dv_comm, dv_open]
+        places = rc.Places(services)
+        ids = lambda p: [t["service_id"] for t in rc.recommend(p, services, places)["top"]]  # noqa: E731
+        self.assertNotEqual(ids(persona())[0], "comm_pantry")  # no answer: nothing changes
+        self.assertEqual(ids(persona(community="african"))[0], "comm_pantry")  # chosen community moves it up
+        self.assertEqual(ids(persona(community="latino"))[0], ids(persona())[0])  # another community: unchanged
+        self.assertEqual(rc.person_communities({"community": "african;made_up;deaf"}), {"african", "deaf"})
+        # Community-specific DV programs: only when the person chose that community.
+        self.assertNotIn("dv_comm", ids(persona(help_wanted="safety")))
+        self.assertIn("dv_comm", ids(persona(help_wanted="safety", community="latino")))
+        self.assertEqual(rc.site_communities({"culturally_specific_for": ["mothers of color"]}), rc._POC)
+
     def test_urgent_housing_first(self):
         shelter = site("shelter2", ["emergency_shelter"], lat=47.70, lon=-122.33)
         extra = [site(f"x{i}", [tag]) for i, tag in enumerate(["energy_assistance", "food_bank", "diaper_bank"])]
