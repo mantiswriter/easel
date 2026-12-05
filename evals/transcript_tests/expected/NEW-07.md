@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Shelton (Mason)
 - Tests: English, self-correction, ambiguous household, gig work, insurance unclear
 
-12 of 38 fields have an answer; the rest should be "not stated".
+12 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **pregnant** |  | "Remind me of your due date?" |  |
 | due_date | **2027-04-02** |  | "April 2nd." | She corrects March 14 to April 2. March 14 is wrong. |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **1** | 2; not stated | "Me and my daughter, she's 4." | Boyfriend stays half the week and doesn't share money. |
 | children_ages | **4** |  | "she's 4" |  |
-| income_earned_monthly | **not_sure** |  | "I honestly don't know what it adds up to." |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **not_sure** |  | "I honestly don't know what it adds up to." |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | **doubled_up** | at_risk | "We're in a trailer behind my aunt's place" |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **not_sure** | medicaid | "I think it's Molina?" | Molina is an Apple Health plan, but she isn't sure. |
-| infant_insurance | not stated |  |  |  |
 | employment | **self_employed** | part_time | "I do DoorDash when I can get a sitter." |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **no** |  | "my daughter, she's 4" |  |

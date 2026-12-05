@@ -27,7 +27,8 @@ open sources ──► data/services/build.py ──► data/services/out/servic
 - Spec: `evals/persona_experiment/v3/survey_v3.json` (question text, answers, "why we ask", skip rule, wording
   source). Rendered to `SURVEY_V3.md` by `render_survey.py`, which also checks reading level.
 - Shared contract: `docs/intake-fields.md` (adopted in PR 13). `declined` and `not_sure` count as missing info;
-  `household_size` and `household_income_monthly` are derived from the parts when omitted.
+  `household_size` is derived from the parts when omitted; income is one `household_income_monthly` (older
+  data with earned + other is summed by `normalize()` in the engine).
 - Demo field codes: `web/demo/fields.py`.
 
 ### Rules engine (`engine_v3.py`)

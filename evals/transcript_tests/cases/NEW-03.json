@@ -64,16 +64,10 @@
     "none"
    ]
   },
-  "income_earned_monthly": {
-   "value": 0,
-   "quote": "No, she's retired.",
-   "accept": [
-    "not stated"
-   ]
-  },
-  "income_other_monthly": {
+  "household_income_monthly": {
    "value": 1300,
-   "quote": "She gets Social Security, like 1,300 I think."
+   "quote": "She gets Social Security, like 1,300 I think.",
+   "note": "Pay from work 0 + other money 1300."
   },
   "hvs_worried_food": {
    "value": "never",

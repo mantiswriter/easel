@@ -7,7 +7,7 @@
 - Tests: English, sparse, hallucination check
 - Reviewer note: Every other field should be 'not stated'. Any other value is a made-up answer.
 
-3 of 38 fields have an answer; the rest should be "not stated".
+3 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **pregnant** |  | "right where it should be at 30 weeks" |  |
 | due_date | **2027-02-13** |  | "right where it should be at 30 weeks" |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | not stated |  |  |  |
 | children_ages | not stated |  |  |  |
-| income_earned_monthly | not stated |  |  |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | not stated |  |  |  |
-| infant_insurance | not stated |  |  |  |
 | employment | not stated |  |  |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | not stated |  |  |  |

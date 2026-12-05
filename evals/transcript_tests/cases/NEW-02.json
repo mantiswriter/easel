@@ -57,13 +57,10 @@
     "not stated"
    ]
   },
-  "income_earned_monthly": {
-   "value": 1200,
-   "quote": "around 1,200"
-  },
-  "income_other_monthly": {
-   "value": 1450,
-   "quote": "I get SSDI, 1,450 a month."
+  "household_income_monthly": {
+   "value": 2650,
+   "quote": "around 1,200",
+   "note": "Pay from work 1200 + other money 1450."
   },
   "housing_status": {
    "value": "stable",
@@ -71,10 +68,6 @@
    "accept": [
     "not stated"
    ]
-  },
-  "transport_barrier": {
-   "value": "yes",
-   "quote": "Last month they never showed and I had to cancel"
   },
   "current_benefits": {
    "value": [
@@ -112,7 +105,7 @@
    "value": "public_transit",
    "quote": "Did the paratransit get you here on time?",
    "accept": [
-    "rideshare",
+    "none",
     "car"
    ]
   },

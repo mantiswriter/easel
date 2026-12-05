@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Goldendale (Klickitat)
 - Tests: English, DV / safety, shelter, TANF, legal help
 
-16 of 38 fields have an answer; the rest should be "not stated".
+15 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **pregnant** |  | "You're 16 weeks." |  |
 | due_date | **2027-05-22** |  | "You're 16 weeks." |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **1** | not stated | "That's when I left with the kids." |  |
 | children_ages | **1, 3** |  | "One and three." |  |
-| income_earned_monthly | **0** |  | "I quit my job" |  |
-| income_other_monthly | **570** |  | "I just started TANF, 570 a month." |  |
+| household_income_monthly | **570** |  | "I just started TANF, 570 a month." | Pay from work 0 + other money 570. |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | **shelter** |  | "you're staying at the shelter in Goldendale" |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **tanf, snap** | may also include: medicaid | "I just started TANF, 570 a month." |  |
 | insurance | **medicaid** |  | "Apple Health." |  |
-| infant_insurance | not stated |  |  |  |
 | employment | **not_working** |  | "I quit my job" |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **no** |  | "How old are your kids?" |  |

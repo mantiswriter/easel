@@ -24,26 +24,19 @@ Fields
 | pregnancy_status | Pregnancy | pregnant (Pregnant now), postpartum (Had a baby in the last year), pregnancy_ended_no_birth (Pregnancy ended, no birth), not_pregnant, not_sure |
 | due_date | Due date. Compute from weeks pregnant and the visit date if needed (visit date + (40 - weeks) x 7 days). | YYYY-MM-DD |
 | birth_date | Baby's birth date. Compute from the baby's age and the visit date if needed. | YYYY-MM-DD |
-| pregnancy_end_date | Pregnancy end date | YYYY-MM-DD |
 | expected_babies | Babies expected | 1 (One), 2 (Twins or more), not_sure |
 | adults_in_household | Adults sharing money or food (incl. client). Adults who live with the client and share money or food, counting the client. | whole number |
 | children_ages | Children's ages (not the baby on the way). Ages in whole years, youngest first. A baby already born counts as 0; a baby on the way does not count. "none" if the client has no children at home. | list of ages, or "none" |
-| income_earned_monthly | Household earnings, $/month before tax. All household earnings from work, per month, before tax. 0 if nobody works. | whole number |
-| income_other_monthly | Other money, $/month. Child support, unemployment, SSI/SSDI, cash help, per month. Food benefits don't count. | whole number |
+| household_income_monthly | Household income, $/month before tax. All money the household gets each month before tax: pay from work plus child support, unemployment, SSI/SSDI, Social Security or cash help. Food benefits don't count. 0 if there is none. | whole number |
 | hvs_worried_food | Worried food would run out (12 mo) | often (Often true), sometimes (Sometimes true), never (Never true), declined (Prefer not to answer) |
 | hvs_food_ran_out | Food ran out, no money for more (12 mo) | often (Often true), sometimes (Sometimes true), never (Never true), declined (Prefer not to answer) |
 | financial_strain | How hard to pay for basics. How hard it is to pay for basics like food, housing, medical care and heat. Fill only if the client says how hard it is (or that money is fine). | very_hard, somewhat_hard, not_hard (Not hard at all), declined (Prefer not to answer) |
 | housing_status | Where staying now | stable (Own place, stable), at_risk (Own place, may lose it), doubled_up (Staying with others), shelter, hotel_motel (Hotel or motel), no_steady_place, declined (Prefer not to answer) |
 | rent_late_12mo | Couldn't pay rent or mortgage on time (12 mo) | yes, no, not_applicable (Doesn't pay rent or a mortgage), declined (Prefer not to answer) |
 | home_problems | Problems with the home. Problems the client names with the place they live. "none" only if they say there are none. | pests (Pests such as bugs, ants, or mice), mold, lead (Lead paint or pipes), no_heat (Lack of heat), stove (Oven or stove not working), smoke_alarm (Smoke detectors missing or not working), water_leaks, none (None of the above) (pick any that apply) |
-| transport_barrier | Missed a doctor visit or medicine for lack of a ride (12 mo). yes only if a doctor visit was missed or medicine was late because there was no ride. | yes, no, declined (Prefer not to answer) |
-| transport_barrier_daily | Missed work, school or errands for lack of a ride (12 mo). yes only if work, school or a trip for things like groceries was missed because there was no ride. | yes, no, declined (Prefer not to answer) |
 | current_benefits | Gets now | medicaid (Apple Health), snap (Basic Food (EBT)), wic, tanf (TANF cash), ssi, housing_assistance (Public housing / Section 8), none (None of these) (pick any that apply) |
 | insurance | Health insurance | medicaid (Apple Health), private (Job or self-bought), other, none, not_sure |
-| infant_insurance | Baby's insurance | medicaid (Apple Health), private (Other), none, not_sure |
 | employment | Work or school | full_time, part_time, multiple_jobs (More than one job), self_employed (Self-employed), student (In school), not_working |
-| hours_worked_last_12mo | Hours worked, last 12 months. Total hours the client worked in the last 12 months. Weekly hours x 52 only if they worked that way all year. | whole number |
-| pfml_self_employed_opt_in | Self-employed, opted in to Paid Leave | yes, no, not_sure |
 | child_special_health_needs | Child with extra health needs | yes, no, not_sure, declined (Prefer not to answer) |
 | breastfeeding | Breastfeeding | yes, no, not_sure, declined (Prefer not to answer) |
 | first_pregnancy | First baby | yes, no |
@@ -53,7 +46,7 @@ Fields
 | immigration_status | Immigration status (optional) | us_citizen (U.S. citizen), lpr_5yr_plus (Green card 5+ years), lpr_under_5yr (Green card under 5 years), refugee_asylee (Refugee or asylee), other_lawfully_present (Other lawful status), daca, undocumented, declined (Prefer not to answer) |
 | zip | ZIP code. Only if a ZIP code is said. | text |
 | county | County. Washington county. Fill it if the county, or a WA city, town or neighborhood in one county, is named. | text |
-| transport | Usually gets around by | car, public_transit (Bus or train), rideshare (Rides from others / rideshare), none (Walks only) |
+| transport | Transportation. How the client usually gets around. none if they have no car and don't use transit (walking, or rides from friends, family or a neighbor). | car, public_transit (Transit (bus or train)), none (None (walks, or gets rides from others)) |
 | lgbtq_affirming | LGBTQ+ affirming place | required (Must have), preferred (Would like), no_preference |
 | safety | Safety needs | confidential_address, women_only_staff (Women staff) (pick any that apply) |
 | followup_preference | How the client wants help. How the client wants to get help: someone calls them, a text with next steps, they call places themselves, or they look online. | navigator_call (Someone calls me), text (Text me the next steps), client_calls (I'll call the places myself), self_serve_online (I'll look online myself), declined (Prefer not to answer) |

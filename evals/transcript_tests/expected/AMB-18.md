@@ -7,7 +7,7 @@
 - Tests: Mandarin, visa holder, anxiety, first pregnancy
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-11 of 38 fields have an answer; the rest should be "not stated".
+11 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **pregnant** |  | "She is 16 weeks." |  |
 | due_date | **2027-05-21** |  | "She is 16 weeks." |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** | not stated | "they have no family here" |  |
 | children_ages | **none** | not stated | "Is this your first baby?" |  |
-| income_earned_monthly | not stated |  |  | 'Money is fine' has no amount. |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | not stated |  |  | 'Money is fine' has no amount. |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | **not_hard** | not stated | "Money is fine." |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **private** |  | "Is your insurance through his work?" |  |
-| infant_insurance | not stated |  |  |  |
 | employment | not stated |  |  |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **yes** |  | "Is this your first baby?" |  |

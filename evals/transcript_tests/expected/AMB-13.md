@@ -7,7 +7,7 @@
 - Tests: English, postpartum, high income, child care waitlist
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-8 of 38 fields have an answer; the rest should be "not stated".
+8 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **postpartum** |  | "Six weeks postpartum" |  |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-10-23** |  | "Six weeks postpartum" |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "Just the three of us." |  |
 | children_ages | **0** |  | "My husband and the baby." |  |
-| income_earned_monthly | **9800** |  | "We make about 9,800 together." |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **9800** |  | "We make about 9,800 together." |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated | not_hard |  |  |
 | housing_status | not stated | stable |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | not stated |  |  |  |
-| infant_insurance | not stated |  |  |  |
 | employment | **full_time** |  | "I'm a full-time accountant" |  |
-| hours_worked_last_12mo | not stated | 2080 |  | Full time for four years, but hours not given. |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | not stated | yes |  |  |

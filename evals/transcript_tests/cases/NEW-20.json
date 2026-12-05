@@ -63,18 +63,12 @@
    ],
    "quote": "He's 10."
   },
-  "income_earned_monthly": {
+  "household_income_monthly": {
    "value": "not stated",
    "accept": [
     "declined"
    ],
    "note": "She declined money questions in general."
-  },
-  "income_other_monthly": {
-   "value": "not stated",
-   "accept": [
-    "declined"
-   ]
   },
   "financial_strain": {
    "value": "declined",
@@ -94,10 +88,6 @@
    "value": "medicaid",
    "quote": "We're all on Apple Health now."
   },
-  "infant_insurance": {
-   "value": "medicaid",
-   "quote": "We're all on Apple Health now."
-  },
   "current_benefits": {
    "value": [
     "medicaid"
@@ -110,12 +100,6 @@
   "employment": {
    "value": "part_time",
    "quote": "about 20 hours a week"
-  },
-  "hours_worked_last_12mo": {
-   "value": "not stated",
-   "accept": [
-    1040
-   ]
   },
   "breastfeeding": {
    "value": "no",

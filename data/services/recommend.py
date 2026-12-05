@@ -199,7 +199,7 @@ def needs(p):
         screened.add("food")
     if p.get("housing_status") in HOMELESS or p.get("housing_status") == "at_risk":
         screened.add("housing")
-    if p.get("transport_barrier") == "yes":
+    if p.get("transport") == "none":
         screened.add("transportation")
     if "intimate_partner_violence" in lst(p.get("risk_factors")):
         screened.add("safety")

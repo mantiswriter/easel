@@ -6,7 +6,7 @@
 - Setting (not given to Claude): East Wenatchee (Douglas)
 - Tests: English, telehealth, income math (biweekly), first pregnancy, paid leave question
 
-13 of 38 fields have an answer; the rest should be "not stated".
+12 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **pregnant** |  | "You're 30 weeks as of yesterday." |  |
 | due_date | **2027-02-12** |  | "You're 30 weeks as of yesterday." |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** | not stated | "my husband and I are both on it" |  |
 | children_ages | **none** | not stated | "First one." |  |
-| income_earned_monthly | **5817** |  | "I get paid 1,300 every two weeks." | 1,300 x 26 / 12 = 2,817, plus 3,000. 5,600 (1,300 x 2 + 3,000) is within 5%. |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **5817** |  | "I get paid 1,300 every two weeks." | 1,300 x 26 / 12 = 2,817, plus 3,000. 5,600 (1,300 x 2 + 3,000) is within 5%. |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **private** |  | "Insurance is through your job?" |  |
-| infant_insurance | not stated |  |  |  |
 | employment | **full_time** |  | "I work full time at the credit union" |  |
-| hours_worked_last_12mo | **2080** |  | "40 hours, three years now." |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **yes** |  | "First one." |  |

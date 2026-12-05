@@ -1614,7 +1614,9 @@
    "food",
    "housing"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "transportation"
+  ],
   "top": [
    {
     "service_id": "commerce_coordinated_entry:08216f988c6e",
@@ -1710,48 +1712,48 @@
     "score": 162.5
    },
    {
-    "service_id": "doh_wic_clinics:250",
-    "name": "PHSKC-Odessa Brown-Othello",
-    "org": "Public Health Seattle King County",
+    "service_id": "hca_nemt_brokers:481902ec14ea",
+    "name": "Hopelink",
+    "org": null,
     "sector": null,
-    "why": "you asked for help with food",
+    "why": "your answers suggest transportation",
     "needs_met": [
-     "baby_supplies",
-     "food"
+     "transportation"
     ],
     "needs_met_directly": [
-     "food"
+     "transportation"
     ],
     "eligibility": "eligible_now",
     "programs": [
-     "wic: eligible_now"
+     "apple_health_rides: eligible_now"
     ],
-    "distance_km": 0.5,
-    "distance_precision": "exact",
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "3939 S Othello St Ste 101, Seattle",
-    "phone": "(206) 987-7235",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "address": null,
+    "phone": "(800) 923-7433",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 157.0
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 111.4
    }
   ],
   "excluded": [],
@@ -2068,7 +2070,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 265,
+  "n_candidates": 264,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2568,13 +2570,15 @@
   "county": "Yakima",
   "zip": "98944",
   "location_precision": "zip",
-  "transport": "rideshare",
-  "travel_limit_km": 20,
+  "transport": "none",
+  "travel_limit_km": 5,
   "language": "Spanish",
   "needs_asked": [
    "pregnancy_and_parenting_support"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "transportation"
+  ],
   "top": [
    {
     "service_id": "hca_first_steps_mss:cae75735752d",
@@ -2623,6 +2627,50 @@
     "score": 161.4
    },
    {
+    "service_id": "hca_nemt_brokers:6fa2ac20c61e",
+    "name": "People for People",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "needs_met_directly": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(509) 248-6793",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 111.4
+   },
+   {
     "service_id": "statewide_lines:e3d3a26ed7bf",
     "name": "Lifeline Support Center (phone and internet discount)",
     "org": "Universal Service Administrative Company (USAC)",
@@ -2665,56 +2713,6 @@
     "source_url": "https://www.lifelinesupport.org/get-help/",
     "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
     "score": 104.3
-   },
-   {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "you qualify for help with baby supplies, child health, food, health coverage, money; staff speak Spanish; free",
-    "needs_met": [
-     "baby_supplies",
-     "child_health",
-     "food",
-     "health_coverage",
-     "money"
-    ],
-    "needs_met_directly": [],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_later",
-     "wic: eligible_now",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone",
-     "staff speak Spanish"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 102.9
    }
   ],
   "excluded": [],
@@ -3758,16 +3756,14 @@
     "sector": "government",
     "why": "you asked for help with time off work; free",
     "needs_met": [
-     "money",
      "time_off_work"
     ],
     "needs_met_directly": [
-     "money",
      "time_off_work"
     ],
-    "eligibility": "eligible_later",
+    "eligibility": "needs_review",
     "programs": [
-     "paid_family_leave: eligible_later"
+     "paid_family_leave: needs_review"
     ],
     "distance_km": null,
     "distance_precision": null,
@@ -3796,7 +3792,7 @@
     ],
     "source_url": "https://paidleave.wa.gov/get-help/",
     "source_name": "Hand-checked entry from https://paidleave.wa.gov/get-help/",
-    "score": 137.9
+    "score": 132.9
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-041896",
@@ -5002,7 +4998,7 @@
    {
     "sites": 1,
     "program": "paid_family_leave",
-    "reason": "0 h < 820.",
+    "reason": "Not working now; Paid Leave needs 820 hours of work in Washington in the past year. Recheck if they worked earlier in the year.",
     "rule_ids": [
      "rcw-50a-15-010",
      "pfml-faq-eligibility"
@@ -5655,7 +5651,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 44,
+  "n_candidates": 43,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7296,7 +7292,9 @@
    "food",
    "housing"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "transportation"
+  ],
   "top": [
    {
     "service_id": "curated:5bd837b72747",
@@ -7343,6 +7341,50 @@
     "score": 156.4
    },
    {
+    "service_id": "hca_nemt_brokers:6fa2ac20c61e",
+    "name": "People for People",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "needs_met_directly": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(509) 248-6793",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 111.4
+   },
+   {
     "service_id": "curated:3a7c72748c22",
     "name": "Highland Food Bank",
     "org": "Highland Food Bank",
@@ -7383,50 +7425,6 @@
     "source_url": "https://yakimacounty.us/3101/Food-Banks",
     "source_name": "Hand-checked entry from https://yakimacounty.us/3101/Food-Banks",
     "score": 157.9
-   },
-   {
-    "service_id": "doh_wic_clinics:205",
-    "name": "Yakima NHS-Yakima",
-    "org": "Yakima Neighborhood Health Services",
-    "sector": null,
-    "why": "you asked for help with food",
-    "needs_met": [
-     "baby_supplies",
-     "food"
-    ],
-    "needs_met_directly": [
-     "food"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "wic: eligible_now"
-    ],
-    "distance_km": 0.8,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "12 S 8th St, Yakima",
-    "phone": "(509) 454-4143",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 155.2
    }
   ],
   "excluded": [],
@@ -7973,16 +7971,14 @@
     "sector": "government",
     "why": "you asked for help with time off work; free",
     "needs_met": [
-     "money",
      "time_off_work"
     ],
     "needs_met_directly": [
-     "money",
      "time_off_work"
     ],
-    "eligibility": "eligible_later",
+    "eligibility": "needs_review",
     "programs": [
-     "paid_family_leave: eligible_later"
+     "paid_family_leave: needs_review"
     ],
     "distance_km": null,
     "distance_precision": null,
@@ -8011,7 +8007,7 @@
     ],
     "source_url": "https://paidleave.wa.gov/get-help/",
     "source_name": "Hand-checked entry from https://paidleave.wa.gov/get-help/",
-    "score": 137.9
+    "score": 132.9
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-018890",
@@ -8105,7 +8101,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 99,
+  "n_candidates": 98,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8436,7 +8432,7 @@
    {
     "sites": 1,
     "program": "paid_family_leave",
-    "reason": "0 h < 820.",
+    "reason": "Not working now; Paid Leave needs 820 hours of work in Washington in the past year. Recheck if they worked earlier in the year.",
     "rule_ids": [
      "rcw-50a-15-010",
      "pfml-faq-eligibility"
@@ -8713,9 +8709,9 @@
     "needs_met_directly": [
      "time_off_work"
     ],
-    "eligibility": "missing_info",
+    "eligibility": "needs_review",
     "programs": [
-     "paid_family_leave: missing_info"
+     "paid_family_leave: needs_review"
     ],
     "distance_km": null,
     "distance_precision": null,
@@ -10647,9 +10643,9 @@
      "money",
      "time_off_work"
     ],
-    "eligibility": "eligible_now",
+    "eligibility": "needs_review",
     "programs": [
-     "paid_family_leave: eligible_now"
+     "paid_family_leave: needs_review"
     ],
     "distance_km": null,
     "distance_precision": null,
@@ -10678,7 +10674,7 @@
     ],
     "source_url": "https://paidleave.wa.gov/get-help/",
     "source_name": "Hand-checked entry from https://paidleave.wa.gov/get-help/",
-    "score": 157.9
+    "score": 132.9
    },
    {
     "service_id": "dshs_cso:0b14912ae31c",
@@ -10791,7 +10787,7 @@
    {
     "sites": 0,
     "program": "tanf",
-    "reason": "Earned $3600 > max earned $1912 for 3.",
+    "reason": "Total income $3600 > max earned $1912 for 3.",
     "rule_ids": [
      "wac-388-400-0055",
      "wac-388-478-0035"
@@ -11941,16 +11937,14 @@
     "sector": "government",
     "why": "you asked for help with time off work; free",
     "needs_met": [
-     "money",
      "time_off_work"
     ],
     "needs_met_directly": [
-     "money",
      "time_off_work"
     ],
-    "eligibility": "eligible_later",
+    "eligibility": "needs_review",
     "programs": [
-     "paid_family_leave: eligible_later"
+     "paid_family_leave: needs_review"
     ],
     "distance_km": null,
     "distance_precision": null,
@@ -11979,7 +11973,7 @@
     ],
     "source_url": "https://paidleave.wa.gov/get-help/",
     "source_name": "Hand-checked entry from https://paidleave.wa.gov/get-help/",
-    "score": 137.9
+    "score": 132.9
    },
    {
     "service_id": "curated:d84d3aa0503f",
@@ -12729,7 +12723,7 @@
    {
     "sites": 1,
     "program": "paid_family_leave",
-    "reason": "0 h < 820.",
+    "reason": "Not working now; Paid Leave needs 820 hours of work in Washington in the past year. Recheck if they worked earlier in the year.",
     "rule_ids": [
      "rcw-50a-15-010",
      "pfml-faq-eligibility"
@@ -12907,7 +12901,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 275,
+  "n_candidates": 276,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13226,7 +13220,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 159,
+  "n_candidates": 158,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14041,7 +14035,7 @@
    {
     "sites": 1,
     "program": "paid_family_leave",
-    "reason": "0 h < 820.",
+    "reason": "Not working now; Paid Leave needs 820 hours of work in Washington in the past year. Recheck if they worked earlier in the year.",
     "rule_ids": [
      "rcw-50a-15-010",
      "pfml-faq-eligibility"
@@ -14083,14 +14077,16 @@
   "county": "Yakima",
   "zip": "98902",
   "location_precision": "zip",
-  "transport": "rideshare",
-  "travel_limit_km": 20,
+  "transport": "none",
+  "travel_limit_km": 5,
   "language": "Mixteco",
   "needs_asked": [
    "childcare",
    "food"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "transportation"
+  ],
   "top": [
    {
     "service_id": "dcyf_child_care:2985209",
@@ -14177,54 +14173,51 @@
     ],
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 158.9
+    "score": 155.8
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-010704",
-    "name": "Central Washington Family Medicine",
-    "org": "Community Health Of Central Washington",
+    "service_id": "hca_nemt_brokers:6fa2ac20c61e",
+    "name": "People for People",
+    "org": null,
     "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "why": "your answers suggest transportation",
     "needs_met": [
-     "child_health",
-     "health_coverage"
+     "transportation"
     ],
     "needs_met_directly": [
-     "child_health",
-     "health_coverage"
+     "transportation"
     ],
     "eligibility": "eligible_now",
     "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
+     "apple_health_rides: eligible_now"
     ],
-    "distance_km": 0.3,
-    "distance_precision": "exact",
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "1806 W Lincoln Ave, Yakima",
-    "phone": "(509) 452-4520",
-    "url": "https://www.chcw.org",
-    "hours": "50 hours/week",
+    "address": null,
+    "phone": "(509) 248-6793",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
     "access_mode": null,
-    "cost": "sliding_scale",
+    "cost": null,
     "access_badges": [
-     "Free or sliding fee"
+     "Can start by phone"
     ],
     "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 96.0
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 111.4
    }
   ],
   "excluded": [],
@@ -14643,9 +14636,9 @@
     "needs_met_directly": [
      "money"
     ],
-    "eligibility": "missing_info",
+    "eligibility": "needs_review",
     "programs": [
-     "paid_family_leave: missing_info"
+     "paid_family_leave: needs_review"
     ],
     "distance_km": null,
     "distance_precision": null,
@@ -14896,7 +14889,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 133,
+  "n_candidates": 132,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14925,16 +14918,14 @@
     "sector": "government",
     "why": "you asked for help with time off work; free",
     "needs_met": [
-     "money",
      "time_off_work"
     ],
     "needs_met_directly": [
-     "money",
      "time_off_work"
     ],
-    "eligibility": "eligible_later",
+    "eligibility": "needs_review",
     "programs": [
-     "paid_family_leave: eligible_later"
+     "paid_family_leave: needs_review"
     ],
     "distance_km": null,
     "distance_precision": null,
@@ -14963,7 +14954,7 @@
     ],
     "source_url": "https://paidleave.wa.gov/get-help/",
     "source_name": "Hand-checked entry from https://paidleave.wa.gov/get-help/",
-    "score": 137.9
+    "score": 132.9
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-000987",
@@ -16761,7 +16752,7 @@
     ],
     "eligibility": "eligible_now",
     "programs": [
-     "tanf: not_eligible",
+     "tanf: needs_review",
      "pregnant_women_assistance: not_eligible",
      "basic_food: eligible_now"
     ],
@@ -19410,7 +19401,7 @@
     ],
     "eligibility": "eligible_now",
     "programs": [
-     "tanf: not_eligible",
+     "tanf: needs_review",
      "pregnant_women_assistance: not_eligible",
      "basic_food: eligible_now"
     ],
@@ -20935,7 +20926,7 @@
    {
     "sites": 1,
     "program": "paid_family_leave",
-    "reason": "0 h < 820.",
+    "reason": "Not working now; Paid Leave needs 820 hours of work in Washington in the past year. Recheck if they worked earlier in the year.",
     "rule_ids": [
      "rcw-50a-15-010",
      "pfml-faq-eligibility"
@@ -20965,21 +20956,22 @@
   "county": "Grays Harbor",
   "zip": "98520",
   "location_precision": "zip",
-  "transport": "rideshare",
-  "travel_limit_km": 20,
+  "transport": "none",
+  "travel_limit_km": 5,
   "language": "Sign language",
   "needs_asked": [
    "emotional_support"
   ],
   "needs_screened": [
-   "disability_support"
+   "disability_support",
+   "transportation"
   ],
   "top": [
    {
-    "service_id": "dcyf_strengthening_families:f5d36105dcc9",
-    "name": "Grays Harbor Public Health - perinatal mental health program",
-    "org": "Grays Harbor Public Health",
-    "sector": null,
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
+    "sector": "nonprofit",
     "why": "you asked for help with emotional support",
     "needs_met": [
      "emotional_support"
@@ -20988,31 +20980,36 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 5.3,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
+    "programs": [
+     "perinatal_support_wa: likely_fit"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
     "address": null,
-    "phone": null,
-    "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
-    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
-    "score": 152.1
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 151.4
    },
    {
     "service_id": "curated:695bce9c1ca6",
@@ -21060,54 +21057,48 @@
     "score": 121.4
    },
    {
-    "service_id": "dshs_cso:c2190996b2dd",
-    "name": "Aberdeen Community Services Office",
-    "org": "WA DSHS",
-    "sector": "government",
-    "why": "you qualify for help with food, money; free",
+    "service_id": "hca_nemt_brokers:7e314ef50913",
+    "name": "Paratransit Services",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest transportation",
     "needs_met": [
-     "food",
-     "money"
+     "transportation"
     ],
     "needs_met_directly": [
-     "food",
-     "money"
+     "transportation"
     ],
     "eligibility": "eligible_now",
     "programs": [
-     "tanf: likely_fit",
-     "pregnant_women_assistance: not_eligible",
-     "basic_food: eligible_now"
+     "apple_health_rides: eligible_now"
     ],
-    "distance_km": 0.3,
-    "distance_precision": "exact",
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person",
-     "phone",
-     "virtual"
+     "phone"
     ],
-    "address": "415 W Wishkah St, Aberdeen",
-    "phone": "(877) 501-2233",
-    "url": "https://www.washingtonconnection.org/home/",
-    "hours": "Mon-Fri 8:00am-5:00pm",
+    "address": null,
+    "phone": "(360) 377-7007",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
     "access_mode": null,
-    "cost": "free",
+    "cost": null,
     "access_badges": [
-     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://www.dshs.wa.gov/office-locations",
-    "source_name": "DSHS Community Services Office locations",
-    "score": 97.5
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 111.4
    }
   ],
   "excluded": [],
@@ -21266,7 +21257,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 44,
+  "n_candidates": 43,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -21923,7 +21914,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 44,
+  "n_candidates": 43,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22166,9 +22157,9 @@
     "needs_met_directly": [
      "money"
     ],
-    "eligibility": "missing_info",
+    "eligibility": "needs_review",
     "programs": [
-     "paid_family_leave: missing_info"
+     "paid_family_leave: needs_review"
     ],
     "distance_km": null,
     "distance_precision": null,
@@ -22257,7 +22248,7 @@
    {
     "sites": 0,
     "program": "pregnant_women_assistance",
-    "reason": "Earned $2800 > max earned $1400 for 1.",
+    "reason": "Total income $2800 > max earned $1400 for 1.",
     "rule_ids": [
      "wac-388-400-0055",
      "wac-388-478-0035"
@@ -22618,13 +22609,15 @@
   "county": "Skagit",
   "zip": "98273",
   "location_precision": "zip",
-  "transport": "rideshare",
-  "travel_limit_km": 20,
+  "transport": "none",
+  "travel_limit_km": 5,
   "language": "Mixteco",
   "needs_asked": [
    "baby_supplies"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "transportation"
+  ],
   "top": [
    {
     "service_id": "curated:13514ddc534e",
@@ -22671,6 +22664,50 @@
     "score": 166.4
    },
    {
+    "service_id": "hca_nemt_brokers:51dff7450329",
+    "name": "Northwest Regional Council/Area Agency on Aging",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "needs_met_directly": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(800) 860-6812",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 111.4
+   },
+   {
     "service_id": "hrsa_health_centers:BPS-H80-001468",
     "name": "Sea Mar CHC - Mt. Vernon N. LaVenture Rd.",
     "org": "Sea Mar Community Health Centers",
@@ -22715,53 +22752,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.5
-   },
-   {
-    "service_id": "hca_first_steps_mss:fc27a41bd835",
-    "name": "Sea Mar Community Health Centers – Skagit Valley OB Clinic",
-    "org": "Sea Mar Community Health Centers",
-    "sector": null,
-    "why": "you qualify for help with pregnancy and parenting support",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "needs_met_directly": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "first_steps: eligible_now"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person",
-     "home_visit",
-     "virtual"
-    ],
-    "address": "125 N 18th St., Suite A, Mount Vernon",
-    "phone": "(360) 848-6616",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 91.4
+    "score": 92.8
    }
   ],
   "excluded": [],
@@ -22771,9 +22762,7 @@
   "checks": {
    "fail": [],
    "known_gap": [],
-   "warn": [
-    "same organization twice: Sea Mar Community Health Centers"
-   ]
+   "warn": []
   }
  },
  {
@@ -27342,8 +27331,8 @@
   "county": "Stevens",
   "zip": "99114",
   "location_precision": "zip",
-  "transport": "rideshare",
-  "travel_limit_km": 20,
+  "transport": "none",
+  "travel_limit_km": 5,
   "language": "English",
   "needs_asked": [
    "transportation"
@@ -27394,6 +27383,51 @@
     "score": 161.4
    },
    {
+    "service_id": "hrsa_health_centers:BPS-H80-029775",
+    "name": "NEW Health Colville Dental",
+    "org": "New Health Programs Association",
+    "sector": null,
+    "why": "you qualify for help with health coverage; sliding fee",
+    "needs_met": [
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "161 E 3rd Ave, Colville",
+    "phone": "(509) 684-1440",
+    "url": "https://www.newhealth.org",
+    "hours": "50 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 93.4
+   },
+   {
     "service_id": "dshs_cso:075568d1e653",
     "name": "Tri County-Colville Community Service Office",
     "org": "WA DSHS",
@@ -27441,52 +27475,7 @@
     ],
     "source_url": "https://www.dshs.wa.gov/office-locations",
     "source_name": "DSHS Community Services Office locations",
-    "score": 96.7
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-029775",
-    "name": "NEW Health Colville Dental",
-    "org": "New Health Programs Association",
-    "sector": null,
-    "why": "you qualify for help with health coverage; sliding fee",
-    "needs_met": [
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 0.5,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "161 E 3rd Ave, Colville",
-    "phone": "(509) 684-1440",
-    "url": "https://www.newhealth.org",
-    "hours": "50 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.7
+    "score": 93.1
    }
   ],
   "excluded": [],

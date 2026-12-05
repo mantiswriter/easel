@@ -7,7 +7,7 @@
 - Tests: Marshallese, diabetes, insurance unclear, 3 adults
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-12 of 38 fields have an answer; the rest should be "not stated".
+12 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **pregnant** |  | "She is 34 weeks." |  |
 | due_date | **2027-01-15** |  | "She is 34 weeks." |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **3** |  | "Her husband, his brother" |  |
 | children_ages | **1, 4, 7, 9** |  | "1, 4, 7 and 9" |  |
-| income_earned_monthly | **4000** |  | "about 4,000 together" |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **4000** |  | "about 4,000 together" |  |
 | hvs_worried_food | not stated | sometimes |  |  |
 | hvs_food_ran_out | **sometimes** |  | "Sometimes the food runs out." |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated | yes |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **not_sure** | medicaid | "She was told she has Apple Health but the pharmacy said no." |  |
-| infant_insurance | not stated |  |  |  |
 | employment | not stated |  |  |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **no** |  | "their four kids" |  |

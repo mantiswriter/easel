@@ -7,7 +7,7 @@
 - Tests: Vietnamese, self-employed, not opted in to Paid Leave, age 40
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-13 of 38 fields have an answer; the rest should be "not stated".
+12 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **pregnant** |  | "You're 27 weeks." |  |
 | due_date | **2027-03-05** |  | "You're 27 weeks." |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** | not stated | "She owns it with her husband." |  |
 | children_ages | **6, 12, 15** |  | "She has three kids, 6, 12 and 15." |  |
-| income_earned_monthly | **5000** |  | "about 5,000 a month for the family after the costs" |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **5000** |  | "about 5,000 a month for the family after the costs" |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **private** |  | "They bought a plan from the exchange." |  |
-| infant_insurance | not stated |  |  |  |
 | employment | **self_employed** |  | "she is self-employed" |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | **no** |  | "She never signed up for anything like that" |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **no** |  | "She has three kids" |  |

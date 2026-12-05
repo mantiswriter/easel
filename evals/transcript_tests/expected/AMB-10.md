@@ -7,7 +7,7 @@
 - Tests: English, DV / safety, hotel or motel, confidential address
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-15 of 38 fields have an answer; the rest should be "not stated".
+14 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **postpartum** |  | "Born September 10th." |  |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-09-10** |  | "Born September 10th." |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **1** |  | "me and the kids" |  |
 | children_ages | **0, 4** |  | "And my son is 4." |  |
-| income_earned_monthly | **0** |  | "but I stopped when I left" |  |
-| income_other_monthly | not stated | 0 |  |  |
+| household_income_monthly | **0** |  | "but I stopped when I left" |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | **hotel_motel** |  | "We're at a motel on Aurora" |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** |  | "Yes, me and both kids." |  |
 | insurance | **medicaid** |  | "Yes, me and both kids." |  |
-| infant_insurance | **medicaid** |  | "Yes, me and both kids." |  |
 | employment | **not_working** |  | "but I stopped when I left" |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **no** |  | "my son is 4" |  |

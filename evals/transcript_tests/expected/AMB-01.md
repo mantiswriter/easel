@@ -7,7 +7,7 @@
 - Tests: Somali, interpreter, doubled up, large family, women staff
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-16 of 38 fields have an answer; the rest should be "not stated".
+15 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **pregnant** |  | "She is 31 weeks now." |  |
 | due_date | **2027-02-05** |  | "She is 31 weeks now." |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** | not stated | "Her husband drives for a delivery app" | Staying with sister's family; whether they share food is unclear. |
 | children_ages | **2, 5, 8, 11** |  | "ages 2, 5, 8 and 11" |  |
-| income_earned_monthly | **1800** |  | "maybe 1,800 dollars a month" |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **1800** |  | "maybe 1,800 dollars a month" |  |
 | hvs_worried_food | not stated | often |  |  |
 | hvs_food_ran_out | **often** |  | "often the food runs out before the end of the month" |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | **doubled_up** |  | "She lives with her sister's family right now" |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | **no** | not stated | "With the children it is hard but she comes." |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid, snap** |  | "The EBT is not enough with the children." |  |
 | insurance | **medicaid** |  | "You have Apple Health, right?" |  |
-| infant_insurance | not stated |  |  |  |
 | employment | not stated | not_working |  | Her own work is never discussed. |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **no** |  | "her four children" |  |

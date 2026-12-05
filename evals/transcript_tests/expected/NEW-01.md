@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Longview (Cowlitz)
 - Tests: English, DV / safety, partner present, support person not the client, postpartum
 
-15 of 38 fields have an answer; the rest should be "not stated".
+14 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **postpartum** |  | "She's seven weeks now?" |  |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-10-17** |  | "She's seven weeks now?" |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "Him, me, the baby, and my daughter." |  |
 | children_ages | **0, 5** |  | "She's 5." |  |
-| income_earned_monthly | **not_sure** |  | "I don't know what he makes." |  |
-| income_other_monthly | not stated | 0 |  |  |
+| household_income_monthly | **not_sure** |  | "I don't know what he makes." |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | not stated | stable; at_risk |  | Lives in the abuser's apartment; no housing category is stated. |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** | not stated | "Me and both girls, yes." |  |
 | insurance | **medicaid** |  | "Me and both girls, yes." |  |
-| infant_insurance | **medicaid** |  | "Me and both girls, yes." |  |
 | employment | not stated | not_working |  |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | **no** |  | "Formula." |  |
 | first_pregnancy | **no** |  | "my daughter. She's 5." |  |

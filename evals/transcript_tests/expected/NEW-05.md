@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Centralia (Lewis)
 - Tests: Ukrainian, humanitarian parole, no food benefits, normal pregnancy
 
-13 of 38 fields have an answer; the rest should be "not stated".
+13 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **pregnant** |  | "You're 28 weeks." |  |
 | due_date | **2027-02-27** |  | "You're 28 weeks." |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "Her husband, her son, and her." |  |
 | children_ages | **9** |  | "Her son is 9." |  |
-| income_earned_monthly | **3200** |  | "About 3,200 every month." |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **3200** |  | "About 3,200 every month." |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** |  | "They get only the Apple Health." |  |
 | insurance | **medicaid** |  | "Yes. The whole family." |  |
-| infant_insurance | not stated |  |  |  |
 | employment | not stated | not_working |  |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **no** |  | "Her son is 9." |  |

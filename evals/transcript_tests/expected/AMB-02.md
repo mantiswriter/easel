@@ -7,7 +7,7 @@
 - Tests: Spanish, postpartum, undocumented, insurance unsure
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-16 of 38 fields have an answer; the rest should be "not stated".
+15 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **postpartum** |  | "born October 9" |  |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-10-09** |  | "born October 9" |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "Her husband and three other kids" |  |
 | children_ages | **0, 4, 9, 13** |  | "4, 9 and 13" |  |
-| income_earned_monthly | **2200** |  | "now maybe 2,200 a month" |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **2200** |  | "now maybe 2,200 a month" |  |
 | hvs_worried_food | **sometimes** |  | "Sometimes it is tight, sometimes they worry." |  |
 | hvs_food_ran_out | not stated | sometimes |  |  |
 | financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **wic, medicaid** |  | "The kids have WIC and Apple Health." |  |
 | insurance | **not_sure** |  | "her Apple Health for pregnancy ended, she thinks" |  |
-| infant_insurance | **medicaid** | not stated | "The kids have WIC and Apple Health." |  |
 | employment | **not_working** |  | "she wants to go back to work packing in the spring" |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | **yes** |  | "She is breastfeeding." |  |
 | first_pregnancy | **no** |  | "three other kids" |  |

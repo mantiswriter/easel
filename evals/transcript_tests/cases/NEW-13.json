@@ -61,13 +61,10 @@
    ],
    "quote": "One and three."
   },
-  "income_earned_monthly": {
-   "value": 0,
-   "quote": "I quit my job"
-  },
-  "income_other_monthly": {
+  "household_income_monthly": {
    "value": 570,
-   "quote": "I just started TANF, 570 a month."
+   "quote": "I just started TANF, 570 a month.",
+   "note": "Pay from work 0 + other money 570."
   },
   "housing_status": {
    "value": "shelter",

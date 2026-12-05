@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Walla Walla
 - Tests: English, minor, guardian, student, food secure
 
-15 of 38 fields have an answer; the rest should be "not stated".
+14 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **pregnant** |  | "you're about 11 weeks" |  |
 | due_date | **2027-06-26** |  | "you're about 11 weeks" |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** | 1 | "Just me and my grandma." | Grandma counts as an adult; a 16-year-old client may also be counted as a minor. |
 | children_ages | not stated | none |  |  |
-| income_earned_monthly | **0** | not stated | "No, she's retired." |  |
-| income_other_monthly | **1300** |  | "She gets Social Security, like 1,300 I think." |  |
+| household_income_monthly | **1300** |  | "She gets Social Security, like 1,300 I think." | Pay from work 0 + other money 1300. |
 | hvs_worried_food | **never** | not stated | "we're okay with food" |  |
 | hvs_food_ran_out | **never** | not stated | "we're okay with food" |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** | not stated | "Apple Health, since I was little." |  |
 | insurance | **medicaid** |  | "Apple Health, since I was little." |  |
-| infant_insurance | not stated |  |  |  |
 | employment | **student** |  | "I'm a junior at Walla Walla High." |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | not stated | yes |  |  |

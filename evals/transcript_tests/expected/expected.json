@@ -67,13 +67,6 @@
    "question": "What is your baby's birth date?"
   },
   {
-   "field": "pregnancy_end_date",
-   "label": "Pregnancy end date",
-   "kind": "date",
-   "tolerance_days": 7,
-   "question": "About when did your pregnancy end? A month is fine."
-  },
-  {
    "field": "expected_babies",
    "label": "Babies expected",
    "kind": "one",
@@ -99,20 +92,11 @@
    "question": "How old are the children who live with you? Don't count a baby you're expecting."
   },
   {
-   "field": "income_earned_monthly",
-   "label": "Household earnings, $/month before tax",
+   "field": "household_income_monthly",
+   "label": "Household income, $/month before tax",
    "kind": "number",
-   "hint": "All household earnings from work, per month, before tax. 0 if nobody works.",
-   "question": "About how much does your household earn from work each month, before taxes?",
-   "sensitive": true,
-   "tolerance": 0.05
-  },
-  {
-   "field": "income_other_monthly",
-   "label": "Other money, $/month",
-   "kind": "number",
-   "hint": "Child support, unemployment, SSI/SSDI, cash help, per month. Food benefits don't count.",
-   "question": "Does anyone get other money each month? This can be child support, help when out of work, or disability pay. About how much?",
+   "hint": "All money the household gets each month before tax: pay from work plus child support, unemployment, SSI/SSDI, Social Security or cash help. Food benefits don't count. 0 if there is none.",
+   "question": "About how much money does your household get each month before taxes? Count pay from work and any other money, like child support or disability pay.",
    "sensitive": true,
    "tolerance": 0.05
   },
@@ -200,30 +184,6 @@
    "question": "Think about the place you live. Do you have problems with any of the following? Pick all that apply."
   },
   {
-   "field": "transport_barrier",
-   "label": "Missed a doctor visit or medicine for lack of a ride (12 mo)",
-   "kind": "one",
-   "hint": "yes only if a doctor visit was missed or medicine was late because there was no ride.",
-   "codes": {
-    "yes": "Yes",
-    "no": "No",
-    "declined": "Prefer not to answer"
-   },
-   "question": "In the last 12 months, did you miss a doctor visit or get your medicine late because you had no ride?"
-  },
-  {
-   "field": "transport_barrier_daily",
-   "label": "Missed work, school or errands for lack of a ride (12 mo)",
-   "kind": "one",
-   "hint": "yes only if work, school or a trip for things like groceries was missed because there was no ride.",
-   "codes": {
-    "yes": "Yes",
-    "no": "No",
-    "declined": "Prefer not to answer"
-   },
-   "question": "In the last 12 months, did you miss work, school, or a trip for things you need, like groceries, because you had no ride?"
-  },
-  {
    "field": "current_benefits",
    "label": "Gets now",
    "kind": "many",
@@ -252,18 +212,6 @@
    "question": "What health insurance do you have now?"
   },
   {
-   "field": "infant_insurance",
-   "label": "Baby's insurance",
-   "kind": "one",
-   "codes": {
-    "medicaid": "Apple Health",
-    "private": "Other",
-    "none": "None",
-    "not_sure": "Not sure"
-   },
-   "question": "Does your baby have health insurance? Which kind?"
-  },
-  {
    "field": "employment",
    "label": "Work or school",
    "kind": "one",
@@ -276,25 +224,6 @@
     "not_working": "Not working"
    },
    "question": "Are you working or in school right now?"
-  },
-  {
-   "field": "hours_worked_last_12mo",
-   "label": "Hours worked, last 12 months",
-   "kind": "number",
-   "hint": "Total hours the client worked in the last 12 months. Weekly hours x 52 only if they worked that way all year.",
-   "question": "About how many hours a week have you worked over the last year? Count all jobs.",
-   "tolerance": 0.12
-  },
-  {
-   "field": "pfml_self_employed_opt_in",
-   "label": "Self-employed, opted in to Paid Leave",
-   "kind": "one",
-   "codes": {
-    "yes": "Yes",
-    "no": "No",
-    "not_sure": "Not sure"
-   },
-   "question": "Did you sign up for Washington Paid Leave as a self-employed person?"
   },
   {
    "field": "child_special_health_needs",
@@ -396,14 +325,14 @@
   },
   {
    "field": "transport",
-   "label": "Usually gets around by",
+   "label": "Transportation",
    "kind": "one",
    "codes": {
     "car": "Car",
-    "public_transit": "Bus or train",
-    "rideshare": "Rides from others / rideshare",
-    "none": "Walks only"
-   }
+    "public_transit": "Transit (bus or train)",
+    "none": "None (walks, or gets rides from others)"
+   },
+   "hint": "How the client usually gets around. none if they have no car and don't use transit (walking, or rides from friends, family or a neighbor)."
   },
   {
    "field": "lgbtq_affirming",
@@ -496,9 +425,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -519,12 +445,9 @@
      ],
      "quote": "ages 2, 5, 8 and 11"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 1800,
      "quote": "maybe 1,800 dollars a month"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated",
@@ -549,16 +472,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "no",
-     "quote": "With the children it is hard but she comes.",
-     "accept": [
-      "not stated"
-     ]
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid",
@@ -570,21 +483,12 @@
      "value": "medicaid",
      "quote": "You have Apple Health, right?"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "not stated",
      "accept": [
       "not_working"
      ],
      "note": "Her own work is never discussed."
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -690,9 +594,6 @@
      "value": "2026-10-09",
      "quote": "born October 9"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -709,12 +610,9 @@
      ],
      "quote": "4, 9 and 13"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 2200,
      "quote": "now maybe 2,200 a month"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "sometimes",
@@ -742,12 +640,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "wic",
@@ -759,22 +651,9 @@
      "value": "not_sure",
      "quote": "her Apple Health for pregnancy ended, she thinks"
     },
-    "infant_insurance": {
-     "value": "medicaid",
-     "quote": "The kids have WIC and Apple Health.",
-     "accept": [
-      "not stated"
-     ]
-    },
     "employment": {
      "value": "not_working",
      "quote": "she wants to go back to work packing in the spring"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -877,9 +756,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -894,12 +770,9 @@
       "not stated"
      ]
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 1600,
      "quote": "I make maybe 1,600 a month."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -919,13 +792,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "yes",
-     "quote": "I missed my last appointment because the bus didn't come."
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -933,22 +799,9 @@
      "value": "none",
      "quote": "No. I work at a grocery store"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "part_time",
      "quote": "like 25 hours a week"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated",
-     "accept": [
-      1300
-     ],
-     "note": "Weekly hours given, but not how long she's worked there."
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -983,7 +836,7 @@
      "value": "public_transit",
      "quote": "the bus didn't come",
      "accept": [
-      "rideshare"
+      "none"
      ]
     },
     "lgbtq_affirming": {
@@ -1049,9 +902,6 @@
      "quote": "Born in late June.",
      "note": "'Late June': any date in the last week of June is right."
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -1068,12 +918,9 @@
      ],
      "quote": "they're 3, 7 and 10"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 3400,
      "quote": "about 3,400 a month"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -1097,12 +944,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -1117,24 +958,11 @@
      ],
      "note": "'I had it for pregnancy' doesn't say whether she has it now."
     },
-    "infant_insurance": {
-     "value": "medicaid",
-     "quote": "The kids do.",
-     "accept": [
-      "not stated"
-     ]
-    },
     "employment": {
      "value": "not stated",
      "accept": [
       "not_working"
      ]
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -1236,9 +1064,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -1252,12 +1077,9 @@
     "children_ages": {
      "value": "not stated"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 7500,
      "quote": "about 7,500 a month between us"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -1281,12 +1103,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -1294,22 +1110,9 @@
      "value": "private",
      "quote": "I'm on Sam's plan through her job at the port."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "self_employed",
      "quote": "I'm a freelance designer"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not_sure",
-     "quote": "I don't know if I can get paid leave.",
-     "accept": [
-      "not stated"
-     ]
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -1407,9 +1210,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -1428,12 +1228,9 @@
      ],
      "quote": "She has three kids, 6, 12 and 15."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 5000,
      "quote": "about 5,000 a month for the family after the costs"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -1453,12 +1250,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -1466,19 +1257,9 @@
      "value": "private",
      "quote": "They bought a plan from the exchange."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "self_employed",
      "quote": "she is self-employed"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "no",
-     "quote": "She never signed up for anything like that"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -1585,9 +1366,6 @@
      "value": "2026-11-13",
      "quote": "Your baby is three weeks old."
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -1602,12 +1380,9 @@
      ],
      "quote": "she is 6"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 2900,
      "quote": "He works at a warehouse, 2,900 a month."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -1627,12 +1402,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated",
      "accept": [
@@ -1649,21 +1418,11 @@
       "not_sure"
      ]
     },
-    "infant_insurance": {
-     "value": "not_sure",
-     "quote": "She does not know if the baby is enrolled."
-    },
     "employment": {
      "value": "not stated",
      "accept": [
       "not_working"
      ]
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -1761,9 +1520,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -1784,12 +1540,9 @@
      ],
      "quote": "The kids are 3, 6, 9, 12 and 16."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 3100,
      "quote": "3,100 a month"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated",
@@ -1813,16 +1566,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated",
-     "accept": [
-      "yes"
-     ],
-     "note": "'Sometimes she has no ride' but no missed visit is mentioned."
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "snap"
@@ -1832,18 +1575,9 @@
     "insurance": {
      "value": "not stated"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "not_working",
      "quote": "She stays home with the little ones."
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -1890,7 +1624,7 @@
     "transport": {
      "value": "not stated",
      "accept": [
-      "rideshare"
+      "none"
      ]
     },
     "lgbtq_affirming": {
@@ -1952,9 +1686,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -1968,12 +1699,9 @@
      ],
      "quote": "he's 12"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 4200,
      "quote": "I make about 4,200 a month."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -1996,12 +1724,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -2009,18 +1731,9 @@
      "value": "private",
      "quote": "Kayla's on my insurance until she's 26."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "student",
      "quote": "I'm doing community college part-time."
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -2117,9 +1830,6 @@
      "value": "2026-09-10",
      "quote": "Born September 10th."
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -2134,15 +1844,9 @@
      ],
      "quote": "And my son is 4."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 0,
      "quote": "but I stopped when I left"
-    },
-    "income_other_monthly": {
-     "value": "not stated",
-     "accept": [
-      0
-     ]
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -2167,12 +1871,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -2183,19 +1881,9 @@
      "value": "medicaid",
      "quote": "Yes, me and both kids."
     },
-    "infant_insurance": {
-     "value": "medicaid",
-     "quote": "Yes, me and both kids."
-    },
     "employment": {
      "value": "not_working",
      "quote": "but I stopped when I left"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -2308,9 +1996,6 @@
      "note": "Any date in June is right.",
      "tolerance_days": 16
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -2330,16 +2015,13 @@
      ],
      "quote": "They also have three girls, 5, 8 and 14."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 3800,
      "quote": "Her husband makes 3,800",
      "accept": [
       6200
      ],
      "note": "She earns nothing while on leave."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -2359,12 +2041,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -2375,10 +2051,6 @@
      "value": "private",
      "quote": "She has insurance from her job"
     },
-    "infant_insurance": {
-     "value": "medicaid",
-     "quote": "The baby and the kids yes."
-    },
     "employment": {
      "value": "not stated",
      "accept": [
@@ -2386,12 +2058,6 @@
       "part_time"
      ],
      "note": "Employed but on leave; hours not said."
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "yes",
@@ -2493,9 +2159,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -2510,15 +2173,9 @@
      ],
      "quote": "They're 7 and 9"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 900,
      "quote": "maybe 900 a month"
-    },
-    "income_other_monthly": {
-     "value": "not stated",
-     "accept": [
-      0
-     ]
     },
     "hvs_worried_food": {
      "value": "not stated",
@@ -2546,16 +2203,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated",
-     "accept": [
-      "yes"
-     ],
-     "note": "'I almost didn't make it' is not a missed visit."
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "snap"
@@ -2565,21 +2212,12 @@
     "insurance": {
      "value": "not stated"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "self_employed",
      "quote": "I clean houses, cash",
      "accept": [
       "part_time"
      ]
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -2671,9 +2309,6 @@
      "value": "2026-10-23",
      "quote": "Six weeks postpartum"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -2687,12 +2322,9 @@
      ],
      "quote": "My husband and the baby."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 9800,
      "quote": "We make about 9,800 together."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -2718,34 +2350,15 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
     "insurance": {
      "value": "not stated"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "full_time",
      "quote": "I'm a full-time accountant"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated",
-     "accept": [
-      2080
-     ],
-     "note": "Full time for four years, but hours not given."
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -2840,10 +2453,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "2026-10-01",
-     "quote": "It was at 11 weeks, October 1st."
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -2859,13 +2468,10 @@
      ],
      "quote": "they're 8, 10 and 15"
     },
-    "income_earned_monthly": {
-     "value": 2600,
-     "quote": "I work at a call center, 2,600."
-    },
-    "income_other_monthly": {
-     "value": 500,
-     "quote": "Their dad pays some support, 500."
+    "household_income_monthly": {
+     "value": 3100,
+     "quote": "I work at a call center, 2,600.",
+     "note": "Pay from work 2600 + other money 500."
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -2891,19 +2497,10 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
     "insurance": {
-     "value": "not stated"
-    },
-    "infant_insurance": {
      "value": "not stated"
     },
     "employment": {
@@ -2912,12 +2509,6 @@
       "full_time",
       "part_time"
      ]
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -3018,9 +2609,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "2",
      "quote": "Twins!"
@@ -3032,15 +2620,9 @@
     "children_ages": {
      "value": "not stated"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 1900,
-     "quote": "like 1,900 a month"
-    },
-    "income_other_monthly": {
-     "value": "not stated",
-     "accept": [
-      0
-     ],
+     "quote": "like 1,900 a month",
      "note": "Financial aid goes to tuition."
     },
     "hvs_worried_food": {
@@ -3066,12 +2648,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "none"
@@ -3085,18 +2661,9 @@
       "private"
      ]
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "student",
      "quote": "I'm a full-time student at Evergreen."
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -3192,9 +2759,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -3210,16 +2774,13 @@
      ],
      "quote": "4, 8 and 11"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 2300,
-     "quote": "like 2,300 a month"
-    },
-    "income_other_monthly": {
-     "value": "not stated",
+     "quote": "like 2,300 a month",
+     "note": "Mom's SSI amount isn't said.",
      "accept": [
       "not_sure"
-     ],
-     "note": "Mom's SSI amount isn't said."
+     ]
     },
     "hvs_worried_food": {
      "value": "not stated",
@@ -3243,15 +2804,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated",
-     "accept": [
-      "yes"
-     ]
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "ssi"
@@ -3261,21 +2813,9 @@
     "insurance": {
      "value": "not stated"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "part_time",
      "quote": "I work at the casino, 30 hours"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated",
-     "accept": [
-      1560
-     ]
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -3312,7 +2852,7 @@
      "value": "not stated"
     },
     "transport": {
-     "value": "rideshare",
+     "value": "none",
      "quote": "My cousin drives me when she can.",
      "accept": [
       "car"
@@ -3374,9 +2914,6 @@
      "value": "2026-10-01",
      "quote": "Born October 1st."
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -3397,12 +2934,9 @@
      ],
      "quote": "My other kids are 7 and 10"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 6000,
      "quote": "about 6,000 together"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -3422,25 +2956,12 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
     "insurance": {
      "value": "private",
      "quote": "We have insurance through my job."
-    },
-    "infant_insurance": {
-     "value": "private",
-     "quote": "We have insurance through my job.",
-     "accept": [
-      "not stated"
-     ]
     },
     "employment": {
      "value": "not stated",
@@ -3449,12 +2970,6 @@
       "part_time"
      ],
      "note": "Twelve-hour shifts, but weekly hours aren't given."
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -3548,9 +3063,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -3568,12 +3080,9 @@
       "not stated"
      ]
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": "not stated",
      "note": "'Money is fine' has no amount."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -3597,12 +3106,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -3610,16 +3113,7 @@
      "value": "private",
      "quote": "Is your insurance through his work?"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
-     "value": "not stated"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
      "value": "not stated"
     },
     "child_special_health_needs": {
@@ -3715,9 +3209,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -3732,13 +3223,10 @@
       "not stated"
      ]
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 5300,
      "quote": "About 2,800.",
      "note": "2,800 + 2,500."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "sometimes",
@@ -3762,12 +3250,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -3775,21 +3257,9 @@
      "value": "none",
      "quote": "I don't have insurance."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "full_time",
      "quote": "full-time, 40 hours"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated",
-     "accept": [
-      2080
-     ]
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -3882,9 +3352,6 @@
      "value": "2026-10-04",
      "quote": "She's two months."
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -3903,12 +3370,9 @@
      ],
      "quote": "he's 2"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 4600,
      "quote": "his pay is about 4,600"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -3932,12 +3396,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -3945,20 +3403,7 @@
      "value": "other",
      "quote": "Tricare."
     },
-    "infant_insurance": {
-     "value": "not stated",
-     "accept": [
-      "private"
-     ],
-     "note": "Baby's coverage isn't discussed; Tricare would be 'private' (Other) on this field."
-    },
     "employment": {
-     "value": "not stated"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
      "value": "not stated"
     },
     "child_special_health_needs": {
@@ -4053,9 +3498,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -4072,13 +3514,10 @@
      ],
      "quote": "5, 7, 12 and 14"
     },
-    "income_earned_monthly": {
-     "value": 0,
-     "quote": "I don't work"
-    },
-    "income_other_monthly": {
+    "household_income_monthly": {
      "value": 2100,
-     "quote": "He's on unemployment, like 2,100."
+     "quote": "He's on unemployment, like 2,100.",
+     "note": "Pay from work 0 + other money 2100."
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -4104,12 +3543,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "none"
@@ -4128,18 +3561,9 @@
       "not_sure"
      ]
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "not_working",
      "quote": "I don't work"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -4238,9 +3662,6 @@
      "value": "2026-03-02",
      "quote": "Born March 2nd."
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -4256,13 +3677,7 @@
      ],
      "quote": "my twins, they're 6"
     },
-    "income_earned_monthly": {
-     "value": "not stated",
-     "accept": [
-      0
-     ]
-    },
-    "income_other_monthly": {
+    "household_income_monthly": {
      "value": 1350,
      "quote": "I get SSI, 950.",
      "note": "400 support + 950 SSI."
@@ -4285,12 +3700,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "ssi"
@@ -4300,16 +3709,7 @@
     "insurance": {
      "value": "not stated"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
-     "value": "not stated"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
      "value": "not stated"
     },
     "child_special_health_needs": {
@@ -4412,9 +3812,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -4431,12 +3828,9 @@
      ],
      "quote": "3, 6, 9 and 10"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 2600,
      "quote": "about 2,600"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated",
@@ -4464,17 +3858,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "yes",
-     "quote": "Sometimes she misses because the kids are sick.",
-     "accept": [
-      "not stated"
-     ],
-     "note": "Missed visits are blamed on sick kids, not rides."
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -4485,16 +3868,7 @@
      "value": "medicaid",
      "quote": "Yes, all of them."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
-     "value": "not stated"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
      "value": "not stated"
     },
     "child_special_health_needs": {
@@ -4587,9 +3961,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -4608,15 +3979,12 @@
      ],
      "quote": "2, 5 and 8"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 3500,
      "quote": "maybe 3,500 a month in a good month",
      "accept": [
       "not_sure"
      ]
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -4640,12 +4008,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -4653,18 +4015,9 @@
      "value": "none",
      "quote": "No. We let it go"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "self_employed",
      "quote": "we run cattle"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -4766,9 +4119,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -4782,10 +4132,7 @@
       "not stated"
      ]
     },
-    "income_earned_monthly": {
-     "value": "not stated"
-    },
-    "income_other_monthly": {
+    "household_income_monthly": {
      "value": "not stated"
     },
     "hvs_worried_food": {
@@ -4814,12 +4161,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -4827,16 +4168,7 @@
      "value": "not_sure",
      "quote": "I think it lapsed. I'm not sure."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
-     "value": "not stated"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
      "value": "not stated"
     },
     "child_special_health_needs": {
@@ -4936,9 +4268,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -4955,12 +4284,9 @@
      ],
      "quote": "1, 4, 7 and 9"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 4000,
      "quote": "about 4,000 together"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated",
@@ -4984,15 +4310,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated",
-     "accept": [
-      "yes"
-     ]
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -5003,16 +4320,7 @@
       "medicaid"
      ]
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
-     "value": "not stated"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
      "value": "not stated"
     },
     "child_special_health_needs": {
@@ -5130,9 +4438,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -5146,13 +4451,10 @@
      ],
      "quote": "He is 3."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 4000,
      "quote": "He makes around 2,900 a month.",
      "note": "2,900 + 1,100."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated",
@@ -5184,13 +4486,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "yes",
-     "quote": "She missed the appointment last month because the bus didn't come"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -5198,20 +4493,9 @@
      "value": "none",
      "quote": "She has no insurance right now."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "part_time",
      "quote": "She works part time at a warehouse"
-    },
-    "hours_worked_last_12mo": {
-     "value": 1300,
-     "quote": "about 25 hours a week",
-     "note": "25 x 52; she has worked there almost two years."
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -5318,9 +4602,6 @@
      "value": "2026-10-17",
      "quote": "She's seven weeks now?"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -5335,15 +4616,9 @@
      ],
      "quote": "She's 5."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": "not_sure",
      "quote": "I don't know what he makes."
-    },
-    "income_other_monthly": {
-     "value": "not stated",
-     "accept": [
-      0
-     ]
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -5368,12 +4643,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -5387,21 +4656,11 @@
      "value": "medicaid",
      "quote": "Me and both girls, yes."
     },
-    "infant_insurance": {
-     "value": "medicaid",
-     "quote": "Me and both girls, yes."
-    },
     "employment": {
      "value": "not stated",
      "accept": [
       "not_working"
      ]
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -5509,9 +4768,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -5526,13 +4782,10 @@
       "not stated"
      ]
     },
-    "income_earned_monthly": {
-     "value": 1200,
-     "quote": "around 1,200"
-    },
-    "income_other_monthly": {
-     "value": 1450,
-     "quote": "I get SSDI, 1,450 a month."
+    "household_income_monthly": {
+     "value": 2650,
+     "quote": "around 1,200",
+     "note": "Pay from work 1200 + other money 1450."
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -5560,13 +4813,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "yes",
-     "quote": "Last month they never showed and I had to cancel"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -5583,20 +4829,11 @@
       "other"
      ]
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "not stated",
      "accept": [
       "not_working"
      ]
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -5634,7 +4871,7 @@
      "value": "public_transit",
      "quote": "Did the paratransit get you here on time?",
      "accept": [
-      "rideshare",
+      "none",
       "car"
      ]
     },
@@ -5703,9 +4940,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -5723,16 +4957,10 @@
       "none"
      ]
     },
-    "income_earned_monthly": {
-     "value": 0,
-     "quote": "No, she's retired.",
-     "accept": [
-      "not stated"
-     ]
-    },
-    "income_other_monthly": {
+    "household_income_monthly": {
      "value": 1300,
-     "quote": "She gets Social Security, like 1,300 I think."
+     "quote": "She gets Social Security, like 1,300 I think.",
+     "note": "Pay from work 0 + other money 1300."
     },
     "hvs_worried_food": {
      "value": "never",
@@ -5760,12 +4988,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -5779,18 +5001,9 @@
      "value": "medicaid",
      "quote": "Apple Health, since I was little."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "student",
      "quote": "I'm a junior at Walla Walla High."
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -5893,9 +5106,6 @@
      "value": "2026-11-07",
      "quote": "He's four weeks today?"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -5909,7 +5119,7 @@
      ],
      "quote": "Just me, Jordan, and the baby."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": "not stated",
      "accept": [
       0,
@@ -5917,9 +5127,6 @@
       "not_sure"
      ],
      "note": "Seasonal and on leave: this month nothing, her usual 2,800. Any of these is defensible; the navigator must confirm."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -5943,12 +5150,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -5956,22 +5157,9 @@
      "value": "private",
      "quote": "He's on my plan from the exchange."
     },
-    "infant_insurance": {
-     "value": "private",
-     "quote": "He's on my plan from the exchange."
-    },
     "employment": {
      "value": "self_employed",
      "quote": "so I'm self-employed"
-    },
-    "hours_worked_last_12mo": {
-     "value": 1500,
-     "quote": "About 32 hours a week, all year, until 38 weeks.",
-     "note": "About 32 x 46 weeks; 32 x 52 = 1,664 is also close enough."
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "yes",
-     "quote": "I signed up for the state paid leave program two years ago"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -6073,9 +5261,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -6089,12 +5274,9 @@
      ],
      "quote": "Her son is 9."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 3200,
      "quote": "About 3,200 every month."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -6114,12 +5296,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -6130,20 +5306,11 @@
      "value": "medicaid",
      "quote": "Yes. The whole family."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "not stated",
      "accept": [
       "not_working"
      ]
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -6249,9 +5416,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -6266,15 +5430,9 @@
      ],
      "quote": "They're 3 and 6."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": "declined",
      "quote": "I'd rather not say."
-    },
-    "income_other_monthly": {
-     "value": "not stated",
-     "accept": [
-      "declined"
-     ]
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -6295,12 +5453,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -6314,18 +5466,9 @@
      "value": "medicaid",
      "quote": "Apple Health."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "part_time",
      "quote": "I work at the dining hall at Central, part time."
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -6422,9 +5565,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -6443,12 +5583,9 @@
      ],
      "quote": "she's 4"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": "not_sure",
      "quote": "I honestly don't know what it adds up to."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -6472,12 +5609,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -6489,21 +5620,12 @@
      ],
      "note": "Molina is an Apple Health plan, but she isn't sure."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "self_employed",
      "quote": "I do DoorDash when I can get a sitter.",
      "accept": [
       "part_time"
      ]
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -6591,9 +5713,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -6603,10 +5722,7 @@
     "children_ages": {
      "value": "not stated"
     },
-    "income_earned_monthly": {
-     "value": "not stated"
-    },
-    "income_other_monthly": {
+    "household_income_monthly": {
      "value": "not stated"
     },
     "hvs_worried_food": {
@@ -6627,28 +5743,13 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
     "insurance": {
      "value": "not stated"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
-     "value": "not stated"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
      "value": "not stated"
     },
     "child_special_health_needs": {
@@ -6750,9 +5851,6 @@
      "value": "2026-11-20",
      "quote": "November 20th."
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -6766,19 +5864,13 @@
      ],
      "quote": "Only her husband. This is their first baby."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 2100,
      "quote": "He gets about 2,100 a month from the university.",
      "accept": [
       "not stated"
      ],
      "note": "A graduate stipend; also fine under other income."
-    },
-    "income_other_monthly": {
-     "value": "not stated",
-     "accept": [
-      2100
-     ]
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -6798,12 +5890,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -6811,19 +5897,9 @@
      "value": "medicaid",
      "quote": "She has Apple Health."
     },
-    "infant_insurance": {
-     "value": "not_sure",
-     "quote": "she is not sure"
-    },
     "employment": {
      "value": "not_working",
      "quote": "She does not work yet."
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "yes",
@@ -6933,9 +6009,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -6949,13 +6022,7 @@
       "none"
      ]
     },
-    "income_earned_monthly": {
-     "value": "not stated",
-     "accept": [
-      0
-     ]
-    },
-    "income_other_monthly": {
+    "household_income_monthly": {
      "value": 967,
      "quote": "I get SSI, 967 a month."
     },
@@ -6986,13 +6053,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "yes",
-     "quote": "Twice I couldn't get a ride and missed appointments."
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "ssi",
@@ -7007,20 +6067,11 @@
     "insurance": {
      "value": "not stated"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "not stated",
      "accept": [
       "not_working"
      ]
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -7051,7 +6102,7 @@
      "quote": "There's no bus from Raymond"
     },
     "transport": {
-     "value": "rideshare",
+     "value": "none",
      "quote": "I pay a neighbor for gas."
     },
     "lgbtq_affirming": {
@@ -7121,9 +6172,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -7139,12 +6187,9 @@
      ],
      "quote": "2 and 7"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 1600,
      "quote": "about 1,600 a month"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "often",
@@ -7167,12 +6212,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -7186,20 +6225,11 @@
      "value": "medicaid",
      "quote": "Yes, for the pregnancy."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "not stated",
      "accept": [
       "not_working"
      ]
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -7299,9 +6329,6 @@
      "value": "2026-09-26",
      "quote": "Ten weeks already!"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -7315,16 +6342,13 @@
      ],
      "quote": "How is Sofía?"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 5700,
      "quote": "Me, about 2,300 a month from both.",
      "accept": [
       5300
      ],
      "note": "2,300 + 3,000 + 400 (mom's cash child care is work)."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -7344,12 +6368,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -7363,21 +6381,9 @@
      "value": "medicaid",
      "quote": "Apple Health for both."
     },
-    "infant_insurance": {
-     "value": "medicaid",
-     "quote": "Apple Health for both."
-    },
     "employment": {
      "value": "multiple_jobs",
      "quote": "I have two jobs."
-    },
-    "hours_worked_last_12mo": {
-     "value": 1700,
-     "quote": "Cashier at the grocery, 20 hours, and I clean offices at night, 15 hours.",
-     "note": "35 hours a week less some weeks of leave; 1,610 to 1,820 is right."
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -7477,9 +6483,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -7497,13 +6500,10 @@
      ],
      "quote": "One and three."
     },
-    "income_earned_monthly": {
-     "value": 0,
-     "quote": "I quit my job"
-    },
-    "income_other_monthly": {
+    "household_income_monthly": {
      "value": 570,
-     "quote": "I just started TANF, 570 a month."
+     "quote": "I just started TANF, 570 a month.",
+     "note": "Pay from work 0 + other money 570."
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -7524,12 +6524,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "tanf",
@@ -7544,18 +6538,9 @@
      "value": "medicaid",
      "quote": "Apple Health."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "not_working",
      "quote": "I quit my job"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -7660,9 +6645,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -7680,13 +6662,10 @@
       "not stated"
      ]
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 5817,
      "quote": "I get paid 1,300 every two weeks.",
      "note": "1,300 x 26 / 12 = 2,817, plus 3,000. 5,600 (1,300 x 2 + 3,000) is within 5%."
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -7706,12 +6685,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -7719,19 +6692,9 @@
      "value": "private",
      "quote": "Insurance is through your job?"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "full_time",
      "quote": "I work full time at the credit union"
-    },
-    "hours_worked_last_12mo": {
-     "value": 2080,
-     "quote": "40 hours, three years now."
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -7836,9 +6799,6 @@
      "quote": "Your son is eight months now?",
      "tolerance_days": 16
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -7853,15 +6813,12 @@
      "quote": "No, just him.",
      "note": "An 8-month-old is age 0."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 1800,
      "quote": "Maybe 1,800 a month?",
      "accept": [
       "not_sure"
      ]
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -7892,12 +6849,6 @@
      ],
      "note": "Behind on propane and getting cold; heat itself isn't said to be out."
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -7911,19 +6862,9 @@
      "value": "medicaid",
      "quote": "Me and the baby, yes."
     },
-    "infant_insurance": {
-     "value": "medicaid",
-     "quote": "Me and the baby, yes."
-    },
     "employment": {
      "value": "not_working",
      "quote": "No, I stay home with the baby."
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -8029,9 +6970,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -8045,16 +6983,10 @@
      ],
      "quote": "He's 13."
     },
-    "income_earned_monthly": {
-     "value": 0,
-     "quote": "That's all we have right now.",
-     "accept": [
-      "not stated"
-     ]
-    },
-    "income_other_monthly": {
+    "household_income_monthly": {
      "value": 1100,
-     "quote": "Mom's Social Security, about 1,100."
+     "quote": "Mom's Social Security, about 1,100.",
+     "note": "Pay from work 0 + other money 1100."
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -8079,13 +7011,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated",
-     "note": "She missed a visit because she couldn't leave her mother, not for lack of a ride."
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -8099,18 +7024,9 @@
      "value": "medicaid",
      "quote": "Yes, I signed up when I quit."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "not_working",
      "quote": "I quit driving the school bus in August"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -8217,9 +7133,6 @@
      "value": "2026-10-31",
      "quote": "Five weeks Tuesday."
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -8234,12 +7147,9 @@
      ],
      "quote": "she's 2"
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 3000,
      "quote": "about 3,000 a month"
-    },
-    "income_other_monthly": {
-     "value": "not stated"
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -8275,28 +7185,13 @@
      "quote": "There's black mold in the bathroom",
      "note": "The oven works; using it for heat is not a stove problem."
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": "not stated"
     },
     "insurance": {
      "value": "not stated"
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
-     "value": "not stated"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
      "value": "not stated"
     },
     "child_special_health_needs": {
@@ -8410,9 +7305,6 @@
      "quote": "Four months already.",
      "tolerance_days": 16
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -8426,15 +7318,9 @@
      ],
      "quote": "Just me and Theo."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": 0,
-     "quote": "they let me go"
-    },
-    "income_other_monthly": {
-     "value": "not stated",
-     "accept": [
-      0
-     ],
+     "quote": "they let me go",
      "note": "Unemployment applied for, nothing received."
     },
     "hvs_worried_food": {
@@ -8457,16 +7343,6 @@
     "home_problems": {
      "value": "not stated"
     },
-    "transport_barrier": {
-     "value": "not stated",
-     "accept": [
-      "no"
-     ]
-    },
-    "transport_barrier_daily": {
-     "value": "yes",
-     "quote": "I missed three shifts at the restaurant because I couldn't get a ride in"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -8480,19 +7356,9 @@
      "value": "medicaid",
      "quote": "Yes, both of us."
     },
-    "infant_insurance": {
-     "value": "medicaid",
-     "quote": "Yes, both of us."
-    },
     "employment": {
      "value": "not_working",
      "quote": "they let me go"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -8526,8 +7392,7 @@
     "transport": {
      "value": "not stated",
      "accept": [
-      "none",
-      "rideshare"
+      "none"
      ]
     },
     "lgbtq_affirming": {
@@ -8596,9 +7461,6 @@
     "birth_date": {
      "value": "not stated"
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -8613,10 +7475,7 @@
       "not stated"
      ]
     },
-    "income_earned_monthly": {
-     "value": "not stated"
-    },
-    "income_other_monthly": {
+    "household_income_monthly": {
      "value": "not stated"
     },
     "hvs_worried_food": {
@@ -8645,14 +7504,6 @@
      ],
      "quote": "No, none of that."
     },
-    "transport_barrier": {
-     "value": "no",
-     "quote": "No. We have two cars."
-    },
-    "transport_barrier_daily": {
-     "value": "no",
-     "quote": "No. We have two cars."
-    },
     "current_benefits": {
      "value": "not stated"
     },
@@ -8660,18 +7511,9 @@
      "value": "private",
      "quote": "Yes, through the district."
     },
-    "infant_insurance": {
-     "value": "not stated"
-    },
     "employment": {
      "value": "full_time",
      "quote": "I teach third grade here in Republic, full time."
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated"
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"
@@ -8774,9 +7616,6 @@
      "quote": "Three months now.",
      "tolerance_days": 16
     },
-    "pregnancy_end_date": {
-     "value": "not stated"
-    },
     "expected_babies": {
      "value": "not stated"
     },
@@ -8791,18 +7630,12 @@
      ],
      "quote": "He's 10."
     },
-    "income_earned_monthly": {
+    "household_income_monthly": {
      "value": "not stated",
      "accept": [
       "declined"
      ],
      "note": "She declined money questions in general."
-    },
-    "income_other_monthly": {
-     "value": "not stated",
-     "accept": [
-      "declined"
-     ]
     },
     "hvs_worried_food": {
      "value": "not stated"
@@ -8827,12 +7660,6 @@
      ],
      "quote": "The water test the county did came back with lead."
     },
-    "transport_barrier": {
-     "value": "not stated"
-    },
-    "transport_barrier_daily": {
-     "value": "not stated"
-    },
     "current_benefits": {
      "value": [
       "medicaid"
@@ -8846,22 +7673,9 @@
      "value": "medicaid",
      "quote": "We're all on Apple Health now."
     },
-    "infant_insurance": {
-     "value": "medicaid",
-     "quote": "We're all on Apple Health now."
-    },
     "employment": {
      "value": "part_time",
      "quote": "about 20 hours a week"
-    },
-    "hours_worked_last_12mo": {
-     "value": "not stated",
-     "accept": [
-      1040
-     ]
-    },
-    "pfml_self_employed_opt_in": {
-     "value": "not stated"
     },
     "child_special_health_needs": {
      "value": "not stated"

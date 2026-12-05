@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Stevenson (Skamania)
 - Tests: English, home problems, rent late, legal help, follow-up by text, postpartum
 
-13 of 38 fields have an answer; the rest should be "not stated".
+13 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **postpartum** |  | "Five weeks Tuesday." |  |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-10-31** |  | "Five weeks Tuesday." |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "My boyfriend, me, the baby, and my daughter" |  |
 | children_ages | **0, 2** |  | "she's 2" |  |
-| income_earned_monthly | **3000** |  | "about 3,000 a month" |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **3000** |  | "about 3,000 a month" |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | not stated | stable; at_risk |  |  |
 | rent_late_12mo | **yes** |  | "We were late twice this year" |  |
 | home_problems | **mold, pests, no_heat, smoke_alarm** |  | "There's black mold in the bathroom" | The oven works; using it for heat is not a stove problem. |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | not stated |  |  |  |
-| infant_insurance | not stated |  |  |  |
 | employment | not stated |  |  |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated | yes |  | Wheezing, but no diagnosis or ongoing need is stated. |
 | breastfeeding | **yes** |  | "Are you still nursing?" |  |
 | first_pregnancy | **no** |  | "my daughter, she's 2" |  |

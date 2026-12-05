@@ -13,7 +13,7 @@ Intake asks for a **status plus one date**. It does not ask for gestational week
 | All clients | `pregnancy_status` | "Are you pregnant now, or have you been pregnant in the last year?" | `pregnant`, `postpartum` (had a baby in the last year), `pregnancy_ended_no_birth`, `not_pregnant`, `not_sure`, `declined` |
 | Pregnant | `due_date` | "When is your baby due? A month is fine." | ISO date (YYYY-MM-DD), or `not_sure` / `declined` |
 | Postpartum | `birth_date` | "What is your baby's birth date?" | ISO date, or `declined` |
-| Pregnancy ended without a birth | `pregnancy_end_date` | "About when did your pregnancy end? A month is fine." | ISO date, or `declined` |
+| Pregnancy ended without a birth | (no date asked) | Removed 2026-12-05 | The engine assumes it ended within the last year and flags it |
 | Pregnant, only if it changes a result | `expected_babies` | One baby, or twins or more | `one`, `twins_or_more`, `not_sure` |
 | Only if it changes a result | `first_pregnancy` | "Is this your first baby?" | yes / no |
 
@@ -39,11 +39,18 @@ The team's 34 fields are the base. Isaac's edits to our extra fields:
 | `breastfeeding`, `child_special_health_needs`, `minor_lives_with_parents`, `expected_babies`, `safety` | Not yet decided; not on the team's form |
 | `adults_in_household`, `children_ages` | Not yet decided; the team has household size and children under 5 |
 
-Effect on eligibility if the removed fields are also dropped from the engine (100 synthetic test profiles): 81 profiles change. Paid leave can no longer be decided for 73 of them, because it needs hours worked. A few Apple Health, WIC, First Steps and ride results become "missing info" without the baby's insurance or a pregnancy end date. One TANF result changes when income is a single field, because TANF counts wages and other income differently.
+**Status: done** (PR on 2026-12-05). The removed fields are gone from the intake contract, survey, engine, demo form and test data. The engine no longer asks for them:
+
+- Paid Leave: anyone working now gets "check" (needs review) with a note to confirm 820 hours at paidleave.wa.gov, instead of a yes or no from hours worked. Not working or in school is "not eligible". Self-employed people get the note that they are covered only if they opted in.
+- Pregnancy ended without a birth: Apple Health after-pregnancy coverage assumes the end was within the last year (flagged).
+- Income: one `household_income_monthly`, all household money before tax. TANF and Pregnant Women Assistance, whose limits count only earnings, show "check" instead of "not eligible" when someone over the limit isn't working.
+- Transportation: `transport` is car, transit or none. "None" also adds help with rides.
+
+Effect on the 100 synthetic run 3 profiles: questions asked fall from 19.7 to 16.8 on average. Programs a client can act on fall from 6.6 to 6.2, mostly because Paid Leave is now "check" (56 profiles) rather than "yes now" or "yes later" (42 before). Without the baby's insurance, 5 babies already on Apple Health are no longer counted as enrolled. The 170 edge-case profiles all still pass.
 
 ## Crosswalk with the team's intake form
 
-Of the 34 fields on Meagan and Jess's form, 16 match ours, 5 match at a different level of detail, 5 match in part and 8 are not in our intake. All 5 of their "priority ask at minimum" fields are covered at least in part. This is a comparison only; nothing in our intake has been changed.
+Of the 34 fields on Meagan and Jess's form, 16 match ours, 5 match at a different level of detail, 5 match in part and 8 are not in our intake. All 5 of their "priority ask at minimum" fields are covered at least in part. This comparison was made before Isaac's edits above, so it still names the removed fields.
 
 **Their 5 priority fields:** job status and social needs match. Income matches at a finer level (we split wages from other income, monthly before tax). Priorities match at a different level (our `help_wanted` is a pick list, not free text). Current and prior resources match in part (we record current benefits, not prior resources).
 
@@ -94,7 +101,7 @@ Of the 34 fields on Meagan and Jess's form, 16 match ours, 5 match at a differen
 
 ## Intake form fields
 
-Every field is optional, and almost all accept `declined`. Eligibility fields change which programs a client qualifies for. Ranking fields only change the order of services shown. "PR 29" and "PR 33" mark fields in open pull requests that are not on main yet.
+Every field is optional, and almost all accept `declined`. Eligibility fields change which programs a client qualifies for. Ranking fields only change the order of services shown. This is the list after Isaac's edits (2026-12-05).
 
 ### Eligibility fields
 
@@ -103,7 +110,6 @@ Every field is optional, and almost all accept `declined`. Eligibility fields ch
 | `pregnancy_status` | Pregnant now or in the last year | one choice | pregnant, postpartum, pregnancy_ended_no_birth, not_pregnant, not_sure |
 | `due_date` | Baby's due date (if pregnant) | date | YYYY-MM-DD; a month is fine |
 | `birth_date` | Baby's birth date (if postpartum) | date | YYYY-MM-DD |
-| `pregnancy_end_date` | When a pregnancy ended without a birth | date | YYYY-MM-DD |
 | `expected_babies` | One baby or more | one choice | one, twins_or_more, not_sure |
 | `first_pregnancy` | First baby | yes/no | true, false |
 | `age` | Client's age | number | years |
@@ -112,16 +118,11 @@ Every field is optional, and almost all accept `declined`. Eligibility fields ch
 | `children_ages` | Ages of children in the home (not the baby on the way) | list of numbers | years, or none, not_sure |
 | `household_size` | Everyone in the household, unborn baby included | number | derived if blank: adults + children + babies expected |
 | `state`, `county`, `zip` | Where the client lives | text | WA county name; 5-digit ZIP |
-| `income_earned_monthly` | Household wages before tax | number | US dollars per month, or not_sure |
-| `income_other_monthly` | Other household income | number | US dollars per month, or none, not_sure |
-| `household_income_monthly` | Total household income before tax | number | derived if blank: earned + other |
+| `household_income_monthly` | Income: all household money before tax (pay plus child support, unemployment, SSI, Social Security) | number | US dollars per month, or not_sure |
 | `insurance` | Client's health insurance | one choice | none, medicaid (Apple Health), private, other |
-| `infant_insurance` | Baby's insurance (postpartum) | one choice | apple_health, other, none, not_sure |
 | `immigration_status` | Optional; only matters for Basic Food and cash help | one choice | us_citizen, lpr_5yr_plus, lpr_under_5yr, refugee_asylee, other_lawfully_present, daca, undocumented, prefer_not_to_say |
 | `current_benefits` | Benefits received now | list | apple_health, basic_food, wic, tanf, ssi, public_housing, none |
 | `employment` | Work or school | one choice | full_time, part_time, multiple_jobs, self_employed, in_school, not_working |
-| `hours_worked_last_12mo` | Paid hours in the last year (paid leave) | number | hours, or not_sure |
-| `pfml_self_employed_opt_in` | Self-employed and opted in to Paid Leave | one choice | yes, no, not_sure |
 | `housing_status` | Where the client is staying | one choice | stable, at_risk, doubled_up, shelter, hotel_motel, no_steady_place |
 | `child_special_health_needs` | A child with extra health needs | one choice | yes, no, not_sure |
 | `breastfeeding` | Breastfeeding (postpartum) | one choice | yes, no, not_sure |
@@ -130,19 +131,19 @@ Every field is optional, and almost all accept `declined`. Eligibility fields ch
 
 | Field | Meaning | Type | Allowed values |
 | --- | --- | --- | --- |
-| `help_wanted` | What the client wants help with; asked first | list | food, housing, health_insurance, bills, child_care, rides, baby_supplies, utilities, phone_internet, emotional_support, time_off_work, pregnancy_baby_support, child_health_needs. PR 29 adds disability_support. PR 33 adds home_repair_safety, legal_help, employment, social_connection, caregiver_support, pet_care, none_right_now |
-| `hvs_worried_food`, `hvs_food_ran_out` | Hunger Vital Sign food screen, last 12 months | one choice each | often, sometimes, never |
-| `transport_barrier` | No ride to a doctor visit or medicine, last 12 months | one choice | yes, no |
+| `help_wanted` | What the client wants help with; asked first | list | food, housing, health_insurance, bills, child_care, rides, baby_supplies, utilities, phone_internet, emotional_support, time_off_work, pregnancy_baby_support, child_health_needs, disability_support, home_repair_safety, legal_help, employment, social_connection, caregiver_support, pet_care, none_right_now |
+| `hvs_worried_food`, `hvs_food_ran_out` (Social needs) | Hunger Vital Sign food screen, last 12 months | one choice each | often, sometimes, never |
 | `risk_factors` | Health flags | list | high_blood_pressure, diabetes, high_risk_pregnancy, depression_anxiety, substance_use |
-| `language`, `transport`, `religion`, `lgbtq_affirming`, `diet`, `safety` | Fit preferences | varies | e.g. lgbtq_affirming: required, preferred, no_preference |
-| `community` (PR 29) | "Would you like services for a specific community?" Never inferred | list | black, african, ethiopian, eritrean, somali, latino, indigenous_latin_american, american_indian_alaska_native, asian, chinese, filipino, korean, vietnamese, south_asian, pacific_islander, marshallese, middle_eastern_north_african, afghan, immigrant_refugee, deaf |
-| `disability` (PR 29) | "Do you have a disability, or are you neurodivergent?" | list | autistic, deaf, blind_low_vision, physical, intellectual_developmental, mental_health, brain_injury, chronic_illness, other, none |
-| `contact_preference` (PR 29) | Easiest way to reach a service | list | call, text_or_online, in_person |
-| `transport_barrier_daily` (PR 33) | No ride to work, school or errands, last 12 months | one choice | yes, no |
-| `financial_strain` (PR 33) | How hard it is to pay for basics (AHC screener item) | one choice | very_hard, somewhat_hard, not_hard |
-| `rent_late_12mo` (PR 33) | Could not pay rent or mortgage on time, last 12 months | one choice | yes, no, not_applicable |
-| `home_problems` (PR 33) | Problems in the home (AHC screener item) | list | pests, mold, lead, no_heat, stove, smoke_alarm, water_leaks, none |
-| `followup_preference` (PR 33) | How the client wants follow-up | one choice | navigator_call, text, client_calls, self_serve_online |
+| `transport` | Transportation | one choice | car, public_transit, none (none also adds help with rides) |
+| `language`, `religion`, `diet`, `safety` | Fit preferences | varies | |
+| `lgbtq_affirming` | Identity-matched care preferences: LGBTQ+ affirming place | one choice | required, preferred, no_preference |
+| `community` (Identity-matched care preferences) | "Would you like services for a specific community?" Never inferred | list | black, african, ethiopian, eritrean, somali, latino, indigenous_latin_american, american_indian_alaska_native, asian, chinese, filipino, korean, vietnamese, south_asian, pacific_islander, marshallese, middle_eastern_north_african, afghan, immigrant_refugee, deaf |
+| `disability` | "Do you have a disability, or are you neurodivergent?" | list | autistic, deaf, blind_low_vision, physical, intellectual_developmental, mental_health, brain_injury, chronic_illness, other, none |
+| `contact_preference` | Easiest way to reach a service | list | call, text_or_online, in_person |
+| `financial_strain` (Social needs) | How hard it is to pay for basics (AHC screener item) | one choice | very_hard, somewhat_hard, not_hard |
+| `rent_late_12mo` (Social needs) | Could not pay rent or mortgage on time, last 12 months | one choice | yes, no, not_applicable |
+| `home_problems` (Social needs) | Problems in the home (AHC screener item) | list | pests, mold, lead, no_heat, stove, smoke_alarm, water_leaks, none |
+| `followup_preference` | How the client wants follow-up | one choice | navigator_call, text, client_calls, self_serve_online |
 
 The web demo form (`web/demo/fields.py`) uses a few different codes for the same answers (for example `snap` for Basic Food, `medicaid` for Apple Health, and its own `help_wanted` codes). Match against the table above, which is the shared contract.
 

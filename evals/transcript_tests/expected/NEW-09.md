@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Pullman (Whitman)
 - Tests: Amharic, green card < 5 years, NICU / heart condition, pumping, first baby
 
-17 of 38 fields have an answer; the rest should be "not stated".
+16 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **postpartum** |  | "November 20th." |  |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-11-20** |  | "November 20th." |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "Only her husband." |  |
 | children_ages | **0** |  | "Only her husband. This is their first baby." |  |
-| income_earned_monthly | **2100** | not stated | "He gets about 2,100 a month from the university." | A graduate stipend; also fine under other income. |
-| income_other_monthly | not stated | 2100 |  |  |
+| household_income_monthly | **2100** | not stated | "He gets about 2,100 a month from the university." | A graduate stipend; also fine under other income. |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **medicaid** |  | "She has Apple Health." |  |
-| infant_insurance | **not_sure** |  | "she is not sure" |  |
 | employment | **not_working** |  | "She does not work yet." |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | **yes** |  | "He has a heart problem, they will do surgery." |  |
 | breastfeeding | **yes** |  | "she pumps every three hours" |  |
 | first_pregnancy | **yes** |  | "This is their first baby." |  |

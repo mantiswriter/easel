@@ -33,8 +33,6 @@ def to_row(fields: dict) -> dict:
     for f, v in fields.items():
         if v not in (None, ""):
             p[f] = str(v)
-    if p.get("employment") == "not_working" and not p.get("hours_worked_last_12mo"):
-        p["hours_worked_last_12mo"] = "0"
     return p
 
 
