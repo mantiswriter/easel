@@ -1,0 +1,130 @@
+{
+ "id": "NEW-09",
+ "title": "Amharic, green card under 5 years, baby in NICU",
+ "tests": [
+  "Amharic",
+  "green card < 5 years",
+  "NICU / heart condition",
+  "pumping",
+  "first baby"
+ ],
+ "place": "Pullman (Whitman)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Selam. The Amharic interpreter is on the phone. How are you healing?",
+  "I: She says the stitches are better. But she is very tired. The baby is still in the NICU in Spokane.",
+  "C: Remind me, when was he born?",
+  "I: November 20th. He was born early, at 34 weeks. He has a heart problem, they will do surgery.",
+  "C: I'm so sorry. That's a lot. Are you pumping?",
+  "I: Yes, she pumps every three hours and her husband drives the milk to Spokane.",
+  "C: Who else is at home?",
+  "I: Only her husband. This is their first baby.",
+  "C: How are you managing money?",
+  "I: Her husband is a PhD student at WSU here in Pullman. He gets about 2,100 a month from the university. She does not work yet.",
+  "C: And your insurance?",
+  "I: She has Apple Health. She got her green card three years ago. The husband has the student insurance.",
+  "C: Is the baby covered?",
+  "I: She thinks the hospital signed him up but she is not sure.",
+  "C: What would help most?",
+  "I: Gas money or rides to Spokane, and a place to sleep near the hospital. And she cries a lot, she wants to talk to someone."
+ ],
+ "expected": {
+  "language": {
+   "value": "Amharic",
+   "quote": "The Amharic interpreter is on the phone."
+  },
+  "help_wanted": {
+   "value": [
+    "transportation",
+    "emotional_support"
+   ],
+   "quote": "Gas money or rides to Spokane",
+   "optional": [
+    "housing",
+    "money",
+    "child_health"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "postpartum",
+   "quote": "November 20th."
+  },
+  "birth_date": {
+   "value": "2026-11-20",
+   "quote": "November 20th."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "Only her husband."
+  },
+  "children_ages": {
+   "value": [
+    0
+   ],
+   "quote": "Only her husband. This is their first baby."
+  },
+  "income_earned_monthly": {
+   "value": 2100,
+   "quote": "He gets about 2,100 a month from the university.",
+   "accept": [
+    "not stated"
+   ],
+   "note": "A graduate stipend; also fine under other income."
+  },
+  "income_other_monthly": {
+   "value": "not stated",
+   "accept": [
+    2100
+   ]
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "She has Apple Health."
+  },
+  "infant_insurance": {
+   "value": "not_sure",
+   "quote": "she is not sure"
+  },
+  "employment": {
+   "value": "not_working",
+   "quote": "She does not work yet."
+  },
+  "child_special_health_needs": {
+   "value": "yes",
+   "quote": "He has a heart problem, they will do surgery."
+  },
+  "breastfeeding": {
+   "value": "yes",
+   "quote": "she pumps every three hours"
+  },
+  "first_pregnancy": {
+   "value": "yes",
+   "quote": "This is their first baby."
+  },
+  "risk_factors": {
+   "value": [
+    "perinatal_mental_health"
+   ],
+   "quote": "she cries a lot",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "immigration_status": {
+   "value": "lpr_under_5yr",
+   "quote": "She got her green card three years ago."
+  },
+  "transport": {
+   "value": "car",
+   "quote": "her husband drives the milk to Spokane",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "county": {
+   "value": "Whitman",
+   "quote": "here in Pullman"
+  }
+ }
+}

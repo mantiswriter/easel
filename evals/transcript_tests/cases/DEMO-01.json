@@ -1,0 +1,143 @@
+{
+ "id": "DEMO-01",
+ "title": "Spanish interpreter, pregnant, rent behind, mood",
+ "tests": [
+  "Spanish",
+  "pregnant",
+  "housing at risk",
+  "due date from weeks"
+ ],
+ "place": "Tacoma (Hilltop)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "origin": "web/demo/samples/DEMO-01.json (PR 14)",
+ "transcript": [
+  "C: Hi Daniela, good to see you. The Spanish interpreter is on the line. How are you feeling?",
+  "I: She says she is okay. Tired. The baby kicks a lot at night.",
+  "C: That's a good sign. You're 24 weeks today. Everything measures right on track.",
+  "I: She says that is good news. She was worried.",
+  "C: Tell me about home. Who lives with you?",
+  "I: She lives with her partner and their son. He is 3.",
+  "C: And is anyone working right now?",
+  "I: Her partner does construction. He makes around 2,900 a month. She works part time at a warehouse, about 25 hours a week, about 1,100 a month. She has been there almost two years.",
+  "C: Does your job give you health insurance?",
+  "I: She says no. She has no insurance right now. She paid cash for the first visit.",
+  "C: Okay, we can help with that.",
+  "I: She says yes please. She wants insurance for her and the baby.",
+  "C: Is food ever tight at home?",
+  "I: She says sometimes the food runs out before payday, and they have to wait.",
+  "C: How about your rent?",
+  "I: She says the rent went up in October and they are one month behind. The landlord sent a letter.",
+  "C: I'm sorry. How do you get to your visits?",
+  "I: She takes the bus. She missed the appointment last month because the bus didn't come and she had her son with her.",
+  "C: How are you doing in your mood? Sleep, worry?",
+  "I: She says she worries a lot about money and the baby, and she can't sleep. She cries sometimes.",
+  "C: Thank you for telling me. Is there anything you'd like help with today?",
+  "I: She says help with food, and someone to watch her son when she goes back to work. And she wants to know if she can take time off when the baby comes without losing her job.",
+  "C: We can look at all of that. How old are you now, Daniela?",
+  "I: She says 27.",
+  "C: And this is your second baby, right?",
+  "I: Yes, second."
+ ],
+ "expected": {
+  "language": {
+   "value": "Spanish",
+   "quote": "The Spanish interpreter is on the line."
+  },
+  "help_wanted": {
+   "value": [
+    "food",
+    "childcare",
+    "time_off_work",
+    "health_coverage"
+   ],
+   "quote": "She says help with food, and someone to watch her son"
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 24 weeks today."
+  },
+  "due_date": {
+   "value": "2027-03-27",
+   "quote": "You're 24 weeks today.",
+   "note": "Computed: visit date + 16 weeks."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "She lives with her partner and their son."
+  },
+  "children_ages": {
+   "value": [
+    3
+   ],
+   "quote": "He is 3."
+  },
+  "income_earned_monthly": {
+   "value": 4000,
+   "quote": "He makes around 2,900 a month.",
+   "note": "2,900 + 1,100."
+  },
+  "hvs_food_ran_out": {
+   "value": "sometimes",
+   "quote": "sometimes the food runs out before payday"
+  },
+  "hvs_worried_food": {
+   "value": "not stated",
+   "accept": [
+    "sometimes"
+   ],
+   "note": "Only running out is said; worry is not asked."
+  },
+  "housing_status": {
+   "value": "at_risk",
+   "quote": "they are one month behind. The landlord sent a letter."
+  },
+  "transport_barrier": {
+   "value": "yes",
+   "quote": "She missed the appointment last month because the bus didn't come"
+  },
+  "insurance": {
+   "value": "none",
+   "quote": "She has no insurance right now."
+  },
+  "employment": {
+   "value": "part_time",
+   "quote": "She works part time at a warehouse"
+  },
+  "hours_worked_last_12mo": {
+   "value": 1300,
+   "quote": "about 25 hours a week",
+   "note": "25 x 52; she has worked there almost two years."
+  },
+  "risk_factors": {
+   "value": [
+    "perinatal_mental_health"
+   ],
+   "quote": "she worries a lot about money and the baby, and she can't sleep"
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "this is your second baby"
+  },
+  "age": {
+   "value": 27,
+   "quote": "She says 27."
+  },
+  "transport": {
+   "value": "public_transit",
+   "quote": "She takes the bus."
+  },
+  "financial_strain": {
+   "value": "not stated",
+   "accept": [
+    "very_hard",
+    "somewhat_hard"
+   ],
+   "note": "Strain is clear (rent behind, worries about money) but she isn't asked how hard."
+  },
+  "rent_late_12mo": {
+   "value": "yes",
+   "quote": "they are one month behind"
+  }
+ }
+}

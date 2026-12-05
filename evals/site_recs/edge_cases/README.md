@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-100 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+170 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -29,6 +29,31 @@ declined housing; undocumented, DACA, recent green card, refugee, parole and dec
 students, self-employed with and without paid leave opt-in; a 17-year-old on her own, ages 40+, twins and triplets,
 high-risk pregnancy, recovery, partner violence with women-only staff, LGBTQ+ preferred and required, halal and
 kosher diets; and profiles with five needs, none asked but positive screens, or mostly declined answers.
+
+EDGE-101 to 107 test the optional `community` question (ranking only): someone who chose a community should get
+a pick whose own page names it (`expect.community`), and anyone who skipped it must never get the community bonus.
+Deaf (EDGE-106) and Latino safety near Kent (EDGE-105) are known gaps until more services carry checked community
+quotes.
+
+EDGE-108 to 132 test the optional `disability` question and disability services across 20 counties: autistic (4,
+all preferring text), Deaf or hard of hearing (4, one DeafBlind), blind or low vision (2), physical or mobility (3),
+intellectual or developmental (2), mental health (3), brain injury, chronic illness (2), parents of a child with a
+disability (4), someone who declined the question (no disability service may appear) and one who asked for nothing.
+`expect.dis_match` needs a pick that serves that kind of disability. Known gaps: no service run for autistic adults
+outside King, Pierce and Clark (and none near Capitol Hill, Spokane, Wenatchee or Pullman).
+
+EDGE-133 to 142 (round 5) cover the gaps filled that round: diapers in Island, Kittitas and Mason; Deaf and hard of
+hearing people in Kennewick and Spokane (DSHS Office of the Deaf and Hard of Hearing regional offices); NAMI mental
+health groups in Yakima and Walla Walla; a Mixteco speaker in Mount Vernon (CCS Farmworker Center); an autistic parent
+in Vancouver (NAMI SW WA Autism Support Group); a Spanish speaker in Wenatchee (PREPARES). Counties still without a
+checked diaper source: Asotin, Columbia, Garfield, Grays Harbor, Pacific, San Juan, Wahkiakum.
+
+EDGE-143 to 170 (round 6) cover the new needs in several counties: meeting other parents (Olympia, Burien in Spanish,
+Port Angeles, Pasco, rural Ilwaco), caregiver support (Moses Lake, Colville, Friday Harbor, Spokane), pet food (Tacoma,
+Spokane, Bellingham), jobs (Kelso without Basic Food, Omak, Seattle on Basic Food), GED (Aberdeen), money strain and tax
+credit help (Yakima, Port Angeles), a renter facing eviction (Vancouver), Kaiser home problems (no heat in Colville, mold
+in Aberdeen, lead in Rainier Valley, no smoke alarm in Kent: a known gap), rides for daily needs (Aberdeen, Walla Walla,
+Colville), and autistic or IDD adults (Spokane, Leavenworth). EDGE-109 (autistic, Spokane) is no longer a gap.
 
 - Per-profile checks are in `personas_src.py` (`expect`): needs that must be met (or met directly), tags and
   programs that must not appear, and fit or language a pick must have.

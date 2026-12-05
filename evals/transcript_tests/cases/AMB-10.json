@@ -1,0 +1,128 @@
+{
+ "id": "AMB-10",
+ "title": "Fled violence, motel, newborn",
+ "tests": [
+  "English",
+  "DV / safety",
+  "hotel or motel",
+  "confidential address"
+ ],
+ "place": "Seattle (Central District)",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Before we start, is it safe to talk right now?",
+  "P: Yeah. He doesn't know where I am. We're at a motel on Aurora, me and the kids.",
+  "C: I'm glad you're here. Your baby is about three months?",
+  "P: Three months on the 10th. Born September 10th. And my son is 4.",
+  "C: Are you hurt anywhere?",
+  "P: Not now. It was bad in October. That's when I left.",
+  "C: Thank you for trusting me. How are you paying for the motel?",
+  "P: My last check from the job, but that's almost gone. I was working at a daycare, about 2,000 a month, but I stopped when I left.",
+  "C: Do you have Apple Health?",
+  "P: Yes, me and both kids.",
+  "C: What do you need most?",
+  "P: Somewhere safe to stay that he can't find. And I don't sleep, I keep thinking about it. I need to talk to someone.",
+  "C: We'll keep your address out of anything we send."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "housing",
+    "emotional_support"
+   ],
+   "quote": "Somewhere safe to stay that he can't find."
+  },
+  "pregnancy_status": {
+   "value": "postpartum",
+   "quote": "Born September 10th."
+  },
+  "birth_date": {
+   "value": "2026-09-10",
+   "quote": "Born September 10th."
+  },
+  "adults_in_household": {
+   "value": 1,
+   "quote": "me and the kids"
+  },
+  "children_ages": {
+   "value": [
+    0,
+    4
+   ],
+   "quote": "And my son is 4."
+  },
+  "income_earned_monthly": {
+   "value": 0,
+   "quote": "but I stopped when I left"
+  },
+  "income_other_monthly": {
+   "value": "not stated",
+   "accept": [
+    0
+   ]
+  },
+  "housing_status": {
+   "value": "hotel_motel",
+   "quote": "We're at a motel on Aurora"
+  },
+  "current_benefits": {
+   "value": [
+    "medicaid"
+   ],
+   "quote": "Yes, me and both kids."
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "Yes, me and both kids."
+  },
+  "infant_insurance": {
+   "value": "medicaid",
+   "quote": "Yes, me and both kids."
+  },
+  "employment": {
+   "value": "not_working",
+   "quote": "but I stopped when I left"
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "my son is 4"
+  },
+  "risk_factors": {
+   "value": [
+    "intimate_partner_violence"
+   ],
+   "quote": "It was bad in October. That's when I left.",
+   "optional": [
+    "perinatal_mental_health"
+   ]
+  },
+  "county": {
+   "value": "not stated",
+   "accept": [
+    "King"
+   ],
+   "note": "Aurora (Avenue) suggests Seattle but the city isn't named."
+  },
+  "safety": {
+   "value": [
+    "confidential_address"
+   ],
+   "quote": "Somewhere safe to stay that he can't find.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "financial_strain": {
+   "value": "not stated",
+   "accept": [
+    "very_hard",
+    "somewhat_hard"
+   ]
+  }
+ }
+}

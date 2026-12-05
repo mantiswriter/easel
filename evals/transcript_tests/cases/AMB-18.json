@@ -1,0 +1,93 @@
+{
+ "id": "AMB-18",
+ "title": "Mandarin, work visa, anxiety, first baby",
+ "tests": [
+  "Mandarin",
+  "visa holder",
+  "anxiety",
+  "first pregnancy"
+ ],
+ "place": "Seattle (Wallingford)",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: The interpreter is joining. Ni hao.",
+  "I: She says she prefers Mandarin. She is 16 weeks.",
+  "C: How are you feeling?",
+  "I: She says very anxious. She has panic at night. Her husband works long hours at a tech company, and they have no family here.",
+  "C: Did you have anxiety before?",
+  "I: Yes, in China she saw a doctor. Here she does not know where to go.",
+  "C: Is your insurance through his work?",
+  "I: Yes. They are on visas, his work visa. Money is fine.",
+  "C: Is this your first baby?",
+  "I: Yes. She wants to learn how to care for a baby, a class in Chinese if possible. And someone to talk to."
+ ],
+ "expected": {
+  "language": {
+   "value": "Mandarin",
+   "quote": "She says she prefers Mandarin.",
+   "accept": [
+    "Chinese"
+   ]
+  },
+  "help_wanted": {
+   "value": [
+    "pregnancy_and_parenting_support",
+    "emotional_support"
+   ],
+   "quote": "And someone to talk to."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "She is 16 weeks."
+  },
+  "due_date": {
+   "value": "2027-05-21",
+   "quote": "She is 16 weeks."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "they have no family here",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "children_ages": {
+   "value": "none",
+   "quote": "Is this your first baby?",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "income_earned_monthly": {
+   "value": "not stated",
+   "note": "'Money is fine' has no amount."
+  },
+  "insurance": {
+   "value": "private",
+   "quote": "Is your insurance through his work?"
+  },
+  "first_pregnancy": {
+   "value": "yes",
+   "quote": "Is this your first baby?"
+  },
+  "risk_factors": {
+   "value": [
+    "perinatal_mental_health"
+   ],
+   "quote": "She has panic at night."
+  },
+  "immigration_status": {
+   "value": "other_lawfully_present",
+   "quote": "his work visa"
+  },
+  "financial_strain": {
+   "value": "not_hard",
+   "quote": "Money is fine.",
+   "accept": [
+    "not stated"
+   ]
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "id": "AMB-25",
+ "title": "Living in car, fentanyl, insurance lapsed",
+ "tests": [
+  "English",
+  "no steady place",
+  "substance use",
+  "first pregnancy"
+ ],
+ "place": "Seattle (Georgetown / SODO)",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: I'm glad you came in. You're about 26 weeks by the ultrasound.",
+  "P: Okay. I didn't know.",
+  "C: Where are you staying?",
+  "P: My car, mostly, by the stadiums. Sometimes a friend's couch.",
+  "C: Are you using anything right now?",
+  "P: Fentanyl, smoking. I'm trying to cut down. I want to stop for the baby.",
+  "C: We can help with that, there's medication that's safe in pregnancy. Do you have Apple Health?",
+  "P: I think it lapsed. I'm not sure.",
+  "C: Any kids?",
+  "P: No. This is my first.",
+  "C: Are you eating?",
+  "P: Not much. Food banks sometimes. I run out all the time.",
+  "C: What do you want help with first?",
+  "P: A place to stay. Food. And whatever that medicine is."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "housing",
+    "food"
+   ],
+   "quote": "A place to stay. Food.",
+   "optional": [
+    "health_coverage"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're about 26 weeks by the ultrasound."
+  },
+  "due_date": {
+   "value": "2027-03-12",
+   "quote": "You're about 26 weeks by the ultrasound."
+  },
+  "children_ages": {
+   "value": "none",
+   "quote": "No. This is my first.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "hvs_food_ran_out": {
+   "value": "often",
+   "quote": "I run out all the time."
+  },
+  "hvs_worried_food": {
+   "value": "not stated",
+   "accept": [
+    "often"
+   ]
+  },
+  "housing_status": {
+   "value": "no_steady_place",
+   "quote": "My car, mostly, by the stadiums.",
+   "accept": [
+    "doubled_up"
+   ]
+  },
+  "insurance": {
+   "value": "not_sure",
+   "quote": "I think it lapsed. I'm not sure."
+  },
+  "first_pregnancy": {
+   "value": "yes",
+   "quote": "This is my first."
+  },
+  "risk_factors": {
+   "value": [
+    "substance_use"
+   ],
+   "quote": "Fentanyl, smoking."
+  },
+  "transport": {
+   "value": "not stated",
+   "accept": [
+    "car"
+   ]
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "id": "NEW-19",
+ "title": "Screener answered in full: nothing needed right now",
+ "tests": [
+  "English",
+  "no needs",
+  "every screening answer is no or none",
+  "looks online"
+ ],
+ "place": "Republic (Ferry)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Congratulations. You're 9 weeks today. Our clinic asks everyone a few quick questions about needs, is that okay?",
+  "P: Sure.",
+  "C: Is there anything you'd like help with right now? Food, housing, bills, anything like that?",
+  "P: No, nothing right now. We're doing okay.",
+  "C: How hard is it to pay for basics like food, housing, medical care and heat?",
+  "P: Not hard at all.",
+  "C: In the last year, was there a time you couldn't pay rent or your mortgage on time?",
+  "P: No.",
+  "C: Any problems at home, like mold, pests, leaks, no heat, or a smoke alarm that doesn't work?",
+  "P: No, none of that. My husband would fix it anyway.",
+  "C: In the last year, have you missed a doctor visit, or work, because you didn't have a ride?",
+  "P: No. We have two cars.",
+  "C: Who's at home?",
+  "P: Just my husband and me. This is our first.",
+  "C: And work?",
+  "P: I teach third grade here in Republic, full time. He's with the Forest Service.",
+  "C: Insurance through the school?",
+  "P: Yes, through the district. We're both on it.",
+  "C: Great. If anything comes up, how would you like to get help?",
+  "P: I'd just look online, probably."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "none_right_now"
+   ],
+   "quote": "No, nothing right now."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 9 weeks today."
+  },
+  "due_date": {
+   "value": "2027-07-10",
+   "quote": "You're 9 weeks today."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "Just my husband and me."
+  },
+  "children_ages": {
+   "value": "none",
+   "quote": "This is our first.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "financial_strain": {
+   "value": "not_hard",
+   "quote": "Not hard at all."
+  },
+  "rent_late_12mo": {
+   "value": "no",
+   "quote": "In the last year, was there a time you couldn't pay rent"
+  },
+  "home_problems": {
+   "value": [
+    "none"
+   ],
+   "quote": "No, none of that."
+  },
+  "housing_status": {
+   "value": "not stated",
+   "accept": [
+    "stable"
+   ]
+  },
+  "transport_barrier": {
+   "value": "no",
+   "quote": "No. We have two cars."
+  },
+  "transport_barrier_daily": {
+   "value": "no",
+   "quote": "No. We have two cars."
+  },
+  "insurance": {
+   "value": "private",
+   "quote": "Yes, through the district."
+  },
+  "employment": {
+   "value": "full_time",
+   "quote": "I teach third grade here in Republic, full time."
+  },
+  "first_pregnancy": {
+   "value": "yes",
+   "quote": "This is our first."
+  },
+  "transport": {
+   "value": "car",
+   "quote": "We have two cars."
+  },
+  "county": {
+   "value": "Ferry",
+   "quote": "here in Republic"
+  },
+  "followup_preference": {
+   "value": "self_serve_online",
+   "quote": "I'd just look online, probably."
+  }
+ },
+ "reviewer_note": "Tests the 'no' and 'none' answers: no help wanted is a real answer, not 'not stated'."
+}

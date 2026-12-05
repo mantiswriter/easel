@@ -1,0 +1,96 @@
+{
+ "id": "AMB-20",
+ "title": "Military spouse alone, Tricare, low mood",
+ "tests": [
+  "English",
+  "military family",
+  "postpartum",
+  "mood"
+ ],
+ "place": "Bremerton",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: How's everything at home with the new baby?",
+  "P: Hard. My husband deployed three weeks after she was born. She's two months. I'm alone with her and my son, he's 2.",
+  "C: That's a lot. How's your mood?",
+  "P: I'm okay most days. Some days I don't get out of bed. My mom's in Texas.",
+  "C: Your score today is 12. Have you connected with anyone on base?",
+  "P: Not really. I don't know anyone yet. We just moved from San Diego.",
+  "C: Insurance?",
+  "P: Tricare. Money's fine, his pay is about 4,600.",
+  "C: What would help most?",
+  "P: Child care for a couple of mornings so I can sleep. And maybe other moms to talk to."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "childcare",
+    "emotional_support"
+   ],
+   "quote": "Child care for a couple of mornings so I can sleep.",
+   "optional": [
+    "social_connection"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "postpartum",
+   "quote": "She's two months."
+  },
+  "birth_date": {
+   "value": "2026-10-04",
+   "quote": "She's two months."
+  },
+  "adults_in_household": {
+   "value": 1,
+   "quote": "I'm alone with her and my son",
+   "accept": [
+    2
+   ],
+   "note": "Husband is deployed."
+  },
+  "children_ages": {
+   "value": [
+    0,
+    2
+   ],
+   "quote": "he's 2"
+  },
+  "income_earned_monthly": {
+   "value": 4600,
+   "quote": "his pay is about 4,600"
+  },
+  "insurance": {
+   "value": "other",
+   "quote": "Tricare."
+  },
+  "infant_insurance": {
+   "value": "not stated",
+   "accept": [
+    "private"
+   ],
+   "note": "Baby's coverage isn't discussed; Tricare would be 'private' (Other) on this field."
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "my son, he's 2"
+  },
+  "risk_factors": {
+   "value": [
+    "perinatal_mental_health"
+   ],
+   "quote": "Some days I don't get out of bed."
+  },
+  "financial_strain": {
+   "value": "not_hard",
+   "quote": "Money's fine",
+   "accept": [
+    "not stated"
+   ]
+  }
+ }
+}

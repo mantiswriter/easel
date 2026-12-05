@@ -1,0 +1,96 @@
+{
+ "id": "AMB-19",
+ "title": "DACA, dairy worker, no insurance",
+ "tests": [
+  "English",
+  "DACA",
+  "uninsured",
+  "first pregnancy"
+ ],
+ "place": "Moses Lake",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Hi Daniela. You're about 9 weeks. Congratulations.",
+  "P: Thanks. I'm a little worried about the cost. I don't have insurance.",
+  "C: Are you working?",
+  "P: At a dairy, full-time, 40 hours. About 2,800. My boyfriend lives with me, he's 2,500.",
+  "C: Is it okay if I ask about status? It only matters for some programs.",
+  "P: I have DACA.",
+  "C: Thank you. Any other kids?",
+  "P: No, first one.",
+  "C: Food okay?",
+  "P: Sometimes we worry about it. Rent is a lot.",
+  "C: What can we help with?",
+  "P: Insurance first. And food if there's something."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "health_coverage",
+    "food"
+   ],
+   "quote": "Insurance first. And food if there's something."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're about 9 weeks."
+  },
+  "due_date": {
+   "value": "2027-07-09",
+   "quote": "You're about 9 weeks."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "My boyfriend lives with me"
+  },
+  "children_ages": {
+   "value": "none",
+   "quote": "No, first one.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "income_earned_monthly": {
+   "value": 5300,
+   "quote": "About 2,800.",
+   "note": "2,800 + 2,500."
+  },
+  "hvs_worried_food": {
+   "value": "sometimes",
+   "quote": "Sometimes we worry about it."
+  },
+  "housing_status": {
+   "value": "not stated",
+   "accept": [
+    "stable"
+   ]
+  },
+  "insurance": {
+   "value": "none",
+   "quote": "I don't have insurance."
+  },
+  "employment": {
+   "value": "full_time",
+   "quote": "full-time, 40 hours"
+  },
+  "hours_worked_last_12mo": {
+   "value": "not stated",
+   "accept": [
+    2080
+   ]
+  },
+  "first_pregnancy": {
+   "value": "yes",
+   "quote": "No, first one."
+  },
+  "immigration_status": {
+   "value": "daca",
+   "quote": "I have DACA."
+  }
+ }
+}

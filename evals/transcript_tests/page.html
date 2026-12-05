@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transcript extraction test</title>
+<style>
+  :root { --ink:#1d2230; --muted:#5d6475; --line:#dfe2ea; --bg:#f7f8fb; --ok:#1f7a4d; --okbg:#e7f5ee; --bad:#b3261e; --badbg:#fdecea; --warn:#8a5a00; --warnbg:#fff4dc; --accent:#3346c4; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:1100px; margin:0 auto; padding:24px 20px 60px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 20px; }
+  section { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin-bottom:16px; }
+  h2 { font-size:16px; margin:0 0 10px; }
+  select, input[type=text], textarea { font:inherit; border:1px solid var(--line); border-radius:6px; padding:7px 9px; background:#fff; color:inherit; }
+  select { min-width:420px; max-width:100%; }
+  textarea { width:100%; min-height:160px; font:13px/1.4 ui-monospace,Menlo,Consolas,monospace; }
+  button { font:inherit; border:1px solid var(--accent); background:var(--accent); color:#fff; border-radius:6px; padding:7px 14px; cursor:pointer; }
+  button.ghost { background:#fff; color:var(--accent); }
+  .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:8px 0; }
+  .tags span { display:inline-block; background:#eef0fa; color:#2e3a8c; border-radius:99px; padding:1px 9px; margin:2px 4px 2px 0; font-size:12px; }
+  details pre { white-space:pre-wrap; background:var(--bg); padding:10px; border-radius:6px; font-size:13px; max-height:340px; overflow:auto; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin:6px 0 14px; }
+  .card { border:1px solid var(--line); border-radius:8px; padding:8px 10px; }
+  .card b { display:block; font-size:22px; }
+  .card small { color:var(--muted); }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; vertical-align:top; padding:6px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  td.v { font-family:ui-monospace,Menlo,Consolas,monospace; word-break:break-word; }
+  .st { font-weight:600; white-space:nowrap; }
+  tr.match .st { color:var(--ok); }
+  tr.wrong, tr.made_up { background:var(--badbg); } tr.wrong .st, tr.made_up .st { color:var(--bad); }
+  tr.missed { background:var(--warnbg); } tr.missed .st { color:var(--warn); }
+  .q-bad { color:var(--bad); font-weight:600; }
+  .muted { color:var(--muted); }
+  .err { color:var(--bad); font-weight:600; }
+  .help { color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Transcript extraction test</h1>
+  <p class="sub">Every transcript here is <b>synthetic</b>, made up for testing. Never paste real patient information. This page works offline and sends nothing anywhere.</p>
+
+  <section>
+    <h2>1. Pick a case and copy it</h2>
+    <div class="row"><select id="case"></select></div>
+    <div id="meta" class="tags"></div>
+    <div class="row">
+      <button id="copy">Copy prompt + transcript</button>
+      <span id="copied" class="muted"></span>
+    </div>
+    <p class="help">Open a <b>new</b> Claude chat (incognito or a fresh chat, no project, no files) and paste. Send it, then copy Claude's whole reply.</p>
+    <details><summary>Show transcript</summary><pre id="transcript"></pre></details>
+  </section>
+
+  <section>
+    <h2>2. Paste Claude's reply</h2>
+    <textarea id="reply" placeholder='Paste the reply here. It should be JSON starting with { "case_id": ...'></textarea>
+    <div class="row">
+      <button id="score">Score</button>
+      <span id="error" class="err"></span>
+    </div>
+  </section>
+
+  <section id="results" hidden>
+    <h2>3. Result</h2>
+    <div class="cards" id="cards"></div>
+    <div class="row">
+      <input type="text" id="tester" placeholder="Your name">
+      <input type="text" id="setup" placeholder="Model / setup (e.g. Opus, incognito)">
+      <button class="ghost" id="copyrow">Copy result row for the sheet</button>
+      <span id="rowcopied" class="muted"></span>
+    </div>
+    <div class="row"><label><input type="checkbox" id="onlyprob" checked> Show only fields that didn't match or have a quote problem</label></div>
+    <table>
+      <thead><tr><th>Field</th><th>Result</th><th>Expected</th><th>Claude said</th><th>Quote</th><th>Note</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="help">Match = same as expected or another answer we count as right. Missed = Claude said "not stated" but it was in the transcript. Made up = Claude filled a field the transcript doesn't support. Quote "NOT in transcript" means Claude's evidence isn't word for word.</p>
+  </section>
+</main>
+<script>
+/*COMPARE_JS*/
+</script>
+<script>
+const DATA = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const byId = Object.fromEntries(DATA.cases.map(c => [c.id, c]));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const show = v => Array.isArray(v) ? (v.length ? v.join(", ") : "(empty)") : (v === undefined ? "" : String(v));
+let last = null;
+
+for (const c of DATA.cases) $("case").add(new Option(`${c.id}: ${c.title}`, c.id));
+function current() { return byId[$("case").value]; }
+function pasteText(c) {
+  return DATA.prompt + `\nCase: ${c.id}\nVisit date: ${c.visit_date}\n\nTranscript:\n<transcript>\n${c.transcript.join("\n")}\n</transcript>\n`;
+}
+function renderCase() {
+  const c = current();
+  $("meta").innerHTML = c.tests.map(t => `<span>${esc(t)}</span>`).join("") + ` <span class="muted">Setting: ${esc(c.place)} · visit ${c.visit_date}</span>`;
+  $("transcript").textContent = c.transcript.join("\n");
+  $("copied").textContent = ""; $("results").hidden = true; $("error").textContent = "";
+}
+$("case").onchange = renderCase;
+async function copy(text, el) {
+  try { await navigator.clipboard.writeText(text); }
+  catch { const t = document.createElement("textarea"); t.value = text; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); }
+  el.textContent = "Copied.";
+}
+$("copy").onclick = () => copy(pasteText(current()), $("copied"));
+
+function render() {
+  if (!last) return;
+  const only = $("onlyprob").checked;
+  const s = last.summary;
+  const card = (n, label) => `<div class="card"><b>${n}</b><small>${label}</small></div>`;
+  $("cards").innerHTML = card(s.accuracy + "%", `match (${s.match} of ${s.fields})`) + card(s.wrong, "wrong") + card(s.missed, "missed")
+    + card(s.made_up, "made up") + card(s.bad_quotes, "quotes not in transcript") + card(s.missing_fields, "fields left out of reply");
+  $("rows").innerHTML = last.rows.filter(r => !only || r.status !== "match" || r.quoteCheck === "NOT in transcript").map(r => {
+    const also = [...r.accept.map(show), ...(r.optional.length ? ["the list may also include " + r.optional.join(", ")] : [])];
+    return `<tr class="${r.status}"><td>${esc(r.field)}<br><span class="muted">${esc(r.label)}</span></td>
+      <td class="st">${r.status.replace("_", " ")}</td>
+      <td class="v">${esc(show(r.expected))}${also.length ? `<br><span class="muted">also right: ${esc(also.join("; "))}</span>` : ""}</td>
+      <td class="v">${esc(show(r.got))}</td>
+      <td>${r.quote ? esc(r.quote) + "<br>" : ""}<span class="${r.quoteCheck === "NOT in transcript" ? "q-bad" : "muted"}">${esc(r.quoteCheck)}</span></td>
+      <td class="muted">${esc(r.note)}</td></tr>`;
+  }).join("") || `<tr><td colspan="6" class="muted">Every field matched.</td></tr>`;
+  $("results").hidden = false;
+}
+$("score").onclick = () => {
+  $("error").textContent = "";
+  try {
+    const c = current();
+    last = Compare.scoreCase(DATA.fields, c, $("reply").value);
+    if (last.summary.reply_case_id && last.summary.reply_case_id !== c.id)
+      $("error").textContent = `Heads up: the reply says case ${last.summary.reply_case_id}, but ${c.id} is selected.`;
+    render();
+  } catch (e) { $("error").textContent = "Couldn't read the reply: " + e.message; $("results").hidden = true; }
+};
+$("onlyprob").onchange = render;
+$("copyrow").onclick = () => {
+  if (!last) return;
+  const s = last.summary;
+  const row = [new Date().toISOString().slice(0, 10), $("tester").value, $("setup").value, s.case_id, s.accuracy, s.match, s.wrong, s.missed,
+    s.made_up, s.bad_quotes, s.missing_fields,
+    last.rows.filter(r => r.status !== "match").map(r => `${r.field}:${r.status}`).join(" ")].join("\t");
+  copy(row, $("rowcopied"));
+};
+renderCase();
+</script>
+</body>
+</html>
