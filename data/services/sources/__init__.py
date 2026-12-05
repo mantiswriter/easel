@@ -12,6 +12,7 @@ ORDER = [
     "hca_nemt_brokers",
     "hca_first_steps_mss",
     "dcyf_strengthening_families",
+    "doh_cyshcn",
     "wsda_efap_leads",
     "wscap_caa",
     "dshs_dv_programs",
@@ -53,8 +54,11 @@ REJECTED = [
      "reason": "No site of their own to verify currency, and contacts are personal Gmail or DM accounts. Not listed; "
                "a navigator can find them from the South Seattle Emerald guide."},
     {"name": "(North) Beacon Hill Mutual Aid", "url": "https://sites.google.com/view/beaconhillma",
-     "reason": "Street outreach for unhoused neighbors with no public site or phone (personal Gmail contact) and no "
-               "update date. The North Beacon Hill community fridge is listed instead."},
+     "reason": "Re-read 2026-12-05: the page still describes COVID-19-era work ('this COVID-19 crisis') with no date or "
+               "season. It lists clothes, tents, propane refills and food (via a weekly Rainier Valley Food Bank "
+               "partnership) for unhoused neighbors in North Beacon Hill and Saturday-morning outreach, but gives no "
+               "place, distribution time or way to ask for help except Instagram and email. The North Beacon Hill "
+               "community fridge is listed instead."},
     {"name": "Crisis Connections 'Emergency Services Brochure: Seattle Food Resources' (quarterly PDF, by weekday)",
      "url": "https://crisisconnections.org/wp-content/uploads/2026/04/ESB-Seattle-Food-Services_Q2_2026_DESKTOP-PRINT.pdf",
      "reason": "Current (Q2 2026) and useful, but Crisis Connections runs King County 2-1-1 and the brochure gives no "
@@ -198,4 +202,48 @@ REJECTED = [
     {"name": "Colfax Food Pantry (Whitman County)", "url": "",
      "reason": "No own site found. Only a Whitman County Gazette column (April 2026) and directory listings with "
                "conflicting hours and a closed operator (Council on Aging); not added until a current official page exists."},
+    {"name": "Resources round 3 (2026-12-05): transit leads not added", "url": "",
+     "reason": "Grays Harbor Transit states it is free only through 2026. Everett Transit Route 12 fare-free ends Dec 31, 2026. "
+               "Okanogan Transit ($1 fare) and Pullman Transit (general public pays) offer no adult fare help; Ben Franklin, "
+               "Yakima, Kitsap and Clallam reduced fares are for seniors and riders with disabilities (RRFP), not income. "
+               "pfp.org (People for People) disallows our crawler in robots.txt; spokanetransit.com and Skamania County "
+               "returned 403; colt-transit.org, asotincountytransit.com and wahkiakumcountywa.gov did not resolve; Island "
+               "Transit and Jefferson Transit pages read show no fare statement (script-rendered); Special Mobility Services "
+               "shuttle pages state no fare."},
+    {"name": "Resources round 3 (2026-12-05): diaper, Dari and family support leads not added", "url": "",
+     "reason": "St. James Family Center (Cathlamet) diapers: only 211/DOH-directory listings (211-derived) and its own "
+               "site refused connections. LCSNW Bremerton Family Center pages now redirect to the LCSNW home page (no "
+               "current statement). Commerce WA Diaper Program 2026-27 grantee list names organizations only, no "
+               "locations or how families get diapers. Grays Harbor County Public Health diaper network: only a May 2024 "
+               "news item, no current access details. ACF diaper pilot 'How to Enroll' sheet (Lower Columbia CAP) is "
+               "undated and did not download. Salvation Army Wenatchee and Catholic Charities Central WA baby items: "
+               "211 listings only. KidVantage serves families through partner agencies; its site did not resolve. ReWA "
+               "counseling languages (Dari, Pashto) are stated on a City of Tukwila resource page, not ReWA's own; ReWA's "
+               "own page only offers a Dari/Pashto download. Lincoln County Family Resource Center: only a library "
+               "links page. Babies in Need (Clark-based): service area unclear on any official page."},
+    {"name": "Seattle mutual aid poster leads (Barn Sour map, Winter 2025), checked 2026-12-05", "url": "",
+     "reason": "Poster used as a lead list only; none of the 12 groups has a current own page stating what it offers, where "
+               "and when. Black Star Farmers: own site (blackstarfarmers.org) names mutual aid as part of its mission but "
+               "gives no distribution, place or time. Green Light Project: no own site (Awesome Foundation grant page and "
+               "guides only). West Seattle Mutual Aid Party: Patreon only; describes propane, water and survival goods "
+               "for unhoused neighbors but no place, time or way to ask for help. White Center Solidarity: Action Network "
+               "group page states a mission only. Single Spark Seattle: Patreon posts and the Mutual Aid Hub Seattle "
+               "directory only. ChuMinh Tofu / The Eggrolls Sunday meals: news articles, a college flyer and directories "
+               "with conflicting addresses and times; no own page. South King County & Eastside Mutual Aid: request form "
+               "marked paused and GoFundMe retired. Long Haul Mutual Aid Kitchen: Instagram, email and directories only. "
+               "Auburn Mutual Aid: its own Open Collective page says it is archived and no longer active. Redmond Food "
+               "Not Bombs: directory listings only, with conflicting days. Mask Bloc Seattle and WashMasks: no own site "
+               "found (a Google Doc and Instagram for Mask Bloc; nothing for WashMasks), and free masks match no need in "
+               "our taxonomy (out of scope). The Mutual Aid Hub Seattle distro calendar is itself a directory of other "
+               "groups, so it is not used as their source."},
+    {"name": "Thrift and clothing leads, round 3 (2026-12-05)", "url": "",
+     "reason": "Magpie Thrift (magpiethriftseattle.com): retail, no free program (home, about and community partners "
+               "pages show sales, gift cards and rewards; profits fund Everly Seattle). St. Vincent de Paul Seattle/King "
+               "County thrift vouchers and Food and Clothing Bank: svdpseattle.org refused our requests (HTTP 511), and "
+               "the details found are 211/King County directory listings only. Goodwill: the clothing voucher program "
+               "found is Goodwill of Greater Washington (DC area), not Washington State; no voucher program on Evergreen "
+               "Goodwill's pages. Pierce County Juvenile Court clothing list (Just Threads, Youth to Teen Essentials, New "
+               "Beginnings Closet, St. Francis House): county page gives no address or hours for Just Threads, the "
+               "Shelton closet is for foster, kinship and adoptive children only, and New Beginnings lists only a "
+               "personal contact; not added without each program's own page."},
 ]

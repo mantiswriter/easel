@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T06:05:57+00:00",
- "total_records": 4526,
+ "built_at": "2026-12-05T06:37:56+00:00",
+ "total_records": 4580,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -16,8 +16,8 @@
    "status": "PASS",
    "build_status": "ok",
    "normalized": 84,
-   "kept": 83,
-   "errors": 1,
+   "kept": 84,
+   "errors": 0,
    "warnings": 7
   },
   {
@@ -42,10 +42,10 @@
    "id": "dcyf_child_care",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 1894,
-   "kept": 1886,
-   "errors": 8,
-   "warnings": 489
+   "normalized": 1892,
+   "kept": 1892,
+   "errors": 0,
+   "warnings": 495
   },
   {
    "id": "dcyf_eceap",
@@ -60,10 +60,10 @@
    "id": "nppes_perinatal",
    "status": "PASS (caveat)",
    "build_status": "ok",
-   "normalized": 298,
-   "kept": 296,
-   "errors": 2,
-   "warnings": 545
+   "normalized": 295,
+   "kept": 295,
+   "errors": 0,
+   "warnings": 538
   },
   {
    "id": "commerce_coordinated_entry",
@@ -100,6 +100,15 @@
    "kept": 60,
    "errors": 0,
    "warnings": 0
+  },
+  {
+   "id": "doh_cyshcn",
+   "status": "PASS",
+   "build_status": "ok",
+   "normalized": 34,
+   "kept": 34,
+   "errors": 0,
+   "warnings": 34
   },
   {
    "id": "wsda_efap_leads",
@@ -195,24 +204,21 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 154,
-   "kept": 154,
+   "normalized": 168,
+   "kept": 168,
    "errors": 0,
-   "warnings": 108
+   "warnings": 112
   }
  ],
  "issue_counts": {
-  "error:coords_outside_wa": 6,
-  "error:duplicate_id": 3,
-  "error:duplicate_row": 2,
-  "warning:no_coords": 1288,
-  "warning:no_county": 10,
-  "warning:stale_source": 469
+  "warning:no_coords": 1329,
+  "warning:no_county": 9,
+  "warning:stale_source": 466
  },
  "fetch_errors": {},
- "possible_duplicates": 858,
+ "possible_duplicates": 871,
  "per_program": {
-  "working_connections_child_care": 1886,
+  "working_connections_child_care": 1892,
   "apple_health_pregnancy": 446,
   "apple_health_kids": 446,
   "wic": 210,
@@ -223,6 +229,7 @@
   "tanf": 51,
   "pregnant_women_assistance": 51,
   "apple_health_rides": 39,
+  "cyshcn": 34,
   "liheap": 30,
   "nurse_family_partnership": 13,
   "paid_family_leave": 1,
@@ -231,22 +238,22 @@
   "diaper_program": 1
  },
  "per_tag": {
-  "child_care_center": 1886,
-  "infant_care": 907,
+  "child_care_center": 1892,
+  "infant_care": 911,
   "primary_care": 555,
   "eceap": 469,
   "health_center": 443,
-  "pregnant_postpartum_program": 228,
+  "resource_navigation": 236,
+  "pregnant_postpartum_program": 229,
   "wic_clinic": 207,
   "parenting_support": 204,
-  "resource_navigation": 202,
-  "prenatal_care": 196,
+  "prenatal_care": 195,
   "head_start": 174,
-  "midwife": 128,
+  "midwife": 129,
   "early_head_start": 106,
   "coordinated_entry": 96,
-  "food_bank": 93,
-  "substance_use_treatment": 86,
+  "food_bank": 94,
+  "substance_use_treatment": 87,
   "domestic_violence": 71,
   "birth_center": 69,
   "doula": 63,
@@ -256,21 +263,21 @@
   "nemt_broker": 39,
   "migrant_seasonal_head_start": 30,
   "energy_assistance": 30,
-  "diaper_bank": 29,
+  "diaper_bank": 30,
   "aian_head_start": 27,
-  "legal_aid": 26,
+  "legal_aid": 27,
+  "peer_support": 22,
   "perinatal_mental_health": 21,
-  "peer_support": 21,
-  "baby_supplies": 14,
+  "baby_supplies": 15,
+  "transit_fare_help": 13,
   "emergency_shelter": 12,
   "mental_health": 12,
+  "statewide": 10,
   "mutual_aid": 10,
-  "statewide": 9,
   "rent_utility_help": 7,
+  "free_store": 6,
   "community_fridge": 5,
   "meal_program": 5,
-  "free_store": 4,
-  "transit_fare_help": 4,
   "paid_leave": 1,
   "phone_internet_help": 1,
   "family_planning": 1,
@@ -279,51 +286,51 @@
  },
  "field_coverage": {
   "lat": 2922,
-  "languages": 139,
-  "hours": 621,
-  "modality": 4424,
-  "fit_tags": 39,
+  "languages": 140,
+  "hours": 623,
+  "modality": 4469,
+  "fit_tags": 40,
   "access_mode": 47,
-  "cost": 867,
+  "cost": 876,
   "id_required": 27,
   "transit_access": 0,
   "waitlist_status": 4,
-  "accepts_apple_health": 211,
+  "accepts_apple_health": 212,
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 792,
+  "accepted": 812,
   "pending_review": 3,
   "rejected": [],
   "rejected_count": 0,
   "coverage_before": {
-   "cost": 855,
+   "cost": 860,
    "access_mode": 39,
    "id_required": 18,
    "languages": 74,
    "populations_served": 0,
    "eligibility_requirements": 0,
-   "hours": 575,
+   "hours": 577,
    "fit_tags": 11,
    "waitlist_status": 4
   },
   "coverage_after": {
-   "cost": 867,
+   "cost": 876,
    "access_mode": 47,
    "id_required": 27,
-   "languages": 139,
+   "languages": 140,
    "populations_served": 67,
-   "eligibility_requirements": 210,
-   "hours": 621,
-   "fit_tags": 39,
+   "eligibility_requirements": 217,
+   "hours": 623,
+   "fit_tags": 40,
    "waitlist_status": 4
   }
  },
  "burden_score_mean": 3.9,
  "badges": {
-  "Free or sliding fee": 867,
-  "Can start by phone": 279,
-  "Evening or weekend hours": 44,
+  "Free or sliding fee": 876,
+  "Can start by phone": 280,
+  "Evening or weekend hours": 46,
   "Walk-in, no appointment": 26,
   "No ID needed": 25
  },
@@ -332,83 +339,5 @@
   "problems": []
  },
  "counties_covered": 39,
- "errors": [
-  {
-   "service_id": "samhsa_findtreatment:540b218d2013",
-   "source_id": "samhsa_findtreatment",
-   "level": "error",
-   "code": "duplicate_id",
-   "message": "same id already kept"
-  },
-  {
-   "service_id": "dcyf_child_care:748917",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "duplicate_id",
-   "message": "same id already kept"
-  },
-  {
-   "service_id": "dcyf_child_care:967224",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "duplicate_id",
-   "message": "same id already kept"
-  },
-  {
-   "service_id": "dcyf_child_care:748950",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(42.8214, -106.4028)"
-  },
-  {
-   "service_id": "dcyf_child_care:213979",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(37.1808, -87.3839)"
-  },
-  {
-   "service_id": "dcyf_child_care:174070",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(41.6635, -87.6798)"
-  },
-  {
-   "service_id": "dcyf_child_care:1205232",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(44.1908, -88.4519)"
-  },
-  {
-   "service_id": "dcyf_child_care:1120193",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(40.8006, -73.9464)"
-  },
-  {
-   "service_id": "dcyf_child_care:1230195",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(32.7219, -117.1709)"
-  },
-  {
-   "service_id": "nppes_perinatal:1396864823",
-   "source_id": "nppes_perinatal",
-   "level": "error",
-   "code": "duplicate_row",
-   "message": "same name/address as another row from this source"
-  },
-  {
-   "service_id": "nppes_perinatal:1104200823",
-   "source_id": "nppes_perinatal",
-   "level": "error",
-   "code": "duplicate_row",
-   "message": "same name/address as another row from this source"
-  }
- ]
+ "errors": []
 }

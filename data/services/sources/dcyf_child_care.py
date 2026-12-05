@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 import re
 
-from lib.common import (clean, http_get, norm_county, norm_zip, qs, read_raw, save_raw,
+from lib.common import (WA_BBOX, clean, http_get, norm_county, norm_zip, qs, read_raw, save_raw,
                         title_case, to_float)
 from lib.schema import make_record, prog
 
@@ -50,7 +50,7 @@ def _months(s):
 
 def normalize(raw_dir):
     data, meta = read_raw(raw_dir, SOURCE["id"], FILE)
-    out = []
+    out, seen = [], set()
     for r in json.loads(data):
         ftype = (r.get("facilitytypegeneric") or "").upper()
         if "SCHOOL-AGE" in ftype or "SCHOOL AGE" in ftype:
@@ -64,6 +64,13 @@ def normalize(raw_dir):
         lat, lon = to_float(r.get("physciallatitude")), to_float(r.get("physicallongitude"))
         if not lat and not lon:  # source uses 0.0000/0.0000 for "not geocoded"
             lat = lon = None
+        bad_geo = lat is not None and not (WA_BBOX["lat_min"] <= lat <= WA_BBOX["lat_max"]
+                                           and WA_BBOX["lon_min"] <= (lon or 0) <= WA_BBOX["lon_max"])
+        if bad_geo:  # WA address geocoded to another state (6 rows in the 2026-12 file): keep the address, drop the point
+            lat = lon = None
+        if rid in seen:  # the file lists a few providers twice with identical fields
+            continue
+        seen.add(rid)
         out.append(make_record(
             id=f"{SOURCE['id']}:{rid}",
             name=title_case(r.get("doingbusinessas") or r.get("providername")),
@@ -84,6 +91,7 @@ def normalize(raw_dir):
                 "early_achievers": clean(r.get("eaparticipation")),
                 "has_ssps_provider_number": bool(ssps),
                 "dcyf_region": clean(r.get("region")),
+                **({"geocode_dropped": "source coordinates fall outside WA"} if bad_geo else {}),
             },
             source_id=SOURCE["id"],
             source_record_id=rid,

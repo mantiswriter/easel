@@ -295,6 +295,39 @@ class TestRecommend(unittest.TestCase):
         self.assertNotIn("fs2", ids(dict(p, insurance="private")))
         self.assertIn("fs2", ids(dict(p, insurance="medicaid")))
 
+    def test_stated_area_and_dental_only(self):
+        king_only = site("king_only", ["diaper_bank"], lat=47.58, lon=-122.40, service_area=["King"])
+        dental = site("Kids Dental Clinic", ["health_center", "primary_care"], lat=47.61, lon=-122.33, county="Kitsap", zip="98312")
+        services = self.services + [king_only, dental]
+        places = rc.Places(services)
+        p = persona(help_wanted="baby_supplies;child_health", county="Kitsap", zip="98312", children_ages="0",
+                    child_special_health_needs="yes")
+        ids = [t["service_id"] for t in rc.recommend(p, services, places)["top"]]
+        self.assertNotIn("king_only", ids)          # the source says it serves King County only
+        self.assertNotIn("Kids Dental Clinic", ids)  # dental-only site does not meet child health
+
+    def test_lgbtq_groups_only_when_asked(self):
+        grp = site("qt_group", ["peer_support"], fit_tags=["lgbtq_affirming"],
+                   eligibility_notes="Free online support group for LGBTQIA+ people who are expecting or parenting.")
+        open_site = site("affirming_pantry", ["food_bank"], fit_tags=["lgbtq_affirming"],
+                         populations_served=["all community members", "LGBTQ+ communities (focus)"])
+        services = self.services + [grp, open_site]
+        places = rc.Places(services)
+        ids = lambda p: [t["service_id"] for t in rc.recommend(p, services, places)["top"]]  # noqa: E731
+        self.assertNotIn("qt_group", ids(persona(help_wanted="emotional_support;food")))
+        self.assertIn("qt_group", ids(persona(help_wanted="emotional_support;food", lgbtq_affirming="required")))
+        self.assertIn("affirming_pantry", ids(persona(help_wanted="food")))  # affirming and open to all
+
+    def test_urgent_housing_first(self):
+        shelter = site("shelter2", ["emergency_shelter"], lat=47.70, lon=-122.33)
+        extra = [site(f"x{i}", [tag]) for i, tag in enumerate(["energy_assistance", "food_bank", "diaper_bank"])]
+        extra[0]["programs"] = [prog("liheap", "delivers")]
+        services = self.services + [shelter] + extra
+        p = persona(help_wanted="utilities;food;baby_supplies;housing", housing_status="at_risk", LIHEAP_status="eligible_now",
+                    children_ages="0")
+        ids = [t["service_id"] for t in rc.recommend(p, services, rc.Places(services))["top"]]
+        self.assertIn("shelter2", ids)  # at risk of losing housing: housing beats a third convenience need
+
     def test_treatment_only_with_substance_use(self):
         sud = site("sud", ["substance_use_treatment", "perinatal_mental_health"])
         services = self.services + [sud]
@@ -350,6 +383,23 @@ class TestRecommend(unittest.TestCase):
         top = [t["service_id"] for t in rc.recommend(p, services, rc.Places(services))["top"]]
         self.assertNotIn("dv_cs", top)
         self.assertIn("dv_gen", top)
+
+    def test_rent_help_not_housing_without_a_rental(self):
+        # Benchmark AMB-25: no steady place to live. A far mutual aid group with rent help and a food bank should not
+        # outrank a nearby food bank by claiming the housing need too.
+        ma = site("ma_far", ["mutual_aid", "food_bank", "rent_utility_help"], lat=47.75, lon=-122.33, cost="free")
+        caa = site("rent_only", ["rent_utility_help"], lat=47.61, lon=-122.33)
+        services = self.services + [ma, caa]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="food;housing", housing_status="no_steady_place"), services, places)
+        ids = [t["service_id"] for t in r["top"]]
+        self.assertEqual(ids[0], "food_near")
+        self.assertNotIn("rent_only", ids)
+        for t in r["top"]:
+            self.assertNotIn("housing", t["needs_met"])
+        # Someone renting still gets rent help for housing.
+        r2 = rc.recommend(persona(help_wanted="housing", housing_status="renting"), services, places)
+        self.assertIn("rent_only", [t["service_id"] for t in r2["top"]])
 
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)

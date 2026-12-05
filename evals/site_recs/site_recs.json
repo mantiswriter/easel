@@ -186,7 +186,7 @@
     ]
    }
   ],
-  "n_candidates": 1106,
+  "n_candidates": 1104,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -376,7 +376,7 @@
     ]
    }
   ],
-  "n_candidates": 500,
+  "n_candidates": 487,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -487,11 +487,11 @@
     "score": 137.9
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "your answers suggest emotional support",
+    "why": "your answers suggest emotional support; LGBTQ+ affirming; free",
     "needs_met": [
      "emotional_support"
     ],
@@ -499,36 +499,34 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "virtual"
     ],
     "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 101.4
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 127.9
    }
   ],
   "excluded": [
@@ -550,7 +548,7 @@
     ]
    }
   ],
-  "n_candidates": 189,
+  "n_candidates": 192,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -621,6 +619,48 @@
     "score": 150.9
    },
    {
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support; LGBTQ+ affirming; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 167.9
+   },
+   {
     "service_id": "dcyf_child_care:2074204",
     "name": "Boys & Girls Club- Discovery Nursery At Legacy",
     "org": "Boys & Girls Club- Discovery Nursery At Legacy",
@@ -662,48 +702,6 @@
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 160.0
-   },
-   {
-    "service_id": "curated:99496f6a4c74",
-    "name": "Moms in Community support group (Benton-Franklin Health District)",
-    "org": "Benton-Franklin Health District",
-    "sector": "government",
-    "why": "you asked for help with emotional support; free",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 5.3,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "1320 W. Hopkins St, Pasco",
-    "phone": "(509) 480-2248",
-    "url": "https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health",
-    "hours": "2nd Saturday of the month, 11:30 AM-12:30 PM",
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Evening or weekend hours"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health",
-    "source_name": "Hand-checked entry from https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health",
-    "score": 147.3
    }
   ],
   "excluded": [
@@ -717,7 +715,7 @@
     ]
    }
   ],
-  "n_candidates": 126,
+  "n_candidates": 127,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -879,7 +877,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1432,
+  "n_candidates": 1403,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1060,7 +1058,7 @@
     ]
    }
   ],
-  "n_candidates": 618,
+  "n_candidates": 598,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1214,7 +1212,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 267,
+  "n_candidates": 246,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1382,7 +1380,7 @@
     ]
    }
   ],
-  "n_candidates": 1379,
+  "n_candidates": 1368,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1537,7 +1535,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1415,
+  "n_candidates": 1384,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1599,6 +1597,48 @@
     "score": 114.2
    },
    {
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; LGBTQ+ affirming; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 97.9
+   },
+   {
     "service_id": "hrsa_health_centers:BPS-H80-001750",
     "name": "Everett-South Clinic",
     "org": "Community Health Center Of Snohomish County",
@@ -1644,53 +1684,10 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 95.0
-   },
-   {
-    "service_id": "dcyf_child_care:2151206",
-    "name": "Little Discovery Childcare",
-    "org": "Discovery Childcare Inc 3",
-    "sector": null,
-    "why": "you qualify for help with childcare",
-    "needs_met": [
-     "childcare"
-    ],
-    "needs_met_directly": [
-     "childcare"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "working_connections_child_care: eligible_later"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "9709 Holly Drive, Everett",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 80.0
    }
   ],
   "excluded": [],
-  "n_candidates": 918,
+  "n_candidates": 874,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1754,9 +1751,9 @@
     "score": 86.5
    },
    {
-    "service_id": "curated:13f8a87a01be",
-    "name": "Rainbow Center",
-    "org": "Rainbow Center",
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
     "sector": "nonprofit",
     "why": "you qualify for help with emotional support",
     "needs_met": [
@@ -1766,33 +1763,36 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 11.0,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
+    "programs": [
+     "perinatal_support_wa: likely_fit"
     ],
-    "address": "2215 Pacific Ave, Tacoma",
-    "phone": "(253) 383-2318",
-    "url": "https://www.rainbowcntr.org/",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.rainbowcntr.org/",
-    "source_name": "Hand-checked entry from https://www.rainbowcntr.org/",
-    "score": 71.8
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 71.4
    },
    {
     "service_id": "statewide_lines:6e8e5d662284",
@@ -1843,7 +1843,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 24,
+  "n_candidates": 22,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2023,7 +2023,7 @@
     ]
    }
   ],
-  "n_candidates": 1393,
+  "n_candidates": 1379,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -2198,7 +2198,7 @@
     ]
    }
   ],
-  "n_candidates": 1127,
+  "n_candidates": 1125,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2358,7 +2358,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 614,
+  "n_candidates": 594,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2546,7 +2546,7 @@
     ]
    }
   ],
-  "n_candidates": 175,
+  "n_candidates": 163,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2658,9 +2658,9 @@
     "score": 156.2
    },
    {
-    "service_id": "curated:13f8a87a01be",
-    "name": "Rainbow Center",
-    "org": "Rainbow Center",
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
     "sector": "nonprofit",
     "why": "your answers suggest emotional support",
     "needs_met": [
@@ -2670,33 +2670,36 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
+    "programs": [
+     "perinatal_support_wa: likely_fit"
     ],
-    "address": "2215 Pacific Ave, Tacoma",
-    "phone": "(253) 383-2318",
-    "url": "https://www.rainbowcntr.org/",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.rainbowcntr.org/",
-    "source_name": "Hand-checked entry from https://www.rainbowcntr.org/",
-    "score": 110.0
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 101.4
    }
   ],
   "excluded": [
@@ -2719,7 +2722,7 @@
     ]
    }
   ],
-  "n_candidates": 874,
+  "n_candidates": 819,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2740,54 +2743,7 @@
   ],
   "top": [
    {
-    "service_id": "hrsa_health_centers:BPS-H80-034806",
-    "name": "TCCH Mobile Dental Clinic",
-    "org": "Tri-Cities Community Health",
-    "sector": null,
-    "why": "you asked for help with child health; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 1.5,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "715 W Court St, Pasco",
-    "phone": "(509) 547-2204",
-    "url": "https://www.mytcch.org",
-    "hours": "30 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 164.2
-   },
-   {
-    "service_id": "commerce_coordinated_entry:cf64db3b9dc7",
+    "service_id": "commerce_coordinated_entry:dfc31d7912d8",
     "name": "Benton County Department of Human Services",
     "org": null,
     "sector": null,
@@ -2810,7 +2766,7 @@
     ],
     "address": "7102 W Okanogan Pl Ste 201, Kennewick",
     "phone": "(509) 737-3946",
-    "url": "https://www.bentoncountywa.gov/human_services/housing_resource_center/index.php",
+    "url": "https://www.bentoncountywa.gov/pview.aspx?id=20883",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -2828,6 +2784,53 @@
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 136.8
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-032317",
+    "name": "TCCH - Mobile Unit #1",
+    "org": "Tri-Cities Community Health",
+    "sector": null,
+    "why": "you asked for help with child health; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: not_eligible",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "515 W Court St, Pasco",
+    "phone": "(509) 547-2204",
+    "url": null,
+    "hours": "30 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 164.0
    },
    {
     "service_id": "wsda_efap_leads:972704821a94",
@@ -2906,7 +2909,7 @@
     ]
    }
   ],
-  "n_candidates": 42,
+  "n_candidates": 41,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2966,9 +2969,9 @@
     "score": 101.4
    },
    {
-    "service_id": "curated:13f8a87a01be",
-    "name": "Rainbow Center",
-    "org": "Rainbow Center",
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
     "sector": "nonprofit",
     "why": "you qualify for help with emotional support",
     "needs_met": [
@@ -2978,33 +2981,36 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
+    "programs": [
+     "perinatal_support_wa: likely_fit"
     ],
-    "address": "2215 Pacific Ave, Tacoma",
-    "phone": "(253) 383-2318",
-    "url": "https://www.rainbowcntr.org/",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.rainbowcntr.org/",
-    "source_name": "Hand-checked entry from https://www.rainbowcntr.org/",
-    "score": 80.0
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 71.4
    },
    {
     "service_id": "dshs_dv_programs:dd41f9c3a16b",
@@ -3050,7 +3056,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 13,
+  "n_candidates": 6,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3225,7 +3231,7 @@
     ]
    }
   ],
-  "n_candidates": 195,
+  "n_candidates": 193,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3379,7 +3385,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 187,
+  "n_candidates": 175,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3534,7 +3540,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 195,
+  "n_candidates": 197,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3695,7 +3701,7 @@
     ]
    }
   ],
-  "n_candidates": 130,
+  "n_candidates": 129,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3859,7 +3865,7 @@
     ]
    },
    {
-    "sites": 13,
+    "sites": 6,
     "program": "housing_coordinated_entry",
     "reason": "No housing crisis reported.",
     "rule_ids": [
@@ -3885,7 +3891,7 @@
     ]
    }
   ],
-  "n_candidates": 1274,
+  "n_candidates": 1266,
   "unmet_needs": [
    "housing"
   ],
@@ -4067,7 +4073,7 @@
     ]
    }
   ],
-  "n_candidates": 618,
+  "n_candidates": 598,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4239,7 +4245,7 @@
     ]
    }
   ],
-  "n_candidates": 1396,
+  "n_candidates": 1377,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -4306,6 +4312,48 @@
     "score": 156.2
    },
    {
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "your answers suggest emotional support; LGBTQ+ affirming; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 127.9
+   },
+   {
     "service_id": "curated:c63cafe14367",
     "name": "Perinatal Support Washington Warm Line",
     "org": "Perinatal Support Washington",
@@ -4349,50 +4397,6 @@
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
     "score": 116.4
-   },
-   {
-    "service_id": "curated:2180f38d0455",
-    "name": "Postpartum Support International HelpLine",
-    "org": "Postpartum Support International",
-    "sector": "nonprofit",
-    "why": "your answers suggest emotional support; staff speak Spanish",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone",
-     "virtual"
-    ],
-    "address": null,
-    "phone": "(800) 944-4773",
-    "url": "https://postpartum.net/get-help/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone",
-     "staff speak Spanish"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://postpartum.net/get-help/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 116.4
    }
   ],
   "excluded": [
@@ -4423,7 +4427,7 @@
     ]
    }
   ],
-  "n_candidates": 42,
+  "n_candidates": 44,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4603,7 +4607,7 @@
     ]
    }
   ],
-  "n_candidates": 630,
+  "n_candidates": 610,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4671,6 +4675,49 @@
     "score": 167.1
    },
    {
+    "service_id": "curated:f1baa031faf1",
+    "name": "KCSARC 24-hour resource line and family services",
+    "org": "King County Sexual Assault Resource Center",
+    "sector": "nonprofit",
+    "why": "your answers suggest safety; free",
+    "needs_met": [
+     "safety"
+    ],
+    "needs_met_directly": [
+     "safety"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 7.9,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "phone",
+     "in_person"
+    ],
+    "address": null,
+    "phone": "(888) 998-6423",
+    "url": "https://www.kcsarc.org/en/services/family-services/",
+    "hours": "24 hours a day, 7 days a week",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.kcsarc.org/en/services/family-services/",
+    "source_name": "Hand-checked entry from https://www.kcsarc.org/en/services/family-services/",
+    "score": 113.4
+   },
+   {
     "service_id": "curated:bc2d0936ddf0",
     "name": "ORCA LIFT reduced transit fare (King County Metro)",
     "org": "King County Metro",
@@ -4708,50 +4755,6 @@
     "source_url": "https://kingcounty.gov/en/dept/metro/fares-and-payment/reduced-fares/orca-lift",
     "source_name": "Hand-checked entry from https://kingcounty.gov/en/dept/metro/fares-and-payment/reduced-fares/orca-lift",
     "score": 144.1
-   },
-   {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support; not eligible for perinatal support wa; may cost money",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: not_eligible"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 141.4
    }
   ],
   "excluded": [
@@ -4764,9 +4767,9 @@
     ]
    }
   ],
-  "n_candidates": 187,
+  "n_candidates": 181,
   "unmet_needs": [
-   "safety"
+   "emotional_support"
   ],
   "no_eligible_site": []
  },
@@ -4939,6 +4942,49 @@
   ],
   "top": [
    {
+    "service_id": "commerce_coordinated_entry:08216f988c6e",
+    "name": "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 7.9,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Multiple Regional Access Points - see website",
+    "phone": "(206) 245-1026",
+    "url": "https://search.wa211.org/search/65991dfa-4392-5a7e-9d6d-21025dc420e8",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 89.2
+   },
+   {
     "service_id": "curated:29dfc1e57c68",
     "name": "Seattle Community Fridge - Burien",
     "org": "Seattle Community Fridge",
@@ -5026,49 +5072,6 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 115.8
-   },
-   {
-    "service_id": "commerce_coordinated_entry:08216f988c6e",
-    "name": "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
-    "org": null,
-    "sector": null,
-    "why": "your answers suggest housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 7.9,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Multiple Regional Access Points - see website",
-    "phone": "(206) 245-1026",
-    "url": "https://search.wa211.org/search/65991dfa-4392-5a7e-9d6d-21025dc420e8",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 89.2
    }
   ],
   "excluded": [
@@ -5081,7 +5084,7 @@
     ]
    }
   ],
-  "n_candidates": 1460,
+  "n_candidates": 1429,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5189,11 +5192,11 @@
     "score": 149.2
    },
    {
-    "service_id": "curated:13f8a87a01be",
-    "name": "Rainbow Center",
-    "org": "Rainbow Center",
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you qualify for help with emotional support; LGBTQ+ affirming",
+    "why": "you qualify for help with emotional support; LGBTQ+ affirming; free",
     "needs_met": [
      "emotional_support"
     ],
@@ -5202,50 +5205,51 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 9.9,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "2215 Pacific Ave, Tacoma",
-    "phone": "(253) 383-2318",
-    "url": "https://www.rainbowcntr.org/",
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.rainbowcntr.org/",
-    "source_name": "Hand-checked entry from https://www.rainbowcntr.org/",
-    "score": 92.6
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 97.9
    }
   ],
   "excluded": [
-   {
-    "sites": 10,
-    "program": "housing_coordinated_entry",
-    "reason": "No housing crisis reported.",
-    "rule_ids": [
-     "commerce-coordinated-entry",
-     "wa-gov-housing"
-    ]
-   },
    {
     "sites": 8,
     "program": "early_head_start",
     "reason": "Income $10920 > 130% FPL $4190.",
     "rule_ids": [
      "dcyf-head-start"
+    ]
+   },
+   {
+    "sites": 8,
+    "program": "housing_coordinated_entry",
+    "reason": "No housing crisis reported.",
+    "rule_ids": [
+     "commerce-coordinated-entry",
+     "wa-gov-housing"
     ]
    },
    {
@@ -5292,7 +5296,7 @@
     ]
    }
   ],
-  "n_candidates": 467,
+  "n_candidates": 470,
   "unmet_needs": [
    "housing"
   ],
@@ -5363,9 +5367,9 @@
     "score": 165.9
    },
    {
-    "service_id": "dcyf_child_care:2151206",
-    "name": "Little Discovery Childcare",
-    "org": "Discovery Childcare Inc 3",
+    "service_id": "dcyf_child_care:174070",
+    "name": "Kids Country Inc/Everett",
+    "org": "Kids Country Inc/Everett",
     "sector": null,
     "why": "you asked for help with childcare",
     "needs_met": [
@@ -5384,7 +5388,7 @@
     "modality": [
      "in_person"
     ],
-    "address": "9709 Holly Drive, Everett",
+    "address": "12625 4th Ave W, Suite 100, Everett",
     "phone": null,
     "url": "https://www.findchildcarewa.org/",
     "hours": null,
@@ -5406,52 +5410,48 @@
     "score": 150.0
    },
    {
-    "service_id": "curated:e8cf29d250e4",
-    "name": "Mary's Place Allen Family Center",
-    "org": "Mary's Place",
+    "service_id": "curated:d84d3aa0503f",
+    "name": "Babies of Homelessness diaper delivery",
+    "org": "Babies of Homelessness",
     "sector": "nonprofit",
     "why": "you asked for help with baby supplies; free",
     "needs_met": [
-     "baby_supplies",
-     "pregnancy_and_parenting_support"
+     "baby_supplies"
     ],
     "needs_met_directly": [
-     "baby_supplies",
-     "pregnancy_and_parenting_support"
+     "baby_supplies"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 33.5,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "3190 South Martin Luther King Jr. Way, Seattle",
-    "phone": "(206) 584-2832",
-    "url": "https://marysplaceseattle.org/get-help/family-resource-center",
-    "hours": "Monday-Friday 9 am-4:30 pm",
-    "access_mode": "walk_in",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [],
+    "address": null,
+    "phone": "(866) 442-6443",
+    "url": "https://babiesofhomelessness.org/need-diapers/",
+    "hours": null,
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Walk-in, no appointment",
      "Free or sliding fee"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
+     "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
-    "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
-    "score": 132.8
+    "source_url": "https://babiesofhomelessness.org/need-diapers/",
+    "source_name": "Hand-checked entry from https://babiesofhomelessness.org/need-diapers/",
+    "score": 126.4
    }
   ],
   "excluded": [],
-  "n_candidates": 896,
+  "n_candidates": 864,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5618,7 +5618,7 @@
     ]
    }
   ],
-  "n_candidates": 191,
+  "n_candidates": 194,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5777,7 +5777,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 292,
+  "n_candidates": 266,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5946,7 +5946,7 @@
     ]
    }
   ],
-  "n_candidates": 21,
+  "n_candidates": 9,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6100,7 +6100,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 25,
+  "n_candidates": 20,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6259,7 +6259,7 @@
     ]
    }
   ],
-  "n_candidates": 1230,
+  "n_candidates": 1218,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6421,7 +6421,7 @@
     ]
    }
   ],
-  "n_candidates": 1051,
+  "n_candidates": 1050,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6579,7 +6579,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 659,
+  "n_candidates": 634,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -6644,9 +6644,9 @@
     "score": 96.1
    },
    {
-    "service_id": "dcyf_child_care:49134",
-    "name": "Pike Market Child Care And Preschool",
-    "org": "Pike Market Child Care And Preschool",
+    "service_id": "dcyf_child_care:1120193",
+    "name": "Pacific First Montessori",
+    "org": "Pacific First Montessori",
     "sector": null,
     "why": "you qualify for help with childcare",
     "needs_met": [
@@ -6659,13 +6659,13 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.3,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "1501 Pike Place, Unit 222, Seattle",
+    "address": "1420 5th Ave, 300, Seattle",
     "phone": null,
     "url": "https://www.findchildcarewa.org/",
     "hours": null,
@@ -6684,7 +6684,7 @@
     ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 89.8
+    "score": 90.0
    },
    {
     "service_id": "curated:e8cf29d250e4",
@@ -6881,7 +6881,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1366,
+  "n_candidates": 1347,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7034,7 +7034,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 165,
+  "n_candidates": 162,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7196,7 +7196,7 @@
     ]
    }
   ],
-  "n_candidates": 1383,
+  "n_candidates": 1355,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7365,7 +7365,7 @@
     ]
    }
   ],
-  "n_candidates": 74,
+  "n_candidates": 71,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7696,7 +7696,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1381,
+  "n_candidates": 1372,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7861,7 +7861,7 @@
     ]
    }
   ],
-  "n_candidates": 1413,
+  "n_candidates": 1397,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7876,6 +7876,48 @@
   "needs_asked": [],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; LGBTQ+ affirming; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 97.9
+   },
    {
     "service_id": "hrsa_health_centers:BPS-H80-013420",
     "name": "TCCH Kennewick - Medical & Dental",
@@ -7966,53 +8008,10 @@
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 82.6
-   },
-   {
-    "service_id": "dcyf_child_care:2074204",
-    "name": "Boys & Girls Club- Discovery Nursery At Legacy",
-    "org": "Boys & Girls Club- Discovery Nursery At Legacy",
-    "sector": null,
-    "why": "you qualify for help with childcare",
-    "needs_met": [
-     "childcare"
-    ],
-    "needs_met_directly": [
-     "childcare"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "working_connections_child_care: eligible_later"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "4624 W 10th Ave-P2, Kennewick",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 80.0
    }
   ],
   "excluded": [],
-  "n_candidates": 120,
+  "n_candidates": 121,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8121,51 +8120,50 @@
     "score": 115.5
    },
    {
-    "service_id": "dcyf_child_care:2496183",
-    "name": "Inspire Childcare Center",
-    "org": "Inspire Child Care",
-    "sector": null,
-    "why": "you qualify for help with childcare",
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; LGBTQ+ affirming; free",
     "needs_met": [
-     "childcare"
+     "emotional_support"
     ],
     "needs_met_directly": [
-     "childcare"
+     "emotional_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "working_connections_child_care: eligible_now"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "24415 104th Ave SE, Kent",
+    "address": null,
     "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 90.0
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 97.9
    }
   ],
   "excluded": [],
-  "n_candidates": 1388,
+  "n_candidates": 1362,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8369,7 +8367,7 @@
     ]
    }
   ],
-  "n_candidates": 64,
+  "n_candidates": 63,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -8481,48 +8479,46 @@
     "score": 104.2
    },
    {
-    "service_id": "doh_wic_clinics:136",
-    "name": "Pregnancy Aid WIC-Silver Lake",
-    "org": "Pregnancy Aid of Snohomish County",
-    "sector": null,
-    "why": "you qualify for help with baby supplies, food",
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; LGBTQ+ affirming; free",
     "needs_met": [
-     "baby_supplies",
-     "food"
+     "emotional_support"
     ],
     "needs_met_directly": [
-     "food"
+     "emotional_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "wic: eligible_now"
-    ],
-    "distance_km": 2.9,
-    "distance_precision": "exact",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "1819 100th Pl SE Ste B, Everett",
-    "phone": "(425) 316-8929",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 87.8
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 97.9
    }
   ],
   "excluded": [
@@ -8535,7 +8531,7 @@
     ]
    }
   ],
-  "n_candidates": 900,
+  "n_candidates": 850,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8599,6 +8595,45 @@
     "score": 158.8
    },
    {
+    "service_id": "curated:4fd342aed2d2",
+    "name": "Pierce Transit ORCA LIFT reduced fare",
+    "org": "Pierce Transit",
+    "sector": "government",
+    "why": "your answers suggest transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "needs_met_directly": [
+     "transportation"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 6.9,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": null,
+    "phone": "(253) 581-8000",
+    "url": "https://piercetransit.org/fares-passes/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://piercetransit.org/fares-passes/",
+    "source_name": "Hand-checked entry from https://piercetransit.org/fares-passes/",
+    "score": 104.8
+   },
+   {
     "service_id": "hrsa_health_centers:BPS-H80-000388",
     "name": "HealthPoint Federal Way",
     "org": "Healthpoint",
@@ -8644,54 +8679,10 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 108.3
-   },
-   {
-    "service_id": "hca_nemt_brokers:de38b793164d",
-    "name": "Paratransit Services",
-    "org": null,
-    "sector": null,
-    "why": "your answers suggest transportation",
-    "needs_met": [
-     "transportation"
-    ],
-    "needs_met_directly": [
-     "transportation"
-    ],
-    "eligibility": "eligible_later",
-    "programs": [
-     "apple_health_rides: eligible_later"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(360) 377-7007",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 91.4
    }
   ],
   "excluded": [],
-  "n_candidates": 874,
+  "n_candidates": 821,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8881,7 +8872,7 @@
     ]
    }
   ],
-  "n_candidates": 58,
+  "n_candidates": 59,
   "unmet_needs": [
    "housing"
   ],
@@ -8903,45 +8894,6 @@
    "housing"
   ],
   "top": [
-   {
-    "service_id": "curated:3b25da612847",
-    "name": "Ingersoll Gender Center peer support groups",
-    "org": "Ingersoll Gender Center",
-    "sector": "nonprofit",
-    "why": "your answers suggest emotional support; LGBTQ+ affirming",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 23.2,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Seattle",
-    "phone": null,
-    "url": "https://ingersollgendercenter.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://ingersollgendercenter.org/",
-    "source_name": "Hand-checked entry from https://ingersollgendercenter.org/",
-    "score": 112.6
-   },
    {
     "service_id": "wscap_caa:7c050040359d",
     "name": "Kitsap Community Resources",
@@ -8980,6 +8932,48 @@
     "source_url": "https://www.wapartnership.org/agencies",
     "source_name": "Find Your Community Action Agency (WA community action agencies by county)",
     "score": 106.8
+   },
+   {
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "your answers suggest emotional support; LGBTQ+ affirming; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 127.9
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-040622",
@@ -9039,7 +9033,7 @@
     ]
    }
   ],
-  "n_candidates": 1046,
+  "n_candidates": 1018,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9197,7 +9191,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1437,
+  "n_candidates": 1417,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9372,7 +9366,7 @@
     ]
    }
   ],
-  "n_candidates": 1382,
+  "n_candidates": 1374,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -9479,9 +9473,9 @@
     "score": 71.4
    },
    {
-    "service_id": "curated:13f8a87a01be",
-    "name": "Rainbow Center",
-    "org": "Rainbow Center",
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
     "sector": "nonprofit",
     "why": "you qualify for help with emotional support",
     "needs_met": [
@@ -9492,15 +9486,13 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 22.8,
-    "distance_precision": "zip",
+    "distance_km": 28.1,
+    "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "2215 Pacific Ave, Tacoma",
-    "phone": "(253) 383-2318",
-    "url": "https://www.rainbowcntr.org/",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -9515,13 +9507,13 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.rainbowcntr.org/",
-    "source_name": "Hand-checked entry from https://www.rainbowcntr.org/",
-    "score": 62.9
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 58.9
    }
   ],
   "excluded": [],
-  "n_candidates": 5,
+  "n_candidates": 3,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9693,47 +9685,6 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:13f8a87a01be",
-    "name": "Rainbow Center",
-    "org": "Rainbow Center",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support; LGBTQ+ affirming",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 1.8,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "2215 Pacific Ave, Tacoma",
-    "phone": "(253) 383-2318",
-    "url": "https://www.rainbowcntr.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.rainbowcntr.org/",
-    "source_name": "Hand-checked entry from https://www.rainbowcntr.org/",
-    "score": 157.3
-   },
-   {
     "service_id": "dcyf_strengthening_families:52b2dd1b8149",
     "name": "Open Arms Perinatal Services - Outreach doula home visiting",
     "org": "Open Arms Perinatal Services",
@@ -9774,6 +9725,50 @@
     "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
     "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
     "score": 146.4
+   },
+   {
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "perinatal_support_wa: likely_fit"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 141.4
    },
    {
     "service_id": "nppes_perinatal:1447198445",
@@ -9843,7 +9838,7 @@
     ]
    }
   ],
-  "n_candidates": 95,
+  "n_candidates": 88,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10002,7 +9997,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 121,
+  "n_candidates": 122,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10110,52 +10105,47 @@
     "score": 86.4
    },
    {
-    "service_id": "curated:2180f38d0455",
-    "name": "Postpartum Support International HelpLine",
-    "org": "Postpartum Support International",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support; staff speak Spanish",
+    "service_id": "curated:250b9b80f3fb",
+    "name": "C-TRAN Low Income discounted fare",
+    "org": "C-TRAN",
+    "sector": "government",
+    "why": "you qualify for help with transportation",
     "needs_met": [
-     "emotional_support"
+     "transportation"
     ],
     "needs_met_directly": [
-     "emotional_support"
+     "transportation"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone",
-     "virtual"
-    ],
+    "distance_km": 3.2,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
     "address": null,
-    "phone": "(800) 944-4773",
-    "url": "https://postpartum.net/get-help/",
+    "phone": "(360) 695-0123",
+    "url": "https://www.c-tran.com/fares/passes",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone",
-     "staff speak Spanish"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://postpartum.net/get-help/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 86.4
+    "source_url": "https://www.c-tran.com/fares/passes",
+    "source_name": "Hand-checked entry from https://www.c-tran.com/fares/passes",
+    "score": 73.6
    }
   ],
   "excluded": [],
-  "n_candidates": 20,
+  "n_candidates": 22,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10218,9 +10208,9 @@
     "score": 119.4
    },
    {
-    "service_id": "curated:13f8a87a01be",
-    "name": "Rainbow Center",
-    "org": "Rainbow Center",
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
     "sector": "nonprofit",
     "why": "your answers suggest emotional support",
     "needs_met": [
@@ -10230,33 +10220,36 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 1.8,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
+    "programs": [
+     "perinatal_support_wa: likely_fit"
     ],
-    "address": "2215 Pacific Ave, Tacoma",
-    "phone": "(253) 383-2318",
-    "url": "https://www.rainbowcntr.org/",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.rainbowcntr.org/",
-    "source_name": "Hand-checked entry from https://www.rainbowcntr.org/",
-    "score": 106.4
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 101.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-000985",
@@ -10318,7 +10311,7 @@
     ]
    }
   ],
-  "n_candidates": 336,
+  "n_candidates": 278,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10380,6 +10373,48 @@
     "score": 113.3
    },
    {
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; LGBTQ+ affirming; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 97.9
+   },
+   {
     "service_id": "hrsa_health_centers:BPS-H80-013881",
     "name": "Sea Mar CHC - Vancouver NE 65th St.",
     "org": "Sea Mar Community Health Centers",
@@ -10425,53 +10460,10 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 95.7
-   },
-   {
-    "service_id": "statewide_lines:e3d3a26ed7bf",
-    "name": "Lifeline Support Center (phone and internet discount)",
-    "org": "Universal Service Administrative Company (USAC)",
-    "sector": "government",
-    "why": "you qualify for help with phone internet; free",
-    "needs_met": [
-     "phone_internet"
-    ],
-    "needs_met_directly": [],
-    "eligibility": "eligible_now",
-    "programs": [
-     "lifeline: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone",
-     "virtual"
-    ],
-    "address": null,
-    "phone": "(800) 234-9473",
-    "url": "https://www.lifelinesupport.org/",
-    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Evening or weekend hours",
-     "Can start by phone"
-    ],
-    "burden_score": 43,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.lifelinesupport.org/get-help/",
-    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
-    "score": 89.3
    }
   ],
   "excluded": [],
-  "n_candidates": 144,
+  "n_candidates": 147,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10489,9 +10481,9 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "dcyf_child_care:2151206",
-    "name": "Little Discovery Childcare",
-    "org": "Discovery Childcare Inc 3",
+    "service_id": "dcyf_child_care:174070",
+    "name": "Kids Country Inc/Everett",
+    "org": "Kids Country Inc/Everett",
     "sector": null,
     "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
     "needs_met": [
@@ -10510,7 +10502,7 @@
     "modality": [
      "in_person"
     ],
-    "address": "9709 Holly Drive, Everett",
+    "address": "12625 4th Ave W, Suite 100, Everett",
     "phone": null,
     "url": "https://www.findchildcarewa.org/",
     "hours": null,
@@ -10660,6 +10652,49 @@
   "needs_screened": [],
   "top": [
    {
+    "service_id": "commerce_coordinated_entry:c5b53e110921",
+    "name": "Council for the Homeless Housing Hotline",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 6.7,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "2306 NE Andresen RD, Vancouver",
+    "phone": "(360) 695-9677",
+    "url": "https://www.councilforthehomeless.org/emergency-shelter/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 131.6
+   },
+   {
     "service_id": "hrsa_health_centers:BPS-H80-027107",
     "name": "Sea Mar CHC - Vancouver 317 E 39th St",
     "org": "Sea Mar Community Health Centers",
@@ -10751,54 +10786,11 @@
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
     "score": 149.8
-   },
-   {
-    "service_id": "commerce_coordinated_entry:c5b53e110921",
-    "name": "Council for the Homeless Housing Hotline",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 6.7,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "2306 NE Andresen RD, Vancouver",
-    "phone": "(360) 695-9677",
-    "url": "https://www.councilforthehomeless.org/emergency-shelter/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 131.6
    }
   ],
   "excluded": [
    {
-    "sites": 7,
+    "sites": 6,
     "program": "first_steps",
     "reason": "ICM ends the month of the first birthday.",
     "rule_ids": [
@@ -10830,7 +10822,7 @@
     ]
    }
   ],
-  "n_candidates": 145,
+  "n_candidates": 147,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10850,9 +10842,9 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:2151206",
-    "name": "Little Discovery Childcare",
-    "org": "Discovery Childcare Inc 3",
+    "service_id": "dcyf_child_care:174070",
+    "name": "Kids Country Inc/Everett",
+    "org": "Kids Country Inc/Everett",
     "sector": null,
     "why": "you asked for help with childcare",
     "needs_met": [
@@ -10871,7 +10863,7 @@
     "modality": [
      "in_person"
     ],
-    "address": "9709 Holly Drive, Everett",
+    "address": "12625 4th Ave W, Suite 100, Everett",
     "phone": null,
     "url": "https://www.findchildcarewa.org/",
     "hours": null,
@@ -10983,7 +10975,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 668,
+  "n_candidates": 640,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11139,7 +11131,7 @@
     ]
    },
    {
-    "sites": 31,
+    "sites": 13,
     "program": "first_steps",
     "reason": "MSS needs a pregnancy (maternity cycle); ICM needs an infant.",
     "rule_ids": [
@@ -11163,7 +11155,7 @@
     ]
    }
   ],
-  "n_candidates": 96,
+  "n_candidates": 90,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -11332,7 +11324,7 @@
     ]
    }
   ],
-  "n_candidates": 57,
+  "n_candidates": 52,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11485,7 +11477,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 70,
+  "n_candidates": 71,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11639,7 +11631,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 300,
+  "n_candidates": 282,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11658,6 +11650,47 @@
   ],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "curated:d5e0d049e1e2",
+    "name": "St. Stephen Housing Association family housing",
+    "org": "St Stephen Housing Association",
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.9,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "13055 SE 192nd Street, Renton",
+    "phone": "(253) 638-9798",
+    "url": "https://ststephenhousing.org/family-housing-program/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://ststephenhousing.org/family-housing-program/",
+    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
+    "score": 130.2
+   },
    {
     "service_id": "dcyf_child_care:2496183",
     "name": "Inspire Childcare Center",
@@ -11742,47 +11775,6 @@
     "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
     "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
     "score": 146.4
-   },
-   {
-    "service_id": "curated:d5e0d049e1e2",
-    "name": "St. Stephen Housing Association family housing",
-    "org": "St Stephen Housing Association",
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 9.9,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "13055 SE 192nd Street, Renton",
-    "phone": "(253) 638-9798",
-    "url": "https://ststephenhousing.org/family-housing-program/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://ststephenhousing.org/family-housing-program/",
-    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
-    "score": 130.2
    }
   ],
   "excluded": [
@@ -11820,7 +11812,7 @@
     ]
    }
   ],
-  "n_candidates": 1210,
+  "n_candidates": 1198,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11973,7 +11965,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 116,
+  "n_candidates": 110,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12153,7 +12145,7 @@
     ]
    }
   ],
-  "n_candidates": 1428,
+  "n_candidates": 1411,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12333,7 +12325,7 @@
     ]
    }
   ],
-  "n_candidates": 1387,
+  "n_candidates": 1361,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12394,11 +12386,11 @@
     "score": 150.0
    },
    {
-    "service_id": "curated:3b25da612847",
-    "name": "Ingersoll Gender Center peer support groups",
-    "org": "Ingersoll Gender Center",
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you qualify for help with emotional support; LGBTQ+ affirming",
+    "why": "you qualify for help with emotional support; LGBTQ+ affirming; free",
     "needs_met": [
      "emotional_support"
     ],
@@ -12407,30 +12399,33 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 8.1,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Seattle",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
     "phone": null,
-    "url": "https://ingersollgendercenter.org/",
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://ingersollgendercenter.org/",
-    "source_name": "Hand-checked entry from https://ingersollgendercenter.org/",
-    "score": 87.8
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 97.9
    },
    {
     "service_id": "headstart_locator:143208",
@@ -12478,7 +12473,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 958,
+  "n_candidates": 959,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12540,47 +12535,46 @@
     "score": 160.0
    },
    {
-    "service_id": "curated:32fd470cf0b7",
-    "name": "Empowering Youth and Families Outreach (EYFO) Community Diaper Bank",
-    "org": "Empowering Youth and Families Outreach",
-    "sector": null,
-    "why": "you asked for help with baby supplies",
+    "service_id": "curated:25c74c5084c4",
+    "name": "West Seattle Food Bank Clothesline (free clothing bank)",
+    "org": "West Seattle Food Bank",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
     "needs_met": [
-     "baby_supplies",
-     "pregnancy_and_parenting_support"
+     "baby_supplies"
     ],
     "needs_met_directly": [
-     "baby_supplies",
-     "pregnancy_and_parenting_support"
+     "baby_supplies"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 6.2,
+    "distance_km": 6.6,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "8172 Rainier Ave South, Seattle",
-    "phone": "(206) 803-3936",
-    "url": "https://www.eyfo.org/",
-    "hours": null,
+    "address": "5444 Delridge Way SW Ste. 100, Seattle",
+    "phone": "(206) 932-9023",
+    "url": "https://westseattlefoodbank.org/clothesline/",
+    "hours": "Tuesdays, Thursdays and Saturdays 10 am-1 pm",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.eyfo.org/",
-    "source_name": "Hand-checked entry from https://www.eyfo.org/",
-    "score": 140.7
+    "source_url": "https://westseattlefoodbank.org/clothesline/",
+    "source_name": "Hand-checked entry from https://westseattlefoodbank.org/clothesline/",
+    "score": 148.0
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-013856",
@@ -12657,7 +12651,7 @@
     ]
    }
   ],
-  "n_candidates": 1329,
+  "n_candidates": 1310,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12810,7 +12804,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 70,
+  "n_candidates": 71,
   "unmet_needs": [
    "food"
   ],
@@ -12982,7 +12976,7 @@
     ]
    }
   ],
-  "n_candidates": 202,
+  "n_candidates": 204,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13131,7 +13125,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 153,
+  "n_candidates": 154,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13295,7 +13289,7 @@
     ]
    }
   ],
-  "n_candidates": 670,
+  "n_candidates": 642,
   "unmet_needs": [
    "housing"
   ],
@@ -13462,7 +13456,7 @@
     ]
    }
   ],
-  "n_candidates": 1365,
+  "n_candidates": 1346,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13632,7 +13626,7 @@
     ]
    }
   ],
-  "n_candidates": 1432,
+  "n_candidates": 1401,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13812,7 +13806,7 @@
     ]
    }
   ],
-  "n_candidates": 202,
+  "n_candidates": 204,
   "unmet_needs": [
    "baby_supplies"
   ],
@@ -13835,8 +13829,8 @@
   ],
   "top": [
    {
-    "service_id": "commerce_coordinated_entry:1425af36b341",
-    "name": "HopeSource",
+    "service_id": "commerce_coordinated_entry:9851e6275521",
+    "name": "Housing Authority of Grant County",
     "org": null,
     "sector": null,
     "why": "you asked for help with housing",
@@ -13856,9 +13850,9 @@
     "modality": [
      "in_person"
     ],
-    "address": "1000 W Ivy, Moses Lake",
-    "phone": "(509) 925-1448",
-    "url": "https://www.hopesource.us/",
+    "address": "1139 Larson Boulevard, Moses Lake",
+    "phone": "(509) 762-5541 x112",
+    "url": "https://www.hagc.net/",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -13967,7 +13961,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 47,
+  "n_candidates": 46,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14076,54 +14070,53 @@
     "score": 153.3
    },
    {
-    "service_id": "hca_nemt_brokers:2c4256676acc",
-    "name": "Community in Motion (formerly Human Services Council)",
+    "service_id": "commerce_coordinated_entry:c5b53e110921",
+    "name": "Council for the Homeless Housing Hotline",
     "org": null,
     "sector": null,
-    "why": "your answers suggest transportation",
+    "why": "your answers suggest housing",
     "needs_met": [
-     "transportation"
+     "housing"
     ],
     "needs_met_directly": [
-     "transportation"
+     "housing"
     ],
-    "eligibility": "eligible_now",
+    "eligibility": "likely_fit",
     "programs": [
-     "apple_health_rides: eligible_now"
+     "housing_coordinated_entry: likely_fit"
     ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "distance_km": 5.1,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(360) 694-9997",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "address": "2306 NE Andresen RD, Vancouver",
+    "phone": "(360) 695-9677",
+    "url": "https://www.councilforthehomeless.org/emergency-shelter/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 111.4
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 101.2
    }
   ],
   "excluded": [],
-  "n_candidates": 146,
+  "n_candidates": 148,
   "unmet_needs": [
-   "housing"
+   "transportation"
   ],
   "no_eligible_site": []
  },
@@ -14326,6 +14319,49 @@
   ],
   "top": [
    {
+    "service_id": "commerce_coordinated_entry:e0004eb3c22e",
+    "name": "Catholic Charities of Eastern Washington (CCEW) - Adult Families w/ Children",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 2.2,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "101 E Hartson, Spokane",
+    "phone": "(509) 325-5005",
+    "url": "https://www.cceasternwa.org/homeless-resources",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 143.3
+   },
+   {
     "service_id": "curated:419fef207dfc",
     "name": "PREPARES (Catholic Charities Eastern Washington)",
     "org": "Catholic Charities Eastern Washington",
@@ -14368,49 +14404,6 @@
     "source_url": "https://www.cceasternwa.org/capa",
     "source_name": "Hand-checked entry from https://www.cceasternwa.org/capa",
     "score": 156.2
-   },
-   {
-    "service_id": "commerce_coordinated_entry:e0004eb3c22e",
-    "name": "Catholic Charities of Eastern Washington (CCEW) - Adult Families w/ Children",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 2.2,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "101 E Hartson, Spokane",
-    "phone": "(509) 325-5005",
-    "url": "https://www.cceasternwa.org/homeless-resources",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 143.3
    },
    {
     "service_id": "commerce_liheap:bb4d04b3f314",
@@ -14468,7 +14461,7 @@
     ]
    }
   ],
-  "n_candidates": 260,
+  "n_candidates": 261,
   "unmet_needs": [
    "food"
   ],
@@ -14488,7 +14481,7 @@
   ],
   "top": [
    {
-    "service_id": "commerce_coordinated_entry:cf64db3b9dc7",
+    "service_id": "commerce_coordinated_entry:dfc31d7912d8",
     "name": "Benton County Department of Human Services",
     "org": null,
     "sector": null,
@@ -14511,7 +14504,7 @@
     ],
     "address": "7102 W Okanogan Pl Ste 201, Kennewick",
     "phone": "(509) 737-3946",
-    "url": "https://www.bentoncountywa.gov/human_services/housing_resource_center/index.php",
+    "url": "https://www.bentoncountywa.gov/pview.aspx?id=20883",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -14633,7 +14626,7 @@
     ]
    }
   ],
-  "n_candidates": 112,
+  "n_candidates": 111,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14794,7 +14787,7 @@
     ]
    }
   ],
-  "n_candidates": 128,
+  "n_candidates": 122,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14814,93 +14807,6 @@
    "food"
   ],
   "top": [
-   {
-    "service_id": "dcyf_child_care:2151206",
-    "name": "Little Discovery Childcare",
-    "org": "Discovery Childcare Inc 3",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
-    "needs_met": [
-     "childcare"
-    ],
-    "needs_met_directly": [
-     "childcare"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "working_connections_child_care: not_eligible"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "9709 Holly Drive, Everett",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
-   },
-   {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with housing; free",
-    "needs_met": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "needs_met_directly": [
-     "food"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 18.4,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 204.1
-   },
    {
     "service_id": "commerce_coordinated_entry:8cf1d48b1cc9",
     "name": "Centralized Intake",
@@ -14943,6 +14849,99 @@
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 141.6
+   },
+   {
+    "service_id": "dcyf_child_care:174070",
+    "name": "Kids Country Inc/Everett",
+    "org": "Kids Country Inc/Everett",
+    "sector": null,
+    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "needs_met": [
+     "childcare"
+    ],
+    "needs_met_directly": [
+     "childcare"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "working_connections_child_care: not_eligible"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "12625 4th Ave W, Suite 100, Everett",
+    "phone": null,
+    "url": "https://www.findchildcarewa.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
+    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
+    "score": 150.0
+   },
+   {
+    "service_id": "dshs_cso:6f3dd786a2f3",
+    "name": "Alderwood Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "your answers suggest food; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 10.8,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "20311 52nd Ave W, Lynnwood",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 119.8
    }
   ],
   "excluded": [
@@ -14956,7 +14955,7 @@
     ]
    }
   ],
-  "n_candidates": 923,
+  "n_candidates": 872,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14975,50 +14974,6 @@
    "food"
   ],
   "top": [
-   {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with housing; free",
-    "needs_met": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
-    ],
-    "needs_met_directly": [
-     "food"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 15.7,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 206.1
-   },
    {
     "service_id": "commerce_coordinated_entry:9e4d41a07d60",
     "name": "North King County: Solid Ground - North Seattle",
@@ -15061,6 +15016,48 @@
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
     "score": 144.3
+   },
+   {
+    "service_id": "curated:0f92e8aad0c8",
+    "name": "Gay City Mutual Aid Closet and Pantry",
+    "org": "Gay City: Seattle's LGBTQ+ Center",
+    "sector": "nonprofit",
+    "why": "your answers suggest food; LGBTQ+ affirming; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.4,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "400 E Pine St #100, Seattle",
+    "phone": null,
+    "url": "https://www.gaycity.org/mutual-aid-closet-and-pantry/",
+    "hours": "Tuesday, Wednesday and Friday 10 AM-1 PM",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.gaycity.org/mutual-aid-closet-and-pantry/",
+    "source_name": "Hand-checked entry from https://www.gaycity.org/mutual-aid-closet-and-pantry/",
+    "score": 136.1
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-040622",
@@ -15111,7 +15108,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1366,
+  "n_candidates": 1357,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15266,7 +15263,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1368,
+  "n_candidates": 1359,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15287,9 +15284,9 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:49134",
-    "name": "Pike Market Child Care And Preschool",
-    "org": "Pike Market Child Care And Preschool",
+    "service_id": "dcyf_child_care:1120193",
+    "name": "Pacific First Montessori",
+    "org": "Pacific First Montessori",
     "sector": null,
     "why": "you asked for help with childcare",
     "needs_met": [
@@ -15302,13 +15299,13 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.3,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "1501 Pike Place, Unit 222, Seattle",
+    "address": "1420 5th Ave, 300, Seattle",
     "phone": null,
     "url": "https://www.findchildcarewa.org/",
     "hours": null,
@@ -15327,7 +15324,7 @@
     ],
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 159.8
+    "score": 160.0
    },
    {
     "service_id": "curated:e8cf29d250e4",
@@ -15423,7 +15420,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1367,
+  "n_candidates": 1359,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15445,6 +15442,47 @@
    "food"
   ],
   "top": [
+   {
+    "service_id": "curated:d5e0d049e1e2",
+    "name": "St. Stephen Housing Association family housing",
+    "org": "St Stephen Housing Association",
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.9,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "13055 SE 192nd Street, Renton",
+    "phone": "(253) 638-9798",
+    "url": "https://ststephenhousing.org/family-housing-program/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://ststephenhousing.org/family-housing-program/",
+    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
+    "score": 130.2
+   },
    {
     "service_id": "curated:c63cafe14367",
     "name": "Perinatal Support Washington Warm Line",
@@ -15488,47 +15526,6 @@
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
     "score": 141.4
-   },
-   {
-    "service_id": "curated:d5e0d049e1e2",
-    "name": "St. Stephen Housing Association family housing",
-    "org": "St Stephen Housing Association",
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 9.9,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "13055 SE 192nd Street, Renton",
-    "phone": "(253) 638-9798",
-    "url": "https://ststephenhousing.org/family-housing-program/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://ststephenhousing.org/family-housing-program/",
-    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
-    "score": 130.2
    },
    {
     "service_id": "doh_wic_clinics:108",
@@ -15594,7 +15591,7 @@
     ]
    }
   ],
-  "n_candidates": 1404,
+  "n_candidates": 1366,
   "unmet_needs": [
    "phone_internet",
    "time_off_work"
@@ -15749,7 +15746,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 35,
+  "n_candidates": 37,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15768,6 +15765,49 @@
   ],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "commerce_coordinated_entry:08216f988c6e",
+    "name": "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 2.5,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Multiple Regional Access Points - see website",
+    "phone": "(206) 245-1026",
+    "url": "https://search.wa211.org/search/65991dfa-4392-5a7e-9d6d-21025dc420e8",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 130.0
+   },
    {
     "service_id": "hca_first_steps_mss:7ae148e1704c",
     "name": "International Community Health Services - Holly Park Medical and Dental Clinic",
@@ -15854,49 +15894,6 @@
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 157.0
-   },
-   {
-    "service_id": "commerce_coordinated_entry:08216f988c6e",
-    "name": "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 2.5,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Multiple Regional Access Points - see website",
-    "phone": "(206) 245-1026",
-    "url": "https://search.wa211.org/search/65991dfa-4392-5a7e-9d6d-21025dc420e8",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 130.0
    }
   ],
   "excluded": [
@@ -15909,7 +15906,7 @@
     ]
    }
   ],
-  "n_candidates": 1442,
+  "n_candidates": 1418,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15929,6 +15926,49 @@
   ],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "commerce_coordinated_entry:860ace4e5604",
+    "name": "Catholic Community Services - Family Housing Network",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 3.1,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "5050 South Tacoma Way, Tacoma",
+    "phone": "(253) 471-5340",
+    "url": "https://pchomeless.org/Screenings/Create",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 140.3
+   },
    {
     "service_id": "curated:bdfc561e97bc",
     "name": "Help Me Grow Washington Hotline",
@@ -15977,49 +16017,6 @@
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
     "score": 157.9
-   },
-   {
-    "service_id": "commerce_coordinated_entry:860ace4e5604",
-    "name": "Catholic Community Services - Family Housing Network",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 3.1,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "5050 South Tacoma Way, Tacoma",
-    "phone": "(253) 471-5340",
-    "url": "https://pchomeless.org/Screenings/Create",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 140.3
    },
    {
     "service_id": "doh_wic_clinics:149",
@@ -16077,7 +16074,7 @@
     ]
    }
   ],
-  "n_candidates": 875,
+  "n_candidates": 811,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16230,7 +16227,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1379,
+  "n_candidates": 1365,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16396,7 +16393,7 @@
     ]
    }
   ],
-  "n_candidates": 1489,
+  "n_candidates": 1446,
   "unmet_needs": [
    "housing"
   ],
@@ -16420,6 +16417,49 @@
    "child_health"
   ],
   "top": [
+   {
+    "service_id": "commerce_coordinated_entry:860ace4e5604",
+    "name": "Catholic Community Services - Family Housing Network",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 3.3,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "5050 South Tacoma Way, Tacoma",
+    "phone": "(253) 471-5340",
+    "url": "https://pchomeless.org/Screenings/Create",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 142.5
+   },
    {
     "service_id": "curated:bdfc561e97bc",
     "name": "Help Me Grow Washington Hotline",
@@ -16514,49 +16554,6 @@
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
     "score": 151.4
-   },
-   {
-    "service_id": "commerce_coordinated_entry:860ace4e5604",
-    "name": "Catholic Community Services - Family Housing Network",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 3.3,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "5050 South Tacoma Way, Tacoma",
-    "phone": "(253) 471-5340",
-    "url": "https://pchomeless.org/Screenings/Create",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 142.5
    }
   ],
   "excluded": [
@@ -16588,7 +16585,7 @@
     ]
    }
   ],
-  "n_candidates": 888,
+  "n_candidates": 827,
   "unmet_needs": [],
   "no_eligible_site": []
  }

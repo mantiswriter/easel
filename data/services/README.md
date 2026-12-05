@@ -102,6 +102,10 @@ missing required field, not WA (state, ZIP not 98xxx/99xxx, or coordinates outsi
 program, no way to contact, duplicate id or duplicate row within a source.
 **Warnings** keep the record: no coordinates, no county, download older than 30 days (curated rows: 180),
 source's own update date older than a year (the DOH WIC layer trips this today).
+Known source quirks are handled in the modules, so the build has no errors (2026-12-05): the DCYF child care file lists a
+few providers twice (kept once) and geocodes six WA addresses to other states (address kept, point dropped,
+`attributes.geocode_dropped`); FindTreatment.gov has two Triumph sites sharing one P.O. box (the id now includes the
+site name); NPPES lists two birth centers under two NPIs each (merged into one row, `attributes.other_npis`).
 Same-address records from different sources go to `possible_duplicates` and are **not** merged, since they
 are usually different services in one building (e.g. WIC inside a health center).
 
@@ -148,6 +152,16 @@ Gap-fill pass (2026-12-05), county gaps found in the need-by-county grid:
 - Evidence claims may now add a `service_tags` value the organization states on its own site (one tag per claim).
   Community action agencies use it for rent help and emergency shelter; their own hosts are in
   [`evidence/org_sites.csv`](evidence/org_sites.csv) because their rows link to the WSCAP list page.
+
+Resources round 3 (2026-12-05):
+- `doh_cyshcn`: DOH's Children and Youth with Special Health Care Needs coordinator list (DOH 970-141, November 2026),
+  transcribed into [`curated/doh_cyshcn.csv`](curated/doh_cyshcn.csv); 34 health department programs covering 36
+  counties, linked to the `cyshcn` program. Coordinator names and emails are not kept; Adams, Cowlitz and Lewis say they
+  are not providing CYSHCN services and are left out.
+- Curated rows: transit fare help in 9 more counties (fare-free systems and income-based reduced fares), Bremerton
+  Foodline (Kitsap food and diapers), PSI's online Queer & Trans Parent Support Group (`lgbtq_affirming` from PSI's own
+  page) and World Relief Western Washington's immigration legal team (Dari and Pashto).
+- `recommend.py`: rent and utility help no longer meets `housing` for someone in a shelter or with no steady place.
 
 Sites that exist only to deliver one program (First Steps MSS/ICM providers, Nurse-Family Partnership teams) are left out when the
 person is not eligible for it, and a phone or online service limited to other counties is not offered.

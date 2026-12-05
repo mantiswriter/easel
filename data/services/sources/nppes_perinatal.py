@@ -64,7 +64,7 @@ def fetch(raw_dir):
 def normalize(raw_dir):
     data, meta = read_raw(raw_dir, SOURCE["id"], FILE)
     allow = set(_types())
-    out = []
+    out, by_key = [], {}
     for r in json.loads(data):
         if r.get("enumeration_type") not in allow:
             continue
@@ -81,6 +81,14 @@ def normalize(raw_dir):
             tags.append("prenatal_care")
         name = b.get("organization_name") or " ".join(x for x in (b.get("first_name"), b.get("last_name")) if x)
         addr = ", ".join(x for x in (clean(loc.get("address_1")), clean(loc.get("address_2"))) if x)
+        key = (title_case(name), title_case(addr))
+        if key in by_key:  # one organization with two NPIs at one address (birth center + midwifery): one row
+            prev = by_key[key]
+            prev["service_tags"] = sorted(set(prev["service_tags"]) | set(tags))
+            prev["phone"] = prev["phone"] or norm_phone(loc.get("telephone_number"))
+            prev["attributes"]["other_npis"] = prev["attributes"].get("other_npis", []) + [r["number"]]
+            prev["attributes"]["taxonomies"] += [t.get("desc") for t in r.get("taxonomies", [])]
+            continue
         out.append(make_record(
             id=f"{SOURCE['id']}:{r['number']}",
             name=title_case(name),
@@ -98,4 +106,5 @@ def normalize(raw_dir):
             source_updated_at=clean(b.get("last_updated")),
             license=SOURCE["license"],
         ))
+        by_key[key] = out[-1]
     return out

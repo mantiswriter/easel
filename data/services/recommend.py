@@ -92,6 +92,7 @@ MUTUAL_AID_INDIRECT_TAGS = {"rent_utility_help"}
 # Treatment programs are suggested only when the person's answers mention substance use.
 SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program"}
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
+NO_RENTAL = {"shelter", "no_steady_place"}  # no lease or rent to help with
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
 GATED_TAGS = {"wic_clinic": "wic", "paid_leave": "paid_family_leave", "phone_internet_help": "lifeline", "nemt_broker": "apple_health_rides", "coordinated_entry": "housing_coordinated_entry",
               "early_head_start": "early_head_start"}
@@ -200,6 +201,14 @@ _SCHOOL_BASED = re.compile(r"\b(school[- ]based|SBHC|(elementary|middle|junior h
 _CHILD_LIMIT = re.compile(r"(?:to|until|up to)\s+(?:the|their|a)?\s*(?:child'?s?|children'?s?|baby'?s?)?\s*(\d+)(?:st|nd|rd|th) birthday", re.I)
 _DISABILITY_FAMILIES = re.compile(r"(?:parents|families) of (?:a )?(?:child|children|kids) with (?:a )?(?:disabilit|special)", re.I)
 _HOMELESS_ONLY = re.compile(r"\bfor (?:[\w-]+ ){0,4}?(?:families|people|individuals)(?: with children)? (?:facing|experiencing) homelessness", re.I)
+# HRSA lists dental-only sites with the same tags as medical clinics; a dental clinic doesn't meet child health.
+_DENTAL_ONLY = re.compile(r"\bdental\b", re.I)
+_MEDICAL = re.compile(r"\b(medical|health center|family medicine|pediatric|clinic and|primary care)\b", re.I)
+# Groups for LGBTQIA+ people (not just affirming of them): offered only when the person asks for LGBTQ+ affirming care.
+_LGBTQ_TERM = r"(?:LGBTQ\w*\+?|queer|trans(?:gender)?|gender nonconforming)"
+_LGBTQ_FOR = re.compile(r"\bfor (?:[\w-]+ ){0,3}?" + _LGBTQ_TERM + r"\b|\bcentering\b[^.]*\btrans\b", re.I)
+_LGBTQ_NAME = re.compile(r"\b(?:queer|trans|LGBTQ\w*|gender center)\b", re.I)
+_LGBTQ_POP = re.compile(_LGBTQ_TERM + r"|\ballies\b", re.I)
 _HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
 _LANG_ONLY = re.compile(r"\b(Spanish|Russian|Vietnamese|Somali|Chinese|Korean|Ukrainian)-language\b")
 _DADS_ONLY = re.compile(r"\b(?:fatherhood group|group for dads|for dads-to-be and dads)\b", re.I)
@@ -222,6 +231,13 @@ def stated_restrictions(s):
         r["school_based"] = True
     if _DISABILITY_FAMILIES.search(" ".join([t] + list(s.get("populations_served") or []))):
         r["child_disability"] = True
+    nm = s.get("name") or ""
+    if _DENTAL_ONLY.search(nm) and not _MEDICAL.search(nm):
+        r["dental_only"] = True
+    pops = list(s.get("populations_served") or [])
+    if (_LGBTQ_FOR.search(s.get("eligibility_notes") or "") or _LGBTQ_NAME.search(nm)
+            or (pops and all(_LGBTQ_POP.search(x) for x in pops))):
+        r["lgbtq_only"] = True
     if _HOMELESS_ONLY.search(t):
         r["homeless_only"] = True
     lims = [int(x) for x in _CHILD_LIMIT.findall(t)]
@@ -261,6 +277,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
             return "skip", f"for families with a child under {lim['child_under']}"
     if lim.get("child_disability") and p.get("child_special_health_needs") != "yes":
         return "skip", "for parents of a child with a disability"
+    if lim.get("lgbtq_only") and p.get("lgbtq_affirming") != "required":
+        return "skip", "for LGBTQIA+ people (offered when the person asks for LGBTQ+ affirming care)"
     if lim.get("homeless_only") and p.get("housing_status") not in HOMELESS | {"at_risk"}:
         return "skip", "for families facing homelessness"
     if (any(pg["program_id"] == "first_steps" and pg["relation"] == "delivers" for pg in s["programs"])
@@ -313,6 +331,12 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         if any(pid in NEED_PROGRAMS[n] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
                for pid in statuses) or (NEED_TAGS.get(n, set()) & tags):
             met.append(n)
+    # Rent help needs a rental to keep: for someone in a shelter or with no steady place it does not meet housing
+    # unless the site also offers shelter or a housing program.
+    if ("housing" in met and p.get("housing_status") in NO_RENTAL and not (tags & (NEED_TAGS["housing"] - {"rent_utility_help"}))
+            and not any(pid in NEED_PROGRAMS["housing"] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
+                        for pid in statuses)):
+        met.remove("housing")
     limits = [TAG_NEEDS[t] for t in tags if t in TAG_NEEDS]
     if limits:
         met = [n for n in met if n in set().union(*limits)]
@@ -322,6 +346,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         if not any(pid in NEED_PROGRAMS["health_coverage"] and pid not in COVERAGE_SUPPORT_ONLY
                    and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"} for pid in statuses):
             met.remove("health_coverage")
+    if stated_restrictions(s).get("dental_only") and "child_health" in met:
+        met.remove("child_health")  # dental care only (HRSA lists dental sites with medical tags)
     if not met:
         return "skip", "meets none of this person's needs"
     # Direct = the site itself delivers the help (a food bank for food, a WIC clinic for WIC).
@@ -355,6 +381,8 @@ def recommend(p, services, places, top_n=3):
     for s in services:
         if not serves_area(s, p.get("county")):
             if remote(s):  # a phone or online service limited to other counties does not serve this person
+                continue
+            if s["service_area"]:  # the source names the counties it serves, and this county is not one
                 continue
             loc, _ = places.of_site(s)
             if not (home and loc and km(home, loc) <= 40):
@@ -409,6 +437,9 @@ def recommend(p, services, places, top_n=3):
     # Pick top N spread across needs and kinds of place.
     top, cov_direct, cov_any, kinds = [], set(), set(), set()
     pool = list(cands)
+    # Urgent needs come first when three picks can't cover everything: safety, and housing for someone without a
+    # steady place or at risk of losing one.
+    urgent = (asked | screened) & ({"safety"} | ({"housing"} if p.get("housing_status") in HOMELESS | {"at_risk"} else set()))
     while pool and len(top) < top_n:
         def eff(c):
             # Marginal value: each asked need this pick would newly cover is worth 100, each screened need 60.
@@ -421,7 +452,8 @@ def recommend(p, services, places, top_n=3):
             fu = (d & cov_any) - cov_direct
             fi = set(c["met"]) - d - cov_any
             gain = (100 * len(fd & asked) + 60 * len(fd & screened) + 70 * len(fu & asked) + 42 * len(fu & screened)
-                    + 40 * len(fi & asked) + 24 * len(fi & screened))
+                    + 40 * len(fi & asked) + 24 * len(fi & screened)
+                    + 40 * len((fd | fu) & urgent) + 15 * len(fi & urgent))
             if not gain and d & asked:
                 gain = 30  # a second direct option for something they asked for beats an unasked need,
                 # but not a first (even indirect) option for another asked need (40)
