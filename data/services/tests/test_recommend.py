@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import recommend as rc  # noqa: E402
+from lib.taxonomy import DISABILITY_OF_SOURCE_TEXT  # noqa: E402
 from lib.schema import make_record, prog  # noqa: E402
 
 
@@ -18,7 +19,7 @@ def site(id, tags, lat=47.60, lon=-122.33, zip="98101", county="King", programs=
     return make_record(id=id, name=id, service_tags=list(tags), programs=list(programs), address=f"{n} Main St",
                        city="Seattle", zip=zip, county=county, lat=lat, lon=lon, phone=f"(206) 555-{n:04d}",
                        source_id="t", source_name="t", source_publisher="t", source_url="https://example.org",
-                       retrieved_at="2026-12-04", license="x", modality=["in_person"], **kw)
+                       retrieved_at="2026-12-04", license="x", **{"modality": ["in_person"], **kw})
 
 
 def persona(**kw):
@@ -348,6 +349,56 @@ class TestRecommend(unittest.TestCase):
             self.skipTest("no build output")
         words = {w for r in json.loads(out.read_text()) for w in r.get("culturally_specific_for") or []}
         self.assertEqual(sorted(words - set(rc.COMMUNITY_OF_SOURCE_TEXT)), [])
+
+    def test_disability_preference(self):
+        cil = site("cil", ["disability_services"], attributes={"disabilities_served": ["All Disabilities"], "disability_only": True})
+        deaf = site("deaf_center", ["disability_services"], lat=47.64, attributes={"disabilities_served": ["D/deaf"]})
+        p2p = site("p2p", ["parenting_support", "peer_support", "disability_services"], lat=47.62,
+                   eligibility_notes="Free support for parents of children with disabilities or special health care needs.",
+                   attributes={"disabilities_served": ["All Disabilities"], "serves_families": True})
+        nami = site("nami", ["peer_support", "disability_services"], attributes={"disabilities_served": ["Mood Disorders"]})
+        services = self.services + [cil, deaf, p2p, nami]
+        places = rc.Places(services)
+        rec = lambda p: rc.recommend(p, services, places)  # noqa: E731
+        ids = lambda p: [t["service_id"] for t in rec(p)["top"]]  # noqa: E731
+        # No answer: no disability need, CIL and Deaf center never shown, even to someone asking for support.
+        self.assertNotIn("disability_support", rc.needs(persona())[1])
+        for x in ("cil", "deaf_center"):
+            self.assertNotIn(x, ids(persona(help_wanted="disability_support")))
+        # Named a disability: the need is screened in and the matching site ranks first.
+        p = persona(help_wanted="", disability="deaf")
+        self.assertIn("disability_support", rc.needs(p)[1])
+        top = rec(p)["top"]
+        self.assertEqual(top[0]["service_id"], "deaf_center")
+        self.assertIn("serves people with your disability", top[0]["why"])
+        self.assertIn("cil", ids(p))
+        self.assertNotIn("deaf_center", ids(persona(help_wanted="", disability="autistic")))  # another disability
+        self.assertIn("deaf_center", ids(persona(help_wanted="", community="deaf")))  # the Deaf community answer counts
+        # Parent to Parent: for parents of a child with a disability, not for a disabled parent.
+        self.assertNotIn("p2p", ids(persona(help_wanted="", disability="autistic")))
+        self.assertIn("p2p", ids(persona(help_wanted="", child_special_health_needs="yes")))
+        # Mental health peer group: a depression/anxiety screen counts; otherwise only the person's own answer.
+        self.assertNotIn("nami", ids(persona(help_wanted="emotional_support")))
+        self.assertIn("nami", ids(persona(help_wanted="emotional_support", risk_factors="perinatal_mental_health")))
+        self.assertIn("nami", ids(persona(help_wanted="emotional_support", disability="mental_health")))
+        self.assertEqual(rc.person_disabilities({"disability": "declined;none;made_up"}), set())
+
+    def test_contact_preference(self):
+        phone = site("phone_pantry", ["food_bank"], lat=47.66, modality=["phone"])
+        services = self.services + [phone]
+        places = rc.Places(services)
+        why = lambda p: {t["service_id"]: t["why"] for t in rc.recommend(p, services, places, top_n=10)["top"]}  # noqa: E731
+        self.assertNotIn("the way you prefer", why(persona())["phone_pantry"])
+        self.assertIn("can be reached the way you prefer (phone)", why(persona(contact_preference="call"))["phone_pantry"])
+        self.assertNotIn("the way you prefer", why(persona(contact_preference="in_person"))["phone_pantry"])
+
+    def test_every_disability_wording_is_mapped(self):
+        out = Path(__file__).resolve().parent.parent / "out" / "services.json"
+        if not out.exists():
+            self.skipTest("no build output")
+        words = {w for r in json.loads(out.read_text()) for w in (r.get("attributes") or {}).get("disabilities_served") or []}
+        self.assertTrue(words)
+        self.assertEqual(sorted(words - set(DISABILITY_OF_SOURCE_TEXT)), [])
 
     def test_urgent_housing_first(self):
         shelter = site("shelter2", ["emergency_shelter"], lat=47.70, lon=-122.33)

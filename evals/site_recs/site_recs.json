@@ -2023,7 +2023,7 @@
     ]
    }
   ],
-  "n_candidates": 1382,
+  "n_candidates": 1383,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -6440,6 +6440,7 @@
   ],
   "needs_screened": [
    "child_health",
+   "disability_support",
    "emotional_support"
   ],
   "top": [
@@ -6494,6 +6495,52 @@
     "score": 232.9
    },
    {
+    "service_id": "curated:737c1ee7084f",
+    "name": "Washington State Parent to Parent (statewide line)",
+    "org": "The Arc of Washington State",
+    "sector": "nonprofit",
+    "why": "your answers suggest disability support, emotional support; free",
+    "needs_met": [
+     "disability_support",
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "disability_support",
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": "2638 State Avenue NE, Olympia",
+    "phone": "(888) 754-8798",
+    "url": "https://arcwa.org/parent-to-parent",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://arcwa.org/parent-to-parent",
+    "source_name": "Hand-checked entry from https://arcwa.org/parent-to-parent",
+    "score": 107.9
+   },
+   {
     "service_id": "dcyf_child_care:128201",
     "name": "Child's Time",
     "org": "Childs Time Iii",
@@ -6535,54 +6582,11 @@
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 144.0
-   },
-   {
-    "service_id": "curated:5c03f634997d",
-    "name": "Franklin Pierce Family Resource Center diaper bank",
-    "org": "Franklin Pierce Family Resource Center",
-    "sector": null,
-    "why": "you asked for help with baby supplies; free",
-    "needs_met": [
-     "baby_supplies"
-    ],
-    "needs_met_directly": [
-     "baby_supplies"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "315 129th St. S., Bldg. A, Tacoma",
-    "phone": "(253) 298-3073",
-    "url": "https://tpchd.org/get-free-diapers-and-wipes-english/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://tpchd.org/get-free-diapers-and-wipes-english/",
-    "source_name": "Hand-checked entry from https://tpchd.org/get-free-diapers-and-wipes-english/",
-    "score": 156.4
    }
   ],
   "excluded": [],
-  "n_candidates": 634,
-  "unmet_needs": [
-   "emotional_support"
-  ],
+  "n_candidates": 640,
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -9048,10 +9052,59 @@
   "needs_asked": [],
   "needs_screened": [
    "child_health",
+   "disability_support",
    "emotional_support",
    "food"
   ],
   "top": [
+   {
+    "service_id": "curated:2d9ea2896f29",
+    "name": "Parent to Parent of King",
+    "org": "The Arc of King County",
+    "sector": "nonprofit",
+    "why": "your answers suggest disability support, emotional support; staff speak Spanish; free",
+    "needs_met": [
+     "disability_support",
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "disability_support",
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 11.3,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "phone",
+     "in_person"
+    ],
+    "address": "2650 South 200th Street, Suite 101, SeaTac",
+    "phone": "(206) 829-7053",
+    "url": "https://arcwa.org/p2p-coordinator-information/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://arcwa.org/p2p-coordinator-information/",
+    "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+    "score": 124.4
+   },
    {
     "service_id": "hrsa_health_centers:BPS-H80-005436",
     "name": "Ichs - Holly Park Medical & Dental Clinic",
@@ -9143,55 +9196,10 @@
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 119.7
-   },
-   {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "your answers suggest emotional support; staff speak Spanish",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone",
-     "staff speak Spanish"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 116.4
    }
   ],
   "excluded": [],
-  "n_candidates": 1420,
+  "n_candidates": 1426,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9366,7 +9374,7 @@
     ]
    }
   ],
-  "n_candidates": 1377,
+  "n_candidates": 1378,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -9855,7 +9863,9 @@
    "child_health",
    "time_off_work"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "disability_support"
+  ],
   "top": [
    {
     "service_id": "hrsa_health_centers:BPS-H80-013420",
@@ -9952,53 +9962,53 @@
     "score": 137.9
    },
    {
-    "service_id": "doh_wic_clinics:6",
-    "name": "Benton Franklin HD-Kennewick",
-    "org": "Benton Franklin Health District",
-    "sector": null,
-    "why": "you asked for help with baby supplies",
+    "service_id": "curated:ffe30c4db870",
+    "name": "Informing Families (guides for families and self-advocates)",
+    "org": "Informing Families",
+    "sector": "nonprofit",
+    "why": "your answers suggest disability support; free",
     "needs_met": [
-     "baby_supplies",
-     "food"
+     "disability_support"
     ],
     "needs_met_directly": [
-     "food"
+     "disability_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "wic: eligible_now"
-    ],
-    "distance_km": 3.7,
-    "distance_precision": "exact",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "7102 W Okanogan Pl, Kennewick",
-    "phone": "(509) 460-4202",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "address": null,
+    "phone": null,
+    "url": "https://informingfamilies.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 154.4
+    "source_url": "https://informingfamilies.org/",
+    "source_name": "Hand-checked entry from https://informingfamilies.org/",
+    "score": 107.9
    }
   ],
   "excluded": [],
-  "n_candidates": 122,
-  "unmet_needs": [],
+  "n_candidates": 127,
+  "unmet_needs": [
+   "baby_supplies"
+  ],
   "no_eligible_site": []
  },
  {
@@ -11493,7 +11503,9 @@
    "child_health",
    "food"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "disability_support"
+  ],
   "top": [
    {
     "service_id": "hrsa_health_centers:BPS-H80-036544",
@@ -11587,51 +11599,50 @@
     "score": 156.4
    },
    {
-    "service_id": "statewide_lines:e3d3a26ed7bf",
-    "name": "Lifeline Support Center (phone and internet discount)",
-    "org": "Universal Service Administrative Company (USAC)",
-    "sector": "government",
-    "why": "you qualify for help with phone internet; free",
+    "service_id": "curated:ffe30c4db870",
+    "name": "Informing Families (guides for families and self-advocates)",
+    "org": "Informing Families",
+    "sector": "nonprofit",
+    "why": "your answers suggest disability support; free",
     "needs_met": [
-     "phone_internet"
+     "disability_support"
     ],
-    "needs_met_directly": [],
-    "eligibility": "eligible_now",
-    "programs": [
-     "lifeline: eligible_now"
+    "needs_met_directly": [
+     "disability_support"
     ],
+    "eligibility": "open to anyone",
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone",
      "virtual"
     ],
     "address": null,
-    "phone": "(800) 234-9473",
-    "url": "https://www.lifelinesupport.org/",
-    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "phone": null,
+    "url": "https://informingfamilies.org/",
+    "hours": null,
     "access_mode": null,
     "cost": "free",
     "access_badges": [
      "Free or sliding fee",
-     "Evening or weekend hours",
      "Can start by phone"
     ],
-    "burden_score": 43,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
+     "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://www.lifelinesupport.org/get-help/",
-    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
-    "score": 89.3
+    "source_url": "https://informingfamilies.org/",
+    "source_name": "Hand-checked entry from https://informingfamilies.org/",
+    "score": 107.9
    }
   ],
   "excluded": [],
-  "n_candidates": 284,
+  "n_candidates": 290,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13626,7 +13637,7 @@
     ]
    }
   ],
-  "n_candidates": 1404,
+  "n_candidates": 1405,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15280,7 +15291,8 @@
    "childcare"
   ],
   "needs_screened": [
-   "child_health"
+   "child_health",
+   "disability_support"
   ],
   "top": [
    {
@@ -15420,8 +15432,10 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1362,
-  "unmet_needs": [],
+  "n_candidates": 1368,
+  "unmet_needs": [
+   "disability_support"
+  ],
   "no_eligible_site": []
  },
  {
@@ -16414,7 +16428,8 @@
    "money"
   ],
   "needs_screened": [
-   "child_health"
+   "child_health",
+   "disability_support"
   ],
   "top": [
    {
@@ -16585,8 +16600,10 @@
     ]
    }
   ],
-  "n_candidates": 827,
-  "unmet_needs": [],
+  "n_candidates": 833,
+  "unmet_needs": [
+   "disability_support"
+  ],
   "no_eligible_site": []
  }
 ]

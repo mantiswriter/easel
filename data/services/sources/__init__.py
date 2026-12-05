@@ -142,7 +142,7 @@ REJECTED = [
      "reason": "Checked 2026-12-05: none of these official sources publishes opening hours (WIC GIS 'Additional_Info' holds site "
                "names only; HCA's broker table and helpmegrowwa.org/hotline and perinatalsupport.org give no hours). Hours stay "
                "blank rather than guessed."},
-    {"name": "DSHS Telecommunication Equipment Distribution (free phones for Deaf, hard of hearing, speech disability)", "url": "https://www.dshs.wa.gov/altsa/odhh",
+    {"name": "DSHS Telecommunication Equipment Distribution (free phones for Deaf, hard of hearing, speech disability)", "url": "https://www.dshs.wa.gov/altsa/office-deaf-and-hard-hearing",
      "reason": "Pending: the program page link found (dshs.wa.gov/node/6310) now opens an unrelated letter after the DSHS site "
                "move; add from ODHH's current page once found."},
     {"name": "DSHS Community Services Office outstations at tribal facilities (11 of 62 offices)", "url": "https://www.dshs.wa.gov/office-locations",
@@ -261,4 +261,31 @@ REJECTED = [
                "Punjabi (Benton/Whatcom), Pashto (Chelan) or Mixteco/Mam service was found, so those stay known gaps. "
                "KCSC (Korean Community Service Center): added, but its pages do not say services are given in Korean, "
                "so no language is recorded; it is marked culturally specific instead."},
+    # Round 22 (disability services)
+    {"name": "Center for Independence (Lakewood)", "url": "https://www.cfi-wa.org/",
+     "reason": "Website under construction on 2026-12-04; nothing to check what it offers today. Retry later."},
+    {"name": "Spokane Center for Independent Living", "url": "https://www.scilwa.org/",
+     "reason": "Site failed to load (SSL error) on 2026-12-04; not checked. INDEx (Disability Action Center NW) covers Spokane."},
+    {"name": "Northwest Services for Independent Living", "url": "https://www.nwsil.org/",
+     "reason": "Site did not resolve (DNS) on 2026-12-04; not checked."},
+    {"name": "Washington State Independent Living Council", "url": "https://silc.wa.gov/",
+     "reason": "Site did not resolve (DNS) on 2026-12-04; not checked."},
+    {"name": "DSHS Office of the Deaf and Hard of Hearing regional service centers", "url": "https://www.dshs.wa.gov/altsa/office-deaf-and-hard-hearing",
+     "reason": "Pages returned 404 on 2026-12-04; not checked. Hearing, Speech & Deaf Center is added instead."},
+    {"name": "DDA local office list", "url": "https://www.dshs.wa.gov/dda/find-dda-office",
+     "reason": "Office page returned 404 on 2026-12-04; the three regional intake lines from the DDA eligibility page are used."},
+    {"name": "Arc of Whatcom County (home page)", "url": "https://www.arcwhatcom.org/",
+     "reason": "Mission statement only, last dated 2023; Parent to Parent of Whatcom (same agency) is used from the Arc of Washington list."},
+    {"name": "Kittitas County Parent to Parent blog", "url": "http://kc-p2p.blogspot.com/",
+     "reason": "Stale blog; the program is used from the Arc of Washington coordinator list instead."},
+    {"name": "Kitsap County Parent Coalition", "url": "https://www.kitsapcountyparentcoalition.org/",
+     "reason": "Same sponsor (Holly Ridge Center) and phone line as Kitsap Parent to Parent, which is added."},
+    {"name": "Spina Bifida Advocates of Washington State", "url": "http://www.sbaws.org/",
+     "reason": "Awareness and events only; no service to refer someone to."},
+    {"name": "Parent to Parent of Chelan/Douglas, Yakima and Lincoln counties", "url": "https://arcwa.org/p2p-coordinator-information/",
+     "reason": "Only staff cell or direct lines listed (Chelan/Douglas, Yakima) or coordinator TBD (Lincoln); we don't publish personal numbers. The statewide Parent to Parent line covers them."},
+    {"name": "The Lighthouse for the Blind", "url": "http://thelighthousefortheblindinc.org/",
+     "reason": "Employer of people who are blind, not a service people can be referred to for support."},
+    {"name": "Easterseals Washington, Roots2Wings, Helping Families Cope (DOH list)", "url": "https://doh.wa.gov/you-and-your-family/disability-organizations",
+     "reason": "Mainly therapy or programs for children, or a private LLC; not checked this round."},
 ]

@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-107 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+132 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -30,6 +30,14 @@ EDGE-101 to 107 test the optional `community` question (ranking only): someone w
 a pick whose own page names it (`expect.community`), and anyone who skipped it must never get the community bonus.
 Deaf (EDGE-106) and Latino safety near Kent (EDGE-105) are known gaps until more services carry checked community
 quotes.
+
+EDGE-108 to 132 test the optional `disability` question and disability services across 20 counties: autistic (4,
+all preferring text), Deaf or hard of hearing (4, one DeafBlind), blind or low vision (2), physical or mobility (3),
+intellectual or developmental (2), mental health (3), brain injury, chronic illness (2), parents of a child with a
+disability (4), someone who declined the question (no disability service may appear) and one who asked for nothing.
+`expect.dis_match` needs a pick that serves that kind of disability. Known gaps: no service run for autistic adults
+outside King and Pierce (and none near Capitol Hill), Deaf services only at the Seattle office of Hearing, Speech & Deaf
+Center (past the travel limit from Tacoma, Aberdeen, Friday Harbor), no mental health peer group outside King.
 
 - Per-profile checks are in `personas_src.py` (`expect`): needs that must be met (or met directly), tags and
   programs that must not appear, and fit or language a pick must have.
