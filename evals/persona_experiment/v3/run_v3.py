@@ -21,7 +21,7 @@ SHORT = {"apple_health_pregnancy": "AH", "apple_health_kids": "AHK", "wic": "WIC
          "paid_family_leave": "PFML", "first_steps": "FS", "pregnant_women_assistance": "PWA", "tanf": "TANF",
          "lifeline": "LIFELINE", "liheap": "LIHEAP", "early_head_start": "EHS", "nurse_family_partnership": "NFP",
          "perinatal_support_wa": "PSW", "diaper_program": "DIAPER", "working_connections_child_care": "WCCC",
-         "apple_health_rides": "NEMT", "housing_coordinated_entry": "HOUSING", "cyshcn": "CYSHCN"}
+         "apple_health_rides": "NEMT", "housing_coordinated_entry": "HOUSING", "cyshcn": "CYSHCN", "family_planning_only": "FPO"}
 STATUSES = ("eligible_now", "eligible_later", "likely_fit", "needs_review", "missing_info", "declined", "not_eligible")
 NEW3 = ["working_connections_child_care", "apple_health_rides", "housing_coordinated_entry", "cyshcn"]
 

@@ -249123,6 +249123,104 @@
   "license": "Facts from each row's official page"
  },
  {
+  "id": "statewide_lines:4a96266e5647",
+  "name": "Apple Health Family Planning Only: apply by phone",
+  "org": "WA Health Care Authority (HCA)",
+  "sector": "government",
+  "service_tags": [
+   "family_planning",
+   "statewide"
+  ],
+  "programs": [
+   {
+    "program_id": "family_planning_only",
+    "relation": "enrollment_help"
+   }
+  ],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 562-3022 x12533",
+  "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/family-planning-only",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free birth control and family planning visits for people who are not pregnant, with income at or below 260% of the federal poverty level, and not on other Apple Health; insured people 26 or younger can use it for confidential care. Immigration status does not matter. Apply at an Apple Health provider's clinic, by phone (translation available), or by fax or mail on form HCA 13-781 (13-0058 for non-citizens). Coverage lasts 12 months.",
+  "attributes": {},
+  "modality": [
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Apple+Health+Family+Planning+Only%3A+apply+by+phone+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Apple+Health+Family+Planning+Only%3A+apply+by+phone&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Apple+Health+Family+Planning+Only%3A+apply+by+phone%22"
+  },
+  "community_feedback": null,
+  "source_id": "statewide_lines",
+  "source_name": "Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/family-planning-only",
+  "source_publisher": "WA Health Care Authority (HCA)",
+  "source_record_id": null,
+  "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/family-planning-only",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from each row's official page"
+ },
+ {
   "id": "curated:c63cafe14367",
   "name": "Perinatal Support Washington Warm Line",
   "org": "Perinatal Support Washington",

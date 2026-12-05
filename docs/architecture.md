@@ -11,7 +11,7 @@ piece by piece:
 synthetic visit transcript ──► web/demo/extract.py  (Claude drafts intake; every answer has a verbatim quote,
                                                      checked as an exact substring; saved or live mode)
                            ──► navigator confirms each flagged field in the UI
-intake (survey v3 fields) ──► evals/persona_experiment/v3/engine_v3.py   (deterministic, 18 programs, no LLM)
+intake (survey v3 fields) ──► evals/persona_experiment/v3/engine_v3.py   (deterministic, 19 programs, no LLM)
                            ──► status per program + rule ids + sources, needs layer, top 3 next steps,
                                dated follow-ups, client text
 engine results + services ──► data/services/recommend.py  (deterministic ranking, top 3 places, exclusions

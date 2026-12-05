@@ -21,6 +21,7 @@
 | `working_connections_child_care` | WCCC child care subsidy (DCYF), 60% state median income |
 | `apple_health_rides` | NEMT: Apple Health nonemergency rides via regional brokers (HCA) |
 | `housing_coordinated_entry` | County coordinated entry for homelessness (Commerce) |
+| `family_planning_only` | Apple Health Family Planning Only (HCA): birth control and family planning visits at or below 260% FPL for people not pregnant and not on other Apple Health; any immigration status; insured people 26 or younger can use it confidentially |
 | `cyshcn` | Children and Youth with Special Health Care Needs coordinators (DOH, local health) |
 
 ## Statuses
