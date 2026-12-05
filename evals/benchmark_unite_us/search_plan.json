@@ -1,0 +1,173 @@
+{
+ "protocol": "Searched 2026-12-04/05 UTC at https://kpd.resources.uniteus.io/ (Kaiser Permanente's public Unite Us resource directory), no login. Location = case ZIP. One Service Type filter per asked need (max 3, in the order the patient said them), default distance sort. 'raw' = rank 1 of each need's list; if fewer than 3 needs, ranks 2 and 3 of the first need's list fill the slots. 'nav' = the first card in the top 8 that matches the patient's specific need and states no requirement they clearly fail; repeats skipped; slot left empty if none. Keyword search was tried first and dropped: with distance sort it returned unrelated services, and with relevance sort it returned Oregon results.",
+ "need_to_service_type": {
+  "health_coverage": [
+   "type:Health Insurance/Benefits",
+   "type:Health Insurance/Benefits (3rd slot)"
+  ],
+  "transportation": [
+   "type:Ride Coordination"
+  ],
+  "food": [
+   "type:Food Pantry"
+  ],
+  "housing": [
+   "type:Emergency Housing",
+   "type:Housing Case Management",
+   "type:Housing Mediation & Eviction Prevention",
+   "type:Rent/Mortgage Payment Assistance"
+  ],
+  "baby_supplies": [
+   "type:Diapers/Infant Supplies"
+  ],
+  "childcare": [
+   "type:Child Care"
+  ],
+  "emotional_support": [
+   "type:Bereavement/Grief Support",
+   "type:Individual Counseling",
+   "type:Individual Counseling (3rd slot)",
+   "type:Peer Support",
+   "type:Support Groups"
+  ],
+  "utilities": [
+   "type:Utility Bill Payment Assistance"
+  ],
+  "pregnancy_and_parenting_support": [
+   "type:Family Support Home Visiting Programs",
+   "type:Pregnancy/Birthing/Postpartum Support and Infant Wellness"
+  ],
+  "time_off_work": [
+   "keyword:paid family leave (no service type exists)"
+  ],
+  "money": [
+   "type:Emergency/One-time Financial Assistance"
+  ],
+  "phone_internet": [
+   "type:Internet Access"
+  ],
+  "child_health": [
+   "type:Developmental Delay and Disability Support"
+  ]
+ },
+ "per_case": {
+  "AMB-01": [
+   "food -> type:Food Pantry",
+   "housing -> type:Housing Case Management",
+   "baby_supplies -> type:Diapers/Infant Supplies"
+  ],
+  "AMB-02": [
+   "health_coverage -> type:Health Insurance/Benefits",
+   "childcare -> type:Child Care",
+   "health_coverage -> type:Health Insurance/Benefits (3rd slot)"
+  ],
+  "AMB-03": [
+   "health_coverage -> type:Health Insurance/Benefits",
+   "transportation -> type:Ride Coordination",
+   "health_coverage -> type:Health Insurance/Benefits (3rd slot)"
+  ],
+  "AMB-04": [
+   "emotional_support -> type:Individual Counseling",
+   "utilities -> type:Utility Bill Payment Assistance",
+   "emotional_support -> type:Individual Counseling (3rd slot)"
+  ],
+  "AMB-05": [
+   "pregnancy_and_parenting_support -> type:Pregnancy/Birthing/Postpartum Support and Infant Wellness",
+   "emotional_support -> type:Individual Counseling",
+   "time_off_work -> keyword:paid family leave (no service type exists)"
+  ],
+  "AMB-06": [
+   "time_off_work -> keyword:paid family leave (no service type exists)",
+   "money -> type:Emergency/One-time Financial Assistance"
+  ],
+  "AMB-07": [
+   "baby_supplies -> type:Diapers/Infant Supplies",
+   "phone_internet -> type:Internet Access",
+   "health_coverage -> type:Health Insurance/Benefits"
+  ],
+  "AMB-08": [
+   "food -> type:Food Pantry",
+   "childcare -> type:Child Care",
+   "transportation -> type:Ride Coordination"
+  ],
+  "AMB-09": [
+   "pregnancy_and_parenting_support -> type:Family Support Home Visiting Programs",
+   "health_coverage -> type:Health Insurance/Benefits"
+  ],
+  "AMB-10": [
+   "housing -> type:Emergency Housing",
+   "emotional_support -> type:Individual Counseling"
+  ],
+  "AMB-11": [
+   "child_health -> type:Developmental Delay and Disability Support",
+   "childcare -> type:Child Care"
+  ],
+  "AMB-12": [
+   "transportation -> type:Ride Coordination",
+   "food -> type:Food Pantry",
+   "emotional_support -> type:Peer Support"
+  ],
+  "AMB-13": [
+   "childcare -> type:Child Care"
+  ],
+  "AMB-14": [
+   "emotional_support -> type:Bereavement/Grief Support",
+   "housing -> type:Rent/Mortgage Payment Assistance",
+   "money -> type:Emergency/One-time Financial Assistance"
+  ],
+  "AMB-15": [
+   "food -> type:Food Pantry",
+   "baby_supplies -> type:Diapers/Infant Supplies",
+   "health_coverage -> type:Health Insurance/Benefits"
+  ],
+  "AMB-16": [
+   "transportation -> type:Ride Coordination",
+   "food -> type:Food Pantry",
+   "pregnancy_and_parenting_support -> type:Pregnancy/Birthing/Postpartum Support and Infant Wellness"
+  ],
+  "AMB-17": [
+   "childcare -> type:Child Care",
+   "pregnancy_and_parenting_support -> type:Pregnancy/Birthing/Postpartum Support and Infant Wellness"
+  ],
+  "AMB-18": [
+   "emotional_support -> type:Individual Counseling",
+   "pregnancy_and_parenting_support -> type:Pregnancy/Birthing/Postpartum Support and Infant Wellness"
+  ],
+  "AMB-19": [
+   "health_coverage -> type:Health Insurance/Benefits",
+   "food -> type:Food Pantry"
+  ],
+  "AMB-20": [
+   "childcare -> type:Child Care",
+   "emotional_support -> type:Support Groups"
+  ],
+  "AMB-21": [
+   "housing -> type:Housing Mediation & Eviction Prevention",
+   "utilities -> type:Utility Bill Payment Assistance",
+   "money -> type:Emergency/One-time Financial Assistance"
+  ],
+  "AMB-22": [
+   "food -> type:Food Pantry",
+   "phone_internet -> type:Internet Access"
+  ],
+  "AMB-23": [
+   "food -> type:Food Pantry",
+   "transportation -> type:Ride Coordination"
+  ],
+  "AMB-24": [
+   "health_coverage -> type:Health Insurance/Benefits",
+   "phone_internet -> type:Internet Access",
+   "transportation -> type:Ride Coordination"
+  ],
+  "AMB-25": [
+   "housing -> type:Emergency Housing",
+   "food -> type:Food Pantry",
+   "health_coverage -> type:Health Insurance/Benefits"
+  ],
+  "AMB-26": [
+   "health_coverage -> type:Health Insurance/Benefits",
+   "food -> type:Food Pantry",
+   "transportation -> type:Ride Coordination"
+  ]
+ }
+}
