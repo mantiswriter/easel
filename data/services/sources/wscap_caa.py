@@ -60,7 +60,7 @@ def normalize(raw_dir):
         area = ", ".join(clean(c) for c in it.get("field_counties") or [])
         out.append(make_record(
             id=stable_id(SOURCE["id"], name),
-            name=name,
+            name=name, org=name,
             service_tags=["resource_navigation"],
             county=counties[0] if len(counties) == 1 and in_state else None,
             service_area=counties, phone=phone, url=PAGE,

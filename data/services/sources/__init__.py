@@ -14,6 +14,9 @@ ORDER = [
     "dcyf_strengthening_families",
     "wsda_efap_leads",
     "wscap_caa",
+    "dshs_dv_programs",
+    "aoc_csap",
+    "cms_rhc",
     "planned_parenthood_wa",
     "seattle_food_committee",
     "commerce_liheap",
@@ -160,4 +163,39 @@ REJECTED = [
                "Parent to Parent, Community Minded Enterprises, Living Well Kent and First Legal Clinic domains tried did not "
                "resolve; Odyssey Youth Movement domain tried did not resolve; Timberland and several other legal aid pages "
                "were not read. None added; re-try with correct URLs."},
+    {"name": "Gap-fill pass 2026-12-05: safety sources", "url": "https://www.wcsap.org/",
+     "reason": "wcsap.org now serves unrelated spam (domain no longer the coalition's site); the WCSAP program list was taken "
+               "from the Washington Courts bench guide appendix instead. OCVA crime victim directory URLs tried and DSHS DV "
+               "page node/3173 returned 404."},
+    {"name": "Gap-fill pass 2026-12-05: diaper and baby supply leads not added", "url": "",
+     "reason": "Grays Harbor County Public Health diaper bank network: only a May 2024 news post, no current program page. "
+               "Pregnancy Aid of Snohomish County (Everett, Arlington): faith-based pregnancy aid listed by the Snohomish "
+               "Health District; pending team decision on crisis pregnancy centers. Lewis County Diaper Bank (Cooks Hill), "
+               "Crossroads Resource Center and Akin Walla Walla diapers: found only in 211-derived or directory listings. "
+               "kidvantage.org, aiccinw.org, crossroadsresourcecenter.org and moseslakefoodbank.org did not resolve; "
+               "CIELO's diaper page has no readable text (script-rendered); lowercolumbiacap.org, WAGAP and PAVE pages "
+               "read do not mention diapers. Help Me Grow WA, Palouse Resources and similar directories are not used as "
+               "fact sources. firststepfamily.org has a TLS hostname mismatch (firststepfamilysupport.org used). "
+               "helpinghandoakharbor.org did not resolve."},
+    {"name": "Gap-fill pass 2026-12-05: perinatal emotional support leads not added", "url": "",
+     "reason": "Providence St. Mary Mother/Baby Support Group (Walla Walla) meets at Birthright of Walla Walla: pending team "
+               "decision on crisis pregnancy center venues. Chelan-Douglas New Parent Support Group listings on the PS-WA "
+               "calendar describe spring 2026 cohorts (out of date). Perinatal Support Washington event series last updated "
+               "2022 (Richland, Yakima, Longview, Bingen, Stevenson groups) not used without a current calendar date. Step by "
+               "Step perinatal group: no location or schedule stated. Skagit County perinatal resources PDF did not download. "
+               "Yakima: no current perinatal group found on an official page. Private therapists and directories (Zencare, "
+               "Psychology Today, PSI directory, Parent Trust search) not used."},
+    {"name": "CMS Provider of Services file (QIES, 2026 releases)", "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-hospital-non-hospital-facilities",
+     "reason": "Checked 2026-12-05: the Q3 2026 file holds only hospitals for WA (219 rows, category 01); rural health "
+               "clinics are no longer in it. Used CMS Rural Health Clinic Enrollments instead (sources/cms_rhc.py)."},
+    {"name": "Gap-fill pass 2026-12-05: community action agency housing statements not used", "url": "",
+     "reason": "Opportunity Council rental assistance is at capacity until February 2027 (not tagged). BMAC's rent help "
+               "found is SSVF (veterans only). CAC of Lewis, Mason and Thurston: Thurston rental program suspended; no "
+               "current rent program stated for Lewis or Mason. SNAP rapid rehousing is for single adults. Kitsap's "
+               "Housing Solutions Center refers to rent help rather than giving it. Skagit's winter shelters are "
+               "volunteer-run (not the agency). Pages read for CDCAC, Coastal CAP, Lower Columbia CAP and MDC state no rent "
+               "or shelter program; ncac-wa.org did not resolve."},
+    {"name": "Colfax Food Pantry (Whitman County)", "url": "",
+     "reason": "No own site found. Only a Whitman County Gazette column (April 2026) and directory listings with "
+               "conflicting hours and a closed operator (Council on Aging); not added until a current official page exists."},
 ]

@@ -201,6 +201,8 @@ _CHILD_LIMIT = re.compile(r"(?:to|until|up to)\s+(?:the|their|a)?\s*(?:child'?s?
 _DISABILITY_FAMILIES = re.compile(r"(?:parents|families) of (?:a )?(?:child|children|kids) with (?:a )?(?:disabilit|special)", re.I)
 _HOMELESS_ONLY = re.compile(r"\bfor (?:[\w-]+ ){0,4}?(?:families|people|individuals)(?: with children)? (?:facing|experiencing) homelessness", re.I)
 _HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
+_LANG_ONLY = re.compile(r"\b(Spanish|Russian|Vietnamese|Somali|Chinese|Korean|Ukrainian)-language\b")
+_DADS_ONLY = re.compile(r"\b(?:fatherhood group|group for dads|for dads-to-be and dads)\b", re.I)
 
 
 def stated_restrictions(s):
@@ -228,6 +230,11 @@ def stated_restrictions(s):
         r["pregnancy_ok"] = bool(re.search(r"pregnan", t, re.I))
     if _HEN_ONLY.search(t):
         r["hen_only"] = True  # Housing and Essential Needs referral required (DSHS incapacity criteria)
+    if _DADS_ONLY.search(t):
+        r["dads_only"] = True  # intake is for the pregnant or postpartum person
+    m = _LANG_ONLY.search(t)
+    if m:
+        r["language_only"] = m.group(1)  # e.g. a group held in Spanish
     return r
 
 
@@ -263,6 +270,14 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         return "skip", "school-based clinic, mainly for its own students"
     if lim.get("hen_only") and p.get("hen_referral") not in ("yes", True):
         return "skip", "Housing and Essential Needs clients only"
+    if lim.get("dads_only"):
+        return "skip", "group for fathers"
+    if lim.get("language_only") and (p.get("language") or "English") != lim["language_only"]:
+        return "skip", f"held in {lim['language_only']}"
+    if (s.get("attributes") or {}).get("dshs_category") == "Culturally and Community Specific":
+        # DSHS lists these DV programs for particular communities (e.g. Deaf survivors, one immigrant community);
+        # intake does not ask which community a person belongs to, so a navigator offers them by hand.
+        return "skip", "culturally specific program; offered by a navigator"
     tags = set(s["service_tags"])
     for t, why in NOT_SCREENED_TAGS.items():
         if t in tags and not (tags - set(NOT_SCREENED_TAGS) - {"head_start", "early_head_start"}):

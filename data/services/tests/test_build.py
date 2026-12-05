@@ -209,6 +209,33 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertTrue(all({"program_id": "nurse_family_partnership", "relation": "delivers"} in r["programs"]
                             for r in nfp))
 
+    def test_aoc_csap(self):
+        sa = {r["name"]: r for r in self.ids("aoc_csap")}
+        self.assertFalse([n for n in sa if "Tribe" in n or n == "Lummi Nation" or "Oasis" in n])
+        rr = sa["Rural Resources Victim Services"]
+        self.assertEqual((rr["service_area"], rr["phone"]), (["Ferry", "Lincoln", "Stevens"], "(509) 684-6139"))
+        self.assertTrue(all(r["address"] is None and r["service_tags"] == ["sexual_assault"] for r in sa.values()))
+
+    def test_dshs_dv_programs(self):
+        dv = self.ids("dshs_dv_programs")
+        names = {r["name"] for r in dv}
+        self.assertNotIn("Samish Social Services", names)  # tribal: link-only, left out
+        self.assertNotIn("Lummi Victims of Crime", names)
+        self.assertTrue(all(r["address"] is None and r["service_tags"] == ["domestic_violence"] for r in dv))
+        lw = next(r for r in dv if r["name"] == "LifeWire")
+        self.assertEqual((lw["phone"], lw["city"], lw["attributes"]["office_phone"]), ("(425) 746-1940", "Bellevue", "(425) 562-8840"))
+        mother_africa = next(r for r in dv if r["name"] == "Mother Africa")
+        self.assertEqual(mother_africa["attributes"]["dshs_category"], "Culturally and Community Specific")
+
+    def test_cms_rhc(self):
+        rhc = {r["city"]: r for r in self.ids("cms_rhc")}
+        self.assertEqual((rhc["Dayton"]["county"], rhc["Dayton"]["service_tags"]), ("Columbia", ["primary_care"]))
+        # Pomeroy's ZIP is 89% Garfield (Columbia 9.7%): under the 90% rule the county is not set; the area keeps
+        # each county with at least 10% of the ZIP's land.
+        self.assertIsNone(rhc["Pomeroy"]["county"])
+        self.assertEqual(rhc["Pomeroy"]["service_area"], ["Garfield"])
+        self.assertEqual(rhc["Sunnyside"]["service_area"], ["Benton", "Yakima"])
+
     def test_wscap_caa(self):
         caa = {r["name"]: r for r in self.ids("wscap_caa")}
         self.assertNotIn("Seattle Conservation Corps (City of Seattle)", caa)

@@ -332,11 +332,24 @@ class TestRecommend(unittest.TestCase):
         self.assertEqual(name_site("Community Youth Services - Youth & Young Adults to Age 24"), {"age": (0.0, 24.0)})
         self.assertEqual(name_site("VOA - Youth & Young Adult Singles and Families with or without Children"), {})
         self.assertEqual(name_site("Share and Care House - HEN Clients Only"), {"hen_only": True})
+        self.assertEqual(name_site("Fatherhood Group / Grupo para Papás (Benton-Franklin Health District)"), {"dads_only": True})
+        x = site("x", ["peer_support"]); x["name"] = "Mamás Unidas"; x["eligibility_notes"] = "Spanish-language support group for moms."
+        self.assertEqual(rc.stated_restrictions(x), {"language_only": "Spanish"})
         y = site("young", ["coordinated_entry"])
         y["name"] = "Young Adults (Non-Parenting) between 17.5 and 24 years old"
         services = self.services + [y]
         p = persona(help_wanted="housing", HOUSING_status="eligible_now", age="22", pregnancy_status="pregnant")
         self.assertNotIn("young", [t["service_id"] for t in rc.recommend(p, services, rc.Places(services))["top"]])
+
+    def test_culturally_specific_dv_not_auto_offered(self):
+        dv = site("dv_cs", ["domestic_violence"])
+        dv["attributes"] = {"dshs_category": "Culturally and Community Specific"}
+        dv2 = site("dv_gen", ["domestic_violence"])
+        services = self.services + [dv, dv2]
+        p = persona(help_wanted="safety", pregnancy_status="pregnant")
+        top = [t["service_id"] for t in rc.recommend(p, services, rc.Places(services))["top"]]
+        self.assertNotIn("dv_cs", top)
+        self.assertIn("dv_gen", top)
 
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)
