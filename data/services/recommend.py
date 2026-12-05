@@ -70,16 +70,23 @@ NEED_TAGS = {
     "childcare": {"child_care_center", "infant_care"},
     "child_health": {"health_center", "primary_care"},
     "money": {"rent_utility_help"},
+    "utilities": {"energy_assistance", "rent_utility_help"},
     "housing": {"rent_utility_help", "emergency_shelter"},
     "safety": {"domestic_violence", "sexual_assault"},
 }
+# Sites that deliver a program the engine links to several needs still serve only these needs (a LIHEAP agency
+# pays heating bills, it does not solve housing; Lifeline is a phone/internet discount, not utility help).
+TAG_NEEDS = {"energy_assistance": {"utilities"}, "phone_internet_help": {"phone_internet"},
+             "paid_leave": {"time_off_work", "money"}, "benefits_office": {"money", "food"}}
+# A benefits office is where you apply; skip programs the person already receives (current_benefits values).
+RECEIVING = {"snap": "basic_food", "tanf": "tanf"}
 # Survivor services are suggested only when the person's own answers raise safety (never as a generic match).
 SENSITIVE_TAGS = {"domestic_violence", "sexual_assault"}
 # Treatment programs are suggested only when the person's answers mention substance use.
 SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program"}
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
-GATED_TAGS = {"wic_clinic": "wic", "nemt_broker": "apple_health_rides", "coordinated_entry": "housing_coordinated_entry",
+GATED_TAGS = {"wic_clinic": "wic", "paid_leave": "paid_family_leave", "phone_internet_help": "lifeline", "nemt_broker": "apple_health_rides", "coordinated_entry": "housing_coordinated_entry",
               "early_head_start": "early_head_start"}
 # Needs a status we don't screen for. Tribal programs stay link-level (data sovereignty).
 NOT_SCREENED_TAGS = {"aian_head_start": "Tribal Head Start: eligibility set by the tribe; link only",
@@ -193,12 +200,18 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     open_tags = tags - set(GATED_TAGS) - {"head_start", "statewide"}
     if gated and not open_tags and all(statuses[g]["status"] == "not_eligible" for g in gated):
         return "excluded", [statuses[g] for g in gated]
+    if "benefits_office" in tags:
+        have = {RECEIVING[b] for b in lst(p.get("current_benefits")) if b in RECEIVING}
+        statuses = {pid: v for pid, v in statuses.items() if pid not in have}
     # needs met
     met = []
     for n in asked | screened | implied:
         if any(pid in NEED_PROGRAMS[n] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
                for pid in statuses) or (NEED_TAGS.get(n, set()) & tags):
             met.append(n)
+    limits = [TAG_NEEDS[t] for t in tags if t in TAG_NEEDS]
+    if limits:
+        met = [n for n in met if n in set().union(*limits)]
     if not met:
         return "skip", "meets none of this person's needs"
     best = max((STATUS_POINTS.get(v["status"], 0) for v in statuses.values()), default=0)

@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T02:35:25+00:00",
- "total_records": 3872,
+ "built_at": "2026-12-05T02:35:50+00:00",
+ "total_records": 3955,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -102,6 +102,33 @@
    "warnings": 49
   },
   {
+   "id": "commerce_liheap",
+   "status": "PASS",
+   "build_status": "ok",
+   "normalized": 30,
+   "kept": 30,
+   "errors": 0,
+   "warnings": 23
+  },
+  {
+   "id": "dshs_cso",
+   "status": "PASS",
+   "build_status": "ok",
+   "normalized": 51,
+   "kept": 51,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "id": "statewide_lines",
+   "status": "PASS",
+   "build_status": "ok",
+   "normalized": 2,
+   "kept": 2,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
@@ -112,12 +139,12 @@
   }
  ],
  "issue_counts": {
-  "warning:no_coords": 943,
+  "warning:no_coords": 966,
   "warning:no_county": 8,
   "warning:stale_source": 467
  },
  "fetch_errors": {},
- "possible_duplicates": 692,
+ "possible_duplicates": 698,
  "per_program": {
   "working_connections_child_care": 1886,
   "apple_health_pregnancy": 446,
@@ -125,8 +152,13 @@
   "wic": 210,
   "early_head_start": 104,
   "housing_coordinated_entry": 96,
+  "basic_food": 54,
+  "tanf": 51,
+  "pregnant_women_assistance": 51,
   "apple_health_rides": 39,
-  "basic_food": 3,
+  "liheap": 30,
+  "paid_family_leave": 1,
+  "lifeline": 1,
   "perinatal_support_wa": 1,
   "diaper_program": 1
  },
@@ -146,26 +178,30 @@
   "pregnant_postpartum_program": 85,
   "birth_center": 69,
   "doula": 62,
+  "benefits_office": 51,
   "lactation": 50,
   "nemt_broker": 39,
   "food_bank": 38,
   "migrant_seasonal_head_start": 30,
+  "energy_assistance": 30,
   "aian_head_start": 27,
   "mutual_aid": 10,
   "parenting_support": 10,
   "mental_health": 10,
   "domestic_violence": 8,
   "resource_navigation": 7,
+  "statewide": 6,
   "emergency_shelter": 6,
   "community_fridge": 5,
   "meal_program": 5,
-  "statewide": 4,
   "rent_utility_help": 4,
   "perinatal_mental_health": 3,
   "peer_support": 3,
   "free_store": 3,
   "baby_supplies": 3,
   "diaper_bank": 2,
+  "paid_leave": 1,
+  "phone_internet_help": 1,
   "sexual_assault": 1,
   "family_planning": 1,
   "pregnancy_testing": 1,
@@ -173,16 +209,16 @@
   "legal_aid": 1
  },
  "field_coverage": {
-  "lat": 2871,
-  "languages": 73,
-  "hours": 478,
-  "modality": 3869,
+  "lat": 2922,
+  "languages": 74,
+  "hours": 544,
+  "modality": 3952,
   "fit_tags": 9,
   "access_mode": 24,
-  "cost": 750,
+  "cost": 803,
   "id_required": 12,
   "transit_access": 0,
-  "waitlist_status": 0,
+  "waitlist_status": 3,
   "accepts_apple_health": 79,
   "community_feedback": 0
  },
@@ -192,33 +228,33 @@
   "rejected": [],
   "rejected_count": 0,
   "coverage_before": {
-   "cost": 745,
+   "cost": 798,
    "access_mode": 17,
    "id_required": 3,
-   "languages": 68,
+   "languages": 69,
    "populations_served": 0,
    "eligibility_requirements": 0,
-   "hours": 459,
+   "hours": 525,
    "fit_tags": 4,
-   "waitlist_status": 0
+   "waitlist_status": 3
   },
   "coverage_after": {
-   "cost": 750,
+   "cost": 803,
    "access_mode": 24,
    "id_required": 12,
-   "languages": 73,
+   "languages": 74,
    "populations_served": 30,
    "eligibility_requirements": 34,
-   "hours": 478,
+   "hours": 544,
    "fit_tags": 9,
-   "waitlist_status": 0
+   "waitlist_status": 3
   }
  },
- "burden_score_mean": 3.1,
+ "burden_score_mean": 3.5,
  "badges": {
-  "Free or sliding fee": 750,
-  "Can start by phone": 57,
-  "Evening or weekend hours": 20,
+  "Free or sliding fee": 803,
+  "Can start by phone": 140,
+  "Evening or weekend hours": 23,
   "Walk-in, no appointment": 16,
   "No ID needed": 11
  },

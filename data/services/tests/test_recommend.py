@@ -148,6 +148,29 @@ class TestRecommend(unittest.TestCase):
         r = rc.recommend(persona(help_wanted="housing", risk_factors="intimate_partner_violence"), services, places)
         self.assertEqual(r["top"][0]["service_id"], "dv")
 
+    def test_gap_sites_serve_only_their_own_need(self):
+        line = lambda i, tags, progs: make_record(  # noqa: E731
+            id=i, name=i, service_tags=tags, programs=progs, service_area=["statewide"], phone="(800) 555-0101",
+            modality=["phone"], source_id="t", source_name="t", source_publisher="t", source_url="https://example.org",
+            retrieved_at="2026-12-04", license="x")
+        services = self.services + [
+            line("lifeline", ["phone_internet_help", "statewide"], [prog("lifeline", "enrollment_help")]),
+            site("liheap", ["energy_assistance"], programs=[prog("liheap", "delivers")]),
+            line("pfml", ["paid_leave", "statewide"], [prog("paid_family_leave", "delivers")]),
+            site("cso", ["benefits_office"], programs=[prog("tanf", "delivers"), prog("basic_food", "delivers")])]
+        places = rc.Places(services)
+        p = persona(help_wanted="utilities;housing", LIFELINE_status="eligible_now", LIHEAP_status="likely_fit")
+        top = {t["service_id"]: t["needs_met"] for t in rc.recommend(p, services, places)["top"]}
+        self.assertEqual(top.get("liheap"), ["utilities"])     # energy help is not housing help
+        self.assertNotIn("utilities", top.get("lifeline", []))  # a phone discount is not utility help
+        r = rc.recommend(persona(help_wanted="time_off_work"), services, places)
+        self.assertNotIn("pfml", [t["service_id"] for t in r["top"]])
+        self.assertIn("paid_family_leave", [e["program"] for e in r["excluded"]])
+        p = persona(help_wanted="food", BF_status="eligible_now")
+        self.assertIn("cso", [t["service_id"] for t in rc.recommend(p, services, places)["top"]])
+        p["current_benefits"] = "snap"                          # already on Basic Food: nothing to apply for here
+        self.assertNotIn("cso", [t["service_id"] for t in rc.recommend(p, services, places)["top"]])
+
     def test_treatment_only_with_substance_use(self):
         sud = site("sud", ["substance_use_treatment", "perinatal_mental_health"])
         services = self.services + [sud]

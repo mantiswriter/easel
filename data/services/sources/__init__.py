@@ -12,6 +12,9 @@ ORDER = [
     "hca_nemt_brokers",
     "planned_parenthood_wa",
     "seattle_food_committee",
+    "commerce_liheap",
+    "dshs_cso",
+    "statewide_lines",
     "curated",
 ]
 
@@ -96,4 +99,20 @@ REJECTED = [
                "Port Gamble S'Klallam Tribe stays link-only (tribal data sovereignty)."},
     {"name": "WA DOH Health Care Provider Credential Data (data.wa.gov qxh8-f4bd)", "url": "https://data.wa.gov/d/qxh8-f4bd",
      "reason": "Individual licensees (names, credential status), not service locations. Privacy risk, little value."},
+    {"name": "Weatherization-only rows in Commerce's LIHEAP county table (King County Housing Authority, Seattle Office of "
+             "Housing, Housing Authority of Skagit County)", "url": "https://www.commerce.wa.gov/community-opportunities/liheap/",
+     "reason": "Checked 2026-12-05: each page offers home weatherization or repair only, no help paying energy bills. "
+               "Not tagged energy_assistance; the county's bill-help agency is listed instead."},
+    {"name": "DCYF child care primary contact phone (data.wa.gov was8-3ni8, primarycontactphonenumber)", "url": "https://data.wa.gov/d/was8-3ni8",
+     "reason": "Only 252 of 2,543 licenses have it (checked 2026-12-05), and it belongs to a named contact person whose name we "
+               "drop for privacy, so it may be a personal number. Not used; rows link to findchildcarewa.org instead."},
+    {"name": "Hours for WIC clinics, Head Start, NPPES, coordinated entry, FindTreatment.gov and Apple Health ride brokers", "url": "",
+     "reason": "Checked 2026-12-05: none of these official sources publishes opening hours (WIC GIS 'Additional_Info' holds site "
+               "names only; HCA's broker table and helpmegrowwa.org/hotline and perinatalsupport.org give no hours). Hours stay "
+               "blank rather than guessed."},
+    {"name": "DSHS Telecommunication Equipment Distribution (free phones for Deaf, hard of hearing, speech disability)", "url": "https://www.dshs.wa.gov/altsa/odhh",
+     "reason": "Pending: the program page link found (dshs.wa.gov/node/6310) now opens an unrelated letter after the DSHS site "
+               "move; add from ODHH's current page once found."},
+    {"name": "DSHS Community Services Office outstations at tribal facilities (11 of 62 offices)", "url": "https://www.dshs.wa.gov/office-locations",
+     "reason": "Left out to follow our link-only rule for tribal services; DSHS's own locator lists them."},
 ]

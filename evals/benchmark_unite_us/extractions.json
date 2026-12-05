@@ -1,0 +1,3271 @@
+[
+ {
+  "case_id": "AMB-01",
+  "place": "Seattle (Rainier Valley)",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "Somali",
+    "quote": "She prefers someone who speaks Somali",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "help_wanted": {
+    "value": "food;housing;baby_supplies",
+    "quote": "she asks if there is help with food and a place to live",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "She is 31 weeks now.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-02-05",
+    "quote": "She is 31 weeks now.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "Her husband drives for a delivery app",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "children_ages": {
+    "value": "2;5;8;11",
+    "quote": "ages 2, 5, 8 and 11",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "1800",
+    "quote": "maybe 1,800 dollars a month",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "income_other_monthly": {
+    "value": "",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "hvs_worried_food": {
+    "value": "often",
+    "quote": "often the food runs out before the end of the month",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_food_ran_out": {
+    "value": "often",
+    "quote": "often the food runs out before the end of the month",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "doubled_up",
+    "quote": "She lives with her sister's family right now",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "transport_barrier": {
+    "value": "no",
+    "quote": "She takes the bus. With the children it is hard but she comes.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "current_benefits": {
+    "value": "medicaid;snap",
+    "quote": "The EBT is not enough with the children.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "medicaid",
+    "quote": "You have Apple Health, right?",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "risk_factors": {
+    "value": "hypertension;high_risk_pregnancy",
+    "quote": "Your blood pressure is up again today, 142 over 92.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "her four children",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "36",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "public_transit",
+    "quote": "She takes the bus.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "safety": {
+    "value": "women_only_staff",
+    "quote": "and a woman",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "zip": {
+    "value": "98118",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "King",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "in person or phone with Somali-speaking woman",
+   "identity": "Somali-speaking; female staff",
+   "age_note": "age from chart, 36"
+  }
+ },
+ {
+  "case_id": "AMB-02",
+  "place": "Yakima",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "Spanish",
+    "quote": "Buenas tardes. I'll use the interpreter phone",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "health_coverage;childcare",
+    "quote": "She wants to know if she still has insurance. And she needs child care",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "postpartum",
+    "quote": "eight weeks old, born October 9",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "birth_date": {
+    "value": "2026-10-09",
+    "quote": "born October 9",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "Her husband and three other kids",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "0;4;9;13",
+    "quote": "three other kids, 4, 9 and 13",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "2200",
+    "quote": "now maybe 2,200 a month",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_worried_food": {
+    "value": "sometimes",
+    "quote": "Sometimes it is tight, sometimes they worry.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "hvs_food_ran_out": {
+    "value": "sometimes",
+    "quote": "Sometimes it is tight",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport_barrier": {
+    "value": "yes",
+    "quote": "They have one car, the husband takes it.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "current_benefits": {
+    "value": "wic;medicaid",
+    "quote": "The kids have WIC and Apple Health.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "insurance": {
+    "value": "not_sure",
+    "quote": "her Apple Health for pregnancy ended, she thinks",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "infant_insurance": {
+    "value": "medicaid",
+    "quote": "The kids have WIC and Apple Health.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": "she wants to go back to work packing in the spring",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "breastfeeding": {
+    "value": "yes",
+    "quote": "She is breastfeeding.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "three other kids",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "diabetes",
+    "quote": "She has diabetes from before, type 2.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "38",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "immigration_status": {
+    "value": "undocumented",
+    "quote": "she does not have papers",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "rideshare",
+    "quote": "They have one car, the husband takes it.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98902",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Yakima",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "in person, Spanish",
+   "identity": "Spanish-speaking; mixed-status family"
+  }
+ },
+ {
+  "case_id": "AMB-03",
+  "place": "Spokane (Northeast)",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "health_coverage;transportation",
+    "quote": "Insurance, for sure. And getting to appointments.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "So the test was positive.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-07-03",
+    "quote": "September 26th, I think.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "1",
+    "quote": "Just me.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "",
+    "quote": "Just me.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "1600",
+    "quote": "I make maybe 1,600 a month.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "income_other_monthly": {
+    "value": "0",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport_barrier": {
+    "value": "yes",
+    "quote": "I missed my last appointment because the bus didn't come.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "insurance": {
+    "value": "none",
+    "quote": "No. I work at a grocery store",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "part_time",
+    "quote": "like 25 hours a week",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "hours_worked_last_12mo": {
+    "value": "1300",
+    "quote": "like 25 hours a week",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "TRUE",
+    "quote": "Yeah.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "24",
+    "quote": "I'm 24",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "transport": {
+    "value": "public_transit",
+    "quote": "the bus didn't come",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "zip": {
+    "value": "99207",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Spokane",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "any",
+   "identity": ""
+  }
+ },
+ {
+  "case_id": "AMB-04",
+  "place": "Omak (rural Okanogan)",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "emotional_support;utilities",
+    "quote": "The electric bill.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "pregnancy_status": {
+    "value": "postpartum",
+    "quote": "Five months, yeah. Born in late June.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "birth_date": {
+    "value": "2026-06-28",
+    "quote": "Born in late June.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "My husband, the baby, and our other three",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "0;3;7;10",
+    "quote": "they're 3, 7 and 10",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "3400",
+    "quote": "about 3,400 a month",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport_barrier": {
+    "value": "no",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "current_benefits": {
+    "value": "medicaid",
+    "quote": "The kids do. I had it for pregnancy.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "medicaid",
+    "quote": "I had it for pregnancy.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "infant_insurance": {
+    "value": "medicaid",
+    "quote": "The kids do.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "our other three",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "perinatal_mental_health",
+    "quote": "Your screening score today is 17",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "35",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "car",
+    "quote": "I can't drive to Wenatchee every week.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98841",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Okanogan",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "phone only (poor internet, long drive)",
+   "identity": ""
+  }
+ },
+ {
+  "case_id": "AMB-05",
+  "place": "Tacoma",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "pregnancy_and_parenting_support;emotional_support;time_off_work",
+    "quote": "We want a birth class and maybe a doula",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "you're about 20 weeks?",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-04-20",
+    "quote": "Due in late April.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "this is my wife, Sam",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "income_earned_monthly": {
+    "value": "7500",
+    "quote": "about 7,500 a month between us",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": "We're okay money-wise",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "private",
+    "quote": "I'm on Sam's plan through her job at the port.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "self_employed",
+    "quote": "I'm a freelance designer",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pfml_self_employed_opt_in": {
+    "value": "not_sure",
+    "quote": "I don't know if I can get paid leave.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "TRUE",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "risk_factors": {
+    "value": "perinatal_mental_health",
+    "quote": "Anxiety, yeah.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "29",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "lgbtq_affirming": {
+    "value": "required",
+    "quote": "where we don't have to explain ourselves",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "transport": {
+    "value": "car",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98405",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Pierce",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "in person class; telehealth therapy OK",
+   "identity": "LGBTQ+ couple; affirming providers required"
+  }
+ },
+ {
+  "case_id": "AMB-06",
+  "place": "Kent",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "Vietnamese",
+    "quote": "She prefers Vietnamese.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "help_wanted": {
+    "value": "time_off_work;money",
+    "quote": "Time off after the baby, and money if she cannot work.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "You're 27 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-03-01",
+    "quote": "You're 27 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "She owns it with her husband.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "6;12;15",
+    "quote": "She has three kids, 6, 12 and 15.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "5000",
+    "quote": "about 5,000 a month for the family after the costs",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "private",
+    "quote": "They bought a plan from the exchange.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "self_employed",
+    "quote": "she is self-employed",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pfml_self_employed_opt_in": {
+    "value": "no",
+    "quote": "She never signed up for anything like that",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "She has three kids",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "gestational_diabetes;high_risk_pregnancy",
+    "quote": "Because you're 40 and with the diabetes",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "40",
+    "quote": "Because you're 40",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "transport": {
+    "value": "car",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98032",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "King",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "in person or phone, Vietnamese",
+   "identity": "Vietnamese-speaking small-business owner"
+  }
+ },
+ {
+  "case_id": "AMB-07",
+  "place": "Everett",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "Russian",
+    "quote": "she says Ukrainian or Russian is fine",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "baby_supplies;phone_internet;health_coverage",
+    "quote": "She asks for diapers and help with the phone.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "postpartum",
+    "quote": "Your baby is three weeks old.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "birth_date": {
+    "value": "2026-11-13",
+    "quote": "Your baby is three weeks old.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "her husband and their daughter",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "0;6",
+    "quote": "she is 6",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "2900",
+    "quote": "He works at a warehouse, 2,900 a month.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "current_benefits": {
+    "value": "medicaid",
+    "quote": "She had Apple Health for the pregnancy.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "medicaid",
+    "quote": "She had Apple Health for the pregnancy.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "infant_insurance": {
+    "value": "not_sure",
+    "quote": "She does not know if the baby is enrolled.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "breastfeeding": {
+    "value": "yes",
+    "quote": "She is breastfeeding",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "their daughter, she is 6",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "31",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "immigration_status": {
+    "value": "other_lawfully_present",
+    "quote": "They came in 2023 with U4U, parole.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "public_transit",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98201",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Snohomish",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "Wi-Fi only; no cell plan, so callbacks are hard",
+   "identity": "Ukrainian/Russian-speaking; humanitarian parolee"
+  }
+ },
+ {
+  "case_id": "AMB-08",
+  "place": "Pasco",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "Spanish",
+    "quote": "Se\u00f1ora",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "food;childcare;transportation",
+    "quote": "Food, and child care for the 3-year-old so she can rest. And rides to the doctor.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "You're 22 weeks",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-04-06",
+    "quote": "You're 22 weeks",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "Her husband works at the potato plant",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "children_ages": {
+    "value": "3;6;9;12;16",
+    "quote": "The kids are 3, 6, 9, 12 and 16.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "3100",
+    "quote": "3,100 a month",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "hvs_worried_food": {
+    "value": "often",
+    "quote": "it often runs out in the third week",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_food_ran_out": {
+    "value": "often",
+    "quote": "it often runs out in the third week",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport_barrier": {
+    "value": "yes",
+    "quote": "Sometimes she has no ride.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "current_benefits": {
+    "value": "snap;medicaid",
+    "quote": "They get Basic Food.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "medicaid",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": "She stays home with the little ones.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "this is her sixth baby",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "asthma;hypertension;high_risk_pregnancy",
+    "quote": "the asthma is worse",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "41",
+    "quote": "you're 41",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "transport": {
+    "value": "rideshare",
+    "quote": "Her oldest drove her",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "99301",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Franklin",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "in person, Spanish",
+   "identity": "Spanish-speaking farmworker family"
+  }
+ },
+ {
+  "case_id": "AMB-09",
+  "place": "Bellingham",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "pregnancy_and_parenting_support;health_coverage",
+    "quote": "That would be really nice actually.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "about 14 weeks along",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-06-06",
+    "quote": "about 14 weeks along",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "with my mom and my little brother",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "12",
+    "quote": "he's 12",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "4200",
+    "quote": "I make about 4,200 a month.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": "Yeah, with my mom",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "insurance": {
+    "value": "private",
+    "quote": "Kayla's on my insurance until she's 26.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "student",
+    "quote": "I'm doing community college part-time.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "first_pregnancy": {
+    "value": "TRUE",
+    "quote": "I don't know anything about babies.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "risk_factors": {
+    "value": "",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "age": {
+    "value": "19",
+    "quote": "You're 19",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "minor_lives_with_parents": {
+    "value": "",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "car",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98225",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Whatcom",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "home visits welcome",
+   "identity": "young first-time parent; wants confidentiality from parent"
+  }
+ },
+ {
+  "case_id": "AMB-10",
+  "place": "Seattle (Central District)",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "housing;emotional_support",
+    "quote": "Somewhere safe to stay that he can't find.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "postpartum",
+    "quote": "Born September 10th.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "birth_date": {
+    "value": "2026-09-10",
+    "quote": "Born September 10th.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "adults_in_household": {
+    "value": "1",
+    "quote": "me and the kids",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "0;4",
+    "quote": "And my son is 4.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "0",
+    "quote": "I stopped when I left",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "income_other_monthly": {
+    "value": "0",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "hotel_motel",
+    "quote": "We're at a motel on Aurora",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "current_benefits": {
+    "value": "medicaid",
+    "quote": "Yes, me and both kids.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "insurance": {
+    "value": "medicaid",
+    "quote": "Yes, me and both kids.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "infant_insurance": {
+    "value": "medicaid",
+    "quote": "Yes, me and both kids.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": "I stopped when I left",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "my son is 4",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "intimate_partner_violence;perinatal_mental_health",
+    "quote": "It was bad in October. That's when I left.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "age": {
+    "value": "33",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "safety": {
+    "value": "confidential_address",
+    "quote": "We'll keep your address out of anything we send.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "transport": {
+    "value": "public_transit",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98144",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "King",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "phone or in person; must not be traceable",
+   "identity": "IPV survivor; confidential address"
+  }
+ },
+ {
+  "case_id": "AMB-11",
+  "place": "Wenatchee",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "Spanish",
+    "quote": "Hola.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "child_health;childcare",
+    "quote": "Someone who helps with Mateo's appointments and therapies.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "postpartum",
+    "quote": "he is six months, born in June",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "birth_date": {
+    "value": "2026-06-04",
+    "quote": "born in June",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "Her husband drives",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "0;5;8;14",
+    "quote": "three girls, 5, 8 and 14",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "3800",
+    "quote": "Her husband makes 3,800",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "current_benefits": {
+    "value": "medicaid",
+    "quote": "The baby and the kids yes.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "insurance": {
+    "value": "private",
+    "quote": "She has insurance from her job",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "infant_insurance": {
+    "value": "medicaid",
+    "quote": "The baby and the kids yes.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "full_time",
+    "quote": "she was making 2,400 at the clinic before",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hours_worked_last_12mo": {
+    "value": "1500",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "child_special_health_needs": {
+    "value": "yes",
+    "quote": "He has Down syndrome",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "three girls",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "diabetes",
+    "quote": "Your A1c was 8.1.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "37",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "car",
+    "quote": "Her husband drives",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "zip": {
+    "value": "98801",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Chelan",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "in person or phone, Spanish",
+   "identity": "Spanish-speaking; child with complex medical needs"
+  }
+ },
+ {
+  "case_id": "AMB-12",
+  "place": "Aberdeen (Grays Harbor)",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "transportation;food;emotional_support",
+    "quote": "A ride to these appointments. Food.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "You're 18 weeks now.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-05-07",
+    "quote": "You're 18 weeks now.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "1",
+    "quote": "Just us three.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "7;9",
+    "quote": "They're 7 and 9",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "900",
+    "quote": "maybe 900 a month",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "income_other_monthly": {
+    "value": "0",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "hvs_worried_food": {
+    "value": "sometimes",
+    "quote": "Sometimes it runs out.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_food_ran_out": {
+    "value": "sometimes",
+    "quote": "Sometimes it runs out.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": "I rent a room in a house.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "transport_barrier": {
+    "value": "yes",
+    "quote": "I almost didn't make it.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "current_benefits": {
+    "value": "snap;medicaid",
+    "quote": "I get Basic Food, 600",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "medicaid",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "self_employed",
+    "quote": "I clean houses, cash",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "They're 7 and 9",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "substance_use",
+    "quote": "How's the Suboxone going?",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "34",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "public_transit",
+    "quote": "Walked to the bus, two buses.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "zip": {
+    "value": "98520",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Grays Harbor",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "in person or phone; peer support in recovery",
+   "identity": "parent in recovery (MOUD)"
+  }
+ },
+ {
+  "case_id": "AMB-13",
+  "place": "Vancouver",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "childcare",
+    "quote": "Just the child care.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "postpartum",
+    "quote": "Six weeks postpartum",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "birth_date": {
+    "value": "2026-10-23",
+    "quote": "Six weeks postpartum",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "My husband and the baby.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "0",
+    "quote": "Just the three of us.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "9800",
+    "quote": "We make about 9,800 together.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": "we're okay otherwise",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "private",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "infant_insurance": {
+    "value": "private",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "full_time",
+    "quote": "I'm a full-time accountant",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "hours_worked_last_12mo": {
+    "value": "2080",
+    "quote": "I've been there four years",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "current_benefits": {
+    "value": "",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "TRUE",
+    "quote": "Just the three of us.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "age": {
+    "value": "28",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "car",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98661",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Clark",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "any",
+   "identity": ""
+  }
+ },
+ {
+  "case_id": "AMB-14",
+  "place": "Spokane Valley",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "emotional_support;housing;money",
+    "quote": "Talking to someone. Maybe a group for, you know, loss.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnancy_ended_no_birth",
+    "quote": "It was at 11 weeks, October 1st.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_end_date": {
+    "value": "2026-10-01",
+    "quote": "October 1st",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "adults_in_household": {
+    "value": "1",
+    "quote": "My three",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "children_ages": {
+    "value": "8;10;15",
+    "quote": "they're 8, 10 and 15",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "2600",
+    "quote": "I work at a call center, 2,600.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_other_monthly": {
+    "value": "500",
+    "quote": "Their dad pays some support, 500.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "at_risk",
+    "quote": "I'm behind on rent, they gave me a notice.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "insurance": {
+    "value": "private",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "full_time",
+    "quote": "I work at a call center",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hours_worked_last_12mo": {
+    "value": "1900",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "My three",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "hypertension;perinatal_mental_health",
+    "quote": "I'm back on lisinopril.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "39",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "car",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "99216",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Spokane",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "group or phone",
+   "identity": "pregnancy loss"
+  }
+ },
+ {
+  "case_id": "AMB-15",
+  "place": "Olympia",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "food;baby_supplies;health_coverage",
+    "quote": "Diapers, food, everything.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "You're 12 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-06-18",
+    "quote": "You're 12 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "expected_babies": {
+    "value": "2",
+    "quote": "So, two heartbeats. Twins!",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "I live with my partner",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "income_earned_monthly": {
+    "value": "1900",
+    "quote": "like 1,900 a month",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "income_other_monthly": {
+    "value": "0",
+    "quote": "that goes to tuition",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_worried_food": {
+    "value": "sometimes",
+    "quote": "Sometimes we worry about it.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "hvs_food_ran_out": {
+    "value": "sometimes",
+    "quote": "We skip meals sometimes at the end of the month.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "other",
+    "quote": "I have the student health plan.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "student",
+    "quote": "I'm a full-time student",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "current_benefits": {
+    "value": "",
+    "quote": "No.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "first_pregnancy": {
+    "value": "TRUE",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "age": {
+    "value": "23",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "public_transit",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98501",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Thurston",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "any",
+   "identity": "student"
+  }
+ },
+ {
+  "case_id": "AMB-16",
+  "place": "Toppenish (Yakama Nation area)",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "transportation;food;pregnancy_and_parenting_support",
+    "quote": "Rides, for sure. Food.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "You're 25 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-03-19",
+    "quote": "You're 25 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "Me, my mom, and my three",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "4;8;11",
+    "quote": "4, 8 and 11",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "2300",
+    "quote": "like 2,300 a month",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "income_other_monthly": {
+    "value": "",
+    "quote": "My mom gets SSI.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_worried_food": {
+    "value": "sometimes",
+    "quote": "Sometimes it runs out",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_food_ran_out": {
+    "value": "sometimes",
+    "quote": "Sometimes it runs out before the end of the month.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport_barrier": {
+    "value": "yes",
+    "quote": "My car's been broken two months.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "current_benefits": {
+    "value": "ssi",
+    "quote": "My mom gets SSI.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "insurance": {
+    "value": "medicaid",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "part_time",
+    "quote": "I work at the casino, 30 hours",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "hours_worked_last_12mo": {
+    "value": "1560",
+    "quote": "30 hours",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "my three",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "diabetes;high_risk_pregnancy",
+    "quote": "I've had diabetes since my last pregnancy",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "35",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "rideshare",
+    "quote": "My cousin drives me when she can.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98948",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Yakima",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "in person, rural; 20 miles from clinic",
+   "identity": "enrolled Yakama member; wants Native doula / community-based"
+  }
+ },
+ {
+  "case_id": "AMB-17",
+  "place": "Federal Way",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "Tagalog",
+    "quote": "I'm more comfortable in Tagalog",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "help_wanted": {
+    "value": "childcare;pregnancy_and_parenting_support",
+    "quote": "Help with breastfeeding at work, a pump maybe. And child care for the other days.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "postpartum",
+    "quote": "Born October 1st.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "birth_date": {
+    "value": "2026-10-01",
+    "quote": "Born October 1st.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "adults_in_household": {
+    "value": "3",
+    "quote": "My mother-in-law",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "children_ages": {
+    "value": "0;7;10",
+    "quote": "My other kids are 7 and 10",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "6000",
+    "quote": "about 6,000 together",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "private",
+    "quote": "We have insurance through my job.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "infant_insurance": {
+    "value": "private",
+    "quote": "We have insurance through my job.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "full_time",
+    "quote": "Twelve hours.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hours_worked_last_12mo": {
+    "value": "1800",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "breastfeeding": {
+    "value": "yes",
+    "quote": "Yes, I want to keep going",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "My other kids are 7 and 10",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "36",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "car",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98003",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "King",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "any; shift worker needs evening/weekend hours",
+   "identity": "Tagalog preferred"
+  }
+ },
+ {
+  "case_id": "AMB-18",
+  "place": "Seattle (Wallingford)",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "Chinese",
+    "quote": "she prefers Mandarin",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "help_wanted": {
+    "value": "emotional_support;pregnancy_and_parenting_support",
+    "quote": "And someone to talk to.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "She is 16 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-05-21",
+    "quote": "She is 16 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "Her husband works long hours",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "",
+    "quote": "Is this your first baby?",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "income_earned_monthly": {
+    "value": "14000",
+    "quote": "Money is fine.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "private",
+    "quote": "Yes.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "TRUE",
+    "quote": "Yes. She wants to learn how to care for a baby",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "perinatal_mental_health",
+    "quote": "She has panic at night.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "38",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "immigration_status": {
+    "value": "other_lawfully_present",
+    "quote": "They are on visas, his work visa.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "public_transit",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98103",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "King",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "Mandarin-speaking; telehealth fine",
+   "identity": "Mandarin-speaking; isolated newcomer"
+  }
+ },
+ {
+  "case_id": "AMB-19",
+  "place": "Moses Lake",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "health_coverage;food",
+    "quote": "Insurance first. And food if there's something.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "You're about 9 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-07-09",
+    "quote": "You're about 9 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "My boyfriend lives with me",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "",
+    "quote": "No, first one.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "5300",
+    "quote": "About 2,800. My boyfriend lives with me, he's 2,500.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_worried_food": {
+    "value": "sometimes",
+    "quote": "Sometimes we worry about it.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "hvs_food_ran_out": {
+    "value": "never",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": "Rent is a lot.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "none",
+    "quote": "I don't have insurance.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "full_time",
+    "quote": "full-time, 40 hours",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "hours_worked_last_12mo": {
+    "value": "2080",
+    "quote": "40 hours",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "TRUE",
+    "quote": "No, first one.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "26",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "immigration_status": {
+    "value": "daca",
+    "quote": "I have DACA.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "transport": {
+    "value": "car",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98837",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Grant",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "any; bilingual",
+   "identity": "DACA recipient"
+  }
+ },
+ {
+  "case_id": "AMB-20",
+  "place": "Bremerton",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "childcare;emotional_support",
+    "quote": "Child care for a couple of mornings so I can sleep.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "postpartum",
+    "quote": "She's two months.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "birth_date": {
+    "value": "2026-10-04",
+    "quote": "She's two months.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "1",
+    "quote": "I'm alone with her and my son",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "children_ages": {
+    "value": "0;2",
+    "quote": "he's 2",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "4600",
+    "quote": "his pay is about 4,600",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "other",
+    "quote": "Tricare.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "infant_insurance": {
+    "value": "private",
+    "quote": "Tricare.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "my son, he's 2",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "perinatal_mental_health",
+    "quote": "Your score today is 12.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "22",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "car",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98312",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Kitsap",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "in person groups or phone",
+   "identity": "military spouse, new to area"
+  }
+ },
+ {
+  "case_id": "AMB-21",
+  "place": "Kennewick",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "housing;utilities;money",
+    "quote": "Not losing the house. The power. And money for the bills.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "You're 30 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-02-12",
+    "quote": "You're 30 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "My husband got laid off",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "5;7;12;14",
+    "quote": "four kids, 5, 7, 12 and 14",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "0",
+    "quote": "My husband got laid off from the refinery in September.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "income_other_monthly": {
+    "value": "2100",
+    "quote": "He's on unemployment, like 2,100.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "at_risk",
+    "quote": "Landlord gave us 14 days.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "current_benefits": {
+    "value": "",
+    "quote": "We just applied.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "none",
+    "quote": "We just applied.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": "I don't work",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "I have four kids",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "hypertension;high_risk_pregnancy",
+    "quote": "Your blood pressure's 146 over 94 today.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "41",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "car",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "99336",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Benton",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "any; urgent (eviction notice, shutoff)",
+   "identity": ""
+  }
+ },
+ {
+  "case_id": "AMB-22",
+  "place": "Port Angeles",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": "with ASL interpreter on video",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "food;phone_internet",
+    "quote": "Food and internet.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "postpartum",
+    "quote": "He's 9 months. Born March 2nd.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "birth_date": {
+    "value": "2026-03-02",
+    "quote": "Born March 2nd.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "adults_in_household": {
+    "value": "1",
+    "quote": "Me, the baby, and my twins",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "0;6;6",
+    "quote": "my twins, they're 6",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "0",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "income_other_monthly": {
+    "value": "1350",
+    "quote": "Their dad helps a bit, 400 a month. I get SSI, 950.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "hvs_worried_food": {
+    "value": "often",
+    "quote": "Money for food.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_food_ran_out": {
+    "value": "sometimes",
+    "quote": "We use the food bank",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "current_benefits": {
+    "value": "ssi;medicaid",
+    "quote": "I get SSI, 950.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "insurance": {
+    "value": "medicaid",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "my twins",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "34",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "car",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "zip": {
+    "value": "98362",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Clallam",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "text or ASL only; no voice phone",
+   "identity": "Deaf, ASL user"
+  }
+ },
+ {
+  "case_id": "AMB-23",
+  "place": "Renton",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "Other",
+    "quote": "The Dari interpreter is here.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "help_wanted": {
+    "value": "food;transportation",
+    "quote": "Food. Rides to the doctor.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "She is 20 weeks pregnant.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-04-23",
+    "quote": "She is 20 weeks pregnant.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "She, her husband, and four children",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "3;6;9;10",
+    "quote": "four children, 3, 6, 9 and 10",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "2600",
+    "quote": "about 2,600",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_worried_food": {
+    "value": "often",
+    "quote": "Food is often not enough.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "hvs_food_ran_out": {
+    "value": "often",
+    "quote": "Food is often not enough.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": "Rent is 2,100.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "transport_barrier": {
+    "value": "yes",
+    "quote": "Sometimes she misses",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "current_benefits": {
+    "value": "medicaid;snap",
+    "quote": "Yes, all of them. And Basic Food",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "medicaid",
+    "quote": "Yes, all of them.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "four children",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "32",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "immigration_status": {
+    "value": "refugee_asylee",
+    "quote": "they have asylum now",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "religion": {
+    "value": "muslim",
+    "quote": "She asks if there is a Muslim or Afghan women's group",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "diet": {
+    "value": "halal",
+    "quote": "and halal food",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "transport": {
+    "value": "public_transit",
+    "quote": "The bus, with two transfers.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "zip": {
+    "value": "98057",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "King",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "Dari interpreter; in person",
+   "identity": "Afghan asylee; Muslim; halal"
+  }
+ },
+ {
+  "case_id": "AMB-24",
+  "place": "Colville (rural Stevens County)",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "health_coverage;phone_internet;transportation",
+    "quote": "Insurance. Internet, honestly, if there's anything. And gas money for these drives.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "You're 15 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-05-28",
+    "quote": "You're 15 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "2",
+    "quote": "we run cattle",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "children_ages": {
+    "value": "2;5;8",
+    "quote": "2, 5 and 8",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "3500",
+    "quote": "maybe 3,500 a month in a good month",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport_barrier": {
+    "value": "no",
+    "quote": "You drove an hour to get here?",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "insurance": {
+    "value": "none",
+    "quote": "We let it go",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "self_employed",
+    "quote": "we run cattle",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pfml_self_employed_opt_in": {
+    "value": "no",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "I've got three already",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "37",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "car",
+    "quote": "Hour and ten.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "zip": {
+    "value": "99114",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "Stevens",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "no cell service or home internet; in person in town or mail",
+   "identity": "ranch family, frontier rural"
+  }
+ },
+ {
+  "case_id": "AMB-25",
+  "place": "Seattle (Georgetown / SODO)",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "English",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "help_wanted": {
+    "value": "housing;food;health_coverage",
+    "quote": "A place to stay. Food.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "You're about 26 weeks",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-03-12",
+    "quote": "You're about 26 weeks",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "1",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "children_ages": {
+    "value": "",
+    "quote": "No. This is my first.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "0",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "income_other_monthly": {
+    "value": "0",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "hvs_worried_food": {
+    "value": "often",
+    "quote": "I run out all the time.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "hvs_food_ran_out": {
+    "value": "often",
+    "quote": "I run out all the time.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "no_steady_place",
+    "quote": "My car, mostly, by the stadiums.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "insurance": {
+    "value": "not_sure",
+    "quote": "I think it lapsed. I'm not sure.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "TRUE",
+    "quote": "This is my first.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "substance_use",
+    "quote": "Fentanyl, smoking.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "age": {
+    "value": "27",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "car",
+    "quote": "My car, mostly",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "zip": {
+    "value": "98108",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "King",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "walk-in, low barrier; no fixed address",
+   "identity": "unsheltered; active substance use"
+  }
+ },
+ {
+  "case_id": "AMB-26",
+  "place": "Auburn",
+  "synthetic": true,
+  "fields": {
+   "language": {
+    "value": "Marshallese",
+    "quote": "The Marshallese interpreter is on the phone.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "help_wanted": {
+    "value": "health_coverage;food;transportation",
+    "quote": "Help with insurance so she can get the insulin. Food. Rides.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "pregnancy_status": {
+    "value": "pregnant",
+    "quote": "She is 34 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "due_date": {
+    "value": "2027-01-15",
+    "quote": "She is 34 weeks.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "adults_in_household": {
+    "value": "3",
+    "quote": "Her husband, his brother",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "children_ages": {
+    "value": "1;4;7;9",
+    "quote": "four kids, 1, 4, 7 and 9",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "income_earned_monthly": {
+    "value": "4000",
+    "quote": "about 4,000 together",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_worried_food": {
+    "value": "sometimes",
+    "quote": "Sometimes the food runs out.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "hvs_food_ran_out": {
+    "value": "sometimes",
+    "quote": "Sometimes the food runs out.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "housing_status": {
+    "value": "stable",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport_barrier": {
+    "value": "yes",
+    "quote": "Sometimes she has no money for the bus.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "insurance": {
+    "value": "not_sure",
+    "quote": "She was told she has Apple Health but the pharmacy said no.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "employment": {
+    "value": "not_working",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "first_pregnancy": {
+    "value": "FALSE",
+    "quote": "their four kids",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "risk_factors": {
+    "value": "diabetes;high_risk_pregnancy",
+    "quote": "Your sugars are high.",
+    "source": "transcript",
+    "confirm_with_clinician": true
+   },
+   "age": {
+    "value": "34",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "transport": {
+    "value": "public_transit",
+    "quote": "The bus.",
+    "source": "transcript",
+    "confirm_with_clinician": false
+   },
+   "zip": {
+    "value": "98002",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   },
+   "county": {
+    "value": "King",
+    "quote": null,
+    "source": "chart_or_not_discussed",
+    "confirm_with_clinician": true
+   }
+  },
+  "not_in_survey_v3": {
+   "modality": "Marshallese interpreter; phone or in person",
+   "identity": "Marshallese (COFA); community-based"
+  }
+ }
+]
