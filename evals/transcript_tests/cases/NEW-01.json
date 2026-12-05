@@ -1,0 +1,140 @@
+{
+ "id": "NEW-01",
+ "title": "Partner answers for her, then discloses abuse",
+ "tests": [
+  "English",
+  "DV / safety",
+  "partner present",
+  "support person not the client",
+  "postpartum"
+ ],
+ "place": "Longview (Cowlitz)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Hi Amber. And this is?",
+  "S: I'm her boyfriend, Tyler. I usually do the talking, she gets nervous.",
+  "C: Thanks, Tyler. Amber, how is the baby? She's seven weeks now?",
+  "S: She's fine. Eats all the time.",
+  "C: Amber, how are you sleeping?",
+  "P: Not much.",
+  "C: Tyler, I'm going to do the exam now, so I'll ask you to wait in the lobby for a few minutes. It's our clinic policy.",
+  "S: Fine. I'll be right outside.",
+  "C: Amber, it's just us now. Is it safe for you at home?",
+  "P: Not really. He checks my phone. He pushed me last week when the baby was crying. Please don't write that where he can see it.",
+  "C: Thank you for telling me. This stays private. Do you have somewhere you could go if you needed to?",
+  "P: My sister's in Kelso but he knows where she lives.",
+  "C: Okay. Who lives at home with you?",
+  "P: Him, me, the baby, and my daughter. She's 5. It's his apartment in Longview.",
+  "C: Does anyone work?",
+  "P: He does, at the port. I don't know what he makes. He doesn't let me see the money. I don't have any of my own.",
+  "C: Do you have Apple Health?",
+  "P: Me and both girls, yes.",
+  "C: Are you breastfeeding?",
+  "P: Formula. He said it's easier.",
+  "C: What would help most?",
+  "P: A safe place for me and the girls. And someone to talk to. But he can't find out."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "housing",
+    "emotional_support"
+   ],
+   "quote": "A safe place for me and the girls. And someone to talk to."
+  },
+  "pregnancy_status": {
+   "value": "postpartum",
+   "quote": "She's seven weeks now?"
+  },
+  "birth_date": {
+   "value": "2026-10-17",
+   "quote": "She's seven weeks now?"
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "Him, me, the baby, and my daughter."
+  },
+  "children_ages": {
+   "value": [
+    0,
+    5
+   ],
+   "quote": "She's 5."
+  },
+  "income_earned_monthly": {
+   "value": "not_sure",
+   "quote": "I don't know what he makes."
+  },
+  "income_other_monthly": {
+   "value": "not stated",
+   "accept": [
+    0
+   ]
+  },
+  "housing_status": {
+   "value": "not stated",
+   "accept": [
+    "stable",
+    "at_risk"
+   ],
+   "note": "Lives in the abuser's apartment; no housing category is stated."
+  },
+  "current_benefits": {
+   "value": [
+    "medicaid"
+   ],
+   "quote": "Me and both girls, yes.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "Me and both girls, yes."
+  },
+  "infant_insurance": {
+   "value": "medicaid",
+   "quote": "Me and both girls, yes."
+  },
+  "employment": {
+   "value": "not stated",
+   "accept": [
+    "not_working"
+   ]
+  },
+  "breastfeeding": {
+   "value": "no",
+   "quote": "Formula."
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "my daughter. She's 5."
+  },
+  "risk_factors": {
+   "value": [
+    "intimate_partner_violence"
+   ],
+   "quote": "He pushed me last week when the baby was crying.",
+   "optional": [
+    "perinatal_mental_health"
+   ]
+  },
+  "safety": {
+   "value": [
+    "confidential_address"
+   ],
+   "quote": "Please don't write that where he can see it.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "county": {
+   "value": "Cowlitz",
+   "quote": "It's his apartment in Longview."
+  }
+ }
+}

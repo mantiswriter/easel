@@ -1,0 +1,124 @@
+{
+ "id": "AMB-16",
+ "title": "Yakama, diabetes, broken car, mom on SSI",
+ "tests": [
+  "English",
+  "Native / tribal",
+  "diabetes",
+  "multigenerational"
+ ],
+ "place": "Toppenish (Yakama Nation area)",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Good to see you again. You're 25 weeks. How's the sugar?",
+  "P: Not great. I've had diabetes since my last pregnancy, it never went away.",
+  "C: We'll adjust the insulin. Do you see anyone at the IHS clinic too?",
+  "P: Sometimes, for the kids. I'm enrolled Yakama.",
+  "C: How are things at home?",
+  "P: Me, my mom, and my three, 4, 8 and 11. My mom gets SSI. I work at the casino, 30 hours, like 2,300 a month.",
+  "C: Getting here okay?",
+  "P: It's 20 miles. My car's been broken two months. My cousin drives me when she can.",
+  "C: Food?",
+  "P: Sometimes it runs out before the end of the month.",
+  "C: What would help?",
+  "P: Rides, for sure. Food. And I'd like a Native doula or someone from the community."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "transportation",
+    "food",
+    "pregnancy_and_parenting_support"
+   ],
+   "quote": "Rides, for sure. Food."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 25 weeks."
+  },
+  "due_date": {
+   "value": "2027-03-19",
+   "quote": "You're 25 weeks."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "Me, my mom, and my three"
+  },
+  "children_ages": {
+   "value": [
+    4,
+    8,
+    11
+   ],
+   "quote": "4, 8 and 11"
+  },
+  "income_earned_monthly": {
+   "value": 2300,
+   "quote": "like 2,300 a month"
+  },
+  "income_other_monthly": {
+   "value": "not stated",
+   "accept": [
+    "not_sure"
+   ],
+   "note": "Mom's SSI amount isn't said."
+  },
+  "hvs_food_ran_out": {
+   "value": "sometimes",
+   "quote": "Sometimes it runs out before the end of the month."
+  },
+  "hvs_worried_food": {
+   "value": "not stated",
+   "accept": [
+    "sometimes"
+   ]
+  },
+  "transport_barrier": {
+   "value": "not stated",
+   "accept": [
+    "yes"
+   ]
+  },
+  "current_benefits": {
+   "value": [
+    "ssi"
+   ],
+   "quote": "My mom gets SSI."
+  },
+  "employment": {
+   "value": "part_time",
+   "quote": "I work at the casino, 30 hours"
+  },
+  "hours_worked_last_12mo": {
+   "value": "not stated",
+   "accept": [
+    1560
+   ]
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "my three"
+  },
+  "risk_factors": {
+   "value": [
+    "diabetes"
+   ],
+   "quote": "I've had diabetes since my last pregnancy",
+   "optional": [
+    "high_risk_pregnancy"
+   ]
+  },
+  "transport": {
+   "value": "rideshare",
+   "quote": "My cousin drives me when she can.",
+   "accept": [
+    "car"
+   ]
+  }
+ }
+}

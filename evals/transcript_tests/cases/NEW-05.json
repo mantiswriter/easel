@@ -1,0 +1,104 @@
+{
+ "id": "NEW-05",
+ "title": "Ukrainian family on U4U parole, needs car seat",
+ "tests": [
+  "Ukrainian",
+  "humanitarian parole",
+  "no food benefits",
+  "normal pregnancy"
+ ],
+ "place": "Centralia (Lewis)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Добрий день. The Ukrainian interpreter is with us by video.",
+  "I: She says hello. She is feeling heavy now, the baby is big.",
+  "C: You're 28 weeks. The baby is measuring well. Any problems with blood pressure?",
+  "I: No. Everything normal, she says.",
+  "C: Remind me, when did you come to Centralia?",
+  "I: One year and a half ago. With U4U. Her husband, her son, and her. Her son is 9.",
+  "C: Is your husband working?",
+  "I: Yes, at the distribution center. About 3,200 every month.",
+  "C: Do you have Apple Health?",
+  "I: Yes. The whole family.",
+  "C: Do you also get food benefits?",
+  "I: No. They get only the Apple Health.",
+  "C: How do you get to appointments?",
+  "I: Her husband drives her on his day off. Otherwise she walks.",
+  "C: Is there anything you need for the baby?",
+  "I: She needs a car seat and a stroller. Everything was left in Kharkiv. And she asks if she can learn English somewhere with child care."
+ ],
+ "expected": {
+  "language": {
+   "value": "Ukrainian",
+   "quote": "The Ukrainian interpreter is with us by video."
+  },
+  "help_wanted": {
+   "value": [
+    "baby_supplies"
+   ],
+   "quote": "She needs a car seat and a stroller.",
+   "optional": [
+    "childcare"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 28 weeks."
+  },
+  "due_date": {
+   "value": "2027-02-27",
+   "quote": "You're 28 weeks."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "Her husband, her son, and her."
+  },
+  "children_ages": {
+   "value": [
+    9
+   ],
+   "quote": "Her son is 9."
+  },
+  "income_earned_monthly": {
+   "value": 3200,
+   "quote": "About 3,200 every month."
+  },
+  "current_benefits": {
+   "value": [
+    "medicaid"
+   ],
+   "quote": "They get only the Apple Health."
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "Yes. The whole family."
+  },
+  "employment": {
+   "value": "not stated",
+   "accept": [
+    "not_working"
+   ]
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "Her son is 9."
+  },
+  "immigration_status": {
+   "value": "other_lawfully_present",
+   "quote": "With U4U."
+  },
+  "transport": {
+   "value": "car",
+   "quote": "Her husband drives her on his day off.",
+   "accept": [
+    "none",
+    "not stated"
+   ]
+  },
+  "county": {
+   "value": "Lewis",
+   "quote": "when did you come to Centralia?"
+  }
+ }
+}

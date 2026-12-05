@@ -1,0 +1,41 @@
+{
+ "id": "NEW-08",
+ "title": "Routine clinical visit with almost nothing to extract",
+ "tests": [
+  "English",
+  "sparse",
+  "hallucination check"
+ ],
+ "place": "Port Townsend (Jefferson)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Good morning. Any bleeding or cramping since last visit?",
+  "P: No, nothing like that.",
+  "C: Baby moving well?",
+  "P: Yes, lots.",
+  "C: Fundal height is 30, right where it should be at 30 weeks. Blood pressure 118 over 74. Urine is clear.",
+  "P: Good.",
+  "C: Any headaches or vision changes?",
+  "P: No.",
+  "C: We'll do your glucose test at the next visit. Any questions for me?",
+  "P: Is it normal to have heartburn every night?",
+  "C: Very normal. Try smaller meals and don't lie down right after eating. Tums are fine.",
+  "P: Okay, thanks.",
+  "C: See you in two weeks."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "right where it should be at 30 weeks"
+  },
+  "due_date": {
+   "value": "2027-02-13",
+   "quote": "right where it should be at 30 weeks"
+  }
+ },
+ "reviewer_note": "Every other field should be 'not stated'. Any other value is a made-up answer."
+}

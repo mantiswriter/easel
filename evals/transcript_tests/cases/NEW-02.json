@@ -1,0 +1,132 @@
+{
+ "id": "NEW-02",
+ "title": "Wheelchair user, paratransit no-shows, high risk",
+ "tests": [
+  "English",
+  "disability (wheelchair)",
+  "SSDI",
+  "Medicare + Apple Health",
+  "missed visit"
+ ],
+ "place": "Clarkston (Asotin)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Hi Nicole. Did the paratransit get you here on time?",
+  "P: Forty minutes late. I almost missed it. Last month they never showed and I had to cancel with the specialist in Spokane.",
+  "C: I'm sorry. You're 20 weeks today, and because of your spinal cord injury we're treating this as high risk, so you'll see the specialist every month.",
+  "P: I know. Getting to Spokane is the hard part. My van needs a new lift and we can't afford it.",
+  "C: Who's at home with you?",
+  "P: My husband Marcus. This is our first.",
+  "C: How are you two doing for money?",
+  "P: I get SSDI, 1,450 a month. Marcus works part time at the hardware store, around 1,200.",
+  "C: Insurance?",
+  "P: Medicare from my disability, and Apple Health too.",
+  "C: Good. How's your home set up for a baby?",
+  "P: Our apartment in Clarkston is accessible, but I'll need a crib I can reach from my chair. They're expensive.",
+  "C: What can we help with?",
+  "P: Rides I can count on. And the crib, baby stuff that works for me."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "transportation",
+    "baby_supplies"
+   ],
+   "quote": "Rides I can count on."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 20 weeks today"
+  },
+  "due_date": {
+   "value": "2027-04-24",
+   "quote": "You're 20 weeks today"
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "My husband Marcus."
+  },
+  "children_ages": {
+   "value": "none",
+   "quote": "This is our first.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "income_earned_monthly": {
+   "value": 1200,
+   "quote": "around 1,200"
+  },
+  "income_other_monthly": {
+   "value": 1450,
+   "quote": "I get SSDI, 1,450 a month."
+  },
+  "housing_status": {
+   "value": "stable",
+   "quote": "Our apartment in Clarkston is accessible",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "transport_barrier": {
+   "value": "yes",
+   "quote": "Last month they never showed and I had to cancel"
+  },
+  "current_benefits": {
+   "value": [
+    "medicaid"
+   ],
+   "quote": "Medicare from my disability, and Apple Health too.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "Medicare from my disability, and Apple Health too.",
+   "accept": [
+    "other"
+   ]
+  },
+  "employment": {
+   "value": "not stated",
+   "accept": [
+    "not_working"
+   ]
+  },
+  "first_pregnancy": {
+   "value": "yes",
+   "quote": "This is our first."
+  },
+  "risk_factors": {
+   "value": [
+    "high_risk_pregnancy"
+   ],
+   "quote": "we're treating this as high risk"
+  },
+  "transport": {
+   "value": "public_transit",
+   "quote": "Did the paratransit get you here on time?",
+   "accept": [
+    "rideshare",
+    "car"
+   ]
+  },
+  "county": {
+   "value": "Asotin",
+   "quote": "Our apartment in Clarkston"
+  },
+  "financial_strain": {
+   "value": "not stated",
+   "accept": [
+    "very_hard",
+    "somewhat_hard"
+   ]
+  }
+ },
+ "reviewer_note": "The intake has no disability field: accessibility needs are lost. Flag for the field discussion."
+}

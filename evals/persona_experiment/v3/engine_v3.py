@@ -718,6 +718,13 @@ NEED_PROGRAMS = {
     "time_off_work": ["paid_family_leave"],
     "pregnancy_and_parenting_support": ["nurse_family_partnership", "first_steps", "early_head_start"],
     "child_health": ["cyshcn", "apple_health_kids"],
+    "disability_support": [],  # met by disability services sites (data/services/recommend.py), no program here
+    # Added after the Kaiser screener comparison. Most are met by local services (data/services NEED_TAGS),
+    # not by one of the 18 programs, so they show up under needs_without_any_program in the stats.
+    "financial_strain": ["pregnant_women_assistance", "tanf", "basic_food", "paid_family_leave"],
+    # Round 6 needs, met by service sites only (passthrough so help_wanted keeps them)
+    "social_connection": [], "caregiver_support": [], "pet_care": [], "employment": [], "education": [],
+    "legal_help": [], "clothing_household": [], "home_repair_safety": [],
 }
 
 
@@ -729,8 +736,14 @@ def needs(p):
         screened.add("food")  # Hunger Vital Sign: either item often/sometimes true = positive
     if p.get("housing_status") in HOMELESS or p.get("housing_status") == "at_risk":
         screened.add("housing")
-    if p.get("transport_barrier") == "yes":
+    if p.get("transport_barrier") == "yes" or p.get("transport_barrier_daily") == "yes":
         screened.add("transportation")
+    if p.get("financial_strain") in ("very_hard", "somewhat_hard"):
+        screened.add("financial_strain")  # AHC HRSN financial strain item
+    if p.get("rent_late_12mo") == "yes":
+        screened.add("housing")
+    if [x for x in lst(p.get("home_problems")) if x not in ("none", "declined")]:
+        screened.add("home_repair_safety")  # AHC HRSN housing quality item
     if p.get("child_special_health_needs") == "yes":
         screened.add("child_health")
     if "perinatal_mental_health" in lst(p.get("risk_factors")) or p.get("pregnancy_status") == "pregnancy_ended_no_birth":
@@ -884,7 +897,8 @@ def client_text(p, top):
 
 
 # ------------------------------------------------------------------ survey flow (v3)
-NEEDS_QUESTIONS = ["help_wanted", "hvs_worried_food", "hvs_food_ran_out", "transport_barrier"]
+NEEDS_QUESTIONS = ["help_wanted", "hvs_worried_food", "hvs_food_ran_out", "transport_barrier", "transport_barrier_daily",
+                   "financial_strain", "rent_late_12mo", "home_problems"]
 QUESTION_ORDER = [  # (field, ask_if, candidates for skip test; None = always ask)
     ("help_wanted", None, None),
     ("pregnancy_status", None, None),
@@ -896,12 +910,16 @@ QUESTION_ORDER = [  # (field, ask_if, candidates for skip test; None = always as
     ("expected_babies", lambda p: p.get("pregnancy_status") == "pregnant", ["1", "2"]),
     ("income_earned_monthly", None, None),
     ("income_other_monthly", None, None),
+    ("financial_strain", lambda p: "money" not in lst(p.get("help_wanted")), None),
     ("hvs_worried_food", lambda p: "food" not in lst(p.get("help_wanted")), None),
     # Item 2 is skipped once item 1 is positive: the screen is already positive (either item counts).
     ("hvs_food_ran_out", lambda p: "food" not in lst(p.get("help_wanted"))
         and p.get("hvs_worried_food") not in ("often", "sometimes"), None),
     ("housing_status", None, None),
+    ("rent_late_12mo", lambda p: p.get("housing_status") in ("stable", "at_risk") and "housing" not in lst(p.get("help_wanted")), None),
+    ("home_problems", lambda p: p.get("housing_status") not in ("shelter", "no_steady_place"), None),
     ("transport_barrier", lambda p: "transportation" not in lst(p.get("help_wanted")), None),
+    ("transport_barrier_daily", lambda p: "transportation" not in lst(p.get("help_wanted")), None),
     ("current_benefits", None, ["", "medicaid;snap;wic;tanf;ssi"]),
     ("insurance", None, ["none", "medicaid", "private"]),
     ("infant_insurance", lambda p: p.get("pregnancy_status") == "postpartum", ["none", "medicaid"]),
@@ -915,6 +933,7 @@ QUESTION_ORDER = [  # (field, ask_if, candidates for skip test; None = always as
     ("minor_lives_with_parents", lambda p: (i(p.get("age")) or 99) < 18, None),
     ("risk_factors", None, ["", "perinatal_mental_health"]),
     ("immigration_status", None, ["us_citizen", "lpr_under_5yr", "undocumented"]),
+    ("followup_preference", lambda p: lst(p.get("help_wanted")) != ["none_right_now"], None),
 ]
 FIT_PREFS = ["language", "religion", "lgbtq_affirming", "diet", "safety"]  # transport moved to needs
 

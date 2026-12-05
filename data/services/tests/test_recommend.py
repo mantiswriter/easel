@@ -1,6 +1,7 @@
 """Run: python3 -m unittest discover -s data/services/tests -v   (from the repo root)"""
 from __future__ import annotations
 
+import json
 import sys
 import unittest
 import zlib
@@ -9,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import recommend as rc  # noqa: E402
+from lib.taxonomy import DISABILITY_OF_SOURCE_TEXT  # noqa: E402
 from lib.schema import make_record, prog  # noqa: E402
 
 
@@ -17,7 +19,7 @@ def site(id, tags, lat=47.60, lon=-122.33, zip="98101", county="King", programs=
     return make_record(id=id, name=id, service_tags=list(tags), programs=list(programs), address=f"{n} Main St",
                        city="Seattle", zip=zip, county=county, lat=lat, lon=lon, phone=f"(206) 555-{n:04d}",
                        source_id="t", source_name="t", source_publisher="t", source_url="https://example.org",
-                       retrieved_at="2026-12-04", license="x", modality=["in_person"], **kw)
+                       retrieved_at="2026-12-04", license="x", **{"modality": ["in_person"], **kw})
 
 
 def persona(**kw):
@@ -318,6 +320,103 @@ class TestRecommend(unittest.TestCase):
         self.assertIn("qt_group", ids(persona(help_wanted="emotional_support;food", lgbtq_affirming="required")))
         self.assertIn("affirming_pantry", ids(persona(help_wanted="food")))  # affirming and open to all
 
+    def test_community_preference(self):
+        far_comm = site("comm_pantry", ["food_bank"], lat=47.66, lon=-122.33,
+                        culturally_specific_for=["Ethiopian community"])
+        dv_comm = site("dv_comm", ["domestic_violence"], attributes={"dshs_category": "Culturally and Community Specific"},
+                       culturally_specific_for=["Latinx communities"])
+        dv_open = site("dv_open", ["domestic_violence"], lat=47.70, lon=-122.33)
+        services = self.services + [far_comm, dv_comm, dv_open]
+        places = rc.Places(services)
+        ids = lambda p: [t["service_id"] for t in rc.recommend(p, services, places)["top"]]  # noqa: E731
+        self.assertNotEqual(ids(persona())[0], "comm_pantry")  # no answer: nothing changes
+        self.assertEqual(ids(persona(community="ethiopian"))[0], "comm_pantry")  # chosen community moves it up
+        self.assertNotEqual(ids(persona(community="african"))[0], "comm_pantry")  # broad group: no narrow match
+        self.assertEqual(ids(persona(immigration_status="refugee_asylee"))[0], ids(persona())[0])  # never inferred
+        self.assertEqual(ids(persona(community="latino"))[0], ids(persona())[0])  # another community: unchanged
+        self.assertEqual(rc.person_communities({"community": "somali;made_up;deaf"}), {"somali", "african", "poc", "deaf"})
+        self.assertEqual(rc.person_communities({"community": "declined"}), set())
+        # Community-specific DV programs: only when the person chose that community.
+        self.assertNotIn("dv_comm", ids(persona(help_wanted="safety")))
+        self.assertIn("dv_comm", ids(persona(help_wanted="safety", community="latino")))
+        self.assertEqual(rc.site_communities({"culturally_specific_for": ["mothers of color"]}), {"poc"})
+        self.assertTrue(rc.site_communities({"culturally_specific_for": ["mothers of color"]})
+                        & rc.person_communities({"community": "korean"}))  # Korean is a community of color
+
+    def test_every_community_wording_is_mapped(self):
+        out = Path(__file__).resolve().parent.parent / "out" / "services.json"
+        if not out.exists():
+            self.skipTest("no build output")
+        words = {w for r in json.loads(out.read_text()) for w in r.get("culturally_specific_for") or []}
+        self.assertEqual(sorted(words - set(rc.COMMUNITY_OF_SOURCE_TEXT)), [])
+
+    def test_disability_preference(self):
+        cil = site("cil", ["disability_services"], attributes={"disabilities_served": ["All Disabilities"], "disability_only": True})
+        deaf = site("deaf_center", ["disability_services"], lat=47.64, attributes={"disabilities_served": ["D/deaf"]})
+        p2p = site("p2p", ["parenting_support", "peer_support", "disability_services"], lat=47.62,
+                   eligibility_notes="Free support for parents of children with disabilities or special health care needs.",
+                   attributes={"disabilities_served": ["All Disabilities"], "serves_families": True})
+        nami = site("nami", ["peer_support", "disability_services"], attributes={"disabilities_served": ["Mood Disorders"]})
+        services = self.services + [cil, deaf, p2p, nami]
+        places = rc.Places(services)
+        rec = lambda p: rc.recommend(p, services, places)  # noqa: E731
+        ids = lambda p: [t["service_id"] for t in rec(p)["top"]]  # noqa: E731
+        # No answer: no disability need, CIL and Deaf center never shown, even to someone asking for support.
+        self.assertNotIn("disability_support", rc.needs(persona())[1])
+        for x in ("cil", "deaf_center"):
+            self.assertNotIn(x, ids(persona(help_wanted="disability_support")))
+        # Named a disability: the need is screened in and the matching site ranks first.
+        p = persona(help_wanted="", disability="deaf")
+        self.assertIn("disability_support", rc.needs(p)[1])
+        top = rec(p)["top"]
+        self.assertEqual(top[0]["service_id"], "deaf_center")
+        self.assertIn("serves people with your disability", top[0]["why"])
+        self.assertIn("cil", ids(p))
+        self.assertNotIn("deaf_center", ids(persona(help_wanted="", disability="autistic")))  # another disability
+        self.assertIn("deaf_center", ids(persona(help_wanted="", community="deaf")))  # the Deaf community answer counts
+        # Parent to Parent: for parents of a child with a disability, not for a disabled parent.
+        self.assertNotIn("p2p", ids(persona(help_wanted="", disability="autistic")))
+        self.assertIn("p2p", ids(persona(help_wanted="", child_special_health_needs="yes")))
+        # Mental health peer group: a depression/anxiety screen counts; otherwise only the person's own answer.
+        self.assertNotIn("nami", ids(persona(help_wanted="emotional_support")))
+        self.assertIn("nami", ids(persona(help_wanted="emotional_support", risk_factors="perinatal_mental_health")))
+        self.assertIn("nami", ids(persona(help_wanted="emotional_support", disability="mental_health")))
+        self.assertEqual(rc.person_disabilities({"disability": "declined;none;made_up"}), set())
+
+    def test_contact_preference(self):
+        phone = site("phone_pantry", ["food_bank"], lat=47.66, modality=["phone"])
+        services = self.services + [phone]
+        places = rc.Places(services)
+        why = lambda p: {t["service_id"]: t["why"] for t in rc.recommend(p, services, places, top_n=10)["top"]}  # noqa: E731
+        self.assertNotIn("the way you prefer", why(persona())["phone_pantry"])
+        self.assertIn("can be reached the way you prefer (phone)", why(persona(contact_preference="call"))["phone_pantry"])
+        self.assertNotIn("the way you prefer", why(persona(contact_preference="in_person"))["phone_pantry"])
+
+    def test_regional_office_reachable_by_phone_is_not_too_far(self):
+        # Same site 120 km away: a walk-in-only office is penalised; one that names the county and answers by phone is not.
+        far = dict(lat=46.50, lon=-122.33, county="Lewis")
+        walk = site("walk_far", ["food_bank"], service_area=["King"], **far)
+        call = site("call_far", ["food_bank"], service_area=["King"], **{**far, "modality": ["in_person", "phone"]})
+        services = self.services + [walk, call]
+        ids = [t["service_id"] for t in rc.recommend(persona(), services, rc.Places(services), top_n=20)["top"]]
+        self.assertLess(ids.index("call_far"), ids.index("walk_far"))
+
+    def test_sign_language_user_reaches_deaf_center(self):
+        deaf = site("deaf_center", ["disability_services"], languages=["ASL"],
+                    attributes={"disabilities_served": ["D/deaf"], "disability_only": True})
+        p = persona(language="Sign language", disability="", help_wanted="disability_support")
+        self.assertNotEqual(rc.evaluate_site(deaf, p, {pid: rc.program_result(p, pid) for pid in rc.PREFIX}, *rc.needs(p))[0], "skip")
+        q = persona(language="English", disability="", help_wanted="disability_support")
+        self.assertEqual(rc.evaluate_site(deaf, q, {pid: rc.program_result(q, pid) for pid in rc.PREFIX}, *rc.needs(q))[0], "skip")
+
+    def test_every_disability_wording_is_mapped(self):
+        out = Path(__file__).resolve().parent.parent / "out" / "services.json"
+        if not out.exists():
+            self.skipTest("no build output")
+        words = {w for r in json.loads(out.read_text()) for w in (r.get("attributes") or {}).get("disabilities_served") or []}
+        self.assertTrue(words)
+        self.assertEqual(sorted(words - set(DISABILITY_OF_SOURCE_TEXT)), [])
+
     def test_urgent_housing_first(self):
         shelter = site("shelter2", ["emergency_shelter"], lat=47.70, lon=-122.33)
         extra = [site(f"x{i}", [tag]) for i, tag in enumerate(["energy_assistance", "food_bank", "diaper_bank"])]
@@ -400,6 +499,40 @@ class TestRecommend(unittest.TestCase):
         # Someone renting still gets rent help for housing.
         r2 = rc.recommend(persona(help_wanted="housing", housing_status="renting"), services, places)
         self.assertIn("rent_only", [t["service_id"] for t in r2["top"]])
+
+    def test_home_problems_and_new_needs(self):
+        # Kaiser screener home problems: a site meets home_repair_safety only if it fixes the problem named.
+        wx = site("wx", ["weatherization"], lat=47.61, lon=-122.33)
+        lead = site("lead", ["lead_hazard"], lat=47.61, lon=-122.33)
+        bfet = site("bfet", ["bfet"], lat=47.61, lon=-122.33)
+        evict = make_record(id="evict", name="evict", service_tags=["tenant_rights", "legal_aid"], service_area=["statewide"],
+                            phone="(800) 555-0103", modality=["phone"], cost="free", source_id="t", source_name="t",
+                            source_publisher="t", source_url="https://example.org", retrieved_at="2026-12-04", license="x")
+        services = self.services + [wx, lead, bfet, evict]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="", home_problems="no_heat"), services, places)
+        self.assertIn("home_repair_safety", r["needs_screened"])
+        self.assertIn("utilities", r["needs_screened"])
+        top = {t["service_id"]: t["needs_met"] for t in r["top"]}
+        self.assertIn("home_repair_safety", top.get("wx", []))
+        self.assertNotIn("lead", top)
+        r = rc.recommend(persona(help_wanted="", home_problems="lead"), services, places)
+        top = {t["service_id"]: t["needs_met"] for t in r["top"]}
+        self.assertIn("home_repair_safety", top.get("lead", []))
+        self.assertNotIn("home_repair_safety", top.get("wx", []))
+        # A renter at risk of eviction is screened for legal help, met by tenant rights (never counted as housing).
+        r = rc.recommend(persona(help_wanted="housing", housing_status="at_risk"), services, places)
+        self.assertIn("legal_help", r["needs_screened"])
+        ev = next((t for t in r["top"] if t["service_id"] == "evict"), None)
+        self.assertIsNotNone(ev)
+        self.assertEqual(ev["needs_met"], ["legal_help"])
+        # BFET serves only people eligible for Basic Food, and only for jobs and school.
+        r = rc.recommend(persona(help_wanted="employment;food", BF_status="eligible_now"), services, places)
+        b = next((t for t in r["top"] if t["service_id"] == "bfet"), None)
+        self.assertIsNotNone(b)
+        self.assertEqual(b["needs_met"], ["employment"])
+        r = rc.recommend(persona(help_wanted="employment", BF_status="not_eligible"), services, places)
+        self.assertNotIn("bfet", [t["service_id"] for t in r["top"]])
 
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)

@@ -1,0 +1,100 @@
+{
+ "id": "AMB-24",
+ "title": "Ranch family past Addy, no insurance, no internet",
+ "tests": [
+  "English",
+  "rural",
+  "self-employed",
+  "county from town name"
+ ],
+ "place": "Colville (rural Stevens County)",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: You drove an hour to get here?",
+  "P: Hour and ten. We're out past Addy. No cell service at the house.",
+  "C: You're 15 weeks. How are you feeling?",
+  "P: Okay. Tired. I've got three already, 2, 5 and 8, and we run cattle, so there's no break.",
+  "C: Do you have insurance?",
+  "P: No. We let it go, it was 1,400 a month for the family. The ranch makes maybe 3,500 a month in a good month, some months nothing.",
+  "C: You may qualify for Apple Health with a pregnancy. Have you applied?",
+  "P: I tried online but the internet at the library keeps cutting out.",
+  "C: Any other help you want?",
+  "P: Insurance. Internet, honestly, if there's anything. And gas money for these drives."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "health_coverage",
+    "phone_internet",
+    "transportation"
+   ],
+   "quote": "Insurance. Internet, honestly"
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 15 weeks."
+  },
+  "due_date": {
+   "value": "2027-05-28",
+   "quote": "You're 15 weeks."
+  },
+  "adults_in_household": {
+   "value": "not stated",
+   "accept": [
+    2
+   ],
+   "note": "'We run cattle' doesn't say who."
+  },
+  "children_ages": {
+   "value": [
+    2,
+    5,
+    8
+   ],
+   "quote": "2, 5 and 8"
+  },
+  "income_earned_monthly": {
+   "value": 3500,
+   "quote": "maybe 3,500 a month in a good month",
+   "accept": [
+    "not_sure"
+   ]
+  },
+  "insurance": {
+   "value": "none",
+   "quote": "No. We let it go"
+  },
+  "employment": {
+   "value": "self_employed",
+   "quote": "we run cattle"
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "I've got three already"
+  },
+  "transport": {
+   "value": "car",
+   "quote": "You drove an hour to get here?"
+  },
+  "county": {
+   "value": "Stevens",
+   "quote": "We're out past Addy.",
+   "accept": [
+    "not stated"
+   ],
+   "note": "Addy is in Stevens County."
+  },
+  "financial_strain": {
+   "value": "not stated",
+   "accept": [
+    "very_hard",
+    "somewhat_hard"
+   ]
+  }
+ }
+}
