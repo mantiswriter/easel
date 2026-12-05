@@ -337,6 +337,34 @@ class TestRecommend(unittest.TestCase):
         self.assertIn("qt_group", ids(persona(help_wanted="emotional_support;food", lgbtq_affirming="required")))
         self.assertIn("affirming_pantry", ids(persona(help_wanted="food")))  # affirming and open to all
 
+    def test_community_only_group_needs_that_community(self):
+        grp = site("black_moms_group", ["peer_support"], culturally_specific_for=["Black or African-American"],
+                   attributes={"community_only": True})
+        open_site = site("comm_pantry2", ["food_bank"], culturally_specific_for=["Ethiopian community"])
+        services = self.services + [grp, open_site]
+        places = rc.Places(services)
+        ids = lambda p: [t["service_id"] for t in rc.recommend(p, services, places)["top"]]  # noqa: E731
+        self.assertNotIn("black_moms_group", ids(persona(help_wanted="emotional_support")))
+        self.assertIn("black_moms_group", ids(persona(help_wanted="emotional_support", community="black")))
+        self.assertIn("comm_pantry2", ids(persona(help_wanted="food")))  # community-run but open to all
+
+    def test_plan_only_benefit_is_never_direct(self):
+        plan = site("plan_diapers", ["baby_supplies"], eligibility_notes="Only for people whose Apple Health plan is Wellpoint: free diapers.")
+        services = self.services + [plan]
+        places = rc.Places(services)
+        top = rc.recommend(persona(help_wanted="baby_supplies"), services, places)["top"]
+        hit = [t for t in top if t["service_id"] == "plan_diapers"]
+        self.assertTrue(hit)
+        self.assertEqual(hit[0]["needs_met_directly"], [])
+
+    def test_only_when_group_needs_that_answer(self):
+        grp = site("nicu_group", ["peer_support", "perinatal_mental_health"], attributes={"only_when": "nicu_baby"})
+        services = self.services + [grp]
+        places = rc.Places(services)
+        ids = lambda p: [t["service_id"] for t in rc.recommend(p, services, places)["top"]]  # noqa: E731
+        self.assertNotIn("nicu_group", ids(persona(help_wanted="emotional_support")))
+        self.assertIn("nicu_group", ids(persona(help_wanted="emotional_support", nicu_baby="yes")))
+
     def test_community_preference(self):
         far_comm = site("comm_pantry", ["food_bank"], lat=47.66, lon=-122.33,
                         culturally_specific_for=["Ethiopian community"])

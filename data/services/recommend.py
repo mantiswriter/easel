@@ -277,6 +277,9 @@ _NO_UTILITIES = re.compile(r"\b(?:cannot serve|not for) utilities only\b", re.I)
 # A service area the provider states as ZIP codes ("For ZIP 98003 or 98023 (and parts of 98001 and 98422)").
 # Partly served ZIPs count as served; a person with no ZIP is never excluded.
 _ZIP_ONLY = re.compile(r"\bfor ZIPs? (\d{5}(?:[^.;]{0,40}?\b\d{5})*)", re.I)
+# A Medicaid plan's own extra benefit (value-added benefit): only that plan's members get it, and intake does not ask
+# which plan the person has, so it never counts as meeting a need directly (it ranks like a navigator line).
+_PLAN_ONLY = re.compile(r"\bOnly for people whose Apple Health plan is\b", re.I)
 _DADS_ONLY = re.compile(r"\b(?:fatherhood group|group for dads|for dads-to-be and dads)\b", re.I)
 
 
@@ -317,6 +320,8 @@ def stated_restrictions(s):
     m = _ZIP_ONLY.search(t)
     if m:
         r["zips"] = set(re.findall(r"\d{5}", m.group(1)))
+    if _PLAN_ONLY.search(t):
+        r["plan_only"] = True
     if _DADS_ONLY.search(t):
         r["dads_only"] = True  # intake is for the pregnant or postpartum person
     m = _LANG_ONLY.search(t)
@@ -363,6 +368,14 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
             signs = set(s.get("languages") or []) & LANG_ALIASES.get(p.get("language") or "", set())
             if not dis & mine and not signs and not (attrs.get("serves_families") and p.get("child_special_health_needs") == "yes"):
                 return "skip", "for people with " + "; ".join(attrs.get("disabilities_served") or [])
+    only_when = (s.get("attributes") or {}).get("only_when")
+    if only_when and str(p.get(only_when) or "").lower() not in ("yes", "true", "1"):
+        # A group for one situation (a baby in the NICU, a pregnancy loss) that intake does not ask about yet: kept in
+        # the data for navigators to find, offered only when an answer of that name is "yes".
+        return "skip", f"for people who answer yes to {only_when}"
+    if (s.get("attributes") or {}).get("community_only") and not site_communities(s) & person_communities(p):
+        # A peer group whose own page says it is for one community (e.g. "identifies as Black or African-American")
+        return "skip", "for " + "; ".join(s.get("culturally_specific_for") or []) + " (offered when the person names that community)"
     if lim.get("lgbtq_only") and p.get("lgbtq_affirming") != "required":
         return "skip", "for LGBTQIA+ people (offered when the person asks for LGBTQ+ affirming care)"
     if lim.get("homeless_only") and p.get("housing_status") not in HOMELESS | {"at_risk"}:
@@ -459,7 +472,7 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         via_prog = any(pid in NEED_PROGRAMS[n] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
                        and relation.get(pid, "delivers") not in INDIRECT_RELATIONS
                        and (pid, n) not in INDIRECT_PROGRAM_NEEDS for pid in statuses if pid not in gate_only)
-        if via_tag or via_prog:
+        if (via_tag or via_prog) and not stated_restrictions(s).get("plan_only"):
             direct.append(n)
     best = max((STATUS_POINTS.get(v["status"], 0) for v in statuses.values()), default=0)
     elig = best if statuses and not open_tags else max(best, 20)
