@@ -750,6 +750,8 @@ NEED_PROGRAMS = {
     # Round 7 needs, met by service sites only
     "medications": [], "dental": [], "family_planning": [], "quit_tobacco": [], "immunizations": [],
     "child_support": [], "id_documents": [], "car_seat": [], "breast_pump": [],
+    # Round 8 needs, met by service sites only
+    "hygiene": [], "diabetes": [],
 }
 
 
