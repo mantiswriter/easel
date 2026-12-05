@@ -194,6 +194,26 @@ def source_lines(svc):
     return out
 
 
+def source_cell(svc):
+    """One CSV cell: checked verbatim quotes, or our labelled summary when none exists."""
+    ev, qs = svc.get("evidence") or {}, []
+    for f in QUOTE_ORDER:
+        for e in ev.get(f, []):
+            q = one_line(e.get("quote") or "")
+            if q and q not in qs and len(qs) < 2:
+                qs.append(q)
+    if qs:
+        return "QUOTE: " + " / ".join(f'"{q}"' for q in qs)
+    return "SUMMARY (not a quote): " + one_line(svc["eligibility_notes"]) if svc.get("eligibility_notes") else ""
+
+
+def source_url(svc):
+    for f in QUOTE_ORDER:
+        for e in (svc.get("evidence") or {}).get(f, []):
+            return e["url"]
+    return svc.get("source_url") or ""
+
+
 def main():
     svcs = {s["id"]: s for s in json.loads(SERVICES.read_text())}
     rows = {r["persona_id"]: r for r in csv.DictReader((HERE / "intake.csv").open())}
@@ -212,6 +232,7 @@ def main():
           "- **Source text under each pick:** a *Source quote* is copied word for word from the program's own page "
           "and was found there by `data/services/evidence/check.py`. Where no checked quote exists yet, the pick "
           "shows our *Source note* (a summary, not a quote) and the dataset it came from.", ""]
+    table = []
     for c in P:
         pid = "SYN-" + c["id"]
         r, rec = rows[pid], recs[pid]
@@ -236,8 +257,30 @@ def main():
         if probs:
             md += ["", "Notes: " + "; ".join(probs)]
         md.append("")
+        row = {"id": c["id"], "name": NAMES.get(c["id"], ""), "synthetic": "yes", "county": r["county"],
+               "zip": r["zip"], "case": c["why"], "pregnancy_status": PREG.get(r["pregnancy_status"], r["pregnancy_status"]),
+               "age": r["age"], "language": r["language"], "insurance": INSURANCE.get(r["insurance"], r["insurance"]),
+               "housing": HOUSING.get(r["housing_status"], r["housing_status"]),
+               "transport": TRANSPORT.get(r["transport"], r["transport"]), "profile": describe(r),
+               "needs_asked": ", ".join(NEED_PLAIN[n] for n in lst(r["help_wanted"])),
+               "needs_screened": ", ".join(NEED_PLAIN.get(n, n) for n in rec["needs_screened"]),
+               "sample_quote_synthetic": quote(r), "checks": checks(c["expect"]), "result": status,
+               "notes": "; ".join(probs)}
+        for i in range(3):
+            t = rec["top"][i] if i < len(rec["top"]) else None
+            svc = svcs.get(t["service_id"], {}) if t else {}
+            row.update({f"pick{i+1}": t["name"] if t else "",
+                        f"pick{i+1}_needs_met": ", ".join(NEED_PLAIN.get(n, n) for n in t["needs_met"]) if t else "",
+                        f"pick{i+1}_km": t["distance_km"] if t and t["distance_km"] is not None else "",
+                        f"pick{i+1}_source_text": source_cell(svc) if t else "",
+                        f"pick{i+1}_source_url": source_url(svc) if t else ""})
+        table.append(row)
     (HERE / "CASES.md").write_text("\n".join(md))
-    print(len(P), "cases written to CASES.md")
+    with (HERE / "CASES.csv").open("w", newline="", encoding="utf-8-sig") as f:  # BOM so Excel reads UTF-8
+        w = csv.DictWriter(f, fieldnames=list(table[0]))
+        w.writeheader()
+        w.writerows(table)
+    print(len(P), "cases written to CASES.md and CASES.csv")
 
 
 if __name__ == "__main__":
