@@ -1,0 +1,203 @@
+#!/usr/bin/env python3
+"""Write CASES.md: the 100 synthetic edge-case profiles, one section each.
+
+    python3 evals/site_recs/edge_cases/cases_md.py      (run run.py first; reads intake.csv and recs.json)
+
+Each section has the case's purpose, a plain description built from its intake fields, a sample intake quote,
+what run.py checks, and our current top 3 with the result. The quote is SYNTHETIC: it is written by this script
+from the profile's own fields (nothing else is added), to show how the person might put it at intake. No real
+person said it. Deterministic, no network.
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from personas_src import P  # noqa: E402
+
+NEED = {"food": "food", "baby_supplies": "diapers and baby things", "emotional_support": "someone to talk to",
+        "health_coverage": "health insurance", "pregnancy_and_parenting_support": "help with the pregnancy and parenting",
+        "housing": "a place to live", "childcare": "child care", "transportation": "rides to appointments",
+        "time_off_work": "time off work when the baby comes", "utilities": "help with the power and heating bills",
+        "child_health": "care for my child's health needs", "phone_internet": "a working phone or internet",
+        "money": "help with money", "safety": "to be safe at home"}
+NEED_PLAIN = {"food": "food", "baby_supplies": "baby supplies", "emotional_support": "emotional support",
+              "health_coverage": "health coverage", "pregnancy_and_parenting_support": "pregnancy and parenting support",
+              "housing": "housing", "childcare": "child care", "transportation": "transportation",
+              "time_off_work": "time off work", "utilities": "utility bills", "child_health": "child health",
+              "phone_internet": "phone or internet", "money": "money", "safety": "safety"}
+PREG = {"pregnant": "pregnant", "postpartum": "postpartum", "pregnancy_ended_no_birth": "pregnancy ended without a birth",
+        "not_pregnant": "not pregnant", "not_sure": "not sure if pregnant"}
+HOUSING = {"stable": "stable housing", "at_risk": "at risk of losing housing", "no_steady_place": "no steady place to stay",
+           "shelter": "staying in a shelter", "doubled_up": "doubled up with others", "hotel_motel": "staying in a motel",
+           "declined": "housing not answered"}
+TRANSPORT = {"car": "has a car", "none": "no car or transit", "public_transit": "uses public transit",
+             "rideshare": "uses rideshare"}
+INSURANCE = {"medicaid": "Apple Health (Medicaid)", "none": "no insurance", "private": "private insurance",
+             "other": "other insurance", "not_sure": "not sure of insurance", "declined": "insurance not answered"}
+WORK = {"full_time": "works full time", "part_time": "works part time", "not_working": "not working",
+        "student": "student", "self_employed": "self-employed", "multiple_jobs": "works several jobs",
+        "declined": "work not answered"}
+IMM = {"refugee_asylee": "refugee or asylee", "undocumented": "undocumented", "lpr_under_5yr": "green card under 5 years",
+       "declined": "immigration status not answered", "other_lawfully_present": "other lawful status", "daca": "DACA"}
+RISK = {"perinatal_mental_health": "perinatal depression or anxiety", "intimate_partner_violence": "partner violence",
+        "substance_use": "substance use", "high_risk_pregnancy": "high-risk pregnancy", "diabetes": "diabetes"}
+
+
+def lst(v):
+    return [x for x in (v or "").split(";") if x]
+
+
+def kids(r):
+    ages = lst(r["children_ages"])
+    if not ages:
+        return ""
+    return f"{len(ages)} child{'ren' if len(ages) > 1 else ''} (age{'s' if len(ages) > 1 else ''} {', '.join(ages)})"
+
+
+def describe(r):
+    bits = [f"Age {r['age']}" if r["age"] else "Age not given", PREG.get(r["pregnancy_status"], r["pregnancy_status"])]
+    if r["pregnancy_status"] == "pregnant" and r["due_date"]:
+        bits[-1] += f", due {r['due_date']}"
+    if r["pregnancy_status"] == "postpartum" and r["birth_date"]:
+        bits[-1] += f", birth {r['birth_date']}"
+    if r["expected_babies"] in ("2", "3"):
+        bits.append({"2": "twins", "3": "triplets"}[r["expected_babies"]])
+    if r["minor_lives_with_parents"]:
+        bits.append("minor, " + ("lives with parents" if r["minor_lives_with_parents"] == "TRUE" else "does not live with parents"))
+    if kids(r):
+        bits.append(kids(r))
+    bits.append(f"{r['county']} County (ZIP {r['zip']})")
+    bits.append(f"speaks {r['language']}")
+    bits.append(WORK.get(r["employment"], r["employment"]) + (f", {r['hours_per_week']} h/week" if r["hours_per_week"] else ""))
+    inc = r["income_earned_monthly"]
+    if inc:
+        bits.append(f"earns ${inc}/month" + (f" plus ${r['income_other_monthly']} other" if r["income_other_monthly"] else ""))
+    bits.append(INSURANCE.get(r["insurance"], r["insurance"]))
+    if r["current_benefits"]:
+        ben = [b for b in lst(r["current_benefits"]) if b != "medicaid"]
+        if ben:
+            bits.append("gets " + ", ".join(b.replace("_", " ") for b in ben))
+    bits.append(HOUSING.get(r["housing_status"], r["housing_status"]))
+    bits.append(TRANSPORT.get(r["transport"], r["transport"]))
+    if r["immigration_status"] in IMM:
+        bits.append(IMM[r["immigration_status"]])
+    for k in lst(r["risk_factors"]):
+        bits.append(RISK.get(k, k))
+    if r["child_special_health_needs"] == "yes":
+        bits.append("child with special health needs")
+    for k, v in (("religion", "no_preference"), ("diet", "none"), ("safety", "no_preference"),
+                 ("lgbtq_affirming", "no_preference")):
+        if r[k] and r[k] != v:
+            bits.append({"religion": "religion", "diet": "diet", "safety": "safety preference",
+                         "lgbtq_affirming": "LGBTQIA+ affirming"}[k] + f": {r[k].replace('_', ' ')}")
+    if r["veteran"] == "yes":
+        bits.append("veteran")
+    if r["hvs_worried_food"] in ("often", "sometimes") or r["hvs_food_ran_out"] in ("often", "sometimes"):
+        bits.append("food insecure")
+    return "; ".join(bits) + "."
+
+
+MONTHS = "January February March April May June July August September October November December".split()
+
+
+def month(d):
+    return MONTHS[int(d[5:7]) - 1] if len(d) >= 7 else d
+
+
+def gap(g):
+    kind, _, val = g.partition(":")
+    return {"direct": "met directly", "cover": "met", "speaks": "language", "any_tag": "tag",
+            "any_fit": "marked"}.get(kind, kind) + ": " + NEED_PLAIN.get(val, val.replace("_", " "))
+
+
+def quote(r):
+    s = r["pregnancy_status"]
+    first = {"pregnant": "I'm pregnant" + (f", due in {month(r['due_date'])}" if r["due_date"] else ""),
+             "postpartum": "I had my baby" + (f" in {month(r['birth_date'])}" if r["birth_date"] else ""),
+             "pregnancy_ended_no_birth": "I lost the pregnancy",
+             "not_pregnant": "I'm not pregnant right now",
+             "not_sure": "I think I might be pregnant, I'm not sure"}.get(s, "")
+    parts = [first] if first else []
+    if r["expected_babies"] in ("2", "3"):
+        parts.append({"2": "it's twins", "3": "it's triplets"}[r["expected_babies"]])
+    home = {"at_risk": "I might lose our place soon", "no_steady_place": "I don't have a steady place to stay",
+            "shelter": "I'm staying at a shelter", "doubled_up": "we're staying with family",
+            "hotel_motel": "we're in a motel"}.get(r["housing_status"])
+    if home:
+        parts.append(home)
+    if r["transport"] == "none":
+        parts.append("I don't have a car")
+    needs = lst(r["help_wanted"])
+    if needs:
+        want = [NEED[n] for n in needs]
+        parts.append("I need " + (want[0] if len(want) == 1 else ", ".join(want[:-1]) + " and " + want[-1]))
+    else:
+        parts.append("I'm not sure what I need")
+    q = ". ".join(p[0].upper() + p[1:] for p in parts) + "."
+    if r["language"] != "English":
+        q += f" (said in {r['language']})"
+    return q
+
+
+def checks(x):
+    out = []
+    lab = {"cover": "must meet", "direct": "must meet directly", "forbid_tags": "must not offer",
+           "forbid_prog": "must not deliver", "any_tag": "one pick tagged", "any_fit": "one pick marked",
+           "speaks": "one pick lists language"}
+    for k, v in x.items():
+        if k == "known_gap":
+            continue
+        out.append(f"{lab[k]} {', '.join(NEED_PLAIN.get(i, i.replace('_', ' ')) for i in v)}")
+    if x.get("known_gap"):
+        out.append("known data gap: " + ", ".join(gap(g) for g in x["known_gap"]))
+    return "; ".join(out) or "general rules only"
+
+
+def main():
+    rows = {r["persona_id"]: r for r in csv.DictReader((HERE / "intake.csv").open())}
+    recs = {r["persona_id"]: r for r in json.loads((HERE / "recs.json").read_text())}
+    md = ["# The 100 edge-case profiles", "",
+          "All 100 people are **SYNTHETIC** (fictional). Generated by `cases_md.py` from `personas_src.py`, "
+          "`intake.csv` and `recs.json` (run `run.py` first).", "",
+          "Each case has:", "",
+          "- **Case:** what the profile is built to test.",
+          "- **Profile:** the intake answers in plain words.",
+          "- **Sample quote:** a SYNTHETIC line in the person's voice, written by the script from the intake fields "
+          "only. Nobody said it. Non-English speakers are marked with the language they would say it in.",
+          "- **Checks:** what `run.py` requires of our top 3 (the general rules apply to every case too).",
+          "- **Our top 3 today:** the sites recommended, the needs each meets and the distance, plus the check "
+          "result.", ""]
+    for c in P:
+        pid = "SYN-" + c["id"]
+        r, rec = rows[pid], recs[pid]
+        ch = rec["checks"]
+        status = "FAIL" if ch["fail"] else "known gap" if ch["known_gap"] else "pass, warning" if ch["warn"] else "pass"
+        md += [f"## {c['id']}: {r['county']} County", "",
+               f"**Case:** {c['why']}", "",
+               f"**Profile:** {describe(r)}", "",
+               f"**Needs asked:** {', '.join(NEED_PLAIN[n] for n in lst(r['help_wanted'])) or 'none'}"
+               + (f". **Also screened:** {', '.join(NEED_PLAIN.get(n, n) for n in rec['needs_screened'])}"
+                  if rec["needs_screened"] else ""), "",
+               f"> {quote(r)}", "",
+               f"**Checks:** {checks(c['expect'])}", "",
+               f"**Our top 3 today ({status}):**", ""]
+        for i, t in enumerate(rec["top"], 1):
+            d = f", {t['distance_km']} km" if t["distance_km"] is not None else ""
+            md.append(f"{i}. {t['name']} ({', '.join(NEED_PLAIN.get(n, n) for n in t['needs_met']) or 'no asked need'}{d})")
+        if not rec["top"]:
+            md.append("No site recommended.")
+        probs = ch["fail"] + ch["known_gap"] + ["warning: " + w for w in ch["warn"]]
+        if probs:
+            md += ["", "Notes: " + "; ".join(probs)]
+        md.append("")
+    (HERE / "CASES.md").write_text("\n".join(md))
+    print(len(P), "cases written to CASES.md")
+
+
+if __name__ == "__main__":
+    main()

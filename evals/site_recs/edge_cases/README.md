@@ -15,6 +15,10 @@ python3 evals/site_recs/edge_cases/run.py
 Runs engine_v3 and `data/services/recommend.py` on each profile and writes `intake.csv`, `recs.json` and
 `RESULTS.md`. Exits 1 if any check fails.
 
+`python3 evals/site_recs/edge_cases/cases_md.py` then writes `CASES.md`: one section per profile with its purpose,
+the intake answers in plain words, a sample intake quote (SYNTHETIC, written by the script from the profile's fields
+only), the checks, and our current top 3.
+
 EDGE-51 to 100 move the spread closer to real users: 15 in King (Rainier Valley, Tukwila, Auburn, Kent, Renton, Bellevue,
 Kirkland, Lake City, Shoreline, Enumclaw, Vashon, Des Moines, White Center, Central District, Capitol Hill), 6 Pierce,
 5 Snohomish, 3 Spokane, 3 Clark, 2 each in Thurston, Kitsap, Yakima and Whatcom, Benton and Franklin, and 8 other
