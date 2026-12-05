@@ -455323,5 +455323,4834 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Washington State government public page (facts)"
+ },
+ {
+  "id": "curated:4f32141c57f9",
+  "name": "Parent to Parent of Grant and Adams",
+  "org": "Moses Lake Community Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "605 Coolidge Street",
+  "city": "Moses Lake",
+  "state": "WA",
+  "zip": "98837",
+  "county": "Grant",
+  "county_inferred": false,
+  "service_area": [
+   "Grant",
+   "Adams"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 764-7424",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:32+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "SPANISH: (509) 760-0334",
+     "url": "https://arcwa.org/p2p-coordinator-information/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Grant+and+Adams+Moses+Lake+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Grant+and+Adams&find_loc=Moses+Lake%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Grant+and+Adams%22+Moses+Lake"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:56c8cce9abc9",
+  "name": "Parent to Parent of Kittitas",
+  "org": "Kittitas Valley Opportunities",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "111 East University Way",
+  "city": "Ellensburg",
+  "state": "WA",
+  "zip": "98926",
+  "county": "Kittitas",
+  "county_inferred": false,
+  "service_area": [
+   "Kittitas"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 929-7277",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Kittitas+Ellensburg+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Kittitas&find_loc=Ellensburg%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Kittitas%22+Ellensburg"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:520df8cd6688",
+  "name": "Parent to Parent of Asotin",
+  "org": "Asotin County Public Health",
+  "sector": "government",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "719 5th Street",
+  "city": "Clarkston",
+  "state": "WA",
+  "zip": null,
+  "county": "Asotin",
+  "county_inferred": false,
+  "service_area": [
+   "Asotin"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 552-4538",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Asotin+Clarkston+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Asotin&find_loc=Clarkston%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Asotin%22+Clarkston"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:7fd9c7ff6388",
+  "name": "Parent to Parent of Benton and Franklin",
+  "org": "The Arc of Tri-Cities",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "1455 Fowler Street",
+  "city": "Richland",
+  "state": "WA",
+  "zip": "99352",
+  "county": "Benton",
+  "county_inferred": false,
+  "service_area": [
+   "Benton",
+   "Franklin"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 783-1131 x108",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Benton+and+Franklin+Richland+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Benton+and+Franklin&find_loc=Richland%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Benton+and+Franklin%22+Richland"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:d255f2324bb2",
+  "name": "Parent to Parent of Ferry, Pend Oreille and Stevens",
+  "org": "The Arc of Spokane",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "320 East 2nd Avenue",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99202",
+  "county": "Stevens",
+  "county_inferred": false,
+  "service_area": [
+   "Ferry",
+   "Pend Oreille",
+   "Stevens"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 328-6323",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Ferry%2C+Pend+Oreille+and+Stevens+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Ferry%2C+Pend+Oreille+and+Stevens&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Ferry%2C+Pend+Oreille+and+Stevens%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:360d439edcc0",
+  "name": "Parent to Parent of Walla Walla, Columbia and Garfield",
+  "org": "Walla Walla Valley Disability Network",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Walla Walla",
+  "state": "WA",
+  "zip": "99362",
+  "county": "Walla Walla",
+  "county_inferred": false,
+  "service_area": [
+   "Walla Walla",
+   "Columbia",
+   "Garfield"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 255-3727",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Walla+Walla%2C+Columbia+and+Garfield+Walla+Walla+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Walla+Walla%2C+Columbia+and+Garfield&find_loc=Walla+Walla%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Walla+Walla%2C+Columbia+and+Garfield%22+Walla+Walla"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:d0b43ae6b839",
+  "name": "Parent to Parent of Whitman",
+  "org": "Boost Collaborative Children & Family Support Services",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "588 SE Bishop Boulevard, Suite A",
+  "city": "Pullman",
+  "state": "WA",
+  "zip": "99163",
+  "county": "Whitman",
+  "county_inferred": false,
+  "service_area": [
+   "Whitman"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 332-4420",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Whitman+Pullman+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Whitman&find_loc=Pullman%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Whitman%22+Pullman"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:c863c943f452",
+  "name": "Parent to Parent of Island",
+  "org": "Island County Human Services",
+  "sector": "government",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "105 NW 1st Street",
+  "city": "Coupeville",
+  "state": "WA",
+  "zip": "98239",
+  "county": "Island",
+  "county_inferred": false,
+  "service_area": [
+   "Island"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 632-7539",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Island+Coupeville+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Island&find_loc=Coupeville%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Island%22+Coupeville"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:735a424b04b9",
+  "name": "Parent to Parent of San Juan",
+  "org": "Joyce L Sobel Family Resource Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "476 Market Street",
+  "city": "Friday Harbor",
+  "state": "WA",
+  "zip": "98250",
+  "county": "San Juan",
+  "county_inferred": false,
+  "service_area": [
+   "San Juan"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 622-0326",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+San+Juan+Friday+Harbor+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+San+Juan&find_loc=Friday+Harbor%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+San+Juan%22+Friday+Harbor"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:1ca37f47af94",
+  "name": "Parent to Parent of Skagit",
+  "org": "SPARC",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "117 North 1st Street, Suite 8",
+  "city": "Mount Vernon",
+  "state": "WA",
+  "zip": "98273",
+  "county": "Skagit",
+  "county_inferred": false,
+  "service_area": [
+   "Skagit"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 416-7570",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "(Spanish ext. 3999)",
+     "url": "https://arcwa.org/p2p-coordinator-information/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Skagit+Mount+Vernon+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Skagit&find_loc=Mount+Vernon%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Skagit%22+Mount+Vernon"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:da398b8425c7",
+  "name": "Parent to Parent of Snohomish",
+  "org": "The Arc of Snohomish County",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "127 East Intercity Avenue, Suite C",
+  "city": "Everett",
+  "state": "WA",
+  "zip": "98208",
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 258-2459",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Snohomish+Everett+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Snohomish&find_loc=Everett%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Snohomish%22+Everett"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:5dce271079a6",
+  "name": "Parent to Parent of Whatcom",
+  "org": "Arc of Whatcom County",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "2602 McLeod Road",
+  "city": "Bellingham",
+  "state": "WA",
+  "zip": "98225",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 715-0170",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Whatcom+Bellingham+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Whatcom&find_loc=Bellingham%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Whatcom%22+Bellingham"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:a25c6ae3ed3d",
+  "name": "Parent to Parent of Clallam",
+  "org": "Clallam Mosaic",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "129 West First Street",
+  "city": "Port Angeles",
+  "state": "WA",
+  "zip": "98362",
+  "county": "Clallam",
+  "county_inferred": false,
+  "service_area": [
+   "Clallam"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 406-1215",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Clallam+Port+Angeles+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Clallam&find_loc=Port+Angeles%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Clallam%22+Port+Angeles"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:99c6786af624",
+  "name": "Parent to Parent of Grays Harbor and Pacific",
+  "org": "The Arc of Grays Harbor",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "523 West First Street",
+  "city": "Aberdeen",
+  "state": "WA",
+  "zip": "98520",
+  "county": "Grays Harbor",
+  "county_inferred": false,
+  "service_area": [
+   "Grays Harbor",
+   "Pacific"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 537-7000",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "VOICE: (360) 537-7000 (Spanish ext. 002)",
+     "url": "https://arcwa.org/p2p-coordinator-information/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Grays+Harbor+and+Pacific+Aberdeen+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Grays+Harbor+and+Pacific&find_loc=Aberdeen%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Grays+Harbor+and+Pacific%22+Aberdeen"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:3d5055fa459e",
+  "name": "Parent to Parent of Kitsap",
+  "org": "Holly Ridge Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "5112 NW Taylor Road",
+  "city": "Bremerton",
+  "state": "WA",
+  "zip": "98312",
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 373-2536 x1225",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Kitsap+Bremerton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Kitsap&find_loc=Bremerton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Kitsap%22+Bremerton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:9da6589608b7",
+  "name": "Parent to Parent of Jefferson",
+  "org": "Olympic Neighbors",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Jefferson",
+  "county_inferred": false,
+  "service_area": [
+   "Jefferson"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 531-2079",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Jefferson+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Jefferson&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Jefferson%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:eb488c476abc",
+  "name": "Parent to Parent of Thurston and Mason",
+  "org": "South Sound Parent to Parent",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "2108 Caton Way SW",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98502",
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston",
+   "Mason"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 352-1126",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events. Mason County line (360) 462-0383.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "VOICE: Thurston (360) 352-1126 (main line & Spanish Language Line)",
+     "url": "https://arcwa.org/p2p-coordinator-information/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Thurston+and+Mason+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Thurston+and+Mason&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Thurston+and+Mason%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:2d9ea2896f29",
+  "name": "Parent to Parent of King",
+  "org": "The Arc of King County",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "2650 South 200th Street, Suite 101",
+  "city": "SeaTac",
+  "state": "WA",
+  "zip": "98198",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 829-7053",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "SPANISH: (206) 829-7028",
+     "url": "https://arcwa.org/p2p-coordinator-information/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+King+SeaTac+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+King&find_loc=SeaTac%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+King%22+SeaTac"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:87297ec98474",
+  "name": "Parent to Parent of Pierce (PAVE)",
+  "org": "PAVE",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "6316 South 12th Street",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98465",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 565-2266",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Pierce+%28PAVE%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Pierce+%28PAVE%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Pierce+%28PAVE%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:37b4ef89538b",
+  "name": "Parent to Parent of Clark, Klickitat and Skamania (PEACE NW)",
+  "org": "PEACE NW",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "9414 NE Fourth Plain Blvd",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": "98662",
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark",
+   "Klickitat",
+   "Skamania"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 823-2247",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "VOICE: (360) 823-2247 English/Spanish",
+     "url": "https://arcwa.org/p2p-coordinator-information/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Clark%2C+Klickitat+and+Skamania+%28PEACE+NW%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Clark%2C+Klickitat+and+Skamania+%28PEACE+NW%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Clark%2C+Klickitat+and+Skamania+%28PEACE+NW%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:668fe6a68747",
+  "name": "Parent to Parent of Cowlitz and Wahkiakum",
+  "org": "LifeWorks WA",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "906 New York Street",
+  "city": "Longview",
+  "state": "WA",
+  "zip": "98632",
+  "county": "Cowlitz",
+  "county_inferred": false,
+  "service_area": [
+   "Cowlitz",
+   "Wahkiakum"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 577-9093",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Cowlitz+and+Wahkiakum+Longview+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Cowlitz+and+Wahkiakum&find_loc=Longview%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Cowlitz+and+Wahkiakum%22+Longview"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:2d74a94719ed",
+  "name": "Parent to Parent of Lewis",
+  "org": "Reliable Enterprises",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "203 West Reynolds Avenue",
+  "city": "Centralia",
+  "state": "WA",
+  "zip": "98531",
+  "county": "Lewis",
+  "county_inferred": false,
+  "service_area": [
+   "Lewis"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 736-4359",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Lewis+Centralia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Lewis&find_loc=Centralia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Lewis%22+Centralia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/p2p-coordinator-information/",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/p2p-coordinator-information/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org (Arc of Washington State Parent to Parent coordinator list)"
+ },
+ {
+  "id": "curated:929b30a605a1",
+  "name": "Parent to Parent of Okanogan",
+  "org": "Okanogan Behavioral HealthCare",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "1007 Koala Drive",
+  "city": "Omak",
+  "state": "WA",
+  "zip": "98841",
+  "county": "Okanogan",
+  "county_inferred": false,
+  "service_area": [
+   "Okanogan"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 826-8403",
+  "url": "https://arcwa.org/p2p-coordinator-information/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:42+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent+to+Parent+of+Okanogan+Omak+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent+to+Parent+of+Okanogan&find_loc=Omak%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent+to+Parent+of+Okanogan%22+Omak"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://doh.wa.gov/you-and-your-family/disability-organizations",
+  "source_publisher": "Washington State Department of Health",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/you-and-your-family/disability-organizations",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State Department of Health public list (facts); facts from arcwa.org"
+ },
+ {
+  "id": "curated:737c1ee7084f",
+  "name": "Washington State Parent to Parent (statewide line)",
+  "org": "The Arc of Washington State",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "disability_services",
+   "statewide"
+  ],
+  "programs": [],
+  "address": "2638 State Avenue NE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98506",
+  "county": "Thurston",
+  "county_inferred": true,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(888) 754-8798",
+  "url": "https://arcwa.org/parent-to-parent",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Parent to Parent: free emotional support and information for parents of children with disabilities or special health care needs. A trained Helping Parent whose experience matches yours, local resources, support groups and family events. Call to be connected with the Parent to Parent program in your county.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this service.",
+     "url": "https://arcwa.org/parent-to-parent",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:42+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Washington+State+Parent+to+Parent+%28statewide+line%29+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Washington+State+Parent+to+Parent+%28statewide+line%29&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Washington+State+Parent+to+Parent+%28statewide+line%29%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://arcwa.org/parent-to-parent",
+  "source_publisher": "The Arc of Washington State",
+  "source_record_id": null,
+  "source_url": "https://arcwa.org/parent-to-parent",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arcwa.org"
+ },
+ {
+  "id": "curated:9feef35c07d9",
+  "name": "Central Washington Disability Resources (independent living center)",
+  "org": "Central Washington Disability Resources",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "2009 W Dolarway Rd, Ste 101",
+  "city": "Ellensburg",
+  "state": "WA",
+  "zip": "98926",
+  "county": "Kittitas",
+  "county_inferred": false,
+  "service_area": [
+   "Kittitas",
+   "Douglas",
+   "Chelan",
+   "Yakima",
+   "Grant"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 492-5286",
+  "url": "https://www.mycwdr.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Independent living center run with and for people with disabilities: advocacy, peer support, independent living skills, benefits planning, referrals. Free to anyone who identifies as having a disability, citizens and non-citizens.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "All of our services are free and available to anyone that identifies as having a disability, regardless of age, gender, national origin, and status (citizens and non-citizens).",
+     "url": "https://www.mycwdr.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:42+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "All of our services are free and available to anyone that identifies as having a disability",
+     "url": "https://www.mycwdr.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:44+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Central+Washington+Disability+Resources+%28independent+living+center%29+Ellensburg+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Central+Washington+Disability+Resources+%28independent+living+center%29&find_loc=Ellensburg%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Central+Washington+Disability+Resources+%28independent+living+center%29%22+Ellensburg"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.mycwdr.org/",
+  "source_publisher": "Central Washington Disability Resources",
+  "source_record_id": null,
+  "source_url": "https://www.mycwdr.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from mycwdr.org and the DOH Disability Organizations list"
+ },
+ {
+  "id": "curated:6306a3349688",
+  "name": "Disability Empowerment Center (independent living center)",
+  "org": "Disability Empowerment Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": "1401 E. Jefferson St, Ste 506",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98122",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(866) 545-7055",
+  "url": "https://www.disabilityempowerment.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Independent living center for people with disabilities who live in King County: peer counseling, independent living plans, advocacy and referrals. Free.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "in_person",
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "Every year we connect with hundreds of people with disabilities in King County.",
+     "url": "https://www.disabilityempowerment.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:44+00:00"
+    },
+    {
+     "value": "peer_support",
+     "quote": "Offered peer counseling to nearly 1,000 people since 2017.",
+     "url": "https://www.disabilityempowerment.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:46+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Disability Empowerment Center provides free services to people who live in King County.",
+     "url": "https://www.disabilityempowerment.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:46+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Disability+Empowerment+Center+%28independent+living+center%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Disability+Empowerment+Center+%28independent+living+center%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Disability+Empowerment+Center+%28independent+living+center%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.disabilityempowerment.org/",
+  "source_publisher": "Disability Empowerment Center",
+  "source_record_id": null,
+  "source_url": "https://www.disabilityempowerment.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from disabilityempowerment.org and the DOH Disability Organizations list"
+ },
+ {
+  "id": "curated:240ffea733c9",
+  "name": "Disability Action Center NW (independent living center, Asotin, Garfield, Whitman)",
+  "org": "Disability Action Center NW",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Whitman",
+  "county_inferred": false,
+  "service_area": [
+   "Asotin",
+   "Garfield",
+   "Whitman"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(208) 883-0523",
+  "url": "https://www.dacnw.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Independent living center run mostly by people with disabilities: advocacy, independent living skills, peer groups and referrals. Office is in Moscow, Idaho; call first.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "Most of us have a disability, and work in partnership to promote independence and self-determination for all people with disabilities.",
+     "url": "https://www.dacnw.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:46+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Disability+Action+Center+NW+%28independent+living+center%2C+Asotin%2C+Garfield%2C+Whitman%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Disability+Action+Center+NW+%28independent+living+center%2C+Asotin%2C+Garfield%2C+Whitman%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Disability+Action+Center+NW+%28independent+living+center%2C+Asotin%2C+Garfield%2C+Whitman%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.dacnw.org/",
+  "source_publisher": "Disability Action Center NW",
+  "source_record_id": null,
+  "source_url": "https://www.dacnw.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from dacnw.org and the DOH Disability Organizations list"
+ },
+ {
+  "id": "curated:b19f0df7ebed",
+  "name": "INDEx (Inland Northwest Disability Experience), Disability Action Center NW",
+  "org": "Disability Action Center NW",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": "25 W. Main Ave, 3rd Floor Room C1",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99201",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane",
+   "Ferry",
+   "Pend Oreille",
+   "Stevens"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 606-4639",
+  "url": "https://www.dacnw.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Independent living program for people with disabilities in Spokane, Ferry, Pend Oreille and Stevens counties: advocacy, community resources, self-determination and support groups.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "Most of us have a disability, and work in partnership to promote independence and self-determination for all people with disabilities.",
+     "url": "https://www.dacnw.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:48+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=INDEx+%28Inland+Northwest+Disability+Experience%29%2C+Disability+Action+Center+NW+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=INDEx+%28Inland+Northwest+Disability+Experience%29%2C+Disability+Action+Center+NW&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22INDEx+%28Inland+Northwest+Disability+Experience%29%2C+Disability+Action+Center+NW%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://doh.wa.gov/you-and-your-family/disability-organizations",
+  "source_publisher": "Washington State Department of Health",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/you-and-your-family/disability-organizations",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State Department of Health public list (facts); facts from dacnw.org"
+ },
+ {
+  "id": "curated:695bce9c1ca6",
+  "name": "Hearing, Speech & Deaf Center",
+  "org": "Hearing, Speech & Deaf Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "1625 19th Ave",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98122",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "Clallam",
+   "Grays Harbor",
+   "Island",
+   "Jefferson",
+   "King",
+   "Kitsap",
+   "Mason",
+   "Pierce",
+   "San Juan",
+   "Skagit",
+   "Snohomish",
+   "Thurston",
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 323-5770",
+  "url": "https://www.hsdc.org/",
+  "languages": [
+   "ASL"
+  ],
+  "hours": null,
+  "eligibility_notes": "Services for people who are Deaf, hard of hearing or have speech or language differences, and their families: advocacy, community resources, assistive technology, interpreter services and referrals. Video phone 206-452-7967.",
+  "attributes": {
+   "disabilities_served": [
+    "D/deaf",
+    "DeafBlind",
+    "Deafened"
+   ]
+  },
+  "modality": [
+   "in_person",
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "people who are Deaf, hard of hearing or have speech/language differences"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "We offer services for people who are Deaf, hard of hearing or have speech/language differences as well as their families and friends.",
+     "url": "https://www.hsdc.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:48+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "culturally_specific",
+     "quote": "Our multi-dimensional approach is driven by Deaf Culture and Sign Language",
+     "url": "https://www.hsdc.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:50+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": "people who are Deaf, hard of hearing or have speech/language differences",
+     "quote": "We offer services for people who are Deaf, hard of hearing or have speech/language differences",
+     "url": "https://www.hsdc.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Hearing%2C+Speech+%26+Deaf+Center+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Hearing%2C+Speech+%26+Deaf+Center&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Hearing%2C+Speech+%26+Deaf+Center%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.hsdc.org/",
+  "source_publisher": "Hearing, Speech & Deaf Center",
+  "source_record_id": null,
+  "source_url": "https://www.hsdc.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from hsdc.org and the DOH Disability Organizations list"
+ },
+ {
+  "id": "curated:1a56eb55a91e",
+  "name": "Washington State Department of Services for the Blind",
+  "org": "Washington State Department of Services for the Blind",
+  "sector": "government",
+  "service_tags": [
+   "disability_services",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 552-7103",
+  "url": "https://dsb.wa.gov/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "State agency: skills, training and support for people of all ages who are Blind, DeafBlind or have low vision, toward work, school or independent living goals.",
+  "attributes": {
+   "disabilities_served": [
+    "Blind, Deaf-Blind or Low Vision"
+   ]
+  },
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "Washington State Department of Services for the Blind provides skills, training and support to people of all ages who are Blind, Deaf-Blind or Low Vision to help them achieve employment, education, or independent living goals.",
+     "url": "https://dsb.wa.gov/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Washington+State+Department+of+Services+for+the+Blind+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Washington+State+Department+of+Services+for+the+Blind&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Washington+State+Department+of+Services+for+the+Blind%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://dsb.wa.gov/",
+  "source_publisher": "Washington State Department of Services for the Blind",
+  "source_record_id": null,
+  "source_url": "https://dsb.wa.gov/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State government public page (facts)"
+ },
+ {
+  "id": "curated:9ca4eadaa0ff",
+  "name": "NAMI Seattle peer support groups and helpline",
+  "org": "NAMI Seattle",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "802 NW 70th St",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98117",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 783-9264",
+  "url": "https://namiseattle.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free peer-led support groups, classes and a helpline (call or text 425-298-5315) for people and families living with mental health conditions. Groups are free and confidential.",
+  "attributes": {
+   "disabilities_served": [
+    "Anxiety Disorders",
+    "Mood Disorders",
+    "Emotional",
+    "Behavioral"
+   ]
+  },
+  "modality": [
+   "in_person",
+   "virtual",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI Seattle offers free peer-led support, mental health education, and community resources for people and families experiencing mental health conditions.",
+     "url": "https://namiseattle.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:52+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "All groups are free, confidential, and led by trained peers.",
+     "url": "https://namiseattle.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:52:54+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Seattle+peer+support+groups+and+helpline+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Seattle+peer+support+groups+and+helpline&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Seattle+peer+support+groups+and+helpline%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://namiseattle.org/",
+  "source_publisher": "NAMI Seattle",
+  "source_record_id": null,
+  "source_url": "https://namiseattle.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from namiseattle.org and the DOH Disability Organizations list"
+ },
+ {
+  "id": "curated:c8a58c52e966",
+  "name": "Brain Northwest (Brain Injury Alliance of Washington) resources and support groups",
+  "org": "Brain Northwest",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services",
+   "peer_support",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 467-4800",
+  "url": "https://www.biawa.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free resources and online or in-person support groups for people living with the effects of brain injury and their families. Phone lines Mon-Fri 9 AM-5 PM.",
+  "attributes": {
+   "disabilities_served": [
+    "Head Injury"
+   ]
+  },
+  "modality": [
+   "phone",
+   "virtual",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "Online and in-person support groups provide the chance to connect with others and their family members living with the effects of brain injury.",
+     "url": "https://www.biawa.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:52:54+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "providing free, trauma-informed resources that foster connection and empowerment",
+     "url": "https://www.biawa.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:53:03+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Brain+Northwest+%28Brain+Injury+Alliance+of+Washington%29+resources+and+support+groups+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Brain+Northwest+%28Brain+Injury+Alliance+of+Washington%29+resources+and+support+groups&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Brain+Northwest+%28Brain+Injury+Alliance+of+Washington%29+resources+and+support+groups%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.biawa.org/",
+  "source_publisher": "Brain Northwest",
+  "source_record_id": null,
+  "source_url": "https://www.biawa.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from biawa.org and the DOH Disability Organizations list"
+ },
+ {
+  "id": "curated:b5f09f458340",
+  "name": "FASD Focus NW support groups",
+  "org": "FASD Focus NW",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services",
+   "peer_support",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 270-4849",
+  "url": "https://www.fasdfocusnw.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "In-person and online support groups, education and advocacy for people with fetal alcohol spectrum disorders (FASD) and their families.",
+  "attributes": {
+   "disabilities_served": [
+    "Fetal Alcohol Spectrum Disorder"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone",
+   "virtual",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "In-person and online support groups are available through our Support Groups page.",
+     "url": "https://www.fasdfocusnw.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:53:03+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=FASD+Focus+NW+support+groups+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=FASD+Focus+NW+support+groups&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22FASD+Focus+NW+support+groups%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.fasdfocusnw.org/",
+  "source_publisher": "FASD Focus NW",
+  "source_record_id": null,
+  "source_url": "https://www.fasdfocusnw.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from fasdfocusnw.org and the DOH Disability Organizations list"
+ },
+ {
+  "id": "curated:080b6b117663",
+  "name": "Office of the Developmental Disabilities Ombuds",
+  "org": "Office of the Developmental Disabilities Ombuds",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services",
+   "statewide"
+  ],
+  "programs": [],
+  "address": "315 5th Ave S, Suite 850",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98104",
+  "county": "King",
+  "county_inferred": true,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(833) 727-8900",
+  "url": "https://ddombuds.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Independent office that takes complaints and helps people with developmental disabilities get problems with services resolved. Interpreters available.",
+  "attributes": {
+   "disabilities_served": [
+    "Developmental"
+   ]
+  },
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "The Office of the Developmental Disabilities Ombuds (DD Ombuds) is a private, independent office focused on improving the lives of persons with developmental disabilities in Washington State.",
+     "url": "https://ddombuds.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:53:04+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Office+of+the+Developmental+Disabilities+Ombuds+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Office+of+the+Developmental+Disabilities+Ombuds&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Office+of+the+Developmental+Disabilities+Ombuds%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ddombuds.org/",
+  "source_publisher": "Office of the Developmental Disabilities Ombuds",
+  "source_record_id": null,
+  "source_url": "https://ddombuds.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ddombuds.org and the DOH Disability Organizations list"
+ },
+ {
+  "id": "curated:3e7e1810e629",
+  "name": "Open Doors for Multicultural Families",
+  "org": "Open Doors for Multicultural Families",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "24437 Russell Rd, Ste 110",
+  "city": "Kent",
+  "state": "WA",
+  "zip": "98032",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King",
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 216-4479",
+  "url": "https://opendoorswa.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Information, referrals and support in the family's preferred language for multicultural families of people with disabilities, including help with health care, school and social services.",
+  "attributes": {
+   "disabilities_served": [
+    "All Disabilities",
+    "Autism Spectrum Disorders",
+    "Intellectual"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "Help improve the lives of those with disabilities and their families.",
+     "url": "https://opendoorswa.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:53:05+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Open+Doors+for+Multicultural+Families+Kent+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Open+Doors+for+Multicultural+Families&find_loc=Kent%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Open+Doors+for+Multicultural+Families%22+Kent"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://opendoorswa.org/",
+  "source_publisher": "Open Doors for Multicultural Families",
+  "source_record_id": null,
+  "source_url": "https://opendoorswa.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from opendoorswa.org and the DOH Disability Organizations list"
+ },
+ {
+  "id": "curated:e156c49ffbb7",
+  "name": "Disability Rights Washington (legal advocacy)",
+  "org": "Disability Rights Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "legal_aid",
+   "disability_services",
+   "statewide"
+  ],
+  "programs": [],
+  "address": "315 5th Ave S, Ste 850",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98104",
+  "county": "King",
+  "county_inferred": true,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 562-2702",
+  "url": "https://www.disabilityrightswa.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Washington's protection and advocacy agency for people with disabilities: information, referrals and, for some cases, legal representation. Language interpreters available. Office by appointment only.",
+  "attributes": {
+   "disabilities_served": [
+    "people with disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Disability+Rights+Washington+%28legal+advocacy%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Disability+Rights+Washington+%28legal+advocacy%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Disability+Rights+Washington+%28legal+advocacy%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.disabilityrightswa.org/",
+  "source_publisher": "Disability Rights Washington",
+  "source_record_id": null,
+  "source_url": "https://www.disabilityrightswa.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from disabilityrightswa.org"
+ },
+ {
+  "id": "curated:a1fe05d9bd42",
+  "name": "Northwest Access Fund (assistive technology loans and financial coaching)",
+  "org": "Northwest Access Fund",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services",
+   "statewide"
+  ],
+  "programs": [],
+  "address": "1437 S. Jackson St",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98144",
+  "county": "King",
+  "county_inferred": true,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 328-5116",
+  "url": "https://www.nwaccessfund.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Loans for assistive technology and free one-on-one financial coaching for people with disabilities and seniors.",
+  "attributes": {
+   "disabilities_served": [
+    "people with disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "We offer people with disabilities customized loans, financial coaching, and other resources to promote access to assistive technology, independence, financial resilience, and life opportunities.",
+     "url": "https://www.nwaccessfund.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:53:09+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Northwest+Access+Fund+%28assistive+technology+loans+and+financial+coaching%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Northwest+Access+Fund+%28assistive+technology+loans+and+financial+coaching%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Northwest+Access+Fund+%28assistive+technology+loans+and+financial+coaching%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.nwaccessfund.org/",
+  "source_publisher": "Northwest Access Fund",
+  "source_record_id": null,
+  "source_url": "https://www.nwaccessfund.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from nwaccessfund.org"
+ },
+ {
+  "id": "curated:08d6d5a466b8",
+  "name": "Washington Assistive Technology Act Program (WATAP)",
+  "org": "University of Washington",
+  "sector": "government",
+  "service_tags": [
+   "disability_services",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://watap.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Help choosing and using assistive technology for people with disabilities and seniors, and their families and caregivers.",
+  "attributes": {
+   "disabilities_served": [
+    "persons with disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "virtual",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "WATAP serves seniors and persons with disabilities, and their circle of support, including family members, caregivers, employers, service provider professionals, educators, and others seeking AT expertise.",
+     "url": "https://watap.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:53:10+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Washington+Assistive+Technology+Act+Program+%28WATAP%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Washington+Assistive+Technology+Act+Program+%28WATAP%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Washington+Assistive+Technology+Act+Program+%28WATAP%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://watap.org/",
+  "source_publisher": "University of Washington",
+  "source_record_id": null,
+  "source_url": "https://watap.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from watap.org (University of Washington)"
+ },
+ {
+  "id": "curated:ffe30c4db870",
+  "name": "Informing Families (guides for families and self-advocates)",
+  "org": "Informing Families",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://informingfamilies.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free online guides and toolkits for people with developmental disabilities and their families in Washington: early intervention, school transition, adult services, housing and independent living.",
+  "attributes": {
+   "disabilities_served": [
+    "developmental disabilities"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "Explore free digital guides and toolkits that help people with developmental disabilities and their families plan, find support and reach their",
+     "url": "https://informingfamilies.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:55:11+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Explore free digital guides and toolkits",
+     "url": "https://informingfamilies.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:55:13+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Informing+Families+%28guides+for+families+and+self-advocates%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Informing+Families+%28guides+for+families+and+self-advocates%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Informing+Families+%28guides+for+families+and+self-advocates%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://informingfamilies.org/",
+  "source_publisher": "Informing Families",
+  "source_record_id": null,
+  "source_url": "https://informingfamilies.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from informingfamilies.org"
+ },
+ {
+  "id": "curated:e0149f22ebeb",
+  "name": "DSHS Developmental Disabilities Administration intake, Region 1",
+  "org": "Washington State DSHS Developmental Disabilities Administration",
+  "sector": "government",
+  "service_tags": [
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "Adams",
+   "Asotin",
+   "Benton",
+   "Chelan",
+   "Columbia",
+   "Douglas",
+   "Ferry",
+   "Franklin",
+   "Garfield",
+   "Grant",
+   "Kittitas",
+   "Klickitat",
+   "Lincoln",
+   "Okanogan",
+   "Pend Oreille",
+   "Spokane",
+   "Stevens",
+   "Walla Walla",
+   "Whitman",
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 462-0624",
+  "url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Ask DSHS Developmental Disabilities Administration (DDA) for an enrollment packet to find out whether you or your child meet developmental disability eligibility; DDA offers an adaptive assessment at no cost if you need one.",
+  "attributes": {
+   "disabilities_served": [
+    "developmental disability"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Meets DDA developmental disability eligibility criteria",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "Applying for DDA enrollment is a multi-step process to determine if you meet developmental disability eligibility criteria.",
+     "url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:55:13+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Meets DDA developmental disability eligibility criteria",
+     "quote": "Applying for DDA enrollment is a multi-step process to determine if you meet developmental disability eligibility criteria.",
+     "url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:55:14+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=DSHS+Developmental+Disabilities+Administration+intake%2C+Region+1+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=DSHS+Developmental+Disabilities+Administration+intake%2C+Region+1&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22DSHS+Developmental+Disabilities+Administration+intake%2C+Region+1%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+  "source_publisher": "Washington State Department of Social and Health Services",
+  "source_record_id": null,
+  "source_url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State government public page (facts)"
+ },
+ {
+  "id": "curated:23d7ff40b23c",
+  "name": "DSHS Developmental Disabilities Administration intake, Region 2",
+  "org": "Washington State DSHS Developmental Disabilities Administration",
+  "sector": "government",
+  "service_tags": [
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "Island",
+   "King",
+   "San Juan",
+   "Skagit",
+   "Snohomish",
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 326-1247",
+  "url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Ask DSHS Developmental Disabilities Administration (DDA) for an enrollment packet to find out whether you or your child meet developmental disability eligibility; DDA offers an adaptive assessment at no cost if you need one.",
+  "attributes": {
+   "disabilities_served": [
+    "developmental disability"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Meets DDA developmental disability eligibility criteria",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "Applying for DDA enrollment is a multi-step process to determine if you meet developmental disability eligibility criteria.",
+     "url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:55:14+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Meets DDA developmental disability eligibility criteria",
+     "quote": "Applying for DDA enrollment is a multi-step process to determine if you meet developmental disability eligibility criteria.",
+     "url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:55:14+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=DSHS+Developmental+Disabilities+Administration+intake%2C+Region+2+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=DSHS+Developmental+Disabilities+Administration+intake%2C+Region+2&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22DSHS+Developmental+Disabilities+Administration+intake%2C+Region+2%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+  "source_publisher": "Washington State Department of Social and Health Services",
+  "source_record_id": null,
+  "source_url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State government public page (facts)"
+ },
+ {
+  "id": "curated:f98ede3046ed",
+  "name": "DSHS Developmental Disabilities Administration intake, Region 3",
+  "org": "Washington State DSHS Developmental Disabilities Administration",
+  "sector": "government",
+  "service_tags": [
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "Clallam",
+   "Clark",
+   "Cowlitz",
+   "Grays Harbor",
+   "Jefferson",
+   "Kitsap",
+   "Lewis",
+   "Mason",
+   "Pacific",
+   "Pierce",
+   "Skamania",
+   "Thurston",
+   "Wahkiakum"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 248-0949",
+  "url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Ask DSHS Developmental Disabilities Administration (DDA) for an enrollment packet to find out whether you or your child meet developmental disability eligibility; DDA offers an adaptive assessment at no cost if you need one.",
+  "attributes": {
+   "disabilities_served": [
+    "developmental disability"
+   ],
+   "serves_families": true
+  },
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Meets DDA developmental disability eligibility criteria",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "Applying for DDA enrollment is a multi-step process to determine if you meet developmental disability eligibility criteria.",
+     "url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T07:55:14+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Meets DDA developmental disability eligibility criteria",
+     "quote": "Applying for DDA enrollment is a multi-step process to determine if you meet developmental disability eligibility criteria.",
+     "url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T07:55:14+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=DSHS+Developmental+Disabilities+Administration+intake%2C+Region+3+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=DSHS+Developmental+Disabilities+Administration+intake%2C+Region+3&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22DSHS+Developmental+Disabilities+Administration+intake%2C+Region+3%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+  "source_publisher": "Washington State Department of Social and Health Services",
+  "source_record_id": null,
+  "source_url": "https://www.dshs.wa.gov/dda/consumers-and-families/eligibility",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State government public page (facts)"
  }
 ]

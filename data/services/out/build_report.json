@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T06:51:10+00:00",
- "total_records": 4584,
+ "built_at": "2026-12-05T07:58:10+00:00",
+ "total_records": 4626,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -204,19 +204,19 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 172,
-   "kept": 172,
+   "normalized": 214,
+   "kept": 214,
    "errors": 0,
-   "warnings": 115
+   "warnings": 146
   }
  ],
  "issue_counts": {
-  "warning:no_coords": 1332,
+  "warning:no_coords": 1363,
   "warning:no_county": 9,
   "warning:stale_source": 466
  },
  "fetch_errors": {},
- "possible_duplicates": 876,
+ "possible_duplicates": 881,
  "per_program": {
   "working_connections_child_care": 1892,
   "apple_health_pregnancy": 446,
@@ -245,8 +245,8 @@
   "health_center": 443,
   "resource_navigation": 237,
   "pregnant_postpartum_program": 229,
+  "parenting_support": 229,
   "wic_clinic": 207,
-  "parenting_support": 205,
   "prenatal_care": 195,
   "head_start": 174,
   "midwife": 129,
@@ -259,20 +259,21 @@
   "doula": 63,
   "lactation": 51,
   "benefits_office": 51,
+  "peer_support": 51,
   "sexual_assault": 45,
+  "disability_services": 42,
   "nemt_broker": 39,
   "migrant_seasonal_head_start": 30,
   "energy_assistance": 30,
   "diaper_bank": 30,
-  "legal_aid": 28,
+  "legal_aid": 29,
   "aian_head_start": 27,
-  "peer_support": 22,
   "perinatal_mental_health": 21,
+  "statewide": 20,
   "baby_supplies": 15,
   "mental_health": 13,
   "transit_fare_help": 13,
   "emergency_shelter": 12,
-  "statewide": 11,
   "mutual_aid": 10,
   "rent_utility_help": 7,
   "free_store": 6,
@@ -286,12 +287,12 @@
  },
  "field_coverage": {
   "lat": 2922,
-  "languages": 140,
+  "languages": 147,
   "hours": 626,
-  "modality": 4473,
-  "fit_tags": 43,
+  "modality": 4515,
+  "fit_tags": 44,
   "access_mode": 48,
-  "cost": 876,
+  "cost": 905,
   "id_required": 27,
   "transit_access": 0,
   "waitlist_status": 4,
@@ -299,37 +300,838 @@
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 822,
+  "accepted": 880,
   "pending_review": 3,
-  "rejected": [],
-  "rejected_count": 0,
+  "rejected": [
+   {
+    "line": 764,
+    "service_id": "curated:4f32141c57f9",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 766,
+    "service_id": "curated:4f32141c57f9",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 767,
+    "service_id": "curated:4f32141c57f9",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 768,
+    "service_id": "curated:4f32141c57f9",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 770,
+    "service_id": "curated:4f32141c57f9",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 771,
+    "service_id": "curated:56c8cce9abc9",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 773,
+    "service_id": "curated:56c8cce9abc9",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 774,
+    "service_id": "curated:56c8cce9abc9",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 775,
+    "service_id": "curated:56c8cce9abc9",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 776,
+    "service_id": "curated:56c8cce9abc9",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 777,
+    "service_id": "curated:520df8cd6688",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 779,
+    "service_id": "curated:520df8cd6688",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 780,
+    "service_id": "curated:520df8cd6688",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 781,
+    "service_id": "curated:520df8cd6688",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 782,
+    "service_id": "curated:520df8cd6688",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 783,
+    "service_id": "curated:7fd9c7ff6388",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 785,
+    "service_id": "curated:7fd9c7ff6388",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 786,
+    "service_id": "curated:7fd9c7ff6388",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 787,
+    "service_id": "curated:7fd9c7ff6388",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 788,
+    "service_id": "curated:7fd9c7ff6388",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 789,
+    "service_id": "curated:d255f2324bb2",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 791,
+    "service_id": "curated:d255f2324bb2",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 792,
+    "service_id": "curated:d255f2324bb2",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 793,
+    "service_id": "curated:d255f2324bb2",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 794,
+    "service_id": "curated:d255f2324bb2",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 795,
+    "service_id": "curated:360d439edcc0",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 797,
+    "service_id": "curated:360d439edcc0",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 798,
+    "service_id": "curated:360d439edcc0",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 799,
+    "service_id": "curated:360d439edcc0",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 800,
+    "service_id": "curated:360d439edcc0",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 801,
+    "service_id": "curated:d0b43ae6b839",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 803,
+    "service_id": "curated:d0b43ae6b839",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 804,
+    "service_id": "curated:d0b43ae6b839",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 805,
+    "service_id": "curated:d0b43ae6b839",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 806,
+    "service_id": "curated:d0b43ae6b839",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 807,
+    "service_id": "curated:c863c943f452",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 809,
+    "service_id": "curated:c863c943f452",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 810,
+    "service_id": "curated:c863c943f452",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 811,
+    "service_id": "curated:c863c943f452",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 812,
+    "service_id": "curated:c863c943f452",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 813,
+    "service_id": "curated:735a424b04b9",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 815,
+    "service_id": "curated:735a424b04b9",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 816,
+    "service_id": "curated:735a424b04b9",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 817,
+    "service_id": "curated:735a424b04b9",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 818,
+    "service_id": "curated:735a424b04b9",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 819,
+    "service_id": "curated:1ca37f47af94",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 821,
+    "service_id": "curated:1ca37f47af94",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 822,
+    "service_id": "curated:1ca37f47af94",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 823,
+    "service_id": "curated:1ca37f47af94",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 825,
+    "service_id": "curated:1ca37f47af94",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 826,
+    "service_id": "curated:da398b8425c7",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 828,
+    "service_id": "curated:da398b8425c7",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 829,
+    "service_id": "curated:da398b8425c7",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 830,
+    "service_id": "curated:da398b8425c7",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 831,
+    "service_id": "curated:da398b8425c7",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 832,
+    "service_id": "curated:5dce271079a6",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 834,
+    "service_id": "curated:5dce271079a6",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 835,
+    "service_id": "curated:5dce271079a6",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 836,
+    "service_id": "curated:5dce271079a6",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 837,
+    "service_id": "curated:5dce271079a6",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 838,
+    "service_id": "curated:a25c6ae3ed3d",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 840,
+    "service_id": "curated:a25c6ae3ed3d",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 841,
+    "service_id": "curated:a25c6ae3ed3d",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 842,
+    "service_id": "curated:a25c6ae3ed3d",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 843,
+    "service_id": "curated:a25c6ae3ed3d",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 844,
+    "service_id": "curated:99c6786af624",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 846,
+    "service_id": "curated:99c6786af624",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 847,
+    "service_id": "curated:99c6786af624",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 848,
+    "service_id": "curated:99c6786af624",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 850,
+    "service_id": "curated:99c6786af624",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 851,
+    "service_id": "curated:3d5055fa459e",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 853,
+    "service_id": "curated:3d5055fa459e",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 854,
+    "service_id": "curated:3d5055fa459e",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 855,
+    "service_id": "curated:3d5055fa459e",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 856,
+    "service_id": "curated:3d5055fa459e",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 857,
+    "service_id": "curated:9da6589608b7",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 859,
+    "service_id": "curated:9da6589608b7",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 860,
+    "service_id": "curated:9da6589608b7",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 861,
+    "service_id": "curated:9da6589608b7",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 862,
+    "service_id": "curated:eb488c476abc",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 864,
+    "service_id": "curated:eb488c476abc",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 865,
+    "service_id": "curated:eb488c476abc",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 866,
+    "service_id": "curated:eb488c476abc",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 868,
+    "service_id": "curated:eb488c476abc",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 869,
+    "service_id": "curated:2d9ea2896f29",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 871,
+    "service_id": "curated:2d9ea2896f29",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 872,
+    "service_id": "curated:2d9ea2896f29",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 873,
+    "service_id": "curated:2d9ea2896f29",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 875,
+    "service_id": "curated:2d9ea2896f29",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 876,
+    "service_id": "curated:87297ec98474",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 878,
+    "service_id": "curated:87297ec98474",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 879,
+    "service_id": "curated:87297ec98474",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 880,
+    "service_id": "curated:87297ec98474",
+    "field": "address",
+    "why": [
+     "field 'address' not allowed"
+    ]
+   },
+   {
+    "line": 881,
+    "service_id": "curated:87297ec98474",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 882,
+    "service_id": "curated:37b4ef89538b",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 884,
+    "service_id": "curated:37b4ef89538b",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   },
+   {
+    "line": 885,
+    "service_id": "curated:37b4ef89538b",
+    "field": "phone",
+    "why": [
+     "field 'phone' not allowed"
+    ]
+   },
+   {
+    "line": 887,
+    "service_id": "curated:37b4ef89538b",
+    "field": "disabilities_served",
+    "why": [
+     "field 'disabilities_served' not allowed"
+    ]
+   },
+   {
+    "line": 888,
+    "service_id": "curated:668fe6a68747",
+    "field": "service_tags",
+    "why": [
+     "value 'parenting_support;peer_support' not allowed for service_tags"
+    ]
+   },
+   {
+    "line": 890,
+    "service_id": "curated:668fe6a68747",
+    "field": "service_area",
+    "why": [
+     "field 'service_area' not allowed"
+    ]
+   }
+  ],
+  "rejected_count": 154,
   "coverage_before": {
-   "cost": 860,
+   "cost": 889,
    "access_mode": 40,
    "id_required": 18,
-   "languages": 74,
+   "languages": 81,
    "populations_served": 0,
    "eligibility_requirements": 0,
    "hours": 580,
-   "fit_tags": 14,
+   "fit_tags": 15,
    "waitlist_status": 4
   },
   "coverage_after": {
-   "cost": 876,
+   "cost": 905,
    "access_mode": 48,
    "id_required": 27,
-   "languages": 140,
+   "languages": 147,
    "populations_served": 67,
-   "eligibility_requirements": 219,
+   "eligibility_requirements": 222,
    "hours": 626,
-   "fit_tags": 43,
+   "fit_tags": 44,
    "waitlist_status": 4
   }
  },
- "burden_score_mean": 3.9,
+ "burden_score_mean": 4.0,
  "badges": {
-  "Free or sliding fee": 876,
-  "Can start by phone": 282,
+  "Free or sliding fee": 905,
+  "Can start by phone": 324,
   "Evening or weekend hours": 46,
   "Walk-in, no appointment": 26,
   "No ID needed": 25

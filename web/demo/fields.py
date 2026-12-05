@@ -7,9 +7,12 @@ to the navigator is taken from survey_v3.json, so the two can't drift.
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "data" / "services"))
+from lib.taxonomy import COMMUNITIES, DISABILITIES  # noqa: E402  (one list of choices for the form and the recommender)
 SURVEY = ROOT / "evals" / "persona_experiment" / "v3" / "survey_v3.json"
 
 YN = [("yes", "Yes"), ("no", "No"), ("not_sure", "Not sure"), ("declined", "Prefer not to answer")]
@@ -26,7 +29,7 @@ FIELDS = {
         ("phone_internet", "Phone or internet"), ("emotional_support", "Feeling stressed, sad or worried"),
         ("time_off_work", "Time off work for the baby"),
         ("pregnancy_and_parenting_support", "Support during pregnancy or with a new baby"),
-        ("child_health", "My child's health needs")]),
+        ("child_health", "My child's health needs"), ("disability_support", "Disability support (for me or my child)")]),
     "pregnancy_status": ("Pregnancy", "one", [("pregnant", "Pregnant now"), ("postpartum", "Had a baby in the last year"),
                                               ("pregnancy_ended_no_birth", "Pregnancy ended, no birth"),
                                               ("not_pregnant", "Not pregnant"), ("not_sure", "Not sure")]),
@@ -77,9 +80,15 @@ FIELDS = {
                                                     ("rideshare", "Rides from others / rideshare"), ("none", "Walks only")]),
     "lgbtq_affirming": ("LGBTQ+ affirming place", "one", [("required", "Must have"), ("preferred", "Would like"),
                                                           ("no_preference", "No preference")]),
+    "community": ("Services for a specific community (optional)", "many",
+                  [(k, lab) for k, (lab, _) in COMMUNITIES.items()] + [("declined", "Prefer not to answer")]),
+    "disability": ("Disability or neurodivergence (optional)", "many",
+                   [(k, lab) for k, lab in DISABILITIES.items()] + [("none", "No"), ("declined", "Prefer not to answer")]),
+    "contact_preference": ("Easiest way to reach services (optional)", "many",
+                           [("call", "Phone call"), ("text_or_online", "Text, email or online"), ("in_person", "In person")]),
     "safety": ("Safety needs", "many", [("confidential_address", "Confidential address"), ("women_only_staff", "Women staff")]),
 }
-SENSITIVE = {"immigration_status", "risk_factors", "income_earned_monthly", "income_other_monthly", "housing_status"}
+SENSITIVE = {"community", "disability", "immigration_status", "risk_factors", "income_earned_monthly", "income_other_monthly", "housing_status"}
 
 
 def catalog():
