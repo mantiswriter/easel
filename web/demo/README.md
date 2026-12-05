@@ -16,8 +16,16 @@ Stdlib Python, no install needed. It reads `data/services/out/services.json` and
    interpreter, 24 weeks pregnant) or any of the 26 benchmark visits from PR 12.
 2. **Navigator confirms.** Claude drafts the survey v3 intake. Every answer carries the exact words it came from,
    checked by substring match; a paraphrased quote is thrown away and the field is flagged. Estimated, inferred,
-   sensitive and not-discussed answers are orange and must be ticked before eligibility runs. Click a quote to see
+   sensitive and not-discussed answers are yellow and must be ticked before eligibility runs. Click a quote to see
    it in the transcript.
+   - **Key-question nudges** (`nudges.py`): a card above the table lists the 5 key questions the visit left empty
+     (priorities, current help, home/food/rides, work, income). `declined` ("prefers not to say") is an answer and
+     never triggers one. Each nudge shows one whole transcript sentence found by a fixed keyword list (an exact
+     substring, or "Not mentioned in the visit"), the question to ask, why it matters, and "Decides N of her
+     programs" from the engine's `missing` lists (hidden when N is 0). Buttons: Add answer, Prefers not to say,
+     Ask at follow-up (adds a dated "Ask:" task to step 5), More context.
+   - **Visit summary** tab (`summary.py`): a note built only from confirmed answers, no AI. Each line can show its
+     exact quote in the transcript; Copy gives plain text.
 3. **Eligibility.** The deterministic rules engine (`engine_v3.py`, no AI) sorts all 18 programs into eligible now,
    later, missing info and not eligible. Each card shows the engine's reason, its rule ids and the official source
    each cites. The top 3 next steps follow the needs the client asked for.
@@ -42,13 +50,16 @@ Eligibility, ranking and dates never call a model.
 
 | File | What |
 |---|---|
-| `server.py` | Stdlib HTTP server and JSON API (`/api/samples`, `/api/fields`, `/api/extract`, `/api/plan`) |
+| `server.py` | Stdlib HTTP server and JSON API (`/api/samples`, `/api/fields`, `/api/extract`, `/api/plan`, `/api/review`) |
 | `extract.py` | Transcript → fields (saved or live) and the verbatim-quote check |
 | `fields.py` | The intake fields and value codes (survey v3 question text is read from `survey_v3.json`) |
 | `pipeline.py` | Confirmed fields → engine results, top 3 steps, top 3 sites, follow-up schedule |
-| `static/index.html` | The five-step page |
+| `nudges.py` | Key questions the visit didn't cover (step 2), and their follow-up tasks |
+| `summary.py` | Note-style visit summary from confirmed answers (step 2) |
+| `static/index.html` | The five-step page (DM Sans and Instrument Serif from Google Fonts, system fallbacks offline) |
 | `samples/DEMO-01.json` | The demo visit, with its saved extraction |
 | `tests/test_demo.py` | Quote check, all 27 samples end to end, demo case expectations |
+| `tests/test_nudges.py` | Nudge shows when empty, never when declined, counts from the plan, every quote verbatim |
 
 ## Known limits
 
