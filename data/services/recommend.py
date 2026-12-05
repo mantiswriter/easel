@@ -231,7 +231,7 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         return "skip", "Housing and Essential Needs clients only"
     tags = set(s["service_tags"])
     for t, why in NOT_SCREENED_TAGS.items():
-        if t in tags and not (tags - set(NOT_SCREENED_TAGS) - {"head_start"}):
+        if t in tags and not (tags - set(NOT_SCREENED_TAGS) - {"head_start", "early_head_start"}):
             return "skip", why
     if tags == {"head_start"}:  # preschool for ages 3-5 only
         if not any(3 <= a <= 5 for a in (int(x) for x in lst(p.get("children_ages")) if x.isdigit())):

@@ -150,6 +150,10 @@ class TestRecommend(unittest.TestCase):
         r = rc.recommend(persona(help_wanted="childcare;emotional_support"), self.services, self.places)
         ids = [t["service_id"] for t in r["top"]]
         self.assertNotIn("aian", ids)
+        mshs = site("mshs", ["migrant_seasonal_head_start", "early_head_start"], programs=[prog("early_head_start", "delivers")])
+        r2 = rc.recommend(persona(help_wanted="childcare", EHS_status="eligible_now", children_ages="1"), self.services + [mshs],
+                          rc.Places(self.services + [mshs]))
+        self.assertNotIn("mshs", [t["service_id"] for t in r2["top"]])
         self.assertIn("line", ids)
         self.assertIn("childcare", r["no_eligible_site"])
 
