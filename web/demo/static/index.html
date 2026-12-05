@@ -4,77 +4,178 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Perinatal benefits navigator: visit to plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600&family=Instrument+Serif&display=swap">
 <style>
-:root{--bg:#f6f5f2;--card:#fff;--ink:#1d2327;--mute:#5d666d;--line:#e3e0da;--acc:#2f5d62;--acc2:#e8f0ef;
---now:#1f7a4d;--now-bg:#e6f4ec;--later:#9a6400;--later-bg:#fdf3e1;--miss:#4b5ea8;--miss-bg:#eceffa;--no:#8a8f94;--no-bg:#f0f0f0;--warn:#b54708;--warn-bg:#fff4e5}
+/* Design language: calm, warm, clinical. Two weights (400/600), 4px spacing base, flat surfaces. */
+:root{--bg:#FCFAF8;--card:#fff;--ink:#28030F;--on-ink:#F9F4F1;--mute:#6B5A5E;--line:#EADDD3;--soft:#F0DFD1;--attn:#FBF582;
+--ok:#1F7A4D;--ok-bg:#E7F3EC;--later:#8A5A00;--later-bg:#FBF1DC;
+--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:"Instrument Serif",Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
-body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-header{background:var(--acc);color:#fff;padding:14px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-header h1{font-size:18px;margin:0;font-weight:600}
-.syn{background:#fff3;border-radius:4px;padding:2px 8px;font-size:12px}
-nav.steps{display:flex;gap:4px;padding:10px 24px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap}
-nav.steps button{border:0;background:none;padding:6px 12px;border-radius:16px;color:var(--mute);font:inherit;cursor:pointer}
-nav.steps button.on{background:var(--acc2);color:var(--acc);font-weight:600}
-nav.steps button:disabled{opacity:.4;cursor:default}
-main{max-width:1280px;margin:0 auto;padding:20px 24px 60px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:16px}
-h2{font-size:17px;margin:0 0 10px}h3{font-size:15px;margin:0 0 8px}
-.mute{color:var(--mute)}.small{font-size:13px}
-.row{display:flex;gap:16px;flex-wrap:wrap}.grow{flex:1;min-width:300px}
-textarea{width:100%;min-height:380px;font:13px/1.5 ui-monospace,Menlo,monospace;border:1px solid var(--line);border-radius:8px;padding:10px}
-select,input[type=text],input[type=date],input[type=number]{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:#fff}
-button.primary{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer}
-button.primary:disabled{opacity:.45;cursor:not-allowed}
-button.ghost{background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 12px;font:inherit;cursor:pointer}
-.err{background:#fdecea;color:#8a1c1c;padding:8px 12px;border-radius:6px;margin-top:8px;display:none}
-.transcript{font:13px/1.6 ui-monospace,Menlo,monospace;white-space:pre-wrap;max-height:70vh;overflow:auto;position:sticky;top:12px}
-.transcript mark{background:#fde68a;border-radius:2px}
-.transcript .q{background:#e8f0ef;border-bottom:1px dotted var(--acc)}
+body{margin:0;font:400 15.5px/1.6 var(--sans);background:var(--bg);color:var(--ink)}
+b,strong,th,h2,h3{font-weight:600}
+a{color:var(--ink);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:12px}
+.hidden{display:none!important}
+.mute{color:var(--mute)}.small{font-size:14px}
+
+header{padding:28px 24px 12px;max-width:1320px;margin:0 auto;display:flex;align-items:baseline;gap:12px 16px;flex-wrap:wrap}
+header h1{font:400 38px/1.1 var(--serif);margin:0 16px 0 0;letter-spacing:-.01em}
+.chip{display:inline-flex;align-items:center;font-size:13px;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--ink);white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:3px 12px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+.pill.ok{background:var(--ok-bg);color:var(--ok)}
+.pill.plan{border-color:var(--ink);color:var(--ink);background:transparent}
+.pill.attn{background:var(--attn);color:var(--ink)}
+.pill.mutep{background:var(--soft);color:var(--mute);font-weight:400}
+
+nav.steps{display:flex;gap:8px;padding:8px 24px 16px;max-width:1320px;margin:0 auto;flex-wrap:wrap}
+nav.steps button{min-height:44px;border:1px solid var(--line);background:var(--card);padding:8px 16px;border-radius:999px;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+nav.steps button.on{background:var(--ink);border-color:var(--ink);color:var(--on-ink);font-weight:600}
+nav.steps button:disabled{color:var(--mute);background:transparent;cursor:default}
+main{max-width:1320px;margin:0 auto;padding:4px 24px 80px}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;margin-bottom:20px}
+h2{font:400 28px/1.2 var(--serif);margin:0 0 8px}
+h3{font-size:16px;margin:0 0 8px}
+.row{display:flex;gap:20px;flex-wrap:wrap}.grow{flex:1;min-width:300px}
+.lead{color:var(--mute);margin:0 0 16px;max-width:72ch}
+
+button{font:inherit;color:inherit}
+.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 20px;border-radius:18px;font-weight:600;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:var(--on-ink);text-decoration:none}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.sec{background:var(--card);color:var(--ink);border-color:var(--line);border-radius:999px;font-weight:400}
+.btn.sec:hover{border-color:var(--mute)}
+.btn.soft{background:var(--soft);border-color:var(--soft);color:var(--ink);border-radius:999px}
+.btn.link{background:none;border:0;padding:10px 4px;color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.btn.sm{min-height:44px;padding:6px 14px;font-size:14px}
+
+label{cursor:pointer}
+select,input[type=text],input[type=date],input[type=number]{font:inherit;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);max-width:100%}
+textarea{width:100%;min-height:380px;font:14px/1.6 ui-monospace,Menlo,monospace;border:1px solid var(--line);border-radius:16px;padding:14px;background:#fff;color:var(--ink)}
+.check{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+input[type=checkbox]{width:20px;height:20px;flex-shrink:0;accent-color:var(--ink)}
+.err{background:#FDECEA;color:#8A1C1C;padding:10px 14px;border-radius:12px;margin-top:12px;display:none}
+
+/* Step 2 layout */
+.confirm{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:start}
+.side{position:sticky;top:12px}
+@media (max-width:1000px){.confirm{grid-template-columns:1fr}.side{position:static}}
+
+/* Nudge card */
+.nudge{padding:0;overflow:hidden}
+.nudge-head{background:var(--attn);padding:16px 24px}
+.nudge-head h2{font:600 18px/1.4 var(--sans);margin:0}
+.nudge-head p{margin:2px 0 0;font-size:14px}
+.nudge.clear .nudge-head{background:var(--ok-bg);color:var(--ok)}
+.nlist{list-style:none;margin:0;padding:0 24px}
+.nlist>li{padding:20px 0;border-top:1px solid var(--line)}
+.nlist>li:first-child{border-top:0}
+.ntitle{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:8px}
+.ntitle b{font-size:16px}
+.nquote{display:block;width:100%;text-align:left;margin:0 0 8px;padding:10px 14px;border-left:3px solid var(--soft);background:var(--bg);border-radius:0 12px 12px 0;font-style:italic;border-top:0;border-right:0;border-bottom:0;cursor:pointer;min-height:44px}
+.nquote:hover{border-left-color:var(--ink)}
+.nnone{margin:0 0 8px;color:var(--mute);font-size:14px}
+.nask{margin:0 0 2px}.nwhy{margin:0 0 12px;color:var(--mute);font-size:14px}
+.nact{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nlist>li.folded{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:12px 0;color:var(--mute)}
+.nlist>li.folded b{color:var(--ink)}
+
+/* Intake table */
 table{border-collapse:collapse;width:100%}
-td,th{padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
-th{font-size:12px;text-transform:uppercase;letter-spacing:.03em;color:var(--mute);font-weight:600}
-tr.flag{background:var(--warn-bg)} tr.done{background:#fff}
-tr.sel{outline:2px solid var(--acc);outline-offset:-2px}
-.quote{font-size:12.5px;color:var(--mute);font-style:italic;cursor:pointer}
-.quote:hover{color:var(--acc)}
-.chip{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:10px;background:var(--no-bg);color:var(--mute);white-space:nowrap}
-.chip.t{background:var(--acc2);color:var(--acc)} .chip.w{background:var(--warn-bg);color:var(--warn)}
-.multi label{display:inline-block;margin:0 10px 2px 0;font-size:13px;white-space:nowrap}
-.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:6px 0 2px}
-.bar>i{display:block;height:100%;background:var(--acc)}
-.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+td,th{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+th{font-size:13px;color:var(--mute)}
+tr.flag{background:#FEFCE0}
+tr.sel{outline:2px solid var(--ink);outline-offset:-2px}
+tr.flash{animation:flash 1.6s ease-out}
+@keyframes flash{from{background:var(--attn)}to{background:transparent}}
+.quote{display:block;text-align:left;background:none;border:0;padding:4px 0;font-size:14px;color:var(--mute);font-style:italic;cursor:pointer;min-height:44px}
+.quote:hover{color:var(--ink)}
+.multi{display:flex;flex-wrap:wrap;gap:6px}
+.multi label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:#fff}
+.multi label:has(input:checked){background:var(--soft);border-color:var(--soft)}
+.declined{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* Confirm-all modal */
+dialog.modal{border:1px solid var(--line);border-radius:22px;padding:24px;width:min(560px,calc(100% - 32px));max-height:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog.modal::backdrop{background:rgba(40,3,15,.4)}
+dialog.modal h2{font:400 28px/1.15 var(--serif);margin:0 0 8px}
+dialog.modal p{margin:0 0 12px;color:var(--mute);font-size:15px}
+.dlist{list-style:none;margin:0 0 20px;padding:0;max-height:46vh;overflow:auto;border-top:1px solid var(--line)}
+.dlist li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.dlist .v{color:var(--mute)}
+.dlist .pill{align-self:center}
+.dact{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+@media (max-width:640px){
+  #ftab thead{display:none}
+  #ftab tr,#ftab td{display:block;border:0}
+  #ftab tr{border-bottom:1px solid var(--line);padding:8px 0}
+  #ftab td{padding:4px 0}
+  .card{padding:18px;border-radius:20px}
+  .nudge{padding:0}.nudge-head{padding:14px 18px}.nlist{padding:0 18px}
+  header h1{font-size:32px}
+}
+
+/* Tabs + transcript + summary */
+.tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.tabs [role=tab]{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.tabs [role=tab][aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--on-ink);font-weight:600}
+.panel{max-height:72vh;overflow:auto}
+@media (max-width:1000px){.panel{max-height:none}}
+.transcript{font:14px/1.7 ui-monospace,Menlo,monospace;white-space:pre-wrap}
+.transcript mark{background:var(--attn);color:var(--ink);border-radius:3px;padding:1px 0}
+.transcript .q{background:#F7EEE6;border-bottom:1px dotted var(--mute)}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.toolbar .end{margin-left:auto}
+.note h3{font-size:16px;margin:18px 0 4px}
+.note h3:first-child{margin-top:0}
+.note ul{margin:0;padding-left:20px}
+.note li{padding:2px 0}
+.note .lnb{display:block;width:100%;min-height:44px;text-align:left;padding:10px 8px;margin-left:-8px;border:0;background:none;border-radius:12px;cursor:pointer;line-height:1.45}
+.note .lnb:hover{background:var(--bg)}
+.note .src{color:var(--mute);font-size:13px;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;margin-left:6px}
+.note .lnb:hover .src{color:var(--ink)}
+.note .plain{display:block;padding:10px 0}
+.note .nosrc{color:var(--mute);font-size:13px}
+.note .heard{display:block;font-size:13.5px;color:var(--mute);font-style:italic;margin:-4px 0 4px}
+.note section.faded,.note section.faded h3{color:var(--mute)}
+.note section.target{animation:flash 1.6s ease-out;border-radius:12px}
+.sumfoot{display:flex;flex-wrap:wrap;gap:8px 16px;border-top:1px solid var(--line);margin-top:20px;padding-top:14px;font-size:14px}
+
+/* Steps 3-5 */
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:6px 0 4px}
+.bar>i{display:block;height:100%;background:var(--ok)}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 @media (max-width:1000px){.cols{grid-template-columns:1fr 1fr}}
-.col h3{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;border-radius:6px}
-.col.now h3{background:var(--now-bg);color:var(--now)}.col.later h3{background:var(--later-bg);color:var(--later)}
-.col.missing h3{background:var(--miss-bg);color:var(--miss)}.col.no h3{background:var(--no-bg);color:var(--no)}
-.prog{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:13.5px;background:#fff}
+@media (max-width:640px){.cols{grid-template-columns:1fr}}
+.col h3{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;border-radius:999px;font-size:15px}
+.col.now h3{background:var(--ok-bg);color:var(--ok)}.col.later h3{background:var(--later-bg);color:var(--later)}
+.col.missing h3{background:var(--attn)}.col.no h3{background:var(--soft);color:var(--mute)}
+.prog{border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:8px 0;font-size:14px;background:#fff}
 .prog b{display:block;margin-bottom:2px}
-.prog details{margin-top:4px;font-size:12.5px}
-.prog summary{cursor:pointer;color:var(--acc)}
-.steps3{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.prog details{margin-top:6px;font-size:13.5px}
+.prog summary{cursor:pointer;min-height:32px;text-decoration:underline;text-underline-offset:3px}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media (max-width:1000px){.steps3{grid-template-columns:1fr}}
-.site{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fff;position:relative}
-.site .n{position:absolute;top:10px;right:12px;font-size:28px;font-weight:700;color:var(--line)}
-.badge{display:inline-block;font-size:12px;padding:2px 8px;margin:2px 4px 2px 0;border-radius:10px;background:var(--now-bg);color:var(--now)}
-.badge.u{background:#f3f3f3;color:#8a8f94;text-decoration:line-through}
-.kv{font-size:13px;margin:3px 0}.kv span{color:var(--mute)}
+.site{border:1px solid var(--line);border-radius:20px;padding:16px 18px;background:#fff;position:relative}
+.site .n{position:absolute;top:8px;right:16px;font:400 34px/1 var(--serif);color:var(--mute)}
+.badge{display:inline-block;font-size:12.5px;padding:2px 10px;margin:2px 4px 2px 0;border-radius:999px;background:var(--ok-bg);color:var(--ok)}
+.badge.u{background:#F6F2EF;color:var(--mute);text-decoration:line-through}
+.kv{font-size:14px;margin:4px 0}.kv span{color:var(--mute)}
 .tl{list-style:none;padding:0;margin:0}
-.tl li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line)}
-.tl .d{min-width:110px;font-weight:600;color:var(--acc)}
-.tl .k{font-size:11px;color:var(--mute);text-transform:uppercase}
-pre.sms{white-space:pre-wrap;background:var(--acc2);border-radius:10px;padding:12px;font:14px/1.5 system-ui,sans-serif;margin:0}
-.hidden{display:none}
-.legend{font-size:12.5px;color:var(--mute)}
-a{color:var(--acc)}
+.tl li{display:flex;flex-wrap:wrap;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tl .d{min-width:110px;font-weight:600}
+.tl .k{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+pre.sms{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px;font:15px/1.6 var(--sans);margin:0}
+.legend{font-size:14px;color:var(--mute)}
 </style>
 </head>
 <body>
 <header>
   <h1>Perinatal benefits navigator</h1>
-  <span class="syn">Synthetic data only. Not a real patient or recording.</span>
-  <span class="syn" id="modeTag"></span>
+  <span class="chip">Synthetic data only. Not a real patient or recording.</span>
+  <span class="chip" id="modeTag"></span>
 </header>
-<nav class="steps" id="nav">
+<nav class="steps" id="nav" aria-label="Steps">
   <button data-s="1" class="on">1 · Visit transcript</button>
   <button data-s="2" disabled>2 · Navigator confirms</button>
   <button data-s="3" disabled>3 · Eligibility</button>
@@ -86,44 +187,59 @@ a{color:var(--acc)}
 <!-- STEP 1 -->
 <section id="s1">
   <div class="card">
-    <h2>Appointment transcript (ambient listening)</h2>
-    <p class="mute small">The recording's transcript goes in. Claude drafts the intake answers, each tied to the exact words said. Nothing is decided here: the navigator confirms every answer, then a rules engine (no AI) checks eligibility.</p>
-    <div class="row" style="align-items:center;margin-bottom:10px">
+    <h2>Appointment transcript</h2>
+    <p class="lead">The visit's transcript goes in. Claude drafts the intake answers, each tied to the exact words said. Nothing is decided here: the navigator confirms every answer, then a rules engine (no AI) checks eligibility.</p>
+    <div class="row" style="align-items:center;margin-bottom:12px;gap:12px 20px">
       <label>Sample visit <select id="sample"></select></label>
       <label>Visit date <input type="date" id="vdate"></label>
-      <label><input type="checkbox" id="live"> Use Claude live (needs API access)</label>
+      <label class="check"><input type="checkbox" id="live"> Use Claude live (needs API access)</label>
     </div>
-    <textarea id="tx" spellcheck="false"></textarea>
-    <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
-      <button class="primary" id="go1">Draft intake from transcript →</button>
-      <span class="mute small" id="s1note"></span>
+    <textarea id="tx" spellcheck="false" aria-label="Transcript"></textarea>
+    <div style="margin-top:12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+      <button class="btn" id="go1">Draft intake from transcript →</button>
+      <span class="mute small" id="s1note" role="status"></span>
     </div>
-    <div class="err" id="err1"></div>
+    <div class="err" id="err1" role="alert"></div>
   </div>
 </section>
 
 <!-- STEP 2 -->
 <section id="s2" class="hidden">
-  <div class="row">
-    <div class="grow" style="flex:1.5">
+  <div class="confirm">
+    <div>
+      <section class="card nudge" id="nudge" aria-labelledby="nudgeH" aria-live="polite"></section>
       <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap">
           <h2 style="margin:0">Confirm the intake</h2>
-          <div><span id="prog2" class="mute small"></span></div>
+          <span id="prog2" class="mute small"></span>
         </div>
-        <p class="mute small">Orange rows were estimated, inferred, sensitive or not discussed: check each with the client or chart. Click a quote to see it in the transcript. Edit anything that is wrong.</p>
-        <div style="margin:6px 0 10px"><label class="small"><input type="checkbox" id="showAll"> Show unanswered questions too</label></div>
-        <table id="ftab"><thead><tr><th style="width:24%">Question</th><th>Answer</th><th style="width:30%">Heard in visit</th><th style="width:76px">OK?</th></tr></thead><tbody></tbody></table>
-        <div style="margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
-          <button class="primary" id="go2">Check eligibility →</button>
-          <button class="ghost" id="confAll">Mark all confirmed</button>
-          <span class="mute small" id="s2note"></span>
+        <p class="lead small" style="margin-top:8px">Yellow rows were estimated, inferred, sensitive or not discussed: check each with the client or chart. Click a quote to see it in the transcript. Edit anything that is wrong.</p>
+        <label class="check small" style="margin-bottom:8px"><input type="checkbox" id="showAll"> Show unanswered questions too</label>
+        <table id="ftab"><thead><tr><th style="width:24%">Question</th><th>Answer</th><th style="width:28%">Heard in visit</th><th style="width:84px">OK?</th></tr></thead><tbody></tbody></table>
+        <div style="margin-top:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+          <button class="btn" id="go2">Check eligibility →</button>
+          <button class="btn sec" id="confAll">Mark all confirmed</button>
+          <span class="mute small" id="s2note" role="status"></span>
         </div>
-        <div class="err" id="err2"></div>
+        <div class="err" id="err2" role="alert"></div>
       </div>
     </div>
-    <div class="grow">
-      <div class="card transcript" id="tview"></div>
+    <div class="side card">
+      <div class="tabs" role="tablist" aria-label="Visit views">
+        <button role="tab" id="tabT" aria-selected="true" aria-controls="tview">Transcript</button>
+        <button role="tab" id="tabS" aria-selected="false" aria-controls="sview" tabindex="-1">Visit summary</button>
+      </div>
+      <div class="panel transcript" id="tview" role="tabpanel" aria-labelledby="tabT" tabindex="0"></div>
+      <div class="panel hidden" id="sview" role="tabpanel" aria-labelledby="tabS">
+        <div class="toolbar">
+          <span class="chip">Confirmed answers only</span>
+          <button class="btn sec sm" id="showHeard" aria-pressed="false">Show quotes</button>
+          <button class="btn soft sm end" id="copySum">Copy</button>
+        </div>
+        <div class="note" id="note"></div>
+        <div class="sumfoot" id="sumfoot"></div>
+        <span class="mute small" id="copyNote" role="status"></span>
+      </div>
     </div>
   </div>
 </section>
@@ -132,7 +248,7 @@ a{color:var(--acc)}
 <section id="s3" class="hidden">
   <div class="card">
     <h2>Top 3 next steps</h2>
-    <p class="mute small" id="needsLine"></p>
+    <p class="lead small" id="needsLine"></p>
     <div class="steps3" id="topSteps"></div>
   </div>
   <div class="card">
@@ -140,20 +256,20 @@ a{color:var(--acc)}
     <p class="legend">Decided by the deterministic rules engine from the confirmed answers. Each card shows why, with the rule ids and the official source they cite.</p>
     <div class="cols" id="cols"></div>
   </div>
-  <button class="primary" onclick="show(4)">See top 3 places →</button>
+  <button class="btn" onclick="show(4)">See top 3 places →</button>
 </section>
 
 <!-- STEP 4 -->
 <section id="s4" class="hidden">
   <div class="card">
     <h2>Top 3 places near the client</h2>
-    <p class="mute small" id="siteLine"></p>
+    <p class="lead small" id="siteLine"></p>
     <div class="steps3" id="sites"></div>
     <p class="small" id="unmet"></p>
     <details class="small" id="exclWrap"><summary>Programs hidden because the client clearly doesn't qualify</summary><ul id="excl"></ul></details>
     <p class="legend">Burden badges show only what a source confirms (walk-in, no ID, free or sliding fee, near transit, evening or weekend hours, no waitlist, can start by phone). Struck-through badges are unknown, never assumed.</p>
   </div>
-  <button class="primary" onclick="show(5)">See follow-up plan →</button>
+  <button class="btn" onclick="show(5)">See follow-up plan →</button>
 </section>
 
 <!-- STEP 5 -->
@@ -162,7 +278,7 @@ a{color:var(--acc)}
     <div class="grow" style="flex:1.4">
       <div class="card">
         <h2>Follow-up schedule</h2>
-        <p class="mute small">Dated tasks for the navigator. Referral checks go in the referrals log so we learn which places actually helped.</p>
+        <p class="lead small">Dated tasks for the navigator. Referral checks go in the referrals log so we learn which places actually helped.</p>
         <ul class="tl" id="tl"></ul>
       </div>
     </div>
@@ -170,7 +286,7 @@ a{color:var(--acc)}
       <div class="card">
         <h2>Text for the client</h2>
         <pre class="sms" id="sms"></pre>
-        <button class="ghost" style="margin-top:8px" onclick="navigator.clipboard.writeText(document.getElementById('sms').textContent)">Copy</button>
+        <button class="btn soft sm" style="margin-top:12px" onclick="navigator.clipboard.writeText(document.getElementById('sms').textContent)">Copy</button>
       </div>
       <div class="card">
         <h3>Still worth asking</h3>
@@ -182,10 +298,20 @@ a{color:var(--acc)}
 </section>
 </main>
 
+<dialog class="modal" id="confDlg" aria-labelledby="confDlgH" aria-describedby="confDlgP">
+  <h2 id="confDlgH">Confirm answers without checking?</h2>
+  <p id="confDlgP">These were estimated, inferred, sensitive or not discussed. Confirming means you checked them with the client or chart.</p>
+  <ul class="dlist" id="confDlgList"></ul>
+  <div class="dact">
+    <button class="btn sec" id="confBack">Go back and check</button>
+    <button class="btn" id="confYes">Confirm all</button>
+  </div>
+</dialog>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let SAMPLES = [], CAT = [], EXT = null, ST = {}, PLAN = null, SEL = null, TX = "";
+let SAMPLES = [], CAT = [], EXT = null, ST = {}, PLAN = null, SEL = null, SELQ = null, TX = "";
+let REVIEW = null, FORCE = new Set(), ASK = new Set(), HEARD = false;
 const BADGES = ["Walk-in, no appointment","No ID needed","Free or sliding fee","Near transit","Evening or weekend hours","No waitlist","Can start by phone"];
 const NEED = n => n.replace(/_/g, " ");
 
@@ -197,7 +323,7 @@ async function api(path, body) {
 }
 function show(n) {
   for (let i = 1; i <= 5; i++) $("#s" + i).classList.toggle("hidden", i !== n);
-  document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", +b.dataset.s === n));
+  document.querySelectorAll("#nav button").forEach(b => { b.classList.toggle("on", +b.dataset.s === n); b.toggleAttribute("aria-current", +b.dataset.s === n); });
   window.scrollTo(0, 0);
 }
 function enable(n) { document.querySelectorAll("#nav button").forEach(b => { if (+b.dataset.s <= n) b.disabled = false; }); }
@@ -208,7 +334,7 @@ async function init() {
   SAMPLES = samples; CAT = cat;
   $("#sample").innerHTML = samples.map((s, i) => `<option value="${i}">${esc(s.id)} · ${esc(s.place)}</option>`).join("");
   $("#live").disabled = !status.live;
-  $("#modeTag").textContent = status.live ? `Live extraction: ${status.model}` : "Offline: saved extractions for sample visits";
+  $("#modeTag").textContent = status.live ? `Live extraction: ${status.model}` : "Offline: saved drafts for sample visits";
   pick(0);
 }
 function pick(i) {
@@ -222,10 +348,10 @@ $("#go1").onclick = async () => {
   try {
     TX = $("#tx").value.replace(/\r\n/g, "\n");
     EXT = await api("/api/extract", {transcript: TX, visit_date: $("#vdate").value, mode: $("#live").checked ? "live" : "auto"});
-    ST = {};
+    ST = {}; FORCE = new Set(); ASK = new Set(); SEL = SELQ = null; REVIEW = null;
     for (const c of CAT) {
       const f = EXT.fields[c.field];
-      ST[c.field] = {value: f ? f.value : "", quote: f?.quote || null, rejected: f?.quote_rejected || null,
+      ST[c.field] = {value: f ? f.value : "", orig: f ? f.value : "", quote: f?.quote || null, rejected: f?.quote_rejected || null,
                      flag: f ? f.confirm : false, ok: f ? !f.confirm : false, extracted: !!f};
     }
     renderConfirm(); enable(2); show(2);
@@ -234,29 +360,32 @@ $("#go1").onclick = async () => {
   $("#go1").disabled = false;
 };
 
+/* ---------- Step 2: intake table ---------- */
 function control(c, st) {
   const v = st.value ?? "";
-  if (c.kind === "one") return `<select data-f="${c.field}"><option value="">—</option>${c.options.map(o =>
+  if (v === "declined") return `<div class="declined"><span class="pill mutep">Prefers not to say</span><button class="btn sec sm" data-undecline="${c.field}">Change</button></div>`;
+  const lab = `aria-label="${esc(c.label)}"`;
+  if (c.kind === "one") return `<select data-f="${c.field}" ${lab}><option value="">—</option>${c.options.map(o =>
       `<option value="${esc(o.value)}" ${o.value === v ? "selected" : ""}>${esc(o.label)}</option>`).join("")}</select>`;
   if (c.kind === "many") { const have = v.split(";").filter(Boolean);
-    return `<div class="multi">${c.options.map(o => `<label><input type="checkbox" data-f="${c.field}" value="${esc(o.value)}" ${have.includes(o.value) ? "checked" : ""}> ${esc(o.label)}</label>`).join("")}</div>`; }
-  if (c.kind === "date") return `<input type="date" data-f="${c.field}" value="${esc(v)}">`;
-  if (c.kind === "number") return `<input type="number" data-f="${c.field}" value="${esc(v)}" style="width:110px">`;
-  if (c.kind === "ages") return `<input type="text" data-f="${c.field}" value="${esc(v.replace(/;/g, ", "))}" placeholder="e.g. 3, 7" style="width:130px">`;
-  return `<input type="text" data-f="${c.field}" value="${esc(v)}" style="width:140px">`;
+    return `<div class="multi" role="group" ${lab}>${c.options.map(o => `<label><input type="checkbox" data-f="${c.field}" value="${esc(o.value)}" ${have.includes(o.value) ? "checked" : ""}> ${esc(o.label)}</label>`).join("")}</div>`; }
+  if (c.kind === "date") return `<input type="date" data-f="${c.field}" value="${esc(v)}" ${lab}>`;
+  if (c.kind === "number") return `<input type="number" data-f="${c.field}" value="${esc(v)}" style="width:140px" ${lab}>`;
+  if (c.kind === "ages") return `<input type="text" data-f="${c.field}" value="${esc(v.replace(/;/g, ", "))}" placeholder="e.g. 3, 7" style="width:140px" ${lab}>`;
+  return `<input type="text" data-f="${c.field}" value="${esc(v)}" style="width:160px" ${lab}>`;
 }
 function renderConfirm() {
   const all = $("#showAll").checked;
-  const rows = CAT.filter(c => all || ST[c.field].extracted).map(c => {
+  const rows = CAT.filter(c => all || ST[c.field].extracted || FORCE.has(c.field)).map(c => {
     const st = ST[c.field];
-    const heard = st.quote ? `<span class="chip t">transcript</span><div class="quote" data-q="${c.field}">“${esc(st.quote)}”</div>`
-      : st.extracted ? `<span class="chip">chart / not said</span>` : `<span class="chip">not asked</span>`;
-    const rej = st.rejected ? `<div class="small" style="color:#8a1c1c">Quote not found word for word in the transcript, so it was dropped: “${esc(st.rejected)}”</div>` : "";
-    const why = st.flag ? `<div><span class="chip w">check</span></div>` : "";
-    return `<tr class="${st.flag && !st.ok ? "flag" : "done"} ${SEL === c.field ? "sel" : ""}" data-row="${c.field}">
+    const heard = st.quote ? `<span class="pill mutep">transcript</span><button class="quote" data-q="${c.field}">“${esc(st.quote)}”</button>`
+      : st.extracted ? `<span class="pill mutep">chart / not said</span>` : `<span class="pill mutep">not asked</span>`;
+    const rej = st.rejected ? `<div class="small" style="color:#8A1C1C">Quote not found word for word in the transcript, so it was dropped: “${esc(st.rejected)}”</div>` : "";
+    const why = st.flag && !st.ok ? `<div><span class="pill attn">Check</span></div>` : "";
+    return `<tr class="${st.flag && !st.ok ? "flag" : ""} ${SEL === c.field ? "sel" : ""}" data-row="${c.field}">
       <td title="${esc(c.question)}"><b>${esc(c.label)}</b>${st.flag && !st.ok ? `<div class="small mute">${esc(c.question)}</div>` : ""}</td>
       <td>${control(c, st)}</td><td>${heard}${rej}</td>
-      <td>${why}<label><input type="checkbox" data-ok="${c.field}" ${st.ok ? "checked" : ""}> OK</label></td></tr>`;
+      <td>${why}<label class="check"><input type="checkbox" data-ok="${c.field}" ${st.ok ? "checked" : ""}> OK</label></td></tr>`;
   });
   $("#ftab tbody").innerHTML = rows.join("");
   renderTranscript();
@@ -265,24 +394,27 @@ function renderConfirm() {
   $("#prog2").textContent = `${shown - flagged.length} of ${shown} answers confirmed · ${EXT.mode === "live" ? "drafted live by " + EXT.model : "saved draft for " + EXT.case_id}`;
   $("#s2note").textContent = flagged.length ? `${flagged.length} still to check` : "All confirmed";
   $("#go2").disabled = flagged.length > 0;
+  scheduleReview();
 }
 function renderTranscript() {
-  let html = esc(TX);
   const qs = [...new Set(CAT.map(c => ST[c.field].quote).filter(Boolean))].sort((a, b) => b.length - a.length);
-  const selQ = SEL && ST[SEL].quote;
-  // mark spans by index on the raw text, then escape segments
   const marks = [];
-  for (const q of qs) { const i = TX.indexOf(q); if (i >= 0 && !marks.some(m => i < m[1] && i + q.length > m[0])) marks.push([i, i + q.length, q === selQ]); }
-  if (selQ && !marks.some(m => m[2])) { const i = TX.indexOf(selQ); if (i >= 0) marks.push([i, i + selQ.length, true]); }
+  for (const q of qs) { const i = TX.indexOf(q); if (i >= 0 && q !== SELQ && !marks.some(m => i < m[1] && i + q.length > m[0])) marks.push([i, i + q.length, false]); }
+  if (SELQ) { const i = TX.indexOf(SELQ); if (i >= 0) { for (let k = marks.length - 1; k >= 0; k--) if (i < marks[k][1] && i + SELQ.length > marks[k][0]) marks.splice(k, 1); marks.push([i, i + SELQ.length, true]); } }
   marks.sort((a, b) => a[0] - b[0]);
   let out = "", pos = 0;
   for (const [a, b, sel] of marks) { if (a < pos) continue; out += esc(TX.slice(pos, a)) + (sel ? `<mark id="hit">` : `<span class="q">`) + esc(TX.slice(a, b)) + (sel ? "</mark>" : "</span>"); pos = b; }
   out += esc(TX.slice(pos));
-  $("#tview").innerHTML = `<div class="small mute" style="font-family:system-ui;margin-bottom:6px">Transcript · shaded = used as evidence</div>` + out;
+  $("#tview").innerHTML = `<div class="small mute" style="font-family:var(--sans);margin-bottom:8px">Shaded = used as evidence · yellow = selected</div>` + out;
+}
+function highlight(quote) {  // show one exact quote in the transcript tab
+  SELQ = quote; selectTab("T"); renderTranscript();
   const hit = document.getElementById("hit"); if (hit) hit.scrollIntoView({block: "center", behavior: "smooth"});
 }
 $("#ftab").addEventListener("click", e => {
-  const q = e.target.closest("[data-q]"); if (q) { SEL = q.dataset.q; renderConfirm(); }
+  const q = e.target.closest("[data-q]"); if (q) { SEL = q.dataset.q; renderConfirm(); return highlight(ST[SEL].quote); }
+  const u = e.target.closest("[data-undecline]");
+  if (u) { const f = u.dataset.undecline; ST[f].value = ""; FORCE.add(f); renderConfirm(); focusField(f); }
 });
 $("#ftab").addEventListener("change", e => {
   const t = e.target;
@@ -292,23 +424,156 @@ $("#ftab").addEventListener("change", e => {
   if (c.kind === "many") ST[f].value = [...document.querySelectorAll(`input[data-f="${f}"]:checked`)].map(x => x.value).join(";");
   else if (c.kind === "ages") ST[f].value = t.value.split(/[ ,;]+/).filter(Boolean).join(";");
   else ST[f].value = t.value;
-  ST[f].ok = true; ST[f].extracted = true; renderConfirm();
+  ST[f].ok = true; ST[f].extracted = true;
+  const keep = t.matches("input[type=checkbox]") ? `input[data-f="${f}"][value="${CSS.escape(t.value)}"]` : `[data-f="${f}"]`;
+  renderConfirm(); const el = document.querySelector(keep); if (el) el.focus();
 });
 $("#showAll").onchange = renderConfirm;
-$("#confAll").onclick = () => { for (const c of CAT) if (ST[c.field].extracted) ST[c.field].ok = true; renderConfirm(); };
+/* Mark all confirmed: if answers still need checking, ask first in a modal */
+function shownValue(c, v) {
+  if (v === "" || v == null) return "No answer";
+  if (v === "declined") return "Prefers not to say";
+  if (c.field === "household_income_monthly" && /^\d+$/.test(v)) return "$" + Number(v).toLocaleString("en-US") + " a month";
+  const names = Object.fromEntries(c.options.map(o => [o.value, o.label]));
+  return v.split(";").filter(Boolean).map(x => names[x] || x.replace(/_/g, " ")).join(", ");
+}
+const whyCheck = (c, st) => c.sensitive ? "sensitive" : st.quote ? "estimated or inferred" : "not discussed";
+function confirmAllNow() { for (const c of CAT) if (ST[c.field].extracted) ST[c.field].ok = true; renderConfirm(); }
+$("#confAll").onclick = () => {
+  const open = CAT.filter(c => ST[c.field].extracted && !ST[c.field].ok);
+  if (!open.length) return confirmAllNow();
+  const n = open.length;
+  $("#confDlgH").textContent = `Confirm ${n} answer${n === 1 ? "" : "s"} without checking?`;
+  $("#confYes").textContent = `Confirm all ${n}`;
+  $("#confDlgList").innerHTML = open.map(c => `<li><span><b>${esc(c.label)}</b><br><span class="v">${esc(shownValue(c, ST[c.field].value))}</span></span>
+    <span class="pill mutep">${whyCheck(c, ST[c.field])}</span></li>`).join("");
+  $("#confDlg").showModal();
+  $("#confBack").focus();
+};
+$("#confBack").onclick = () => $("#confDlg").close();
+$("#confYes").onclick = () => { $("#confDlg").close(); confirmAllNow(); };
+$("#confDlg").addEventListener("close", () => $("#confAll").focus());
+$("#confDlg").addEventListener("click", e => { if (e.target === $("#confDlg")) $("#confDlg").close(); });  // click on the backdrop
+function focusField(f) {
+  const row = document.querySelector(`tr[data-row="${f}"]`); if (!row) return;
+  row.scrollIntoView({block: "center", behavior: "smooth"});
+  row.classList.remove("flash"); void row.offsetWidth; row.classList.add("flash");
+  const el = row.querySelector("[data-f], [data-undecline]"); if (el) el.focus({preventScroll: true});
+}
+
+/* ---------- Step 2: key-question nudges + visit summary (from /api/review) ---------- */
+let reviewTimer = null, reviewSeq = 0;
+function scheduleReview() { clearTimeout(reviewTimer); reviewTimer = setTimeout(refreshReview, 200); }
+async function refreshReview() {
+  const seq = ++reviewSeq, fields = {};
+  for (const c of CAT) { const st = ST[c.field];
+    // a quote only backs the summary line if the navigator kept the drafted answer
+    fields[c.field] = {value: st.value, ok: st.ok, quote: st.value === st.orig ? st.quote : null}; }
+  try {
+    const r = await api("/api/review", {fields, transcript: TX, visit_date: $("#vdate").value});
+    if (seq !== reviewSeq) return;
+    REVIEW = r; renderNudges(); renderSummary();
+  } catch (e) { $("#nudge").innerHTML = `<div class="nudge-head"><h2 id="nudgeH">Couldn't check key questions</h2><p>${esc(e.message)}</p></div>`; }
+}
+function renderNudges() {
+  const gaps = REVIEW.nudges, el = $("#nudge");
+  for (const k of [...ASK]) if (!gaps.some(g => g.key === k)) ASK.delete(k);
+  el.classList.toggle("clear", !gaps.length);
+  if (!gaps.length) { el.innerHTML = `<div class="nudge-head"><h2 id="nudgeH">All ${REVIEW.summary.footer.key_total} key questions were covered</h2></div>`; return; }
+  const n = gaps.length;
+  el.innerHTML = `<div class="nudge-head"><h2 id="nudgeH">${n} key question${n > 1 ? "s" : ""} ${n > 1 ? "weren't" : "wasn't"} covered</h2>
+    <p>Ask now, mark “prefers not to say”, or save it for the follow-up call.</p></div>
+    <ol class="nlist">${gaps.map(g => ASK.has(g.key) ? `<li class="folded"><b>${esc(g.title)}</b> <span class="pill plan">Will ask at follow-up</span>
+        <button class="btn sec sm" data-act="undo" data-k="${g.key}">Undo</button></li>` : `<li>
+      <div class="ntitle"><b>${esc(g.title)}</b>${g.programs > 0 ? `<span class="pill attn">Decides ${g.programs} of her programs</span>` : ""}
+        ${g.parts.length ? `<span class="small mute">Not asked yet: ${esc(g.parts.join(", "))}</span>` : ""}</div>
+      ${g.quote ? `<button class="nquote" data-act="quote" data-k="${g.key}" aria-label="Show in transcript: ${esc(g.quote)}">“${esc(g.quote)}”</button>`
+                : `<p class="nnone">Not mentioned in the visit</p>`}
+      <p class="nask"><b>Ask:</b> ${esc(g.question)}</p>
+      <p class="nwhy">Why it matters: ${esc(g.why)}</p>
+      <div class="nact">
+        <button class="btn sm" data-act="add" data-k="${g.key}">Add answer</button>
+        <button class="btn sec sm" data-act="decline" data-k="${g.key}">Prefers not to say</button>
+        <button class="btn sec sm" data-act="later" data-k="${g.key}">Ask at follow-up</button>
+        <button class="btn link sm" data-act="more" data-k="${g.key}">More context →</button>
+      </div></li>`).join("")}</ol>`;
+}
+$("#nudge").addEventListener("click", e => {
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  const g = REVIEW.nudges.find(x => x.key === b.dataset.k); if (!g) return;
+  const act = b.dataset.act;
+  if (act === "quote") return highlight(g.quote);
+  if (act === "add") { g.fields.forEach(f => FORCE.add(f)); renderConfirm(); return focusField(g.fields[0]); }
+  if (act === "decline") { for (const f of g.fields) { Object.assign(ST[f], {value: "declined", ok: true, extracted: true}); } return renderConfirm(); }
+  if (act === "later" || act === "undo") {
+    act === "later" ? ASK.add(g.key) : ASK.delete(g.key); renderNudges();
+    const again = document.querySelector(`#nudge [data-k="${g.key}"][data-act="${act === "later" ? "undo" : "later"}"]`); if (again) again.focus();
+    return;
+  }
+  if (act === "more") return openSection(g.section);
+});
+
+function selectTab(which) {
+  const t = which === "T";
+  $("#tabT").setAttribute("aria-selected", t); $("#tabS").setAttribute("aria-selected", !t);
+  $("#tabT").tabIndex = t ? 0 : -1; $("#tabS").tabIndex = t ? -1 : 0;
+  $("#tview").classList.toggle("hidden", !t); $("#sview").classList.toggle("hidden", t);
+}
+$("#tabT").onclick = () => selectTab("T");
+$("#tabS").onclick = () => selectTab("S");
+document.querySelector("[role=tablist]").addEventListener("keydown", e => {
+  if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) return;
+  e.preventDefault(); const toS = $("#tabT").getAttribute("aria-selected") === "true";
+  const want = e.key === "Home" ? "T" : e.key === "End" ? "S" : (toS ? "S" : "T");
+  selectTab(want); (want === "T" ? $("#tabT") : $("#tabS")).focus();
+});
+function openSection(id) {
+  selectTab("S");
+  const sec = document.getElementById("sum-" + id); if (!sec) return;
+  sec.scrollIntoView({block: "start", behavior: "smooth"});
+  sec.classList.remove("target"); void sec.offsetWidth; sec.classList.add("target");
+  sec.querySelector("h3").focus({preventScroll: true});
+}
+function renderSummary() {
+  const S = REVIEW.summary;
+  $("#note").innerHTML = S.sections.map(s => `<section id="sum-${s.id}" class="${s.faded ? "faded" : ""}">
+    <h3 tabindex="-1">${esc(s.title)}:</h3>
+    <ul>${s.lines.length ? s.lines.map((ln, i) => `<li>${ln.quote
+        ? `<button class="lnb" data-sec="${s.id}" data-i="${i}">${esc(ln.text)}<span class="src">See quote</span></button>`
+        : `<span class="plain">${esc(ln.text)}${s.faded ? "" : ` <span class="nosrc">· chart / not said</span>`}</span>`}
+      ${ln.quote && HEARD ? `<span class="heard">“${esc(ln.quote)}”</span>` : ""}</li>`).join("")
+      : `<li class="mute">${s.faded ? "Nothing. All key questions covered." : "Nothing confirmed yet"}</li>`}</ul></section>`).join("");
+  const F = S.footer, allKey = F.key_covered === F.key_total;
+  $("#sumfoot").innerHTML = `<span class="pill ${allKey ? "ok" : "attn"}">${F.key_covered} of ${F.key_total} key questions covered</span>
+    <span class="pill mutep">${F.quoted} answers with exact quotes</span>
+    <span class="pill ${F.to_confirm ? "attn" : "ok"}">${F.to_confirm} answer${F.to_confirm === 1 ? "" : "s"} to confirm</span>`;
+}
+$("#note").addEventListener("click", e => {
+  const b = e.target.closest(".lnb"); if (!b) return;
+  const ln = REVIEW.summary.sections.find(s => s.id === b.dataset.sec).lines[+b.dataset.i];
+  SEL = ln.field; renderConfirm(); highlight(ln.quote);
+});
+$("#showHeard").onclick = () => { HEARD = !HEARD; $("#showHeard").setAttribute("aria-pressed", HEARD); $("#showHeard").textContent = HEARD ? "Hide quotes" : "Show quotes"; renderSummary(); };
+$("#copySum").onclick = async () => {
+  try { await navigator.clipboard.writeText(REVIEW.summary.text); $("#copyNote").textContent = "Copied as plain text."; }
+  catch { $("#copyNote").textContent = "Couldn't copy. Select the text and copy it instead."; }
+  setTimeout(() => $("#copyNote").textContent = "", 3000);
+};
 
 $("#go2").onclick = async () => {
   $("#err2").style.display = "none";
   try {
     const fields = {}; for (const c of CAT) if (ST[c.field].value) fields[c.field] = ST[c.field].value;
-    PLAN = await api("/api/plan", {fields, visit_date: $("#vdate").value});
+    PLAN = await api("/api/plan", {fields, visit_date: $("#vdate").value, ask_later: [...ASK]});
     renderPlan(); enable(5); show(3);
   } catch (e) { $("#err2").textContent = e.message; $("#err2").style.display = "block"; }
 };
 
+/* ---------- Steps 3-5 ---------- */
 const GROUPS = [["now", "Eligible now"], ["later", "Eligible later"], ["missing", "Missing info"], ["no", "Not eligible"]];
 const STATUS_TXT = {eligible_now: "Qualifies now", likely_fit: "Likely fit: contact to confirm", eligible_later: "Qualifies later",
-  missing_info: "Need more info", needs_review: "Needs review", not_eligible: "Doesn't qualify"};
+  missing_info: "Need more info", needs_review: "Needs review", not_eligible: "Doesn't qualify", declined: "Chose not to answer"};
+const KIND_TXT = {referral: "referral check", ask: "ask at follow-up", program: "program"};
 function fmtStarts(s) { return s ? (/^\d{4}-/.test(s) ? `from ${s}` : s) : ""; }
 function renderPlan() {
   const P = PLAN;
@@ -317,14 +582,14 @@ function renderPlan() {
     <b style="display:block;padding-right:30px">${esc(s.label)}</b>
     <div class="kv"><span>${esc(STATUS_TXT[s.status] || s.status)}</span> ${esc(fmtStarts(s.starts))}</div>
     <div class="kv">Why: ${esc(s.why || "it fits the client's answers")}</div>
-    ${s.waitlist ? `<div class="kv" style="color:var(--warn)">Waitlists are common</div>` : ""}
+    ${s.waitlist ? `<div class="kv" style="color:var(--later)">Waitlists are common</div>` : ""}
     <div class="kv"><a href="${esc(s.link)}" target="_blank" rel="noopener">Official source</a></div></div>`).join("");
   $("#cols").innerHTML = GROUPS.map(([g, t]) => {
     const ps = P.programs.filter(p => p.group === g);
     return `<div class="col ${g}"><h3>${t}<span>${ps.length}</span></h3>${ps.map(p => `<div class="prog">
       <b>${esc(p.label)}</b>
       <div class="small">${esc(STATUS_TXT[p.status] || p.status)} ${esc(fmtStarts(p.starts))}</div>
-      ${p.missing.length ? `<div class="small" style="color:var(--miss)">Ask: ${esc(p.missing.join(", ").replace(/_/g, " "))}</div>` : ""}
+      ${p.missing.length ? `<div class="small">Ask: ${esc(p.missing.join(", ").replace(/_/g, " "))}</div>` : ""}
       <details><summary>Why · sources</summary><div>${esc(p.note) || "<span class='mute'>No note.</span>"}</div>
       <div style="margin-top:4px">${p.rules.map(r => `<div><code>${esc(r.rule_id)}</code> → ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.source_id)}</a>` : esc(r.source_id)}</div>`).join("")}</div>
       ${p.flags.length ? `<div class="mute">Flags: ${esc(p.flags.join(", "))}</div>` : ""}</details></div>`).join("")}</div>`;
@@ -352,7 +617,7 @@ function renderPlan() {
   $("#excl").innerHTML = S.excluded.map(e => `<li>${esc(NEED(e.program))}: ${esc(e.reason)}${e.sites ? ` (${e.sites} nearby places hidden)` : ""}</li>`).join("");
   $("#exclWrap").style.display = S.excluded.length ? "" : "none";
 
-  $("#tl").innerHTML = P.follow_ups.map(f => `<li><div class="d">${esc(f.date)}</div><div><div class="k">${f.kind === "referral" ? "referral check" : "program"}</div>${esc(f.what)}</div></li>`).join("");
+  $("#tl").innerHTML = P.follow_ups.map(f => `<li><div class="d">${esc(f.date)}</div><div><div class="k">${KIND_TXT[f.kind] || f.kind}</div>${esc(f.what)}</div></li>`).join("");
   $("#sms").textContent = P.client_text;
   const lab = Object.fromEntries(CAT.map(c => [c.field, c.label]));
   $("#qleft").innerHTML = P.questions_left.map(f => `<li>${esc(lab[f] || NEED(f))}</li>`).join("") || "<li>None</li>";

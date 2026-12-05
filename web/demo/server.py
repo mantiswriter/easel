@@ -22,7 +22,9 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import extract as X  # noqa: E402
 import fields as F  # noqa: E402
+import nudges as N  # noqa: E402
 import pipeline as P  # noqa: E402
+import summary as SUM  # noqa: E402
 
 STATIC = HERE / "static"
 
@@ -58,7 +60,17 @@ class H(BaseHTTPRequestHandler):
             if self.path == "/api/extract":
                 return self._send(200, X.extract(body["transcript"], body.get("visit_date") or "", body.get("mode", "auto")))
             if self.path == "/api/plan":
-                return self._send(200, P.run(body["fields"], body.get("visit_date")))
+                plan = P.run(body["fields"], body.get("visit_date"))
+                if body.get("ask_later"):  # "Ask at follow-up" nudges become dated tasks
+                    plan["follow_ups"] = sorted(plan["follow_ups"] + N.follow_up_tasks(
+                        plan, body["ask_later"], plan["visit_date"], body["fields"]), key=lambda x: (x["date"], x["kind"] != "referral"))
+                return self._send(200, plan)
+            if self.path == "/api/review":
+                # Confirm step: key-question nudges (counts from the same plan the engine makes) + visit summary.
+                fields, tx = body["fields"], body["transcript"].replace("\r\n", "\n")
+                values = {f: v.get("value") for f, v in fields.items()}
+                plan = P.run({f: v for f, v in values.items() if v}, body.get("visit_date"))
+                return self._send(200, {"nudges": N.gaps(values, tx, plan), "summary": SUM.build(fields, tx)})
             self._send(404, {"error": "not found"})
         except LookupError as e:
             self._send(400, {"error": str(e)})
