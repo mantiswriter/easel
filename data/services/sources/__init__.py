@@ -198,4 +198,12 @@ REJECTED = [
     {"name": "Colfax Food Pantry (Whitman County)", "url": "",
      "reason": "No own site found. Only a Whitman County Gazette column (April 2026) and directory listings with "
                "conflicting hours and a closed operator (Council on Aging); not added until a current official page exists."},
+    {"name": "Resources round 3 (2026-12-05): transit leads not added", "url": "",
+     "reason": "Grays Harbor Transit states it is free only through 2026. Everett Transit Route 12 fare-free ends Dec 31, 2026. "
+               "Okanogan Transit ($1 fare) and Pullman Transit (general public pays) offer no adult fare help; Ben Franklin, "
+               "Yakima, Kitsap and Clallam reduced fares are for seniors and riders with disabilities (RRFP), not income. "
+               "pfp.org (People for People) disallows our crawler in robots.txt; spokanetransit.com and Skamania County "
+               "returned 403; colt-transit.org, asotincountytransit.com and wahkiakumcountywa.gov did not resolve; Island "
+               "Transit and Jefferson Transit pages read show no fare statement (script-rendered); Special Mobility Services "
+               "shuttle pages state no fare."},
 ]
