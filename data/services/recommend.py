@@ -34,7 +34,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 from lib import referrals as referrals_lib  # noqa: E402
-from lib.taxonomy import ACCESS_NEEDS, COMMUNITIES, COMMUNITY_OF_SOURCE_TEXT, expand_communities  # noqa: E402
+from lib.taxonomy import COMMUNITIES, COMMUNITY_OF_SOURCE_TEXT, expand_communities  # noqa: E402
 
 # Engine program id -> column prefix in the persona results (PR 6, run 3).
 PREFIX = {
@@ -60,7 +60,6 @@ NEED_PROGRAMS = {
     "pregnancy_and_parenting_support": ["nurse_family_partnership", "first_steps", "early_head_start"],
     "child_health": ["cyshcn", "apple_health_kids"],
     "safety": [],  # no program; met by advocacy sites below
-    "disability_support": [],  # no engine program yet; met by disability service and advocacy sites
 }
 # Service tags that meet a need without any program gate.
 NEED_TAGS = {
@@ -77,7 +76,6 @@ NEED_TAGS = {
     "housing": {"rent_utility_help", "emergency_shelter"},
     "safety": {"domestic_violence", "sexual_assault"},
     "transportation": {"transit_fare_help"},
-    "disability_support": {"disability_services", "disability_advocacy"},
 }
 # Sites that deliver a program the engine links to several needs still serve only these needs (a LIHEAP agency
 # pays heating bills, it does not solve housing; Lifeline is a phone/internet discount, not utility help).
@@ -177,8 +175,6 @@ def needs(p):
         screened.add("child_health")
     if "perinatal_mental_health" in lst(p.get("risk_factors")) or p.get("pregnancy_status") == "pregnancy_ended_no_birth":
         screened.add("emotional_support")
-    if "disability" in person_communities(p):  # they told us on the optional community question
-        screened.add("disability_support")
     return asked, screened - asked
 
 
@@ -378,29 +374,10 @@ COMMUNITY_CHOICES = {k: v[0] for k, v in COMMUNITIES.items()}  # optional `commu
 
 
 def site_communities(s):
-    """Community codes a site is run for, from the exact wording its own page uses (blank = none known). Disability
-    programs usually state who they serve as populations_served, so mapped wordings there count too."""
+    """Community codes a site is run for, from the exact wording its own page uses (blank = none known)."""
     out = set()
-    for w in (s.get("culturally_specific_for") or []) + (s.get("populations_served") or []):
+    for w in s.get("culturally_specific_for") or []:
         out |= COMMUNITY_OF_SOURCE_TEXT.get(w, set())
-    return out
-
-
-def person_access_needs(p):
-    v = p.get("access_needs") or []
-    if isinstance(v, str):
-        v = [x.strip() for x in v.split(";") if x.strip()]
-    return [x for x in v if x in ACCESS_NEEDS]
-
-
-def access_matches(s, needs):
-    """Labels of the person's access needs this site shows it meets (from its own modality or fit tags)."""
-    out = []
-    for n in needs:
-        how = ACCESS_NEEDS[n][1]
-        have = (s.get("modality") if how and how[0] == "modality" else s.get("fit_tags")) or []
-        if how and how[1] in have:
-            out.append(ACCESS_NEEDS[n][0].lower())
     return out
 
 
@@ -422,7 +399,6 @@ def recommend(p, services, places, top_n=3):
     lang = p.get("language") or "English"
     want_lgbtq = p.get("lgbtq_affirming") or "no_preference"
     want_comm = person_communities(p)
-    want_access = person_access_needs(p)
     cands, excluded = [], defaultdict(lambda: {"sites": 0})
     for s in services:
         if not serves_area(s, p.get("county")):
@@ -465,11 +441,7 @@ def recommend(p, services, places, top_n=3):
         comm = site_communities(s) & want_comm
         if comm:  # a preference: adds points, never removes a site and never lowers one that names no community
             score += 25
-            why.append("run for your community (" + "; ".join(s["culturally_specific_for"] or s["populations_served"]) + ")")
-        acc = access_matches(s, want_access)
-        if acc:  # a preference: never removes or lowers a site
-            score += min(20, 10 * len(acc))
-            why.append("offers " + ", ".join(acc))
+            why.append("run for your community (" + "; ".join(s["culturally_specific_for"]) + ")")
         no_subsidy = [pid for pid, v in info["statuses"].items() if v["status"] == "not_eligible"]
         if no_subsidy and info["elig_label"] == "open to anyone":
             why.append("not eligible for " + ", ".join(x.replace("_", " ") for x in no_subsidy) + "; may cost money")

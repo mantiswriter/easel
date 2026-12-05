@@ -35,9 +35,6 @@ SERVICE_TAGS = {
     "pregnant_postpartum_program": "Program for pregnant/postpartum people",
     "perinatal_mental_health": "Perinatal mood and anxiety support",
     "peer_support": "Peer support / warm line",
-    "disability_services": "Services for disabled adults or parents: developmental disability supports, independent "
-                           "living, vocational rehab, blind or Deaf services, case management",
-    "disability_advocacy": "Disability rights, legal advocacy or self-advocacy for disabled people",
     # nutrition
     "wic_clinic": "WIC clinic",
     # early learning / child care
@@ -92,11 +89,7 @@ MODALITIES = {"in_person": "Go to a site", "phone": "Call or text", "virtual": "
               "home_visit": "Staff come to the home"}
 FIT_TAGS = {"lgbtq_affirming": "The organization says it focuses on or affirms LGBTQ+ people",
             "culturally_specific": "Serves a named cultural or language community (see culturally_specific_for)",
-            "faith_based": "Run by a faith community and says faith is part of the service",
-            "neurodiversity_affirming": "The organization says it is autism- or neurodiversity-affirming, or offers "
-                                        "sensory-friendly or low-stimulation visits",
-            "disability_accessible": "The organization states step-free or wheelchair access, or disability "
-                                     "accommodations for clients"}
+            "faith_based": "Run by a faith community and says faith is part of the service"}
 ACCESS_MODES = {"walk_in": "No appointment needed", "appointment": "Appointment needed",
                 "walk_in_or_appointment": "Either", "referral_only": "Families are referred by a partner agency"}
 COSTS = {"free": "No cost to the client", "sliding_scale": "Fees based on income; nobody turned away for inability to pay"}
@@ -125,23 +118,7 @@ COMMUNITIES = {
     "middle_eastern_north_african": ("Middle Eastern or North African", None),
     "afghan": ("Afghan", None),
     "immigrant_refugee": ("Immigrant or refugee (any country)", None),
-    "disability": ("Person with a disability", None),
-    "deaf": ("Deaf or hard of hearing", "disability"),
-    "blind_low_vision": ("Blind or low vision", "disability"),
-    "autistic_neurodivergent": ("Autistic or neurodivergent (e.g. ADHD)", "disability"),
-    "intellectual_developmental": ("Intellectual or developmental disability", "disability"),
-    "physical_mobility": ("Physical or mobility disability", "disability"),
-    "chronic_illness": ("Chronic illness or chronic pain", "disability"),
-}
-# Optional intake question `access_needs` ("Is there anything that makes appointments easier for you?"). Asks about
-# needs, never a diagnosis. Ranking only: code -> (label, how a site shows it: ("modality", x) or ("fit_tag", x)).
-ACCESS_NEEDS = {
-    "written_or_online": ("Text, email or online instead of phone calls", ("modality", "virtual")),
-    "home_visit": ("Someone comes to my home", ("modality", "home_visit")),
-    "quiet_space": ("A quiet or sensory-friendly space", ("fit_tag", "neurodiversity_affirming")),
-    "extra_time": ("Extra time and plain-language explanations", ("fit_tag", "neurodiversity_affirming")),
-    "step_free": ("Step-free or wheelchair access", ("fit_tag", "disability_accessible")),
-    "support_person": ("Bringing a support person", None),
+    "deaf": ("Deaf or hard of hearing", None),
 }
 # Groups a site "for communities of color" (code "poc") serves.
 POC_GROUPS = {"black", "african", "latino", "american_indian_alaska_native", "asian", "pacific_islander",

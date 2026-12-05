@@ -333,7 +333,7 @@ class TestRecommend(unittest.TestCase):
         self.assertNotEqual(ids(persona(community="african"))[0], "comm_pantry")  # broad group: no narrow match
         self.assertEqual(ids(persona(immigration_status="refugee_asylee"))[0], ids(persona())[0])  # never inferred
         self.assertEqual(ids(persona(community="latino"))[0], ids(persona())[0])  # another community: unchanged
-        self.assertEqual(rc.person_communities({"community": "somali;made_up;deaf"}), {"somali", "african", "poc", "deaf", "disability"})
+        self.assertEqual(rc.person_communities({"community": "somali;made_up;deaf"}), {"somali", "african", "poc", "deaf"})
         self.assertEqual(rc.person_communities({"community": "declined"}), set())
         # Community-specific DV programs: only when the person chose that community.
         self.assertNotIn("dv_comm", ids(persona(help_wanted="safety")))
@@ -341,23 +341,6 @@ class TestRecommend(unittest.TestCase):
         self.assertEqual(rc.site_communities({"culturally_specific_for": ["mothers of color"]}), {"poc"})
         self.assertTrue(rc.site_communities({"culturally_specific_for": ["mothers of color"]})
                         & rc.person_communities({"community": "korean"}))  # Korean is a community of color
-
-    def test_disability_and_access_needs(self):
-        dis = site("dis_org", ["disability_services"], lat=47.64, lon=-122.33)
-        calm = site("calm_clinic", ["parenting_support"], lat=47.66, lon=-122.33, fit_tags=["neurodiversity_affirming"])
-        plain = site("plain_group", ["parenting_support"], lat=47.601, lon=-122.33)
-        services = self.services + [dis, calm, plain]
-        places = rc.Places(services)
-        ids = lambda p: [t["service_id"] for t in rc.recommend(p, services, places)["top"]]  # noqa: E731
-        base = dict(help_wanted="pregnancy_and_parenting_support")
-        self.assertNotIn("dis_org", ids(persona(**base)))  # never offered unless asked or chosen
-        self.assertIn("dis_org", ids(persona(community="autistic_neurodivergent", **base)))  # screened from the answer
-        self.assertIn("dis_org", ids(persona(help_wanted="disability_support")))
-        self.assertEqual(ids(persona(**base))[0], "plain_group")
-        top = rc.recommend(persona(access_needs="quiet_space", **base), services, places)["top"]
-        self.assertEqual(top[0]["service_id"], "calm_clinic")
-        self.assertIn("quiet or sensory-friendly", top[0]["why"])
-        self.assertEqual(rc.person_access_needs({"access_needs": "quiet_space;nonsense"}), ["quiet_space"])
 
     def test_every_community_wording_is_mapped(self):
         out = Path(__file__).resolve().parent.parent / "out" / "services.json"
