@@ -191,6 +191,24 @@ class TestFixtureBuild(unittest.TestCase):
                             if r["source_id"] not in ("commerce_liheap", "curated")))
         self.assertTrue(all(r["waitlist_status"] in (None, "", "open", "waitlist", "closed") for r in self.ids("curated")))
 
+    def test_first_steps_and_dcyf_lists(self):
+        mss = {r["county"]: r for r in self.ids("hca_first_steps_mss")}
+        self.assertEqual(set(mss), {"Adams", "Kitsap", "Whatcom"})
+        self.assertEqual(mss["Adams"]["modality"], ["in_person", "home_visit", "virtual"])
+        self.assertIn("pregnant_postpartum_program", mss["Adams"]["service_tags"])
+        self.assertIsNone(mss["Kitsap"]["address"])
+        self.assertEqual(mss["Kitsap"]["modality"], ["home_visit"])
+        self.assertEqual((mss["Whatcom"]["city"], mss["Whatcom"]["zip"]), ("Bellingham", "98225"))
+        self.assertNotIn("pregnant_postpartum_program", mss["Whatcom"]["service_tags"])  # ICM only
+        self.assertTrue(all(r["accepts_apple_health"] == "yes" for r in mss.values()))
+        sf = self.ids("dcyf_strengthening_families")
+        self.assertGreater(len(sf), 50)
+        tribal_govts = ("Cowlitz Indian Tribe", "Lummi", "Suquamish", "Tulalip", "Nisqually")  # link-level only
+        self.assertFalse(any(t in (r["org"] or "") for r in sf for t in tribal_govts))
+        nfp = [r for r in sf if r["attributes"]["model"] == "NFP"]
+        self.assertTrue(all({"program_id": "nurse_family_partnership", "relation": "delivers"} in r["programs"]
+                            for r in nfp))
+
     def test_gap_sources(self):
         liheap = self.ids("commerce_liheap")
         covered = {c for r in liheap for c in r["service_area"]}

@@ -13,6 +13,11 @@ BASIS = {
     "nemt_phone": "HCA broker directory: call the broker for your county to schedule a ride",
     "samhsa_payment": "FindTreatment.gov 'payment accepted' lists Medicaid",
     "curated": "Read on the row's source_url page",
+    "hca_mss_settings": "HCA First Steps MSS/ICM directory says where each provider serves (office, home, alternate "
+                        "locations, telehealth)",
+    "first_steps_apple_health": "HCA First Steps enhanced services page: MSS is for people 'pregnant or up to 60 days "
+                                "postpartum and receiving Apple Health' (https://www.hca.wa.gov/free-or-low-cost-health-care/"
+                                "i-need-medical-dental-or-vision-care/first-steps-enhanced-services)",
 }
 
 
@@ -28,7 +33,15 @@ def _basis(r, key):
 
 def enrich(r: dict) -> dict:
     src = r["source_id"]
-    if r.get("address") and src != "hca_nemt_brokers":
+    if src == "hca_first_steps_mss":
+        st = r["attributes"].get("service_settings") or []
+        for k, v in (("office", "in_person"), ("home", "home_visit"), ("telehealth", "virtual")):
+            if k in st:
+                _add(r, "modality", v)
+        _basis(r, "hca_mss_settings")
+        r["accepts_apple_health"] = "yes"
+        _basis(r, "first_steps_apple_health")
+    elif r.get("address") and src != "hca_nemt_brokers":
         if not r["modality"]:
             _add(r, "modality", "in_person")
             _basis(r, "address_in_person")

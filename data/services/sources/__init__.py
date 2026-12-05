@@ -10,6 +10,8 @@ ORDER = [
     "nppes_perinatal",
     "commerce_coordinated_entry",
     "hca_nemt_brokers",
+    "hca_first_steps_mss",
+    "dcyf_strengthening_families",
     "planned_parenthood_wa",
     "seattle_food_committee",
     "commerce_liheap",
