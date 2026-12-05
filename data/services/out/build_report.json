@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T05:16:24+00:00",
- "total_records": 4286,
+ "built_at": "2026-12-05T05:17:49+00:00",
+ "total_records": 4289,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -168,22 +168,22 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 132,
-   "kept": 132,
+   "normalized": 135,
+   "kept": 135,
    "errors": 0,
-   "warnings": 92
+   "warnings": 94
   }
  ],
  "issue_counts": {
   "error:coords_outside_wa": 6,
   "error:duplicate_id": 3,
   "error:duplicate_row": 2,
-  "warning:no_coords": 1161,
+  "warning:no_coords": 1163,
   "warning:no_county": 10,
   "warning:stale_source": 469
  },
  "fetch_errors": {},
- "possible_duplicates": 843,
+ "possible_duplicates": 844,
  "per_program": {
   "working_connections_child_care": 1886,
   "apple_health_pregnancy": 446,
@@ -212,7 +212,7 @@
   "pregnant_postpartum_program": 228,
   "wic_clinic": 207,
   "parenting_support": 203,
-  "resource_navigation": 201,
+  "resource_navigation": 202,
   "prenatal_care": 196,
   "head_start": 174,
   "midwife": 128,
@@ -228,12 +228,12 @@
   "migrant_seasonal_head_start": 30,
   "energy_assistance": 30,
   "aian_head_start": 27,
-  "legal_aid": 24,
+  "legal_aid": 26,
   "diaper_bank": 21,
   "perinatal_mental_health": 12,
+  "peer_support": 12,
   "baby_supplies": 12,
   "mental_health": 12,
-  "peer_support": 10,
   "mutual_aid": 10,
   "statewide": 9,
   "domestic_violence": 8,
@@ -254,8 +254,8 @@
   "lat": 2922,
   "languages": 121,
   "hours": 606,
-  "modality": 4209,
-  "fit_tags": 37,
+  "modality": 4211,
+  "fit_tags": 40,
   "access_mode": 42,
   "cost": 856,
   "id_required": 26,
@@ -265,7 +265,7 @@
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 735,
+  "accepted": 739,
   "pending_review": 3,
   "rejected": [
    {
@@ -286,7 +286,7 @@
    "populations_served": 0,
    "eligibility_requirements": 0,
    "hours": 560,
-   "fit_tags": 9,
+   "fit_tags": 12,
    "waitlist_status": 4
   },
   "coverage_after": {
@@ -294,10 +294,10 @@
    "access_mode": 42,
    "id_required": 26,
    "languages": 121,
-   "populations_served": 61,
+   "populations_served": 63,
    "eligibility_requirements": 206,
    "hours": 606,
-   "fit_tags": 37,
+   "fit_tags": 40,
    "waitlist_status": 4
   }
  },

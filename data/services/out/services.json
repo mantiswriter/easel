@@ -426382,5 +426382,328 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "WSDOT public page (facts)"
+ },
+ {
+  "id": "curated:13f8a87a01be",
+  "name": "Rainbow Center",
+  "org": "Rainbow Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "peer_support",
+   "legal_aid"
+  ],
+  "programs": [],
+  "address": "2215 Pacific Ave",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98402",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 383-2318",
+  "url": "https://www.rainbowcntr.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "LGBTQIA2S+ community center: referrals and direct support, housing and homelessness support, support groups and peer support, health and mental health resources, direct and mutual aid, legal services, rides and bus passes.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [
+   "LGBTQ+ people in Tacoma and Pierce County"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "LGBTQ+ people in Tacoma and Pierce County"
+     ],
+     "quote": "Care-centered services, wellness resources, referrals, and direct support for LGBTQ+ people.",
+     "url": "https://www.rainbowcntr.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:17:30+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Largest adult LGBTQIA2S+ nonprofit providing advocacy, education & celebration in Pierce County & beyond.",
+     "url": "https://www.rainbowcntr.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:17:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Rainbow+Center+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Rainbow+Center&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Rainbow+Center%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.rainbowcntr.org/",
+  "source_publisher": "Rainbow Center",
+  "source_record_id": null,
+  "source_url": "https://www.rainbowcntr.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from rainbowcntr.org"
+ },
+ {
+  "id": "curated:1fe8e67d5194",
+  "name": "Lavender Rights Project",
+  "org": "Lavender Rights Project",
+  "sector": "nonprofit",
+  "service_tags": [
+   "legal_aid"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 639-7955",
+  "url": "https://www.lavenderrightsproject.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Black trans feminist organization: legal advocacy, supportive housing and community organizing centering Black and trans people.",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
+  "culturally_specific_for": [
+   "Black and trans communities"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Through legal advocacy, supportive housing, community organizing, political education, and storytelling, we create the infrastructure our communities need to survive, heal, and thrive.",
+     "url": "https://www.lavenderrightsproject.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:17:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Lavender+Rights+Project+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Lavender+Rights+Project&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Lavender+Rights+Project%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.lavenderrightsproject.org/",
+  "source_publisher": "Lavender Rights Project",
+  "source_record_id": null,
+  "source_url": "https://www.lavenderrightsproject.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from lavenderrightsproject.org"
+ },
+ {
+  "id": "curated:402cd70d0022",
+  "name": "Oasis Youth Center",
+  "org": "Oasis Youth Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support"
+  ],
+  "programs": [],
+  "address": "2215 Pacific Ave",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98402",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 671-2838",
+  "url": "https://www.oasisyouthcenter.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "LGBTQ+ youth center for Pierce and surrounding counties: weekly drop-in programs, events and leadership programs.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [
+   "LGBTQ+ youth in Pierce and surrounding counties"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "LGBTQ+ youth in Pierce and surrounding counties"
+     ],
+     "quote": "Oasis Youth Center is the only organization responding to the unique needs of queer youth in Pierce and surrounding counties.",
+     "url": "https://www.oasisyouthcenter.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:17:34+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Oasis+Youth+Center+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Oasis+Youth+Center&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Oasis+Youth+Center%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.oasisyouthcenter.org/",
+  "source_publisher": "Oasis Youth Center",
+  "source_record_id": null,
+  "source_url": "https://www.oasisyouthcenter.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from oasisyouthcenter.org"
  }
 ]
