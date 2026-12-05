@@ -209,6 +209,13 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertTrue(all({"program_id": "nurse_family_partnership", "relation": "delivers"} in r["programs"]
                             for r in nfp))
 
+    def test_aoc_csap(self):
+        sa = {r["name"]: r for r in self.ids("aoc_csap")}
+        self.assertFalse([n for n in sa if "Tribe" in n or n == "Lummi Nation" or "Oasis" in n])
+        rr = sa["Rural Resources Victim Services"]
+        self.assertEqual((rr["service_area"], rr["phone"]), (["Ferry", "Lincoln", "Stevens"], "(509) 684-6139"))
+        self.assertTrue(all(r["address"] is None and r["service_tags"] == ["sexual_assault"] for r in sa.values()))
+
     def test_dshs_dv_programs(self):
         dv = self.ids("dshs_dv_programs")
         names = {r["name"] for r in dv}

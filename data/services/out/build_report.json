@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T05:38:00+00:00",
- "total_records": 4351,
+ "built_at": "2026-12-05T05:39:24+00:00",
+ "total_records": 4395,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -129,6 +129,15 @@
    "warnings": 0
   },
   {
+   "id": "aoc_csap",
+   "status": "PASS",
+   "build_status": "ok",
+   "normalized": 44,
+   "kept": 44,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
    "id": "planned_parenthood_wa",
    "status": "PENDING (blocked)",
    "build_status": "no raw data",
@@ -234,6 +243,7 @@
   "doula": 63,
   "lactation": 51,
   "benefits_office": 51,
+  "sexual_assault": 45,
   "nemt_broker": 39,
   "migrant_seasonal_head_start": 30,
   "energy_assistance": 30,
@@ -254,7 +264,6 @@
   "rent_utility_help": 3,
   "paid_leave": 1,
   "phone_internet_help": 1,
-  "sexual_assault": 1,
   "family_planning": 1,
   "pregnancy_testing": 1,
   "opioid_treatment_program": 1
@@ -263,7 +272,7 @@
   "lat": 2922,
   "languages": 135,
   "hours": 606,
-  "modality": 4259,
+  "modality": 4296,
   "fit_tags": 39,
   "access_mode": 42,
   "cost": 856,
@@ -301,10 +310,10 @@
    "waitlist_status": 4
   }
  },
- "burden_score_mean": 3.8,
+ "burden_score_mean": 3.9,
  "badges": {
   "Free or sliding fee": 856,
-  "Can start by phone": 240,
+  "Can start by phone": 277,
   "Evening or weekend hours": 33,
   "No ID needed": 24,
   "Walk-in, no appointment": 23
