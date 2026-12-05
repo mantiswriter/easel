@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T23:05:39+00:00",
- "total_records": 3643,
+ "built_at": "2026-12-05T23:07:54+00:00",
+ "total_records": 3644,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -195,8 +195,8 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 1121,
-   "kept": 1121,
+   "normalized": 1122,
+   "kept": 1122,
    "errors": 0,
    "warnings": 844
   }
@@ -244,8 +244,8 @@
   "early_head_start": 106,
   "disability_services": 103,
   "coordinated_entry": 96,
+  "social_connection": 95,
   "peer_support": 94,
-  "social_connection": 94,
   "substance_use_treatment": 87,
   "lactation": 74,
   "domestic_violence": 72,
@@ -311,10 +311,10 @@
   "lat": 1525,
   "languages": 179,
   "hours": 960,
-  "modality": 3531,
+  "modality": 3532,
   "fit_tags": 70,
   "access_mode": 173,
-  "cost": 1266,
+  "cost": 1267,
   "id_required": 44,
   "transit_access": 0,
   "waitlist_status": 6,
@@ -322,7 +322,7 @@
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 2328,
+  "accepted": 2329,
   "pending_review": 3,
   "rejected": [
    {
@@ -1126,9 +1126,9 @@
     ]
    }
   ],
-  "rejected_count": 1999,
+  "rejected_count": 2000,
   "coverage_before": {
-   "cost": 1248,
+   "cost": 1249,
    "access_mode": 165,
    "id_required": 34,
    "languages": 113,
@@ -1139,7 +1139,7 @@
    "waitlist_status": 6
   },
   "coverage_after": {
-   "cost": 1266,
+   "cost": 1267,
    "access_mode": 173,
    "id_required": 44,
    "languages": 179,
@@ -1152,7 +1152,7 @@
  },
  "burden_score_mean": 8.7,
  "badges": {
-  "Free or sliding fee": 1266,
+  "Free or sliding fee": 1267,
   "Can start by phone": 717,
   "Evening or weekend hours": 153,
   "Walk-in, no appointment": 78,
