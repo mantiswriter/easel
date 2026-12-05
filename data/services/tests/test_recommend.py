@@ -201,6 +201,16 @@ class TestRecommend(unittest.TestCase):
         loc, prec = self.places.of_site(s)
         self.assertEqual(prec, "city")
 
+    def test_veteran_only_sites(self):
+        v = site("vet", ["coordinated_entry"])
+        v["name"] = "Additional Access Points for Veterans"
+        services = self.services + [v]
+        places = rc.Places(services)
+        p = persona(help_wanted="housing", HOUSING_status="eligible_now")
+        self.assertNotIn("vet", [t["service_id"] for t in rc.recommend(p, services, places)["top"]])
+        p["veteran"] = "yes"
+        self.assertIn("vet", [t["service_id"] for t in rc.recommend(p, services, places)["top"]])
+
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)
         b = rc.recommend(persona(), list(self.services), rc.Places(self.services))

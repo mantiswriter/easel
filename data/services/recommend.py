@@ -25,6 +25,7 @@ import csv
 import datetime as dt
 import json
 import math
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -175,8 +176,14 @@ def remote(s):
     return bool(s["modality"]) and "in_person" not in s["modality"]
 
 
+_VETERAN = re.compile(r"\bveterans?\b", re.I)
+
+
 def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     """Return (kind, info): kind is 'candidate', 'excluded' or 'skip'."""
+    # Sites the source itself restricts to veterans; we don't ask about service, so only for self-identified veterans.
+    if _VETERAN.search(s["name"] or "") and p.get("veteran") not in ("yes", "true", "TRUE", True):
+        return "skip", "for veterans only"
     tags = set(s["service_tags"])
     for t, why in NOT_SCREENED_TAGS.items():
         if t in tags and not (tags - set(NOT_SCREENED_TAGS) - {"head_start"}):
