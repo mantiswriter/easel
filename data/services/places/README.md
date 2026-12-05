@@ -22,6 +22,10 @@ python3 data/services/places/match_places.py prune               # after a rebui
 python3 -m unittest discover -s data/services/places/tests       # no network
 ```
 
+Add `--radius-mi 10` to any command to cover sites within 10 miles of each ZIP's center, the area the ZIP-focus
+rounds use (DECISIONS.md, round 10). ZIP centers and site points come from `geo/area_centroids.json` exactly as in
+`recommend.py`; a site placed only by its county is left out of a radius. In the focus ZIPs that is 726 sites.
+
 `match` skips rows already in the table; add `--refresh` to redo them (a person's `confirmed` and `rejected` answers
 are always kept), or `--zips 98118,98003` for others. It saves every 10 lookups and again if Google or the network
 fails partway, so paid lookups are never lost; `review` saves after each answer.

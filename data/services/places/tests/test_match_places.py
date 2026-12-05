@@ -69,7 +69,7 @@ class MatchPlacesTest(unittest.TestCase):
 
         def run():
             saved = (M.search, M.load_services, M.api_key, M.time.sleep)
-            M.search, M.load_services, M.api_key = fake_search, lambda z: sites, lambda: "k"
+            M.search, M.load_services, M.api_key = fake_search, lambda *a: sites, lambda: "k"
             M.time.sleep = lambda s: None
             try:
                 with self.assertRaises(SystemExit):
@@ -108,6 +108,29 @@ class MatchPlacesTest(unittest.TestCase):
     def test_committed_matches_point_at_live_services(self):
         services = M.json.loads(M.SERVICES_JSON.read_text(encoding="utf-8"))
         self.assertEqual(M.stale_ids(M.read_matches(), services), [])   # run `prune` after a rebuild
+
+    def test_zip_centers_match_the_recommender(self):
+        sys.path.insert(0, str(HERE.parents[1]))
+        import recommend as R
+        services = M.json.loads(M.SERVICES_JSON.read_text(encoding="utf-8"))
+        ours, theirs = M.Locator(services), R.Places(services, frozen=True)
+        for z in M.FOCUS_ZIPS:
+            self.assertAlmostEqual(ours.zip[z][0], theirs.zip[z][0], places=6)
+            self.assertAlmostEqual(ours.zip[z][1], theirs.zip[z][1], places=6)
+
+    def test_radius_contains_the_zip_and_more(self):
+        services = M.json.loads(M.SERVICES_JSON.read_text(encoding="utf-8"))
+        inside = M.areas(services, M.FOCUS_ZIPS)
+        near = M.areas(services, M.FOCUS_ZIPS, radius_mi=10)
+        for z in M.FOCUS_ZIPS:
+            self.assertGreater(len(near[z]), len(inside[z]))
+            # every in-ZIP site with a point near the center is inside the radius
+            loc = M.Locator(services)
+            by_id = {s["id"]: s for s in services}
+            for i in inside[z]:
+                pt = loc.site(by_id[i])
+                if pt and M.meters(*loc.zip[z], *pt) <= 16093:
+                    self.assertIn(i, near[z])
 
     def test_focus_zips_have_sites(self):
         sites = M.load_services(M.FOCUS_ZIPS)

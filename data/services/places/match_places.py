@@ -9,7 +9,8 @@ ranking.
 The key comes only from the GOOGLE_PLACES_API_KEY environment variable. Never commit it.
 
     export GOOGLE_PLACES_API_KEY=...                      # Places API (New) key
-    python3 data/services/places/match_places.py match              # focus ZIPs (default)
+    python3 data/services/places/match_places.py match              # sites in the focus ZIPs (default)
+    python3 data/services/places/match_places.py match --radius-mi 10   # sites within 10 miles of each focus ZIP
     python3 data/services/places/match_places.py match --zips 98118
     python3 data/services/places/match_places.py review --by MB     # check weak matches by hand
     python3 data/services/places/match_places.py coverage           # live review counts, printed only
@@ -42,6 +43,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SERVICES_JSON = HERE.parent / "out" / "services.json"
+CENTROIDS = HERE.parent / "geo" / "area_centroids.json"   # same frozen points recommend.py uses
 OUT = HERE / "out" / "place_matches.csv"
 FOCUS_ZIPS = ("98118", "98003", "98948")
 FIELDS = ["service_id", "zip", "place_id", "name_score", "distance_m", "shared_count",
@@ -122,9 +124,51 @@ def details(key: str, place_id: str, fields: str) -> dict:
     return _call(req)
 
 
-def load_services(zips) -> list:
+class Locator:
+    """Where a ZIP's center and a site are, the way recommend.Places(frozen=True) does it: the site's own point,
+    else the mean point of its ZIP, else of its city. Sites placed only by county are left out of a radius,
+    since a county midpoint says nothing about how far the site is."""
+
+    def __init__(self, services):
+        z, c = {}, {}
+        for s in services:
+            if s.get("lat") is not None and s.get("lon") is not None:
+                if s.get("zip"):
+                    z.setdefault(s["zip"], []).append((s["lat"], s["lon"]))
+                if s.get("city"):
+                    c.setdefault(s["city"].lower(), []).append((s["lat"], s["lon"]))
+        mean = lambda pts: (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))  # noqa: E731
+        self.zip = {k: mean(v) for k, v in z.items()}
+        self.city = {k: mean(v) for k, v in c.items()}
+        if CENTROIDS.exists():
+            base = json.loads(CENTROIDS.read_text(encoding="utf-8"))
+            self.zip.update({k: tuple(v) for k, v in base.get("zip", {}).items()})
+            self.city.update({k: tuple(v) for k, v in base.get("city", {}).items()})
+
+    def site(self, s):
+        if s.get("lat") is not None and s.get("lon") is not None:
+            return (s["lat"], s["lon"])
+        return self.zip.get(s.get("zip")) or self.city.get((s.get("city") or "").lower())
+
+
+def areas(services, zips, radius_mi=None) -> dict:
+    """zip -> ids of sites with a street address in that ZIP, or within radius_mi of the ZIP's center."""
+    sites = [s for s in services if (s.get("address") or "").strip()]
+    if radius_mi is None:
+        return {z: {s["id"] for s in sites if s.get("zip") == z} for z in zips}
+    loc, limit = Locator(services), radius_mi * 1609.344
+    out = {}
+    for z in zips:
+        home = loc.zip.get(z)
+        out[z] = set() if home is None else {
+            s["id"] for s in sites if (p := loc.site(s)) and meters(home[0], home[1], p[0], p[1]) <= limit}
+    return out
+
+
+def load_services(zips, radius_mi=None) -> list:
     rows = json.loads(SERVICES_JSON.read_text(encoding="utf-8"))
-    return [r for r in rows if r.get("zip") in zips and (r.get("address") or "").strip()]
+    ids = set().union(*areas(rows, zips, radius_mi).values()) if zips else set()
+    return [r for r in rows if r["id"] in ids]
 
 
 def read_matches() -> dict:
@@ -165,7 +209,7 @@ def todo_for(sites: list, rows: dict, refresh: bool) -> list:
 def match(args) -> None:
     key = api_key()
     rows = read_matches()
-    todo = todo_for(load_services(args.zips), rows, args.refresh)
+    todo = todo_for(load_services(args.zips, args.radius_mi), rows, args.refresh)
     today = date.today().isoformat()
     try:
         for i, s in enumerate(todo, 1):
@@ -188,7 +232,7 @@ def match(args) -> None:
             time.sleep(0.1)
     finally:  # a Google error or a dropped connection keeps every lookup already paid for
         write_matches(rows)
-    summary(rows, args.zips)
+    summary(rows, args)
 
 
 def review(args) -> None:
@@ -197,13 +241,15 @@ def review(args) -> None:
     key = api_key()
     rows = read_matches()
     svc = {s["id"]: s for s in json.loads(SERVICES_JSON.read_text(encoding="utf-8"))}
-    todo = [r for r in rows.values() if r["status"] == "needs_review" and r["zip"] in args.zips]
+    scope = {s["id"] for s in load_services(args.zips, args.radius_mi)}
+    todo = [r for r in rows.values() if r["status"] == "needs_review" and r["service_id"] in scope]
     print(f"{len(todo)} weak matches to check. Answer y (same site), n (not this site), s (skip), q (quit).\n")
     stale = [r["service_id"] for r in todo if (date.today() - date.fromisoformat(r["matched_on"])).days > 30]
     if stale:
         sys.exit(f"{len(stale)} weak matches are over 30 days old (their distances may not be kept that long). "
                  "Run `match --refresh` first; reviewed answers are kept.")
-    for r in todo:
+    for i, r in enumerate(todo, 1):
+        print(f"[{i}/{len(todo)}]")
         s = svc.get(r["service_id"], {})
         g = details(key, r["place_id"], "displayName,formattedAddress,googleMapsUri")
         print(f"OURS:   {s.get('name')} | {s.get('address')}, {s.get('city')} {s.get('zip')}")
@@ -222,47 +268,51 @@ def review(args) -> None:
             write_matches(rows)   # save each answer as it is given
         print()
     write_matches(rows)
-    summary(rows, args.zips)
+    summary(rows, args)
 
 
-def summary(rows: dict, zips) -> None:
-    c = Counter(r["status"] for r in rows.values() if r["zip"] in zips)
+def summary(rows: dict, args) -> None:
+    scope = {s["id"] for s in load_services(args.zips, getattr(args, "radius_mi", None))}
+    c = Counter(r["status"] for k, r in rows.items() if k in scope)
+    c["not_matched_yet"] = len(scope - set(rows))
     print("\nStatus counts:", dict(c))
-    print(f"Counted (auto + confirmed): {sum(c[s] for s in COUNTED)}. Waiting for a person: {c['needs_review']}.")
+    print(f"Counted (auto + confirmed): {sum(c[s] for s in COUNTED)}. Waiting for a person: {c['needs_review']}."
+          + (f" Not looked up yet: {c['not_matched_yet']} (run match)." if c["not_matched_yet"] else ""))
 
 
 def coverage(args) -> None:
     """Live review counts for counted matches. Printed only; nothing from Google is saved."""
     key = api_key()
     rows = read_matches()
-    sites = load_services(args.zips)
-    by_zip = {z: Counter() for z in args.zips}
-    total = sum(1 for s in sites if (rows.get(s["id"]) or {}).get("status") in COUNTED)
+    services = json.loads(SERVICES_JSON.read_text(encoding="utf-8"))
+    by_area = areas(services, args.zips, args.radius_mi)
+    every = set().union(*by_area.values())
+    total = sum(1 for i in every if (rows.get(i) or {}).get("status") in COUNTED)
     print(f"Checking review counts for {total} matched sites (about {max(1, total // 60)} min)...", flush=True)
-    done = 0
-    for s in sites:
-        z = by_zip[s["zip"]]
-        z["sites"] += 1
-        r = rows.get(s["id"])
-        if not r or r["status"] not in COUNTED:
-            z["pending" if r and r["status"] == "needs_review" else "unmatched"] += 1
-            continue
-        z["matched"] += 1
-        n = details(key, r["place_id"], "userRatingCount").get("userRatingCount") or 0
-        z["with_reviews"] += 1 if n else 0
-        z["five_plus"] += 1 if n >= 5 else 0
-        done += 1
-        if done % 10 == 0:
-            print(f"  {done} done", flush=True)
-        time.sleep(0.1)
-    print(f"{'ZIP':<7}{'sites':>6}{'matched':>9}{'pending':>9}{'reviews':>9}{'5+':>5}")
-    tot = Counter()
-    for zp, z in by_zip.items():
-        tot.update(z)
-        print(f"{zp:<7}{z['sites']:>6}{z['matched']:>9}{z['pending']:>9}{z['with_reviews']:>9}{z['five_plus']:>5}")
-    print(f"{'all':<7}{tot['sites']:>6}{tot['matched']:>9}{tot['pending']:>9}{tot['with_reviews']:>9}{tot['five_plus']:>5}")
-    print("\nmatched = auto + confirmed; reviews = at least one Google review; 5+ = five or more."
-          "\nPending matches are not counted until a person checks them.")
+    counts, done = {}, 0
+    for i in sorted(every):
+        r = rows.get(i)
+        if r and r["status"] in COUNTED:
+            counts[i] = details(key, r["place_id"], "userRatingCount").get("userRatingCount") or 0
+            done += 1
+            if done % 25 == 0:
+                print(f"  {done} done", flush=True)
+            time.sleep(0.1)
+
+    def line(label, ids):
+        st = Counter((rows.get(i) or {}).get("status", "not_matched_yet") for i in ids)
+        n = [counts[i] for i in ids if i in counts]
+        print(f"{label:<9}{len(ids):>6}{len(n):>9}{st['needs_review'] + st['not_matched_yet']:>9}"
+              f"{sum(1 for x in n if x):>9}{sum(1 for x in n if x >= 5):>5}")
+
+    where = f"within {args.radius_mi:g} mi of" if args.radius_mi is not None else "in"
+    print(f"\nSites with a street address {where} each ZIP (a site near two ZIPs counts in both; 'all' counts it once)")
+    print(f"{'ZIP':<9}{'sites':>6}{'matched':>9}{'pending':>9}{'reviews':>9}{'5+':>5}")
+    for z, ids in by_area.items():
+        line(z, ids)
+    line("all", every)
+    print("\nmatched = auto + confirmed; pending = waiting for review or not looked up yet;"
+          "\nreviews = at least one Google review; 5+ = five or more.")
 
 
 def stale_ids(rows: dict, services: list) -> list:
@@ -278,7 +328,7 @@ def prune(args) -> None:
         del rows[k]
     write_matches(rows)
     print(f"Removed {len(gone)} matches for service ids no longer in services.json.")
-    summary(rows, args.zips)
+    summary(rows, args)
 
 
 def main(argv=None) -> None:
@@ -287,6 +337,8 @@ def main(argv=None) -> None:
     for name, fn in (("match", match), ("review", review), ("coverage", coverage), ("prune", prune)):
         p = sub.add_parser(name)
         p.add_argument("--zips", type=lambda v: tuple(v.split(",")), default=FOCUS_ZIPS)
+        p.add_argument("--radius-mi", type=float, default=None,
+                       help="include sites within this many miles of each ZIP's center (default: in the ZIP only)")
         p.set_defaults(fn=fn)
         if name == "match":
             p.add_argument("--refresh", action="store_true", help="re-match rows already in the table")
