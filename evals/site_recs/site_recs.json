@@ -363,20 +363,20 @@
    },
    {
     "sites": 12,
-    "program": "early_head_start",
-    "reason": "Income $8440 > 130% FPL $4190.",
-    "rule_ids": [
-     "dcyf-head-start"
-    ]
-   },
-   {
-    "sites": 11,
     "program": "basic_food",
     "reason": "Income $8440 > $5500 for SNAP household of 4 (unborn not counted).",
     "rule_ids": [
      "wac-388-414-0001",
      "dshs-eaz-basic-food-ce",
      "dshs-hr1-impact-2025"
+    ]
+   },
+   {
+    "sites": 12,
+    "program": "early_head_start",
+    "reason": "Income $8440 > 130% FPL $4190.",
+    "rule_ids": [
+     "dcyf-head-start"
     ]
    },
    {
@@ -735,7 +735,7 @@
     ]
    }
   ],
-  "n_candidates": 130,
+  "n_candidates": 131,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -902,7 +902,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1453,
+  "n_candidates": 1454,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1083,7 +1083,7 @@
     ]
    }
   ],
-  "n_candidates": 610,
+  "n_candidates": 611,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1242,7 +1242,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 251,
+  "n_candidates": 253,
   "unmet_needs": [
    "transportation"
   ],
@@ -1403,7 +1403,7 @@
     ]
    }
   ],
-  "n_candidates": 1427,
+  "n_candidates": 1428,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1557,7 +1557,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1434,
+  "n_candidates": 1435,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1712,7 +1712,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 886,
+  "n_candidates": 887,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2043,7 +2043,7 @@
     ]
    }
   ],
-  "n_candidates": 1432,
+  "n_candidates": 1433,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2376,7 +2376,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 616,
+  "n_candidates": 617,
   "unmet_needs": [
    "food"
   ],
@@ -2570,7 +2570,7 @@
     ]
    }
   ],
-  "n_candidates": 166,
+  "n_candidates": 167,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2748,7 +2748,7 @@
     ]
    }
   ],
-  "n_candidates": 825,
+  "n_candidates": 826,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -2907,22 +2907,22 @@
     ]
    },
    {
-    "sites": 1,
-    "program": "apple_health_rides",
-    "reason": "Needs Apple Health.",
-    "rule_ids": [
-     "wac-182-546-5300",
-     "hca-nemt"
-    ]
-   },
-   {
-    "sites": 1,
+    "sites": 2,
     "program": "basic_food",
     "reason": "Income $8180 > $4553 for SNAP household of 3 (unborn not counted).",
     "rule_ids": [
      "wac-388-414-0001",
      "dshs-eaz-basic-food-ce",
      "dshs-hr1-impact-2025"
+    ]
+   },
+   {
+    "sites": 1,
+    "program": "apple_health_rides",
+    "reason": "Needs Apple Health.",
+    "rule_ids": [
+     "wac-182-546-5300",
+     "hca-nemt"
     ]
    },
    {
@@ -3457,7 +3457,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 178,
+  "n_candidates": 197,
   "unmet_needs": [
    "transportation"
   ],
@@ -3612,7 +3612,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 200,
+  "n_candidates": 201,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3774,7 +3774,7 @@
     ]
    }
   ],
-  "n_candidates": 135,
+  "n_candidates": 136,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4144,7 +4144,7 @@
     ]
    }
   ],
-  "n_candidates": 610,
+  "n_candidates": 611,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -4299,7 +4299,7 @@
   ],
   "excluded": [
    {
-    "sites": 41,
+    "sites": 42,
     "program": "basic_food",
     "reason": "Income $6140 > $5500 for SNAP household of 4 (unborn not counted).",
     "rule_ids": [
@@ -4679,7 +4679,7 @@
     ]
    }
   ],
-  "n_candidates": 623,
+  "n_candidates": 624,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5152,7 +5152,7 @@
     ]
    }
   ],
-  "n_candidates": 1480,
+  "n_candidates": 1481,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -5691,7 +5691,7 @@
     ]
    }
   ],
-  "n_candidates": 207,
+  "n_candidates": 208,
   "unmet_needs": [
    "transportation"
   ],
@@ -5853,7 +5853,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 279,
+  "n_candidates": 281,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6010,7 +6010,7 @@
     ]
    },
    {
-    "sites": 11,
+    "sites": 12,
     "program": "basic_food",
     "reason": "Income $8200 > $3607 for SNAP household of 2 (unborn not counted).",
     "rule_ids": [
@@ -6039,11 +6039,11 @@
   ],
   "top": [
    {
-    "service_id": "wsda_efap_leads:e9f16a9bdf7d",
-    "name": "Skagit County Community Action Agency",
-    "org": "Community Action of Skagit County",
-    "sector": null,
-    "why": "your answers suggest food",
+    "service_id": "curated:7a2c16b18eee",
+    "name": "Friendship House Cafe (daily lunch and dinner)",
+    "org": "Friendship House",
+    "sector": "nonprofit",
+    "why": "your answers suggest food; free",
     "needs_met": [
      "food"
     ],
@@ -6052,32 +6052,33 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
+    "distance_km": 0.2,
+    "distance_precision": "city",
     "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "330 Pacific Place, Mount Vernon",
-    "phone": "(360) 416-7585",
-    "url": "https://www.communityactionskagit.org",
-    "hours": null,
+    "address": "108 Snoqualmie St, Mount Vernon",
+    "phone": "(360) 336-6138",
+    "url": "https://www.communityactionskagit.org/meal-programs/",
+    "hours": "Daily sack lunch 11:30 am-12 pm (on Fir Street); daily dinner 5:30-6:30 pm",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
-    "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
-    "score": 110.0
+    "source_url": "https://www.communityactionskagit.org/meal-programs/",
+    "source_name": "Hand-checked entry from https://www.communityactionskagit.org/meal-programs/",
+    "score": 116.7
    },
    {
     "service_id": "curated:d8a08b350c18",
@@ -6166,7 +6167,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 22,
+  "n_candidates": 41,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6662,7 +6663,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 648,
+  "n_candidates": 649,
   "unmet_needs": [
    "home_repair_safety",
    "transportation"
@@ -6971,7 +6972,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1395,
+  "n_candidates": 1396,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7284,7 +7285,7 @@
     ]
    }
   ],
-  "n_candidates": 1404,
+  "n_candidates": 1405,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -7807,7 +7808,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1420,
+  "n_candidates": 1421,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7972,7 +7973,7 @@
     ]
    }
   ],
-  "n_candidates": 1459,
+  "n_candidates": 1460,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8275,7 +8276,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1410,
+  "n_candidates": 1411,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8482,7 +8483,7 @@
     ]
    }
   ],
-  "n_candidates": 65,
+  "n_candidates": 71,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -8797,7 +8798,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 826,
+  "n_candidates": 827,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9309,7 +9310,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1475,
+  "n_candidates": 1476,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9478,7 +9479,7 @@
     ]
    }
   ],
-  "n_candidates": 1427,
+  "n_candidates": 1428,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -10131,7 +10132,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 131,
+  "n_candidates": 132,
   "unmet_needs": [
    "disability_support",
    "transportation"
@@ -10444,7 +10445,7 @@
   ],
   "excluded": [
    {
-    "sites": 12,
+    "sites": 13,
     "program": "basic_food",
     "reason": "Income $4360 > $3607 for SNAP household of 2 (unborn not counted).",
     "rule_ids": [
@@ -10602,7 +10603,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 135,
+  "n_candidates": 136,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10961,7 +10962,7 @@
     ]
    }
   ],
-  "n_candidates": 151,
+  "n_candidates": 152,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11109,7 +11110,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 642,
+  "n_candidates": 643,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11288,7 +11289,7 @@
     ]
    }
   ],
-  "n_candidates": 92,
+  "n_candidates": 93,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -11444,7 +11445,7 @@
     ]
    },
    {
-    "sites": 41,
+    "sites": 42,
     "program": "basic_food",
     "reason": "Income $8410 > $3607 for SNAP household of 2 (unborn not counted).",
     "rule_ids": [
@@ -11608,7 +11609,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 76,
+  "n_candidates": 77,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11764,7 +11765,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 294,
+  "n_candidates": 295,
   "unmet_needs": [
    "transportation"
   ],
@@ -12291,7 +12292,7 @@
     ]
    }
   ],
-  "n_candidates": 1459,
+  "n_candidates": 1460,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12471,7 +12472,7 @@
     ]
    }
   ],
-  "n_candidates": 1409,
+  "n_candidates": 1410,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12960,7 +12961,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 72,
+  "n_candidates": 73,
   "unmet_needs": [
    "food"
   ],
@@ -13132,7 +13133,7 @@
     ]
    }
   ],
-  "n_candidates": 195,
+  "n_candidates": 196,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13282,7 +13283,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 158,
+  "n_candidates": 159,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -13448,7 +13449,7 @@
     ]
    }
   ],
-  "n_candidates": 648,
+  "n_candidates": 649,
   "unmet_needs": [
    "home_repair_safety",
    "housing",
@@ -13614,7 +13615,7 @@
     ]
    }
   ],
-  "n_candidates": 1396,
+  "n_candidates": 1397,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13797,7 +13798,7 @@
     ]
    }
   ],
-  "n_candidates": 1496,
+  "n_candidates": 1497,
   "unmet_needs": [
    "emotional_support",
    "home_repair_safety"
@@ -13981,7 +13982,7 @@
     ]
    }
   ],
-  "n_candidates": 209,
+  "n_candidates": 210,
   "unmet_needs": [
    "baby_supplies",
    "home_repair_safety"
@@ -14138,7 +14139,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 58,
+  "n_candidates": 59,
   "unmet_needs": [
    "emotional_support",
    "legal_help"
@@ -14291,7 +14292,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 159,
+  "n_candidates": 160,
   "unmet_needs": [
    "housing"
   ],
@@ -14466,7 +14467,7 @@
     ]
    }
   ],
-  "n_candidates": 129,
+  "n_candidates": 130,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -14634,7 +14635,7 @@
     ]
    }
   ],
-  "n_candidates": 269,
+  "n_candidates": 270,
   "unmet_needs": [
    "food",
    "home_repair_safety",
@@ -14956,7 +14957,7 @@
     ]
    }
   ],
-  "n_candidates": 122,
+  "n_candidates": 123,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15125,7 +15126,7 @@
     ]
    }
   ],
-  "n_candidates": 884,
+  "n_candidates": 885,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -15276,7 +15277,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1420,
+  "n_candidates": 1421,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -15436,7 +15437,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1418,
+  "n_candidates": 1419,
   "unmet_needs": [
    "home_repair_safety",
    "phone_internet"
@@ -15597,7 +15598,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1417,
+  "n_candidates": 1418,
   "unmet_needs": [
    "disability_support"
   ],
@@ -15765,7 +15766,7 @@
     ]
    }
   ],
-  "n_candidates": 1417,
+  "n_candidates": 1418,
   "unmet_needs": [
    "food",
    "home_repair_safety",
@@ -15920,7 +15921,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 40,
+  "n_candidates": 41,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -16084,7 +16085,7 @@
     ]
    }
   ],
-  "n_candidates": 1466,
+  "n_candidates": 1467,
   "unmet_needs": [
    "transportation"
   ],
@@ -16265,7 +16266,7 @@
     ]
    }
   ],
-  "n_candidates": 814,
+  "n_candidates": 815,
   "unmet_needs": [
    "home_repair_safety",
    "transportation"
@@ -16421,7 +16422,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1413,
+  "n_candidates": 1414,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16587,7 +16588,7 @@
     ]
    }
   ],
-  "n_candidates": 1497,
+  "n_candidates": 1498,
   "unmet_needs": [
    "home_repair_safety",
    "housing",
@@ -16783,7 +16784,7 @@
     ]
    }
   ],
-  "n_candidates": 839,
+  "n_candidates": 840,
   "unmet_needs": [
    "disability_support",
    "home_repair_safety"

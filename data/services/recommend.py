@@ -77,7 +77,7 @@ HOME_PROBLEM_TAGS = {"pests": {"home_repair"}, "mold": {"home_repair"}, "water_l
                      "no_heat": {"weatherization", "home_repair"}}  # no_heat also screens utilities (heating-bill help)
 # Service tags that meet a need without any program gate.
 NEED_TAGS = {
-    "food": {"food_bank", "community_fridge", "meal_program"},
+    "food": {"food_bank", "community_fridge", "meal_program", "food_benefit"},
     "baby_supplies": {"diaper_bank", "baby_supplies"},
     "emotional_support": {"perinatal_mental_health", "peer_support", "pregnancy_loss_support", "deaf_mental_health"},
     "pregnancy_and_parenting_support": {"parenting_support", "prenatal_care", "midwife", "doula", "lactation",
@@ -115,7 +115,7 @@ NEED_TAGS = {
 }
 # Sites that deliver a program the engine links to several needs still serve only these needs (a LIHEAP agency
 # pays heating bills, it does not solve housing; Lifeline is a phone/internet discount, not utility help).
-TAG_NEEDS = {"energy_assistance": {"utilities"}, "bfet": {"employment", "education"}, "tenant_rights": {"legal_help"}, "phone_internet_help": {"phone_internet"},
+TAG_NEEDS = {"energy_assistance": {"utilities"}, "food_benefit": {"food"}, "bfet": {"employment", "education"}, "tenant_rights": {"legal_help"}, "phone_internet_help": {"phone_internet"},
              "paid_leave": {"time_off_work", "money"}, "benefits_office": {"money", "food"},
              "pregnancy_loss_support": {"emotional_support"}, "deaf_mental_health": {"emotional_support"},
              "internet_device": {"phone_internet"}, "hygiene_center": {"hygiene"}, "diabetes_education": {"diabetes"}}
@@ -125,7 +125,7 @@ RECEIVING = {"snap": "basic_food", "tanf": "tanf"}
 SENSITIVE_TAGS = {"domestic_violence", "sexual_assault"}
 # A site that only helps people apply or points them elsewhere meets a need indirectly.
 INDIRECT_RELATIONS = {"enrollment_help", "refers"}
-INDIRECT_TAGS = {"resource_navigation"}
+INDIRECT_TAGS = {"resource_navigation", "food_benefit"}  # food_benefit: extra money at stores, not a place that hands out food
 # Sells low-cost computers and internet (not free): counted like a navigator, so a free discount the person qualifies
 # for (Lifeline) comes first and the store is a second option.
 PURCHASE_TAGS = {"internet_device"}
@@ -136,7 +136,7 @@ SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program", "pcap"}  # PC
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
 NO_RENTAL = {"shelter", "no_steady_place"}  # no lease or rent to help with
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
-GATED_TAGS = {"wic_clinic": "wic", "paid_leave": "paid_family_leave", "phone_internet_help": "lifeline", "nemt_broker": "apple_health_rides", "coordinated_entry": "housing_coordinated_entry",
+GATED_TAGS = {"wic_clinic": "wic", "food_benefit": "basic_food", "paid_leave": "paid_family_leave", "phone_internet_help": "lifeline", "nemt_broker": "apple_health_rides", "coordinated_entry": "housing_coordinated_entry",
               "early_head_start": "early_head_start", "bfet": "basic_food"}
 # Programs whose sites exist only to deliver them (First Steps MSS/ICM providers, Nurse-Family Partnership teams):
 # a site linked to one with relation "delivers" is excluded when the person is not eligible for it.
@@ -425,11 +425,13 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     # Indirect = it only helps people apply or points elsewhere (hotlines, navigators, enrollment help).
     relation = {pid: rel for pid, rel in linked}
     direct = []
+    # a program reached only through an indirect tag's gate (SNAP Produce Match -> Basic Food) is not delivered here
+    gate_only = {GATED_TAGS[t] for t in tags & INDIRECT_TAGS if t in GATED_TAGS} - set(relation)
     for n in met:
         via_tag = NEED_TAGS.get(n, set()) & (tags - INDIRECT_TAGS - PURCHASE_TAGS - (MUTUAL_AID_INDIRECT_TAGS if "mutual_aid" in tags else set()))
         via_prog = any(pid in NEED_PROGRAMS[n] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
                        and relation.get(pid, "delivers") not in INDIRECT_RELATIONS
-                       and (pid, n) not in INDIRECT_PROGRAM_NEEDS for pid in statuses)
+                       and (pid, n) not in INDIRECT_PROGRAM_NEEDS for pid in statuses if pid not in gate_only)
         if via_tag or via_prog:
             direct.append(n)
     best = max((STATUS_POINTS.get(v["status"], 0) for v in statuses.values()), default=0)

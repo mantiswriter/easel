@@ -101,6 +101,7 @@ SERVICE_TAGS = {
     "deaf_mental_health": "Counseling and mental health care for Deaf and hard of hearing people, in sign language",
     "hygiene_center": "Free showers, laundry or hygiene supplies",
     "internet_device": "Low-cost computers, devices or internet service",
+    "food_benefit": "Extra food money on top of Basic Food/SNAP (e.g. SNAP Produce Match)",
     "immigration_legal": "Immigration legal help (consultations, applications, court representation)",
     "diabetes_education": "Diabetes education, support groups or diabetes prevention classes",
     "tenant_rights": "Free legal help and eviction prevention for renters (eviction defense, repairs, deposits, back-rent help)",

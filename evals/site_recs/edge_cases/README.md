@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-206 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+218 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -67,6 +67,11 @@ PCAP for a parent who used alcohol or drugs (Tumwater, Spokane) and never withou
 and a free birth certificate for someone without a steady place. EDGE-64 (ASL, Central District) passes since round 8.
 Still known gaps: smoke alarms in Kent (EDGE-165), autistic adults near Capitol Hill, Wenatchee and Pullman, and the
 Dari, Marshallese, Mam, Tagalog, Arabic, Mixteco (Yakima), Punjabi and Pashto language checks.
+
+EDGE-207 to 218 (round 9) ask for food in rural towns that had no food site of their own before this round: Raymond,
+Republic, Davenport, Goldendale, Port Townsend, Friday Harbor, Cathlamet, Omak, Waterville and Newport (most with no
+car), plus Spanish with diapers in Ellensburg (FISH, translators sometimes) and a halal diet in Mount Vernon. Each must
+get a pick that hands out food. Many new food rows have no map point, so their distance is approximate.
 
 - Per-profile checks are in `personas_src.py` (`expect`): needs that must be met (or met directly), tags and
   programs that must not appear, and fit or language a pick must have.

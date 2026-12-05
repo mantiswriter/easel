@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T19:27:41+00:00",
- "total_records": 5151,
+ "built_at": "2026-12-05T20:12:44+00:00",
+ "total_records": 5276,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -204,19 +204,19 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 739,
-   "kept": 739,
+   "normalized": 864,
+   "kept": 864,
    "errors": 0,
-   "warnings": 551
+   "warnings": 674
   }
  ],
  "issue_counts": {
-  "warning:no_coords": 1768,
+  "warning:no_coords": 1891,
   "warning:no_county": 7,
   "warning:stale_source": 466
  },
  "fetch_errors": {},
- "possible_duplicates": 978,
+ "possible_duplicates": 979,
  "per_program": {
   "working_connections_child_care": 1892,
   "apple_health_pregnancy": 446,
@@ -247,6 +247,7 @@
   "parenting_support": 309,
   "pregnant_postpartum_program": 248,
   "wic_clinic": 207,
+  "food_bank": 205,
   "prenatal_care": 195,
   "head_start": 174,
   "midwife": 129,
@@ -254,7 +255,6 @@
   "early_head_start": 106,
   "disability_services": 101,
   "coordinated_entry": 96,
-  "food_bank": 96,
   "substance_use_treatment": 87,
   "social_connection": 80,
   "domestic_violence": 72,
@@ -269,14 +269,15 @@
   "sexual_assault": 45,
   "diaper_bank": 41,
   "nemt_broker": 39,
-  "statewide": 36,
+  "statewide": 37,
   "caregiver_support": 36,
   "legal_aid": 33,
   "migrant_seasonal_head_start": 30,
   "energy_assistance": 30,
   "aian_head_start": 27,
-  "baby_supplies": 24,
+  "baby_supplies": 25,
   "weatherization": 24,
+  "meal_program": 22,
   "perinatal_mental_health": 21,
   "home_repair": 21,
   "rides_general": 18,
@@ -291,8 +292,7 @@
   "mutual_aid": 10,
   "free_store": 8,
   "rent_utility_help": 7,
-  "community_fridge": 5,
-  "meal_program": 5,
+  "community_fridge": 6,
   "lead_hazard": 3,
   "financial_counseling": 3,
   "immigration_legal": 3,
@@ -312,24 +312,25 @@
   "pregnancy_loss_support": 1,
   "deaf_mental_health": 1,
   "internet_device": 1,
-  "diabetes_education": 1
+  "diabetes_education": 1,
+  "food_benefit": 1
  },
  "field_coverage": {
   "lat": 2922,
-  "languages": 168,
-  "hours": 724,
-  "modality": 5039,
+  "languages": 169,
+  "hours": 840,
+  "modality": 5164,
   "fit_tags": 53,
-  "access_mode": 51,
-  "cost": 1014,
-  "id_required": 30,
+  "access_mode": 54,
+  "cost": 1139,
+  "id_required": 31,
   "transit_access": 0,
   "waitlist_status": 5,
   "accepts_apple_health": 212,
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 1577,
+  "accepted": 1823,
   "pending_review": 3,
   "rejected": [
    {
@@ -1133,37 +1134,37 @@
     ]
    }
   ],
-  "rejected_count": 1273,
+  "rejected_count": 1500,
   "coverage_before": {
-   "cost": 996,
-   "access_mode": 43,
+   "cost": 1121,
+   "access_mode": 46,
    "id_required": 21,
-   "languages": 102,
+   "languages": 103,
    "populations_served": 0,
    "eligibility_requirements": 0,
-   "hours": 678,
+   "hours": 794,
    "fit_tags": 24,
    "waitlist_status": 5
   },
   "coverage_after": {
-   "cost": 1014,
-   "access_mode": 51,
-   "id_required": 30,
-   "languages": 168,
+   "cost": 1139,
+   "access_mode": 54,
+   "id_required": 31,
+   "languages": 169,
    "populations_served": 67,
    "eligibility_requirements": 250,
-   "hours": 724,
+   "hours": 840,
    "fit_tags": 53,
    "waitlist_status": 5
   }
  },
- "burden_score_mean": 4.9,
+ "burden_score_mean": 5.3,
  "badges": {
-  "Free or sliding fee": 1014,
-  "Can start by phone": 669,
-  "Evening or weekend hours": 62,
-  "Walk-in, no appointment": 28,
-  "No ID needed": 27
+  "Free or sliding fee": 1139,
+  "Can start by phone": 670,
+  "Evening or weekend hours": 99,
+  "Walk-in, no appointment": 31,
+  "No ID needed": 28
  },
  "referrals": {
   "rows": 0,

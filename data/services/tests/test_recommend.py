@@ -578,6 +578,24 @@ class TestRecommend(unittest.TestCase):
         r = rc.recommend(persona(help_wanted="legal_help", immigration_status="undocumented"), services, places)
         self.assertEqual(r["top"][0]["service_id"], "imm")
 
+    def test_food_benefit_gated_and_indirect(self):
+        # SNAP Produce Match (food_benefit) is extra money at stores for Basic Food users: offered only when Basic Food
+        # is not ruled out, and it never displaces a pantry that hands out food.
+        pantry = site("pantry", ["food_bank"])
+        pm = site("pm", ["food_benefit", "statewide"], modality=["in_person", "virtual"])
+        services = [pantry, pm]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="food"), services, places)
+        self.assertNotIn("pm", [t["service_id"] for t in r["top"]])
+        self.assertIn("basic_food", [e["program"] for e in r["excluded"]])
+        r = rc.recommend(persona(help_wanted="food", BF_status="eligible_now"), services, places)
+        ids = [t["service_id"] for t in r["top"]]
+        self.assertIn("pantry", ids)  # the pantry is not displaced
+        self.assertIn("pm", ids)
+        pm_top = [t for t in r["top"] if t["service_id"] == "pm"][0]
+        self.assertEqual(pm_top["needs_met_directly"], [])
+        self.assertEqual(pm_top["needs_met"], ["food"])
+
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)
         b = rc.recommend(persona(), list(self.services), rc.Places(self.services))
