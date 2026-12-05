@@ -1,0 +1,108 @@
+{
+ "id": "AMB-26",
+ "title": "Marshallese, insulin cost, pharmacy denied",
+ "tests": [
+  "Marshallese",
+  "diabetes",
+  "insurance unclear",
+  "3 adults"
+ ],
+ "place": "Auburn",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Iakwe. The Marshallese interpreter is on the phone.",
+  "I: She says iakwe. She is 34 weeks.",
+  "C: Your sugars are high. Are you taking the insulin?",
+  "I: She says sometimes. The insulin pen costs a lot. She was told she has Apple Health but the pharmacy said no.",
+  "C: We'll look into that today. Who's at home?",
+  "I: Her husband, his brother, and their four kids, 1, 4, 7 and 9. The men work at a warehouse, about 4,000 together.",
+  "C: Food?",
+  "I: Sometimes the food runs out.",
+  "C: Getting here?",
+  "I: The bus. Sometimes she has no money for the bus.",
+  "C: What would help?",
+  "I: Help with insurance so she can get the insulin. Food. Rides."
+ ],
+ "expected": {
+  "language": {
+   "value": "Marshallese",
+   "quote": "The Marshallese interpreter is on the phone."
+  },
+  "help_wanted": {
+   "value": [
+    "health_coverage",
+    "food",
+    "transportation"
+   ],
+   "quote": "Help with insurance so she can get the insulin. Food. Rides."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "She is 34 weeks."
+  },
+  "due_date": {
+   "value": "2027-01-15",
+   "quote": "She is 34 weeks."
+  },
+  "adults_in_household": {
+   "value": 3,
+   "quote": "Her husband, his brother"
+  },
+  "children_ages": {
+   "value": [
+    1,
+    4,
+    7,
+    9
+   ],
+   "quote": "1, 4, 7 and 9"
+  },
+  "income_earned_monthly": {
+   "value": 4000,
+   "quote": "about 4,000 together"
+  },
+  "hvs_food_ran_out": {
+   "value": "sometimes",
+   "quote": "Sometimes the food runs out."
+  },
+  "hvs_worried_food": {
+   "value": "not stated",
+   "accept": [
+    "sometimes"
+   ]
+  },
+  "transport_barrier": {
+   "value": "not stated",
+   "accept": [
+    "yes"
+   ]
+  },
+  "insurance": {
+   "value": "not_sure",
+   "quote": "She was told she has Apple Health but the pharmacy said no.",
+   "accept": [
+    "medicaid"
+   ]
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "their four kids"
+  },
+  "risk_factors": {
+   "value": [
+    "diabetes"
+   ],
+   "quote": "Your sugars are high. Are you taking the insulin?",
+   "optional": [
+    "high_risk_pregnancy",
+    "gestational_diabetes"
+   ]
+  },
+  "transport": {
+   "value": "public_transit",
+   "quote": "The bus."
+  }
+ }
+}

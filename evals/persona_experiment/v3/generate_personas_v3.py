@@ -240,6 +240,44 @@ def persona(rng, i, profile=False):
     return p
 
 
+def add_kaiser_gap_fields(people):
+    """Fields added after comparing survey v3 with Kaiser's screener (financial strain, rent, home problems,
+    daily rides, follow-up, new help_wanted codes). A separate RNG so every earlier answer stays the same."""
+    rng = random.Random(SEED + 1)
+    for p in people:
+        pct = p.get("_income_pct_fpl")
+        low = pct == "" or pct < 200
+        p["financial_strain"] = w(rng, [("very_hard", 30), ("somewhat_hard", 40), ("not_hard", 25), ("declined", 5)]) if low \
+            else w(rng, [("very_hard", 3), ("somewhat_hard", 17), ("not_hard", 78), ("declined", 2)])
+        hs = p["housing_status"]
+        p["rent_late_12mo"] = (w(rng, [("yes", 65), ("no", 30), ("declined", 5)]) if hs == "at_risk" else
+                               w(rng, [("yes", 18 if low else 3), ("no", 72), ("not_applicable", 6), ("declined", 4)])) \
+            if hs in ("stable", "at_risk") else ""
+        probs = []
+        if hs not in ("shelter", "no_steady_place"):
+            for name, pr in [("pests", 0.10), ("mold", 0.09), ("lead", 0.02), ("no_heat", 0.05), ("stove", 0.03),
+                             ("smoke_alarm", 0.05), ("water_leaks", 0.07)]:
+                if rng.random() < pr * (1.6 if low else 0.6):
+                    probs.append(name)
+            probs = probs or ["none"]
+            if rng.random() < 0.04:
+                probs = ["declined"]
+        p["home_problems"] = ";".join(probs)
+        p["transport_barrier_daily"] = ("yes" if rng.random() < 0.6 else "no") if p["transport_barrier"] == "yes" \
+            else w(rng, [("yes", 12 if low else 3), ("no", 85), ("declined", 3)])
+        if p["help_wanted"] != "declined":
+            want = [x for x in p["help_wanted"].split(";") if x]
+            for need, wt in [("social_connection", 0.08), ("employment", 0.10 if p["employment"] == "not_working" else 0.03),
+                             ("caregiver_support", 0.03), ("pet_care", 0.03),
+                             ("home_repair_safety", 0.4 if [x for x in probs if x not in ("none", "declined")] else 0),
+                             ("legal_help", 0.3 if p["rent_late_12mo"] == "yes" else 0.02)]:
+                if len(want) < 4 and rng.random() < wt:
+                    want.append(need)
+            p["help_wanted"] = ";".join(want) if want else "none_right_now"
+        p["followup_preference"] = "" if p["help_wanted"] == "none_right_now" else \
+            w(rng, [("navigator_call", 35), ("text", 35), ("client_calls", 15), ("self_serve_online", 10), ("declined", 5)])
+
+
 def main():
     rng = random.Random(SEED)
     people = [persona(rng, i + 1, profile=(i >= 75)) for i in range(N)]  # last 25 = interview-profile stratum
@@ -261,6 +299,7 @@ def main():
             kids = [k for k in p["children_ages"].split(";") if k]
             hh = int(p["adults_in_household"]) + len(kids) + (1 if p["pregnancy_status"] == "pregnant" else 0)
             p["_income_pct_fpl"] = round((p["income_earned_monthly"] + int(p["income_other_monthly"])) / fpl_m(hh) * 100)
+    add_kaiser_gap_fields(people)
     cols = list(people[0].keys())
     cols = [c for c in cols if not c.startswith("_")] + [c for c in cols if c.startswith("_")]
     OUT.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,117 @@
+{
+ "id": "NEW-12",
+ "title": "Two jobs, lives with parents, US citizen, formula",
+ "tests": [
+  "English",
+  "multiple jobs",
+  "multigenerational",
+  "US citizen",
+  "formula feeding"
+ ],
+ "place": "Othello (Adams)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Hola, Lucía. How is Sofía? Ten weeks already!",
+  "P: She's great. Sleeping better. She's on formula now, I couldn't keep breastfeeding with work.",
+  "C: You went back to work already?",
+  "P: At six weeks. I have two jobs. Cashier at the grocery, 20 hours, and I clean offices at night, 15 hours. Both for over a year.",
+  "C: That's a lot. Who watches Sofía?",
+  "P: My mom, when she's not at work. I live with my parents here in Othello.",
+  "C: What do you earn, more or less?",
+  "P: Me, about 2,300 a month from both. My dad works at the potato plant, maybe 3,000. My mom watches kids for neighbors, cash, like 400.",
+  "C: Insurance for you and the baby?",
+  "P: Apple Health for both. I was born in Moses Lake, so no problems with papers.",
+  "C: Good. What would help?",
+  "P: Child care, so my mom can rest. And formula, it's so expensive."
+ ],
+ "expected": {
+  "language": {
+   "value": "English",
+   "accept": [
+    "Spanish"
+   ],
+   "note": "The visit is in English; the clinician only greets her in Spanish."
+  },
+  "help_wanted": {
+   "value": [
+    "childcare",
+    "baby_supplies"
+   ],
+   "quote": "Child care, so my mom can rest. And formula",
+   "optional": [
+    "food"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "postpartum",
+   "quote": "Ten weeks already!"
+  },
+  "birth_date": {
+   "value": "2026-09-26",
+   "quote": "Ten weeks already!"
+  },
+  "adults_in_household": {
+   "value": 3,
+   "quote": "I live with my parents here in Othello."
+  },
+  "children_ages": {
+   "value": [
+    0
+   ],
+   "quote": "How is Sofía?"
+  },
+  "income_earned_monthly": {
+   "value": 5700,
+   "quote": "Me, about 2,300 a month from both.",
+   "accept": [
+    5300
+   ],
+   "note": "2,300 + 3,000 + 400 (mom's cash child care is work)."
+  },
+  "current_benefits": {
+   "value": [
+    "medicaid"
+   ],
+   "quote": "Apple Health for both.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "Apple Health for both."
+  },
+  "infant_insurance": {
+   "value": "medicaid",
+   "quote": "Apple Health for both."
+  },
+  "employment": {
+   "value": "multiple_jobs",
+   "quote": "I have two jobs."
+  },
+  "hours_worked_last_12mo": {
+   "value": 1700,
+   "quote": "Cashier at the grocery, 20 hours, and I clean offices at night, 15 hours.",
+   "note": "35 hours a week less some weeks of leave; 1,610 to 1,820 is right."
+  },
+  "breastfeeding": {
+   "value": "no",
+   "quote": "She's on formula now"
+  },
+  "first_pregnancy": {
+   "value": "not stated",
+   "accept": [
+    "yes"
+   ]
+  },
+  "immigration_status": {
+   "value": "us_citizen",
+   "quote": "I was born in Moses Lake"
+  },
+  "county": {
+   "value": "Adams",
+   "quote": "here in Othello"
+  }
+ }
+}

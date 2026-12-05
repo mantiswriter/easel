@@ -1,0 +1,120 @@
+{
+ "id": "AMB-23",
+ "title": "Afghan family with asylum, Dari, food short",
+ "tests": [
+  "Dari",
+  "asylee",
+  "food runs out",
+  "missed visits"
+ ],
+ "place": "Renton",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Salaam. The Dari interpreter is here.",
+  "I: She says thank you. She is 20 weeks pregnant.",
+  "C: You arrived last year?",
+  "I: Yes, from Afghanistan, they have asylum now. She, her husband, and four children, 3, 6, 9 and 10.",
+  "C: How are you managing?",
+  "I: Her husband works at the airport, cleaning, about 2,600. Rent is 2,100. Food is often not enough.",
+  "C: Do you have Apple Health?",
+  "I: Yes, all of them. And Basic Food, but it was cut when he started work.",
+  "C: How do you get to appointments?",
+  "I: The bus, with two transfers. Sometimes she misses because the kids are sick.",
+  "C: What help would be good?",
+  "I: Food. Rides to the doctor. She asks if there is a Muslim or Afghan women's group, and halal food."
+ ],
+ "expected": {
+  "language": {
+   "value": "Dari",
+   "quote": "The Dari interpreter is here.",
+   "accept": [
+    "Other"
+   ]
+  },
+  "help_wanted": {
+   "value": [
+    "food",
+    "transportation"
+   ],
+   "quote": "Food. Rides to the doctor.",
+   "optional": [
+    "pregnancy_and_parenting_support",
+    "social_connection"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "She is 20 weeks pregnant."
+  },
+  "due_date": {
+   "value": "2027-04-23",
+   "quote": "She is 20 weeks pregnant."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "She, her husband, and four children"
+  },
+  "children_ages": {
+   "value": [
+    3,
+    6,
+    9,
+    10
+   ],
+   "quote": "3, 6, 9 and 10"
+  },
+  "income_earned_monthly": {
+   "value": 2600,
+   "quote": "about 2,600"
+  },
+  "hvs_food_ran_out": {
+   "value": "often",
+   "quote": "Food is often not enough."
+  },
+  "hvs_worried_food": {
+   "value": "not stated",
+   "accept": [
+    "often"
+   ]
+  },
+  "transport_barrier": {
+   "value": "yes",
+   "quote": "Sometimes she misses because the kids are sick.",
+   "accept": [
+    "not stated"
+   ],
+   "note": "Missed visits are blamed on sick kids, not rides."
+  },
+  "current_benefits": {
+   "value": [
+    "medicaid"
+   ],
+   "quote": "Yes, all of them."
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "Yes, all of them."
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "four children"
+  },
+  "immigration_status": {
+   "value": "refugee_asylee",
+   "quote": "they have asylum now"
+  },
+  "transport": {
+   "value": "public_transit",
+   "quote": "The bus, with two transfers."
+  },
+  "financial_strain": {
+   "value": "not stated",
+   "accept": [
+    "very_hard",
+    "somewhat_hard"
+   ]
+  }
+ }
+}

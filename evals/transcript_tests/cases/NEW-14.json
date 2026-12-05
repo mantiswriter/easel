@@ -1,0 +1,91 @@
+{
+ "id": "NEW-14",
+ "title": "Telehealth from her car, biweekly pay to convert",
+ "tests": [
+  "English",
+  "telehealth",
+  "income math (biweekly)",
+  "first pregnancy",
+  "paid leave question"
+ ],
+ "place": "East Wenatchee (Douglas)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Can you hear me okay? You're coming through a little choppy.",
+  "P: I can hear you. Sorry, I'm in my car on my lunch break.",
+  "C: No problem. You're 30 weeks as of yesterday. How's the swelling?",
+  "P: Better since I got the compression socks.",
+  "C: Good. Last time you had questions about leave.",
+  "P: Yeah. I work full time at the credit union in East Wenatchee, 40 hours, three years now. I get paid 1,300 every two weeks. My husband makes about 3,000 a month at the orchard supply place.",
+  "C: So you'd likely qualify for the state paid family leave. Did HR mention it?",
+  "P: They said something but I didn't understand how it works. That's what I want help with. And we're on the waitlist for infant care everywhere.",
+  "C: Okay. Insurance is through your job?",
+  "P: Yes, my husband and I are both on it.",
+  "C: And this is your first?",
+  "P: First one. We're nervous."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "time_off_work",
+    "childcare"
+   ],
+   "quote": "That's what I want help with."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 30 weeks as of yesterday."
+  },
+  "due_date": {
+   "value": "2027-02-12",
+   "quote": "You're 30 weeks as of yesterday."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "my husband and I are both on it",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "children_ages": {
+   "value": "none",
+   "quote": "First one.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "income_earned_monthly": {
+   "value": 5817,
+   "quote": "I get paid 1,300 every two weeks.",
+   "note": "1,300 x 26 / 12 = 2,817, plus 3,000. 5,600 (1,300 x 2 + 3,000) is within 5%."
+  },
+  "insurance": {
+   "value": "private",
+   "quote": "Insurance is through your job?"
+  },
+  "employment": {
+   "value": "full_time",
+   "quote": "I work full time at the credit union"
+  },
+  "hours_worked_last_12mo": {
+   "value": 2080,
+   "quote": "40 hours, three years now."
+  },
+  "first_pregnancy": {
+   "value": "yes",
+   "quote": "First one."
+  },
+  "transport": {
+   "value": "car",
+   "quote": "I'm in my car on my lunch break."
+  },
+  "county": {
+   "value": "Douglas",
+   "quote": "the credit union in East Wenatchee"
+  }
+ }
+}

@@ -144,7 +144,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 18,
+  "n_candidates": 16,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -212,46 +212,48 @@
     "score": 151.4
    },
    {
-    "service_id": "curated:f7a9faccd3b3",
-    "name": "Apple Health breast pump coverage (pregnancy services)",
-    "org": "Washington State Health Care Authority",
-    "sector": "government",
+    "service_id": "doh_wic_clinics:19",
+    "name": "Columbia CPHD-Dayton",
+    "org": "Columbia County Public Health Dept",
+    "sector": null,
     "why": "you asked for help with baby supplies",
     "needs_met": [
-     "baby_supplies"
+     "baby_supplies",
+     "food"
     ],
     "needs_met_directly": [
-     "baby_supplies"
+     "food"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 0.3,
+    "distance_precision": "exact",
     "distance_note": null,
     "modality": [
-     "virtual"
+     "in_person"
     ],
-    "address": null,
-    "phone": null,
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
+    "address": "112 N 2nd St, Dayton",
+    "phone": "(509) 382-2181",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "source_name": "Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "score": 141.4
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 159.8
    },
    {
     "service_id": "curated:2180f38d0455",
@@ -298,13 +300,17 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 29,
+  "n_candidates": 27,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
-   "known_gap": [],
-   "warn": []
+   "known_gap": [
+    "baby_supplies not met directly by any pick (known data gap)"
+   ],
+   "warn": [
+    "baby_supplies met only by a hotline or navigator"
+   ]
   }
  },
  {
@@ -463,7 +469,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 38,
+  "n_candidates": 36,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -633,7 +639,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 27,
+  "n_candidates": 25,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -790,7 +796,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 41,
+  "n_candidates": 39,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1103,7 +1109,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 74,
+  "n_candidates": 72,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1263,7 +1269,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 31,
+  "n_candidates": 29,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1425,7 +1431,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 38,
+  "n_candidates": 36,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1448,46 +1454,48 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:f7a9faccd3b3",
-    "name": "Apple Health breast pump coverage (pregnancy services)",
-    "org": "Washington State Health Care Authority",
-    "sector": "government",
+    "service_id": "doh_wic_clinics:192",
+    "name": "Wahkiakum HHS-Cathlamet",
+    "org": "Wahkiakum Health and Human Services",
+    "sector": null,
     "why": "you asked for help with baby supplies",
     "needs_met": [
-     "baby_supplies"
+     "baby_supplies",
+     "food"
     ],
     "needs_met_directly": [
-     "baby_supplies"
+     "food"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 1.6,
+    "distance_precision": "exact",
     "distance_note": null,
     "modality": [
-     "virtual"
+     "in_person"
     ],
-    "address": null,
-    "phone": null,
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
+    "address": "42 Elochoman Valley Rd, Cathlamet",
+    "phone": "(360) 795-6207",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "source_name": "Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "score": 141.4
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 158.8
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-009178",
@@ -1581,13 +1589,17 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 55,
+  "n_candidates": 53,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
-   "known_gap": [],
-   "warn": []
+   "known_gap": [
+    "baby_supplies not met directly by any pick (known data gap)"
+   ],
+   "warn": [
+    "baby_supplies met only by a hotline or navigator"
+   ]
   }
  },
  {
@@ -1743,7 +1755,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1468,
+  "n_candidates": 1466,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1766,11 +1778,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:f7a9faccd3b3",
-    "name": "Apple Health breast pump coverage (pregnancy services)",
-    "org": "Washington State Health Care Authority",
-    "sector": "government",
-    "why": "you asked for help with baby supplies",
+    "service_id": "curated:d84d3aa0503f",
+    "name": "Babies of Homelessness diaper delivery",
+    "org": "Babies of Homelessness",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
     "needs_met": [
      "baby_supplies"
     ],
@@ -1782,30 +1794,28 @@
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
-    "modality": [
-     "virtual"
-    ],
+    "modality": [],
     "address": null,
-    "phone": null,
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
+    "phone": "(866) 442-6443",
+    "url": "https://babiesofhomelessness.org/need-diapers/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
-     "Can start by phone"
+     "Free or sliding fee"
     ],
     "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "source_name": "Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "score": 141.4
+    "source_url": "https://babiesofhomelessness.org/need-diapers/",
+    "source_name": "Hand-checked entry from https://babiesofhomelessness.org/need-diapers/",
+    "score": 126.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-001750",
@@ -1899,7 +1909,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 891,
+  "n_candidates": 889,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2058,7 +2068,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 267,
+  "n_candidates": 265,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2220,7 +2230,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 655,
+  "n_candidates": 653,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2708,7 +2718,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 211,
+  "n_candidates": 209,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2881,7 +2891,7 @@
     ]
    }
   ],
-  "n_candidates": 157,
+  "n_candidates": 155,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3038,7 +3048,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 253,
+  "n_candidates": 251,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3202,7 +3212,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1454,
+  "n_candidates": 1452,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3358,7 +3368,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 272,
+  "n_candidates": 270,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3524,7 +3534,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 131,
+  "n_candidates": 129,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3674,7 +3684,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 80,
+  "n_candidates": 78,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3844,7 +3854,7 @@
     ]
    }
   ],
-  "n_candidates": 895,
+  "n_candidates": 893,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4006,7 +4016,7 @@
     ]
    }
   ],
-  "n_candidates": 30,
+  "n_candidates": 28,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4162,7 +4172,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 52,
+  "n_candidates": 50,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4325,7 +4335,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 74,
+  "n_candidates": 72,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4489,7 +4499,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 69,
+  "n_candidates": 67,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4659,7 +4669,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 74,
+  "n_candidates": 72,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4825,7 +4835,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 78,
+  "n_candidates": 76,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5008,7 +5018,7 @@
     ]
    }
   ],
-  "n_candidates": 120,
+  "n_candidates": 118,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5169,7 +5179,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 66,
+  "n_candidates": 64,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5327,7 +5337,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 67,
+  "n_candidates": 65,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5486,7 +5496,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 94,
+  "n_candidates": 92,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5645,7 +5655,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 46,
+  "n_candidates": 44,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5809,7 +5819,7 @@
     ]
    }
   ],
-  "n_candidates": 143,
+  "n_candidates": 141,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5970,7 +5980,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 145,
+  "n_candidates": 143,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6133,7 +6143,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 53,
+  "n_candidates": 51,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6295,7 +6305,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 188,
+  "n_candidates": 186,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6453,7 +6463,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 36,
+  "n_candidates": 34,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6615,7 +6625,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 52,
+  "n_candidates": 50,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6780,7 +6790,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 41,
+  "n_candidates": 39,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6944,7 +6954,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 167,
+  "n_candidates": 165,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7099,7 +7109,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1437,
+  "n_candidates": 1435,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7265,7 +7275,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 745,
+  "n_candidates": 743,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7420,7 +7430,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 210,
+  "n_candidates": 208,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7762,7 +7772,7 @@
     ]
    }
   ],
-  "n_candidates": 1466,
+  "n_candidates": 1464,
   "unmet_needs": [
    "childcare",
    "legal_help",
@@ -7932,7 +7942,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 652,
+  "n_candidates": 650,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8257,7 +8267,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1467,
+  "n_candidates": 1465,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8442,7 +8452,7 @@
     ]
    }
   ],
-  "n_candidates": 1505,
+  "n_candidates": 1503,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8616,7 +8626,7 @@
     ]
    }
   ],
-  "n_candidates": 1397,
+  "n_candidates": 1395,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8781,7 +8791,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1414,
+  "n_candidates": 1412,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8939,7 +8949,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1433,
+  "n_candidates": 1431,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9457,7 +9467,7 @@
     ]
    }
   ],
-  "n_candidates": 1440,
+  "n_candidates": 1438,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9785,7 +9795,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1337,
+  "n_candidates": 1335,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9943,7 +9953,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1417,
+  "n_candidates": 1415,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10106,7 +10116,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1470,
+  "n_candidates": 1468,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10266,7 +10276,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1515,
+  "n_candidates": 1513,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10432,7 +10442,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1441,
+  "n_candidates": 1439,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10788,7 +10798,7 @@
     ]
    }
   ],
-  "n_candidates": 788,
+  "n_candidates": 786,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10942,7 +10952,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 659,
+  "n_candidates": 657,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11115,7 +11125,7 @@
     ]
    }
   ],
-  "n_candidates": 525,
+  "n_candidates": 523,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11273,7 +11283,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 543,
+  "n_candidates": 541,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11491,46 +11501,48 @@
     "score": 161.4
    },
    {
-    "service_id": "curated:f7a9faccd3b3",
-    "name": "Apple Health breast pump coverage (pregnancy services)",
-    "org": "Washington State Health Care Authority",
-    "sector": "government",
+    "service_id": "doh_wic_clinics:78",
+    "name": "MultiCare HS-Eatonville",
+    "org": "MultiCare Health Systems",
+    "sector": null,
     "why": "you asked for help with baby supplies",
     "needs_met": [
-     "baby_supplies"
+     "baby_supplies",
+     "food"
     ],
     "needs_met_directly": [
-     "baby_supplies"
+     "food"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "exact",
     "distance_note": null,
     "modality": [
-     "virtual"
+     "in_person"
     ],
-    "address": null,
-    "phone": null,
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
+    "address": "205 Center St W, Eatonville",
+    "phone": "(253) 848-0490",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "source_name": "Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "score": 141.4
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 160.0
    },
    {
     "service_id": "hca_nemt_brokers:de38b793164d",
@@ -11578,13 +11590,15 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 337,
+  "n_candidates": 335,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
    "known_gap": [],
-   "warn": []
+   "warn": [
+    "baby_supplies met only by a hotline or navigator"
+   ]
   }
  },
  {
@@ -11737,7 +11751,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 890,
+  "n_candidates": 888,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11895,7 +11909,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1121,
+  "n_candidates": 1119,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11920,48 +11934,6 @@
   ],
   "needs_screened": [],
   "top": [
-   {
-    "service_id": "curated:f7a9faccd3b3",
-    "name": "Apple Health breast pump coverage (pregnancy services)",
-    "org": "Washington State Health Care Authority",
-    "sector": "government",
-    "why": "you asked for help with baby supplies",
-    "needs_met": [
-     "baby_supplies"
-    ],
-    "needs_met_directly": [
-     "baby_supplies"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "virtual"
-    ],
-    "address": null,
-    "phone": null,
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "source_name": "Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "score": 141.4
-   },
    {
     "service_id": "statewide_lines:6e8e5d662284",
     "name": "Paid Family and Medical Leave customer care",
@@ -12008,6 +11980,46 @@
     "source_url": "https://paidleave.wa.gov/get-help/",
     "source_name": "Hand-checked entry from https://paidleave.wa.gov/get-help/",
     "score": 137.9
+   },
+   {
+    "service_id": "curated:d84d3aa0503f",
+    "name": "Babies of Homelessness diaper delivery",
+    "org": "Babies of Homelessness",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
+    "needs_met": [
+     "baby_supplies"
+    ],
+    "needs_met_directly": [
+     "baby_supplies"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [],
+    "address": null,
+    "phone": "(866) 442-6443",
+    "url": "https://babiesofhomelessness.org/need-diapers/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://babiesofhomelessness.org/need-diapers/",
+    "source_name": "Hand-checked entry from https://babiesofhomelessness.org/need-diapers/",
+    "score": 126.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-012833",
@@ -12067,7 +12079,7 @@
     ]
    }
   ],
-  "n_candidates": 324,
+  "n_candidates": 322,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -12386,7 +12398,7 @@
     ]
    }
   ],
-  "n_candidates": 415,
+  "n_candidates": 413,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -12552,7 +12564,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 267,
+  "n_candidates": 265,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -12733,7 +12745,7 @@
     ]
    }
   ],
-  "n_candidates": 267,
+  "n_candidates": 265,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -12895,7 +12907,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 277,
+  "n_candidates": 275,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13056,7 +13068,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 157,
+  "n_candidates": 155,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13214,7 +13226,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 161,
+  "n_candidates": 159,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13379,7 +13391,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 159,
+  "n_candidates": 157,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13700,7 +13712,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 236,
+  "n_candidates": 234,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14054,7 +14066,7 @@
     ]
    }
   ],
-  "n_candidates": 976,
+  "n_candidates": 974,
   "unmet_needs": [
    "baby_supplies",
    "legal_help"
@@ -14216,7 +14228,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 205,
+  "n_candidates": 203,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14378,7 +14390,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 211,
+  "n_candidates": 209,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14551,7 +14563,7 @@
     ]
    }
   ],
-  "n_candidates": 68,
+  "n_candidates": 66,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14720,7 +14732,7 @@
     ]
    }
   ],
-  "n_candidates": 121,
+  "n_candidates": 119,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14884,7 +14896,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 135,
+  "n_candidates": 133,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15045,7 +15057,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 103,
+  "n_candidates": 101,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15209,7 +15221,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 190,
+  "n_candidates": 188,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15368,7 +15380,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 73,
+  "n_candidates": 71,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15527,7 +15539,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 73,
+  "n_candidates": 71,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15596,79 +15608,36 @@
     "score": 143.2
    },
    {
-    "service_id": "curated:f7a9faccd3b3",
-    "name": "Apple Health breast pump coverage (pregnancy services)",
-    "org": "Washington State Health Care Authority",
-    "sector": "government",
-    "why": "you asked for help with baby supplies",
+    "service_id": "curated:bdfc561e97bc",
+    "name": "Help Me Grow Washington Hotline",
+    "org": "WithinReach",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
     "needs_met": [
-     "baby_supplies"
+     "baby_supplies",
+     "child_health",
+     "food",
+     "health_coverage",
+     "money"
     ],
-    "needs_met_directly": [
-     "baby_supplies"
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now",
+     "wic: eligible_now",
+     "basic_food: eligible_now"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "virtual"
+     "phone"
     ],
     "address": null,
-    "phone": null,
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
+    "phone": "(800) 322-2588",
+    "url": "https://helpmegrowwa.org/hotline",
     "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "source_name": "Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/pregnancy-services",
-    "score": 141.4
-   },
-   {
-    "service_id": "dshs_cso:14d94b201154",
-    "name": "Kelso Community Services Office",
-    "org": "WA DSHS",
-    "sector": "government",
-    "why": "you qualify for help with food, money; free",
-    "needs_met": [
-     "food",
-     "money"
-    ],
-    "needs_met_directly": [
-     "food",
-     "money"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "tanf: likely_fit",
-     "pregnant_women_assistance: not_eligible",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": 0.2,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person",
-     "phone",
-     "virtual"
-    ],
-    "address": "711 Vine St, Kelso",
-    "phone": "(877) 501-2233",
-    "url": "https://www.washingtonconnection.org/home/",
-    "hours": "Mon-Fri 8:00am-5:00pm",
     "access_mode": null,
     "cost": "free",
     "access_badges": [
@@ -15683,19 +15652,64 @@
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://www.dshs.wa.gov/office-locations",
-    "source_name": "DSHS Community Services Office locations",
-    "score": 97.5
+    "source_url": "https://helpmegrowwa.org/hotline",
+    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
+    "score": 157.9
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 89.3
    }
   ],
   "excluded": [],
-  "n_candidates": 72,
+  "n_candidates": 70,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
    "known_gap": [],
-   "warn": []
+   "warn": [
+    "baby_supplies met only by a hotline or navigator"
+   ]
   }
  },
  {
@@ -15853,7 +15867,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 75,
+  "n_candidates": 73,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16016,7 +16030,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 43,
+  "n_candidates": 41,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16186,7 +16200,7 @@
     ]
    }
   ],
-  "n_candidates": 71,
+  "n_candidates": 69,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16498,7 +16512,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1461,
+  "n_candidates": 1459,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16665,7 +16679,7 @@
     ]
    }
   ],
-  "n_candidates": 1414,
+  "n_candidates": 1412,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16831,7 +16845,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1122,
+  "n_candidates": 1120,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16987,7 +17001,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 265,
+  "n_candidates": 263,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17149,7 +17163,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1476,
+  "n_candidates": 1474,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17310,7 +17324,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1428,
+  "n_candidates": 1426,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17477,7 +17491,7 @@
     ]
    }
   ],
-  "n_candidates": 265,
+  "n_candidates": 263,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17642,7 +17656,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1417,
+  "n_candidates": 1415,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17807,7 +17821,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 271,
+  "n_candidates": 269,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17972,7 +17986,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 209,
+  "n_candidates": 207,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18282,7 +18296,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 616,
+  "n_candidates": 614,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18446,7 +18460,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 183,
+  "n_candidates": 181,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18606,7 +18620,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 139,
+  "n_candidates": 137,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18775,7 +18789,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 266,
+  "n_candidates": 264,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19099,7 +19113,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 933,
+  "n_candidates": 931,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19262,7 +19276,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 86,
+  "n_candidates": 84,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19432,7 +19446,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 65,
+  "n_candidates": 63,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19612,7 +19626,7 @@
     ]
    }
   ],
-  "n_candidates": 75,
+  "n_candidates": 73,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19782,7 +19796,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 47,
+  "n_candidates": 45,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19945,7 +19959,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1463,
+  "n_candidates": 1461,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20108,7 +20122,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 272,
+  "n_candidates": 270,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20268,7 +20282,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 148,
+  "n_candidates": 146,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20425,7 +20439,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 60,
+  "n_candidates": 58,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20599,7 +20613,7 @@
     ]
    }
   ],
-  "n_candidates": 77,
+  "n_candidates": 75,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20754,7 +20768,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 656,
+  "n_candidates": 654,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20937,7 +20951,7 @@
     ]
    }
   ],
-  "n_candidates": 42,
+  "n_candidates": 40,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -21097,7 +21111,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 73,
+  "n_candidates": 71,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -21252,7 +21266,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 46,
+  "n_candidates": 44,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -21419,7 +21433,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 893,
+  "n_candidates": 891,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -21583,7 +21597,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 181,
+  "n_candidates": 179,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -21746,7 +21760,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 152,
+  "n_candidates": 150,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -21909,7 +21923,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 46,
+  "n_candidates": 44,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22072,7 +22086,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 143,
+  "n_candidates": 141,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22259,7 +22273,7 @@
     ]
    }
   ],
-  "n_candidates": 130,
+  "n_candidates": 128,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22421,7 +22435,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 272,
+  "n_candidates": 270,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22590,7 +22604,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 211,
+  "n_candidates": 209,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22751,7 +22765,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 177,
+  "n_candidates": 175,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22915,7 +22929,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 162,
+  "n_candidates": 160,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23080,7 +23094,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 74,
+  "n_candidates": 72,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23249,7 +23263,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 44,
+  "n_candidates": 42,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23414,7 +23428,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 261,
+  "n_candidates": 259,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23577,7 +23591,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1515,
+  "n_candidates": 1513,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23742,7 +23756,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 67,
+  "n_candidates": 65,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23904,7 +23918,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 119,
+  "n_candidates": 117,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24058,7 +24072,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 34,
+  "n_candidates": 32,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24222,7 +24236,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 82,
+  "n_candidates": 80,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24384,7 +24398,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 53,
+  "n_candidates": 51,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24541,7 +24555,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 61,
+  "n_candidates": 59,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24705,7 +24719,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 268,
+  "n_candidates": 266,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24868,7 +24882,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 821,
+  "n_candidates": 819,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25029,7 +25043,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 268,
+  "n_candidates": 266,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25192,7 +25206,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 169,
+  "n_candidates": 167,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25354,7 +25368,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 72,
+  "n_candidates": 70,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25516,7 +25530,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 75,
+  "n_candidates": 73,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25674,7 +25688,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1482,
+  "n_candidates": 1480,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25840,7 +25854,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 70,
+  "n_candidates": 68,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26004,7 +26018,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 209,
+  "n_candidates": 207,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26168,7 +26182,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 70,
+  "n_candidates": 68,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26327,7 +26341,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 168,
+  "n_candidates": 166,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26489,7 +26503,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 53,
+  "n_candidates": 51,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26653,7 +26667,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 68,
+  "n_candidates": 66,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26817,7 +26831,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1463,
+  "n_candidates": 1461,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26981,7 +26995,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1454,
+  "n_candidates": 1452,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -27151,7 +27165,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 67,
+  "n_candidates": 65,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -27314,7 +27328,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 41,
+  "n_candidates": 39,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -27476,7 +27490,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 52,
+  "n_candidates": 50,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -27640,7 +27654,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 272,
+  "n_candidates": 270,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -27796,7 +27810,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 85,
+  "n_candidates": 83,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -27960,7 +27974,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 822,
+  "n_candidates": 820,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28115,7 +28129,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 122,
+  "n_candidates": 120,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28277,7 +28291,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 262,
+  "n_candidates": 260,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28439,7 +28453,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 47,
+  "n_candidates": 45,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28602,7 +28616,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1471,
+  "n_candidates": 1469,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28765,7 +28779,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 74,
+  "n_candidates": 72,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28928,7 +28942,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 267,
+  "n_candidates": 265,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29092,7 +29106,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 159,
+  "n_candidates": 157,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29252,7 +29266,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 615,
+  "n_candidates": 613,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29270,52 +29284,51 @@
   "travel_limit_km": 40,
   "language": "English",
   "needs_asked": [
-   "baby_supplies"
+   "car_seat"
   ],
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:8bf008c748fc",
-    "name": "Bellingham Food Bank Drive Thru (diapers and formula)",
-    "org": "Bellingham Food Bank",
-    "sector": "nonprofit",
-    "why": "you asked for help with baby supplies",
+    "service_id": "curated:54cd67a601b6",
+    "name": "Washington Child Passenger Safety Program: find a car seat inspection station",
+    "org": "Washington Traffic Safety Commission",
+    "sector": "government",
+    "why": "you asked for help with car seat",
     "needs_met": [
-     "baby_supplies",
-     "food"
+     "car_seat"
     ],
     "needs_met_directly": [
-     "baby_supplies",
-     "food"
+     "car_seat"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "1824 Ellis St, Bellingham",
-    "phone": "(360) 676-0392",
-    "url": "https://www.bellinghamfoodbank.org/get-food",
-    "hours": "Tuesday 3:30-6:30 PM",
-    "access_mode": "appointment",
+    "address": null,
+    "phone": "(360) 725-9860",
+    "url": "https://www.wacarseats.com/",
+    "hours": null,
+    "access_mode": null,
     "cost": null,
     "access_badges": [
-     "Evening or weekend hours"
+     "Can start by phone"
     ],
     "burden_score": 14,
     "access_unknown": [
+     "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
-     "no_waitlist",
-     "phone_option"
+     "evening_weekend",
+     "no_waitlist"
     ],
-    "source_url": "https://www.bellinghamfoodbank.org/get-food",
-    "source_name": "Hand-checked entry from https://www.bellinghamfoodbank.org/get-food",
-    "score": 151.4
+    "source_url": "https://www.wacarseats.com/",
+    "source_name": "Hand-checked entry from https://www.wacarseats.com/",
+    "score": 141.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-012801",
@@ -29416,7 +29429,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 169,
+  "n_candidates": 168,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29579,7 +29592,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 578,
+  "n_candidates": 576,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29743,7 +29756,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 653,
+  "n_candidates": 651,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29907,7 +29920,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 206,
+  "n_candidates": 204,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30061,7 +30074,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 338,
+  "n_candidates": 336,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -30229,7 +30242,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 492,
+  "n_candidates": 490,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30391,7 +30404,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 159,
+  "n_candidates": 157,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30551,7 +30564,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 931,
+  "n_candidates": 929,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30715,7 +30728,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1457,
+  "n_candidates": 1455,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30879,7 +30892,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 821,
+  "n_candidates": 819,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31039,7 +31052,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 73,
+  "n_candidates": 71,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31193,7 +31206,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 30,
+  "n_candidates": 28,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31362,7 +31375,7 @@
     ]
    }
   ],
-  "n_candidates": 60,
+  "n_candidates": 58,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31519,7 +31532,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 46,
+  "n_candidates": 44,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {

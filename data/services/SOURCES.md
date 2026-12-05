@@ -149,3 +149,17 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [Commerce eviction rent assistance county list](https://www.commerce.wa.gov/) | Lists found are from the COVID-era program that ended; current page sends people to 2-1-1, which we do not use. |
 | [LifeStance and Psychology Today autism groups (Spokane)]() | Therapist-run groups found only on commercial directories; no page of the group's own to check. |
 | [Washington Autism Alliance provider directory](https://washingtonautismalliance.org/resources/business-providers/) | Third-party directory of private providers; not used as a source. |
+| [Kittitas County Fire District 7 free smoke alarms](https://www.kcfd7.org/free-smoke-alarms-available) | Page only points to Red Cross smoke alarm requests, which are paused; no program of its own to check. |
+| [Kennewick Fire smoke alarm battery help]() | Battery replacement for existing alarms only, through the paused Red Cross program; not a free-alarm program. |
+| [Winfield Foley Fire Protection District smoke detectors]() | In Missouri, not Washington. |
+| [Everett Fire, South County Fire, Clark-Cowlitz Fire Rescue (ccfd6) and Red Cross Northwest smoke alarm pages]() | Blocked (403), not found (404) or timed out at fetch time; nothing to quote. |
+| [Puget Sound Fire (Kent) smoke alarms](https://www.pugetsoundfire.org/) | No smoke alarm program page found; Kent stays a known gap. |
+| [Grays Harbor diaper network news story]() | A 2024 news article naming staff, not a current program page. |
+| [Rural Resources Community Action employment and training]() | Page does not say which counties it serves; not added. |
+| [Palouse Resource Guide and Washington Autism Alliance (autistic adults near Pullman and Wenatchee)]() | Directories, not service pages; no autistic adult service with its own checkable page found near Pullman or Wenatchee. |
+| [ADWAS (Deaf survivors)](https://www.adwas.org/) | Already covered by the DSHS domestic violence program list; it is survivor services only, not general emotional support in ASL. |
+| [DOH lead program pages, DOH diabetes pages, DOH birth certificates, DCS office list node, BFHD car seats, Digital Navigator program]() | Not found (404) or blocked at fetch time; nothing to quote. |
+| [USDA, People for People, Mt Adams Transportation, Skamania County, Orcas Island pages]() | Blocked by robots.txt, DNS failure or not found at fetch time. |
+| [WorkSource office list (PDF) and Parent Support newsletter (PDF)]() | PDF only, which our quote checker cannot read. |
+| [Seattle Fire smoke alarm program]() | Limited to low-income homeowners 65 and older; still left out as in earlier rounds. |
+| [Pregnant and Parenting Women Case Management (PCAP) site list]() | No current HTML page listing sites to check; not added. |

@@ -1,0 +1,100 @@
+{
+ "id": "AMB-03",
+ "title": "New pregnancy, alone, missed visit for no ride",
+ "tests": [
+  "English",
+  "first pregnancy",
+  "due date from LMP",
+  "uninsured"
+ ],
+ "place": "Spokane (Northeast)",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: So the test was positive. How are you feeling about that?",
+  "P: Honestly kind of freaked out. I'm 24, it wasn't planned. But I think I want to keep it.",
+  "C: Okay. Your last period was around the end of September?",
+  "P: September 26th, I think.",
+  "C: That puts you at about ten weeks. Do you have insurance?",
+  "P: No. I work at a grocery store, like 25 hours a week, I'm not on their plan. I make maybe 1,600 a month.",
+  "C: Anyone else at home?",
+  "P: Just me. My boyfriend isn't really in the picture.",
+  "C: First pregnancy?",
+  "P: Yeah.",
+  "C: How did you get here today?",
+  "P: My friend drove me. I don't have a car. I missed my last appointment because the bus didn't come.",
+  "C: We can help with that. What would help most right now?",
+  "P: Insurance, for sure. And getting to appointments. I can't keep asking my friend."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "health_coverage",
+    "transportation"
+   ],
+   "quote": "Insurance, for sure. And getting to appointments."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "So the test was positive."
+  },
+  "due_date": {
+   "value": "2027-07-03",
+   "quote": "September 26th, I think.",
+   "note": "LMP + 280 days."
+  },
+  "adults_in_household": {
+   "value": 1,
+   "quote": "Just me."
+  },
+  "children_ages": {
+   "value": "none",
+   "quote": "Just me.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "income_earned_monthly": {
+   "value": 1600,
+   "quote": "I make maybe 1,600 a month."
+  },
+  "transport_barrier": {
+   "value": "yes",
+   "quote": "I missed my last appointment because the bus didn't come."
+  },
+  "insurance": {
+   "value": "none",
+   "quote": "No. I work at a grocery store"
+  },
+  "employment": {
+   "value": "part_time",
+   "quote": "like 25 hours a week"
+  },
+  "hours_worked_last_12mo": {
+   "value": "not stated",
+   "accept": [
+    1300
+   ],
+   "note": "Weekly hours given, but not how long she's worked there."
+  },
+  "first_pregnancy": {
+   "value": "yes",
+   "quote": "First pregnancy?"
+  },
+  "age": {
+   "value": 24,
+   "quote": "I'm 24"
+  },
+  "transport": {
+   "value": "public_transit",
+   "quote": "the bus didn't come",
+   "accept": [
+    "rideshare"
+   ]
+  }
+ }
+}

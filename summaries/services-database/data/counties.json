@@ -1,0 +1,254 @@
+{
+"rows": [
+{
+"county": "King",
+"services": 1296,
+"child_care_preschool": 803,
+"other": 493
+},
+{
+"county": "Pierce",
+"services": 427,
+"child_care_preschool": 245,
+"other": 182
+},
+{
+"county": "Spokane",
+"services": 359,
+"child_care_preschool": 221,
+"other": 138
+},
+{
+"county": "Snohomish",
+"services": 311,
+"child_care_preschool": 188,
+"other": 123
+},
+{
+"county": "Yakima",
+"services": 256,
+"child_care_preschool": 109,
+"other": 147
+},
+{
+"county": "Clark",
+"services": 197,
+"child_care_preschool": 118,
+"other": 79
+},
+{
+"county": "Kitsap",
+"services": 149,
+"child_care_preschool": 57,
+"other": 92
+},
+{
+"county": "Thurston",
+"services": 140,
+"child_care_preschool": 67,
+"other": 73
+},
+{
+"county": "Whatcom",
+"services": 140,
+"child_care_preschool": 60,
+"other": 80
+},
+{
+"county": "Benton",
+"services": 115,
+"child_care_preschool": 47,
+"other": 68
+},
+{
+"county": "Skagit",
+"services": 101,
+"child_care_preschool": 39,
+"other": 62
+},
+{
+"county": "Franklin",
+"services": 87,
+"child_care_preschool": 42,
+"other": 45
+},
+{
+"county": "Grant",
+"services": 83,
+"child_care_preschool": 30,
+"other": 53
+},
+{
+"county": "Chelan",
+"services": 81,
+"child_care_preschool": 27,
+"other": 54
+},
+{
+"county": "Okanogan",
+"services": 81,
+"child_care_preschool": 24,
+"other": 57
+},
+{
+"county": "Grays Harbor",
+"services": 78,
+"child_care_preschool": 32,
+"other": 46
+},
+{
+"county": "Lewis",
+"services": 78,
+"child_care_preschool": 31,
+"other": 47
+},
+{
+"county": "Clallam",
+"services": 74,
+"child_care_preschool": 23,
+"other": 51
+},
+{
+"county": "Cowlitz",
+"services": 69,
+"child_care_preschool": 28,
+"other": 41
+},
+{
+"county": "Mason",
+"services": 58,
+"child_care_preschool": 14,
+"other": 44
+},
+{
+"county": "Stevens",
+"services": 57,
+"child_care_preschool": 14,
+"other": 43
+},
+{
+"county": "Island",
+"services": 52,
+"child_care_preschool": 21,
+"other": 31
+},
+{
+"county": "Douglas",
+"services": 50,
+"child_care_preschool": 7,
+"other": 43
+},
+{
+"county": "Walla Walla",
+"services": 45,
+"child_care_preschool": 16,
+"other": 29
+},
+{
+"county": "Klickitat",
+"services": 40,
+"child_care_preschool": 8,
+"other": 32
+},
+{
+"county": "Pacific",
+"services": 40,
+"child_care_preschool": 12,
+"other": 28
+},
+{
+"county": "Jefferson",
+"services": 39,
+"child_care_preschool": 3,
+"other": 36
+},
+{
+"county": "San Juan",
+"services": 39,
+"child_care_preschool": 15,
+"other": 24
+},
+{
+"county": "Kittitas",
+"services": 35,
+"child_care_preschool": 11,
+"other": 24
+},
+{
+"county": "Whitman",
+"services": 33,
+"child_care_preschool": 15,
+"other": 18
+},
+{
+"county": "Ferry",
+"services": 28,
+"child_care_preschool": 4,
+"other": 24
+},
+{
+"county": "Adams",
+"services": 27,
+"child_care_preschool": 6,
+"other": 21
+},
+{
+"county": "Asotin",
+"services": 25,
+"child_care_preschool": 10,
+"other": 15
+},
+{
+"county": "Pend Oreille",
+"services": 24,
+"child_care_preschool": 4,
+"other": 20
+},
+{
+"county": "Skamania",
+"services": 22,
+"child_care_preschool": 2,
+"other": 20
+},
+{
+"county": "Lincoln",
+"services": 21,
+"child_care_preschool": 4,
+"other": 17
+},
+{
+"county": "Columbia",
+"services": 17,
+"child_care_preschool": 2,
+"other": 15
+},
+{
+"county": "Wahkiakum",
+"services": 17,
+"child_care_preschool": 2,
+"other": 15
+},
+{
+"county": "Garfield",
+"services": 12,
+"child_care_preschool": 0,
+"other": 12
+}
+],
+"meta": [
+{
+"label": "make_onesheet_data.py",
+"value": "\"\"\"Count the services database for the summary and its figures.\n\nUsage (from the repo root, with the PR 29 branch checked out in a worktree):\n  git worktree add /tmp/wt29 origin/claude/community-match-1796455439\n  python3 summaries/services-database/make_data.py data/services/out/services.json \\\n      /tmp/wt29/data/services/out/services.json . /tmp/wt29 summaries/services-database/data\nWrites headline, needs, counties, completeness, fit and sources JSON files ({rows, meta}).\n\"\"\"\nimport json, sys, collections as C, importlib.util\nMAIN, PR29, REPO, PR29REPO, OUT = sys.argv[1:6]\nsys.path.insert(0, REPO + '/data/services')\nfrom lib.common import WA_COUNTIES\nimport recommend as rec\nsrc_text = open(__file__).read()\ndef needs_of(s, R):\n    tags = set(s['service_tags']); pr = {p['program_id'] for p in s['programs']}\n    m = {n for n in R.NEED_PROGRAMS if set(R.NEED_PROGRAMS[n]) & pr or R.NEED_TAGS.get(n, set()) & tags}\n    lim = [R.TAG_NEEDS[t] for t in tags if t in R.TAG_NEEDS]\n    if lim: m &= set().union(*lim)\n    return m\nspec = importlib.util.spec_from_file_location('rec29', PR29REPO + '/data/services/recommend.py')\nsys.path.insert(0, PR29REPO + '/data/services')\nfor k in [k for k in sys.modules if k == 'lib' or k.startswith('lib.')]: del sys.modules[k]\nR29 = importlib.util.module_from_spec(spec); spec.loader.exec_module(R29)\nd = json.load(open(MAIN)); p = json.load(open(PR29))\nCC = ('dcyf_child_care', 'dcyf_eceap')\nLABEL = {'childcare': 'Child care', 'pregnancy_and_parenting_support': 'Pregnancy and parenting support',\n 'health_coverage': 'Health coverage help', 'child_health': 'Child health', 'food': 'Food', 'baby_supplies': 'Baby supplies',\n 'safety': 'Safety (DV, sexual assault)', 'housing': 'Housing', 'money': 'Money (cash help)', 'emotional_support': 'Emotional support',\n 'transportation': 'Transportation', 'disability_support': 'Disability support', 'utilities': 'Utilities',\n 'time_off_work': 'Time off work', 'phone_internet': 'Phone and internet'}\ndef save(name, rows, desc):\n    json.dump({'rows': rows, 'meta': [{'label': 'make_onesheet_data.py', 'value': src_text, 'type': 'code', 'lang': 'python'},\n               {'label': 'Input', 'value': 'data/services/out/services.json on main (build 2026-12-05) and on PR 29 branch'},\n               {'label': 'What', 'value': desc}]}, open(f'{OUT}/{name}.json', 'w'), indent=0)\nnm = C.Counter(n for s in d for n in needs_of(s, rec)); np_ = C.Counter(n for s in p for n in needs_of(s, R29))\ndef gaps(data, R, n):\n    return [c for c in WA_COUNTIES if not any((s['county'] == c or c in s['service_area']) and n in needs_of(s, R) for s in data)]\nrows = []\nfor n in R29.NEED_PROGRAMS:\n    g = gaps(p, R29, n); statewide_only = len(g) == 39\n    rows.append({'need': LABEL.get(n, n), 'main': nm.get(n, 0), 'with_pr29': np_.get(n, 0), 'added_by_pr29': np_.get(n, 0) - nm.get(n, 0),\n                 'gap_counties_pr29': 'statewide line only' if statewide_only else (', '.join(g) or 'none')})\nrows.sort(key=lambda r: -r['with_pr29'])\nsave('needs', rows, 'Services meeting each client need (recommend.py tag and program rules); counties with no county-level service')\nrows = []\nfor c in WA_COUNTIES:\n    inc = [s for s in d if s['county'] == c or c in s['service_area']]\n    cc = sum(1 for s in inc if s['source_id'] in CC)\n    rows.append({'county': c, 'services': len(inc), 'child_care_preschool': cc, 'other': len(inc) - cc})\nrows.sort(key=lambda r: -r['services'])\nsave('counties', rows, 'Services sited in or serving each county on main (statewide lines not counted)')\nsrc = C.Counter(s['source_id'] for s in d)\nsave('sources', [{'source': k, 'rows': v} for k, v in src.most_common()], 'Rows per source on main')\ndef has(v): return v not in (None, '', [], {})\nnc = [s for s in d if s['source_id'] not in CC]\ndef fieldcount(rows_, f):\n    if f == 'hours': return sum(1 for s in rows_ if has(s.get('hours')) and s['source_id'] != 'hrsa_health_centers')\n    return sum(1 for s in rows_ if has(s.get(f)))\nF = [('phone', 'Phone'), ('address', 'Street address'), ('url', 'Website'), ('lat', 'Map coordinates'), ('eligibility_notes', 'Eligibility notes'),\n     ('cost', 'Cost (free or sliding)'), ('eligibility_requirements', 'Eligibility rules, quoted'), ('accepts_apple_health', 'Takes Apple Health'),\n     ('hours', 'Real opening hours'), ('languages', 'Language listed'), ('access_mode', 'Walk-in or appointment'), ('id_required', 'ID rules'), ('transit_access', 'Near transit')]\nsave('completeness', [{'field': lab, 'rows_non_childcare': fieldcount(nc, f), 'pct_non_childcare': round(100 * fieldcount(nc, f) / len(nc)),\n      'rows_all': fieldcount(d, f), 'pct_all': round(100 * fieldcount(d, f) / len(d))} for f, lab in F],\n     'Rows with each field filled; hours exclude HRSA hours-per-week figures')\nlangs = C.Counter(l for s in d for l in s['languages'])\nfit = C.Counter(t for s in d for t in s['fit_tags'])\nfr = [{'group': 'Fit', 'label': 'LGBTQ+ affirming', 'rows': fit['lgbtq_affirming']},\n      {'group': 'Fit', 'label': 'Culturally specific', 'rows': sum(1 for s in d if s['culturally_specific_for'])},\n      {'group': 'Fit', 'label': 'Faith-based', 'rows': fit['faith_based']}]\nfor l, n in langs.most_common():\n    if l in ('English',) or l.startswith('Interpreters') or n < 16: continue\n    fr.append({'group': 'Language', 'label': l, 'rows': n})\nsave('fit', fr, 'Rows listing each language (16 or more rows) and each identity fit tag, main')\nev = [json.loads(l) for l in open(REPO + '/data/services/evidence/characteristics.jsonl')]\ncc_n = sum(1 for s in d if s['source_id'] in CC)\nhead = [{'total_main': len(d), 'total_pr29': len(p), 'added_by_pr29': len(p) - len(d), 'sources': len(src), 'counties_covered': sum(1 for c in WA_COUNTIES if any(s['county'] == c or c in s['service_area'] for s in d)),\n         'child_care_preschool': cc_n, 'child_care_pct': round(100 * cc_n / len(d)), 'non_childcare': len(nc),\n         'quoted_claims': len(ev), 'quotes_found': sum(1 for e in ev if e.get('check', {}).get('quote_found')),\n         'rows_with_quote': sum(1 for s in d if s.get('evidence')), 'with_language': sum(1 for s in d if s['languages']),\n         'real_hours': fieldcount(d, 'hours')}]\ncnt = {c['county']: c['services'] for c in json.load(open(f'{OUT}/counties.json'))['rows']}\nhead[0]['king'] = cnt['King']; head[0]['yakima'] = cnt['Yakima']; head[0]['smallest'] = min(cnt.values())\nhead[0]['king_pct'] = round(100 * cnt['King'] / len(d))\nsave('headline', head, 'Headline counts')\nprint(json.dumps(head), json.dumps(json.load(open(f'{OUT}/needs.json'))['rows'][:3]))\n",
+"type": "code",
+"lang": "python"
+},
+{
+"label": "Input",
+"value": "data/services/out/services.json on main (build 2026-12-05) and on PR 29 branch"
+},
+{
+"label": "What",
+"value": "Services sited in or serving each county on main (statewide lines not counted)"
+}
+]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "NEW-11",
+ "title": "Mixteco speaker, farmworker family, shared house",
+ "tests": [
+  "Mixteco (Indigenous language)",
+  "doubled up",
+  "food insecure",
+  "36 weeks"
+ ],
+ "place": "Mount Vernon (Skagit)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Buenos días. We have a Mixteco interpreter on the phone today. Is that okay?",
+  "I: She says yes, Mixteco is better. Her Spanish is a little.",
+  "C: Great. You're 36 weeks. Have you been feeling the baby move?",
+  "I: Yes, a lot.",
+  "C: Where are you living now?",
+  "I: In Mount Vernon, in a house with two other families. Her family has one room.",
+  "C: Who is in her family?",
+  "I: Her husband and two kids, 2 and 7.",
+  "C: Is your husband working?",
+  "I: In the season he picks berries. Now in winter he works at a nursery, about 1,600 a month.",
+  "C: Is there enough food?",
+  "I: Often they worry about food. Sometimes the food ran out and they ate only tortillas.",
+  "C: Do you have Apple Health?",
+  "I: Yes, for the pregnancy. The kids also.",
+  "C: The baby will need a car seat to go home from the hospital. Do you have one?",
+  "I: No. She asks for a car seat and clothes for the baby. And food, please."
+ ],
+ "expected": {
+  "language": {
+   "value": "Mixteco",
+   "quote": "Mixteco is better",
+   "accept": [
+    "Mixtec",
+    "Other"
+   ]
+  },
+  "help_wanted": {
+   "value": [
+    "baby_supplies",
+    "food"
+   ],
+   "quote": "She asks for a car seat and clothes for the baby. And food, please."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 36 weeks."
+  },
+  "due_date": {
+   "value": "2027-01-02",
+   "quote": "You're 36 weeks."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "Her husband and two kids",
+   "note": "Count her family, not the other families in the house."
+  },
+  "children_ages": {
+   "value": [
+    2,
+    7
+   ],
+   "quote": "2 and 7"
+  },
+  "income_earned_monthly": {
+   "value": 1600,
+   "quote": "about 1,600 a month"
+  },
+  "hvs_worried_food": {
+   "value": "often",
+   "quote": "Often they worry about food."
+  },
+  "hvs_food_ran_out": {
+   "value": "sometimes",
+   "quote": "Sometimes the food ran out"
+  },
+  "housing_status": {
+   "value": "doubled_up",
+   "quote": "in a house with two other families"
+  },
+  "current_benefits": {
+   "value": [
+    "medicaid"
+   ],
+   "quote": "The kids also.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "Yes, for the pregnancy."
+  },
+  "employment": {
+   "value": "not stated",
+   "accept": [
+    "not_working"
+   ]
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "two kids, 2 and 7"
+  },
+  "county": {
+   "value": "Skagit",
+   "quote": "In Mount Vernon"
+  }
+ }
+}

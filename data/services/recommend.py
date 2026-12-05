@@ -66,7 +66,7 @@ NEED_PROGRAMS = {
     "financial_strain": [], "legal_help": [], "clothing_household": [], "home_repair_safety": [],
     # Round 7: health and paperwork needs, met by service sites only
     "medications": [], "dental": [], "family_planning": [], "quit_tobacco": [], "immunizations": [],
-    "child_support": [], "id_documents": [],
+    "child_support": [], "id_documents": [], "car_seat": [], "breast_pump": [],
 }
 # Optional `home_problems` answers (Kaiser social health screener): each screens in home_repair_safety and is met
 # by these tags. Heat is also met by heating-bill help and weatherization.
@@ -76,7 +76,7 @@ HOME_PROBLEM_TAGS = {"pests": {"home_repair"}, "mold": {"home_repair"}, "water_l
 # Service tags that meet a need without any program gate.
 NEED_TAGS = {
     "food": {"food_bank", "community_fridge", "meal_program"},
-    "baby_supplies": {"diaper_bank", "baby_supplies", "car_seat", "breast_pump"},
+    "baby_supplies": {"diaper_bank", "baby_supplies"},
     "emotional_support": {"perinatal_mental_health", "peer_support", "pregnancy_loss_support"},
     "pregnancy_and_parenting_support": {"parenting_support", "prenatal_care", "midwife", "doula", "lactation",
                                         "birth_center", "pregnant_postpartum_program"},
@@ -105,12 +105,14 @@ NEED_TAGS = {
     "immunizations": {"immunization"},
     "child_support": {"child_support"},
     "id_documents": {"id_documents"},
+    "car_seat": {"car_seat"},
+    "breast_pump": {"breast_pump"},
 }
 # Sites that deliver a program the engine links to several needs still serve only these needs (a LIHEAP agency
 # pays heating bills, it does not solve housing; Lifeline is a phone/internet discount, not utility help).
 TAG_NEEDS = {"energy_assistance": {"utilities"}, "bfet": {"employment", "education"}, "tenant_rights": {"legal_help"}, "phone_internet_help": {"phone_internet"},
              "paid_leave": {"time_off_work", "money"}, "benefits_office": {"money", "food"},
-             "car_seat": {"baby_supplies"}, "breast_pump": {"baby_supplies"}, "pregnancy_loss_support": {"emotional_support"}}
+             "pregnancy_loss_support": {"emotional_support"}}
 # A benefits office is where you apply; skip programs the person already receives (current_benefits values).
 RECEIVING = {"snap": "basic_food", "tanf": "tanf"}
 # Survivor services are suggested only when the person's own answers raise safety (never as a generic match).

@@ -169,7 +169,7 @@
   }
  },
  "needs": {
-  "personas_with_any_need": 91,
+  "personas_with_any_need": 97,
   "asked_freq": {
    "childcare": 36,
    "food": 18,
@@ -177,49 +177,64 @@
    "housing": 16,
    "pregnancy_and_parenting_support": 15,
    "health_coverage": 14,
+   "home_repair_safety": 14,
    "baby_supplies": 14,
    "time_off_work": 9,
    "phone_internet": 7,
+   "social_connection": 7,
    "emotional_support": 6,
+   "legal_help": 6,
    "utilities": 6,
    "child_health": 4,
-   "transportation": 4
+   "transportation": 4,
+   "employment": 4,
+   "caregiver_support": 3,
+   "pet_care": 1
   },
   "screened_only_freq": {
+   "financial_strain": 50,
    "food": 37,
+   "home_repair_safety": 30,
+   "housing": 19,
    "emotional_support": 14,
-   "housing": 11,
-   "transportation": 5,
+   "transportation": 14,
    "child_health": 4
   },
   "help_wanted_declined": 6,
   "hvs_positive": 52,
-  "top3_with_need_match_mean": 1.7
+  "top3_with_need_match_mean": 1.77
  },
  "needs_without_any_program": {
+  "home_repair_safety": 44,
+  "financial_strain": 15,
   "childcare": 14,
   "pregnancy_and_parenting_support": 7,
   "food": 7,
+  "social_connection": 7,
+  "legal_help": 6,
+  "housing": 5,
   "health_coverage": 5,
+  "transportation": 4,
   "baby_supplies": 4,
   "time_off_work": 4,
+  "employment": 4,
   "money": 3,
-  "housing": 3,
-  "transportation": 3,
+  "caregiver_support": 3,
   "emotional_support": 2,
-  "phone_internet": 1
+  "phone_internet": 1,
+  "pet_care": 1
  },
  "follow_ups": {
-  "mean": 2.1,
+  "mean": 2.2,
   "max": 5,
   "kinds": {
    "Re-run the screening after the birth": 46,
    "Prepare Paid Family Leave claim": 26,
    "Check Apple Health approval, then apply for the programs it ": 20,
    "After-pregnancy Apple Health ends next month: check other co": 18,
-   "Check whether Housing help: county coordinated entry made co": 18,
+   "Check whether Housing help: county coordinated entry made co": 15,
    "Bonding leave window closes in 30 days": 12,
-   "Check whether Early Head Start": 12,
+   "Check whether Early Head Start": 11,
    "Add the baby to Apple Health": 10,
    "Ask about children's health needs": 8,
    "Ask about hours worked in the last year": 8,
@@ -241,10 +256,10 @@
   "children_ages": 4
  },
  "questions": {
-  "eligibility_and_needs_questions": 27,
-  "mean_asked": 15.3,
-  "min": 10,
-  "max": 18
+  "eligibility_and_needs_questions": 32,
+  "mean_asked": 19.7,
+  "min": 14,
+  "max": 23
  },
  "doubled_up": {
   "personas": 16,
@@ -263,7 +278,7 @@
    "mean_now": 6.0,
    "mean_likely": 4.1,
    "mean_actionable": 8.7,
-   "mean_follow_ups": 2.5,
+   "mean_follow_ups": 2.4,
    "wccc_good": 11,
    "housing_good": 15,
    "nemt_good": 24
@@ -273,14 +288,14 @@
    "mean_now": 3.3,
    "mean_likely": 2.3,
    "mean_actionable": 5.5,
-   "mean_follow_ups": 1.8,
+   "mean_follow_ups": 1.9,
    "wccc_good": 19,
    "housing_good": 7,
    "nemt_good": 44
   }
  },
  "needs_and_prefs_status_violations": 0,
- "needs_scramble_changed_top3": 76,
+ "needs_scramble_changed_top3": 72,
  "run2_reference": {
   "questions_mean": 10.6,
   "actionable_mean": 6.2,

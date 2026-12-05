@@ -535,17 +535,19 @@ class TestRecommend(unittest.TestCase):
         self.assertNotIn("bfet", [t["service_id"] for t in r["top"]])
 
     def test_round7_needs_and_local_only(self):
-        # New needs are met only by their own tags; car seats meet baby supplies and nothing else.
+        # New needs are met only by their own tags; a car seat program does not count as diapers or baby supplies.
         rx = site("rx", ["medication_help", "statewide"], modality=["phone", "virtual"])
         seat = site("seat", ["car_seat"])
         alarm = site("alarm", ["smoke_alarm"], attributes={"local_only_km": 8})
         far_place = site("far_place", ["food_bank"], lat=47.20, lon=-121.99, zip="98022")  # Enumclaw, ~50 km away
         services = [rx, seat, alarm, far_place]
         places = rc.Places(services)
-        r = rc.recommend(persona(help_wanted="medications;baby_supplies"), services, places)
+        r = rc.recommend(persona(help_wanted="medications;car_seat"), services, places)
         top = {t["service_id"]: t["needs_met"] for t in r["top"]}
         self.assertEqual(top.get("rx"), ["medications"])
-        self.assertEqual(top.get("seat"), ["baby_supplies"])
+        self.assertEqual(top.get("seat"), ["car_seat"])
+        r = rc.recommend(persona(help_wanted="baby_supplies"), services, places)
+        self.assertNotIn("seat", [t["service_id"] for t in r["top"]])
         # A fire district's alarm program is offered near the site, never to someone farther than its local_only_km.
         near = rc.recommend(persona(help_wanted="", home_problems="smoke_alarm"), services, places)
         self.assertIn("alarm", [t["service_id"] for t in near["top"]])

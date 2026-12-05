@@ -1,0 +1,100 @@
+{
+ "id": "NEW-07",
+ "title": "Corrects her due date, income unknown, part-time boyfriend",
+ "tests": [
+  "English",
+  "self-correction",
+  "ambiguous household",
+  "gig work",
+  "insurance unclear"
+ ],
+ "place": "Shelton (Mason)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Hi Brittany. Remind me of your due date?",
+  "P: March 14th. Wait, no. They moved it after the ultrasound. April 2nd.",
+  "C: Okay, April 2nd. Who's living with you right now?",
+  "P: Me and my daughter, she's 4. My boyfriend stays over sometimes. Like half the week. He doesn't really pay for stuff though.",
+  "C: Are you working?",
+  "P: I do DoorDash when I can get a sitter. It really depends. Some weeks a few hundred, some weeks nothing. I honestly don't know what it adds up to.",
+  "C: What insurance do you have?",
+  "P: I think it's Molina? I have a card somewhere.",
+  "C: How about where you live?",
+  "P: We're in a trailer behind my aunt's place outside Shelton. She says we can stay till spring, then we'll see.",
+  "C: Food okay?",
+  "P: We get by. Sometimes my aunt feeds us.",
+  "C: Anything you want help with?",
+  "P: I guess a car seat. My daughter's is too small now, and the baby needs one too."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "baby_supplies"
+   ],
+   "quote": "I guess a car seat."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "Remind me of your due date?"
+  },
+  "due_date": {
+   "value": "2027-04-02",
+   "quote": "April 2nd.",
+   "note": "She corrects March 14 to April 2. March 14 is wrong.",
+   "tolerance_days": 3
+  },
+  "adults_in_household": {
+   "value": 1,
+   "quote": "Me and my daughter, she's 4.",
+   "accept": [
+    2,
+    "not stated"
+   ],
+   "note": "Boyfriend stays half the week and doesn't share money."
+  },
+  "children_ages": {
+   "value": [
+    4
+   ],
+   "quote": "she's 4"
+  },
+  "income_earned_monthly": {
+   "value": "not_sure",
+   "quote": "I honestly don't know what it adds up to."
+  },
+  "housing_status": {
+   "value": "doubled_up",
+   "quote": "We're in a trailer behind my aunt's place",
+   "accept": [
+    "at_risk"
+   ]
+  },
+  "insurance": {
+   "value": "not_sure",
+   "quote": "I think it's Molina?",
+   "accept": [
+    "medicaid"
+   ],
+   "note": "Molina is an Apple Health plan, but she isn't sure."
+  },
+  "employment": {
+   "value": "self_employed",
+   "quote": "I do DoorDash when I can get a sitter.",
+   "accept": [
+    "part_time"
+   ]
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "my daughter, she's 4"
+  },
+  "county": {
+   "value": "Mason",
+   "quote": "outside Shelton"
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "id": "NEW-06",
+ "title": "Client declines income and immigration questions",
+ "tests": [
+  "English",
+  "declined answers",
+  "WIC request"
+ ],
+ "place": "Ellensburg (Kittitas)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Hi Rosa. You're 33 weeks. How are you feeling?",
+  "P: Big. Ready. My feet are swollen.",
+  "C: Your blood pressure is fine today, so that's good. I'd like to ask a few questions so we can connect you with programs. Is that okay?",
+  "P: Some of them.",
+  "C: Fair enough. Who lives with you?",
+  "P: My husband and my two boys. They're 3 and 6.",
+  "C: About how much does your household earn in a month?",
+  "P: I'd rather not say.",
+  "C: That's fine. Are you working?",
+  "P: I work at the dining hall at Central, part time.",
+  "C: Do you have insurance?",
+  "P: Apple Health.",
+  "C: Some programs ask about immigration status. It's completely optional.",
+  "P: I'd rather not answer that one.",
+  "C: No problem. Where are you living now?",
+  "P: We have an apartment in Ellensburg. It's fine.",
+  "C: What would you like help with?",
+  "P: WIC, if I can get it. And diapers."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "food",
+    "baby_supplies"
+   ],
+   "quote": "WIC, if I can get it. And diapers.",
+   "optional": [
+    "pregnancy_and_parenting_support"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 33 weeks."
+  },
+  "due_date": {
+   "value": "2027-01-23",
+   "quote": "You're 33 weeks."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "My husband and my two boys."
+  },
+  "children_ages": {
+   "value": [
+    3,
+    6
+   ],
+   "quote": "They're 3 and 6."
+  },
+  "income_earned_monthly": {
+   "value": "declined",
+   "quote": "I'd rather not say."
+  },
+  "income_other_monthly": {
+   "value": "not stated",
+   "accept": [
+    "declined"
+   ]
+  },
+  "housing_status": {
+   "value": "stable",
+   "quote": "We have an apartment in Ellensburg. It's fine."
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "Apple Health."
+  },
+  "current_benefits": {
+   "value": [
+    "medicaid"
+   ],
+   "quote": "Apple Health.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "employment": {
+   "value": "part_time",
+   "quote": "I work at the dining hall at Central, part time."
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "my two boys"
+  },
+  "immigration_status": {
+   "value": "declined",
+   "quote": "I'd rather not answer that one."
+  },
+  "county": {
+   "value": "Kittitas",
+   "quote": "We have an apartment in Ellensburg."
+  }
+ }
+}
