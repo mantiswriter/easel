@@ -9,16 +9,16 @@ Asked for: childcare, emotional support, phone internet, pregnancy and parenting
 
 1. **Families of Color Seattle (FOCS) parent groups** (13.5 km (approximate (site has no map point))). Why: you asked for help with emotional support, pregnancy and parenting support. Contact: https://www.focseattle.org/. Source: [Hand-checked entry from https://www.focseattle.org/](https://www.focseattle.org/)
 2. **Child Academy Child Care Center LLC** (0.0 km (same ZIP area)). Why: you asked for help with childcare; not eligible for working connections child care; may cost money. Contact: https://www.findchildcarewa.org/. Source: [DCYF Licensed Childcare Center and School Age Program Providers](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000)
-3. **Perinatal Support Washington Warm Line** (by phone). Why: you asked for help with emotional support. Contact: (888) 404-7763. Source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
+3. **Open Arms Perinatal Services - Outreach doula home visiting** (distance unknown). Why: you asked for help with pregnancy and parenting support; free. Contact: https://www.openarmsps.org/. Source: [Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)](https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf)
 
 Not covered by these 3: phone internet (no site they qualify for in our data: phone internet).
 
 Clearly not eligible (sites hidden):
 
+- first steps: Requires Apple Health (parent or infant). Rules: hca-mss-icm-bg-2026-01, wac-182-505-0115. 49 nearby sites hidden.
 - early head start: Income $8190 > 130% FPL $2960. Rules: dcyf-head-start. 25 nearby sites hidden.
 - lifeline: Income over 135% FPL and no qualifying program. Rules: cfr-47-54-409. 1 nearby sites hidden.
-- first steps: Requires Apple Health (parent or infant). Rules: hca-mss-icm-bg-2026-01, wac-182-505-0115.
-- nurse family partnership: Enrolls first-time pregnant people by 28 weeks. Rules: changent-nfp.
+- nurse family partnership: Enrolls first-time pregnant people by 28 weeks. Rules: changent-nfp. 1 nearby sites hidden.
 - working connections child care: Income $8190 > 60% SMI $6166 for family of 3. Rules: dcyf-wccc, dcyf-wccc-copay-2026.
 
 ## SYN3-WA-002 (Snohomish County, ZIP 98201, Spanish, travel: car)

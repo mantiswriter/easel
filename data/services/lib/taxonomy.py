@@ -48,6 +48,7 @@ SERVICE_TAGS = {
     # housing / transport
     "coordinated_entry": "Housing coordinated entry access point",
     "nemt_broker": "Apple Health ride broker",
+    "transit_fare_help": "Free or reduced-fare public transit (income-based fare, zero-fare system or free youth fares)",
     # reproductive health
     "family_planning": "Birth control and reproductive health care",
     "pregnancy_testing": "Pregnancy testing",
