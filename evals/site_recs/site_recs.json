@@ -144,15 +144,6 @@
   ],
   "excluded": [
    {
-    "sites": 49,
-    "program": "first_steps",
-    "reason": "Requires Apple Health (parent or infant).",
-    "rule_ids": [
-     "hca-mss-icm-bg-2026-01",
-     "wac-182-505-0115"
-    ]
-   },
-   {
     "sites": 25,
     "program": "early_head_start",
     "reason": "Income $8190 > 130% FPL $2960.",
@@ -174,6 +165,15 @@
     "reason": "Enrolls first-time pregnant people by 28 weeks.",
     "rule_ids": [
      "changent-nfp"
+    ]
+   },
+   {
+    "sites": 0,
+    "program": "first_steps",
+    "reason": "Requires Apple Health (parent or infant).",
+    "rule_ids": [
+     "hca-mss-icm-bg-2026-01",
+     "wac-182-505-0115"
     ]
    },
    {
@@ -557,7 +557,7 @@
     ]
    }
   ],
-  "n_candidates": 178,
+  "n_candidates": 177,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -888,7 +888,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1431,
+  "n_candidates": 1429,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1069,7 +1069,7 @@
     ]
    }
   ],
-  "n_candidates": 613,
+  "n_candidates": 612,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1223,7 +1223,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 265,
+  "n_candidates": 255,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1391,7 +1391,7 @@
     ]
    }
   ],
-  "n_candidates": 1409,
+  "n_candidates": 1361,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1546,7 +1546,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1414,
+  "n_candidates": 1412,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1699,7 +1699,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 934,
+  "n_candidates": 913,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2367,7 +2367,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 609,
+  "n_candidates": 608,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2915,7 +2915,7 @@
     ]
    }
   ],
-  "n_candidates": 44,
+  "n_candidates": 39,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3168,10 +3168,10 @@
     "score": 146.4
    },
    {
-    "service_id": "curated:db3ed8e1a6ff",
-    "name": "Parent Trust Family Help Line",
-    "org": "Parent Trust for Washington Children",
-    "sector": "nonprofit",
+    "service_id": "nppes_perinatal:1467098145",
+    "name": "Family Education And Support Services",
+    "org": null,
+    "sector": null,
     "why": "you asked for help with pregnancy and parenting support",
     "needs_met": [
      "pregnancy_and_parenting_support"
@@ -3181,51 +3181,50 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(800) 932-4673",
-    "url": "https://parenttrust.org/",
+    "address": "6840 Capitol Blvd SE Bldg 3, Tumwater",
+    "phone": "(360) 754-7629",
+    "url": null,
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://parenttrust.org/",
-    "source_name": "Hand-checked entry from https://parenttrust.org/",
-    "score": 141.4
+    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1467098145",
+    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
+    "score": 125.0
    }
   ],
   "excluded": [
-   {
-    "sites": 10,
-    "program": "first_steps",
-    "reason": "Requires Apple Health (parent or infant).",
-    "rule_ids": [
-     "hca-mss-icm-bg-2026-01",
-     "wac-182-505-0115"
-    ]
-   },
    {
     "sites": 0,
     "program": "early_head_start",
     "reason": "Income $11170 > 130% FPL $2960.",
     "rule_ids": [
      "dcyf-head-start"
+    ]
+   },
+   {
+    "sites": 0,
+    "program": "first_steps",
+    "reason": "Requires Apple Health (parent or infant).",
+    "rule_ids": [
+     "hca-mss-icm-bg-2026-01",
+     "wac-182-505-0115"
     ]
    },
    {
@@ -3555,7 +3554,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 184,
+  "n_candidates": 183,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3906,7 +3905,7 @@
     ]
    }
   ],
-  "n_candidates": 1273,
+  "n_candidates": 1272,
   "unmet_needs": [
    "housing"
   ],
@@ -4088,7 +4087,7 @@
     ]
    }
   ],
-  "n_candidates": 613,
+  "n_candidates": 612,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4260,7 +4259,7 @@
     ]
    }
   ],
-  "n_candidates": 1444,
+  "n_candidates": 1394,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -4418,15 +4417,6 @@
   ],
   "excluded": [
    {
-    "sites": 8,
-    "program": "first_steps",
-    "reason": "Requires Apple Health (parent or infant).",
-    "rule_ids": [
-     "hca-mss-icm-bg-2026-01",
-     "wac-182-505-0115"
-    ]
-   },
-   {
     "sites": 0,
     "program": "apple_health_kids",
     "reason": "Income $7960 > CHIP $7218 for 3.",
@@ -4441,6 +4431,15 @@
     "rule_ids": [
      "wac-182-505-0115",
      "hca-income-standards-2026-04"
+    ]
+   },
+   {
+    "sites": 0,
+    "program": "first_steps",
+    "reason": "Requires Apple Health (parent or infant).",
+    "rule_ids": [
+     "hca-mss-icm-bg-2026-01",
+     "wac-182-505-0115"
     ]
    }
   ],
@@ -4624,7 +4623,7 @@
     ]
    }
   ],
-  "n_candidates": 625,
+  "n_candidates": 624,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4785,7 +4784,7 @@
     ]
    }
   ],
-  "n_candidates": 173,
+  "n_candidates": 172,
   "unmet_needs": [
    "safety"
   ],
@@ -4941,7 +4940,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1272,
+  "n_candidates": 1227,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5102,7 +5101,7 @@
     ]
    }
   ],
-  "n_candidates": 1507,
+  "n_candidates": 1458,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5210,28 +5209,28 @@
     "score": 149.2
    },
    {
-    "service_id": "curated:d5e0d049e1e2",
-    "name": "St. Stephen Housing Association family housing",
-    "org": "St Stephen Housing Association",
-    "sector": null,
-    "why": "you asked for help with housing",
+    "service_id": "curated:13f8a87a01be",
+    "name": "Rainbow Center",
+    "org": "Rainbow Center",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; LGBTQ+ affirming",
     "needs_met": [
-     "housing"
+     "emotional_support"
     ],
     "needs_met_directly": [
-     "housing"
+     "emotional_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 39.1,
+    "distance_km": 9.9,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "13055 SE 192nd Street, Renton",
-    "phone": "(253) 638-9798",
-    "url": "https://ststephenhousing.org/family-housing-program/",
+    "address": "2215 Pacific Ave, Tacoma",
+    "phone": "(253) 383-2318",
+    "url": "https://www.rainbowcntr.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -5246,21 +5245,12 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://ststephenhousing.org/family-housing-program/",
-    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
-    "score": 120.7
+    "source_url": "https://www.rainbowcntr.org/",
+    "source_name": "Hand-checked entry from https://www.rainbowcntr.org/",
+    "score": 92.6
    }
   ],
   "excluded": [
-   {
-    "sites": 31,
-    "program": "first_steps",
-    "reason": "Requires Apple Health (parent or infant).",
-    "rule_ids": [
-     "hca-mss-icm-bg-2026-01",
-     "wac-182-505-0115"
-    ]
-   },
    {
     "sites": 10,
     "program": "housing_coordinated_entry",
@@ -5297,6 +5287,15 @@
    },
    {
     "sites": 0,
+    "program": "first_steps",
+    "reason": "Requires Apple Health (parent or infant).",
+    "rule_ids": [
+     "hca-mss-icm-bg-2026-01",
+     "wac-182-505-0115"
+    ]
+   },
+   {
+    "sites": 0,
     "program": "liheap",
     "reason": "Gross $10920 > $4835; net income might still qualify.",
     "rule_ids": [
@@ -5313,9 +5312,13 @@
     ]
    }
   ],
-  "n_candidates": 468,
-  "unmet_needs": [],
-  "no_eligible_site": []
+  "n_candidates": 467,
+  "unmet_needs": [
+   "housing"
+  ],
+  "no_eligible_site": [
+   "housing"
+  ]
  },
  {
   "persona_id": "SYN3-WA-032",
@@ -5468,7 +5471,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 892,
+  "n_candidates": 891,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5635,7 +5638,7 @@
     ]
    }
   ],
-  "n_candidates": 180,
+  "n_candidates": 179,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6704,52 +6707,50 @@
     "score": 89.8
    },
    {
-    "service_id": "hca_first_steps_mss:e0779a7ec738",
-    "name": "Public Health Seattle King County - Downtown Public Health Center",
-    "org": "Public Health Seattle King County",
-    "sector": null,
-    "why": "you qualify for help with pregnancy and parenting support",
+    "service_id": "curated:e8cf29d250e4",
+    "name": "Mary's Place Allen Family Center",
+    "org": "Mary's Place",
+    "sector": "nonprofit",
+    "why": "you qualify for help with pregnancy and parenting support; free",
     "needs_met": [
      "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
      "pregnancy_and_parenting_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "first_steps: eligible_now"
-    ],
-    "distance_km": 0.7,
-    "distance_precision": "zip",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.9,
+    "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
     "modality": [
-     "in_person",
-     "home_visit"
+     "in_person"
     ],
-    "address": "2124 4th Ave., Seattle",
-    "phone": "(206) 477-8300",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "address": "3190 South Martin Luther King Jr. Way, Seattle",
+    "phone": "(206) 584-2832",
+    "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "hours": "Monday-Friday 9 am-4:30 pm",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
     "access_unknown": [
-     "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 89.5
+    "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
+    "score": 87.2
    }
   ],
   "excluded": [],
-  "n_candidates": 1227,
+  "n_candidates": 1186,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6900,7 +6901,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1414,
+  "n_candidates": 1363,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7215,7 +7216,7 @@
     ]
    }
   ],
-  "n_candidates": 1382,
+  "n_candidates": 1380,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7275,58 +7276,11 @@
     "score": 146.4
    },
    {
-    "service_id": "statewide_lines:6e8e5d662284",
-    "name": "Paid Family and Medical Leave customer care",
-    "org": "WA Employment Security Department",
-    "sector": "government",
-    "why": "you qualify for help with money, time off work; free",
-    "needs_met": [
-     "money",
-     "time_off_work"
-    ],
-    "needs_met_directly": [
-     "money",
-     "time_off_work"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "paid_family_leave: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone",
-     "virtual"
-    ],
-    "address": null,
-    "phone": "(833) 717-2273",
-    "url": "https://paidleave.wa.gov/",
-    "hours": "Mon-Fri 8:30am-4:30pm (closed holidays)",
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://paidleave.wa.gov/get-help/",
-    "source_name": "Hand-checked entry from https://paidleave.wa.gov/get-help/",
-    "score": 87.9
-   },
-   {
-    "service_id": "dcyf_strengthening_families:52b2dd1b8149",
-    "name": "Open Arms Perinatal Services - Outreach doula home visiting",
-    "org": "Open Arms Perinatal Services",
+    "service_id": "nppes_perinatal:1073057089",
+    "name": "Bayside Birth",
+    "org": null,
     "sector": null,
-    "why": "you asked for help with pregnancy and parenting support; free",
+    "why": "you asked for help with pregnancy and parenting support",
     "needs_met": [
      "pregnancy_and_parenting_support"
     ],
@@ -7335,33 +7289,73 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
-     "home_visit"
+     "in_person"
     ],
-    "address": null,
-    "phone": null,
-    "url": "https://www.openarmsps.org/",
+    "address": "2401 Rucker Ave, Apt 8, Everett",
+    "phone": "(859) 321-1560",
+    "url": null,
     "hours": null,
     "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
-    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
-    "score": 146.4
+    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1073057089",
+    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
+    "score": 125.0
+   },
+   {
+    "service_id": "nppes_perinatal:1336407089",
+    "name": "Cascade Midwives & Birth Center",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "2808 Colby Ave Ste A, Everett",
+    "phone": "(425) 317-0157",
+    "url": null,
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1336407089",
+    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
+    "score": 125.0
    }
   ],
   "excluded": [
@@ -7374,20 +7368,20 @@
     ]
    },
    {
-    "sites": 12,
-    "program": "first_steps",
-    "reason": "Requires Apple Health (parent or infant).",
-    "rule_ids": [
-     "hca-mss-icm-bg-2026-01",
-     "wac-182-505-0115"
-    ]
-   },
-   {
     "sites": 1,
     "program": "nurse_family_partnership",
     "reason": "Enrolls first-time pregnant people by 28 weeks.",
     "rule_ids": [
      "changent-nfp"
+    ]
+   },
+   {
+    "sites": 0,
+    "program": "first_steps",
+    "reason": "Requires Apple Health (parent or infant).",
+    "rule_ids": [
+     "hca-mss-icm-bg-2026-01",
+     "wac-182-505-0115"
     ]
    }
   ],
@@ -7723,7 +7717,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1380,
+  "n_candidates": 1378,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7888,7 +7882,7 @@
     ]
    }
   ],
-  "n_candidates": 1412,
+  "n_candidates": 1411,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8192,7 +8186,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1386,
+  "n_candidates": 1385,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8562,7 +8556,7 @@
     ]
    }
   ],
-  "n_candidates": 916,
+  "n_candidates": 896,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8718,7 +8712,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 875,
+  "n_candidates": 874,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8738,48 +8732,6 @@
    "emotional_support"
   ],
   "top": [
-   {
-    "service_id": "curated:64f5d138a893",
-    "name": "Yakima Union Gospel Mission Family Shelter",
-    "org": "Yakima Union Gospel Mission",
-    "sector": "nonprofit",
-    "why": "you asked for help with housing; free",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "1300 N. 1st St., Yakima",
-    "phone": "(509) 853-4330",
-    "url": "https://yugm.org/programs/",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://yugm.org/programs/",
-    "source_name": "Hand-checked entry from https://yugm.org/programs/",
-    "score": 156.4
-   },
    {
     "service_id": "curated:f42effcdafa9",
     "name": "St. Vincent Center Food Bank and Resource Center",
@@ -8865,6 +8817,53 @@
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
     "score": 101.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-005555",
+    "name": "Yakima Neighborhood Health Services - Anita Monoian Campus",
+    "org": "Yakima Neighborhood Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: not_eligible",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.8,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "12 S 8th St, Yakima",
+    "phone": "(509) 454-4143",
+    "url": "https://www.ynhs.org",
+    "hours": "60 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.2
    }
   ],
   "excluded": [
@@ -8903,9 +8902,13 @@
     ]
    }
   ],
-  "n_candidates": 47,
-  "unmet_needs": [],
-  "no_eligible_site": []
+  "n_candidates": 46,
+  "unmet_needs": [
+   "housing"
+  ],
+  "no_eligible_site": [
+   "housing"
+  ]
  },
  {
   "persona_id": "SYN3-WA-054",
@@ -9061,7 +9064,7 @@
     ]
    }
   ],
-  "n_candidates": 1081,
+  "n_candidates": 1045,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9219,7 +9222,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1436,
+  "n_candidates": 1434,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9394,7 +9397,7 @@
     ]
    }
   ],
-  "n_candidates": 1381,
+  "n_candidates": 1380,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -9654,9 +9657,9 @@
     "score": 137.9
    },
    {
-    "service_id": "hca_first_steps_mss:c1d2286612cb",
-    "name": "Yakima Valley Farm Workers Clinic - Unify Community Health, Northeast Community Center",
-    "org": "Yakima Valley Farm Workers Clinic",
+    "service_id": "nppes_perinatal:1871716324",
+    "name": "Spokane Midwives, Pllc",
+    "org": null,
     "sector": null,
     "why": "you asked for help with pregnancy and parenting support",
     "needs_met": [
@@ -9666,19 +9669,16 @@
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "first_steps: missing_info"
-    ],
+    "programs": [],
     "distance_km": 0.0,
     "distance_precision": "zip",
     "distance_note": "same ZIP area",
     "modality": [
-     "in_person",
-     "home_visit"
+     "in_person"
     ],
-    "address": "4001 N Cook St., Spokane",
-    "phone": "(509) 483-3427",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "address": "127 E. Euclid Ave, Spokane",
+    "phone": "(509) 326-4366",
+    "url": null,
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -9693,13 +9693,13 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 150.0
+    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1871716324",
+    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
+    "score": 125.0
    }
   ],
   "excluded": [],
-  "n_candidates": 81,
+  "n_candidates": 70,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9801,10 +9801,10 @@
     "score": 146.4
    },
    {
-    "service_id": "curated:db3ed8e1a6ff",
-    "name": "Parent Trust Family Help Line",
-    "org": "Parent Trust for Washington Children",
-    "sector": "nonprofit",
+    "service_id": "nppes_perinatal:1447198445",
+    "name": "Fern Infant Feeding And Wellness",
+    "org": null,
+    "sector": null,
     "why": "you asked for help with pregnancy and parenting support",
     "needs_met": [
      "pregnancy_and_parenting_support"
@@ -9814,44 +9814,35 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(800) 932-4673",
-    "url": "https://parenttrust.org/",
+    "address": "1310 S Union Ave Ste B1, Tacoma",
+    "phone": "(253) 780-1700",
+    "url": null,
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://parenttrust.org/",
-    "source_name": "Hand-checked entry from https://parenttrust.org/",
-    "score": 141.4
+    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1447198445",
+    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
+    "score": 125.0
    }
   ],
   "excluded": [
-   {
-    "sites": 36,
-    "program": "first_steps",
-    "reason": "MSS needs a pregnancy (maternity cycle); ICM needs an infant.",
-    "rule_ids": [
-     "hca-mss-icm-bg-2026-01"
-    ]
-   },
    {
     "sites": 19,
     "program": "early_head_start",
@@ -9866,6 +9857,14 @@
     "reason": "Enrolls first-time pregnant people by 28 weeks.",
     "rule_ids": [
      "changent-nfp"
+    ]
+   },
+   {
+    "sites": 0,
+    "program": "first_steps",
+    "reason": "MSS needs a pregnancy (maternity cycle); ICM needs an infant.",
+    "rule_ids": [
+     "hca-mss-icm-bg-2026-01"
     ]
    }
   ],
@@ -10028,7 +10027,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 109,
+  "n_candidates": 105,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11511,7 +11510,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 66,
+  "n_candidates": 61,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11665,7 +11664,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 299,
+  "n_candidates": 297,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11728,11 +11727,11 @@
     "score": 150.0
    },
    {
-    "service_id": "hca_first_steps_mss:a491fa99569a",
-    "name": "Public Health Seattle King County - Kent at HealthPoint",
-    "org": "Public Health Seattle King County",
+    "service_id": "dcyf_strengthening_families:52b2dd1b8149",
+    "name": "Open Arms Perinatal Services - Outreach doula home visiting",
+    "org": "Open Arms Perinatal Services",
     "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
+    "why": "you asked for help with pregnancy and parenting support; free",
     "needs_met": [
      "pregnancy_and_parenting_support"
     ],
@@ -11740,36 +11739,34 @@
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "first_steps: eligible_later"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person",
      "home_visit"
     ],
-    "address": "403 E Meeker St., Suite 200, Kent",
-    "phone": "(206) 263-2460",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "address": null,
+    "phone": null,
+    "url": "https://www.openarmsps.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 150.0
+    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
+    "score": 146.4
    },
    {
     "service_id": "curated:d5e0d049e1e2",
@@ -11848,7 +11845,7 @@
     ]
    }
   ],
-  "n_candidates": 1257,
+  "n_candidates": 1208,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12181,7 +12178,7 @@
     ]
    }
   ],
-  "n_candidates": 1427,
+  "n_candidates": 1425,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12361,7 +12358,7 @@
     ]
    }
   ],
-  "n_candidates": 1385,
+  "n_candidates": 1384,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12685,7 +12682,7 @@
     ]
    }
   ],
-  "n_candidates": 1328,
+  "n_candidates": 1327,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12838,7 +12835,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 71,
+  "n_candidates": 70,
   "unmet_needs": [
    "food"
   ],
@@ -13497,7 +13494,7 @@
     ]
    }
   ],
-  "n_candidates": 1364,
+  "n_candidates": 1362,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13667,7 +13664,7 @@
     ]
    }
   ],
-  "n_candidates": 1431,
+  "n_candidates": 1429,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15310,7 +15307,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1367,
+  "n_candidates": 1365,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15467,7 +15464,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1366,
+  "n_candidates": 1365,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15799,7 +15796,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 33,
+  "n_candidates": 32,
   "unmet_needs": [],
   "no_eligible_site": []
  },

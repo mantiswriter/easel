@@ -15,10 +15,10 @@ Not covered by these 3: phone internet (no site they qualify for in our data: ph
 
 Clearly not eligible (sites hidden):
 
-- first steps: Requires Apple Health (parent or infant). Rules: hca-mss-icm-bg-2026-01, wac-182-505-0115. 49 nearby sites hidden.
 - early head start: Income $8190 > 130% FPL $2960. Rules: dcyf-head-start. 25 nearby sites hidden.
 - lifeline: Income over 135% FPL and no qualifying program. Rules: cfr-47-54-409. 1 nearby sites hidden.
 - nurse family partnership: Enrolls first-time pregnant people by 28 weeks. Rules: changent-nfp. 1 nearby sites hidden.
+- first steps: Requires Apple Health (parent or infant). Rules: hca-mss-icm-bg-2026-01, wac-182-505-0115.
 - working connections child care: Income $8190 > 60% SMI $6166 for family of 3. Rules: dcyf-wccc, dcyf-wccc-copay-2026.
 
 ## SYN3-WA-002 (Snohomish County, ZIP 98201, Spanish, travel: car)
@@ -42,9 +42,11 @@ Clearly not eligible (sites hidden):
 
 Asked for: baby supplies, housing. Screening suggests: emotional support.
 
-1. **Yakima Union Gospel Mission Family Shelter** (0.0 km (same ZIP area)). Why: you asked for help with housing; free. Contact: (509) 853-4330. Source: [Hand-checked entry from https://yugm.org/programs/](https://yugm.org/programs/)
-2. **St. Vincent Center Food Bank and Resource Center** (6.6 km (approximate (site has no map point))). Why: you asked for help with baby supplies. Contact: https://catholiccharitiescw.org/st-vincent. Source: [Hand-checked entry from https://catholiccharitiescw.org/st-vincent](https://catholiccharitiescw.org/st-vincent)
-3. **Perinatal Support Washington Warm Line** (by phone). Why: your answers suggest emotional support. Contact: (888) 404-7763. Source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
+1. **St. Vincent Center Food Bank and Resource Center** (6.6 km (approximate (site has no map point))). Why: you asked for help with baby supplies. Contact: https://catholiccharitiescw.org/st-vincent. Source: [Hand-checked entry from https://catholiccharitiescw.org/st-vincent](https://catholiccharitiescw.org/st-vincent)
+2. **Perinatal Support Washington Warm Line** (by phone). Why: your answers suggest emotional support. Contact: (888) 404-7763. Source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
+3. **Yakima Neighborhood Health Services - Anita Monoian Campus** (0.8 km). Why: you qualify for help with child health, health coverage; sliding fee. Contact: (509) 454-4143. Source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+
+Not covered by these 3: housing (no site they qualify for in our data: housing).
 
 Clearly not eligible (sites hidden):
 

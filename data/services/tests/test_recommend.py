@@ -283,6 +283,18 @@ class TestRecommend(unittest.TestCase):
         ids = [t["service_id"] for t in r["top"]]
         self.assertLess(ids.index("home_visiting"), ids.index("doula_llc") if "doula_llc" in ids else 99)
 
+    def test_homeless_only_and_first_steps_insurance(self):
+        boh = site("boh", ["diaper_bank"], eligibility_notes="Free diapers for families facing homelessness.")
+        fs = site("fs2", ["pregnant_postpartum_program"], programs=[prog("first_steps", "delivers")])
+        services = self.services + [boh, fs]
+        places = rc.Places(services)
+        ids = lambda p: [t["service_id"] for t in rc.recommend(p, services, places)["top"]]  # noqa: E731
+        self.assertNotIn("boh", ids(persona(help_wanted="baby_supplies", housing_status="stable", children_ages="0")))
+        self.assertIn("boh", ids(persona(help_wanted="baby_supplies", housing_status="shelter", children_ages="0")))
+        p = persona(help_wanted="pregnancy_and_parenting_support", FS_status="eligible_now", pregnancy_status="pregnant")
+        self.assertNotIn("fs2", ids(dict(p, insurance="private")))
+        self.assertIn("fs2", ids(dict(p, insurance="medicaid")))
+
     def test_treatment_only_with_substance_use(self):
         sud = site("sud", ["substance_use_treatment", "perinatal_mental_health"])
         services = self.services + [sud]
