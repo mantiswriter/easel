@@ -7430,7 +7430,9 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "immunization",
+   "prenatal_care"
   ],
   "programs": [
    {
@@ -7476,7 +7478,26 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "Immunizations for kids and adults",
+     "url": "https://www.yvfwc.com/locations/mid-valley-family-medicine/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    },
+    {
+     "value": "prenatal_care",
+     "quote": "Prenatal and postpartum care",
+     "url": "https://www.yvfwc.com/locations/mid-valley-family-medicine/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -9110,7 +9131,11 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "family_planning",
+   "immunization",
+   "dental_care",
+   "prenatal_care"
   ],
   "programs": [
    {
@@ -9167,6 +9192,40 @@
      "confidence": "medium",
      "needs_human_review": false,
      "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ],
+   "service_tags": [
+    {
+     "value": "family_planning",
+     "quote": "Family Planning",
+     "url": "https://www.healthpointchc.org/find-clinics/auburn",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:49+00:00"
+    },
+    {
+     "value": "immunization",
+     "quote": "Immunizations",
+     "url": "https://www.healthpointchc.org/find-clinics/auburn",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:51+00:00"
+    },
+    {
+     "value": "dental_care",
+     "quote": "Adult Dental",
+     "url": "https://www.healthpointchc.org/find-clinics/auburn",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:51+00:00"
+    },
+    {
+     "value": "prenatal_care",
+     "quote": "Obstetrics",
+     "url": "https://www.healthpointchc.org/find-clinics/auburn",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:51+00:00"
     }
    ]
   },
@@ -9329,7 +9388,10 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "family_planning",
+   "immunization",
+   "prenatal_care"
   ],
   "programs": [
    {
@@ -9386,6 +9448,32 @@
      "confidence": "medium",
      "needs_human_review": false,
      "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ],
+   "service_tags": [
+    {
+     "value": "family_planning",
+     "quote": "Family Planning",
+     "url": "https://www.healthpointchc.org/find-clinics/auburn-north",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:51+00:00"
+    },
+    {
+     "value": "immunization",
+     "quote": "Immunizations",
+     "url": "https://www.healthpointchc.org/find-clinics/auburn-north",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:54+00:00"
+    },
+    {
+     "value": "prenatal_care",
+     "quote": "Obstetrics",
+     "url": "https://www.healthpointchc.org/find-clinics/auburn-north",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:54+00:00"
     }
    ]
   },
@@ -11724,7 +11812,9 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "dental_care",
+   "family_planning"
   ],
   "programs": [
    {
@@ -11827,6 +11917,24 @@
      "confidence": "medium",
      "needs_human_review": false,
      "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ],
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Comprehensive adult and pediatric dental care",
+     "url": "https://www.ichs.com/locations/holly-park-medical-and-dental-clinic",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:17+00:00"
+    },
+    {
+     "value": "family_planning",
+     "quote": "Family planning",
+     "url": "https://www.ichs.com/locations/holly-park-medical-and-dental-clinic",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:20+00:00"
     }
    ]
   },
@@ -14184,7 +14292,11 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "family_planning",
+   "immunization",
+   "dental_care",
+   "prenatal_care"
   ],
   "programs": [
    {
@@ -14241,6 +14353,40 @@
      "confidence": "medium",
      "needs_human_review": false,
      "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ],
+   "service_tags": [
+    {
+     "value": "family_planning",
+     "quote": "Family Planning",
+     "url": "https://www.healthpointchc.org/find-clinics/kent",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:47+00:00"
+    },
+    {
+     "value": "immunization",
+     "quote": "Immunizations",
+     "url": "https://www.healthpointchc.org/find-clinics/kent",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:49+00:00"
+    },
+    {
+     "value": "dental_care",
+     "quote": "Adult Dental",
+     "url": "https://www.healthpointchc.org/find-clinics/kent",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:49+00:00"
+    },
+    {
+     "value": "prenatal_care",
+     "quote": "Obstetrics",
+     "url": "https://www.healthpointchc.org/find-clinics/kent",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:49+00:00"
     }
    ]
   },
@@ -16089,7 +16235,8 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "dental_care"
   ],
   "programs": [
    {
@@ -16135,7 +16282,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Comprehensive general dentistry and emergency dental care for patients of all ages.",
+     "url": "https://neighborcare.org/clinics/georgetown/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:32+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -16192,7 +16350,11 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "family_planning",
+   "immunization",
+   "dental_care",
+   "prenatal_care"
   ],
   "programs": [
    {
@@ -16249,6 +16411,40 @@
      "confidence": "medium",
      "needs_human_review": false,
      "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ],
+   "service_tags": [
+    {
+     "value": "family_planning",
+     "quote": "Family Planning",
+     "url": "https://www.healthpointchc.org/find-clinics/midway",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:45+00:00"
+    },
+    {
+     "value": "immunization",
+     "quote": "Immunizations",
+     "url": "https://www.healthpointchc.org/find-clinics/midway",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:47+00:00"
+    },
+    {
+     "value": "dental_care",
+     "quote": "Adult Dental",
+     "url": "https://www.healthpointchc.org/find-clinics/midway",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:47+00:00"
+    },
+    {
+     "value": "prenatal_care",
+     "quote": "Obstetrics",
+     "url": "https://www.healthpointchc.org/find-clinics/midway",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:47+00:00"
     }
    ]
   },
@@ -21219,7 +21415,10 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "family_planning",
+   "immunization",
+   "prenatal_care"
   ],
   "programs": [
    {
@@ -21276,6 +21475,32 @@
      "confidence": "medium",
      "needs_human_review": false,
      "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ],
+   "service_tags": [
+    {
+     "value": "family_planning",
+     "quote": "Family Planning",
+     "url": "https://www.healthpointchc.org/find-clinics/kent-east-hill",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:54+00:00"
+    },
+    {
+     "value": "immunization",
+     "quote": "Immunizations",
+     "url": "https://www.healthpointchc.org/find-clinics/kent-east-hill",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:56+00:00"
+    },
+    {
+     "value": "prenatal_care",
+     "quote": "Pregnancy and Reproductive Health Care",
+     "url": "https://www.healthpointchc.org/find-clinics/kent-east-hill",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:56+00:00"
     }
    ]
   },
@@ -28708,7 +28933,13 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "dental_care",
+   "family_planning",
+   "prenatal_care",
+   "medication_help",
+   "mental_health",
+   "parenting_support"
   ],
   "programs": [
    {
@@ -28731,7 +28962,9 @@
   "lon": -120.31685901,
   "phone": "(509) 865-5600",
   "url": "https://www.yvfwc.com",
-  "languages": [],
+  "languages": [
+   "Interpreters available"
+  ],
   "hours": "72 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -28754,7 +28987,78 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "General dentistry for adults and dental care for kids",
+     "url": "https://www.yvfwc.com/locations/toppenish-medical-dental-clinic/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    },
+    {
+     "value": "family_planning",
+     "quote": "Gynecology (GYN)",
+     "url": "https://www.yvfwc.com/locations/toppenish-medical-dental-clinic/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    },
+    {
+     "value": "family_planning",
+     "quote": "Birth Control Counseling",
+     "url": "https://www.yvfwc.com/service/gynecology/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    },
+    {
+     "value": "prenatal_care",
+     "quote": "Prenatal Postpartum Care",
+     "url": "https://www.yvfwc.com/locations/toppenish-medical-dental-clinic/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    },
+    {
+     "value": "medication_help",
+     "quote": "Prescription Assistance",
+     "url": "https://www.yvfwc.com/locations/toppenish-medical-dental-clinic/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    },
+    {
+     "value": "mental_health",
+     "quote": "Mental Health Counseling and Treatment",
+     "url": "https://www.yvfwc.com/locations/toppenish-medical-dental-clinic/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    },
+    {
+     "value": "parenting_support",
+     "quote": "Parents as Teachers",
+     "url": "https://www.yvfwc.com/locations/toppenish-medical-dental-clinic/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    }
+   ],
+   "languages": [
+    {
+     "value": [
+      "Interpreters available"
+     ],
+     "quote": "if you need translation for a language (including sign language) our staff does not speak, we will arrange translation for you for no charge.",
+     "url": "https://www.yvfwc.com/locations/toppenish-medical-dental-clinic/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -33298,7 +33602,10 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "family_planning",
+   "immunization",
+   "prenatal_care"
   ],
   "programs": [
    {
@@ -33344,7 +33651,34 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "family_planning",
+     "quote": "Family Planning & Reproductive Healthcare",
+     "url": "https://neighborcare.org/clinics/columbia-city/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:31+00:00"
+    },
+    {
+     "value": "immunization",
+     "quote": "Vaccinations",
+     "url": "https://neighborcare.org/clinics/columbia-city/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:32+00:00"
+    },
+    {
+     "value": "prenatal_care",
+     "quote": "Family Medicine Pregnancy Care",
+     "url": "https://neighborcare.org/clinics/columbia-city/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:32+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -34238,7 +34572,11 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "family_planning",
+   "immunization",
+   "prenatal_care",
+   "dental_care"
   ],
   "programs": [
    {
@@ -34284,7 +34622,52 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "family_planning",
+     "quote": "Family Planning & Reproductive Healthcare",
+     "url": "https://neighborcare.org/clinics/rainier-beach/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:23+00:00"
+    },
+    {
+     "value": "immunization",
+     "quote": "Vaccinations",
+     "url": "https://neighborcare.org/clinics/rainier-beach/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:31+00:00"
+    },
+    {
+     "value": "prenatal_care",
+     "quote": "Family Medicine Pregnancy Care",
+     "url": "https://neighborcare.org/clinics/rainier-beach/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:31+00:00"
+    },
+    {
+     "value": "dental_care",
+     "quote": "Comprehensive general dentistry and emergency dental care to patients of all ages.",
+     "url": "https://neighborcare.org/clinics/rainier-beach/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:32+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "We offer discounted fees based on your household size and income",
+     "url": "https://neighborcare.org/clinics/rainier-beach/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:46:32+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -34444,7 +34827,10 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "dental_care",
+   "family_planning",
+   "prenatal_care"
   ],
   "programs": [
    {
@@ -34547,6 +34933,32 @@
      "confidence": "medium",
      "needs_human_review": false,
      "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ],
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Comprehensive adult and pediatric dental care",
+     "url": "https://www.ichs.com/locations/international-district-medical-and-dental-clinic",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:20+00:00"
+    },
+    {
+     "value": "family_planning",
+     "quote": "Family planning",
+     "url": "https://www.ichs.com/locations/international-district-medical-and-dental-clinic",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:23+00:00"
+    },
+    {
+     "value": "prenatal_care",
+     "quote": "Pregnancy care and maternity support",
+     "url": "https://www.ichs.com/locations/international-district-medical-and-dental-clinic",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:23+00:00"
     }
    ]
   },
@@ -37709,7 +38121,11 @@
   "sector": null,
   "service_tags": [
    "health_center",
-   "primary_care"
+   "primary_care",
+   "family_planning",
+   "immunization",
+   "dental_care",
+   "prenatal_care"
   ],
   "programs": [
    {
@@ -37766,6 +38182,40 @@
      "confidence": "medium",
      "needs_human_review": false,
      "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ],
+   "service_tags": [
+    {
+     "value": "family_planning",
+     "quote": "Family Planning",
+     "url": "https://www.healthpointchc.org/find-clinics/federal-way",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:34+00:00"
+    },
+    {
+     "value": "immunization",
+     "quote": "Immunizations",
+     "url": "https://www.healthpointchc.org/find-clinics/federal-way",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:45+00:00"
+    },
+    {
+     "value": "dental_care",
+     "quote": "Adult Dental",
+     "url": "https://www.healthpointchc.org/find-clinics/federal-way",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:45+00:00"
+    },
+    {
+     "value": "prenatal_care",
+     "quote": "Obstetrics",
+     "url": "https://www.healthpointchc.org/find-clinics/federal-way",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:46:45+00:00"
     }
    ]
   },
@@ -382488,5 +382938,674 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from doh.wa.gov"
+ },
+ {
+  "id": "curated:f3292fba90a1",
+  "name": "Yakima Neighborhood Health Services - Granger Dental (adults and children)",
+  "org": "Yakima Neighborhood Health Services",
+  "sector": null,
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "112 Main Street",
+  "city": "Granger",
+  "state": "WA",
+  "zip": "98932",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 383-6172",
+  "url": "https://ynhs.org/services/family-dentistry-services",
+  "languages": [],
+  "hours": "Monday-Friday 8 am-6:30 pm",
+  "eligibility_notes": "Family dentistry for adults and children: exams, x-rays, cleanings, fillings, crowns, extractions, denture help and emergency care. Accepts Apple Health; without coverage, a sliding fee by income and family size, and no one is turned away for inability to pay. Monday-Friday 8 am-6:30 pm. TTY/RTT (509) 823-7025.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "We provide exams, digital x-rays, cleaning, fillings, crowns, extractions, assistance with dentures, emergency care, and more.",
+     "url": "https://ynhs.org/services/family-dentistry-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:40:04+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "M-F 8-6:30",
+     "quote": "M-F: 8:00am – 6:30pm",
+     "url": "https://ynhs.org/locations/granger",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:40:07+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "If you don’t have coverage, we offer care on a sliding fee scale based on your income and family size. No one is denied service based on ability to pay.",
+     "url": "https://ynhs.org/patient-information/paying-for-care",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:40:08+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Yakima+Neighborhood+Health+Services+-+Granger+Dental+%28adults+and+children%29+Granger+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Yakima+Neighborhood+Health+Services+-+Granger+Dental+%28adults+and+children%29&find_loc=Granger%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Yakima+Neighborhood+Health+Services+-+Granger+Dental+%28adults+and+children%29%22+Granger"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ynhs.org/services/family-dentistry-services",
+  "source_publisher": "Yakima Neighborhood Health Services",
+  "source_record_id": null,
+  "source_url": "https://ynhs.org/services/family-dentistry-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ynhs.org"
+ },
+ {
+  "id": "curated:a5d8de34a897",
+  "name": "Yakima Neighborhood Health Services - Granger Resource Center (insurance help and basic needs)",
+  "org": "Yakima Neighborhood Health Services",
+  "sector": null,
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "apple_health_pregnancy",
+    "relation": "enrollment_help"
+   },
+   {
+    "program_id": "apple_health_kids",
+    "relation": "enrollment_help"
+   }
+  ],
+  "address": "112 Main Street",
+  "city": "Granger",
+  "state": "WA",
+  "zip": "98932",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 515-0565",
+  "url": "https://ynhs.org/locations/granger",
+  "languages": [],
+  "hours": "Monday-Friday 9 am-5 pm",
+  "eligibility_notes": "Help applying for health insurance (Apple Health and Healthplanfinder navigators), basic needs, supportive housing and employment, and community resources. Monday-Friday 9 am-5 pm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "Insurance Help Basic Needs Supportive Housing Supportive Employment Community resources",
+     "url": "https://ynhs.org/locations/granger",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:40:08+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "M-F 9-5",
+     "quote": "M-F 9:00am – 5:00pm",
+     "url": "https://ynhs.org/locations/granger",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:40:08+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Yakima+Neighborhood+Health+Services+-+Granger+Resource+Center+%28insurance+help+and+basic+needs%29+Granger+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Yakima+Neighborhood+Health+Services+-+Granger+Resource+Center+%28insurance+help+and+basic+needs%29&find_loc=Granger%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Yakima+Neighborhood+Health+Services+-+Granger+Resource+Center+%28insurance+help+and+basic+needs%29%22+Granger"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ynhs.org/locations/granger",
+  "source_publisher": "Yakima Neighborhood Health Services",
+  "source_record_id": null,
+  "source_url": "https://ynhs.org/locations/granger",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ynhs.org"
+ },
+ {
+  "id": "curated:6d5e96a34850",
+  "name": "Yakima Neighborhood Health Services rides to its clinics (Lower Valley to Yakima)",
+  "org": "Yakima Neighborhood Health Services",
+  "sector": null,
+  "service_tags": [
+   "rides_general"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Granger",
+  "state": "WA",
+  "zip": null,
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 317-2182",
+  "url": "https://ynhs.org/programs/transportation",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "The YNHS outreach team gives rides to medical, dental and other appointments at its Sunnyside, Granger and Yakima clinics, from Yakima to Mabton. Call the Granger line 509-317-2182 (Sunnyside 509-837-8200, Yakima 509-249-6232).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rides_general",
+     "quote": "From Yakima to Mabton, we are available to safely transport you to our clinics in Sunnyside, Granger, and Yakima.",
+     "url": "https://ynhs.org/programs/transportation",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:40:08+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Yakima+Neighborhood+Health+Services+rides+to+its+clinics+%28Lower+Valley+to+Yakima%29+Granger+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Yakima+Neighborhood+Health+Services+rides+to+its+clinics+%28Lower+Valley+to+Yakima%29&find_loc=Granger%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Yakima+Neighborhood+Health+Services+rides+to+its+clinics+%28Lower+Valley+to+Yakima%29%22+Granger"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ynhs.org/programs/transportation",
+  "source_publisher": "Yakima Neighborhood Health Services",
+  "source_record_id": null,
+  "source_url": "https://ynhs.org/programs/transportation",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ynhs.org"
+ },
+ {
+  "id": "curated:c9754f4e68ed",
+  "name": "Yakima Neighborhood Health Services mobile medical unit (vaccines and women's health)",
+  "org": "Yakima Neighborhood Health Services",
+  "sector": null,
+  "service_tags": [
+   "immunization"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Yakima",
+  "state": "WA",
+  "zip": null,
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 515-0585",
+  "url": "https://ynhs.org/programs/transportation",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "A mobile clinic with two exam rooms: physicals, immunizations, colds and flu, diabetes, and women's and children's health. Call for where it will be. Sliding fee by income and family size; no one is denied for inability to pay.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "Providers do physicals, administer immunizations, and will see you for a variety of health concerns such as colds, ﬂu, diabetes, and women’s and children’s health.",
+     "url": "https://ynhs.org/programs/transportation",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:40:09+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "If you don’t have coverage, we offer care on a sliding fee scale based on your income and family size. No one is denied service based on ability to pay.",
+     "url": "https://ynhs.org/patient-information/paying-for-care",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:40:09+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Yakima+Neighborhood+Health+Services+mobile+medical+unit+%28vaccines+and+women%27s+health%29+Yakima+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Yakima+Neighborhood+Health+Services+mobile+medical+unit+%28vaccines+and+women%27s+health%29&find_loc=Yakima%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Yakima+Neighborhood+Health+Services+mobile+medical+unit+%28vaccines+and+women%27s+health%29%22+Yakima"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ynhs.org/programs/transportation",
+  "source_publisher": "Yakima Neighborhood Health Services",
+  "source_record_id": null,
+  "source_url": "https://ynhs.org/programs/transportation",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ynhs.org"
+ },
+ {
+  "id": "curated:474c621a2557",
+  "name": "Yakima Neighborhood Health Services reproductive health (birth control, STI tests, Pap tests)",
+  "org": "Yakima Neighborhood Health Services",
+  "sector": null,
+  "service_tags": [
+   "family_planning"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Yakima",
+  "state": "WA",
+  "zip": null,
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 454-4143",
+  "url": "https://ynhs.org/services/womens-health",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "OB/GYN providers offer reproductive health care for anyone who needs it, including birth control, STI testing, Pap tests and some vaccines, for teens and adults. Call the main line to book at a YNHS clinic (Yakima, Granger or Sunnyside). Sliding fee by income and family size; no one is denied for inability to pay.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "family_planning",
+     "quote": "Birth control",
+     "url": "https://ynhs.org/services/womens-health",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:40:09+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "If you don’t have coverage, we offer care on a sliding fee scale based on your income and family size. No one is denied service based on ability to pay.",
+     "url": "https://ynhs.org/patient-information/paying-for-care",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:40:10+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Yakima+Neighborhood+Health+Services+reproductive+health+%28birth+control%2C+STI+tests%2C+Pap+tests%29+Yakima+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Yakima+Neighborhood+Health+Services+reproductive+health+%28birth+control%2C+STI+tests%2C+Pap+tests%29&find_loc=Yakima%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Yakima+Neighborhood+Health+Services+reproductive+health+%28birth+control%2C+STI+tests%2C+Pap+tests%29%22+Yakima"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ynhs.org/services/womens-health",
+  "source_publisher": "Yakima Neighborhood Health Services",
+  "source_record_id": null,
+  "source_url": "https://ynhs.org/services/womens-health",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ynhs.org"
+ },
+ {
+  "id": "curated:d2ffc0401f26",
+  "name": "Safe Haven Community Center (Toppenish)",
+  "org": "Yakima Valley Farm Workers Clinic",
+  "sector": null,
+  "service_tags": [
+   "adult_education",
+   "parenting_support"
+  ],
+  "programs": [],
+  "address": "101 Lincoln Avenue",
+  "city": "Toppenish",
+  "state": "WA",
+  "zip": "98948",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 865-1804",
+  "url": "https://www.yvfwc.com/locations/safe-haven/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "A community center run by Yakima Valley Farm Workers Clinic, across from the Toppenish pool: English (ESL) and citizenship classes, financial literacy classes for adults, the Parents as Teachers program, senior services and a youth after-school program. Call for times.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "adult_education",
+     "quote": "English as a Second Language (ESL)",
+     "url": "https://www.yvfwc.com/locations/safe-haven/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    },
+    {
+     "value": "parenting_support",
+     "quote": "Parents as Teachers",
+     "url": "https://www.yvfwc.com/locations/safe-haven/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:55:00Z"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Safe+Haven+Community+Center+%28Toppenish%29+Toppenish+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Safe+Haven+Community+Center+%28Toppenish%29&find_loc=Toppenish%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Safe+Haven+Community+Center+%28Toppenish%29%22+Toppenish"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.yvfwc.com/locations/safe-haven/",
+  "source_publisher": "Yakima Valley Farm Workers Clinic",
+  "source_record_id": null,
+  "source_url": "https://www.yvfwc.com/locations/safe-haven/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from yvfwc.com"
  }
 ]
