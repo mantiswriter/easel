@@ -102,6 +102,10 @@ missing required field, not WA (state, ZIP not 98xxx/99xxx, or coordinates outsi
 program, no way to contact, duplicate id or duplicate row within a source.
 **Warnings** keep the record: no coordinates, no county, download older than 30 days (curated rows: 180),
 source's own update date older than a year (the DOH WIC layer trips this today).
+Known source quirks are handled in the modules, so the build has no errors (2026-12-05): the DCYF child care file lists a
+few providers twice (kept once) and geocodes six WA addresses to other states (address kept, point dropped,
+`attributes.geocode_dropped`); FindTreatment.gov has two Triumph sites sharing one P.O. box (the id now includes the
+site name); NPPES lists two birth centers under two NPIs each (merged into one row, `attributes.other_npis`).
 Same-address records from different sources go to `possible_duplicates` and are **not** merged, since they
 are usually different services in one building (e.g. WIC inside a health center).
 

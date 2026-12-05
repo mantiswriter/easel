@@ -70,7 +70,8 @@ def normalize(raw_dir):
         name, sub = clean(r.get("name1")), clean(r.get("name2"))
         addr = ", ".join(x for x in (clean(r.get("street1")), clean(r.get("street2"))) if x)
         out.append(make_record(
-            id=stable_id(SOURCE["id"], name, r.get("street1"), r.get("zip")),
+            # Sites sharing a P.O. box (Triumph's Casita and Riel House) differ only by name2.
+            id=stable_id(SOURCE["id"], name, r.get("street1"), r.get("zip"), *([sub] if sub else [])),
             name=title_case(f"{name} ({sub})" if sub else name),
             org=title_case(name),
             service_tags=tags,
