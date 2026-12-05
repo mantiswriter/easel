@@ -4388,15 +4388,15 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Washington Childhood and Adult Vaccine Programs (free vaccines) (immunizations)
-   - Source quote (service tags): "All vaccines recommended for children and adolescents remain available at no cost through Washington’s universal Childhood Vaccine Program at participating provider sites." ([page](https://doh.wa.gov/vaccines))
-   - Record source: [Hand-checked entry from https://doh.wa.gov/vaccines](https://doh.wa.gov/vaccines)
-2. Maple Street Clinic (child health, health coverage, 0.5 km)
-   - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
-   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
-3. Spokane Maple Community Services Office (food, money, 2.2 km)
+1. CHAS Health immunizations for children and adults (Spokane area) (immunizations, 3.1 km)
+   - Source quote (service tags): "CHAS Health has immunizations available for established patients by appointment at all medical clinics." ([page](https://chas.org/get-care/medical/immunizations/))
+   - Record source: [Hand-checked entry from https://chas.org/get-care/medical/immunizations/](https://chas.org/get-care/medical/immunizations/)
+2. Spokane Maple Community Services Office (food, money, 2.2 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. NATIVE Project (child health, health coverage, 2.1 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
 
 ## EDGE-178: Vivian (Clark County)
 
@@ -6858,3 +6858,99 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
 3. Sea Mar CHC-Olympia (baby supplies, food, 2.2 km)
    - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+
+## EDGE-277: Rosalind (Spokane County)
+
+**Case:** Spokane 99202, postpartum, CHAS patient, can't afford a blood pressure prescription
+
+**Profile:** Age 31; postpartum, birth 2026-10-01; 2 children (ages 0, 4); Spokane County (ZIP 99202); speaks English; not working; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** medications
+
+> I had my baby in October. I need medications.
+
+**Checks:** must meet medications
+
+**Our top 3 today (pass):**
+
+1. CHAS Health clinic pharmacies (Spokane area) (medications, 2.6 km)
+   - Source quote (service tags): "If paying for medicine is difficult, talk to your pharmacist. We may have programs to help with costs." ([page](https://chas.org/get-care/pharmacy/))
+   - Record source: [Hand-checked entry from https://chas.org/get-care/pharmacy/](https://chas.org/get-care/pharmacy/)
+2. Spokane Pediatrics, a CHAS Health Clinic (child health, health coverage, 2.5 km)
+   - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+3. Spokane Maple Community Services Office (food, money, 4.0 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-278: Tamsin (Spokane County)
+
+**Case:** Spokane 99207, pregnant, toddler behind on shots before child care starts
+
+**Profile:** Age 24; pregnant, due 2027-04-02; 1 child (age 2); Spokane County (ZIP 99207); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** immunizations
+
+> I'm pregnant, due in April. I need immunizations.
+
+**Checks:** must meet immunizations
+
+**Our top 3 today (pass):**
+
+1. CHAS Health immunizations for children and adults (Spokane area) (immunizations, 2.2 km)
+   - Source quote (service tags): "CHAS Health has immunizations available for established patients by appointment at all medical clinics." ([page](https://chas.org/get-care/medical/immunizations/))
+   - Record source: [Hand-checked entry from https://chas.org/get-care/medical/immunizations/](https://chas.org/get-care/medical/immunizations/)
+2. Unify Community Health, Northeast (child health, health coverage, 1.0 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Spokane Maple Community Services Office (food, money, 4.6 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-279: Odalys (Clark County)
+
+**Case:** Vancouver 98661, postpartum, lost coverage after 12 months, needs diabetes medicine refilled
+
+**Profile:** Age 34; postpartum, birth 2025-11-15; 1 child (age 1); Clark County (ZIP 98661); speaks English; works part time; no insurance; stable housing; has a car.
+
+**Needs asked:** medications
+
+> I had my baby in November. I need medications.
+
+**Checks:** must meet medications
+
+**Our top 3 today (pass):**
+
+1. ArrayRx prescription discount card (WA Prescription Drug Program) (medications)
+   - Source quote (service tags): "The Washington Prescription Drug Program (WPDP) offers a state-sponsored prescription drug discount card to provide savings to Washingtonians." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions))
+   - Record source: [Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions](https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions)
+2. Sea Mar CHC - 2502 E. Fourth Plain Blvd. (child health, health coverage, 1.4 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Columbia River Community Services Office (food, money, 7.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-280: Junie (Pierce County)
+
+**Case:** Tacoma 98409, pregnant, working, wants free help filing taxes for the Working Families credit
+
+**Profile:** Age 28; pregnant, due 2027-03-20; 1 child (age 6); Pierce County (ZIP 98409); speaks English; works full time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** financial strain
+
+> I'm pregnant, due in March. I need help with money stress and budgeting.
+
+**Checks:** must meet financial strain
+
+**Our top 3 today (pass):**
+
+1. Goodwill VITA Tax Center free tax filing (Tacoma) (financial_strain, 0.0 km)
+   - Source quote (service tags): "File your 2025 federal income taxes FREE at Goodwill’s VITA Tax Center" ([page](https://goodwillwa.org/vita/))
+   - Record source: [Hand-checked entry from https://goodwillwa.org/vita/](https://goodwillwa.org/vita/)
+2. Sea Mar CHC - Tacoma S. Cedar St. (child health, health coverage, 1.6 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Pierce North Community Services Office (food, money, 3.7 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))

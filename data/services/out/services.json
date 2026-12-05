@@ -369940,5 +369940,675 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from spscc.edu"
+ },
+ {
+  "id": "curated:4b8fda172b47",
+  "name": "CHAS Health clinic pharmacies (Spokane area)",
+  "org": "CHAS Health",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Spokane",
+  "state": "WA",
+  "zip": null,
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 444-8200",
+  "url": "https://chas.org/get-care/pharmacy/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Pharmacies inside almost every CHAS Health clinic (Spokane, Spokane Valley, Cheney, Deer Park and Clarkston), for CHAS patients. CHAS serves patients whatever their insurance; if paying for medicine is hard, ask the pharmacist about programs that help with costs.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "If paying for medicine is difficult, talk to your pharmacist. We may have programs to help with costs.",
+     "url": "https://chas.org/get-care/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:41:48+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CHAS+Health+clinic+pharmacies+%28Spokane+area%29+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CHAS+Health+clinic+pharmacies+%28Spokane+area%29&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CHAS+Health+clinic+pharmacies+%28Spokane+area%29%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://chas.org/get-care/pharmacy/",
+  "source_publisher": "CHAS Health",
+  "source_record_id": null,
+  "source_url": "https://chas.org/get-care/pharmacy/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chas.org"
+ },
+ {
+  "id": "curated:915b6443821e",
+  "name": "CHAS Health immunizations for children and adults (Spokane area)",
+  "org": "CHAS Health",
+  "sector": null,
+  "service_tags": [
+   "immunization"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Spokane",
+  "state": "WA",
+  "zip": null,
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 444-8200",
+  "url": "https://chas.org/get-care/medical/immunizations/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Vaccines for children and adults at all CHAS Health medical clinics, for established CHAS patients, by appointment. Pediatric providers at each clinic also do well-child checks and school or sports physicals. CHAS offers a sliding fee discount.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "CHAS Health has immunizations available for established patients by appointment at all medical clinics.",
+     "url": "https://chas.org/get-care/medical/immunizations/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:41:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CHAS+Health+immunizations+for+children+and+adults+%28Spokane+area%29+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CHAS+Health+immunizations+for+children+and+adults+%28Spokane+area%29&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CHAS+Health+immunizations+for+children+and+adults+%28Spokane+area%29%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://chas.org/get-care/medical/immunizations/",
+  "source_publisher": "CHAS Health",
+  "source_record_id": null,
+  "source_url": "https://chas.org/get-care/medical/immunizations/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chas.org"
+ },
+ {
+  "id": "curated:25db072781bb",
+  "name": "Free Clinic of Southwest Washington - medical care (uninsured adults)",
+  "org": "Free Clinic of Southwest Washington",
+  "sector": null,
+  "service_tags": [
+   "primary_care",
+   "immunization",
+   "medication_help",
+   "diabetes_education"
+  ],
+  "programs": [],
+  "address": "4100 Plomondon St",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": "98661",
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 450-3044",
+  "url": "https://freeclinics.org/services/medical-services/",
+  "languages": [],
+  "hours": "Monday-Friday 9 am-noon and 1-4 pm",
+  "eligibility_notes": "Free basic medical care for uninsured community members: check-ups, infections, flu, diabetes and blood pressure care, some adult vaccines (call to check stock), minor injuries, limited medication help and vision services. It cannot see children or give prenatal care, and does not give childhood vaccines. Optional donation; no one is turned away. Call for an appointment.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "primary_care",
+     "quote": "The Free Clinic provides basic medical care for issues including:",
+     "url": "https://freeclinics.org/services/medical-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:41:50+00:00"
+    },
+    {
+     "value": "diabetes_education",
+     "quote": "diabetes care and self-management",
+     "url": "https://www.freeclinics.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:41:52+00:00"
+    },
+    {
+     "value": "immunization",
+     "quote": "Immunizations (please call to confirm which vaccines we have in stock)",
+     "url": "https://freeclinics.org/services/medical-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:41:53+00:00"
+    },
+    {
+     "value": "medication_help",
+     "quote": "Limited medication assistance",
+     "url": "https://freeclinics.org/services/medical-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:41:53+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "All services provided at the Free Clinic of Southwest Washington are free.",
+     "url": "https://freeclinics.org/services/medical-services/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:41:53+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Mon-Fri 9-12, 1-4",
+     "quote": "Monday-Friday, 9:00 a.m. to Noon, 1 p.m. to 4 p.m.",
+     "url": "https://freeclinics.org/services/medical-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:41:53+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+Clinic+of+Southwest+Washington+-+medical+care+%28uninsured+adults%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+Clinic+of+Southwest+Washington+-+medical+care+%28uninsured+adults%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+Clinic+of+Southwest+Washington+-+medical+care+%28uninsured+adults%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://freeclinics.org/services/medical-services/",
+  "source_publisher": "Free Clinic of Southwest Washington",
+  "source_record_id": null,
+  "source_url": "https://freeclinics.org/services/medical-services/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from freeclinics.org"
+ },
+ {
+  "id": "curated:41889cfb44ae",
+  "name": "Free Clinic of Southwest Washington - dental care (low-income adults)",
+  "org": "Free Clinic of Southwest Washington",
+  "sector": null,
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "4100 Plomondon St",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": "98661",
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 450-3044 x106",
+  "url": "https://freeclinics.org/services/dental-services/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free fillings, extractions and limited dentures for low-income adults with no dental insurance. No care for children, and no cleanings, check-ups, crowns or root canals. All dental visits by appointment; leave a message if you reach voice mail.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "We provide dental care to patients who are low-income and who do not have dental insurance.",
+     "url": "https://freeclinics.org/services/dental-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:41:53+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "All dental services are scheduled by appointment.",
+     "url": "https://freeclinics.org/about-us/directions-hours-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:41:55+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "We never charge our patients",
+     "url": "https://freeclinics.org/services/dental-services/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:41:56+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+Clinic+of+Southwest+Washington+-+dental+care+%28low-income+adults%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+Clinic+of+Southwest+Washington+-+dental+care+%28low-income+adults%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+Clinic+of+Southwest+Washington+-+dental+care+%28low-income+adults%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://freeclinics.org/services/dental-services/",
+  "source_publisher": "Free Clinic of Southwest Washington",
+  "source_record_id": null,
+  "source_url": "https://freeclinics.org/services/dental-services/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from freeclinics.org"
+ },
+ {
+  "id": "curated:24456f9e5805",
+  "name": "Goodwill VITA Tax Center free tax filing (Tacoma)",
+  "org": "Goodwill of the Olympics and Rainier Region",
+  "sector": null,
+  "service_tags": [
+   "tax_prep"
+  ],
+  "programs": [],
+  "address": "714 South 27th Street",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98409",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 573-6750",
+  "url": "https://goodwillwa.org/vita/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free federal tax return preparation and e-filing by trained staff and volunteers, with help claiming the Earned Income Tax Credit and the Washington Working Families Tax Credit. Seasonal: in 2026, appointments opened January 1, so check the page for next season. Bring photo ID and your income forms.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "tax_prep",
+     "quote": "File your 2025 federal income taxes FREE at Goodwill’s VITA Tax Center",
+     "url": "https://goodwillwa.org/vita/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:41:56+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Goodwill+VITA+Tax+Center+free+tax+filing+%28Tacoma%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Goodwill+VITA+Tax+Center+free+tax+filing+%28Tacoma%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Goodwill+VITA+Tax+Center+free+tax+filing+%28Tacoma%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://goodwillwa.org/vita/",
+  "source_publisher": "Goodwill of the Olympics and Rainier Region",
+  "source_record_id": null,
+  "source_url": "https://goodwillwa.org/vita/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from goodwillwa.org"
+ },
+ {
+  "id": "curated:017f29985249",
+  "name": "United Way of Snohomish County free tax filing (MyFreeTaxesWA)",
+  "org": "United Way of Snohomish County",
+  "sector": null,
+  "service_tags": [
+   "tax_prep"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Everett",
+  "state": "WA",
+  "zip": null,
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.uwsc.org/tax-preparation-benefits-navigation",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "United Way of Snohomish County points residents to MyFreeTaxesWA.org: free software to file your own return, free remote help from IRS-certified volunteers for those who qualify, or a search for in-person VITA sites. In-person VITA in Everett is planned for the 2027 season.",
+  "attributes": {},
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "tax_prep",
+     "quote": "MyFreeTaxesWA.org connects Washington residents with free, trusted tax preparation and filing options, including:",
+     "url": "https://www.uwsc.org/tax-preparation-benefits-navigation",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:41:57+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=United+Way+of+Snohomish+County+free+tax+filing+%28MyFreeTaxesWA%29+Everett+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=United+Way+of+Snohomish+County+free+tax+filing+%28MyFreeTaxesWA%29&find_loc=Everett%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22United+Way+of+Snohomish+County+free+tax+filing+%28MyFreeTaxesWA%29%22+Everett"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.uwsc.org/tax-preparation-benefits-navigation",
+  "source_publisher": "United Way of Snohomish County",
+  "source_record_id": null,
+  "source_url": "https://www.uwsc.org/tax-preparation-benefits-navigation",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from uwsc.org"
  }
 ]
