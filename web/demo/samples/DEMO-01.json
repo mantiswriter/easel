@@ -1,0 +1,125 @@
+{
+ "id": "DEMO-01",
+ "place": "Tacoma (Hilltop)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "note": "SYNTHETIC. Fictional prenatal visit written for the demo. Not a real patient, clinician or recording.",
+ "transcript": "C: Hi Daniela, good to see you. The Spanish interpreter is on the line. How are you feeling?\nI: She says she is okay. Tired. The baby kicks a lot at night.\nC: That's a good sign. You're 24 weeks today. Everything measures right on track.\nI: She says that is good news. She was worried.\nC: Tell me about home. Who lives with you?\nI: She lives with her partner and their son. He is 3.\nC: And is anyone working right now?\nI: Her partner does construction. He makes around 2,900 a month. She works part time at a warehouse, about 25 hours a week, about 1,100 a month. She has been there almost two years.\nC: Does your job give you health insurance?\nI: She says no. She has no insurance right now. She paid cash for the first visit.\nC: Okay, we can help with that.\nI: She says yes please. She wants insurance for her and the baby.\nC: Is food ever tight at home?\nI: She says sometimes the food runs out before payday, and they have to wait.\nC: How about your rent?\nI: She says the rent went up in October and they are one month behind. The landlord sent a letter.\nC: I'm sorry. How do you get to your visits?\nI: She takes the bus. She missed the appointment last month because the bus didn't come and she had her son with her.\nC: How are you doing in your mood? Sleep, worry?\nI: She says she worries a lot about money and the baby, and she can't sleep. She cries sometimes.\nC: Thank you for telling me. Is there anything you'd like help with today?\nI: She says help with food, and someone to watch her son when she goes back to work. And she wants to know if she can take time off when the baby comes without losing her job.\nC: We can look at all of that. How old are you now, Daniela?\nI: She says 27.\nC: And this is your second baby, right?\nI: Yes, second.\n",
+ "fields": {
+  "language": [
+   "Spanish",
+   "The Spanish interpreter is on the line.",
+   false
+  ],
+  "help_wanted": [
+   "health_coverage;food;childcare;time_off_work",
+   "She wants insurance for her and the baby.",
+   false
+  ],
+  "pregnancy_status": [
+   "pregnant",
+   "You're 24 weeks today.",
+   false
+  ],
+  "due_date": [
+   "2027-03-27",
+   "You're 24 weeks today.",
+   true
+  ],
+  "adults_in_household": [
+   "2",
+   "She lives with her partner and their son.",
+   false
+  ],
+  "children_ages": [
+   "3",
+   "He is 3.",
+   false
+  ],
+  "income_earned_monthly": [
+   "4000",
+   "He makes around 2,900 a month. She works part time at a warehouse, about 25 hours a week, about 1,100 a month.",
+   true
+  ],
+  "income_other_monthly": [
+   "",
+   null,
+   true
+  ],
+  "hvs_worried_food": [
+   "sometimes",
+   "sometimes the food runs out before payday",
+   true
+  ],
+  "hvs_food_ran_out": [
+   "sometimes",
+   "sometimes the food runs out before payday",
+   false
+  ],
+  "housing_status": [
+   "at_risk",
+   "they are one month behind. The landlord sent a letter.",
+   false
+  ],
+  "transport_barrier": [
+   "yes",
+   "She missed the appointment last month because the bus didn't come",
+   false
+  ],
+  "current_benefits": [
+   "",
+   null,
+   true
+  ],
+  "insurance": [
+   "none",
+   "She has no insurance right now.",
+   false
+  ],
+  "employment": [
+   "part_time",
+   "She works part time at a warehouse",
+   false
+  ],
+  "hours_worked_last_12mo": [
+   "1300",
+   "about 25 hours a week",
+   true
+  ],
+  "risk_factors": [
+   "perinatal_mental_health",
+   "she worries a lot about money and the baby, and she can't sleep. She cries sometimes.",
+   true
+  ],
+  "first_pregnancy": [
+   "FALSE",
+   "Yes, second.",
+   false
+  ],
+  "age": [
+   "27",
+   "She says 27.",
+   false
+  ],
+  "immigration_status": [
+   "",
+   null,
+   true
+  ],
+  "transport": [
+   "public_transit",
+   "She takes the bus.",
+   false
+  ],
+  "zip": [
+   "98405",
+   null,
+   true
+  ],
+  "county": [
+   "Pierce",
+   null,
+   true
+  ]
+ }
+}
