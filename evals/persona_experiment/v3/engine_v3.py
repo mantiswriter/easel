@@ -747,6 +747,9 @@ NEED_PROGRAMS = {
     # Round 6 needs, met by service sites only (passthrough so help_wanted keeps them)
     "social_connection": [], "caregiver_support": [], "pet_care": [], "employment": [], "education": [],
     "legal_help": [], "clothing_household": [], "home_repair_safety": [],
+    # Round 7 needs, met by service sites only
+    "medications": [], "dental": [], "family_planning": [], "quit_tobacco": [], "immunizations": [],
+    "child_support": [], "id_documents": [], "car_seat": [], "breast_pump": [],
 }
 
 
