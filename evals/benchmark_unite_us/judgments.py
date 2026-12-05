@@ -363,3 +363,8 @@ J.update({
  ("AMB-21", "Benton-Franklin Community Action Connections (BFCAC)"): (2, 2, "housing;utilities", "community action agency: energy and housing help; $2,100/month for 6, at risk of losing housing"),
  ("AMB-21", "TCCH Kennewick - Medical & Dental"): (1, 2, "", "health centre; uninsured and pregnant, but coverage not asked"),
 })
+
+# v7: after PR 23 (head 72f0ed2).
+PSI_Q = "PSI Queer & Trans Parent Support Group (online)"
+J.update({(c, PSI_Q): (1, 0, "", "online group for LGBTQIA+ parents; nothing in the case says she is LGBTQIA+")
+          for c in ["AMB-04", "AMB-10", "AMB-12", "AMB-14", "AMB-20"]})

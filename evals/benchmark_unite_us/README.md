@@ -265,6 +265,33 @@ less specific list.
 Still open: AMB-06 (self-employed, no paid leave) and AMB-25 (food slot is a mutual-aid group 23.5 km away). Direct
 need match (76% vs 88%) is still the one figure where a navigator using Unite Us is ahead.
 
+## v7: after PR 23 (2026-12-05)
+
+PR 23 (other data thread, head 436e617): rent help no longer counts as housing for people in shelter or with no
+steady place, sites are not offered outside their stated service area, dental-only health centre sites no longer
+count as child health, CYSHCN coordinators and fare-free transit in 9 counties are added, and rows for LGBTQIA+
+people are offered only when the person asks for LGBTQ-affirming services. Files: `*_v7.*`.
+
+An earlier PR 23 head (72f0ed2) offered an online group for LGBTQIA+ parents as the emotional support pick in five
+cases where nothing says the person is LGBTQIA+ (judged not usable; at that head core fit fell to 8.00 and asked
+needs covered to 92%). The gate at 436e617 fixed it, and those five cases are back to their v6 picks.
+
+| Ours | v6 (PR 21) | v7 (PR 23) | Unite Us as-is | Unite Us navigator-picked |
+|---|---|---|---|---|
+| Core fit per slot (/10) | 8.18 | **8.22** | 6.40 | 6.87 |
+| Asked needs covered | 97% | **98%** | 52% | 83% |
+| Cases with every asked need covered | 24 | **25** | 6 | 16 |
+| Items that directly match an asked need | 76% | **77%** | 42% | 88% |
+| Items the person clearly can't use | 1% | 1% | 41% | 3% |
+| Contact details shown (/2) | 1.24 | 1.26 | 1.37 | 1.45 |
+| Case wins / ties / losses vs navigator-picked | 16 / 3 / 7 | **16 / 4 / 6** | | |
+| Case wins / ties / losses vs Unite Us as-is | 22 / 2 / 2 | **23 / 2 / 1** | | |
+
+Only AMB-25 changed: the pregnant, unsheltered client now gets a nearby health centre, a WIC clinic and the family
+shelter intake line instead of a mutual-aid group 23.5 km away, and ties the navigator. The one need still uncovered
+is AMB-06's time off work (self-employed and not opted in to paid leave, so the engine says she doesn't qualify).
+Direct need match (77% vs 88%) is still the one figure where a navigator using Unite Us is ahead.
+
 ## Caveats (read before quoting the numbers)
 
 - **One rater, not blind.** Need match and eligibility were judged by Claude, the same session that ran the
