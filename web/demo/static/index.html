@@ -95,6 +95,16 @@ tr.flash{animation:flash 1.6s ease-out}
 .multi label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:#fff}
 .multi label:has(input:checked){background:var(--soft);border-color:var(--soft)}
 .declined{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* Confirm-all modal */
+dialog.modal{border:1px solid var(--line);border-radius:22px;padding:24px;width:min(560px,calc(100% - 32px));max-height:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog.modal::backdrop{background:rgba(40,3,15,.4)}
+dialog.modal h2{font:400 28px/1.15 var(--serif);margin:0 0 8px}
+dialog.modal p{margin:0 0 12px;color:var(--mute);font-size:15px}
+.dlist{list-style:none;margin:0 0 20px;padding:0;max-height:46vh;overflow:auto;border-top:1px solid var(--line)}
+.dlist li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.dlist .v{color:var(--mute)}
+.dlist .pill{align-self:center}
+.dact{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
 @media (max-width:640px){
   #ftab thead{display:none}
   #ftab tr,#ftab td{display:block;border:0}
@@ -288,6 +298,15 @@ pre.sms{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
 </section>
 </main>
 
+<dialog class="modal" id="confDlg" aria-labelledby="confDlgH" aria-describedby="confDlgP">
+  <h2 id="confDlgH">Confirm answers without checking?</h2>
+  <p id="confDlgP">These were estimated, inferred, sensitive or not discussed. Confirming means you checked them with the client or chart.</p>
+  <ul class="dlist" id="confDlgList"></ul>
+  <div class="dact">
+    <button class="btn sec" id="confBack" autofocus>Go back and check</button>
+    <button class="btn" id="confYes">Confirm all</button>
+  </div>
+</dialog>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -410,7 +429,31 @@ $("#ftab").addEventListener("change", e => {
   renderConfirm(); const el = document.querySelector(keep); if (el) el.focus();
 });
 $("#showAll").onchange = renderConfirm;
-$("#confAll").onclick = () => { for (const c of CAT) if (ST[c.field].extracted) ST[c.field].ok = true; renderConfirm(); };
+/* Mark all confirmed: if answers still need checking, ask first in a modal */
+function shownValue(c, v) {
+  if (v === "" || v == null) return "No answer";
+  if (v === "declined") return "Prefers not to say";
+  if (c.field === "household_income_monthly" && /^\d+$/.test(v)) return "$" + Number(v).toLocaleString("en-US") + " a month";
+  const names = Object.fromEntries(c.options.map(o => [o.value, o.label]));
+  return v.split(";").filter(Boolean).map(x => names[x] || x.replace(/_/g, " ")).join(", ");
+}
+const whyCheck = (c, st) => c.sensitive ? "sensitive" : st.quote ? "estimated or inferred" : "not discussed";
+function confirmAllNow() { for (const c of CAT) if (ST[c.field].extracted) ST[c.field].ok = true; renderConfirm(); }
+$("#confAll").onclick = () => {
+  const open = CAT.filter(c => ST[c.field].extracted && !ST[c.field].ok);
+  if (!open.length) return confirmAllNow();
+  const n = open.length;
+  $("#confDlgH").textContent = `Confirm ${n} answer${n === 1 ? "" : "s"} without checking?`;
+  $("#confYes").textContent = `Confirm all ${n}`;
+  $("#confDlgList").innerHTML = open.map(c => `<li><span><b>${esc(c.label)}</b><br><span class="v">${esc(shownValue(c, ST[c.field].value))}</span></span>
+    <span class="pill mutep">${whyCheck(c, ST[c.field])}</span></li>`).join("");
+  $("#confDlg").showModal();
+  $("#confBack").focus();
+};
+$("#confBack").onclick = () => $("#confDlg").close();
+$("#confYes").onclick = () => { $("#confDlg").close(); confirmAllNow(); };
+$("#confDlg").addEventListener("close", () => $("#confAll").focus());
+$("#confDlg").addEventListener("click", e => { if (e.target === $("#confDlg")) $("#confDlg").close(); });  // click on the backdrop
 function focusField(f) {
   const row = document.querySelector(`tr[data-row="${f}"]`); if (!row) return;
   row.scrollIntoView({block: "center", behavior: "smooth"});
