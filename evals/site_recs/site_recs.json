@@ -877,7 +877,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1402,
+  "n_candidates": 1403,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1380,7 +1380,7 @@
     ]
    }
   ],
-  "n_candidates": 1367,
+  "n_candidates": 1368,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1535,7 +1535,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1383,
+  "n_candidates": 1384,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2023,7 +2023,7 @@
     ]
    }
   ],
-  "n_candidates": 1378,
+  "n_candidates": 1379,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -4245,7 +4245,7 @@
     ]
    }
   ],
-  "n_candidates": 1376,
+  "n_candidates": 1377,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -5085,7 +5085,7 @@
     ]
    }
   ],
-  "n_candidates": 1428,
+  "n_candidates": 1429,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6882,7 +6882,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1346,
+  "n_candidates": 1347,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7197,7 +7197,7 @@
     ]
    }
   ],
-  "n_candidates": 1354,
+  "n_candidates": 1355,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7697,7 +7697,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1371,
+  "n_candidates": 1372,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7862,7 +7862,7 @@
     ]
    }
   ],
-  "n_candidates": 1396,
+  "n_candidates": 1397,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8164,7 +8164,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1361,
+  "n_candidates": 1362,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9192,7 +9192,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1416,
+  "n_candidates": 1417,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9367,7 +9367,7 @@
     ]
    }
   ],
-  "n_candidates": 1373,
+  "n_candidates": 1374,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -11632,7 +11632,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 281,
+  "n_candidates": 282,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12146,7 +12146,7 @@
     ]
    }
   ],
-  "n_candidates": 1410,
+  "n_candidates": 1411,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12326,7 +12326,7 @@
     ]
    }
   ],
-  "n_candidates": 1360,
+  "n_candidates": 1361,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12536,47 +12536,46 @@
     "score": 160.0
    },
    {
-    "service_id": "curated:32fd470cf0b7",
-    "name": "Empowering Youth and Families Outreach (EYFO) Community Diaper Bank",
-    "org": "Empowering Youth and Families Outreach",
-    "sector": null,
-    "why": "you asked for help with baby supplies",
+    "service_id": "curated:25c74c5084c4",
+    "name": "West Seattle Food Bank Clothesline (free clothing bank)",
+    "org": "West Seattle Food Bank",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
     "needs_met": [
-     "baby_supplies",
-     "pregnancy_and_parenting_support"
+     "baby_supplies"
     ],
     "needs_met_directly": [
-     "baby_supplies",
-     "pregnancy_and_parenting_support"
+     "baby_supplies"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 6.2,
+    "distance_km": 6.6,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "8172 Rainier Ave South, Seattle",
-    "phone": "(206) 803-3936",
-    "url": "https://www.eyfo.org/",
-    "hours": null,
+    "address": "5444 Delridge Way SW Ste. 100, Seattle",
+    "phone": "(206) 932-9023",
+    "url": "https://westseattlefoodbank.org/clothesline/",
+    "hours": "Tuesdays, Thursdays and Saturdays 10 am-1 pm",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.eyfo.org/",
-    "source_name": "Hand-checked entry from https://www.eyfo.org/",
-    "score": 140.7
+    "source_url": "https://westseattlefoodbank.org/clothesline/",
+    "source_name": "Hand-checked entry from https://westseattlefoodbank.org/clothesline/",
+    "score": 148.0
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-013856",
@@ -12653,7 +12652,7 @@
     ]
    }
   ],
-  "n_candidates": 1309,
+  "n_candidates": 1310,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13458,7 +13457,7 @@
     ]
    }
   ],
-  "n_candidates": 1345,
+  "n_candidates": 1346,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13628,7 +13627,7 @@
     ]
    }
   ],
-  "n_candidates": 1400,
+  "n_candidates": 1401,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15113,7 +15112,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1356,
+  "n_candidates": 1357,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15268,7 +15267,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1358,
+  "n_candidates": 1359,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15425,7 +15424,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1358,
+  "n_candidates": 1359,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15596,7 +15595,7 @@
     ]
    }
   ],
-  "n_candidates": 1365,
+  "n_candidates": 1366,
   "unmet_needs": [
    "phone_internet",
    "time_off_work"
@@ -15911,7 +15910,7 @@
     ]
    }
   ],
-  "n_candidates": 1417,
+  "n_candidates": 1418,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16232,7 +16231,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1364,
+  "n_candidates": 1365,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16398,7 +16397,7 @@
     ]
    }
   ],
-  "n_candidates": 1445,
+  "n_candidates": 1446,
   "unmet_needs": [
    "housing"
   ],

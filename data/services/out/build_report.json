@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T06:33:58+00:00",
- "total_records": 4578,
+ "built_at": "2026-12-05T06:37:56+00:00",
+ "total_records": 4580,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -204,14 +204,14 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 166,
-   "kept": 166,
+   "normalized": 168,
+   "kept": 168,
    "errors": 0,
-   "warnings": 110
+   "warnings": 112
   }
  ],
  "issue_counts": {
-  "warning:no_coords": 1327,
+  "warning:no_coords": 1329,
   "warning:no_county": 9,
   "warning:stale_source": 466
  },
@@ -268,16 +268,16 @@
   "legal_aid": 27,
   "peer_support": 22,
   "perinatal_mental_health": 21,
-  "baby_supplies": 14,
+  "baby_supplies": 15,
   "transit_fare_help": 13,
   "emergency_shelter": 12,
   "mental_health": 12,
   "statewide": 10,
   "mutual_aid": 10,
   "rent_utility_help": 7,
+  "free_store": 6,
   "community_fridge": 5,
   "meal_program": 5,
-  "free_store": 4,
   "paid_leave": 1,
   "phone_internet_help": 1,
   "family_planning": 1,
@@ -287,11 +287,11 @@
  "field_coverage": {
   "lat": 2922,
   "languages": 140,
-  "hours": 622,
-  "modality": 4467,
+  "hours": 623,
+  "modality": 4469,
   "fit_tags": 40,
   "access_mode": 47,
-  "cost": 874,
+  "cost": 876,
   "id_required": 27,
   "transit_access": 0,
   "waitlist_status": 4,
@@ -299,7 +299,7 @@
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 807,
+  "accepted": 812,
   "pending_review": 3,
   "rejected": [],
   "rejected_count": 0,
@@ -310,27 +310,27 @@
    "languages": 74,
    "populations_served": 0,
    "eligibility_requirements": 0,
-   "hours": 576,
+   "hours": 577,
    "fit_tags": 11,
    "waitlist_status": 4
   },
   "coverage_after": {
-   "cost": 874,
+   "cost": 876,
    "access_mode": 47,
    "id_required": 27,
    "languages": 140,
    "populations_served": 67,
-   "eligibility_requirements": 215,
-   "hours": 622,
+   "eligibility_requirements": 217,
+   "hours": 623,
    "fit_tags": 40,
    "waitlist_status": 4
   }
  },
- "burden_score_mean": 3.8,
+ "burden_score_mean": 3.9,
  "badges": {
-  "Free or sliding fee": 874,
+  "Free or sliding fee": 876,
   "Can start by phone": 280,
-  "Evening or weekend hours": 45,
+  "Evening or weekend hours": 46,
   "Walk-in, no appointment": 26,
   "No ID needed": 25
  },

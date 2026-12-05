@@ -454613,5 +454613,239 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "World Relief public page (facts)"
+ },
+ {
+  "id": "curated:25c74c5084c4",
+  "name": "West Seattle Food Bank Clothesline (free clothing bank)",
+  "org": "West Seattle Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "free_store",
+   "baby_supplies"
+  ],
+  "programs": [],
+  "address": "5444 Delridge Way SW Ste. 100",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98106",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 932-9023",
+  "url": "https://westseattlefoodbank.org/clothesline/",
+  "languages": [],
+  "hours": "Tuesdays, Thursdays and Saturdays 10 am-1 pm",
+  "eligibility_notes": "Free new and like-new clothing for all ages (infant to adult) and hygiene products. Open to anyone in the area who needs help; no appointment; shop once per month.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Anyone in the area who needs help",
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "We help with new and like-new clothing for all ages (infant to adult), hygiene products, and more at a free clothing bank, The Clothesline.",
+     "url": "https://westseattlefoodbank.org/clothesline/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T06:37:48+00:00"
+    }
+   ],
+   "service_tags": [
+    {
+     "value": "baby_supplies",
+     "quote": "We help with new and like-new clothing for all ages (infant to adult), hygiene products, and more at a free clothing bank, The Clothesline.",
+     "url": "https://westseattlefoodbank.org/clothesline/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T06:37:50+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Anyone in the area who needs help",
+     "quote": "The Clothesline is open for anyone in the area who needs assistance.",
+     "url": "https://westseattlefoodbank.org/clothesline/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T06:37:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=West+Seattle+Food+Bank+Clothesline+%28free+clothing+bank%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=West+Seattle+Food+Bank+Clothesline+%28free+clothing+bank%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22West+Seattle+Food+Bank+Clothesline+%28free+clothing+bank%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://westseattlefoodbank.org/clothesline/",
+  "source_publisher": "West Seattle Food Bank",
+  "source_record_id": null,
+  "source_url": "https://westseattlefoodbank.org/clothesline/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "West Seattle Food Bank public page (facts)"
+ },
+ {
+  "id": "curated:0c9707be0948",
+  "name": "Clothes For Kids (free school wardrobes)",
+  "org": "Clothes For Kids",
+  "sector": "nonprofit",
+  "service_tags": [
+   "free_store"
+  ],
+  "programs": [],
+  "address": "16725 52nd Avenue West, Suite B",
+  "city": "Lynnwood",
+  "state": "WA",
+  "zip": "98037",
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 741-6500",
+  "url": "https://www.clothesforkids.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free school wardrobe once a school year (August 3 to March 20 for 2026-2027) for income-eligible students from Head Start/ECEAP through 12th grade who attend school or live in Snohomish County or the Northshore School District. Book an appointment or a pick-up wardrobe online.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Income-eligible students (Head Start/ECEAP to 12th grade) in Snohomish County or Northshore School District",
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Clothes for Kids provides free wardrobes to lower-income students.",
+     "url": "https://www.clothesforkids.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T06:37:50+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Income-eligible students (Head Start/ECEAP to 12th grade) in Snohomish County or Northshore School District",
+     "quote": "Any youth who attends school (or lives) in Snohomish County or the Northshore School District (Head Start/ECEAP through the 12 th grade) and is income eligible qualifies for Clothes for Kids.",
+     "url": "https://www.clothesforkids.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T06:37:54+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Clothes+For+Kids+%28free+school+wardrobes%29+Lynnwood+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Clothes+For+Kids+%28free+school+wardrobes%29&find_loc=Lynnwood%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Clothes+For+Kids+%28free+school+wardrobes%29%22+Lynnwood"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.clothesforkids.org/",
+  "source_publisher": "Clothes For Kids",
+  "source_record_id": null,
+  "source_url": "https://www.clothesforkids.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Clothes For Kids public page (facts)"
  }
 ]
