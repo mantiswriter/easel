@@ -2561,14 +2561,14 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 > I'm pregnant, due in February. I need to be safe at home. (said in Spanish)
 
-**Checks:** must meet directly safety; one pick run for the community latino; known data gap: community: latino
+**Checks:** must meet directly safety; one pick run for the community latino
 
-**Our top 3 today (known gap):**
+**Our top 3 today (pass):**
 
-1. API Chaya helpline and survivor services (safety)
-   - Source quote (populations served): "Free, confidential, and language-accessible wraparound services for survivors of domestic violence, sexual assault, and human trafficking." ([page](https://apichaya.org))
-   - Source quote (cost): "All of our services are 100% free and confidential." ([page](https://apichaya.org/survivor-support-services-1))
-   - Record source: [Hand-checked entry from https://apichaya.org/get-help](https://apichaya.org/get-help)
+1. Consejo Domestic Violence Program (Latinx survivors, in Spanish) (safety, 25.4 km)
+   - Source quote (service tags): "Our bilingual, advocacy-based counseling helps survivors overcome barriers that keep them from achieving their safety and recovery." ([page](https://consejocounseling.org/DomesticViolence))
+   - Source quote (languages): "all delivered in Spanish" ([page](https://consejocounseling.org/DomesticViolence))
+   - Record source: [Hand-checked entry from https://consejocounseling.org/DomesticViolence](https://consejocounseling.org/DomesticViolence)
 2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
@@ -2576,8 +2576,6 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Source quote (eligibility requirements): "Help Me Grow services are free and available to anyone in Washington state" ([page](https://helpmegrowwa.org/hotline))
    - Source quote (languages): "We have bilingual and bicultural staff who speak Spanish. Other languages are served using interpreters via the AT&T Language Line." ([page](https://helpmegrowwa.org/hotline))
    - Record source: [Hand-checked entry from https://helpmegrowwa.org/hotline](https://helpmegrowwa.org/hotline)
-
-Notes: no pick run for the latino community (known data gap)
 
 ## EDGE-106: Avery (King County)
 
@@ -4186,3 +4184,560 @@ Notes: no pick tagged smoke_alarm (known data gap)
    - Source quote (service tags): "Human connection and peer support" ([page](https://crisisconnections.org/wa-warm-line))
    - Source quote (hours): "2pm – 9pm / 7 Days a Week" ([page](https://crisisconnections.org/wa-warm-line))
    - Record source: [Hand-checked entry from https://crisisconnections.org/wa-warm-line](https://crisisconnections.org/wa-warm-line)
+
+## EDGE-171: Nell (Pierce County)
+
+**Case:** Tacoma (Pierce), pregnant: paying for prescriptions (ArrayRx)
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Pierce County (ZIP 98405); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** medications
+
+> I'm pregnant, due in March. I need medications.
+
+**Checks:** must meet directly medications; one pick tagged medication help
+
+**Our top 3 today (pass):**
+
+1. ArrayRx prescription discount card (WA Prescription Drug Program) (medications)
+   - Source quote (service tags): "The Washington Prescription Drug Program (WPDP) offers a state-sponsored prescription drug discount card to provide savings to Washingtonians." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions))
+   - Record source: [Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions](https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions)
+2. Pierce North Community Services Office (food, money, 0.8 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Sea Mar CHC - Tacoma S. Cushman Ave. (child health, health coverage, 0.4 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-172: Orla (Franklin County)
+
+**Case:** Pasco (Franklin), Spanish, pregnant smoker: quit tobacco (Quitline)
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Franklin County (ZIP 99301); speaks Spanish; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** quit tobacco
+
+> I'm pregnant, due in March. I need quit tobacco. (said in Spanish)
+
+**Checks:** must meet directly quit tobacco; one pick lists language Spanish
+
+**Our top 3 today (pass):**
+
+1. Washington State Tobacco Quitline (free quit coaching, pregnancy support) (quit_tobacco)
+   - Source quote (service tags): "All Washington residents are eligible for some amount of free counseling through the Washington State Quitline." ([page](https://doh.wa.gov/you-and-your-family/commercial-tobacco/how-quit/counseling))
+   - Source quote (languages): "Spanish speakers can call the Quitline at" ([page](https://doh.wa.gov/you-and-your-family/commercial-tobacco/how-quit/counseling))
+   - Record source: [Hand-checked entry from https://doh.wa.gov/you-and-your-family/commercial-tobacco/how-quit/counseling](https://doh.wa.gov/you-and-your-family/commercial-tobacco/how-quit/counseling)
+2. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+3. Mamás en Comunidad grupo de apoyo (Benton-Franklin Health District) (emotional support, 0.0 km)
+   - Source quote (languages): "Un espacio gratuito y sin prejuicios para hablar abiertamente sobre la maternidad, para mamás embarazadas y mamás con niños recién nacidos a 2 años de edad." ([page](https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health))
+   - Record source: [Hand-checked entry from https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health](https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health)
+
+## EDGE-173: Poppy (Thurston County)
+
+**Case:** Olympia (Thurston), postpartum: birth control
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Thurston County (ZIP 98501); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** family planning
+
+> I had my baby in October. I need family planning.
+
+**Checks:** must meet directly family planning; one pick tagged family planning
+
+**Our top 3 today (pass):**
+
+1. Olympia Health Center (family planning, Olympia) (family_planning, 0.0 km)
+   - Source quote (service tags): "Olympia Health Center 800-769-0045 402 Legion Way, Suite 201 Olympia, WA, 98501" ([page](https://doh.wa.gov/srhpclinicfinder))
+   - Record source: [Hand-checked entry from https://doh.wa.gov/srhpclinicfinder](https://doh.wa.gov/srhpclinicfinder)
+2. Olympia Community Services Office (food, money, 2.5 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Sea Mar CHC - Tumwater Capitol Blvd SE (child health, health coverage, 1.9 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-174: Rhea (Kittitas County)
+
+**Case:** Ellensburg (Kittitas), postpartum: birth control in a rural county
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Kittitas County (ZIP 98926); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** family planning
+
+> I had my baby in October. I need family planning.
+
+**Checks:** must meet directly family planning
+
+**Our top 3 today (pass):**
+
+1. Ellensburg Health Center (family planning, Ellensburg) (family_planning, 0.0 km)
+   - Source quote (service tags): "Ellensburg Health Center 509-207-3017 613 North Pine Street Ellensburg, WA, 98926" ([page](https://doh.wa.gov/srhpclinicfinder))
+   - Record source: [Hand-checked entry from https://doh.wa.gov/srhpclinicfinder](https://doh.wa.gov/srhpclinicfinder)
+2. Ellensburg Branch Community Services Office (food, money, 1.7 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. CHCW - Ellensburg Medical and Dental Services (child health, health coverage, 1.6 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-175: Sasha (King County)
+
+**Case:** Seattle (King), toddler needs a dentist: ABCD
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); King County (ZIP 98108); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; uses public transit.
+
+**Needs asked:** dental
+
+> I'm pregnant, due in March. I need dental.
+
+**Checks:** must meet directly dental; one pick tagged dental care
+
+**Our top 3 today (pass):**
+
+1. King County Access to Baby and Child Dentistry (ABCD) (dental)
+   - Source quote (eligibility requirements): "Do you have any children five years old or younger (or Children with a Developmental Disabilities Administration (DDA) indicator through age twelve)?" ([page](https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/dental-clinics-programs/abcd))
+   - Source quote (service tags): "Contact us for help locating an ABCD dentist at 1-800-756-5437" ([page](https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/dental-clinics-programs/abcd))
+   - Record source: [Hand-checked entry from https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/dental-clinics-programs/abcd](https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/dental-clinics-programs/abcd)
+2. Neighborcare Health at Georgetown (child health, health coverage, 0.8 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Rainier Community Services Office (food, money, 2.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-176: Tova (Chelan County)
+
+**Case:** Wenatchee (Chelan), postpartum: dental (ABCD Chelan-Douglas)
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Chelan County (ZIP 98801); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** dental
+
+> I had my baby in October. I need dental.
+
+**Checks:** must meet directly dental; one pick tagged dental care
+
+**Our top 3 today (pass):**
+
+1. Chelan-Douglas Health District Access to Baby and Child Dentistry (ABCD) (dental)
+   - Source quote (service tags): "ABCD connects low-income families with providers who know how to care for young children" ([page](https://cdhd.wa.gov/abcd-access-to-baby-child-dentistry))
+   - Record source: [Hand-checked entry from https://cdhd.wa.gov/abcd-access-to-baby-child-dentistry](https://cdhd.wa.gov/abcd-access-to-baby-child-dentistry)
+2. Wenatchee Community Services Office (food, money, 2.1 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. CVCH New Path (child health, health coverage, 0.6 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-177: Una (Spokane County)
+
+**Case:** Spokane, postpartum: baby vaccines
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Spokane County (ZIP 99205); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; uses public transit.
+
+**Needs asked:** immunizations
+
+> I had my baby in October. I need immunizations.
+
+**Checks:** must meet directly immunizations
+
+**Our top 3 today (pass):**
+
+1. Washington Childhood and Adult Vaccine Programs (free vaccines) (immunizations)
+   - Source quote (service tags): "All vaccines recommended for children and adolescents remain available at no cost through Washington’s universal Childhood Vaccine Program at participating provider sites." ([page](https://doh.wa.gov/vaccines))
+   - Record source: [Hand-checked entry from https://doh.wa.gov/vaccines](https://doh.wa.gov/vaccines)
+2. Maple Street Clinic (child health, health coverage, 0.5 km)
+   - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+3. Spokane Maple Community Services Office (food, money, 2.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-178: Vivian (Clark County)
+
+**Case:** Vancouver (Clark), postpartum, single parent: child support
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Clark County (ZIP 98661); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** child support
+
+> I had my baby in October. I need child support.
+
+**Checks:** must meet directly child support
+
+**Our top 3 today (pass):**
+
+1. DSHS Division of Child Support (child_support)
+   - Source quote (service tags): "Secure your family’s well-being with child support enforcement, parentage establishment services" ([page](https://www.dshs.wa.gov/esa/division-child-support))
+   - Record source: [Hand-checked entry from https://www.dshs.wa.gov/esa/division-child-support](https://www.dshs.wa.gov/esa/division-child-support)
+2. Sea Mar CHC - 2502 E. Fourth Plain Blvd. (child health, health coverage, 1.4 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Columbia River Community Services Office (food, money, 7.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-179: Wynn (Snohomish County)
+
+**Case:** Everett (Snohomish), unsheltered, pregnant: getting an ID
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Snohomish County (ZIP 98201); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); no steady place to stay; walk.
+
+**Needs asked:** id documents. **Also screened:** housing
+
+> I'm pregnant, due in March. I don't have a steady place to stay. I need id documents.
+
+**Checks:** must meet directly id documents
+
+**Our top 3 today (pass):**
+
+1. Centralized Intake (housing, 6.3 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+2. Free or $5 state ID for people experiencing homelessness (DOL) (id_documents)
+   - Source quote (service tags): "If you are experiencing homelessness, you're eligible for a no-cost ID (one per lifetime) or a reduced-fee ID for $5." ([page](https://dol.wa.gov/node/2162))
+   - Record source: [Hand-checked entry from https://dol.wa.gov/node/2162](https://dol.wa.gov/node/2162)
+3. Everett Community Services Office (food, money, 1.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-180: Yvette (Whatcom County)
+
+**Case:** Bellingham (Whatcom), pregnant: car seat check
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Whatcom County (ZIP 98225); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** car seat
+
+> I'm pregnant, due in March. I need car seat.
+
+**Checks:** must meet directly car seat; one pick tagged car seat
+
+**Our top 3 today (pass):**
+
+1. Washington Child Passenger Safety Program: find a car seat inspection station (car_seat)
+   - Source quote (service tags): "Find a car seat inspection service" ([page](https://www.wacarseats.com/))
+   - Record source: [Hand-checked entry from https://www.wacarseats.com/](https://www.wacarseats.com/)
+2. UCNW 218 Unity (child health, health coverage, 0.6 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Bellingham Community Services Office (food, money, 4.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-181: Zinnia (Pierce County)
+
+**Case:** Puyallup (Pierce), pregnancy loss: emotional support (TEARS group)
+
+**Profile:** Age 28; pregnancy ended without a birth; 1 child (age 3); Pierce County (ZIP 98371); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** emotional support
+
+> I lost the pregnancy. I need someone to talk to.
+
+**Checks:** must meet emotional support; one pick tagged pregnancy loss support, perinatal mental health, peer support
+
+**Our top 3 today (pass):**
+
+1. WA Warm Line (peer support line, Crisis Connections) (emotional support)
+   - Source quote (service tags): "Human connection and peer support" ([page](https://crisisconnections.org/wa-warm-line))
+   - Source quote (hours): "2pm – 9pm / 7 Days a Week" ([page](https://crisisconnections.org/wa-warm-line))
+   - Record source: [Hand-checked entry from https://crisisconnections.org/wa-warm-line](https://crisisconnections.org/wa-warm-line)
+2. New Puyallup Clinic (child health, health coverage, 0.9 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Kiosk at South Hill Mall Community Services Office Outstation (food, money, 3.7 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-182: Aurora (Pierce County)
+
+**Case:** Lakewood (Pierce), no smoke alarm, postpartum: West Pierce alarms
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Pierce County (ZIP 98499); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
+
+**Needs asked:** none. **Also screened:** home_repair_safety
+
+> I had my baby in October. I'm not sure what I need.
+
+**Checks:** must meet directly home repair safety; one pick tagged smoke alarm
+
+**Our top 3 today (pass):**
+
+1. West Pierce Fire & Rescue smoke and CO alarm program (Lakewood, University Place, Steilacoom) (home_repair_safety, 1.3 km)
+   - Source quote (service tags): "All residents of Lakewood, Steilacoom, and University Place are eligible for this service. There is no income requirement or restrictions as to who can utilize this program and there is no cost." ([page](https://www.westpierce.org/?p=6596))
+   - Record source: [Hand-checked entry from https://www.westpierce.org/?p=6596](https://www.westpierce.org/?p=6596)
+2. Lakewood Community Services Office (food, money, 1.6 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Lakewood Clinic (child health, health coverage, 1.8 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-183: Blair (Yakima County)
+
+**Case:** Yakima, no smoke alarm, pregnant: Yakima Fire alarms
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Yakima County (ZIP 98902); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
+
+**Needs asked:** none. **Also screened:** home_repair_safety
+
+> I'm pregnant, due in March. I'm not sure what I need.
+
+**Checks:** must meet directly home repair safety; one pick tagged smoke alarm
+
+**Our top 3 today (pass):**
+
+1. Yakima Fire Department free smoke alarm program (home_repair_safety, 0.3 km)
+   - Source quote (service tags): "The goal of the City of Yakima Fire Department’s Smoke alarm program is to install smoke alarm free of charge in the homes of residents who cannot physically or financially do so for themselves." ([page](https://yakimafire.com/smoke-detector-request/))
+   - Record source: [Hand-checked entry from https://yakimafire.com/smoke-detector-request/](https://yakimafire.com/smoke-detector-request/)
+2. Yakima Community Services Office (food, money, 1.6 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Central Washington Family Medicine (child health, health coverage, 0.3 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-184: Corinne (Pierce County)
+
+**Case:** Eatonville (Pierce), no smoke alarm: no city alarm program reaches here
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Pierce County (ZIP 98328); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
+
+**Needs asked:** none. **Also screened:** home_repair_safety
+
+> I had my baby in October. I'm not sure what I need.
+
+**Checks:** must not offer smoke alarm
+
+**Our top 3 today (pass):**
+
+1. MultiCare HS-Eatonville (baby supplies, food, 0.0 km)
+   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+2. Shumway LLC (child care, 0.0 km)
+   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+
+## EDGE-185: Dina (Snohomish County)
+
+**Case:** Lake Stevens (Snohomish), lead worry, postpartum: county lead case management
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Snohomish County (ZIP 98258); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: lead.
+
+**Needs asked:** none. **Also screened:** home_repair_safety
+
+> I had my baby in October. I'm not sure what I need.
+
+**Checks:** must meet directly home repair safety; one pick tagged lead hazard
+
+**Our top 3 today (pass):**
+
+1. Snohomish County Health Department childhood lead case management (home_repair_safety, 11.7 km)
+   - Source quote (service tags): "Public Health Nurses work with families to identify possible lead exposures." ([page](https://snohd.org/433/Blood-Lead-Testing))
+   - Record source: [Hand-checked entry from https://snohd.org/433/Blood-Lead-Testing](https://snohd.org/433/Blood-Lead-Testing)
+2. Everett Community Services Office (food, money, 7.9 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Everett-College Clinic (child health, health coverage, 7.8 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-186: Edie (Clark County)
+
+**Case:** Vancouver (Clark), postpartum: pet food (CHOW)
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Clark County (ZIP 98684); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** pet care
+
+> I had my baby in October. I need help with my pet.
+
+**Checks:** must meet directly pet care
+
+**Our top 3 today (pass):**
+
+1. Humane Society for Southwest Washington CHOW free pet food (Vancouver) (pet_care, 5.9 km)
+   - Source quote (service tags): "Our CHOW program is available to any family or individual in need of pet food assistance." ([page](https://southwesthumane.org/services/pet-food-assistance))
+   - Record source: [Hand-checked entry from https://southwesthumane.org/services/pet-food-assistance](https://southwesthumane.org/services/pet-food-assistance)
+2. Columbia River Community Services Office (food, money, 0.6 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Sea Mar CHC - Vancouver NE 87th Ave. (child health, health coverage, 4.4 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-187: Fern (Kitsap County)
+
+**Case:** Bremerton (Kitsap), pregnant: pet food
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Kitsap County (ZIP 98312); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** pet care
+
+> I'm pregnant, due in March. I need help with my pet.
+
+**Checks:** must meet directly pet care
+
+**Our top 3 today (pass):**
+
+1. Kitsap Humane Society Pet Food Pantry (Silverdale) (pet_care, 7.8 km)
+   - Source quote (service tags): "Donated pet food is distributed free to qualifying households in the amount of a one-month supply for up to five pets." ([page](https://www.kitsap-humane.org/resources/pet-food-pantry/))
+   - Source quote (hours): "open on a walk-in basis between noon and 4:00 pm, seven days a week" ([page](https://www.kitsap-humane.org/resources/pet-food-pantry/))
+   - Record source: [Hand-checked entry from https://www.kitsap-humane.org/resources/pet-food-pantry/](https://www.kitsap-humane.org/resources/pet-food-pantry/)
+2. Bremerton Community Services Office (food, money, 1.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Peninsula Community Health Services - Kitsap Way Dental Clinic (health coverage, 0.6 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-188: Gwen (King County)
+
+**Case:** Kent (King), homeowner, leaking roof, pregnant: home repair
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); King County (ZIP 98032); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: water leaks.
+
+**Needs asked:** none. **Also screened:** home_repair_safety
+
+> I'm pregnant, due in March. I'm not sure what I need.
+
+**Checks:** must meet directly home repair safety; one pick tagged home repair
+
+**Our top 3 today (pass):**
+
+1. King County Housing Repair Program (home_repair_safety, 25.4 km)
+   - Source quote (service tags): "The King County Housing Repair Program provides assistance to low and moderate-income homeowners and renters with disabilities in most parts of King County." ([page](https://kingcounty.gov/en/dept/dchs/human-social-services/housing-homeless-services/homeowners-renter-resources/housing-repair))
+   - Record source: [Hand-checked entry from https://kingcounty.gov/en/dept/dchs/human-social-services/housing-homeless-services/homeowners-renter-resources/housing-repair](https://kingcounty.gov/en/dept/dchs/human-social-services/housing-homeless-services/homeowners-renter-resources/housing-repair)
+2. King South Community Services Office (food, money, 0.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Sea Mar CHC - Kent 233 2nd Ave. S. (child health, health coverage, 1.3 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-189: Hattie (Pierce County)
+
+**Case:** Tacoma (Pierce), homeowner, broken stove, postpartum: home repair
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Pierce County (ZIP 98405); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: stove.
+
+**Needs asked:** none. **Also screened:** home_repair_safety
+
+> I had my baby in October. I'm not sure what I need.
+
+**Checks:** must meet directly home repair safety; one pick tagged home repair
+
+**Our top 3 today (pass):**
+
+1. Pierce County Home Repair Program (home_repair_safety, 3.1 km)
+   - Source quote (service tags): "Pierce County's Home Repair Program provides no-cost home repairs to income-eligible homeowners in Pierce County." ([page](https://www.piercecountywa.gov/1283/Home-Repairs))
+   - Record source: [Hand-checked entry from https://www.piercecountywa.gov/1283/Home-Repairs](https://www.piercecountywa.gov/1283/Home-Repairs)
+2. Pierce North Community Services Office (food, money, 0.8 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Sea Mar CHC - Tacoma S. Cushman Ave. (child health, health coverage, 0.4 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-190: Ivy (Okanogan County)
+
+**Case:** Omak (Okanogan), no car, pregnant: rides (TranGO)
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Okanogan County (ZIP 98841); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; walk.
+
+**Needs asked:** transportation
+
+> I'm pregnant, due in March. I need rides to appointments.
+
+**Checks:** must meet directly transportation; one pick tagged rides general, transit fare help
+
+**Our top 3 today (pass):**
+
+1. TranGO Okanogan County Transit buses (transportation, 7.8 km)
+   - Source quote (service tags): "Bus fare is $1 per boarding." ([page](https://www.okanogantransit.com/routes___schedules/fares_passes.php))
+   - Source quote (service tags): "Persons 18 and under ride FREE as of 09/01/2022!!!" ([page](https://www.okanogantransit.com/routes___schedules/fares_passes.php))
+   - Record source: [Hand-checked entry from https://www.okanogantransit.com/routes___schedules/fares_passes.php](https://www.okanogantransit.com/routes___schedules/fares_passes.php)
+2. Okanogan County Community Services Office (food, money, 1.0 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. FHC Omak Dental Clinic (health coverage, 1.6 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-191: Juno (Lincoln County)
+
+**Case:** Davenport (Lincoln), no car, postpartum: rides (community shuttle)
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Lincoln County (ZIP 99122); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; walk.
+
+**Needs asked:** transportation
+
+> I had my baby in October. I need rides to appointments.
+
+**Checks:** must meet directly transportation; one pick tagged rides general
+
+**Our top 3 today (pass, warning):**
+
+1. Special Mobility Services Community Shuttles (Davenport, Ritzville, Newport to Spokane) (transportation, 55.8 km)
+   - Source quote (service tags): "SMS provides intercity transportation in a three-county area, linking rural communities in Eastern Washington with Spokane." ([page](https://www.specialmobility.org/routes/))
+   - Record source: [Hand-checked entry from https://www.specialmobility.org/routes/](https://www.specialmobility.org/routes/)
+2. Special Mobility Services (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+
+Notes: warning: same organization twice: Special Mobility Services
+
+## EDGE-192: Kit (San Juan County)
+
+**Case:** Friday Harbor (San Juan), postpartum: parenting support
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); San Juan County (ZIP 98250); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** pregnancy and parenting support
+
+> I had my baby in October. I need help with the pregnancy and parenting.
+
+**Checks:** must meet pregnancy and parenting support; one pick tagged parenting support
+
+**Our top 3 today (pass):**
+
+1. San Juan County Health and Community Services - Friday Harbor (pregnancy and parenting support, 0.0 km)
+   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
+2. Joyce L. Sobel Family Resource Center (Friday Harbor) (pregnancy and parenting support, 0.0 km)
+   - Source quote (service tags): "Join our Rain or Shine Outdoor Playgroups!" ([page](https://www.sjifrc.org/))
+   - Record source: [Hand-checked entry from https://www.sjifrc.org/](https://www.sjifrc.org/)
+3. Sea Mar CHC - Lopez Island (child health, health coverage, 8.1 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-193: Lena (Asotin County)
+
+**Case:** Clarkston (Asotin), postpartum, disabled, out of work: jobs (DVR)
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Asotin County (ZIP 99403); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; disability: physical.
+
+**Needs asked:** employment. **Also screened:** disability_support
+
+> I had my baby in October. I need help finding work.
+
+**Checks:** must meet directly employment
+
+**Our top 3 today (pass):**
+
+1. Walla Walla Community College - Basic Food Employment & Training (BFET) (Clarkston) (employment, 0.0 km)
+   - Source quote (service tags): "BFET providers can help eligible federal Basic Food recipients with school, training, finding a job and support services." ([page](https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers?page=4))
+   - Record source: [Hand-checked entry from https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers?page=4](https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers?page=4)
+2. Disability Rights Washington (legal advocacy) (disability_support)
+   - Source note (our summary, not a quote): Washington's protection and advocacy agency for people with disabilities: information, referrals and, for some cases, legal representation. Language interpreters available. Office by appointment only.
+   - Source: Hand-checked entry from https://www.disabilityrightswa.org/ ([link](https://www.disabilityrightswa.org/))
+3. WorkSource Clarkston employment services (Clarkston) (employment, 0.0 km)
+   - Source quote (service tags): "BFET providers can help eligible federal Basic Food recipients with school, training, finding a job and support services." ([page](https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers?page=4))
+   - Record source: [Hand-checked entry from https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers?page=4](https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers?page=4)

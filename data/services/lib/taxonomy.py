@@ -86,6 +86,16 @@ SERVICE_TAGS = {
     "weatherization": "Free weatherization: insulation, heating repair or replacement, energy upgrades",
     "lead_hazard": "Lead: child blood lead testing, home lead inspection or abatement",
     "smoke_alarm": "Free smoke or carbon monoxide alarms and installation",
+    # round 7: health and paperwork
+    "medication_help": "Prescription drug discounts or help paying for medicines",
+    "tobacco_quitline": "Free coaching and help to quit tobacco or vaping",
+    "dental_care": "Dental care, including Apple Health dental for young children (ABCD)",
+    "immunization": "Vaccines for children and adults",
+    "child_support": "Child support services (opening a case, collecting or paying support)",
+    "id_documents": "Help getting a state ID card or other identity documents",
+    "car_seat": "Child car seat inspection or free car seats",
+    "breast_pump": "Breast pump coverage or loans",
+    "pregnancy_loss_support": "Support after miscarriage, stillbirth or infant death",
     "tenant_rights": "Free legal help and eviction prevention for renters (eviction defense, repairs, deposits, back-rent help)",
     "rides_general": "Rides for work, shopping and daily needs (not only medical): dial-a-ride, volunteer drivers, community vans",
     # misc
@@ -156,6 +166,7 @@ COMMUNITY_OF_SOURCE_TEXT = {
     "people who are Deaf, hard of hearing or have speech/language differences": {"deaf"},
     "people who are Deaf, DeafBlind or hard of hearing": {"deaf"},
     "Indigenous and Latinx farmworker families": {"indigenous_latin_american", "latino"},
+    "Latinx survivors": {"latino"},
 }
 
 
