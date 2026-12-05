@@ -9,7 +9,7 @@ Asked for: childcare, emotional support, phone internet, pregnancy and parenting
 
 1. **Families of Color Seattle (FOCS) parent groups** (13.5 km (approximate (site has no map point))). Why: you asked for help with emotional support, pregnancy and parenting support. Contact: https://www.focseattle.org/. Source: [Hand-checked entry from https://www.focseattle.org/](https://www.focseattle.org/)
 2. **Child Academy Child Care Center LLC** (0.0 km (same ZIP area)). Why: you asked for help with childcare; not eligible for working connections child care; may cost money. Contact: https://www.findchildcarewa.org/. Source: [DCYF Licensed Childcare Center and School Age Program Providers](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000)
-3. **Open Arms Perinatal Services - Outreach doula home visiting** (distance unknown). Why: you asked for help with pregnancy and parenting support; free. Contact: https://www.openarmsps.org/. Source: [Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)](https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf)
+3. **PSI Queer & Trans Parent Support Group (online)** (distance unknown). Why: you asked for help with emotional support; free. Contact: https://postpartum.net/get-help/psi-online-support-meetings/. Source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 Not covered by these 3: phone internet (no site they qualify for in our data: phone internet).
 
@@ -41,7 +41,7 @@ Clearly not eligible (sites hidden):
 Asked for: baby supplies, housing. Screening suggests: emotional support.
 
 1. **St. Vincent Center Food Bank and Resource Center** (6.6 km (approximate (site has no map point))). Why: you asked for help with baby supplies. Contact: https://catholiccharitiescw.org/st-vincent. Source: [Hand-checked entry from https://catholiccharitiescw.org/st-vincent](https://catholiccharitiescw.org/st-vincent)
-2. **Perinatal Support Washington Warm Line** (by phone). Why: your answers suggest emotional support. Contact: (888) 404-7763. Source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
+2. **PSI Queer & Trans Parent Support Group (online)** (distance unknown). Why: your answers suggest emotional support; free. Contact: https://postpartum.net/get-help/psi-online-support-meetings/. Source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 3. **Yakima Neighborhood Health Services - Anita Monoian Campus** (0.8 km). Why: you qualify for help with child health, health coverage; sliding fee. Contact: (509) 454-4143. Source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
 
 Not covered by these 3: housing (no site they qualify for in our data: housing).

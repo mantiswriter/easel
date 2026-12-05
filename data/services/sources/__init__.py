@@ -207,4 +207,15 @@ REJECTED = [
                "returned 403; colt-transit.org, asotincountytransit.com and wahkiakumcountywa.gov did not resolve; Island "
                "Transit and Jefferson Transit pages read show no fare statement (script-rendered); Special Mobility Services "
                "shuttle pages state no fare."},
+    {"name": "Resources round 3 (2026-12-05): diaper, Dari and family support leads not added", "url": "",
+     "reason": "St. James Family Center (Cathlamet) diapers: only 211/DOH-directory listings (211-derived) and its own "
+               "site refused connections. LCSNW Bremerton Family Center pages now redirect to the LCSNW home page (no "
+               "current statement). Commerce WA Diaper Program 2026-27 grantee list names organizations only, no "
+               "locations or how families get diapers. Grays Harbor County Public Health diaper network: only a May 2024 "
+               "news item, no current access details. ACF diaper pilot 'How to Enroll' sheet (Lower Columbia CAP) is "
+               "undated and did not download. Salvation Army Wenatchee and Catholic Charities Central WA baby items: "
+               "211 listings only. KidVantage serves families through partner agencies; its site did not resolve. ReWA "
+               "counseling languages (Dari, Pashto) are stated on a City of Tukwila resource page, not ReWA's own; ReWA's "
+               "own page only offers a Dari/Pashto download. Lincoln County Family Resource Center: only a library "
+               "links page. Babies in Need (Clark-based): service area unclear on any official page."},
 ]

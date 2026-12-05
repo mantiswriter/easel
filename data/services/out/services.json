@@ -394809,6 +394809,3238 @@
   "license": "Public state publication (facts: program names and counties). Attribute DCYF."
  },
  {
+  "id": "doh_cyshcn:e2b26a2e58ba",
+  "name": "Asotin County Health District - Children with Special Health Care Needs program",
+  "org": "Asotin County Health District",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "102 1st Street",
+  "city": "Asotin",
+  "state": "WA",
+  "zip": "99402",
+  "county": "Asotin",
+  "county_inferred": false,
+  "service_area": [
+   "Asotin"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 552-4122",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Asotin county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Asotin+County+Health+District+-+Children+with+Special+Health+Care+Needs+program+Asotin+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Asotin+County+Health+District+-+Children+with+Special+Health+Care+Needs+program&find_loc=Asotin%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Asotin+County+Health+District+-+Children+with+Special+Health+Care+Needs+program%22+Asotin"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:f9e8af2d42f2",
+  "name": "Benton-Franklin Health District - Children with Special Health Care Needs program",
+  "org": "Benton-Franklin Health District",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "7102 W Okanogan Place",
+  "city": "Kennewick",
+  "state": "WA",
+  "zip": "99336",
+  "county": "Benton",
+  "county_inferred": true,
+  "service_area": [
+   "Benton",
+   "Franklin"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 460-4248",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Care coordination focused on NICU families. Serves Benton, Franklin counties.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Benton-Franklin+Health+District+-+Children+with+Special+Health+Care+Needs+program+Kennewick+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Benton-Franklin+Health+District+-+Children+with+Special+Health+Care+Needs+program&find_loc=Kennewick%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Benton-Franklin+Health+District+-+Children+with+Special+Health+Care+Needs+program%22+Kennewick"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:c2fbe740427c",
+  "name": "Chelan-Douglas Health District - Children with Special Health Care Needs program",
+  "org": "Chelan-Douglas Health District",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "200 Valley Mall Parkway",
+  "city": "East Wenatchee",
+  "state": "WA",
+  "zip": "98802",
+  "county": "Douglas",
+  "county_inferred": true,
+  "service_area": [
+   "Chelan",
+   "Douglas"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 886-6455",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Chelan, Douglas counties.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Chelan-Douglas+Health+District+-+Children+with+Special+Health+Care+Needs+program+East+Wenatchee+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Chelan-Douglas+Health+District+-+Children+with+Special+Health+Care+Needs+program&find_loc=East+Wenatchee%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Chelan-Douglas+Health+District+-+Children+with+Special+Health+Care+Needs+program%22+East+Wenatchee"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:0455471fcd68",
+  "name": "Clallam County Department of Health & Human Services - Children with Special Health Care Needs program",
+  "org": "Clallam County Department of Health & Human Services",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "111 E 3rd Street",
+  "city": "Port Angeles",
+  "state": "WA",
+  "zip": "98362",
+  "county": "Clallam",
+  "county_inferred": false,
+  "service_area": [
+   "Clallam"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 374-3121",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Offices in Forks and Port Angeles. Serves Clallam county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Clallam+County+Department+of+Health+%26+Human+Services+-+Children+with+Special+Health+Care+Needs+program+Port+Angeles+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Clallam+County+Department+of+Health+%26+Human+Services+-+Children+with+Special+Health+Care+Needs+program&find_loc=Port+Angeles%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Clallam+County+Department+of+Health+%26+Human+Services+-+Children+with+Special+Health+Care+Needs+program%22+Port+Angeles"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:907c80c9fa5d",
+  "name": "Clark County Public Health - Children with Special Health Care Needs program",
+  "org": "Clark County Public Health",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "1601 E 4th Plain Blvd, Bldg 17, 3rd Floor",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": null,
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 907-6918",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Clark county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Clark+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Clark+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Clark+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:15e4074bf2cf",
+  "name": "Columbia County Public Health District - Children with Special Health Care Needs program",
+  "org": "Columbia County Public Health District",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "112 N 2nd Street",
+  "city": "Dayton",
+  "state": "WA",
+  "zip": "99328",
+  "county": "Columbia",
+  "county_inferred": false,
+  "service_area": [
+   "Columbia"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 382-2181",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Columbia county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Columbia+County+Public+Health+District+-+Children+with+Special+Health+Care+Needs+program+Dayton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Columbia+County+Public+Health+District+-+Children+with+Special+Health+Care+Needs+program&find_loc=Dayton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Columbia+County+Public+Health+District+-+Children+with+Special+Health+Care+Needs+program%22+Dayton"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:ed74a027877e",
+  "name": "Garfield County Health District - Children with Special Health Care Needs program",
+  "org": "Garfield County Health District",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "121 South 10th Street",
+  "city": "Pomeroy",
+  "state": "WA",
+  "zip": null,
+  "county": "Garfield",
+  "county_inferred": false,
+  "service_area": [
+   "Garfield"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 843-3412",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Garfield county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Garfield+County+Health+District+-+Children+with+Special+Health+Care+Needs+program+Pomeroy+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Garfield+County+Health+District+-+Children+with+Special+Health+Care+Needs+program&find_loc=Pomeroy%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Garfield+County+Health+District+-+Children+with+Special+Health+Care+Needs+program%22+Pomeroy"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:ad767d721de6",
+  "name": "Grant County Health District - Children with Special Health Care Needs program",
+  "org": "Grant County Health District",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "1038 W Ivy (Suite 1)",
+  "city": "Moses Lake",
+  "state": "WA",
+  "zip": "98837",
+  "county": "Grant",
+  "county_inferred": false,
+  "service_area": [
+   "Grant"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 766-7960",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Offers care coordination to families with health-related social needs. Serves Grant county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Grant+County+Health+District+-+Children+with+Special+Health+Care+Needs+program+Moses+Lake+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Grant+County+Health+District+-+Children+with+Special+Health+Care+Needs+program&find_loc=Moses+Lake%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Grant+County+Health+District+-+Children+with+Special+Health+Care+Needs+program%22+Moses+Lake"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:5d99b874b376",
+  "name": "Grays Harbor County Public Health and Social Services - Children with Special Health Care Needs program",
+  "org": "Grays Harbor County Public Health and Social Services",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "2109 Sumner Avenue",
+  "city": "Aberdeen",
+  "state": "WA",
+  "zip": "98520",
+  "county": "Grays Harbor",
+  "county_inferred": false,
+  "service_area": [
+   "Grays Harbor"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 500-4065",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Grays Harbor county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Grays+Harbor+County+Public+Health+and+Social+Services+-+Children+with+Special+Health+Care+Needs+program+Aberdeen+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Grays+Harbor+County+Public+Health+and+Social+Services+-+Children+with+Special+Health+Care+Needs+program&find_loc=Aberdeen%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Grays+Harbor+County+Public+Health+and+Social+Services+-+Children+with+Special+Health+Care+Needs+program%22+Aberdeen"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:2702f1e836ab",
+  "name": "Island County Public Health - Children with Special Health Care Needs program",
+  "org": "Island County Public Health",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "1 NE 7th Street",
+  "city": "Coupeville",
+  "state": "WA",
+  "zip": "98239",
+  "county": "Island",
+  "county_inferred": false,
+  "service_area": [
+   "Island"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 678-8281",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Island county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Island+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program+Coupeville+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Island+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program&find_loc=Coupeville%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Island+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program%22+Coupeville"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:e5190ee43158",
+  "name": "Jefferson County Public Health - Children with Special Health Care Needs program",
+  "org": "Jefferson County Public Health",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "615 Sheridan",
+  "city": "Port Townsend",
+  "state": "WA",
+  "zip": "98368",
+  "county": "Jefferson",
+  "county_inferred": false,
+  "service_area": [
+   "Jefferson"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 385-9420",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Jefferson county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Jefferson+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program+Port+Townsend+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Jefferson+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program&find_loc=Port+Townsend%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Jefferson+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program%22+Port+Townsend"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:9c9506d8ac49",
+  "name": "Kitsap Public Health District - Children with Special Health Care Needs program",
+  "org": "Kitsap Public Health District",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "345 6th Street, Suite 300",
+  "city": "Bremerton",
+  "state": "WA",
+  "zip": "98337",
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 265-0990",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Kitsap county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Kitsap+Public+Health+District+-+Children+with+Special+Health+Care+Needs+program+Bremerton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Kitsap+Public+Health+District+-+Children+with+Special+Health+Care+Needs+program&find_loc=Bremerton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Kitsap+Public+Health+District+-+Children+with+Special+Health+Care+Needs+program%22+Bremerton"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:33a60d666d80",
+  "name": "Kittitas County Public Health - Children with Special Health Care Needs program",
+  "org": "Kittitas County Public Health",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "507 North Nanum Street, Suite 102",
+  "city": "Ellensburg",
+  "state": "WA",
+  "zip": null,
+  "county": "Kittitas",
+  "county_inferred": false,
+  "service_area": [
+   "Kittitas"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 933-8392",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Kittitas county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Kittitas+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program+Ellensburg+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Kittitas+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program&find_loc=Ellensburg%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Kittitas+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program%22+Ellensburg"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:afa938d179bd",
+  "name": "Klickitat County Health Department - Children with Special Health Care Needs program",
+  "org": "Klickitat County Health Department",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "501 NE Washington Street",
+  "city": "White Salmon",
+  "state": "WA",
+  "zip": "98672",
+  "county": "Klickitat",
+  "county_inferred": false,
+  "service_area": [
+   "Klickitat"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 493-1558",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Goldendale and White Salmon. Serves Klickitat county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Klickitat+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program+White+Salmon+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Klickitat+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program&find_loc=White+Salmon%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Klickitat+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program%22+White+Salmon"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:8b0e6eaef331",
+  "name": "Lincoln County Health Department - Children with Special Health Care Needs program",
+  "org": "Lincoln County Health Department",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "90 Nichols Street",
+  "city": "Davenport",
+  "state": "WA",
+  "zip": "99122",
+  "county": "Lincoln",
+  "county_inferred": false,
+  "service_area": [
+   "Lincoln"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 215-1031",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Lincoln county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Lincoln+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program+Davenport+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Lincoln+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program&find_loc=Davenport%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Lincoln+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program%22+Davenport"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:424aae0a2431",
+  "name": "Mason County Public Health - Children with Special Health Care Needs program",
+  "org": "Mason County Public Health",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "2300 Katie Court, Suite A",
+  "city": "Shelton",
+  "state": "WA",
+  "zip": "98584",
+  "county": "Mason",
+  "county_inferred": false,
+  "service_area": [
+   "Mason"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 427-9670 x407",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Mason county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Mason+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program+Shelton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Mason+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program&find_loc=Shelton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Mason+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program%22+Shelton"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:6aa6032a04fe",
+  "name": "N.E. Tri-County Health District (Ferry County) - Children with Special Health Care Needs program",
+  "org": "N.E. Tri-County Health District (Ferry County)",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "147 North Clark",
+  "city": "Republic",
+  "state": "WA",
+  "zip": null,
+  "county": "Ferry",
+  "county_inferred": false,
+  "service_area": [
+   "Ferry"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 684-2262",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Ferry county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=N.E.+Tri-County+Health+District+%28Ferry+County%29+-+Children+with+Special+Health+Care+Needs+program+Republic+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=N.E.+Tri-County+Health+District+%28Ferry+County%29+-+Children+with+Special+Health+Care+Needs+program&find_loc=Republic%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22N.E.+Tri-County+Health+District+%28Ferry+County%29+-+Children+with+Special+Health+Care+Needs+program%22+Republic"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:e27ed362d43b",
+  "name": "N.E. Tri-County Health District (Pend Oreille County) - Children with Special Health Care Needs program",
+  "org": "N.E. Tri-County Health District (Pend Oreille County)",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "605 Highway 20",
+  "city": "Newport",
+  "state": "WA",
+  "zip": "99156",
+  "county": "Pend Oreille",
+  "county_inferred": false,
+  "service_area": [
+   "Pend Oreille"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 447-3131",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Pend Oreille county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=N.E.+Tri-County+Health+District+%28Pend+Oreille+County%29+-+Children+with+Special+Health+Care+Needs+program+Newport+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=N.E.+Tri-County+Health+District+%28Pend+Oreille+County%29+-+Children+with+Special+Health+Care+Needs+program&find_loc=Newport%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22N.E.+Tri-County+Health+District+%28Pend+Oreille+County%29+-+Children+with+Special+Health+Care+Needs+program%22+Newport"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:ff0475bec8e2",
+  "name": "N.E. Tri-County Health District (Stevens County) - Children with Special Health Care Needs program",
+  "org": "N.E. Tri-County Health District (Stevens County)",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "240 East Dominion Street",
+  "city": "Colville",
+  "state": "WA",
+  "zip": "99114",
+  "county": "Stevens",
+  "county_inferred": false,
+  "service_area": [
+   "Stevens"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 684-2262",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Stevens county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=N.E.+Tri-County+Health+District+%28Stevens+County%29+-+Children+with+Special+Health+Care+Needs+program+Colville+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=N.E.+Tri-County+Health+District+%28Stevens+County%29+-+Children+with+Special+Health+Care+Needs+program&find_loc=Colville%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22N.E.+Tri-County+Health+District+%28Stevens+County%29+-+Children+with+Special+Health+Care+Needs+program%22+Colville"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:dc76f45784fd",
+  "name": "Okanogan County Public Health - Children with Special Health Care Needs program",
+  "org": "Okanogan County Public Health",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "1234 South Second",
+  "city": "Okanogan",
+  "state": "WA",
+  "zip": null,
+  "county": "Okanogan",
+  "county_inferred": false,
+  "service_area": [
+   "Okanogan"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 422-7394 x2617",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Okanogan county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Okanogan+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program+Okanogan+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Okanogan+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program&find_loc=Okanogan%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Okanogan+County+Public+Health+-+Children+with+Special+Health+Care+Needs+program%22+Okanogan"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:2cab14406c40",
+  "name": "Pacific County Public Health and Human Services - Children with Special Health Care Needs program",
+  "org": "Pacific County Public Health and Human Services",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "1216 W Robert Bush Drive",
+  "city": "South Bend",
+  "state": "WA",
+  "zip": null,
+  "county": "Pacific",
+  "county_inferred": false,
+  "service_area": [
+   "Pacific"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 875-9343 x2646",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Offices in South Bend and Long Beach. Serves Pacific county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Pacific+County+Public+Health+and+Human+Services+-+Children+with+Special+Health+Care+Needs+program+South+Bend+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Pacific+County+Public+Health+and+Human+Services+-+Children+with+Special+Health+Care+Needs+program&find_loc=South+Bend%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Pacific+County+Public+Health+and+Human+Services+-+Children+with+Special+Health+Care+Needs+program%22+South+Bend"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:7edc0421660d",
+  "name": "San Juan Health and Community Services - Children with Special Health Care Needs program",
+  "org": "San Juan Health and Community Services",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "145 Rhone Street",
+  "city": "Friday Harbor",
+  "state": "WA",
+  "zip": null,
+  "county": "San Juan",
+  "county_inferred": false,
+  "service_area": [
+   "San Juan"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 370-7518",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves San Juan county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=San+Juan+Health+and+Community+Services+-+Children+with+Special+Health+Care+Needs+program+Friday+Harbor+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=San+Juan+Health+and+Community+Services+-+Children+with+Special+Health+Care+Needs+program&find_loc=Friday+Harbor%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22San+Juan+Health+and+Community+Services+-+Children+with+Special+Health+Care+Needs+program%22+Friday+Harbor"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:924d6a7337f8",
+  "name": "Public Health – Seattle & King County - Children with Special Health Care Needs program",
+  "org": "Public Health – Seattle & King County",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "401 Fifth Avenue, Suite 1000",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98104",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 296-4610",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves King county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Public+Health+%E2%80%93+Seattle+%26+King+County+-+Children+with+Special+Health+Care+Needs+program+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Public+Health+%E2%80%93+Seattle+%26+King+County+-+Children+with+Special+Health+Care+Needs+program&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Public+Health+%E2%80%93+Seattle+%26+King+County+-+Children+with+Special+Health+Care+Needs+program%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:6095a740b1bb",
+  "name": "Skagit County Public Health Department - Children with Special Health Care Needs program",
+  "org": "Skagit County Public Health Department",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "301 Valley Mall Way, Suite 110",
+  "city": "Mount Vernon",
+  "state": "WA",
+  "zip": "98273",
+  "county": "Skagit",
+  "county_inferred": false,
+  "service_area": [
+   "Skagit"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 416-2017",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Skagit county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Skagit+County+Public+Health+Department+-+Children+with+Special+Health+Care+Needs+program+Mount+Vernon+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Skagit+County+Public+Health+Department+-+Children+with+Special+Health+Care+Needs+program&find_loc=Mount+Vernon%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Skagit+County+Public+Health+Department+-+Children+with+Special+Health+Care+Needs+program%22+Mount+Vernon"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:3c2683dd43a0",
+  "name": "Skamania County Public Health Department - Children with Special Health Care Needs program",
+  "org": "Skamania County Public Health Department",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "710 SW Rock Creek Drive",
+  "city": "Stevenson",
+  "state": "WA",
+  "zip": null,
+  "county": "Skamania",
+  "county_inferred": false,
+  "service_area": [
+   "Skamania"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 427-3850",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Care coordination focuses on families who do not have other access to care coordination services. Serves Skamania county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Skamania+County+Public+Health+Department+-+Children+with+Special+Health+Care+Needs+program+Stevenson+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Skamania+County+Public+Health+Department+-+Children+with+Special+Health+Care+Needs+program&find_loc=Stevenson%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Skamania+County+Public+Health+Department+-+Children+with+Special+Health+Care+Needs+program%22+Stevenson"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:cf490c89f686",
+  "name": "Snohomish County Health Department - Children with Special Health Care Needs program",
+  "org": "Snohomish County Health Department",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "3020 Rucker Avenue, 206",
+  "city": "Everett",
+  "state": "WA",
+  "zip": "98201",
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 252-5586",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Care coordination focuses on families who do not have other access to holistic care coordination services. Serves Snohomish county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Snohomish+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program+Everett+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Snohomish+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program&find_loc=Everett%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Snohomish+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program%22+Everett"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:d12167822939",
+  "name": "Spokane Regional Health District - Children with Special Health Care Needs program",
+  "org": "Spokane Regional Health District",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "1101 West College Avenue (Suite 240)",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": null,
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 324-1665",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Spokane county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Spokane+Regional+Health+District+-+Children+with+Special+Health+Care+Needs+program+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Spokane+Regional+Health+District+-+Children+with+Special+Health+Care+Needs+program&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Spokane+Regional+Health+District+-+Children+with+Special+Health+Care+Needs+program%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:eaaf457ba1d8",
+  "name": "Tacoma-Pierce County Health Department - Children with Special Health Care Needs program",
+  "org": "Tacoma-Pierce County Health Department",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "3629 South D Street",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 649-1912",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Care coordination for currently enrolled families. Serves Pierce county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Tacoma-Pierce+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Tacoma-Pierce+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Tacoma-Pierce+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:b95efda1c5fb",
+  "name": "Thurston County Public Health & Human Services - Children with Special Health Care Needs program",
+  "org": "Thurston County Public Health & Human Services",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "412 Lilly Road NE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": null,
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 485-5476",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Thurston county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Thurston+County+Public+Health+%26+Human+Services+-+Children+with+Special+Health+Care+Needs+program+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Thurston+County+Public+Health+%26+Human+Services+-+Children+with+Special+Health+Care+Needs+program&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Thurston+County+Public+Health+%26+Human+Services+-+Children+with+Special+Health+Care+Needs+program%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:e0b8882cd636",
+  "name": "Wahkiakum County Health and Human Services - Children with Special Health Care Needs program",
+  "org": "Wahkiakum County Health and Human Services",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "42 Elochoman Valley Rd",
+  "city": "Cathlamet",
+  "state": "WA",
+  "zip": "98612",
+  "county": "Wahkiakum",
+  "county_inferred": false,
+  "service_area": [
+   "Wahkiakum"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 795-6207 x204",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Wahkiakum county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Wahkiakum+County+Health+and+Human+Services+-+Children+with+Special+Health+Care+Needs+program+Cathlamet+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Wahkiakum+County+Health+and+Human+Services+-+Children+with+Special+Health+Care+Needs+program&find_loc=Cathlamet%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Wahkiakum+County+Health+and+Human+Services+-+Children+with+Special+Health+Care+Needs+program%22+Cathlamet"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:811826cb1603",
+  "name": "Walla Walla County Health Department - Children with Special Health Care Needs program",
+  "org": "Walla Walla County Health Department",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "314 West Main",
+  "city": "Walla Walla",
+  "state": "WA",
+  "zip": "99362",
+  "county": "Walla Walla",
+  "county_inferred": false,
+  "service_area": [
+   "Walla Walla"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 524-2639",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Walla Walla county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Walla+Walla+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program+Walla+Walla+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Walla+Walla+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program&find_loc=Walla+Walla%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Walla+Walla+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program%22+Walla+Walla"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:1072662a174a",
+  "name": "Whatcom County Health Department - Children with Special Health Care Needs program",
+  "org": "Whatcom County Health Department",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "1500 North State Street",
+  "city": "Bellingham",
+  "state": "WA",
+  "zip": "98225",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 778-6130",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Navigation is provided by SEAS (Single Entry Access to Services), navigator line 360-715-7485. Serves Whatcom county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Whatcom+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program+Bellingham+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Whatcom+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program&find_loc=Bellingham%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Whatcom+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program%22+Bellingham"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:9c08d3bdd77c",
+  "name": "Whitman County Health Department - Children with Special Health Care Needs program",
+  "org": "Whitman County Health Department",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "1205 SE Professional Mall Boulevard, Suite 203",
+  "city": "Pullman",
+  "state": "WA",
+  "zip": "99163",
+  "county": "Whitman",
+  "county_inferred": false,
+  "service_area": [
+   "Whitman"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 332-6752",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Colfax office: 310 N Main Street (Suite 108); 509-397-6280. Serves Whitman county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Whitman+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program+Pullman+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Whitman+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program&find_loc=Pullman%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Whitman+County+Health+Department+-+Children+with+Special+Health+Care+Needs+program%22+Pullman"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
+  "id": "doh_cyshcn:7446741c1647",
+  "name": "Children's Village – Yakima - Children with Special Health Care Needs program",
+  "org": "Children's Village – Yakima",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [
+   {
+    "program_id": "cyshcn",
+    "relation": "delivers"
+   }
+  ],
+  "address": "3801 Kern Road",
+  "city": "Yakima",
+  "state": "WA",
+  "zip": "98902",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 574-3200",
+  "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Local CYSHCN coordinator at the health department: helps families of children and youth with special health care needs (chronic physical, developmental, behavioral or emotional conditions) find and coordinate care and local resources. Call to ask about care coordination. Serves Yakima county.",
+  "attributes": {
+   "doh_list": "970-141 November 2026"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Children%27s+Village+%E2%80%93+Yakima+-+Children+with+Special+Health+Care+Needs+program+Yakima+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Children%27s+Village+%E2%80%93+Yakima+-+Children+with+Special+Health+Care+Needs+program&find_loc=Yakima%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Children%27s+Village+%E2%80%93+Yakima+-+Children+with+Special+Health+Care+Needs+program%22+Yakima"
+  },
+  "community_feedback": null,
+  "source_id": "doh_cyshcn",
+  "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+  "source_publisher": "WA State Department of Health (DOH)",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+  "retrieved_at": "2026-12-05T00:00:00+00:00",
+  "source_updated_at": null,
+  "license": "Public state publication (facts: agency, address, phone). Attribute DOH."
+ },
+ {
   "id": "wsda_efap_leads:1769ff6cf8e0",
   "name": "Alternatives to Hunger",
   "org": null,
@@ -451030,5 +454262,356 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Whatcom Transportation Authority public page (facts)"
+ },
+ {
+  "id": "curated:7cde501ff79d",
+  "name": "Bremerton Foodline",
+  "org": "Bremerton Foodline",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "1600 12th St",
+  "city": "Bremerton",
+  "state": "WA",
+  "zip": "98337",
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 479-6188",
+  "url": "https://www.bremertonfoodline.org/",
+  "languages": [],
+  "hours": "Client hours Sunday-Wednesday 11 am-6 pm",
+  "eligibility_notes": "Free self-select groceries once per week; no proof of income or residency required. Blossom Project offers diapers, wipes, formula and menstrual products.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "None stated; no proof of income or residency",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "diaper_bank",
+     "quote": "Blossom Project Offering diapers (adult/children). wipes, formula, and menstruation products.",
+     "url": "https://www.bremertonfoodline.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T06:29:33+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Browse our grocery-store-style aisles and choose produce, proteins, dairy, canned goods, hygiene products, and more at no cost.",
+     "url": "https://www.bremertonfoodline.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T06:29:36+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "None stated; no proof of income or residency",
+     "quote": "No proof of income or residency is required.",
+     "url": "https://www.bremertonfoodline.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T06:29:36+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Bremerton+Foodline+Bremerton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Bremerton+Foodline&find_loc=Bremerton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Bremerton+Foodline%22+Bremerton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.bremertonfoodline.org/",
+  "source_publisher": "Bremerton Foodline",
+  "source_record_id": null,
+  "source_url": "https://www.bremertonfoodline.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Bremerton Foodline public page (facts)"
+ },
+ {
+  "id": "curated:413aa4e8d0ee",
+  "name": "PSI Queer & Trans Parent Support Group (online)",
+  "org": "Postpartum Support International",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free online support group for LGBTQIA+ people who are expecting, adopting or parenting, from pregnancy to four years postpartum. Register on the PSI page.",
+  "attributes": {},
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "PSI’s Queer & Trans Parent Support Group is FREE and open to all members of the LGBTQIA+ community who are expecting, adopting, and/or parenting from pregnancy to four years postpartum.",
+     "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T06:29:36+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "PSI’s Queer & Trans Parent Support Group is FREE and open to all members of the LGBTQIA+ community who are expecting, adopting, and/or parenting from pregnancy to four years postpartum.",
+     "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T06:29:37+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=PSI+Queer+%26+Trans+Parent+Support+Group+%28online%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=PSI+Queer+%26+Trans+Parent+Support+Group+%28online%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22PSI+Queer+%26+Trans+Parent+Support+Group+%28online%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+  "source_publisher": "Postpartum Support International",
+  "source_record_id": null,
+  "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Postpartum Support International public page (facts)"
+ },
+ {
+  "id": "curated:496b26a68862",
+  "name": "World Relief Western Washington Immigration Legal Services",
+  "org": "World Relief Western Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "legal_aid"
+  ],
+  "programs": [],
+  "address": "23835 Pacific Hwy S, Suite 100",
+  "city": "Kent",
+  "state": "WA",
+  "zip": "98032",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 277-1121 x104",
+  "url": "https://worldrelief.org/western-wa/for-immigrants/legal-services",
+  "languages": [
+   "Dari",
+   "Pashto",
+   "Spanish",
+   "Russian",
+   "Polish",
+   "Ukrainian"
+  ],
+  "hours": null,
+  "eligibility_notes": "Immigration legal help (asylum, work permits, green cards, citizenship) at low cost or free, by appointment. Team languages include Dari and Pashto; Boostlingo interpretation for the first call.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Dari",
+      "Pashto",
+      "Spanish",
+      "Russian",
+      "Polish",
+      "Ukrainian"
+     ],
+     "quote": "Languages spoken on the team include Spanish, Russian, Polish, Ukrainian, Dari, and Pashto.",
+     "url": "https://worldrelief.org/western-wa/for-immigrants/legal-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T06:29:37+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=World+Relief+Western+Washington+Immigration+Legal+Services+Kent+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=World+Relief+Western+Washington+Immigration+Legal+Services&find_loc=Kent%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22World+Relief+Western+Washington+Immigration+Legal+Services%22+Kent"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://worldrelief.org/western-wa/for-immigrants/legal-services",
+  "source_publisher": "World Relief Western Washington",
+  "source_record_id": null,
+  "source_url": "https://worldrelief.org/western-wa/for-immigrants/legal-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "World Relief public page (facts)"
  }
 ]

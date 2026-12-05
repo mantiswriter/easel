@@ -144,7 +144,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 15,
+  "n_candidates": 17,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -168,11 +168,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support",
+    "why": "you asked for help with emotional support; free",
     "needs_met": [
      "emotional_support"
     ],
@@ -180,36 +180,34 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "virtual"
     ],
     "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 141.4
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 147.9
    },
    {
     "service_id": "doh_wic_clinics:19",
@@ -300,7 +298,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 25,
+  "n_candidates": 28,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -469,7 +467,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 35,
+  "n_candidates": 37,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -639,7 +637,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 23,
+  "n_candidates": 25,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -801,7 +799,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 28,
+  "n_candidates": 30,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -825,6 +823,48 @@
   ],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 147.9
+   },
    {
     "service_id": "curated:c63cafe14367",
     "name": "Perinatal Support Washington Warm Line",
@@ -870,49 +910,6 @@
     "score": 141.4
    },
    {
-    "service_id": "curated:2180f38d0455",
-    "name": "Postpartum Support International HelpLine",
-    "org": "Postpartum Support International",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone",
-     "virtual"
-    ],
-    "address": null,
-    "phone": "(800) 944-4773",
-    "url": "https://postpartum.net/get-help/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://postpartum.net/get-help/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 141.4
-   },
-   {
     "service_id": "dcyf_strengthening_families:e39bfce05b95",
     "name": "Joyce L Sobel Family Resource Center - perinatal mental health program",
     "org": "Joyce L Sobel Family Resource Center",
@@ -953,7 +950,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 3,
+  "n_candidates": 4,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1114,7 +1111,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 70,
+  "n_candidates": 72,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1136,6 +1133,93 @@
   ],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "doh_cyshcn:9c08d3bdd77c",
+    "name": "Whitman County Health Department - Children with Special Health Care Needs program",
+    "org": "Whitman County Health Department",
+    "sector": "government",
+    "why": "you asked for help with child health",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "cyshcn: likely_fit"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1205 SE Professional Mall Boulevard, Suite 203, Pullman",
+    "phone": "(509) 332-6752",
+    "url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://doh.wa.gov/sites/default/files/2022-02/970-141-CoordinatorList.pdf",
+    "source_name": "CYSHCN Local Agency Coordinators and Support Staff Services List (DOH 970-141)",
+    "score": 150.0
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 89.3
+   },
    {
     "service_id": "curated:bdfc561e97bc",
     "name": "Help Me Grow Washington Hotline",
@@ -1183,107 +1267,16 @@
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
     "score": 157.9
-   },
-   {
-    "service_id": "statewide_lines:e3d3a26ed7bf",
-    "name": "Lifeline Support Center (phone and internet discount)",
-    "org": "Universal Service Administrative Company (USAC)",
-    "sector": "government",
-    "why": "you qualify for help with phone internet; free",
-    "needs_met": [
-     "phone_internet"
-    ],
-    "needs_met_directly": [],
-    "eligibility": "eligible_now",
-    "programs": [
-     "lifeline: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone",
-     "virtual"
-    ],
-    "address": null,
-    "phone": "(800) 234-9473",
-    "url": "https://www.lifelinesupport.org/",
-    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Evening or weekend hours",
-     "Can start by phone"
-    ],
-    "burden_score": 43,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.lifelinesupport.org/get-help/",
-    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
-    "score": 89.3
-   },
-   {
-    "service_id": "hca_nemt_brokers:09ddfed34ea2",
-    "name": "Special Mobility Services",
-    "org": null,
-    "sector": null,
-    "why": "you qualify for help with transportation",
-    "needs_met": [
-     "transportation"
-    ],
-    "needs_met_directly": [
-     "transportation"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_rides: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(509) 534-9760",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 81.4
    }
   ],
   "excluded": [],
-  "n_candidates": 22,
+  "n_candidates": 24,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
-   "known_gap": [
-    "child_health not met directly by any pick (known data gap)"
-   ],
-   "warn": [
-    "child_health met only by a hotline or navigator"
-   ]
+   "known_gap": [],
+   "warn": []
   }
  },
  {
@@ -1439,7 +1432,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 33,
+  "n_candidates": 35,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1597,7 +1590,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 52,
+  "n_candidates": 54,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1763,7 +1756,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1416,
+  "n_candidates": 1420,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1873,9 +1866,9 @@
     "score": 95.0
    },
    {
-    "service_id": "dcyf_child_care:2151206",
-    "name": "Little Discovery Childcare",
-    "org": "Discovery Childcare Inc 3",
+    "service_id": "dcyf_child_care:174070",
+    "name": "Kids Country Inc/Everett",
+    "org": "Kids Country Inc/Everett",
     "sector": null,
     "why": "you qualify for help with childcare",
     "needs_met": [
@@ -1894,7 +1887,7 @@
     "modality": [
      "in_person"
     ],
-    "address": "9709 Holly Drive, Everett",
+    "address": "12625 4th Ave W, Suite 100, Everett",
     "phone": null,
     "url": "https://www.findchildcarewa.org/",
     "hours": null,
@@ -1917,7 +1910,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 875,
+  "n_candidates": 879,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2076,7 +2069,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 260,
+  "n_candidates": 262,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2240,7 +2233,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 640,
+  "n_candidates": 644,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2263,11 +2256,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support",
+    "why": "you asked for help with emotional support; free",
     "needs_met": [
      "emotional_support"
     ],
@@ -2275,36 +2268,34 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "virtual"
     ],
     "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 141.4
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 147.9
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-013852",
@@ -2398,7 +2389,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1016,
+  "n_candidates": 1021,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2566,7 +2557,7 @@
     ]
    }
   ],
-  "n_candidates": 543,
+  "n_candidates": 546,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2730,7 +2721,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 205,
+  "n_candidates": 208,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2896,7 +2887,7 @@
     ]
    }
   ],
-  "n_candidates": 145,
+  "n_candidates": 148,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2919,11 +2910,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support",
+    "why": "you asked for help with emotional support; LGBTQ+ affirming; free",
     "needs_met": [
      "emotional_support"
     ],
@@ -2931,36 +2922,34 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "virtual"
     ],
     "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 141.4
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 167.9
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-029717",
@@ -3053,14 +3042,12 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 245,
+  "n_candidates": 247,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
-   "known_gap": [
-    "no pick marked lgbtq affirming (known data gap)"
-   ],
+   "known_gap": [],
    "warn": []
   }
  },
@@ -3219,7 +3206,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1402,
+  "n_candidates": 1406,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3386,7 +3373,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 266,
+  "n_candidates": 268,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3552,7 +3539,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 125,
+  "n_candidates": 128,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3702,7 +3689,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 75,
+  "n_candidates": 77,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3725,6 +3712,50 @@
   ],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "curated:7cde501ff79d",
+    "name": "Bremerton Foodline",
+    "org": "Bremerton Foodline",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "baby_supplies",
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 3.5,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1600 12th St, Bremerton",
+    "phone": "(360) 479-6188",
+    "url": "https://www.bremertonfoodline.org/",
+    "hours": "Client hours Sunday-Wednesday 11 am-6 pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.bremertonfoodline.org/",
+    "source_name": "Hand-checked entry from https://www.bremertonfoodline.org/",
+    "score": 155.3
+   },
    {
     "service_id": "statewide_lines:6e8e5d662284",
     "name": "Paid Family and Medical Leave customer care",
@@ -3773,95 +3804,49 @@
     "score": 137.9
    },
    {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "you asked for help with baby supplies; free",
+    "service_id": "hrsa_health_centers:BPS-H80-041896",
+    "name": "Peninsula Community Health Services - Kitsap Way Dental Clinic",
+    "org": "Peninsula Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with health coverage; sliding fee",
     "needs_met": [
-     "baby_supplies",
-     "child_health",
-     "food",
      "health_coverage"
     ],
-    "needs_met_directly": [],
+    "needs_met_directly": [
+     "health_coverage"
+    ],
     "eligibility": "eligible_now",
     "programs": [
      "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_later",
-     "wic: eligible_now",
-     "basic_food: not_eligible"
+     "apple_health_kids: eligible_later"
     ],
-    "distance_km": null,
-    "distance_precision": null,
+    "distance_km": 0.6,
+    "distance_precision": "exact",
     "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 157.9
-   },
-   {
-    "service_id": "dcyf_child_care:2959216",
-    "name": "Marine Drive Childcare",
-    "org": "Marine Drive Childcare",
-    "sector": null,
-    "why": "you qualify for help with childcare",
-    "needs_met": [
-     "childcare"
-    ],
-    "needs_met_directly": [
-     "childcare"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "working_connections_child_care: eligible_later"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "1150 Marine Dr, Bremerton",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
+    "address": "4110 Kitsap Way, Suite 100, Bremerton",
+    "phone": "(360) 377-3776",
+    "url": null,
+    "hours": "53.75 hours/week",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 80.0
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 96.0
    }
   ],
   "excluded": [
@@ -3874,17 +3859,13 @@
     ]
    }
   ],
-  "n_candidates": 888,
+  "n_candidates": 892,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
-   "known_gap": [
-    "baby_supplies not met directly by any pick (known data gap)"
-   ],
-   "warn": [
-    "baby_supplies met only by a hotline or navigator"
-   ]
+   "known_gap": [],
+   "warn": []
   }
  },
  {
@@ -4040,7 +4021,7 @@
     ]
    }
   ],
-  "n_candidates": 26,
+  "n_candidates": 28,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
