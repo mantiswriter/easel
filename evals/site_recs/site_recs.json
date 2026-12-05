@@ -199,7 +199,7 @@
     ]
    }
   ],
-  "n_candidates": 1153,
+  "n_candidates": 1154,
   "unmet_needs": [
    "phone_internet",
    "transportation"
@@ -902,7 +902,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1462,
+  "n_candidates": 1466,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1403,7 +1403,7 @@
     ]
    }
   ],
-  "n_candidates": 1436,
+  "n_candidates": 1442,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1554,7 +1554,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1443,
+  "n_candidates": 1447,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1884,10 +1884,10 @@
   ],
   "top": [
    {
-    "service_id": "curated:50e686a46898",
-    "name": "Multi-Service Center rent and emergency assistance",
-    "org": "Multi-Service Center",
-    "sector": "nonprofit",
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
+    "sector": null,
     "why": "you asked for help with housing, money; free",
     "needs_met": [
      "housing",
@@ -1901,33 +1901,33 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 33.6,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "1200 S. 336th St., Federal Way",
-    "phone": "(253) 838-6810",
-    "url": "https://mschelps.org/resource_categories/housing/",
+    "address": null,
+    "phone": null,
+    "url": "https://www.uwkc.org/renthelp/",
     "hours": null,
     "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://mschelps.org/resource_categories/housing/",
-    "source_name": "Hand-checked entry from https://mschelps.org/resource_categories/housing/",
-    "score": 131.2
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 147.9
    },
    {
     "service_id": "curated:802ccfd5256b",
@@ -2036,7 +2036,7 @@
     ]
    }
   ],
-  "n_candidates": 1441,
+  "n_candidates": 1446,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2211,7 +2211,7 @@
     ]
    }
   ],
-  "n_candidates": 1131,
+  "n_candidates": 1132,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3826,6 +3826,48 @@
     "score": 150.0
    },
    {
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
+    "sector": null,
+    "why": "you asked for help with housing; free",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://www.uwkc.org/renthelp/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 147.9
+   },
+   {
     "service_id": "curated:ed0376614fa3",
     "name": "ORCA LIFT reduced-fare transit cards at Columbia City Center for Health",
     "org": "Public Health – Seattle & King County",
@@ -3866,54 +3908,6 @@
     "source_url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city",
     "source_name": "Hand-checked entry from https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city",
     "score": 116.4
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-005436",
-    "name": "Ichs - Holly Park Medical & Dental Clinic",
-    "org": "International Community Health Services",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; staff speak Spanish; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 0.6,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "3815 S Othello St, Seattle",
-    "phone": "(206) 788-3500",
-    "url": "https://www.ichs.com",
-    "hours": "75 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee",
-     "staff speak Spanish"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 107.8
    }
   ],
   "excluded": [
@@ -3952,10 +3946,8 @@
     ]
    }
   ],
-  "n_candidates": 1315,
-  "unmet_needs": [
-   "housing"
-  ],
+  "n_candidates": 1317,
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -4308,7 +4300,7 @@
     ]
    }
   ],
-  "n_candidates": 1433,
+  "n_candidates": 1437,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -4833,7 +4825,7 @@
     ]
    }
   ],
-  "n_candidates": 188,
+  "n_candidates": 189,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -4984,7 +4976,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1275,
+  "n_candidates": 1276,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5004,47 +4996,50 @@
   ],
   "top": [
    {
-    "service_id": "commerce_coordinated_entry:08216f988c6e",
-    "name": "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
-    "org": null,
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
     "sector": null,
-    "why": "your answers suggest housing",
+    "why": "your answers suggest housing; free",
     "needs_met": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
     "needs_met_directly": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 7.9,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "Multiple Regional Access Points - see website",
-    "phone": "(206) 245-1026",
-    "url": "https://search.wa211.org/search/65991dfa-4392-5a7e-9d6d-21025dc420e8",
+    "address": null,
+    "phone": null,
+    "url": "https://www.uwkc.org/renthelp/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 89.2
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 107.9
    },
    {
     "service_id": "curated:29dfc1e57c68",
@@ -5146,7 +5141,7 @@
     ]
    }
   ],
-  "n_candidates": 1489,
+  "n_candidates": 1494,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -6176,6 +6171,48 @@
   ],
   "top": [
    {
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
+    "sector": null,
+    "why": "your answers suggest housing; free",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://www.uwkc.org/renthelp/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 107.9
+   },
+   {
     "service_id": "hca_nemt_brokers:481902ec14ea",
     "name": "Hopelink",
     "org": null,
@@ -6218,48 +6255,6 @@
     "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
     "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
     "score": 91.4
-   },
-   {
-    "service_id": "curated:50e686a46898",
-    "name": "Multi-Service Center rent and emergency assistance",
-    "org": "Multi-Service Center",
-    "sector": "nonprofit",
-    "why": "your answers suggest housing; free",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 11.9,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "1200 S. 336th St., Federal Way",
-    "phone": "(253) 838-6810",
-    "url": "https://mschelps.org/resource_categories/housing/",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://mschelps.org/resource_categories/housing/",
-    "source_name": "Hand-checked entry from https://mschelps.org/resource_categories/housing/",
-    "score": 46.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-013991",
@@ -6319,7 +6314,7 @@
     ]
    }
   ],
-  "n_candidates": 1267,
+  "n_candidates": 1269,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6480,7 +6475,7 @@
     ]
    }
   ],
-  "n_candidates": 1056,
+  "n_candidates": 1057,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -6804,7 +6799,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1236,
+  "n_candidates": 1237,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -6959,7 +6954,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1404,
+  "n_candidates": 1408,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7173,49 +7168,48 @@
     "score": 160.0
    },
    {
-    "service_id": "commerce_liheap:f573ffc89090",
-    "name": "Energy assistance (LIHEAP) - Hopelink",
-    "org": "Hopelink",
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
     "sector": null,
-    "why": "you asked for help with utilities",
+    "why": "you asked for help with utilities; free",
     "needs_met": [
+     "housing",
      "utilities"
     ],
     "needs_met_directly": [
+     "housing",
      "utilities"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "liheap: likely_fit"
-    ],
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone",
      "virtual"
     ],
     "address": null,
-    "phone": "(425) 658-2592",
-    "url": "https://www.hopelink.org/programs/energy/",
-    "hours": "Appointment line and online scheduler 24/7; new appointments open Mondays 9am",
+    "phone": null,
+    "url": "https://www.uwkc.org/renthelp/",
+    "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
-     "Evening or weekend hours",
+     "Free or sliding fee",
      "Can start by phone"
     ],
     "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
+     "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://www.hopelink.org/programs/energy/",
-    "source_name": "LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page)",
-    "score": 142.9
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 147.9
    },
    {
     "service_id": "hca_nemt_brokers:481902ec14ea",
@@ -7272,7 +7266,7 @@
     ]
    }
   ],
-  "n_candidates": 1412,
+  "n_candidates": 1416,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -7338,6 +7332,48 @@
     "score": 146.4
    },
    {
+    "service_id": "curated:8a1044332138",
+    "name": "Seattle Veterinary Outreach mobile pet clinics",
+    "org": "Seattle Veterinary Outreach",
+    "sector": null,
+    "why": "you asked for help with pet care; sliding fee",
+    "needs_met": [
+     "pet_care"
+    ],
+    "needs_met_directly": [
+     "pet_care"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 48.7,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://seattlevet.org/clinic-calendar/",
+    "hours": "Most Wednesdays, Fridays and 2nd Saturday",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://seattlevet.org/clinic-calendar/",
+    "source_name": "Hand-checked entry from https://seattlevet.org/clinic-calendar/",
+    "score": 87.9
+   },
+   {
     "service_id": "curated:1d4db8604521",
     "name": "Community Transit Zip Shuttle on-demand rides",
     "org": "Community Transit",
@@ -7379,47 +7415,6 @@
     "source_url": "https://www.communitytransit.org/zip-shuttle",
     "source_name": "Hand-checked entry from https://www.communitytransit.org/zip-shuttle",
     "score": 81.4
-   },
-   {
-    "service_id": "nppes_perinatal:1073057089",
-    "name": "Bayside Birth",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "needs_met_directly": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "2401 Rucker Ave, Apt 8, Everett",
-    "phone": "(859) 321-1560",
-    "url": null,
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1073057089",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 125.0
    }
   ],
   "excluded": [
@@ -7458,10 +7453,9 @@
     ]
    }
   ],
-  "n_candidates": 84,
+  "n_candidates": 85,
   "unmet_needs": [
-   "home_repair_safety",
-   "pet_care"
+   "home_repair_safety"
   ],
   "no_eligible_site": [
    "home_repair_safety"
@@ -7795,7 +7789,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1428,
+  "n_candidates": 1432,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7960,7 +7954,7 @@
     ]
    }
   ],
-  "n_candidates": 1467,
+  "n_candidates": 1471,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8263,7 +8257,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1418,
+  "n_candidates": 1422,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8995,11 +8989,11 @@
   ],
   "top": [
    {
-    "service_id": "curated:07b49ada5477",
-    "name": "Kitsap Housing Solutions Center (Kitsap Community Resources)",
+    "service_id": "wscap_caa:7c050040359d",
+    "name": "Kitsap Community Resources",
     "org": "Kitsap Community Resources",
-    "sector": "nonprofit",
-    "why": "your answers suggest housing; free",
+    "sector": null,
+    "why": "your answers suggest housing",
     "needs_met": [
      "housing"
     ],
@@ -9008,33 +9002,30 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "1201 Park Avenue, Bremerton",
-    "phone": "(360) 473-2056",
-    "url": "https://www.kcr.org/housing/",
+    "distance_km": 4.3,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": null,
+    "phone": "(360) 478-2301",
+    "url": "https://www.wapartnership.org/agencies",
     "hours": null,
     "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.kcr.org/housing/",
-    "source_name": "Hand-checked entry from https://www.kcr.org/housing/",
-    "score": 116.4
+    "source_url": "https://www.wapartnership.org/agencies",
+    "source_name": "Find Your Community Action Agency (WA community action agencies by county)",
+    "score": 106.8
    },
    {
     "service_id": "curated:413aa4e8d0ee",
@@ -9136,7 +9127,7 @@
     ]
    }
   ],
-  "n_candidates": 1022,
+  "n_candidates": 1021,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9298,7 +9289,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1483,
+  "n_candidates": 1488,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9467,7 +9458,7 @@
     ]
    }
   ],
-  "n_candidates": 1435,
+  "n_candidates": 1439,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -10591,7 +10582,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 137,
+  "n_candidates": 136,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10780,50 +10771,47 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:93632306b981",
-    "name": "Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County)",
-    "org": "Housing Solutions Center",
-    "sector": "nonprofit",
-    "why": "you asked for help with housing; free",
+    "service_id": "commerce_coordinated_entry:c5b53e110921",
+    "name": "Council for the Homeless Housing Hotline",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
     "needs_met": [
-     "housing",
-     "money",
-     "utilities"
+     "housing"
     ],
     "needs_met_directly": [
-     "housing",
-     "money",
-     "utilities"
+     "housing"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 6.7,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
+    "address": "2306 NE Andresen RD, Vancouver",
     "phone": "(360) 695-9677",
-    "url": "https://hsc-swwa.org/find-help/",
-    "hours": "Monday-Friday 9 am-8 pm; weekends and holidays 11 am-5 pm",
+    "url": "https://www.councilforthehomeless.org/emergency-shelter/",
+    "hours": null,
     "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Evening or weekend hours",
-     "Can start by phone"
-    ],
-    "burden_score": 43,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
-     "no_waitlist"
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://hsc-swwa.org/find-help/",
-    "source_name": "Hand-checked entry from https://hsc-swwa.org/find-help/",
-    "score": 149.3
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 131.6
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-027107",
@@ -10953,7 +10941,7 @@
     ]
    }
   ],
-  "n_candidates": 154,
+  "n_candidates": 153,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11445,7 +11433,7 @@
     ]
    }
   ],
-  "n_candidates": 60,
+  "n_candidates": 63,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11758,7 +11746,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 303,
+  "n_candidates": 308,
   "unmet_needs": [
    "disability_support"
   ],
@@ -11827,10 +11815,10 @@
     "score": 146.4
    },
    {
-    "service_id": "curated:50e686a46898",
-    "name": "Multi-Service Center rent and emergency assistance",
-    "org": "Multi-Service Center",
-    "sector": "nonprofit",
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
+    "sector": null,
     "why": "you asked for help with housing; free",
     "needs_met": [
      "housing"
@@ -11840,33 +11828,33 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 11.9,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "1200 S. 336th St., Federal Way",
-    "phone": "(253) 838-6810",
-    "url": "https://mschelps.org/resource_categories/housing/",
+    "address": null,
+    "phone": null,
+    "url": "https://www.uwkc.org/renthelp/",
     "hours": null,
     "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://mschelps.org/resource_categories/housing/",
-    "source_name": "Hand-checked entry from https://mschelps.org/resource_categories/housing/",
-    "score": 132.6
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 147.9
    },
    {
     "service_id": "dcyf_child_care:2496183",
@@ -11947,7 +11935,7 @@
     ]
    }
   ],
-  "n_candidates": 1261,
+  "n_candidates": 1267,
   "unmet_needs": [
    "home_repair_safety",
    "legal_help"
@@ -12286,7 +12274,7 @@
     ]
    }
   ],
-  "n_candidates": 1468,
+  "n_candidates": 1473,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12307,10 +12295,10 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:50e686a46898",
-    "name": "Multi-Service Center rent and emergency assistance",
-    "org": "Multi-Service Center",
-    "sector": "nonprofit",
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
+    "sector": null,
     "why": "you asked for help with money, utilities; free",
     "needs_met": [
      "money",
@@ -12322,33 +12310,33 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 11.9,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "1200 S. 336th St., Federal Way",
-    "phone": "(253) 838-6810",
-    "url": "https://mschelps.org/resource_categories/housing/",
+    "address": null,
+    "phone": null,
+    "url": "https://www.uwkc.org/renthelp/",
     "hours": null,
     "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://mschelps.org/resource_categories/housing/",
-    "source_name": "Hand-checked entry from https://mschelps.org/resource_categories/housing/",
-    "score": 132.6
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 147.9
    },
    {
     "service_id": "dcyf_child_care:2496183",
@@ -12466,7 +12454,7 @@
     ]
    }
   ],
-  "n_candidates": 1417,
+  "n_candidates": 1421,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12624,7 +12612,7 @@
     ]
    }
   ],
-  "n_candidates": 964,
+  "n_candidates": 965,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12799,7 +12787,7 @@
     ]
    }
   ],
-  "n_candidates": 1359,
+  "n_candidates": 1360,
   "unmet_needs": [
    "transportation"
   ],
@@ -13278,7 +13266,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 160,
+  "n_candidates": 159,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -13608,7 +13596,7 @@
     ]
    }
   ],
-  "n_candidates": 1405,
+  "n_candidates": 1409,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13792,7 +13780,7 @@
     ]
    }
   ],
-  "n_candidates": 1505,
+  "n_candidates": 1513,
   "unmet_needs": [
    "emotional_support",
    "home_repair_safety"
@@ -14240,56 +14228,50 @@
     "score": 153.3
    },
    {
-    "service_id": "curated:93632306b981",
-    "name": "Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County)",
-    "org": "Housing Solutions Center",
+    "service_id": "curated:ef929eb55770",
+    "name": "Clark County Volunteer Lawyers Program",
+    "org": "Clark County Volunteer Lawyers Program",
     "sector": "nonprofit",
-    "why": "your answers suggest housing; free",
+    "why": "you asked for help with legal help",
     "needs_met": [
-     "housing",
-     "money",
-     "utilities"
+     "legal_help"
     ],
     "needs_met_directly": [
-     "housing",
-     "money",
-     "utilities"
+     "legal_help"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
+    "distance_km": 3.2,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
     "address": null,
-    "phone": "(360) 695-9677",
-    "url": "https://hsc-swwa.org/find-help/",
-    "hours": "Monday-Friday 9 am-8 pm; weekends and holidays 11 am-5 pm",
-    "access_mode": null,
-    "cost": "free",
+    "phone": "(360) 695-5313",
+    "url": "https://ccvlp.org/get-help/",
+    "hours": "Walk-in screening Mon-Wed 9 AM-3 PM",
+    "access_mode": "walk_in",
+    "cost": null,
     "access_badges": [
-     "Free or sliding fee",
-     "Evening or weekend hours",
-     "Can start by phone"
+     "Walk-in, no appointment"
     ],
-    "burden_score": 43,
+    "burden_score": 14,
     "access_unknown": [
-     "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
-     "no_waitlist"
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://hsc-swwa.org/find-help/",
-    "source_name": "Hand-checked entry from https://hsc-swwa.org/find-help/",
-    "score": 109.3
+    "source_url": "https://ccvlp.org/get-help/",
+    "source_name": "Hand-checked entry from https://ccvlp.org/get-help/",
+    "score": 149.0
    }
   ],
   "excluded": [],
-  "n_candidates": 162,
+  "n_candidates": 161,
   "unmet_needs": [
-   "legal_help"
+   "housing"
   ],
   "no_eligible_site": []
  },
@@ -15147,47 +15129,50 @@
   ],
   "top": [
    {
-    "service_id": "commerce_coordinated_entry:9e4d41a07d60",
-    "name": "North King County: Solid Ground - North Seattle",
-    "org": null,
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
     "sector": null,
-    "why": "you asked for help with housing",
+    "why": "you asked for help with housing; free",
     "needs_met": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
     "needs_met_directly": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 0.9,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "1501 N 45th St, Seattle",
-    "phone": "(206) 694-6833",
-    "url": null,
+    "address": null,
+    "phone": null,
+    "url": "https://www.uwkc.org/renthelp/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 144.3
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 147.9
    },
    {
     "service_id": "curated:0f92e8aad0c8",
@@ -15272,7 +15257,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1430,
+  "n_candidates": 1437,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -15432,7 +15417,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1427,
+  "n_candidates": 1433,
   "unmet_needs": [
    "home_repair_safety",
    "phone_internet"
@@ -15593,7 +15578,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1425,
+  "n_candidates": 1430,
   "unmet_needs": [
    "disability_support"
   ],
@@ -15619,10 +15604,10 @@
   ],
   "top": [
    {
-    "service_id": "curated:50e686a46898",
-    "name": "Multi-Service Center rent and emergency assistance",
-    "org": "Multi-Service Center",
-    "sector": "nonprofit",
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
+    "sector": null,
     "why": "you asked for help with housing; free",
     "needs_met": [
      "housing",
@@ -15636,33 +15621,33 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 11.9,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "1200 S. 336th St., Federal Way",
-    "phone": "(253) 838-6810",
-    "url": "https://mschelps.org/resource_categories/housing/",
+    "address": null,
+    "phone": null,
+    "url": "https://www.uwkc.org/renthelp/",
     "hours": null,
     "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://mschelps.org/resource_categories/housing/",
-    "source_name": "Hand-checked entry from https://mschelps.org/resource_categories/housing/",
-    "score": 132.6
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 147.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -15766,7 +15751,7 @@
     ]
    }
   ],
-  "n_candidates": 1426,
+  "n_candidates": 1431,
   "unmet_needs": [
    "food",
    "home_repair_safety",
@@ -15945,47 +15930,50 @@
   ],
   "top": [
    {
-    "service_id": "commerce_coordinated_entry:08216f988c6e",
-    "name": "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
-    "org": null,
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
     "sector": null,
-    "why": "you asked for help with housing",
+    "why": "you asked for help with housing; free",
     "needs_met": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
     "needs_met_directly": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 2.5,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "Multiple Regional Access Points - see website",
-    "phone": "(206) 245-1026",
-    "url": "https://search.wa211.org/search/65991dfa-4392-5a7e-9d6d-21025dc420e8",
+    "address": null,
+    "phone": null,
+    "url": "https://www.uwkc.org/renthelp/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 130.0
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 147.9
    },
    {
     "service_id": "hca_first_steps_mss:7ae148e1704c",
@@ -16085,7 +16073,7 @@
     ]
    }
   ],
-  "n_candidates": 1475,
+  "n_candidates": 1480,
   "unmet_needs": [
    "transportation"
   ],
@@ -16286,74 +16274,76 @@
   ],
   "top": [
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "your answers suggest food, housing; free",
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
+    "sector": null,
+    "why": "your answers suggest housing; free",
     "needs_met": [
-     "food",
      "housing",
      "utilities"
     ],
     "needs_met_directly": [
-     "food"
+     "housing",
+     "utilities"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 15.7,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "Shoreline",
+    "address": null,
     "phone": null,
-    "url": "https://gsnseattle.org/",
+    "url": "https://www.uwkc.org/renthelp/",
     "hours": null,
-    "access_mode": "appointment",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
     "burden_score": 29,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 106.1
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 107.9
    },
    {
-    "service_id": "commerce_coordinated_entry:9e4d41a07d60",
-    "name": "North King County: Solid Ground - North Seattle",
-    "org": null,
+    "service_id": "doh_wic_clinics:129",
+    "name": "PHSKC-Downtown PHC-Seattle",
+    "org": "Public Health Seattle King County",
     "sector": null,
-    "why": "your answers suggest housing",
+    "why": "your answers suggest food",
     "needs_met": [
-     "housing"
+     "baby_supplies",
+     "food"
     ],
     "needs_met_directly": [
-     "housing"
+     "food"
     ],
-    "eligibility": "likely_fit",
+    "eligibility": "eligible_now",
     "programs": [
-     "housing_coordinated_entry: likely_fit"
+     "wic: eligible_now"
     ],
-    "distance_km": 0.9,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
+    "distance_km": 0.7,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "1501 N 45th St, Seattle",
-    "phone": "(206) 694-6833",
-    "url": null,
-    "hours": null,
+    "address": "2124 4th Ave Ste 400, Seattle",
+    "phone": "(206) 477-2335",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": "2nd and 4th Tuesdays of the month: 8 am to 5 pm",
     "access_mode": null,
     "cost": null,
     "access_badges": [],
@@ -16367,9 +16357,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 104.3
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 119.5
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-001300",
@@ -16420,7 +16410,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1422,
+  "n_candidates": 1427,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16445,10 +16435,10 @@
   ],
   "top": [
    {
-    "service_id": "curated:50e686a46898",
-    "name": "Multi-Service Center rent and emergency assistance",
-    "org": "Multi-Service Center",
-    "sector": "nonprofit",
+    "service_id": "curated:2c768b7c85dc",
+    "name": "United Way of King County rent help (online intake)",
+    "org": "United Way of King County",
+    "sector": null,
     "why": "you asked for help with utilities; free",
     "needs_met": [
      "housing",
@@ -16462,33 +16452,33 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 20.0,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "1200 S. 336th St., Federal Way",
-    "phone": "(253) 838-6810",
-    "url": "https://mschelps.org/resource_categories/housing/",
+    "address": null,
+    "phone": null,
+    "url": "https://www.uwkc.org/renthelp/",
     "hours": null,
     "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://mschelps.org/resource_categories/housing/",
-    "source_name": "Hand-checked entry from https://mschelps.org/resource_categories/housing/",
-    "score": 201.4
+    "source_url": "https://www.uwkc.org/renthelp/",
+    "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+    "score": 207.9
    },
    {
     "service_id": "curated:554d61738633",
@@ -16589,7 +16579,7 @@
     ]
    }
   ],
-  "n_candidates": 1506,
+  "n_candidates": 1512,
   "unmet_needs": [
    "caregiver_support",
    "home_repair_safety"

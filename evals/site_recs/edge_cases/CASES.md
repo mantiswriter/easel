@@ -1252,8 +1252,9 @@ Notes: warning: phone_internet met only by a hotline or navigator
 1. Renewal Food Bank (baby supplies, food, 12.7 km)
    - Source quote (cost): "We have a wide selection of fresh and non-perishable foods all for free." ([page](https://renewalfoodbank.org))
    - Record source: [Hand-checked entry from https://renewalfoodbank.org/our-mission](https://renewalfoodbank.org/our-mission)
-2. King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter (housing, 2.5 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+2. United Way of King County rent help (online intake) (housing, utility bills)
+   - Source quote (service tags): "See if you qualify for rental assistance in King County." ([page](https://www.uwkc.org/renthelp/))
+   - Record source: [Hand-checked entry from https://www.uwkc.org/renthelp/](https://www.uwkc.org/renthelp/)
 3. Ichs - Holly Park Medical & Dental Clinic (child health, health coverage, 0.6 km)
    - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
@@ -1275,12 +1276,12 @@ Notes: warning: phone_internet met only by a hotline or navigator
 1. Ichs - Holly Park Medical & Dental Clinic (child health, health coverage, 5.7 km)
    - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
-2. White Center Community Services Office (food, money, 5.2 km)
-   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
-   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. Lifeline Support Center (phone and internet discount) (phone or internet)
-   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
-   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+2. United Way of King County rent help (online intake) (housing, money, utility bills)
+   - Source quote (service tags): "See if you qualify for rental assistance in King County." ([page](https://www.uwkc.org/renthelp/))
+   - Record source: [Hand-checked entry from https://www.uwkc.org/renthelp/](https://www.uwkc.org/renthelp/)
+3. Seattle Community Fridge - Burien (food, 0.0 km)
+   - Source quote (eligibility requirements): "All food and other necessities are freely available to all, without restriction, judgment, or access control." ([page](https://www.seattlecommunityfridge.org/about))
+   - Record source: [Hand-checked entry from https://www.seattlecommunityfridge.org/locations](https://www.seattlecommunityfridge.org/locations)
 
 ## EDGE-53: Mercy (King County)
 
@@ -1478,9 +1479,9 @@ Notes: warning: same organization twice: International Community Health Services
 1. White River Family Resource Center Community Services Office Outstation (food, money, 6.0 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-2. Energy assistance (LIHEAP) - Hopelink (utility bills)
-   - Source note (our summary, not a quote): Must live in Hopelink's North and East King County ZIP codes (listed on its page). Service area: North and East King County ZIPs.
-   - Source: LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page) ([link](https://www.hopelink.org/programs/energy/))
+2. United Way of King County rent help (online intake) (housing, money, utility bills)
+   - Source quote (service tags): "See if you qualify for rental assistance in King County." ([page](https://www.uwkc.org/renthelp/))
+   - Record source: [Hand-checked entry from https://www.uwkc.org/renthelp/](https://www.uwkc.org/renthelp/)
 3. PHSKC-Auburn PHC-Enumclaw (baby supplies, food, 1.2 km)
    - Source quote (hours): "Tuesday: 8:30 am to 12 pm, 1 pm to 5 pm Closed for lunch: 12 pm to 1 pm" ([page](https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx))
    - Record source: [WIC Clinics (WA DOH GIS)](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json)
@@ -1522,9 +1523,9 @@ Notes: warning: same organization twice: International Community Health Services
 
 **Our top 3 today (pass):**
 
-1. Multi-Service Center rent and emergency assistance (housing, money, utility bills, 8.7 km)
-   - Source quote (service tags): "MSC provides one-time rent assistance and limited resources for temporary emergencies such as utility bill assistance to individuals and families living within the city limits of Burien, Federal Way, Kent, Renton, and SeaTac." ([page](https://mschelps.org/resource_categories/housing/))
-   - Record source: [Hand-checked entry from https://mschelps.org/resource_categories/housing/](https://mschelps.org/resource_categories/housing/)
+1. United Way of King County rent help (online intake) (housing, money, utility bills)
+   - Source quote (service tags): "See if you qualify for rental assistance in King County." ([page](https://www.uwkc.org/renthelp/))
+   - Record source: [Hand-checked entry from https://www.uwkc.org/renthelp/](https://www.uwkc.org/renthelp/)
 2. King South Community Services Office (food, money, 4.4 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
@@ -1549,8 +1550,9 @@ Notes: warning: same organization twice: International Community Health Services
 1. PHSKC-White Center PHC-Seattle Greenbridge (baby supplies, food, 1.6 km)
    - Source quote (hours): "Monday and Thursday: 8 am to 5 pm" ([page](https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx))
    - Record source: [WIC Clinics (WA DOH GIS)](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json)
-2. King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter (housing, 9.3 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+2. United Way of King County rent help (online intake) (housing, utility bills)
+   - Source quote (service tags): "See if you qualify for rental assistance in King County." ([page](https://www.uwkc.org/renthelp/))
+   - Record source: [Hand-checked entry from https://www.uwkc.org/renthelp/](https://www.uwkc.org/renthelp/)
 3. HealthPoint White Center (child health, health coverage, 0.6 km)
    - Source quote (fit tags): "Our services for LGBTQIA2S+ patients include:" ([page](https://www.healthpointchc.org/health-services/gender-affirming-care))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
@@ -1991,10 +1993,8 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County) (housing, money, utility bills)
-   - Source quote (service tags): "If you need emergency shelter or housing assistance, call the Housing Hotline." ([page](https://hsc-swwa.org/find-help/))
-   - Source quote (hours): "Monday - Friday: 9 AM - 8 PM" ([page](https://hsc-swwa.org/find-help/))
-   - Record source: [Hand-checked entry from https://hsc-swwa.org/find-help/](https://hsc-swwa.org/find-help/)
+1. Council for the Homeless Housing Hotline (housing, 6.7 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
 2. Sea Mar CHC - Vancouver 317 E 39th St (child health, health coverage, 1.5 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
@@ -2115,13 +2115,11 @@ Notes: no pick lists Arabic (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Kitsap Housing Solutions Center (Kitsap Community Resources) (housing, money, utility bills, 18.7 km)
-   - Source quote (service tags): "HSC can connect individuals to housing resources throughout the county, including emergency shelter, rental & deposit assistance, and/or landlord referral." ([page](https://www.kcr.org/housing/))
-   - Record source: [Hand-checked entry from https://www.kcr.org/housing/](https://www.kcr.org/housing/)
-2. Bremerton Foodline (baby supplies, food, 18.7 km)
-   - Source quote (eligibility requirements): "No proof of income or residency is required." ([page](https://www.bremertonfoodline.org/))
-   - Source quote (service tags): "Blossom Project Offering diapers (adult/children). wipes, formula, and menstruation products." ([page](https://www.bremertonfoodline.org/))
-   - Record source: [Hand-checked entry from https://www.bremertonfoodline.org/](https://www.bremertonfoodline.org/)
+1. Bremerton Community Services Office (food, money, 20.5 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+2. Housing Solutions Center – North Kitsap (housing, 0.0 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
 3. Little Ducklings Childcare & Preschool (child care, 0.0 km)
    - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
 
@@ -3881,12 +3879,13 @@ Notes: no pick for people who are autistic (known data gap)
 1. Asian Counseling and Referral Service (ACRS) - Basic Food Employment & Training (BFET) (Seattle) (employment, 0.0 km)
    - Source quote (service tags): "BFET providers can help eligible federal Basic Food recipients with school, training, finding a job and support services." ([page](https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers))
    - Record source: [Hand-checked entry from https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers](https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers)
-2. Harborview Primary Care at Hobson Place Clinic (child health, health coverage, 0.4 km)
-   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
-   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Seattle Community Fridge - Estelita's Library (Central District) (food, 0.0 km)
-   - Source quote (eligibility requirements): "All food and other necessities are freely available to all, without restriction, judgment, or access control." ([page](https://www.seattlecommunityfridge.org/about))
-   - Record source: [Hand-checked entry from https://www.seattlecommunityfridge.org/locations](https://www.seattlecommunityfridge.org/locations)
+2. Evergreen Goodwill Job Training and Education Center (Seattle) (employment, 0.0 km)
+   - Source quote (service tags): "Get help and advice on how to search for work online in our Job Search class" ([page](https://evergreengoodwill.org/job-training-and-education/career-services/))
+   - Source quote (service tags): "The leading provider of tuition-free adult education." ([page](https://www.evergreengoodwill.org/))
+   - Record source: [Hand-checked entry from https://evergreengoodwill.org/job-training-and-education/career-services/](https://evergreengoodwill.org/job-training-and-education/career-services/)
+3. WorkSource Rainier employment center (employment, 0.0 km)
+   - Source quote (service tags): "WorkSource Centers are the main places where you can access all job and training services in one spot." ([page](https://www.worksourceskc.org/locations/))
+   - Record source: [Hand-checked entry from https://www.worksourceskc.org/locations/](https://www.worksourceskc.org/locations/)
 
 ## EDGE-158: Alma (Grays Harbor County)
 
@@ -3974,10 +3973,8 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County) (housing, money, utility bills)
-   - Source quote (service tags): "If you need emergency shelter or housing assistance, call the Housing Hotline." ([page](https://hsc-swwa.org/find-help/))
-   - Source quote (hours): "Monday - Friday: 9 AM - 8 PM" ([page](https://hsc-swwa.org/find-help/))
-   - Record source: [Hand-checked entry from https://hsc-swwa.org/find-help/](https://hsc-swwa.org/find-help/)
+1. Council for the Homeless Housing Hotline (housing, 2.6 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
 2. Eviction Defense Screening Line (free lawyer for renters facing eviction) (legal_help)
    - Source quote (eligibility requirements): "the tenant earns less than 200% of the Federal poverty level" ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
    - Source quote (service tags): "Renters who have a low income in Washington State may be appointed a free lawyer before a court can proceed with an eviction lawsuit." ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
@@ -4805,10 +4802,10 @@ Notes: warning: same organization twice: Special Mobility Services
 
 **Our top 3 today (pass):**
 
-1. Urban Rest Stop Ballard (free showers and laundry, Seattle) (hygiene, 1.6 km)
-   - Source quote (service tags): "The Urban Rest Stop is a clean, safe and welcoming hygiene facility where unsheltered individuals and families can access running water and utilize restroom, shower and laundry services." ([page](https://www.lihihousing.org/urbanreststops))
-   - Source quote (cost): "All services are provided at no cost to patrons." ([page](https://www.lihihousing.org/urbanreststops))
-   - Record source: [Hand-checked entry from https://www.lihihousing.org/urbanreststops](https://www.lihihousing.org/urbanreststops)
+1. Elizabeth Gregory Home Day Shelter (women: meals, showers, laundry) (hygiene, 1.6 km)
+   - Source quote (service tags): "Schedule up to 30 minutes in our accessible, private showers" ([page](https://eghseattle.org/get-help/))
+   - Source quote (service tags): "Nutritious food , including breakfast (9:30 am - 10:30 am) , lunch (12:00 pm - 1:30 pm) , and snacks, is available." ([page](https://eghseattle.org/get-help/))
+   - Record source: [Hand-checked entry from https://eghseattle.org/get-help/](https://eghseattle.org/get-help/)
 2. North King County: Solid Ground - North Seattle (housing, 1.6 km)
    - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
 3. Hopelink (transportation)
@@ -4817,7 +4814,7 @@ Notes: warning: same organization twice: Special Mobility Services
 
 ## EDGE-196: Ofelia (King County)
 
-**Case:** Seattle (King), housed, pregnant: showers asked but homeless-only sites must not appear
+**Case:** Seattle (King), housed, pregnant: showers asked; homeless-only sites must not appear, public showers open to all may
 
 **Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); King County (ZIP 98107); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
@@ -4825,18 +4822,20 @@ Notes: warning: same organization twice: Special Mobility Services
 
 > I'm pregnant, due in March. I need hygiene.
 
-**Checks:** must not offer hygiene center
+**Checks:** must meet hygiene
 
 **Our top 3 today (pass):**
 
-1. Neighborcare Health Ballard Homeless Clinic at Nyer Urness House (child health, health coverage, 1.5 km)
+1. Free showers at Miller Community Center (Seattle Parks) (hygiene, 5.9 km)
+   - Source quote (service tags): "The free shower program run by Seattle Parks and Recreation for Seattle Public Schools students and community members" ([page](https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/))
+   - Source quote (hours): "Mon - Fri: 10am-5:30pm (last shower at 5pm)" ([page](https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/))
+   - Record source: [Hand-checked entry from https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/](https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/)
+2. Neighborcare Health Ballard Homeless Clinic at Nyer Urness House (child health, health coverage, 1.5 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-2. Belltown Community Services Office (food, money, 5.3 km)
+3. Belltown Community Services Office (food, money, 5.3 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. Inicio Playschool (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
 
 ## EDGE-197: Penny (Yakima County)
 
@@ -5081,9 +5080,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. Free Washington birth certificate for people experiencing homelessness (DOH, through an agency) (id_documents)
    - Source quote (service tags): "A birth certificate for homeless persons living in Washington state (only available from the Department of Health)." ([page](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances))
    - Record source: [Hand-checked entry from https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances)
-3. Hopelink (transportation)
-   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
-   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Queen Anne Helpline resource center (clothing, hygiene items, bus tickets, food bag) (transportation, 0.6 km)
+   - Source quote (service tags): "Up to 8 hygiene items (such as soap, toothbrushes, etc)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
+   - Source quote (service tags): "Bus tickets for King County Metro (amount depending on availability)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
+   - Record source: [Hand-checked entry from https://www.queenannehelpline.org/nonfinancial-services](https://www.queenannehelpline.org/nonfinancial-services)
 
 ## EDGE-207: Bethany (Pacific County)
 
@@ -5445,12 +5445,13 @@ Notes: warning: phone_internet met only by a hotline or navigator
 1. ORCA LIFT reduced-fare transit cards at Columbia City Center for Health (transportation, 0.0 km)
    - Source quote (service tags): "ORCA-LIFT cards Available at this location to those who qualify." ([page](https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city))
    - Record source: [Hand-checked entry from https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city](https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city)
-2. Rainier Community Services Office (food, money, 0.9 km)
+2. Queen Anne Helpline resource center (clothing, hygiene items, bus tickets, food bag) (transportation, 8.1 km)
+   - Source quote (service tags): "Up to 8 hygiene items (such as soap, toothbrushes, etc)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
+   - Source quote (service tags): "Bus tickets for King County Metro (amount depending on availability)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
+   - Record source: [Hand-checked entry from https://www.queenannehelpline.org/nonfinancial-services](https://www.queenannehelpline.org/nonfinancial-services)
+3. Rainier Community Services Office (food, money, 0.9 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. Ichs - Holly Park Medical & Dental Clinic (child health, health coverage, 0.6 km)
-   - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
-   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
 
 ## EDGE-222: Senait (King County)
 
@@ -5811,10 +5812,8 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County) (housing, money, utility bills)
-   - Source quote (service tags): "If you need emergency shelter or housing assistance, call the Housing Hotline." ([page](https://hsc-swwa.org/find-help/))
-   - Source quote (hours): "Monday - Friday: 9 AM - 8 PM" ([page](https://hsc-swwa.org/find-help/))
-   - Record source: [Hand-checked entry from https://hsc-swwa.org/find-help/](https://hsc-swwa.org/find-help/)
+1. Council for the Homeless Housing Hotline (housing, 2.6 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
 2. Eviction Defense Screening Line (free lawyer for renters facing eviction) (legal_help)
    - Source quote (eligibility requirements): "the tenant earns less than 200% of the Federal poverty level" ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
    - Source quote (service tags): "Renters who have a low income in Washington State may be appointed a free lawyer before a court can proceed with an eviction lawsuit." ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
@@ -5862,9 +5861,9 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Kitsap Housing Solutions Center (Kitsap Community Resources) (housing, money, utility bills, 0.0 km)
-   - Source quote (service tags): "HSC can connect individuals to housing resources throughout the county, including emergency shelter, rental & deposit assistance, and/or landlord referral." ([page](https://www.kcr.org/housing/))
-   - Record source: [Hand-checked entry from https://www.kcr.org/housing/](https://www.kcr.org/housing/)
+1. Kitsap Community Resources (housing, 4.3 km)
+   - Source quote (service tags): "Our housing units vary from emergency shelter to permanent supportive housing." ([page](https://www.kcr.org/housing/))
+   - Record source: [Find Your Community Action Agency (WA community action agencies by county)](https://www.wapartnership.org/agencies)
 2. PCHS-Bremerton Clinic (child health, health coverage, 0.2 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
@@ -5945,3 +5944,149 @@ Notes: warning: phone_internet met only by a hotline or navigator
 3. Bellingham Community Services Office (food, money, 4.2 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-242: Hana (King County)
+
+**Case:** Queen Anne 98119, postpartum: behind on rent (Queen Anne Helpline serves her ZIP)
+
+**Profile:** Age 29; postpartum; 1 child (age 0); King County (ZIP 98119); speaks English; works part time; Apple Health (Medicaid); at risk of losing housing; bus.
+
+**Needs asked:** money. **Also screened:** housing, legal_help
+
+> I had my baby. I might lose our place soon. I need help with money.
+
+**Checks:** must meet money; must meet directly money
+
+**Our top 3 today (pass):**
+
+1. Queen Anne Helpline rent and utility help (Queen Anne and Magnolia) (housing, money, utility bills)
+   - Source quote (service tags): "we may be able to help you with financial assistance for your rent, utilities, or move-in deposit" ([page](https://www.queenannehelpline.org/financial-services))
+   - Source quote (hours): "We accept applications for financial assistance between the 1st and the 10th of each month." ([page](https://www.queenannehelpline.org/financial-services))
+   - Record source: [Hand-checked entry from https://www.queenannehelpline.org/financial-services](https://www.queenannehelpline.org/financial-services)
+2. Eviction Defense Screening Line (free lawyer for renters facing eviction) (legal_help)
+   - Source quote (eligibility requirements): "the tenant earns less than 200% of the Federal poverty level" ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
+   - Source quote (service tags): "Renters who have a low income in Washington State may be appointed a free lawyer before a court can proceed with an eviction lawsuit." ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
+   - Record source: [Hand-checked entry from https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state)
+3. Belltown Community Services Office (food, money, 3.1 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-243: Marta (King County)
+
+**Case:** Shoreline 98155, pregnant: utility bill help (Shoreline Community Care)
+
+**Profile:** Age 31; pregnant, due 2027-04-01; 1 child (age 5); King County (ZIP 98155); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** utility bills
+
+> I'm pregnant, due in April. I need help with the power and heating bills.
+
+**Checks:** must meet utility bills; must meet directly utility bills
+
+**Our top 3 today (pass):**
+
+1. Shoreline Community Care rent and utility help (housing, money, utility bills)
+   - Source quote (service tags): "A check of up to $300 may be mailed directly to a landlord or utility company." ([page](https://shorelinecommunitycare.org/get-help/))
+   - Record source: [Hand-checked entry from https://shorelinecommunitycare.org/get-help/](https://shorelinecommunitycare.org/get-help/)
+2. ICHS Shoreline Medical and Dental Clinic (child health, health coverage, 2.6 km)
+   - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+3. Ballinger Shoreline Kindercare (child care, 0.0 km)
+   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+
+## EDGE-244: Ifrah (King County)
+
+**Case:** Rainier Valley 98118, pregnant, living in a car: a shower
+
+**Profile:** Age 23; pregnant, due 2027-02-20; King County (ZIP 98118); speaks English; works part time; Apple Health (Medicaid); no steady place to stay; bus.
+
+**Needs asked:** hygiene. **Also screened:** housing
+
+> I'm pregnant, due in February. I don't have a steady place to stay. I need hygiene.
+
+**Checks:** must meet hygiene; must meet directly hygiene
+
+**Our top 3 today (pass):**
+
+1. Free showers at Rainier Community Center (Seattle Parks) (hygiene, 0.0 km)
+   - Source quote (service tags): "The free shower program run by Seattle Parks and Recreation for Seattle Public Schools students and community members" ([page](https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/))
+   - Source quote (hours): "Mon - Fri: 10:30am-5:00pm" ([page](https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/))
+   - Record source: [Hand-checked entry from https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/](https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/)
+2. King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter (housing, 2.5 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+3. Rainier Community Services Office (food, money, 0.9 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-245: Joanne (King County)
+
+**Case:** Seattle 98105, postpartum: caring for her disabled mother (caregiver support)
+
+**Profile:** Age 34; postpartum; 1 child (age 0); King County (ZIP 98105); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** caregiver support
+
+> I had my baby. I need help as a caregiver.
+
+**Checks:** must meet caregiver support; must meet directly caregiver support
+
+**Our top 3 today (pass):**
+
+1. Community Living Connections family caregiver support (King County) (caregiver_support)
+   - Source quote (service tags): "Caregivers may qualify for caregiver support services if they are:" ([page](https://www.communitylivingconnections.org/wecanhelp/caregivers/))
+   - Source quote (cost): "Most services are free." ([page](https://www.communitylivingconnections.org/wecanhelp/caregivers/))
+   - Record source: [Hand-checked entry from https://www.communitylivingconnections.org/wecanhelp/caregivers/](https://www.communitylivingconnections.org/wecanhelp/caregivers/)
+2. Neighborcare Health Homeless Youth Clinic (child health, health coverage, 2.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. El Jardin De Los Ninos (child care, 0.0 km)
+   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+
+## EDGE-246: Kalani (King County)
+
+**Case:** Kent 98032, pregnant: rent help (Queen Anne and Shoreline ZIP-limited help must not appear)
+
+**Profile:** Age 26; pregnant, due 2027-03-10; 1 child (age 2); King County (ZIP 98032); speaks English; works part time; Apple Health (Medicaid); at risk of losing housing; bus.
+
+**Needs asked:** money. **Also screened:** housing, legal_help
+
+> I'm pregnant, due in March. I might lose our place soon. I need help with money.
+
+**Checks:** must meet money
+
+**Our top 3 today (pass):**
+
+1. United Way of King County rent help (online intake) (housing, money, utility bills)
+   - Source quote (service tags): "See if you qualify for rental assistance in King County." ([page](https://www.uwkc.org/renthelp/))
+   - Record source: [Hand-checked entry from https://www.uwkc.org/renthelp/](https://www.uwkc.org/renthelp/)
+2. World Relief Western Washington Immigration Legal Services (legal_help, 0.0 km)
+   - Source quote (languages): "Languages spoken on the team include Spanish, Russian, Polish, Ukrainian, Dari, and Pashto." ([page](https://worldrelief.org/western-wa/for-immigrants/legal-services))
+   - Record source: [Hand-checked entry from https://worldrelief.org/western-wa/for-immigrants/legal-services](https://worldrelief.org/western-wa/for-immigrants/legal-services)
+3. King South Community Services Office (food, money, 0.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-247: Beatriz (King County)
+
+**Case:** Ballard 98107, pregnant: free clothing
+
+**Profile:** Age 22; pregnant, due 2027-05-05; King County (ZIP 98107); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** clothing household
+
+> I'm pregnant, due in May. I need clothing household.
+
+**Checks:** must meet clothing household; must meet directly clothing household
+
+**Our top 3 today (pass):**
+
+1. Queen Anne Helpline resource center (clothing, hygiene items, bus tickets, food bag) (clothing_household, transportation, 6.6 km)
+   - Source quote (service tags): "Up to 8 hygiene items (such as soap, toothbrushes, etc)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
+   - Source quote (service tags): "Bus tickets for King County Metro (amount depending on availability)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
+   - Record source: [Hand-checked entry from https://www.queenannehelpline.org/nonfinancial-services](https://www.queenannehelpline.org/nonfinancial-services)
+2. Neighborcare Health Ballard Homeless Clinic at Nyer Urness House (child health, health coverage, 1.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
