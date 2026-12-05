@@ -372320,6 +372320,731 @@
   "license": "Facts from smartrecovery.org"
  },
  {
+  "id": "curated:7c31aaed7115",
+  "name": "Kitsap Public Health free children's vaccine clinics (Bremerton)",
+  "org": "Kitsap Public Health District",
+  "sector": "government",
+  "service_tags": [
+   "immunization"
+  ],
+  "programs": [],
+  "address": "345 6th St, Suite 300",
+  "city": "Bremerton",
+  "state": "WA",
+  "zip": "98337",
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 728-2007",
+  "url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free routine and school-required vaccines for children 18 and younger, no insurance needed, at the health district office. Clinics are held on set dates (next: December 16, 2026, 9 am-3 pm); appointments required, book online or call.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "Free, routine vaccines available for children 18 years and younger. No insurance needed. Appointment required.",
+     "url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:40+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Free, routine vaccines available for children 18 years and younger. No insurance needed. Appointment required.",
+     "url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:06:41+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Appointments are required. Book an appointment online .",
+     "url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:41+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Kitsap+Public+Health+free+children%27s+vaccine+clinics+%28Bremerton%29+Bremerton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Kitsap+Public+Health+free+children%27s+vaccine+clinics+%28Bremerton%29&find_loc=Bremerton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Kitsap+Public+Health+free+children%27s+vaccine+clinics+%28Bremerton%29%22+Bremerton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+  "source_publisher": "Kitsap Public Health District",
+  "source_record_id": null,
+  "source_url": "https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from kitsappublichealth.org"
+ },
+ {
+  "id": "curated:adbc4abfbe44",
+  "name": "South Kitsap Fire & Rescue child car seat inspections (Port Orchard)",
+  "org": "South Kitsap Fire and Rescue",
+  "sector": "government",
+  "service_tags": [
+   "car_seat"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Port Orchard",
+  "state": "WA",
+  "zip": null,
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 871-2411",
+  "url": "https://skfr.org/child-car-seat-inspections/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Car seat inspections by appointment: request one on the online form at least 7 days ahead if you can, and bring the car seat instructions and the vehicle owner's manual. Expecting parents can request a check before the baby arrives.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "car_seat",
+     "quote": "Please request Car Seat Inspections 7 days in advance, if possible.",
+     "url": "https://skfr.org/child-car-seat-inspections/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:41+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "I have read the information above and understand that I will bring my car seat instructions and vehicle owner's manual to the appointment.",
+     "url": "https://skfr.org/child-car-seat-inspections/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:44+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=South+Kitsap+Fire+%26+Rescue+child+car+seat+inspections+%28Port+Orchard%29+Port+Orchard+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=South+Kitsap+Fire+%26+Rescue+child+car+seat+inspections+%28Port+Orchard%29&find_loc=Port+Orchard%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22South+Kitsap+Fire+%26+Rescue+child+car+seat+inspections+%28Port+Orchard%29%22+Port+Orchard"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://skfr.org/child-car-seat-inspections/",
+  "source_publisher": "South Kitsap Fire and Rescue",
+  "source_record_id": null,
+  "source_url": "https://skfr.org/child-car-seat-inspections/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from skfr.org"
+ },
+ {
+  "id": "curated:8595f3ee1d52",
+  "name": "Community Freedge behind The RE Store (Bellingham)",
+  "org": "Sustainable Connections",
+  "sector": null,
+  "service_tags": [
+   "community_fridge",
+   "mutual_aid"
+  ],
+  "programs": [],
+  "address": "2316 Kulshan St.",
+  "city": "Bellingham",
+  "state": "WA",
+  "zip": "98225",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://sustainableconnections.org/freedge",
+  "languages": [],
+  "hours": "Monday-Saturday 10 am-6 pm",
+  "eligibility_notes": "Free community refrigerator open to all: individual portions of surplus restaurant food, garden produce and shelf-stable pantry items. Take what you need. Run by Sustainable Connections' Food Recovery Program with local partners. Open Monday-Saturday 10 am-6 pm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "community_fridge",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:44+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Saturday 10 am-6 pm",
+     "quote": "Monday – Saturday: 10am – 6pm",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Freedge+behind+The+RE+Store+%28Bellingham%29+Bellingham+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Freedge+behind+The+RE+Store+%28Bellingham%29&find_loc=Bellingham%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Freedge+behind+The+RE+Store+%28Bellingham%29%22+Bellingham"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://sustainableconnections.org/freedge",
+  "source_publisher": "Sustainable Connections",
+  "source_record_id": null,
+  "source_url": "https://sustainableconnections.org/freedge",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from sustainableconnections.org"
+ },
+ {
+  "id": "curated:a63667e3f882",
+  "name": "Community Freedge at the North Fork Library (Maple Falls)",
+  "org": "Sustainable Connections",
+  "sector": null,
+  "service_tags": [
+   "community_fridge",
+   "mutual_aid"
+  ],
+  "programs": [],
+  "address": "7506 Kendall Road",
+  "city": "Maple Falls",
+  "state": "WA",
+  "zip": "98266",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://sustainableconnections.org/freedge",
+  "languages": [],
+  "hours": "Tuesday and Thursday 10 am-8 pm, Wednesday and Friday 10 am-6 pm, Saturday 10 am-5 pm (library hours)",
+  "eligibility_notes": "Free community refrigerator open to all: individual portions of surplus restaurant food, garden produce and shelf-stable pantry items. Take what you need. Run by Sustainable Connections' Food Recovery Program with local partners. Open Tuesday and Thursday 10 am-8 pm, Wednesday and Friday 10 am-6 pm, Saturday 10 am-5 pm (library hours).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "community_fridge",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tuesday and Thursday 10 am-8 pm, Wednesday and Friday 10 am-6 pm, Saturday 10 am-5 pm (library hours)",
+     "quote": "Tuesday and Thursday: 10am-8pm",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Freedge+at+the+North+Fork+Library+%28Maple+Falls%29+Maple+Falls+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Freedge+at+the+North+Fork+Library+%28Maple+Falls%29&find_loc=Maple+Falls%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Freedge+at+the+North+Fork+Library+%28Maple+Falls%29%22+Maple+Falls"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://sustainableconnections.org/freedge",
+  "source_publisher": "Sustainable Connections",
+  "source_record_id": null,
+  "source_url": "https://sustainableconnections.org/freedge",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from sustainableconnections.org"
+ },
+ {
+  "id": "curated:3f012acada4b",
+  "name": "Community Freedge at the Sumas Library",
+  "org": "Sustainable Connections",
+  "sector": null,
+  "service_tags": [
+   "community_fridge",
+   "mutual_aid"
+  ],
+  "programs": [],
+  "address": "461 Second Street",
+  "city": "Sumas",
+  "state": "WA",
+  "zip": "98295",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://sustainableconnections.org/freedge",
+  "languages": [],
+  "hours": "Monday and Wednesday 10 am-6 pm, Saturday 10 am-5 pm (library hours)",
+  "eligibility_notes": "Free community refrigerator open to all: individual portions of surplus restaurant food, garden produce and shelf-stable pantry items. Take what you need. Run by Sustainable Connections' Food Recovery Program with local partners. Open Monday and Wednesday 10 am-6 pm, Saturday 10 am-5 pm (library hours).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "community_fridge",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "It is a community refrigerator packed with free nutritious food that is open to all!",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday and Wednesday 10 am-6 pm, Saturday 10 am-5 pm (library hours)",
+     "quote": "Saturday: 10am – 5pm",
+     "url": "https://sustainableconnections.org/freedge",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Freedge+at+the+Sumas+Library+Sumas+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Freedge+at+the+Sumas+Library&find_loc=Sumas%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Freedge+at+the+Sumas+Library%22+Sumas"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://sustainableconnections.org/freedge",
+  "source_publisher": "Sustainable Connections",
+  "source_record_id": null,
+  "source_url": "https://sustainableconnections.org/freedge",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from sustainableconnections.org"
+ },
+ {
+  "id": "curated:f264fd5b9714",
+  "name": "Olympia Food Co-op Free Store (Westside)",
+  "org": "Olympia Food Co-op Free Store volunteers",
+  "sector": null,
+  "service_tags": [
+   "free_store",
+   "mutual_aid"
+  ],
+  "programs": [],
+  "address": "921 Rogers St",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": null,
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://olympiafood.coop/the-freestore/",
+  "languages": [],
+  "hours": "limited volunteer hours",
+  "eligibility_notes": "A volunteer-run free store in front of the Olympia Food Co-op Westside store: totally free items for anyone who wants them, and a place to drop off things to share. Open limited hours; the current schedule is posted on its website and on the store wall.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_store",
+     "quote": "you can help us provide this wonderful community service which offers totally free items to anyone who wishes to take them!",
+     "url": "https://olympiafood.coop/the-freestore/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:47+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "offers totally free items to anyone who wishes to take them!",
+     "url": "https://olympiafood.coop/the-freestore/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:06:48+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "limited volunteer hours",
+     "quote": "We are open limited hours and entirely volunteer run.",
+     "url": "https://olympiafood.coop/the-freestore/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:06:48+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Olympia+Food+Co-op+Free+Store+%28Westside%29+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Olympia+Food+Co-op+Free+Store+%28Westside%29&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Olympia+Food+Co-op+Free+Store+%28Westside%29%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://olympiafood.coop/the-freestore/",
+  "source_publisher": "Olympia Food Co-op Free Store volunteers",
+  "source_record_id": null,
+  "source_url": "https://olympiafood.coop/the-freestore/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from olympiafood.coop"
+ },
+ {
   "id": "curated:1502211b879b",
   "name": "YMCA of Greater Seattle financial assistance (memberships and programs)",
   "org": "YMCA of Greater Seattle",
@@ -372419,5 +373144,871 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from seattleymca.org"
+ },
+ {
+  "id": "curated:26ef5fbd78d2",
+  "name": "YMCA of Pierce and Kitsap Counties financial assistance (memberships and programs)",
+  "org": "YMCA of Pierce and Kitsap Counties",
+  "sector": null,
+  "service_tags": [
+   "social_connection"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce",
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.ymcapkc.org/node/1206181",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Income-based help paying for a YMCA membership or programs (youth sports, camps, before and after school care, early learning) at Ys in Pierce and Kitsap counties. Assistance may cover up to half of membership dues and select programs, usually for up to one year, and you can reapply. Ask membership staff at any Y; you give household size and gross monthly income.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "household size and income",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "social_connection",
+     "quote": "Through scholarships, the Y helps make memberships and programs available to more people across the community.",
+     "url": "https://www.ymcapkc.org/node/1206181",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:12:29+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "household size and income",
+     "quote": "Applicants provide basic information, including household size and gross monthly income.",
+     "url": "https://www.ymcapkc.org/node/1206181",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:12:30+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=YMCA+of+Pierce+and+Kitsap+Counties+financial+assistance+%28memberships+and+programs%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=YMCA+of+Pierce+and+Kitsap+Counties+financial+assistance+%28memberships+and+programs%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22YMCA+of+Pierce+and+Kitsap+Counties+financial+assistance+%28memberships+and+programs%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ymcapkc.org/node/1206181",
+  "source_publisher": "YMCA of Pierce and Kitsap Counties",
+  "source_record_id": null,
+  "source_url": "https://www.ymcapkc.org/node/1206181",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ymcapkc.org"
+ },
+ {
+  "id": "curated:ce85eb6eb4d6",
+  "name": "Akin South King Family Resource Center (Kent)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "212 5th Avenue South",
+  "city": "Kent",
+  "state": "WA",
+  "zip": "98032",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 854-0700",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:50+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+South+King+Family+Resource+Center+%28Kent%29+Kent+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+South+King+Family+Resource+Center+%28Kent%29&find_loc=Kent%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+South+King+Family+Resource+Center+%28Kent%29%22+Kent"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:61c4775abb4d",
+  "name": "Akin North Seattle Family Resource Center (Seattle)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "12360 Lake City Way N.E.",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98125",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 364-7930",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+North+Seattle+Family+Resource+Center+%28Seattle%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+North+Seattle+Family+Resource+Center+%28Seattle%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+North+Seattle+Family+Resource+Center+%28Seattle%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:0d5f30a4c7e4",
+  "name": "Akin Galland-Ashlock Family Resource Center (Spokane Valley)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "2323 North Discovery Place",
+  "city": "Spokane Valley",
+  "state": "WA",
+  "zip": "99216",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 747-4174",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+Galland-Ashlock+Family+Resource+Center+%28Spokane+Valley%29+Spokane+Valley+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+Galland-Ashlock+Family+Resource+Center+%28Spokane+Valley%29&find_loc=Spokane+Valley%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+Galland-Ashlock+Family+Resource+Center+%28Spokane+Valley%29%22+Spokane+Valley"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:e15dd2f5dab4",
+  "name": "Akin Vancouver Family Resource Center (Vancouver)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "4421 NE St John’s Rd",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": "98661",
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 695-1325",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+Vancouver+Family+Resource+Center+%28Vancouver%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+Vancouver+Family+Resource+Center+%28Vancouver%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+Vancouver+Family+Resource+Center+%28Vancouver%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:7f34f46c8310",
+  "name": "Akin Walla Walla Family Resource Center (Walla Walla)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "1612 Penny Lane",
+  "city": "Walla Walla",
+  "state": "WA",
+  "zip": "99362",
+  "county": "Walla Walla",
+  "county_inferred": false,
+  "service_area": [
+   "Walla Walla"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 529-2130",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+Walla+Walla+Family+Resource+Center+%28Walla+Walla%29+Walla+Walla+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+Walla+Walla+Family+Resource+Center+%28Walla+Walla%29&find_loc=Walla+Walla%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+Walla+Walla+Family+Resource+Center+%28Walla+Walla%29%22+Walla+Walla"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:7cfe58b2bb3d",
+  "name": "Akin East County Family Resource Center (Washougal)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "1702 C Street",
+  "city": "Washougal",
+  "state": "WA",
+  "zip": "98671",
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 835-7802",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+East+County+Family+Resource+Center+%28Washougal%29+Washougal+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+East+County+Family+Resource+Center+%28Washougal%29&find_loc=Washougal%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+East+County+Family+Resource+Center+%28Washougal%29%22+Washougal"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:ab6128796064",
+  "name": "Akin Wenatchee Family Resource Center (Wenatchee)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "1014 Walla Walla Avenue",
+  "city": "Wenatchee",
+  "state": "WA",
+  "zip": "98801",
+  "county": "Chelan",
+  "county_inferred": false,
+  "service_area": [
+   "Chelan"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 663-0034",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+Wenatchee+Family+Resource+Center+%28Wenatchee%29+Wenatchee+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+Wenatchee+Family+Resource+Center+%28Wenatchee%29&find_loc=Wenatchee%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+Wenatchee+Family+Resource+Center+%28Wenatchee%29%22+Wenatchee"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
  }
 ]

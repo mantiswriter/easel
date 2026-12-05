@@ -915,7 +915,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 618,
+  "n_candidates": 620,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1418,7 +1418,7 @@
     ]
    }
   ],
-  "n_candidates": 537,
+  "n_candidates": 539,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1572,7 +1572,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 546,
+  "n_candidates": 548,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2054,7 +2054,7 @@
     ]
    }
   ],
-  "n_candidates": 569,
+  "n_candidates": 571,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2507,48 +2507,46 @@
     "score": 158.2
    },
    {
-    "service_id": "doh_wic_clinics:238",
-    "name": "Sea Mar CHC-Downtown Bellingham",
-    "org": "Sea Mar Comm Health Centers",
+    "service_id": "curated:8595f3ee1d52",
+    "name": "Community Freedge behind The RE Store (Bellingham)",
+    "org": "Sustainable Connections",
     "sector": null,
-    "why": "your answers suggest food",
+    "why": "your answers suggest food; free",
     "needs_met": [
-     "baby_supplies",
      "food"
     ],
     "needs_met_directly": [
      "food"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "wic: eligible_now"
-    ],
-    "distance_km": 2.4,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "1764 Iowa St, Bellingham",
-    "phone": "(360) 778-4280",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "address": "2316 Kulshan St., Bellingham",
+    "phone": null,
+    "url": "https://sustainableconnections.org/freedge",
+    "hours": "Monday-Saturday 10 am-6 pm",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 43,
     "access_unknown": [
-     "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 118.2
+    "source_url": "https://sustainableconnections.org/freedge",
+    "source_name": "Hand-checked entry from https://sustainableconnections.org/freedge",
+    "score": 119.3
    }
   ],
   "excluded": [
@@ -2579,7 +2577,7 @@
     ]
    }
   ],
-  "n_candidates": 115,
+  "n_candidates": 118,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -4328,7 +4326,7 @@
     ]
    }
   ],
-  "n_candidates": 499,
+  "n_candidates": 501,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -5174,7 +5172,7 @@
     ]
    }
   ],
-  "n_candidates": 557,
+  "n_candidates": 559,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -7000,7 +6998,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 507,
+  "n_candidates": 509,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7315,7 +7313,7 @@
     ]
    }
   ],
-  "n_candidates": 720,
+  "n_candidates": 722,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -7839,7 +7837,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 553,
+  "n_candidates": 555,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8004,7 +8002,7 @@
     ]
    }
   ],
-  "n_candidates": 566,
+  "n_candidates": 568,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8307,7 +8305,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 537,
+  "n_candidates": 539,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8516,7 +8514,7 @@
     ]
    }
   ],
-  "n_candidates": 53,
+  "n_candidates": 54,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -8831,7 +8829,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 335,
+  "n_candidates": 334,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9341,7 +9339,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 603,
+  "n_candidates": 605,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9513,7 +9511,7 @@
     ]
    }
   ],
-  "n_candidates": 597,
+  "n_candidates": 599,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -9813,7 +9811,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 76,
+  "n_candidates": 77,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -10636,7 +10634,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 54,
+  "n_candidates": 56,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10998,7 +10996,7 @@
     ]
    }
   ],
-  "n_candidates": 71,
+  "n_candidates": 73,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11804,7 +11802,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 323,
+  "n_candidates": 325,
   "unmet_needs": [
    "disability_support"
   ],
@@ -11992,7 +11990,7 @@
     ]
    }
   ],
-  "n_candidates": 561,
+  "n_candidates": 560,
   "unmet_needs": [
    "home_repair_safety",
    "legal_help"
@@ -12331,7 +12329,7 @@
     ]
    }
   ],
-  "n_candidates": 570,
+  "n_candidates": 571,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12513,7 +12511,7 @@
     ]
    }
   ],
-  "n_candidates": 536,
+  "n_candidates": 538,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12850,7 +12848,7 @@
     ]
    }
   ],
-  "n_candidates": 409,
+  "n_candidates": 411,
   "unmet_needs": [
    "transportation"
   ],
@@ -13333,7 +13331,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 92,
+  "n_candidates": 94,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -13664,7 +13662,7 @@
     ]
    }
   ],
-  "n_candidates": 561,
+  "n_candidates": 563,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13848,7 +13846,7 @@
     ]
    }
   ],
-  "n_candidates": 612,
+  "n_candidates": 614,
   "unmet_needs": [
    "emotional_support",
    "home_repair_safety"
@@ -14341,7 +14339,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 123,
+  "n_candidates": 125,
   "unmet_needs": [
    "housing"
   ],
@@ -14684,7 +14682,7 @@
     ]
    }
   ],
-  "n_candidates": 214,
+  "n_candidates": 215,
   "unmet_needs": [
    "food",
    "home_repair_safety",
@@ -14867,10 +14865,10 @@
   ],
   "top": [
    {
-    "service_id": "curated:d8b449dad2bc",
-    "name": "Bellingham Food Bank Free Grocery Program",
-    "org": "Bellingham Food Bank",
-    "sector": "nonprofit",
+    "service_id": "curated:8595f3ee1d52",
+    "name": "Community Freedge behind The RE Store (Bellingham)",
+    "org": "Sustainable Connections",
+    "sector": null,
     "why": "you asked for help with food; free",
     "needs_met": [
      "food"
@@ -14886,27 +14884,27 @@
     "modality": [
      "in_person"
     ],
-    "address": "1824 Ellis St, Bellingham",
-    "phone": "(360) 676-0392",
-    "url": "https://www.bellinghamfoodbank.org/get-food/",
-    "hours": "Mon, Wed, Fri 10:00-6:00; Tue 3:30-6:30",
-    "access_mode": null,
+    "address": "2316 Kulshan St., Bellingham",
+    "phone": null,
+    "url": "https://sustainableconnections.org/freedge",
+    "hours": "Monday-Saturday 10 am-6 pm",
+    "access_mode": "walk_in",
     "cost": "free",
     "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
+     "Walk-in, no appointment",
+     "Free or sliding fee",
+     "Evening or weekend hours"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
-     "walk_in",
+     "no_id",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.bellinghamfoodbank.org/get-food/",
-    "source_name": "Hand-checked entry from https://www.bellinghamfoodbank.org/get-food/",
-    "score": 157.9
+    "source_url": "https://sustainableconnections.org/freedge",
+    "source_name": "Hand-checked entry from https://sustainableconnections.org/freedge",
+    "score": 159.3
    },
    {
     "service_id": "statewide_lines:212d31044065",
@@ -15008,7 +15006,7 @@
     ]
    }
   ],
-  "n_candidates": 46,
+  "n_candidates": 49,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15335,7 +15333,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 563,
+  "n_candidates": 565,
   "unmet_needs": [
    "home_repair_safety",
    "substance_use_support"
@@ -15496,7 +15494,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 555,
+  "n_candidates": 557,
   "unmet_needs": [
    "home_repair_safety",
    "phone_internet"
@@ -15659,7 +15657,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 551,
+  "n_candidates": 553,
   "unmet_needs": [
    "disability_support"
   ],
@@ -15832,7 +15830,7 @@
     ]
    }
   ],
-  "n_candidates": 597,
+  "n_candidates": 599,
   "unmet_needs": [
    "food",
    "home_repair_safety",
@@ -15947,9 +15945,9 @@
     "score": 157.9
    },
    {
-    "service_id": "curated:f8df4cfe99e1",
-    "name": "PREPARES baby supplies (Catholic Charities Walla Walla)",
-    "org": "Catholic Charities Eastern Washington",
+    "service_id": "curated:7f34f46c8310",
+    "name": "Akin Walla Walla Family Resource Center (Walla Walla)",
+    "org": "Akin",
     "sector": "nonprofit",
     "why": "you asked for help with baby supplies",
     "needs_met": [
@@ -15961,14 +15959,14 @@
     "eligibility": "open to anyone",
     "programs": [],
     "distance_km": 0.0,
-    "distance_precision": "city",
+    "distance_precision": "zip",
     "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "408 W. Poplar St., Walla Walla",
-    "phone": "(509) 525-0572",
-    "url": "https://www.cceasternwa.org/ww-prepares",
+    "address": "1612 Penny Lane, Walla Walla",
+    "phone": "(509) 529-2130",
+    "url": "https://akinfamily.org/family-resource-centers/",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -15983,13 +15981,13 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.cceasternwa.org/ww-prepares",
-    "source_name": "Hand-checked entry from https://www.cceasternwa.org/ww-prepares",
+    "source_url": "https://akinfamily.org/family-resource-centers/",
+    "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
     "score": 150.0
    }
   ],
   "excluded": [],
-  "n_candidates": 34,
+  "n_candidates": 35,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -16156,7 +16154,7 @@
     ]
    }
   ],
-  "n_candidates": 747,
+  "n_candidates": 749,
   "unmet_needs": [
    "transportation"
   ],
@@ -16493,7 +16491,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 697,
+  "n_candidates": 699,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16665,7 +16663,7 @@
     ]
    }
   ],
-  "n_candidates": 575,
+  "n_candidates": 577,
   "unmet_needs": [
    "caregiver_support",
    "home_repair_safety"
