@@ -93,3 +93,60 @@ FIT_TAGS = {"lgbtq_affirming": "The organization says it focuses on or affirms L
 ACCESS_MODES = {"walk_in": "No appointment needed", "appointment": "Appointment needed",
                 "walk_in_or_appointment": "Either", "referral_only": "Families are referred by a partner agency"}
 COSTS = {"free": "No cost to the client", "sliding_scale": "Fees based on income; nobody turned away for inability to pay"}
+
+# Communities a person may choose to name (intake field `community`, optional, any number, for ranking only).
+# Self-described; never asked as a required question and never used for eligibility. A child belongs to its
+# parent group: a person who names "korean" also matches sites for "asian" and "bipoc" communities, but a person
+# who names only "asian" does not match a Korean-specific site.
+COMMUNITIES = {
+    "aian": ("American Indian or Alaska Native", None),
+    "black": ("Black or African American", None),
+    "african_immigrant": ("African immigrant", None),
+    "ethiopian": ("Ethiopian", "african_immigrant"),
+    "eritrean": ("Eritrean", "african_immigrant"),
+    "somali": ("Somali", "african_immigrant"),
+    "latino": ("Latino/a/x or Hispanic", None),
+    "asian": ("Asian", None),
+    "chinese": ("Chinese", "asian"),
+    "filipino": ("Filipino/a/x", "asian"),
+    "korean": ("Korean", "asian"),
+    "vietnamese": ("Vietnamese", "asian"),
+    "south_asian": ("South Asian", "asian"),
+    "pacific_islander": ("Native Hawaiian or Pacific Islander", None),
+    "marshallese": ("Marshallese", "pacific_islander"),
+    "mena": ("Middle Eastern or North African", None),
+    "afghan": ("Afghan", None),
+    "immigrant_refugee": ("Immigrant or refugee family", None),
+    "deaf": ("Deaf or hard of hearing", None),
+}
+# Groups a "people of color" (BIPOC) site serves. A person matches a bipoc site when they name any of these.
+BIPOC = {"aian", "black", "african_immigrant", "latino", "asian", "pacific_islander", "mena", "afghan"}
+# Service records keep the community in the source's own words (culturally_specific_for). This maps each wording
+# to community codes. tests/test_recommend.py checks every wording in out/services.json is mapped.
+COMMUNITY_OF_SOURCE_TEXT = {
+    "American Indian and Alaska Native": {"aian"},
+    "Latino/a community": {"latino"}, "Latinx communities": {"latino"},
+    "Asian": {"asian"}, "Native Hawaiian/Pacific Islander": {"pacific_islander"},
+    "BIPOC families": {"bipoc"}, "mothers of color": {"bipoc"},
+    "African American families": {"black"}, "Black mothers": {"black"}, "Black and trans communities": {"black"},
+    "immigrants who speak Cantonese, Mandarin, Russian, Vietnamese, Ukrainian, Spanish": {"immigrant_refugee"},
+    "refugees": {"immigrant_refugee"}, "immigrants": {"immigrant_refugee"},
+    "Afghan immigrants and refugees": {"afghan"}, "Afghan families": {"afghan"},
+    "Filipinx community": {"filipino"},
+    "Korean and Korean American families": {"korean"},
+    "Ethiopian community": {"ethiopian"},
+}
+# Immigration answers that make immigrant and refugee services relevant (ranking only).
+IMMIGRANT_STATUSES = {"lpr_under_5yr", "lpr_5yr_plus", "refugee_asylee", "other_lawfully_present", "daca", "undocumented"}
+
+
+def expand_communities(codes):
+    """A person's codes plus every parent group, plus bipoc when any of them is a BIPOC group."""
+    out = set()
+    for c in codes:
+        while c and c in COMMUNITIES:
+            out.add(c)
+            c = COMMUNITIES[c][1]
+    if out & BIPOC:
+        out.add("bipoc")
+    return out

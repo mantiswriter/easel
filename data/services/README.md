@@ -69,6 +69,8 @@ transit_access, waitlist_status, accepts_apple_health, access_basis, review_link
     (45 CFR 1302.18). Curated rows use what their page says.
   - `accepts_apple_health = yes` when FindTreatment.gov lists Medicaid.
   - `fit_tags` (`lgbtq_affirming`, `culturally_specific`, `faith_based`) only when the organization says so
+    (`culturally_specific_for` keeps the source's own wording; `lib/taxonomy.py` maps each wording to the
+    community codes the optional intake field `community` uses for ranking)
     itself. A church hosting a fridge is not `faith_based`.
   - `transit_access` stays blank until a transit dataset is joined. `waitlist_status` is set only for LIHEAP rows
     (agency page says intake is closed) and curated rows whose own page states a waitlist.

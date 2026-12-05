@@ -468,6 +468,17 @@
           "why": "To sort programs. It never changes what you qualify for.",
           "affects": "ranking only",
           "ask_if": "optional"
+        },
+        {
+          "id": "community",
+          "fields": [
+            "community"
+          ],
+          "text": "Some programs are run by and for a particular community. Would you like us to look for one for your community? You can name any community, or skip this.",
+          "answers": "any of: aian, black, african_immigrant, ethiopian, eritrean, somali, latino, asian, chinese, filipino, korean, vietnamese, south_asian, pacific_islander, marshallese, mena, afghan, immigrant_refugee, deaf | skip",
+          "why": "To put programs for your community first. It never changes what you qualify for, and skipping it changes nothing.",
+          "affects": "ranking only",
+          "ask_if": "optional"
         }
       ]
     }

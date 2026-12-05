@@ -10,7 +10,8 @@ Deterministic and explainable: no LLM, no network. Program eligibility comes fro
                              meets; the needs layer from engine_v3)
           + eligibility     (eligible_now 30, likely_fit 15, open to anyone 20, eligible_later 10, unsure 5)
           + distance        (in person: up to 30, falling to 0 at the person's travel limit; phone lines: 20)
-          + fit             (language spoken +15, LGBTQ+ affirming when wanted +20/+10, free or sliding fee +5)
+          + fit             (language spoken +15, LGBTQ+ affirming when wanted +20/+10, free or sliding fee +5,
+                             a site for the person's own community +15, for another community they did not name -15)
           + access          (burden_score / 10: confirmed easy-access signs; unknown earns nothing)
 
 Sites are excluded only when they are *clearly* ineligible: every program the site exists to deliver is
@@ -34,6 +35,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 from lib import referrals as referrals_lib  # noqa: E402
+from lib.taxonomy import COMMUNITY_OF_SOURCE_TEXT, IMMIGRANT_STATUSES, expand_communities  # noqa: E402
 
 # Engine program id -> column prefix in the persona results (PR 6, run 3).
 PREFIX = {
@@ -115,6 +117,24 @@ LANG_ALIASES = {"Chinese": {"Chinese", "Mandarin", "Cantonese"}}
 
 def lst(v):
     return [x.strip() for x in (v or "").split(";") if x.strip()]
+
+
+def site_communities(s):
+    """Community codes a culturally specific site serves, from its source wording (see lib/taxonomy.py)."""
+    out = set()
+    for t in s.get("culturally_specific_for") or []:
+        out |= COMMUNITY_OF_SOURCE_TEXT.get(t, set())
+    return out
+
+
+def person_communities(p):
+    """Communities the person named (optional `community` field), plus immigrant_refugee from their immigration
+    answer. Returns (codes with parent groups, whether they answered the community question)."""
+    named = {c for c in lst(p.get("community")) if c != "declined"}
+    codes = set(named)
+    if p.get("immigration_status") in IMMIGRANT_STATUSES:
+        codes.add("immigrant_refugee")
+    return expand_communities(codes), bool(named)
 
 
 def km(a, b):
@@ -377,6 +397,7 @@ def recommend(p, services, places, top_n=3):
     limit = TRAVEL_KM.get(p.get("transport") or "", 15)
     lang = p.get("language") or "English"
     want_lgbtq = p.get("lgbtq_affirming") or "no_preference"
+    comms, named_comm = person_communities(p)
     cands, excluded = [], defaultdict(lambda: {"sites": 0})
     for s in services:
         if not serves_area(s, p.get("county")):
@@ -416,6 +437,12 @@ def recommend(p, services, places, top_n=3):
         if "lgbtq_affirming" in s["fit_tags"] and want_lgbtq in ("required", "preferred"):
             score += 20 if want_lgbtq == "required" else 10
             why.append("LGBTQ+ affirming")
+        site_comm = site_communities(s)
+        if site_comm & comms:
+            score += 15
+            why.append("for your community")
+        elif site_comm and named_comm:
+            score -= 15  # they told us their community, and this site is for a different one
         no_subsidy = [pid for pid, v in info["statuses"].items() if v["status"] == "not_eligible"]
         if no_subsidy and info["elig_label"] == "open to anyone":
             why.append("not eligible for " + ", ".join(x.replace("_", " ") for x in no_subsidy) + "; may cost money")

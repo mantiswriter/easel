@@ -407,5 +407,49 @@ class TestRecommend(unittest.TestCase):
         self.assertEqual(a, b)
 
 
+
+class TestCommunity(unittest.TestCase):
+    """Optional `community` answer: a site for the person's own community ranks higher, one for a community they
+    did not name ranks lower, and nothing changes for people who skip the question."""
+
+    def setUp(self):
+        self.svc = [
+            site("pantry", ["food_bank"], lat=47.605, lon=-122.33),
+            site("korean_pantry", ["food_bank"], lat=47.61, lon=-122.33, fit_tags=["culturally_specific"],
+                 culturally_specific_for=["Korean and Korean American families"]),
+            site("immigrant_pantry", ["food_bank"], lat=47.615, lon=-122.33, fit_tags=["culturally_specific"],
+                 culturally_specific_for=["refugees", "immigrants"]),
+        ]
+        self.places = rc.Places(self.svc)
+
+    def order(self, **kw):
+        return [t["service_id"] for t in rc.recommend(persona(**kw), self.svc, self.places, top_n=3)["top"]]
+
+    def test_own_community_first(self):
+        top = rc.recommend(persona(community="korean"), self.svc, self.places)["top"]
+        self.assertEqual(top[0]["service_id"], "korean_pantry")
+        self.assertIn("for your community", top[0]["why"])
+
+    def test_parent_group_does_not_match_a_narrower_site(self):
+        o = self.order(community="asian")
+        self.assertLess(o.index("pantry"), o.index("korean_pantry"))
+
+    def test_other_community_ranks_lower_only_when_named(self):
+        o = self.order(community="somali")
+        self.assertLess(o.index("pantry"), o.index("korean_pantry"))
+        self.assertEqual(self.order(), self.order(community="declined"))   # skipping changes nothing
+
+    def test_immigration_answer_matches_immigrant_services(self):
+        self.assertEqual(self.order(immigration_status="refugee_asylee")[0], "immigrant_pantry")
+
+    def test_every_source_wording_is_mapped(self):
+        import json
+        out = Path(__file__).resolve().parent.parent / "out" / "services.json"
+        if not out.exists():
+            self.skipTest("no build output")
+        from lib.taxonomy import COMMUNITY_OF_SOURCE_TEXT
+        words = {t for s in json.loads(out.read_text()) for t in s.get("culturally_specific_for") or []}
+        self.assertEqual(sorted(words - set(COMMUNITY_OF_SOURCE_TEXT)), [])
+
 if __name__ == "__main__":
     unittest.main()

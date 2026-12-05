@@ -41,4 +41,12 @@ field as **missing info**, never as "no". Source of the v3 fields: `evals/person
 | `transport_barrier` | enum: yes, no, declined | Asked if rides not already picked |
 | `risk_factors` | list: high_blood_pressure, diabetes, high_risk_pregnancy, depression_anxiety, substance_use, declined | Treatment programs are suggested only when substance_use is present |
 
-Optional fit preferences (for ranking, not eligibility): `language`, `transport`, `religion`, `lgbtq_affirming`, `diet`, `safety`.
+Optional fit preferences (for ranking, not eligibility): `language`, `transport`, `religion`, `lgbtq_affirming`, `diet`, `safety`, `community`.
+
+`community` (optional list, ranking only): communities the person chooses to name, from
+`aian, black, african_immigrant, ethiopian, eritrean, somali, latino, asian, chinese, filipino, korean, vietnamese,
+south_asian, pacific_islander, marshallese, mena, afghan, immigrant_refugee, deaf` (or `declined`). Labels and parent
+groups are in `data/services/lib/taxonomy.py` (`COMMUNITIES`). It is never required, never shown to the engine and never
+changes eligibility. A site run for the named community ranks higher; a site run for a different community ranks
+lower only when the person named one. Skipping it changes nothing. An immigration answer other than citizen also
+counts as `immigrant_refugee` for ranking.
