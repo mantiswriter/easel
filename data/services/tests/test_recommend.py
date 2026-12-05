@@ -306,6 +306,18 @@ class TestRecommend(unittest.TestCase):
         self.assertNotIn("king_only", ids)          # the source says it serves King County only
         self.assertNotIn("Kids Dental Clinic", ids)  # dental-only site does not meet child health
 
+    def test_lgbtq_groups_only_when_asked(self):
+        grp = site("qt_group", ["peer_support"], fit_tags=["lgbtq_affirming"],
+                   eligibility_notes="Free online support group for LGBTQIA+ people who are expecting or parenting.")
+        open_site = site("affirming_pantry", ["food_bank"], fit_tags=["lgbtq_affirming"],
+                         populations_served=["all community members", "LGBTQ+ communities (focus)"])
+        services = self.services + [grp, open_site]
+        places = rc.Places(services)
+        ids = lambda p: [t["service_id"] for t in rc.recommend(p, services, places)["top"]]  # noqa: E731
+        self.assertNotIn("qt_group", ids(persona(help_wanted="emotional_support;food")))
+        self.assertIn("qt_group", ids(persona(help_wanted="emotional_support;food", lgbtq_affirming="required")))
+        self.assertIn("affirming_pantry", ids(persona(help_wanted="food")))  # affirming and open to all
+
     def test_treatment_only_with_substance_use(self):
         sud = site("sud", ["substance_use_treatment", "perinatal_mental_health"])
         services = self.services + [sud]

@@ -144,7 +144,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 17,
+  "n_candidates": 16,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -168,11 +168,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:413aa4e8d0ee",
-    "name": "PSI Queer & Trans Parent Support Group (online)",
-    "org": "Postpartum Support International",
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support; free",
+    "why": "you asked for help with emotional support",
     "needs_met": [
      "emotional_support"
     ],
@@ -180,34 +180,36 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [],
+    "programs": [
+     "perinatal_support_wa: likely_fit"
+    ],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "virtual"
+     "phone"
     ],
     "address": null,
-    "phone": null,
-    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
     "hours": null,
     "access_mode": null,
-    "cost": "free",
+    "cost": null,
     "access_badges": [
-     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
-    "score": 147.9
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 141.4
    },
    {
     "service_id": "doh_wic_clinics:19",
@@ -298,7 +300,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 28,
+  "n_candidates": 27,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -467,7 +469,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 37,
+  "n_candidates": 36,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -637,7 +639,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 25,
+  "n_candidates": 24,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -799,7 +801,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 30,
+  "n_candidates": 29,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -823,48 +825,6 @@
   ],
   "needs_screened": [],
   "top": [
-   {
-    "service_id": "curated:413aa4e8d0ee",
-    "name": "PSI Queer & Trans Parent Support Group (online)",
-    "org": "Postpartum Support International",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support; free",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "virtual"
-    ],
-    "address": null,
-    "phone": null,
-    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
-    "score": 147.9
-   },
    {
     "service_id": "curated:c63cafe14367",
     "name": "Perinatal Support Washington Warm Line",
@@ -910,6 +870,49 @@
     "score": 141.4
    },
    {
+    "service_id": "curated:2180f38d0455",
+    "name": "Postpartum Support International HelpLine",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 944-4773",
+    "url": "https://postpartum.net/get-help/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
+    "score": 141.4
+   },
+   {
     "service_id": "dcyf_strengthening_families:e39bfce05b95",
     "name": "Joyce L Sobel Family Resource Center - perinatal mental health program",
     "org": "Joyce L Sobel Family Resource Center",
@@ -950,7 +953,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 4,
+  "n_candidates": 3,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1111,7 +1114,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 72,
+  "n_candidates": 71,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1270,7 +1273,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 24,
+  "n_candidates": 23,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1432,7 +1435,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 35,
+  "n_candidates": 34,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1590,7 +1593,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 54,
+  "n_candidates": 53,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1756,7 +1759,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1420,
+  "n_candidates": 1418,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1910,7 +1913,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 879,
+  "n_candidates": 878,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2069,7 +2072,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 262,
+  "n_candidates": 261,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2233,7 +2236,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 644,
+  "n_candidates": 642,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2256,11 +2259,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:413aa4e8d0ee",
-    "name": "PSI Queer & Trans Parent Support Group (online)",
-    "org": "Postpartum Support International",
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support; free",
+    "why": "you asked for help with emotional support",
     "needs_met": [
      "emotional_support"
     ],
@@ -2268,34 +2271,36 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [],
+    "programs": [
+     "perinatal_support_wa: likely_fit"
+    ],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "virtual"
+     "phone"
     ],
     "address": null,
-    "phone": null,
-    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
     "hours": null,
     "access_mode": null,
-    "cost": "free",
+    "cost": null,
     "access_badges": [
-     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
-    "score": 147.9
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 141.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-013852",
@@ -2389,7 +2394,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1021,
+  "n_candidates": 1019,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2557,7 +2562,7 @@
     ]
    }
   ],
-  "n_candidates": 546,
+  "n_candidates": 545,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2721,7 +2726,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 208,
+  "n_candidates": 207,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2887,7 +2892,7 @@
     ]
    }
   ],
-  "n_candidates": 148,
+  "n_candidates": 147,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3206,7 +3211,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1406,
+  "n_candidates": 1404,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3373,7 +3378,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 268,
+  "n_candidates": 267,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3539,7 +3544,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 128,
+  "n_candidates": 127,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3689,7 +3694,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 77,
+  "n_candidates": 76,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3859,7 +3864,7 @@
     ]
    }
   ],
-  "n_candidates": 892,
+  "n_candidates": 891,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4021,7 +4026,7 @@
     ]
    }
   ],
-  "n_candidates": 28,
+  "n_candidates": 27,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
