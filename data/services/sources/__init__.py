@@ -5,7 +5,6 @@ ORDER = [
     "samhsa_findtreatment",
     "headstart_locator",
     "doh_wic_clinics",
-    "dcyf_child_care",
     "dcyf_eceap",
     "nppes_perinatal",
     "commerce_coordinated_entry",
@@ -28,6 +27,11 @@ ORDER = [
 
 # Sources we checked and did NOT use. Keep this list so nobody re-adds them by accident.
 REJECTED = [
+    {"name": "DCYF licensed child care centers (data.wa.gov was8-3ni8)", "url": "https://data.wa.gov/d/was8-3ni8",
+     "reason": "Team decision 2026-12-05: private licensed centers (e.g. franchise preschools) are businesses, not "
+               "resources. Child care rows are only free or public programs: Head Start, Early Head Start, ECEAP, "
+               "subsidy help and referral lines. 1,889 of 1,892 centers carry a state payment number, so the file "
+               "cannot tell which take the subsidy. Removed with all 1,892 rows."},
     {"name": "Washington 211 resource directory", "url": "https://wa211.org",
      "reason": "Terms prohibit scraping, reuse and redistribution. Linking users to wa211.org is fine."},
     {"name": "WA DOH Public Health Programs and Resources Search (pprs.doh.wa.gov)", "url": "https://pprs.doh.wa.gov/legal/terms-of-use",

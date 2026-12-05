@@ -86,6 +86,9 @@ Shared contracts: `/schema`, `/docs`, `DECISIONS.md`, this file, and `.claude/sk
   by default, and contact names, personal phones and emails are dropped. Organizations registered under a
   person's own name (about 6 NPI-2 rows, e.g. a solo midwife's LLC) are an **open team decision** (`docs/status.md`).
 - **Unite Us data is for evaluation only.** Nothing from it goes into `data/` or the recommender.
+- **No private child care centers or preschools as rows** (Isaac, 2026-12-05; e.g. Goddard School). Child care rows
+  are only free or public programs: Head Start, Early Head Start, ECEAP, subsidy help (Working Connections) and
+  referral lines (Child Care Aware). The tags `child_care_center` and `infant_care` are retired and fail validation.
 
 ## Conventions
 

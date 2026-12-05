@@ -42,8 +42,8 @@ SERVICE_TAGS = {
     "head_start": "Head Start preschool",
     "migrant_seasonal_head_start": "Migrant and Seasonal Head Start",
     "aian_head_start": "American Indian and Alaska Native Head Start",
-    "child_care_center": "Licensed child care center",
-    "infant_care": "Accepts infants (under 12 months)",
+    "child_care_referral": "Child care referral line (helps find care and check subsidy eligibility)",
+    "child_care_subsidy": "Help applying for the state child care subsidy (Working Connections)",
     "eceap": "ECEAP state preschool (ages 3-4)",
     # housing / transport
     "coordinated_entry": "Housing coordinated entry access point",
@@ -236,3 +236,11 @@ def site_disabilities(attrs):
     for w in (attrs or {}).get("disabilities_served") or []:
         out |= DISABILITY_OF_SOURCE_TEXT.get(w, set())
     return out
+
+# Tags we no longer allow on any row, with the reason. validate() reports them as errors.
+RETIRED_TAGS = {
+    "child_care_center": "private licensed child care centers are not listed (team decision 2026-12-05); "
+                         "child care rows are only free or public programs (Head Start, Early Head Start, ECEAP, "
+                         "subsidy help, referral lines)",
+    "infant_care": "went with licensed child care centers (team decision 2026-12-05)",
+}

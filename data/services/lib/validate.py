@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 
 from lib.common import WA_BBOX, WA_COUNTIES
 from lib.schema import REQUIRED
-from lib.taxonomy import (ACCESS_MODES, COSTS, FIT_TAGS, MODALITIES, PROGRAM_IDS, PROGRAM_RELATIONS, SECTORS,
+from lib.taxonomy import (RETIRED_TAGS, ACCESS_MODES, COSTS, FIT_TAGS, MODALITIES, PROGRAM_IDS, PROGRAM_RELATIONS, SECTORS,
                           SERVICE_TAGS)
 
 STALE_RETRIEVED_DAYS = 30      # re-run fetch at least monthly
@@ -83,7 +83,9 @@ def validate(records, today=None):
         if "culturally_specific" in (r.get("fit_tags") or []) and not r.get("culturally_specific_for"):
             _issue(issues, r, "error", "culturally_specific_without_community", "say which community")
         for t in r["service_tags"]:
-            if t not in SERVICE_TAGS:
+            if t in RETIRED_TAGS:
+                _issue(issues, r, "error", "retired_tag", f"{t}: {RETIRED_TAGS[t]}")
+            elif t not in SERVICE_TAGS:
                 _issue(issues, r, "error", "unknown_tag", t)
         for p in r["programs"]:
             if p["program_id"] not in PROGRAM_IDS:

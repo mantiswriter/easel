@@ -19,6 +19,8 @@ Run the `data-check` skill on every source. Only PASS (or PASS with caveat) goes
      `delivers | enrollment_help | ask_about_subsidy | refers`, program ids from `engine_v3.PROGRAMS`.
    - `sector`: `nonprofit | mutual_aid | government | tribal` only when the org says so; else blank.
    - Leave unknown fields blank (hours, cost, languages, fit_tags...). Never guess.
+   - Never add a private child care center or preschool. Child care rows are only free or public programs (Head Start,
+     Early Head Start, ECEAP, subsidy help, referral lines).
    - Phone/online services limited to some counties: fill `service_area`.
 2. For hidden facts (fees, languages, ID rules, populations served) add quote-backed claims to
    `data/services/evidence/characteristics.jsonl` (format in `evidence/README.md`), then run
