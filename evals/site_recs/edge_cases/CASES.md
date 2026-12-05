@@ -1260,9 +1260,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Renewal Food Bank (baby supplies, food, 12.7 km)
-   - Source quote (cost): "We have a wide selection of fresh and non-perishable foods all for free." ([page](https://renewalfoodbank.org))
-   - Record source: [Hand-checked entry from https://renewalfoodbank.org/our-mission](https://renewalfoodbank.org/our-mission)
+1. Salvation Army White Center food pantry (baby supplies, food, 5.9 km)
+   - Source quote (service tags): "The Seattle White Center self-serve food pantry provides groceries, as well as diapers and pet food when available" ([page](https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help))
+   - Source quote (fit tags): "designed to meet human need in Christ's name" ([page](https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help))
+   - Record source: [Hand-checked entry from https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help](https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help)
 2. United Way of King County rent help (online intake) (housing, utility bills)
    - Source quote (service tags): "See if you qualify for rental assistance in King County." ([page](https://www.uwkc.org/renthelp/))
    - Record source: [Hand-checked entry from https://www.uwkc.org/renthelp/](https://www.uwkc.org/renthelp/)
@@ -6121,3 +6122,181 @@ Notes: warning: phone_internet met only by a hotline or navigator
 3. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+
+## EDGE-248: Corazon (Pierce County)
+
+**Case:** Tacoma 98402, pregnant, staying with friends: a shower
+
+**Profile:** Age 24; pregnant, due 2027-04-02; Pierce County (ZIP 98402); speaks English; unemployed; Apple Health (Medicaid); doubled up with others; bus.
+
+**Needs asked:** hygiene. **Also screened:** housing
+
+> I'm pregnant, due in April. We're staying with family. I need hygiene.
+
+**Checks:** must meet hygiene; must meet directly hygiene
+
+**Our top 3 today (pass):**
+
+1. Free showers at Tacoma Center YMCA (YMCA Shower Access Program) (hygiene, 0.0 km)
+   - Source quote (service tags): "Please visit our community centers during these times for free 30-minute access." ([page](https://www.ymcapkc.org/blog/ymca-shower-access-program))
+   - Source quote (hours): "Tacoma Center YMCA / Monday-Thursday / 1:30-3:00pm / Ages 15+" ([page](https://www.ymcapkc.org/blog/ymca-shower-access-program))
+   - Record source: [Hand-checked entry from https://www.ymcapkc.org/blog/ymca-shower-access-program](https://www.ymcapkc.org/blog/ymca-shower-access-program)
+2. Pierce County Eviction Prevention Program (past-due rent, monthly lottery) (housing, money)
+   - Source quote (service tags): "The Pierce County Eviction Prevention program supports eligible low-income households facing eviction with their past-due rent." ([page](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention))
+   - Source quote (hours): "The Lottery is held on the 10th of each month." ([page](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention))
+   - Record source: [Hand-checked entry from https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention)
+3. Hilltop Regional Health Center (child health, health coverage, 1.1 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-249: Anneliese (Spokane County)
+
+**Case:** Spokane 99201, postpartum: showers and hygiene items
+
+**Profile:** Age 29; postpartum; 1 child (age 0); Spokane County (ZIP 99201); speaks English; unemployed; Apple Health (Medicaid); doubled up with others; walk.
+
+**Needs asked:** hygiene. **Also screened:** housing
+
+> I had my baby. We're staying with family. I need hygiene.
+
+**Checks:** must meet hygiene; must meet directly hygiene
+
+**Our top 3 today (pass):**
+
+1. Women's Hearth day center (Transitions, Spokane) (hygiene, 0.0 km)
+   - Source quote (service tags): "Access to showers, food, hygiene products, and other essentials in a welcoming daytime space." ([page](https://transitionsspokane.org/programs/womens-hearth/))
+   - Source quote (cost): "Women’s Hearth provides free services that help meet immediate needs while supporting connection, growth, and long term stability." ([page](https://transitionsspokane.org/programs/womens-hearth/))
+   - Record source: [Hand-checked entry from https://transitionsspokane.org/programs/womens-hearth/](https://transitionsspokane.org/programs/womens-hearth/)
+2. Catholic Charities of Eastern Washington (CCEW) - Adult Families w/ Children (housing, 2.6 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+3. Spokane Maple Community Services Office (food, money, 1.0 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-250: Rania (Thurston County)
+
+**Case:** Olympia 98501, pregnant, no dental coverage beyond emergencies: a dentist
+
+**Profile:** Age 31; pregnant, due 2027-02-20; 1 child (age 3); Thurston County (ZIP 98501); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** dental
+
+> I'm pregnant, due in February. I need dental.
+
+**Checks:** must meet dental; must meet directly dental
+
+**Our top 3 today (pass):**
+
+1. Olympia Union Gospel Mission No-Fee Dental Clinic (dental, 0.0 km)
+   - Source quote (service tags): "The clinic serves over 1,800 patients who are low-income and without the financial resources to pay for care." ([page](https://ougm.org/our-programs/dental-clinic/))
+   - Source quote (fit tags): "Our commitment is to respect each person we meet and to demonstrate God’s love in practical ways." ([page](https://www.ougm.org/))
+   - Record source: [Hand-checked entry from https://ougm.org/our-programs/dental-clinic/](https://ougm.org/our-programs/dental-clinic/)
+2. Olympia Community Services Office (food, money, 2.5 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Sea Mar CHC - Tumwater Capitol Blvd SE (child health, health coverage, 1.9 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-251: Dalia (Clark County)
+
+**Case:** Vancouver 98661, pregnant: free clothing and household goods
+
+**Profile:** Age 23; pregnant, due 2027-05-15; 1 child (age 1); Clark County (ZIP 98661); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** clothing household
+
+> I'm pregnant, due in May. I need clothing household.
+
+**Checks:** must meet clothing household; must meet directly clothing household
+
+**Our top 3 today (pass, warning):**
+
+1. The Giving Closet free community store (Vancouver) (baby supplies, clothing_household, 0.0 km)
+   - Source quote (service tags): "The Giving Closet offers a Free Community Store for those who qualify." ([page](https://www.givingcloset.org/))
+   - Source quote (service tags): "We offer clothing for ALL ages and ALL sizes, shoes, household goods, bedding, linens, toys, household kits, and food items from the Clark County Food Bank." ([page](https://www.givingcloset.org/))
+   - Record source: [Hand-checked entry from https://www.givingcloset.org/](https://www.givingcloset.org/)
+2. Sea Mar CHC - 2502 E. Fourth Plain Blvd. (child health, health coverage, 1.4 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Sea Mar Community Health Centers – Vancouver Rose Village (pregnancy and parenting support, 0.0 km)
+   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
+
+Notes: warning: same organization twice: Sea Mar Community Health Centers
+
+## EDGE-252: Prudence (Spokane County)
+
+**Case:** Spokane 99205, postpartum after gestational diabetes: diabetes education
+
+**Profile:** Age 36; postpartum; 1 child (age 0); Spokane County (ZIP 99205); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** diabetes
+
+> I had my baby. I need diabetes.
+
+**Checks:** must meet diabetes; must meet directly diabetes
+
+**Our top 3 today (pass):**
+
+1. Providence Community Wellness diabetes education (Spokane) (diabetes, 3.0 km)
+   - Source quote (service tags): "Diabetes self-management education and support (DSMES)" ([page](https://www.providence.org/locations/wa/community-wellness))
+   - Record source: [Hand-checked entry from https://www.providence.org/locations/wa/community-wellness](https://www.providence.org/locations/wa/community-wellness)
+2. Spokane Maple Community Services Office (food, money, 2.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Maple Street Clinic (child health, health coverage, 0.5 km)
+   - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+
+## EDGE-253: Itzel (King County)
+
+**Case:** White Center 98106, pregnant, behind on rent (Salvation Army ZIP-limited rent help applies here)
+
+**Profile:** Age 27; pregnant, due 2027-03-28; 1 child (age 4); King County (ZIP 98106); speaks English; works part time; Apple Health (Medicaid); at risk of losing housing; bus.
+
+**Needs asked:** money. **Also screened:** housing, legal_help
+
+> I'm pregnant, due in March. I might lose our place soon. I need help with money.
+
+**Checks:** must meet money
+
+**Our top 3 today (pass):**
+
+1. Salvation Army White Center rent and utility help (housing, money, utility bills, 0.0 km)
+   - Source quote (service tags): "We provide rental assistance to individuals or families that are in danger of being evicted." ([page](https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help))
+   - Source quote (service tags): "The Salvation Army helps to provide utility assistance to households that are in danger of disconnection." ([page](https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help))
+   - Record source: [Hand-checked entry from https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help](https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help)
+2. Eviction Defense Screening Line (free lawyer for renters facing eviction) (legal_help)
+   - Source quote (eligibility requirements): "the tenant earns less than 200% of the Federal poverty level" ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
+   - Source quote (service tags): "Renters who have a low income in Washington State may be appointed a free lawyer before a court can proceed with an eviction lawsuit." ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
+   - Record source: [Hand-checked entry from https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state)
+3. White Center Community Services Office (food, money, 1.9 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-254: Saoirse (King County)
+
+**Case:** Phinney Ridge 98103, pregnant, out of groceries: food today
+
+**Profile:** Age 20; pregnant, due 2027-06-01; King County (ZIP 98103); speaks English; unemployed; Apple Health (Medicaid); stable housing; walk.
+
+**Needs asked:** food
+
+> I'm pregnant, due in June. I need food.
+
+**Checks:** must meet food; must meet directly food
+
+**Our top 3 today (pass):**
+
+1. King North Community Services Office (food, money, 3.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+2. PNA Hot Meal Program at St. John United Lutheran Church (food, 0.0 km)
+   - Source quote (service tags): "The Hot Meal Program serves three meals per week at St John United Lutheran Church." ([page](https://www.phinneycenter.org/social-services/hmp/))
+   - Source quote (hours): "Mondays (dinner) 4pm – 6pm Tuesdays (dinner) 4pm – 6pm Wednesdays (lunch) 11am – 1pm" ([page](https://www.phinneycenter.org/social-services/hmp/))
+   - Record source: [Hand-checked entry from https://www.phinneycenter.org/social-services/hmp/](https://www.phinneycenter.org/social-services/hmp/)
+3. Seattle Community Fridge - Phinney Ridge (food, 0.0 km)
+   - Source quote (eligibility requirements): "All food and other necessities are freely available to all, without restriction, judgment, or access control." ([page](https://www.seattlecommunityfridge.org/about))
+   - Record source: [Hand-checked entry from https://www.seattlecommunityfridge.org/locations](https://www.seattlecommunityfridge.org/locations)
