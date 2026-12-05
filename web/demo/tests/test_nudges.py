@@ -66,6 +66,8 @@ class Nudges(unittest.TestCase):
         t = N.follow_up_tasks(PLAN, ["income", "nope"], "2026-12-05")
         self.assertEqual(t, [{"date": "2026-12-12", "what": "Ask: " + N.KEY_QUESTIONS[4]["question"], "kind": "ask"}])
         self.assertEqual(N.follow_up_tasks({"follow_ups": []}, ["job"], "2026-12-05")[0]["date"], "2026-12-12")
+        t = N.follow_up_tasks(PLAN, ["social_needs"], "2026-12-05", {**FULL, "transport": ""})
+        self.assertEqual(t[0]["what"], "Ask: How do you get to your visits?")   # a group asks only its empty parts
 
 
 class Summary(unittest.TestCase):

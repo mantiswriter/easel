@@ -29,7 +29,10 @@ KEY_QUESTIONS = [
                "Section 8", "benefits", "assistance"]},
     {"key": "social_needs", "title": "Home, food and rides",
      "fields": ["housing_status", "hvs_worried_food", "hvs_food_ran_out", "transport"], "section": "home",
-     "question": "Where are you staying now? Does food ever run out? How do you get to visits?",
+     "question": {"housing_status": "Where are you staying now?",
+                  "hvs_worried_food": "In the last year, did you worry food would run out?",
+                  "hvs_food_ran_out": "Did food run out before you had money to buy more?",
+                  "transport": "How do you get to your visits?"},
      "why": "Shows needs she may not ask for, like food, a safe place to live, or rides.",
      "words": {"housing_status": ["rent", "landlord", "apartment", "lives with", "live with", "staying", "shelter",
                                   "evict", "couch", "mortgage"],
@@ -97,6 +100,11 @@ def _words(k: dict, empty: list) -> list:
     return [x for f in empty for x in w.get(f, [])] if isinstance(w, dict) else w
 
 
+def _pick(q, empty: list) -> str:
+    """A group asks only about its empty parts."""
+    return " ".join(q[f] for f in empty) if isinstance(q, dict) else q
+
+
 def gaps(fields: dict, transcript: str, plan: dict) -> list:
     """The key questions the visit didn't cover, in card order. `fields` maps field -> value."""
     out = []
@@ -108,7 +116,7 @@ def gaps(fields: dict, transcript: str, plan: dict) -> list:
         progs = sum(1 for p in plan.get("programs", [])
                     if any(f in empty for m in p.get("missing", []) for f in E.FIELD_MAP.get(m, [m])))
         out.append({"key": k["key"], "title": k["title"], "fields": empty, "section": k["section"],
-                    "question": k["question"], "why": k["why"],
+                    "question": _pick(k["question"], empty), "why": k["why"],
                     "parts": [PART[f] for f in empty if f in PART] if len(k["fields"]) > 1 else [],
                     "programs": progs, "quote": find_quote(transcript, _words(k, empty))})
     return out
@@ -118,9 +126,16 @@ def covered(fields: dict) -> int:
     return sum(1 for k in KEY_QUESTIONS if not any(is_empty(fields.get(f)) for f in k["fields"]))
 
 
-def follow_up_tasks(plan: dict, ask_later: list, visit_date: str) -> list:
+def follow_up_tasks(plan: dict, ask_later: list, visit_date: str, fields: dict | None = None) -> list:
     """'Ask at follow-up' nudges become dated tasks on the first follow-up date the engine already set."""
     by_key = {k["key"]: k for k in KEY_QUESTIONS}
     dates = sorted(f["date"] for f in plan.get("follow_ups", []) if f.get("kind") == "program")
     day = dates[0] if dates else (dt.date.fromisoformat(visit_date) + dt.timedelta(days=7)).isoformat()
-    return [{"date": day, "what": f"Ask: {by_key[k]['question']}", "kind": "ask"} for k in ask_later if k in by_key]
+    out = []
+    for k in ask_later:
+        if k not in by_key:
+            continue
+        q = by_key[k]
+        empty = [f for f in q["fields"] if fields is None or is_empty(fields.get(f))] or q["fields"]
+        out.append({"date": day, "what": f"Ask: {_pick(q['question'], empty)}", "kind": "ask"})
+    return out

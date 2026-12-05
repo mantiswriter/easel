@@ -63,7 +63,7 @@ class H(BaseHTTPRequestHandler):
                 plan = P.run(body["fields"], body.get("visit_date"))
                 if body.get("ask_later"):  # "Ask at follow-up" nudges become dated tasks
                     plan["follow_ups"] = sorted(plan["follow_ups"] + N.follow_up_tasks(
-                        plan, body["ask_later"], plan["visit_date"]), key=lambda x: (x["date"], x["kind"] != "referral"))
+                        plan, body["ask_later"], plan["visit_date"], body["fields"]), key=lambda x: (x["date"], x["kind"] != "referral"))
                 return self._send(200, plan)
             if self.path == "/api/review":
                 # Confirm step: key-question nudges (counts from the same plan the engine makes) + visit summary.
