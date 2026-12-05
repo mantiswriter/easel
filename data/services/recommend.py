@@ -92,6 +92,7 @@ MUTUAL_AID_INDIRECT_TAGS = {"rent_utility_help"}
 # Treatment programs are suggested only when the person's answers mention substance use.
 SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program"}
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
+NO_RENTAL = {"shelter", "no_steady_place"}  # no lease or rent to help with
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
 GATED_TAGS = {"wic_clinic": "wic", "paid_leave": "paid_family_leave", "phone_internet_help": "lifeline", "nemt_broker": "apple_health_rides", "coordinated_entry": "housing_coordinated_entry",
               "early_head_start": "early_head_start"}
@@ -313,6 +314,12 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         if any(pid in NEED_PROGRAMS[n] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
                for pid in statuses) or (NEED_TAGS.get(n, set()) & tags):
             met.append(n)
+    # Rent help needs a rental to keep: for someone in a shelter or with no steady place it does not meet housing
+    # unless the site also offers shelter or a housing program.
+    if ("housing" in met and p.get("housing_status") in NO_RENTAL and not (tags & (NEED_TAGS["housing"] - {"rent_utility_help"}))
+            and not any(pid in NEED_PROGRAMS["housing"] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
+                        for pid in statuses)):
+        met.remove("housing")
     limits = [TAG_NEEDS[t] for t in tags if t in TAG_NEEDS]
     if limits:
         met = [n for n in met if n in set().union(*limits)]

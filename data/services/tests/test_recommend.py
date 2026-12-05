@@ -351,6 +351,23 @@ class TestRecommend(unittest.TestCase):
         self.assertNotIn("dv_cs", top)
         self.assertIn("dv_gen", top)
 
+    def test_rent_help_not_housing_without_a_rental(self):
+        # Benchmark AMB-25: no steady place to live. A far mutual aid group with rent help and a food bank should not
+        # outrank a nearby food bank by claiming the housing need too.
+        ma = site("ma_far", ["mutual_aid", "food_bank", "rent_utility_help"], lat=47.75, lon=-122.33, cost="free")
+        caa = site("rent_only", ["rent_utility_help"], lat=47.61, lon=-122.33)
+        services = self.services + [ma, caa]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="food;housing", housing_status="no_steady_place"), services, places)
+        ids = [t["service_id"] for t in r["top"]]
+        self.assertEqual(ids[0], "food_near")
+        self.assertNotIn("rent_only", ids)
+        for t in r["top"]:
+            self.assertNotIn("housing", t["needs_met"])
+        # Someone renting still gets rent help for housing.
+        r2 = rc.recommend(persona(help_wanted="housing", housing_status="renting"), services, places)
+        self.assertIn("rent_only", [t["service_id"] for t in r2["top"]])
+
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)
         b = rc.recommend(persona(), list(self.services), rc.Places(self.services))
