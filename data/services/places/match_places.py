@@ -299,29 +299,50 @@ def review(args) -> None:
     svc = {s["id"]: s for s in json.loads(SERVICES_JSON.read_text(encoding="utf-8"))}
     scope = {s["id"] for s in load_services(args.zips, args.radius_mi)}
     todo = [r for r in rows.values() if r["status"] == "needs_review" and r["service_id"] in scope]
-    print(f"{len(todo)} weak matches to check. Answer y (same site), n (not this site), s (skip), q (quit).\n")
+    print(f"{len(todo)} weak matches to check, on {len({r['place_id'] for r in todo})} Google listings.\n")
     stale = [r["service_id"] for r in todo if (date.today() - date.fromisoformat(r["matched_on"])).days > 30]
     if stale:
         sys.exit(f"{len(stale)} weak matches are over 30 days old (their distances may not be kept that long). "
                  "Run `match --refresh` first; reviewed answers are kept.")
-    for i, r in enumerate(todo, 1):
-        print(f"[{i}/{len(todo)}]")
-        s = svc.get(r["service_id"], {})
-        g = details(key, r["place_id"], "displayName,formattedAddress,googleMapsUri")
-        print(f"OURS:   {s.get('name')} | {s.get('address')}, {s.get('city')} {s.get('zip')}")
+    groups = {}
+    for r in todo:   # one question per Google place: rows sharing a listing are answered together
+        groups.setdefault(r["place_id"], []).append(r)
+    for i, (pid, grp) in enumerate(groups.items(), 1):
+        print(f"[{i}/{len(groups)}]")
+        g = details(key, pid, "displayName,formattedAddress,googleMapsUri")
         print(f"GOOGLE: {(g.get('displayName') or {}).get('text')} | {g.get('formattedAddress')}")
-        print(f"        {g.get('googleMapsUri')}  (name score {r['name_score']}, "
-              f"{r['distance_m'] or '?'} m apart, shared by {r['shared_count']} rows)")
-        a = input("Same site? [y/n/s/q] ").strip().lower()[:1]
-        if a == "q":
+        print(f"        {g.get('googleMapsUri')}")
+        for j, r in enumerate(grp, 1):
+            s = svc.get(r["service_id"], {})
+            tag = f"{j}. " if len(grp) > 1 else ""
+            why = f"  [{r['review_note']}]" if r["review_note"] else ""
+            print(f"OURS:   {tag}{s.get('name')} | {s.get('address')}, {s.get('city')} {s.get('zip')}"
+                  f"  (name score {r['name_score']}, {r['distance_m'] or '?'} m){why}")
+        others = int(grp[0]["shared_count"] or 0) - len(grp)
+        if others > 0:
+            print(f"        ({others} other row(s) on this listing already answered or outside these ZIPs)")
+        ask = "y = all same site, n = none, or list the numbers that are (e.g. 1 3)" if len(grp) > 1 else "y/n"
+        a = input(f"Same site? {ask}, s skip, q quit. Add a note after it if you like: ").strip()
+        word, _, note = a.partition(" ")
+        word = word.lower()
+        if word == "q":
             break
-        if a in ("y", "n"):
-            r["status"] = "confirmed" if a == "y" else "rejected"
-            if a == "n":
+        picks = None
+        if word in ("y", "n"):
+            picks = set(range(1, len(grp) + 1)) if word == "y" else set()
+        elif len(grp) > 1 and a and all(x.isdigit() for x in a.replace(",", " ").split()):
+            picks, note = {int(x) for x in a.replace(",", " ").split()}, ""
+        if picks is None or not picks <= set(range(1, len(grp) + 1)):
+            print("Not understood, skipped. It will come up again next time.\n")
+            continue
+        for j, r in enumerate(grp, 1):
+            yes = j in picks
+            r["status"] = "confirmed" if yes else "rejected"
+            if not yes:
                 r["place_id"] = ""
             r["reviewed_by"] = args.by
-            r["review_note"] = input("Note (optional): ").strip()
-            write_matches(rows)   # save each answer as it is given
+            r["review_note"] = note.strip()
+        write_matches(rows)   # save each answer as it is given
         print()
     write_matches(rows)
     summary(rows, args)

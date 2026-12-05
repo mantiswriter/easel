@@ -130,6 +130,36 @@ class MatchPlacesTest(unittest.TestCase):
         self.assertEqual(rows["s2"]["status"], "needs_review")
         self.assertEqual((rows["s3"]["status"], rows["s3"]["place_id"]), ("no_match", ""))
 
+    def test_review_asks_once_per_shared_listing(self):
+        mk = lambda sid, pid: {"service_id": sid, "zip": "98118", "place_id": pid, "name_score": "0.9",  # noqa: E731
+                               "distance_m": "", "shared_count": "", "status": "needs_review",
+                               "matched_on": M.date.today().isoformat(), "reviewed_by": "", "review_note": ""}
+        sites = [{"id": f"s{i}", "name": f"Program {i}", "address": "1 Main St", "city": "Seattle", "zip": "98118"}
+                 for i in range(1, 6)]
+        answers = iter(["1 3", "y open on weekends", "9"])   # listing A: pick 1 and 3; B: yes with a note; C: bad
+
+        def run():
+            M.write_matches({"s1": mk("s1", "A"), "s2": mk("s2", "A"), "s3": mk("s3", "A"),
+                             "s4": mk("s4", "B"), "s5": mk("s5", "C")})
+            saved = (M.details, M.load_services, M.api_key, M.SERVICES_JSON)
+            tmp = Path(tempfile.mkdtemp()) / "services.json"
+            tmp.write_text(M.json.dumps(sites))
+            M.details, M.load_services, M.api_key, M.SERVICES_JSON = (
+                lambda *a: {"displayName": {"text": "X"}}, lambda *a: sites, lambda: "k", tmp)
+            import builtins
+            real_input, builtins.input = builtins.input, lambda *a: next(answers)
+            try:
+                M.main(["review", "--by", "MB"])
+                return M.read_matches()
+            finally:
+                builtins.input = real_input
+                M.details, M.load_services, M.api_key, M.SERVICES_JSON = saved
+        rows = self._with_tmp_out(run)
+        self.assertEqual([rows[k]["status"] for k in ("s1", "s2", "s3")], ["confirmed", "rejected", "confirmed"])
+        self.assertEqual(rows["s2"]["place_id"], "")
+        self.assertEqual((rows["s4"]["status"], rows["s4"]["review_note"]), ("confirmed", "open on weekends"))
+        self.assertEqual(rows["s5"]["status"], "needs_review")   # "9" is not a choice: nothing saved
+
     def test_refresh_keeps_a_persons_answers(self):
         sites = [{"id": k} for k in ("a", "b", "c", "d")]
         rows = {"a": {"status": "confirmed"}, "b": {"status": "rejected"}, "c": {"status": "needs_review"}}
