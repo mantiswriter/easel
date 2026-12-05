@@ -1,0 +1,131 @@
+{
+ "id": "AMB-08",
+ "title": "Spanish, farmworker family, sixth baby",
+ "tests": [
+  "Spanish",
+  "large family",
+  "food runs out",
+  "age 41"
+ ],
+ "place": "Pasco",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Señora, how is the breathing today?",
+  "I: She says the asthma is worse with the dust from the fields. She uses the inhaler two or three times a day.",
+  "C: And your blood pressure is 138 over 88. You're 22 weeks, and you're 41, so we're watching closely.",
+  "I: She says yes, this is her sixth baby. The kids are 3, 6, 9, 12 and 16.",
+  "C: How is the family doing with food?",
+  "I: They get Basic Food. She says it often runs out in the third week.",
+  "C: Work?",
+  "I: Her husband works at the potato plant, 3,100 a month. She stays home with the little ones.",
+  "C: How did you get here today?",
+  "I: Her oldest drove her, but he has school. Sometimes she has no ride.",
+  "C: What would help?",
+  "I: Food, and child care for the 3-year-old so she can rest. And rides to the doctor."
+ ],
+ "expected": {
+  "language": {
+   "value": "Spanish",
+   "quote": "Señora, how is the breathing today?",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "help_wanted": {
+   "value": [
+    "food",
+    "childcare",
+    "transportation"
+   ],
+   "quote": "Food, and child care for the 3-year-old so she can rest. And rides to the doctor."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 22 weeks"
+  },
+  "due_date": {
+   "value": "2027-04-09",
+   "quote": "You're 22 weeks"
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "Her husband works at the potato plant",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "children_ages": {
+   "value": [
+    3,
+    6,
+    9,
+    12,
+    16
+   ],
+   "quote": "The kids are 3, 6, 9, 12 and 16."
+  },
+  "income_earned_monthly": {
+   "value": 3100,
+   "quote": "3,100 a month"
+  },
+  "hvs_food_ran_out": {
+   "value": "often",
+   "quote": "She says it often runs out in the third week."
+  },
+  "hvs_worried_food": {
+   "value": "not stated",
+   "accept": [
+    "often"
+   ]
+  },
+  "transport_barrier": {
+   "value": "not stated",
+   "accept": [
+    "yes"
+   ],
+   "note": "'Sometimes she has no ride' but no missed visit is mentioned."
+  },
+  "current_benefits": {
+   "value": [
+    "snap"
+   ],
+   "quote": "They get Basic Food."
+  },
+  "employment": {
+   "value": "not_working",
+   "quote": "She stays home with the little ones."
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "this is her sixth baby"
+  },
+  "risk_factors": {
+   "value": "not stated",
+   "accept": [
+    [
+     "hypertension"
+    ],
+    [
+     "high_risk_pregnancy"
+    ],
+    [
+     "hypertension",
+     "high_risk_pregnancy"
+    ]
+   ],
+   "note": "BP 138/88 and 'watching closely' but no diagnosis named. Asthma has no code."
+  },
+  "age": {
+   "value": 41,
+   "quote": "you're 41"
+  },
+  "transport": {
+   "value": "not stated",
+   "accept": [
+    "rideshare"
+   ]
+  }
+ }
+}

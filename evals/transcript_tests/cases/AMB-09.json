@@ -1,0 +1,89 @@
+{
+ "id": "AMB-09",
+ "title": "19, lives with mom, first baby, mom present",
+ "tests": [
+  "English",
+  "young parent",
+  "support person speaks",
+  "student"
+ ],
+ "place": "Bellingham",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Hi Kayla. Is it okay if your mom stays for this part?",
+  "P: Yeah, it's fine.",
+  "C: You're 19, and about 14 weeks along. How are you feeling?",
+  "P: Sick in the mornings. Kind of scared. I don't know anything about babies.",
+  "C: That's normal. Are you living at home?",
+  "P: Yeah, with my mom and my little brother, he's 12. My mom works at the hospital.",
+  "S: I make about 4,200 a month. Kayla's on my insurance until she's 26.",
+  "C: Are you working or in school, Kayla?",
+  "P: I'm doing community college part-time. No job right now.",
+  "C: Would it help to have a nurse visit you at home, someone who helps first-time moms through the whole thing?",
+  "P: That would be really nice actually.",
+  "C: Anything else?",
+  "P: Maybe a class? And I want to know if I can get my own insurance, so my mom doesn't see everything."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "pregnancy_and_parenting_support",
+    "health_coverage"
+   ],
+   "quote": "I want to know if I can get my own insurance"
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "about 14 weeks along"
+  },
+  "due_date": {
+   "value": "2027-06-04",
+   "quote": "about 14 weeks along"
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "with my mom and my little brother"
+  },
+  "children_ages": {
+   "value": [
+    12
+   ],
+   "quote": "he's 12"
+  },
+  "income_earned_monthly": {
+   "value": 4200,
+   "quote": "I make about 4,200 a month."
+  },
+  "housing_status": {
+   "value": "not stated",
+   "accept": [
+    "stable"
+   ]
+  },
+  "insurance": {
+   "value": "private",
+   "quote": "Kayla's on my insurance until she's 26."
+  },
+  "employment": {
+   "value": "student",
+   "quote": "I'm doing community college part-time."
+  },
+  "first_pregnancy": {
+   "value": "yes",
+   "quote": "someone who helps first-time moms",
+   "accept": [
+    "not stated"
+   ],
+   "note": "Implied by 'I don't know anything about babies' and first-time moms."
+  },
+  "age": {
+   "value": 19,
+   "quote": "You're 19"
+  }
+ }
+}
