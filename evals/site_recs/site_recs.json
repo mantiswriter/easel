@@ -180,7 +180,7 @@
     ]
    }
   ],
-  "n_candidates": 1101,
+  "n_candidates": 1108,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -243,43 +243,43 @@
     "score": 150.0
    },
    {
-    "service_id": "curated:32d21c28b2e5",
-    "name": "Seattle Community Fridge - Phinney Ridge",
-    "org": "Seattle Community Fridge",
-    "sector": "mutual_aid",
+    "service_id": "curated:802ccfd5256b",
+    "name": "Hopelink Shoreline Food Market",
+    "org": "Hopelink",
+    "sector": "nonprofit",
     "why": "you asked for help with food; free",
     "needs_met": [
      "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 36.4,
+    "distance_km": 29.7,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "225 N 70th St, Seattle",
+    "address": "17837 Aurora Avenue N., Shoreline",
     "phone": null,
-    "url": "https://www.seattlecommunityfridge.org/",
+    "url": "https://www.hopelink.org/programs/food-program/",
     "hours": null,
-    "access_mode": "walk_in",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Walk-in, no appointment",
-     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 43,
+    "burden_score": 14,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.seattlecommunityfridge.org/locations",
-    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 132.0
+    "source_url": "https://www.hopelink.org/programs/food-program/",
+    "source_name": "Hand-checked entry from https://www.hopelink.org/programs/food-program/",
+    "score": 134.1
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -366,7 +366,7 @@
     ]
    }
   ],
-  "n_candidates": 493,
+  "n_candidates": 495,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -850,7 +850,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1354,
+  "n_candidates": 1370,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1017,7 +1017,7 @@
     ]
    }
   ],
-  "n_candidates": 602,
+  "n_candidates": 605,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -1324,7 +1324,7 @@
     ]
    }
   ],
-  "n_candidates": 1343,
+  "n_candidates": 1359,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1468,7 +1468,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1354,
+  "n_candidates": 1370,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1574,50 +1574,47 @@
     "score": 80.0
    },
    {
-    "service_id": "headstart_locator:153182",
-    "name": "Centrepointe Green",
-    "org": "Edmonds College - Head Start & Early Head Start",
-    "sector": null,
-    "why": "you qualify for help with childcare, pregnancy and parenting support; free",
+    "service_id": "curated:166a542516eb",
+    "name": "API Chaya helpline and survivor services",
+    "org": "API Chaya",
+    "sector": "nonprofit",
+    "why": "you qualify for help with housing; free",
     "needs_met": [
-     "childcare",
-     "pregnancy_and_parenting_support"
+     "housing"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "early_head_start: likely_fit"
-    ],
-    "distance_km": 2.0,
-    "distance_precision": "exact",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "8600 18th Ave W, Everett",
-    "phone": "(425) 712-9000",
-    "url": null,
-    "hours": null,
+    "address": "Seattle",
+    "phone": "(206) 325-0325",
+    "url": "https://apichaya.org/get-help",
+    "hours": "Helpline Monday-Friday 10am-4pm",
     "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
-    "source_name": "Head Start Center Locator (WA)",
-    "score": 77.4
+    "source_url": "https://apichaya.org/get-help",
+    "source_name": "Hand-checked entry from https://apichaya.org/get-help",
+    "score": 77.9
    }
   ],
   "excluded": [],
-  "n_candidates": 900,
+  "n_candidates": 913,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1718,13 +1715,13 @@
     "score": 71.4
    },
    {
-    "service_id": "curated:2180f38d0455",
-    "name": "Postpartum Support International HelpLine",
-    "org": "Postpartum Support International",
+    "service_id": "curated:7deff5b365d8",
+    "name": "LifeWire domestic violence advocacy",
+    "org": "LifeWire",
     "sector": "nonprofit",
-    "why": "you qualify for help with emotional support",
+    "why": "you qualify for help with money",
     "needs_met": [
-     "emotional_support"
+     "money"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -1732,12 +1729,11 @@
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone",
-     "virtual"
+     "phone"
     ],
     "address": null,
-    "phone": "(800) 944-4773",
-    "url": "https://postpartum.net/get-help/",
+    "phone": "(425) 562-8840",
+    "url": "https://www.lifewire.org/get-help/",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -1753,13 +1749,13 @@
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://postpartum.net/get-help/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
+    "source_url": "https://www.lifewire.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifewire.org/get-help/",
     "score": 71.4
    }
   ],
   "excluded": [],
-  "n_candidates": 4,
+  "n_candidates": 6,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1871,15 +1867,13 @@
     "score": 157.9
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with food, housing, money; free",
+    "service_id": "curated:c740b0575b93",
+    "name": "DAWN 24-hour advocacy line and confidential shelter",
+    "org": "DAWN (Domestic Abuse Women's Network)",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
     "needs_met": [
-     "food",
-     "housing",
-     "money"
+     "housing"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -1887,27 +1881,30 @@
     "distance_precision": "county",
     "distance_note": "approximate (site has no map point)",
     "modality": [
-     "in_person"
+     "phone",
+     "in_person",
+     "virtual"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
+    "address": null,
+    "phone": "(425) 656-7867",
+    "url": "https://dawnrising.org",
+    "hours": "Support line 24 hours",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
     "burden_score": 29,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
+    "source_url": "https://dawnrising.org/confidential-emergency-shelter/",
+    "source_name": "Hand-checked entry from https://dawnrising.org/confidential-emergency-shelter/",
     "score": 150.7
    }
   ],
@@ -1931,7 +1928,7 @@
     ]
    }
   ],
-  "n_candidates": 1343,
+  "n_candidates": 1359,
   "unmet_needs": [
    "emotional_support",
    "transportation"
@@ -2099,7 +2096,7 @@
     ]
    }
   ],
-  "n_candidates": 1158,
+  "n_candidates": 1162,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2252,7 +2249,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 602,
+  "n_candidates": 605,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -2606,7 +2603,7 @@
     ]
    }
   ],
-  "n_candidates": 824,
+  "n_candidates": 833,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2887,10 +2884,46 @@
     "source_url": "https://postpartum.net/get-help/",
     "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
     "score": 71.4
+   },
+   {
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 36.3,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 10.0
    }
   ],
   "excluded": [],
-  "n_candidates": 2,
+  "n_candidates": 3,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3528,6 +3561,48 @@
   "needs_screened": [],
   "top": [
    {
+    "service_id": "curated:c740b0575b93",
+    "name": "DAWN 24-hour advocacy line and confidential shelter",
+    "org": "DAWN (Domestic Abuse Women's Network)",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; staff speak Spanish; free",
+    "needs_met": [
+     "housing"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.5,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "phone",
+     "in_person",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(425) 656-7867",
+    "url": "https://dawnrising.org",
+    "hours": "Support line 24 hours",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://dawnrising.org/confidential-emergency-shelter/",
+    "source_name": "Hand-checked entry from https://dawnrising.org/confidential-emergency-shelter/",
+    "score": 157.9
+   },
+   {
     "service_id": "dcyf_child_care:2995194",
     "name": "Cherubs Nursery School LLC Seattle",
     "org": "Cherubs Nursery School LLC Seattle",
@@ -3605,52 +3680,6 @@
     "source_url": "https://gsnseattle.org/",
     "source_name": "Hand-checked entry from https://gsnseattle.org/",
     "score": 142.9
-   },
-   {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "you qualify for help with child health, health coverage; staff speak Spanish; free",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now",
-     "wic: not_eligible",
-     "basic_food: declined"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone",
-     "staff speak Spanish"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 102.9
    }
   ],
   "excluded": [
@@ -3689,7 +3718,7 @@
     ]
    }
   ],
-  "n_candidates": 1250,
+  "n_candidates": 1262,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3856,7 +3885,7 @@
     ]
    }
   ],
-  "n_candidates": 602,
+  "n_candidates": 605,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4022,7 +4051,7 @@
     ]
    }
   ],
-  "n_candidates": 1391,
+  "n_candidates": 1404,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -4371,7 +4400,7 @@
     ]
    }
   ],
-  "n_candidates": 602,
+  "n_candidates": 605,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4433,45 +4462,40 @@
     "score": 156.2
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support; not eligible for perinatal support wa; may cost money",
+    "why": "you asked for help with emotional support",
     "needs_met": [
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: not_eligible"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "programs": [],
+    "distance_km": 7.9,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 141.4
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 144.1
    },
    {
     "service_id": "hca_nemt_brokers:481902ec14ea",
@@ -4525,7 +4549,7 @@
     ]
    }
   ],
-  "n_candidates": 195,
+  "n_candidates": 198,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4624,13 +4648,13 @@
     "score": 90.0
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you qualify for help with money; free",
+    "service_id": "curated:f1baa031faf1",
+    "name": "KCSARC 24-hour resource line and family services",
+    "org": "King County Sexual Assault Resource Center",
+    "sector": "nonprofit",
+    "why": "you qualify for help with pregnancy and parenting support; free",
     "needs_met": [
-     "money"
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -4638,32 +4662,34 @@
     "distance_precision": "county",
     "distance_note": "approximate (site has no map point)",
     "modality": [
+     "phone",
      "in_person"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
+    "address": null,
+    "phone": "(888) 998-6423",
+    "url": "https://www.kcsarc.org/en/services/family-services/",
+    "hours": "24 hours a day, 7 days a week",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 86.0
+    "source_url": "https://www.kcsarc.org/en/services/family-services/",
+    "source_name": "Hand-checked entry from https://www.kcsarc.org/en/services/family-services/",
+    "score": 87.4
    }
   ],
   "excluded": [],
-  "n_candidates": 1250,
+  "n_candidates": 1259,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4820,7 +4846,7 @@
     ]
    }
   ],
-  "n_candidates": 1441,
+  "n_candidates": 1457,
   "unmet_needs": [
    "housing"
   ],
@@ -5177,7 +5203,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 871,
+  "n_candidates": 879,
   "unmet_needs": [
    "baby_supplies"
   ],
@@ -5511,43 +5537,43 @@
   ],
   "top": [
    {
-    "service_id": "curated:32d21c28b2e5",
-    "name": "Seattle Community Fridge - Phinney Ridge",
-    "org": "Seattle Community Fridge",
-    "sector": "mutual_aid",
+    "service_id": "curated:802ccfd5256b",
+    "name": "Hopelink Shoreline Food Market",
+    "org": "Hopelink",
+    "sector": "nonprofit",
     "why": "you asked for help with food; free",
     "needs_met": [
      "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 36.4,
+    "distance_km": 29.7,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "225 N 70th St, Seattle",
+    "address": "17837 Aurora Avenue N., Shoreline",
     "phone": null,
-    "url": "https://www.seattlecommunityfridge.org/",
+    "url": "https://www.hopelink.org/programs/food-program/",
     "hours": null,
-    "access_mode": "walk_in",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Walk-in, no appointment",
-     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 43,
+    "burden_score": 14,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.seattlecommunityfridge.org/locations",
-    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 132.0
+    "source_url": "https://www.hopelink.org/programs/food-program/",
+    "source_name": "Hand-checked entry from https://www.hopelink.org/programs/food-program/",
+    "score": 134.1
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -5591,43 +5617,43 @@
     "score": 101.4
    },
    {
-    "service_id": "seattle_food_committee:b4182bff4b3c",
-    "name": "North Seattle Food Connection – Bitter Lake Food Bank",
-    "org": null,
-    "sector": "nonprofit",
-    "why": "you asked for help with food",
+    "service_id": "curated:32d21c28b2e5",
+    "name": "Seattle Community Fridge - Phinney Ridge",
+    "org": "Seattle Community Fridge",
+    "sector": "mutual_aid",
+    "why": "you asked for help with food; free",
     "needs_met": [
      "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 29.7,
+    "distance_km": 36.4,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "13000 Linden Ave N, Seattle",
-    "phone": "(206) 367-3477",
-    "url": "https://www.northhelpline.org/",
-    "hours": "Saturday 9:00 am-1:45 pm",
-    "access_mode": null,
-    "cost": null,
+    "address": "225 N 70th St, Seattle",
+    "phone": null,
+    "url": "https://www.seattlecommunityfridge.org/",
+    "hours": null,
+    "access_mode": "walk_in",
+    "cost": "free",
     "access_badges": [
+     "Walk-in, no appointment",
      "No ID needed",
-     "Evening or weekend hours"
+     "Free or sliding fee"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
-     "walk_in",
-     "free_or_sliding",
      "near_transit",
+     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.seattlefoodcommittee.org/food_bank/north-helpline-bitter-lake-food-bank/",
-    "source_name": "Seattle Food Committee food bank list",
-    "score": 130.6
+    "source_url": "https://www.seattlecommunityfridge.org/locations",
+    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
+    "score": 132.0
    }
   ],
   "excluded": [
@@ -5651,7 +5677,7 @@
     ]
    }
   ],
-  "n_candidates": 12,
+  "n_candidates": 13,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5814,6 +5840,45 @@
   ],
   "top": [
    {
+    "service_id": "curated:166a542516eb",
+    "name": "API Chaya helpline and survivor services",
+    "org": "API Chaya",
+    "sector": "nonprofit",
+    "why": "your answers suggest housing; free",
+    "needs_met": [
+     "housing"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": "Seattle",
+    "phone": "(206) 325-0325",
+    "url": "https://apichaya.org/get-help",
+    "hours": "Helpline Monday-Friday 10am-4pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://apichaya.org/get-help",
+    "source_name": "Hand-checked entry from https://apichaya.org/get-help",
+    "score": 107.9
+   },
+   {
     "service_id": "hrsa_health_centers:BPS-H80-013991",
     "name": "Kent Public Health Center",
     "org": "King County",
@@ -5895,44 +5960,6 @@
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
-   },
-   {
-    "service_id": "nppes_perinatal:1861333684",
-    "name": "Maternity Care, Pllc",
-    "org": null,
-    "sector": null,
-    "why": "you qualify for help with pregnancy and parenting support",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "435 Van De Vanter Ave, Kent",
-    "phone": "(206) 753-9694",
-    "url": null,
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1861333684",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 80.0
    }
   ],
   "excluded": [
@@ -5945,10 +5972,8 @@
     ]
    }
   ],
-  "n_candidates": 1248,
-  "unmet_needs": [
-   "housing"
-  ],
+  "n_candidates": 1260,
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -6099,7 +6124,7 @@
     ]
    }
   ],
-  "n_candidates": 1077,
+  "n_candidates": 1081,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6254,7 +6279,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 611,
+  "n_candidates": 613,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6353,49 +6378,48 @@
     "score": 89.8
    },
    {
-    "service_id": "hca_nemt_brokers:481902ec14ea",
-    "name": "Hopelink",
-    "org": null,
-    "sector": null,
-    "why": "you qualify for help with transportation",
+    "service_id": "curated:f1baa031faf1",
+    "name": "KCSARC 24-hour resource line and family services",
+    "org": "King County Sexual Assault Resource Center",
+    "sector": "nonprofit",
+    "why": "you qualify for help with pregnancy and parenting support; free",
     "needs_met": [
-     "transportation"
+     "pregnancy_and_parenting_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_rides: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.6,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone"
+     "phone",
+     "in_person"
     ],
     "address": null,
-    "phone": "(800) 923-7433",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "hours": null,
+    "phone": "(888) 998-6423",
+    "url": "https://www.kcsarc.org/en/services/family-services/",
+    "hours": "24 hours a day, 7 days a week",
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 81.4
+    "source_url": "https://www.kcsarc.org/en/services/family-services/",
+    "source_name": "Hand-checked entry from https://www.kcsarc.org/en/services/family-services/",
+    "score": 82.1
    }
   ],
   "excluded": [],
-  "n_candidates": 1208,
+  "n_candidates": 1216,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6536,7 +6560,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1354,
+  "n_candidates": 1367,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6685,7 +6709,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 173,
+  "n_candidates": 177,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6845,7 +6869,7 @@
     ]
    }
   ],
-  "n_candidates": 1307,
+  "n_candidates": 1323,
   "unmet_needs": [
    "utilities"
   ],
@@ -7011,7 +7035,7 @@
     ]
    }
   ],
-  "n_candidates": 78,
+  "n_candidates": 79,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7198,6 +7222,88 @@
   ],
   "top": [
    {
+    "service_id": "curated:f1baa031faf1",
+    "name": "KCSARC 24-hour resource line and family services",
+    "org": "King County Sexual Assault Resource Center",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; staff speak Spanish; free",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.6,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "phone",
+     "in_person"
+    ],
+    "address": null,
+    "phone": "(888) 998-6423",
+    "url": "https://www.kcsarc.org/en/services/family-services/",
+    "hours": "24 hours a day, 7 days a week",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.kcsarc.org/en/services/family-services/",
+    "source_name": "Hand-checked entry from https://www.kcsarc.org/en/services/family-services/",
+    "score": 167.1
+   },
+   {
+    "service_id": "curated:e8cf29d250e4",
+    "name": "Mary's Place Allen Family Center",
+    "org": "Mary's Place",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; free",
+    "needs_met": [
+     "baby_supplies",
+     "health_coverage",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.6,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "3190 South Martin Luther King Jr. Way, Seattle",
+    "phone": "(206) 584-2832",
+    "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "hours": "Monday-Friday 9 am-4:30 pm",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
+    "score": 150.7
+   },
+   {
     "service_id": "headstart_locator:142073",
     "name": "Yesler Terrace",
     "org": "DENISE LOUIE EDUCATION CENTER",
@@ -7238,101 +7344,13 @@
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
     "score": 150.1
-   },
-   {
-    "service_id": "curated:793261b1a7ab",
-    "name": "FamilyWorks Family Resource Center",
-    "org": "FamilyWorks",
-    "sector": "nonprofit",
-    "why": "you asked for help with pregnancy and parenting support",
-    "needs_met": [
-     "baby_supplies",
-     "health_coverage",
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "diaper_program: likely_fit"
-    ],
-    "distance_km": 8.6,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "1005 NE 67th St, Seattle",
-    "phone": "(206) 647-1770",
-    "url": "https://www.familyworksseattle.org/",
-    "hours": "Family Resource Center drop-in: Tue 11 am-1 pm, Wed 2-5 pm, Thu 2-4 pm, Fri 11 am-2 pm",
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.familyworksseattle.org/",
-    "source_name": "Hand-checked entry from https://www.familyworksseattle.org/",
-    "score": 143.6
-   },
-   {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "your answers suggest food; staff speak Spanish; free",
-    "needs_met": [
-     "baby_supplies",
-     "child_health",
-     "food",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_later",
-     "wic: eligible_now",
-     "basic_food: needs_review"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone",
-     "staff speak Spanish"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 132.9
    }
   ],
   "excluded": [],
-  "n_candidates": 1327,
-  "unmet_needs": [],
+  "n_candidates": 1343,
+  "unmet_needs": [
+   "food"
+  ],
   "no_eligible_site": []
  },
  {
@@ -7349,42 +7367,86 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "nppes_perinatal:1285553024",
-    "name": "Fresh Fruit Doula LLC",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
+    "service_id": "curated:f1baa031faf1",
+    "name": "KCSARC 24-hour resource line and family services",
+    "org": "King County Sexual Assault Resource Center",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; staff speak Spanish; free",
     "needs_met": [
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": 2.5,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
+     "phone",
      "in_person"
     ],
-    "address": "4527 Rainier Ave S Apt 403s, Seattle",
-    "phone": "(206) 229-5184",
-    "url": null,
-    "hours": null,
+    "address": null,
+    "phone": "(888) 998-6423",
+    "url": "https://www.kcsarc.org/en/services/family-services/",
+    "hours": "24 hours a day, 7 days a week",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.kcsarc.org/en/services/family-services/",
+    "source_name": "Hand-checked entry from https://www.kcsarc.org/en/services/family-services/",
+    "score": 169.3
+   },
+   {
+    "service_id": "curated:e8cf29d250e4",
+    "name": "Mary's Place Allen Family Center",
+    "org": "Mary's Place",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; free",
+    "needs_met": [
+     "baby_supplies",
+     "health_coverage",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.5,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "3190 South Martin Luther King Jr. Way, Seattle",
+    "phone": "(206) 584-2832",
+    "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "hours": "Monday-Friday 9 am-4:30 pm",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1285553024",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 150.0
+    "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
+    "score": 152.9
    },
    {
     "service_id": "headstart_locator:143208",
@@ -7427,55 +7489,6 @@
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
     "score": 149.4
-   },
-   {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "you qualify for help with baby supplies, child health, food, health coverage, money; staff speak Spanish; free",
-    "needs_met": [
-     "baby_supplies",
-     "child_health",
-     "food",
-     "health_coverage",
-     "money"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now",
-     "wic: eligible_now",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone",
-     "staff speak Spanish"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 102.9
    }
   ],
   "excluded": [
@@ -7488,7 +7501,7 @@
     ]
    }
   ],
-  "n_candidates": 1369,
+  "n_candidates": 1382,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7777,7 +7790,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1327,
+  "n_candidates": 1340,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7992,44 +8005,43 @@
   ],
   "top": [
    {
-    "service_id": "commerce_coordinated_entry:8cf1d48b1cc9",
-    "name": "Centralized Intake",
-    "org": null,
-    "sector": null,
-    "why": "your answers suggest housing",
+    "service_id": "curated:166a542516eb",
+    "name": "API Chaya helpline and survivor services",
+    "org": "API Chaya",
+    "sector": "nonprofit",
+    "why": "your answers suggest housing; free",
     "needs_met": [
      "housing"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 4.4,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "n/a",
-    "phone": "(360) 862-4357",
-    "url": "https://snohomishcountywa.gov/2238/Coordinated-Entry",
-    "hours": null,
+    "address": "Seattle",
+    "phone": "(206) 325-0325",
+    "url": "https://apichaya.org/get-help",
+    "hours": "Helpline Monday-Friday 10am-4pm",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 101.7
+    "source_url": "https://apichaya.org/get-help",
+    "source_name": "Hand-checked entry from https://apichaya.org/get-help",
+    "score": 107.9
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-001750",
@@ -8124,7 +8136,7 @@
     ]
    }
   ],
-  "n_candidates": 895,
+  "n_candidates": 908,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8274,7 +8286,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 824,
+  "n_candidates": 836,
   "unmet_needs": [
    "transportation"
   ],
@@ -8471,44 +8483,43 @@
   ],
   "top": [
    {
-    "service_id": "commerce_coordinated_entry:86c56753deed",
-    "name": "Catholic Community Services - HEN Clients Only",
-    "org": null,
-    "sector": null,
-    "why": "your answers suggest housing",
+    "service_id": "curated:166a542516eb",
+    "name": "API Chaya helpline and survivor services",
+    "org": "API Chaya",
+    "sector": "nonprofit",
+    "why": "your answers suggest housing; free",
     "needs_met": [
      "housing"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 4.4,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "285 5th St Suite 2, Bremerton",
-    "phone": "(360) 373-0638",
-    "url": "https://ccsww.org",
-    "hours": null,
+    "address": "Seattle",
+    "phone": "(206) 325-0325",
+    "url": "https://apichaya.org/get-help",
+    "hours": "Helpline Monday-Friday 10am-4pm",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 101.7
+    "source_url": "https://apichaya.org/get-help",
+    "source_name": "Hand-checked entry from https://apichaya.org/get-help",
+    "score": 107.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -8605,7 +8616,7 @@
     ]
    }
   ],
-  "n_candidates": 1078,
+  "n_candidates": 1090,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8757,7 +8768,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1416,
+  "n_candidates": 1432,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8779,6 +8790,43 @@
    "emotional_support"
   ],
   "top": [
+   {
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support",
+    "needs_met": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.6,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 190.8
+   },
    {
     "service_id": "curated:bdfc561e97bc",
     "name": "Help Me Grow Washington Hotline",
@@ -8827,44 +8875,6 @@
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
     "score": 172.9
-   },
-   {
-    "service_id": "nppes_perinatal:1619890431",
-    "name": "Loula Perinatal Health Services LLC",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "1522 Western Ave Ste 82659, Seattle",
-    "phone": "(516) 518-5063",
-    "url": null,
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1619890431",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 150.0
    },
    {
     "service_id": "headstart_locator:142073",
@@ -8928,9 +8938,8 @@
     ]
    }
   ],
-  "n_candidates": 1327,
+  "n_candidates": 1340,
   "unmet_needs": [
-   "emotional_support",
    "time_off_work"
   ],
   "no_eligible_site": [
@@ -9028,10 +9037,46 @@
     "source_url": "https://postpartum.net/get-help/",
     "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
     "score": 71.4
+   },
+   {
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 20.2,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 64.8
    }
   ],
   "excluded": [],
-  "n_candidates": 2,
+  "n_candidates": 3,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9344,7 +9389,7 @@
     ]
    }
   ],
-  "n_candidates": 97,
+  "n_candidates": 103,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9807,7 +9852,7 @@
     ]
    }
   ],
-  "n_candidates": 297,
+  "n_candidates": 305,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10114,7 +10159,7 @@
     ]
    }
   ],
-  "n_candidates": 626,
+  "n_candidates": 627,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10353,86 +10398,86 @@
     "score": 150.0
    },
    {
-    "service_id": "curated:32d21c28b2e5",
-    "name": "Seattle Community Fridge - Phinney Ridge",
-    "org": "Seattle Community Fridge",
-    "sector": "mutual_aid",
+    "service_id": "curated:802ccfd5256b",
+    "name": "Hopelink Shoreline Food Market",
+    "org": "Hopelink",
+    "sector": "nonprofit",
     "why": "your answers suggest food; free",
     "needs_met": [
      "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 26.9,
+    "distance_km": 20.2,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "225 N 70th St, Seattle",
+    "address": "17837 Aurora Avenue N., Shoreline",
     "phone": null,
-    "url": "https://www.seattlecommunityfridge.org/",
+    "url": "https://www.hopelink.org/programs/food-program/",
     "hours": null,
-    "access_mode": "walk_in",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Walk-in, no appointment",
-     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 43,
+    "burden_score": 14,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.seattlecommunityfridge.org/locations",
-    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 99.1
+    "source_url": "https://www.hopelink.org/programs/food-program/",
+    "source_name": "Hand-checked entry from https://www.hopelink.org/programs/food-program/",
+    "score": 101.2
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "your answers suggest food; free",
+    "service_id": "curated:7deff5b365d8",
+    "name": "LifeWire domestic violence advocacy",
+    "org": "LifeWire",
+    "sector": "nonprofit",
+    "why": "you qualify for help with money",
     "needs_met": [
-     "food",
      "money"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 39.5,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
+    "address": null,
+    "phone": "(425) 562-8840",
+    "url": "https://www.lifewire.org/get-help/",
     "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
+    "access_mode": null,
+    "cost": null,
     "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
+     "Can start by phone"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 88.3
+    "source_url": "https://www.lifewire.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifewire.org/get-help/",
+    "score": 71.4
    }
   ],
   "excluded": [],
-  "n_candidates": 656,
+  "n_candidates": 661,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10532,43 +10577,43 @@
     "score": 148.0
    },
    {
-    "service_id": "curated:29dfc1e57c68",
-    "name": "Seattle Community Fridge - Burien",
-    "org": "Seattle Community Fridge",
-    "sector": "mutual_aid",
-    "why": "you asked for help with food; free",
+    "service_id": "curated:ae2b54a57af4",
+    "name": "Des Moines Area Food Bank",
+    "org": "Des Moines Area Food Bank",
+    "sector": "nonprofit",
+    "why": "you asked for help with food",
     "needs_met": [
      "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 37.9,
+    "distance_km": 27.0,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "11860 12th Ave S, Burien",
-    "phone": null,
-    "url": "https://www.seattlecommunityfridge.org/",
-    "hours": null,
-    "access_mode": "walk_in",
-    "cost": "free",
+    "address": "22225 9th Avenue South, Des Moines",
+    "phone": "(206) 878-2660",
+    "url": "https://myfoodbank.org",
+    "hours": "Full service Mon, Wed, Fri 9:00-11:45am; bread & produce Mon-Fri 9:00am-2:30pm; evening service 3rd Tuesday 6:00-8:00pm",
+    "access_mode": null,
+    "cost": null,
     "access_badges": [
-     "Walk-in, no appointment",
-     "No ID needed",
-     "Free or sliding fee"
+     "Evening or weekend hours"
     ],
-    "burden_score": 43,
+    "burden_score": 14,
     "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.seattlecommunityfridge.org/locations",
-    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 130.9
+    "source_url": "https://myfoodbank.org",
+    "source_name": "Hand-checked entry from https://myfoodbank.org",
+    "score": 131.2
    }
   ],
   "excluded": [
@@ -10605,7 +10650,7 @@
     ]
    }
   ],
-  "n_candidates": 88,
+  "n_candidates": 90,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -10666,6 +10711,45 @@
     "score": 133.1
    },
    {
+    "service_id": "curated:7deff5b365d8",
+    "name": "LifeWire domestic violence advocacy",
+    "org": "LifeWire",
+    "sector": "nonprofit",
+    "why": "you qualify for help with money",
+    "needs_met": [
+     "money"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(425) 562-8840",
+    "url": "https://www.lifewire.org/get-help/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifewire.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifewire.org/get-help/",
+    "score": 71.4
+   },
+   {
     "service_id": "curated:c63cafe14367",
     "name": "Perinatal Support Washington Warm Line",
     "org": "Perinatal Support Washington",
@@ -10705,45 +10789,6 @@
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
     "score": 71.4
-   },
-   {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "your answers suggest food; free",
-    "needs_met": [
-     "food",
-     "money"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 9.6,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 98.7
    }
   ],
   "excluded": [
@@ -10767,7 +10812,7 @@
     ]
    }
   ],
-  "n_candidates": 41,
+  "n_candidates": 47,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11063,7 +11108,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 276,
+  "n_candidates": 288,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11161,47 +11206,43 @@
     "score": 150.0
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-013991",
-    "name": "Kent Public Health Center",
-    "org": "King County",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "service_id": "curated:166a542516eb",
+    "name": "API Chaya helpline and survivor services",
+    "org": "API Chaya",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
     "needs_met": [
-     "child_health",
-     "health_coverage"
+     "housing"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 0.6,
-    "distance_precision": "exact",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "25742 104th Ave SE, Kent",
-    "phone": "(206) 477-6950",
-    "url": null,
-    "hours": "50 hours/week",
+    "address": "Seattle",
+    "phone": "(206) 325-0325",
+    "url": "https://apichaya.org/get-help",
+    "hours": "Helpline Monday-Friday 10am-4pm",
     "access_mode": null,
-    "cost": "sliding_scale",
+    "cost": "free",
     "access_badges": [
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.2
+    "source_url": "https://apichaya.org/get-help",
+    "source_name": "Hand-checked entry from https://apichaya.org/get-help",
+    "score": 147.9
    }
   ],
   "excluded": [
@@ -11239,10 +11280,8 @@
     ]
    }
   ],
-  "n_candidates": 1228,
-  "unmet_needs": [
-   "housing"
-  ],
+  "n_candidates": 1240,
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -11387,7 +11426,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 138,
+  "n_candidates": 141,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11555,7 +11594,7 @@
     ]
    }
   ],
-  "n_candidates": 1369,
+  "n_candidates": 1385,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11733,7 +11772,7 @@
     ]
    }
   ],
-  "n_candidates": 1327,
+  "n_candidates": 1340,
   "unmet_needs": [
    "utilities"
   ],
@@ -11795,45 +11834,40 @@
     "score": 150.0
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
     "sector": "nonprofit",
     "why": "you qualify for help with emotional support",
     "needs_met": [
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "programs": [],
+    "distance_km": 2.5,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 71.4
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 76.2
    },
    {
     "service_id": "headstart_locator:143208",
@@ -11878,7 +11912,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 957,
+  "n_candidates": 958,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11937,39 +11971,45 @@
     "score": 160.0
    },
    {
-    "service_id": "curated:ec2d374578d4",
-    "name": "WestSide Baby",
-    "org": "WestSide Baby",
+    "service_id": "curated:e8cf29d250e4",
+    "name": "Mary's Place Allen Family Center",
+    "org": "Mary's Place",
     "sector": "nonprofit",
-    "why": "you asked for help with baby supplies",
+    "why": "you asked for help with baby supplies; free",
     "needs_met": [
-     "baby_supplies"
+     "baby_supplies",
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
     "distance_km": 7.9,
     "distance_precision": "county",
     "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": null,
-    "phone": "(206) 767-1662",
-    "url": "https://westsidebaby.org/resources",
-    "hours": null,
-    "access_mode": "referral_only",
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "modality": [
+     "in_person"
+    ],
+    "address": "3190 South Martin Luther King Jr. Way, Seattle",
+    "phone": "(206) 584-2832",
+    "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "hours": "Monday-Friday 9 am-4:30 pm",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://westsidebaby.org/resources",
-    "source_name": "Hand-checked entry from https://westsidebaby.org/resources",
-    "score": 138.2
+    "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
+    "score": 146.1
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-013856",
@@ -12042,7 +12082,7 @@
     ]
    }
   ],
-  "n_candidates": 1295,
+  "n_candidates": 1305,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12678,7 +12718,7 @@
     ]
    }
   ],
-  "n_candidates": 624,
+  "n_candidates": 626,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12832,7 +12872,7 @@
     ]
    }
   ],
-  "n_candidates": 1354,
+  "n_candidates": 1370,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12994,7 +13034,7 @@
     ]
    }
   ],
-  "n_candidates": 1354,
+  "n_candidates": 1370,
   "unmet_needs": [
    "utilities"
   ],
@@ -14298,7 +14338,7 @@
     ]
    }
   ],
-  "n_candidates": 910,
+  "n_candidates": 923,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14358,6 +14398,46 @@
     "score": 210.7
    },
    {
+    "service_id": "curated:796ab873f57e",
+    "name": "Northwest Family Life counseling",
+    "org": "Northwest Family Life",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 12.2,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person",
+     "virtual"
+    ],
+    "address": "12360 Lake City Way NE, Suite 420, Seattle",
+    "phone": "(206) 363-9601",
+    "url": "https://northwestfamilylife.org",
+    "hours": null,
+    "access_mode": "appointment",
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://northwestfamilylife.org/contact/",
+    "source_name": "Hand-checked entry from https://northwestfamilylife.org/contact/",
+    "score": 142.2
+   },
+   {
     "service_id": "doh_wic_clinics:129",
     "name": "PHSKC-Downtown PHC-Seattle",
     "org": "Public Health Seattle King County",
@@ -14397,58 +14477,10 @@
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 119.5
-   },
-   {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "your answers suggest food; free",
-    "needs_met": [
-     "baby_supplies",
-     "child_health",
-     "food",
-     "health_coverage",
-     "money"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now",
-     "wic: eligible_now",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 117.9
    }
   ],
   "excluded": [],
-  "n_candidates": 1343,
+  "n_candidates": 1359,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14552,48 +14584,49 @@
     "score": 159.5
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with food; free",
+    "service_id": "curated:a27afd5a6555",
+    "name": "Southwest Youth & Family Services",
+    "org": "Southwest Youth & Family Services",
+    "sector": "nonprofit",
+    "why": "you asked for help with health coverage; free",
     "needs_met": [
-     "food",
-     "housing",
-     "money"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 9.6,
-    "distance_precision": "county",
+    "distance_km": 8.6,
+    "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
-     "in_person"
+     "in_person",
+     "virtual"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
+    "address": "4555 Delridge Way SW, Seattle",
+    "phone": "(206) 937-7680",
+    "url": "https://swyfs.org",
     "hours": null,
-    "access_mode": "appointment",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
     "burden_score": 29,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 150.7
+    "source_url": "https://swyfs.org",
+    "source_name": "Hand-checked entry from https://swyfs.org",
+    "score": 151.5
    }
   ],
   "excluded": [],
-  "n_candidates": 1327,
+  "n_candidates": 1343,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -14706,50 +14739,49 @@
     "score": 159.8
    },
    {
-    "service_id": "headstart_locator:142073",
-    "name": "Yesler Terrace",
-    "org": "DENISE LOUIE EDUCATION CENTER",
-    "sector": null,
-    "why": "you asked for help with childcare; free",
+    "service_id": "curated:e8cf29d250e4",
+    "name": "Mary's Place Allen Family Center",
+    "org": "Mary's Place",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
     "needs_met": [
-     "childcare",
+     "baby_supplies",
+     "health_coverage",
      "pregnancy_and_parenting_support"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "early_head_start: likely_fit"
-    ],
-    "distance_km": 1.8,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.6,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "1215 E Fir St, Seattle",
-    "phone": "(206) 734-4461",
-    "url": null,
-    "hours": null,
-    "access_mode": null,
+    "address": "3190 South Martin Luther King Jr. Way, Seattle",
+    "phone": "(206) 584-2832",
+    "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "hours": "Monday-Friday 9 am-4:30 pm",
+    "access_mode": "walk_in",
     "cost": "free",
     "access_badges": [
+     "Walk-in, no appointment",
      "Free or sliding fee"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
-     "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
-    "source_name": "Head Start Center Locator (WA)",
-    "score": 150.1
+    "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
+    "score": 150.7
    }
   ],
   "excluded": [],
-  "n_candidates": 1327,
+  "n_candidates": 1340,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14913,7 +14945,7 @@
     ]
    }
   ],
-  "n_candidates": 1346,
+  "n_candidates": 1362,
   "unmet_needs": [
    "phone_internet",
    "time_off_work"
@@ -15176,46 +15208,43 @@
     "score": 150.0
    },
    {
-    "service_id": "headstart_locator:143208",
-    "name": "New Holly",
-    "org": "NEIGHBORHOOD HOUSE, INC",
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support; free",
+    "service_id": "curated:166a542516eb",
+    "name": "API Chaya helpline and survivor services",
+    "org": "API Chaya",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
     "needs_met": [
-     "childcare",
-     "pregnancy_and_parenting_support"
+     "housing"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "early_head_start: likely_fit"
-    ],
-    "distance_km": 1.0,
-    "distance_precision": "exact",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "7054 32nd Ave S, Suite 107, Seattle",
-    "phone": "(206) 461-8430",
-    "url": null,
-    "hours": null,
+    "address": "Seattle",
+    "phone": "(206) 325-0325",
+    "url": "https://apichaya.org/get-help",
+    "hours": "Helpline Monday-Friday 10am-4pm",
     "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
-    "source_name": "Head Start Center Locator (WA)",
-    "score": 145.4
+    "source_url": "https://apichaya.org/get-help",
+    "source_name": "Hand-checked entry from https://apichaya.org/get-help",
+    "score": 147.9
    }
   ],
   "excluded": [
@@ -15228,10 +15257,8 @@
     ]
    }
   ],
-  "n_candidates": 1384,
-  "unmet_needs": [
-   "housing"
-  ],
+  "n_candidates": 1400,
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -15335,44 +15362,43 @@
     "score": 159.6
    },
    {
-    "service_id": "commerce_coordinated_entry:42b4764cb537",
-    "name": "Associated Ministries",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
+    "service_id": "curated:166a542516eb",
+    "name": "API Chaya helpline and survivor services",
+    "org": "API Chaya",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
     "needs_met": [
      "housing"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 7.2,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "901 S 13th St Tacoma",
-    "phone": "(253) 383-3056",
-    "url": "https://associatedministries.org/",
-    "hours": null,
+    "address": "Seattle",
+    "phone": "(206) 325-0325",
+    "url": "https://apichaya.org/get-help",
+    "hours": "Helpline Monday-Friday 10am-4pm",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 134.2
+    "source_url": "https://apichaya.org/get-help",
+    "source_name": "Hand-checked entry from https://apichaya.org/get-help",
+    "score": 147.9
    }
   ],
   "excluded": [
@@ -15386,7 +15412,7 @@
     ]
    }
   ],
-  "n_candidates": 845,
+  "n_candidates": 857,
   "unmet_needs": [
    "money"
   ],
@@ -15495,13 +15521,12 @@
     "score": 117.9
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "your answers suggest food, housing; free",
+    "service_id": "curated:c740b0575b93",
+    "name": "DAWN 24-hour advocacy line and confidential shelter",
+    "org": "DAWN (Domestic Abuse Women's Network)",
+    "sector": "nonprofit",
+    "why": "your answers suggest housing; free",
     "needs_met": [
-     "food",
      "housing"
     ],
     "eligibility": "open to anyone",
@@ -15510,32 +15535,35 @@
     "distance_precision": "county",
     "distance_note": "approximate (site has no map point)",
     "modality": [
-     "in_person"
+     "phone",
+     "in_person",
+     "virtual"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
+    "address": null,
+    "phone": "(425) 656-7867",
+    "url": "https://dawnrising.org",
+    "hours": "Support line 24 hours",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
     "burden_score": 29,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
+    "source_url": "https://dawnrising.org/confidential-emergency-shelter/",
+    "source_name": "Hand-checked entry from https://dawnrising.org/confidential-emergency-shelter/",
     "score": 110.7
    }
   ],
   "excluded": [],
-  "n_candidates": 1343,
+  "n_candidates": 1359,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15647,44 +15675,45 @@
     "score": 217.9
    },
    {
-    "service_id": "dcyf_child_care:2331200",
-    "name": "Child Academy Child Care Center LLC",
-    "org": "Child Academy Child Care Center LLC",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "service_id": "curated:e8cf29d250e4",
+    "name": "Mary's Place Allen Family Center",
+    "org": "Mary's Place",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
     "needs_met": [
-     "childcare"
+     "baby_supplies",
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "working_connections_child_care: not_eligible"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "programs": [],
+    "distance_km": 7.9,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "14862 International Blvd, Tukwila",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "address": "3190 South Martin Luther King Jr. Way, Seattle",
+    "phone": "(206) 584-2832",
+    "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "hours": "Monday-Friday 9 am-4:30 pm",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
     "access_unknown": [
-     "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
+    "score": 152.0
    }
   ],
   "excluded": [
@@ -15698,8 +15727,9 @@
     ]
    }
   ],
-  "n_candidates": 1441,
+  "n_candidates": 1457,
   "unmet_needs": [
+   "childcare",
    "housing",
    "utilities"
   ],
@@ -15816,44 +15846,43 @@
     "score": 151.4
    },
    {
-    "service_id": "commerce_coordinated_entry:42b4764cb537",
-    "name": "Associated Ministries",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
+    "service_id": "curated:166a542516eb",
+    "name": "API Chaya helpline and survivor services",
+    "org": "API Chaya",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
     "needs_met": [
      "housing"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 6.8,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "901 S 13th St Tacoma",
-    "phone": "(253) 383-3056",
-    "url": "https://associatedministries.org/",
-    "hours": null,
+    "address": "Seattle",
+    "phone": "(206) 325-0325",
+    "url": "https://apichaya.org/get-help",
+    "hours": "Helpline Monday-Friday 10am-4pm",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 139.9
+    "source_url": "https://apichaya.org/get-help",
+    "source_name": "Hand-checked entry from https://apichaya.org/get-help",
+    "score": 147.9
    }
   ],
   "excluded": [
@@ -15885,7 +15914,7 @@
     ]
    }
   ],
-  "n_candidates": 843,
+  "n_candidates": 855,
   "unmet_needs": [],
   "no_eligible_site": []
  }

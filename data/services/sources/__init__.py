@@ -68,6 +68,19 @@ REJECTED = [
      "reason": "Current (8th ed., June 2026) and useful, but no reuse terms or export, and Real Change has said King "
                "County 2-1-1 helped identify its listings, so bulk import could carry 211 data. Link out; use it only to "
                "discover orgs, then add each from its own site. To import, ask Real Change for permission."},
+    {"name": "Emerald City guide orgs held: sector not stated on own pages read", "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+     "reason": "Discovery pass 2026-12-04 (names and links only taken from the guide). THS Pregnant & Parenting Program, New Traditions "
+               "(women's outpatient SUD treatment), Consejo Counseling, New Beginnings, St. Stephen Housing and Northwest Justice "
+               "Project read well on their own sites, but none of the pages read says the org is a nonprofit, so the sector "
+               "cannot be confirmed (NJP also has no legal-aid tag yet). Pending."},
+    {"name": "Emerald City guide orgs not added", "url": "https://www.emeraldcityresourceguide.org/",
+     "reason": "Discovery pass 2026-12-04. Already in the data: Refugee Women's Alliance, Neighborhood House (Head Start sites), "
+               "Odessa Brown WIC; Catholic Community Services family page lists no pregnancy/parenting program. Not for "
+               "families: Hospitality House and Sophia Way (single adult women), Teen Feed (unaccompanied youth), You Grow Girl "
+               "(youth 11-25). Closed or not yet open: Gifts of Hope (holiday window over), KCBA family law clinics (closed to "
+               "applications until early 2027), Filipino Community Village 2 housing (being built). No direct intake: LIHI and "
+               "Compass family housing (via Coordinated Entry or no intake info). Unreadable: The NW Network (robots.txt "
+               "disallows), CISC and Tukwila Pantry (no readable text), UW Medicine maternity page (fetch failed)."},
     {"name": "PantryMap (UW research map of community fridges and micro-pantries)", "url": "https://www.pantrymap.org/map",
      "reason": "Official and current (UW researchers, KUOW May 2026), but no export, API or reuse terms, and many "
                "micro-pantries sit at private homes; it also lists a site on the Port Madison Reservation (tribal, link-only). "

@@ -376060,5 +376060,2121 @@
   "retrieved_at": "2026-12-04",
   "source_updated_at": null,
   "license": "Facts from ywcayakima.org"
+ },
+ {
+  "id": "curated:e8cf29d250e4",
+  "name": "Mary's Place Allen Family Center",
+  "org": "Mary's Place",
+  "sector": "nonprofit",
+  "service_tags": [
+   "diaper_bank",
+   "baby_supplies",
+   "resource_navigation",
+   "parenting_support"
+  ],
+  "programs": [],
+  "address": "3190 South Martin Luther King Jr. Way",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 584-2832",
+  "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+  "languages": [],
+  "hours": "Monday-Friday 9 am-4:30 pm",
+  "eligibility_notes": "Drop-in family resource center: diapers, clothing, pantry staples, playgroups, childcare resources, family showers, and homelessness and housing navigation. Families looking for shelter call 206-245-1026.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "families experiencing homelessness",
+   "immigrant and refugee families"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday-Friday 9 am-4:30 pm",
+     "quote": "is open from 9 am to 4:30 pm, Monday through Friday",
+     "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:01+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Families can access free resources from community partners",
+     "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:03+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "walk_in",
+     "quote": "drop-in family resource center",
+     "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:03+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "families experiencing homelessness",
+      "immigrant and refugee families"
+     ],
+     "quote": "culturally responsive early childhood development, family support, and youth programs for immigrant and refugee families",
+     "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:03+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Mary%27s+Place+Allen+Family+Center+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Mary%27s+Place+Allen+Family+Center&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Mary%27s+Place+Allen+Family+Center%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
+  "source_publisher": "Mary's Place",
+  "source_record_id": null,
+  "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from marysplaceseattle.org"
+ },
+ {
+  "id": "curated:8077af3806bc",
+  "name": "Southeast Youth & Family Services",
+  "org": "Southeast Youth & Family Services",
+  "sector": "nonprofit",
+  "service_tags": [
+   "mental_health",
+   "parenting_support"
+  ],
+  "programs": [],
+  "address": "3722 S. Hudson St.",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98118",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 721-5542",
+  "url": "https://seyfs.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Black-led Columbia City agency: individual, family and couples therapy, early childhood education (ParentChild+ home visits) and parenting programs; multilingual staff.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "children, youth and families in King County"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "children, youth and families in King County"
+     ],
+     "quote": "Our mission is to assist children, youth and families in King County in achieving safe, stable and sustainable lives.",
+     "url": "https://seyfs.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:03+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Southeast+Youth+%26+Family+Services+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Southeast+Youth+%26+Family+Services&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Southeast+Youth+%26+Family+Services%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://seyfs.org/contact/",
+  "source_publisher": "Southeast Youth & Family Services",
+  "source_record_id": null,
+  "source_url": "https://seyfs.org/contact/",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from seyfs.org"
+ },
+ {
+  "id": "curated:a27afd5a6555",
+  "name": "Southwest Youth & Family Services",
+  "org": "Southwest Youth & Family Services",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "mental_health",
+   "parenting_support"
+  ],
+  "programs": [],
+  "address": "4555 Delridge Way SW",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98106",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 937-7680",
+  "url": "https://swyfs.org",
+  "languages": [
+   "Six languages (therapy)"
+  ],
+  "hours": null,
+  "eligibility_notes": "Family Resource Center helps find food, health care, language support and family resources; free counseling for children, teens and families (in person or online); ParentChild+ free home-based early learning for ages 2-4.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Free mental health therapy for children, teens, and families",
+     "url": "https://swyfs.org",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:06+00:00"
+    }
+   ],
+   "modality": [
+    {
+     "value": "virtual",
+     "quote": "Meet with your therapist in-person or online at times that work with your schedule.",
+     "url": "https://swyfs.org/services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:08+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": [
+      "Six languages (therapy)"
+     ],
+     "quote": "we are able to offer therapy in six languages!",
+     "url": "https://swyfs.org/services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:10+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Southwest+Youth+%26+Family+Services+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Southwest+Youth+%26+Family+Services&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Southwest+Youth+%26+Family+Services%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://swyfs.org",
+  "source_publisher": "Southwest Youth & Family Services",
+  "source_record_id": null,
+  "source_url": "https://swyfs.org",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from swyfs.org"
+ },
+ {
+  "id": "curated:ae6be5b3e495",
+  "name": "Families of Color Seattle (FOCS) parent groups",
+  "org": "Families of Color Seattle",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.focseattle.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Peer-led parent groups (two-hour sessions over 8-10 weeks) and family events for BIPOC parents and caregivers in the Seattle area; join the mailing list for upcoming groups.",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "BIPOC families"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "culturally_specific",
+     "quote": "Connecting BIPOC families to build a loving community where they can be their full selves.",
+     "url": "https://www.focseattle.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:10+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": [
+      "BIPOC families"
+     ],
+     "quote": "Connecting BIPOC families to build a loving community where they can be their full selves.",
+     "url": "https://www.focseattle.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:12+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Families+of+Color+Seattle+%28FOCS%29+parent+groups+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Families+of+Color+Seattle+%28FOCS%29+parent+groups&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Families+of+Color+Seattle+%28FOCS%29+parent+groups%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.focseattle.org/",
+  "source_publisher": "Families of Color Seattle",
+  "source_record_id": null,
+  "source_url": "https://www.focseattle.org/",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from focseattle.org"
+ },
+ {
+  "id": "curated:e73644646782",
+  "name": "Atlantic Street Center",
+  "org": "Atlantic Street Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "mental_health"
+  ],
+  "programs": [],
+  "address": "2103 S. Atlantic St.",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98144",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King",
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 329-2050",
+  "url": "https://atlanticstreetcenter.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Early learning (ParentChild+), family support and behavioral health for families in King County, Seattle and North Pierce County. For behavioral health, King County residents email the referral address or send the fillable referral form on the site. Sites in Seattle and Kent.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "African American families"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [
+   "no- and low-income African American families",
+   "other marginalized families"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "no- and low-income African American families",
+      "other marginalized families"
+     ],
+     "quote": "We primarily serve no- and low-income African American families and other marginalized families",
+     "url": "https://atlanticstreetcenter.org/about/mission/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:12+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": [
+      "African American families"
+     ],
+     "quote": "We primarily serve no- and low-income African American families",
+     "url": "https://atlanticstreetcenter.org/about/mission/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:14+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Atlantic+Street+Center+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Atlantic+Street+Center&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Atlantic+Street+Center%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://atlanticstreetcenter.org",
+  "source_publisher": "Atlantic Street Center",
+  "source_record_id": null,
+  "source_url": "https://atlanticstreetcenter.org",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from atlanticstreetcenter.org"
+ },
+ {
+  "id": "curated:166a542516eb",
+  "name": "API Chaya helpline and survivor services",
+  "org": "API Chaya",
+  "sector": "nonprofit",
+  "service_tags": [
+   "domestic_violence",
+   "mental_health"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 325-0325",
+  "url": "https://apichaya.org/get-help",
+  "languages": [],
+  "hours": "Helpline Monday-Friday 10am-4pm",
+  "eligibility_notes": "Free, confidential, culturally relevant help for survivors of domestic violence, sexual assault and human trafficking: helpline, advocacy, safety planning, short-term therapy, referrals for housing, legal and immigration help. Toll-free 877-922-4292. No street address published.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "survivors of domestic violence, sexual assault, and human trafficking"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday-Friday 10am-4pm",
+     "quote": "Helpline Hours: Monday-Friday 10am-4pm",
+     "url": "https://apichaya.org/contact-us",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:14+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "All of our services are 100% free and confidential.",
+     "url": "https://apichaya.org/survivor-support-services-1",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:15+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "survivors of domestic violence, sexual assault, and human trafficking"
+     ],
+     "quote": "Free, confidential, and language-accessible wraparound services for survivors of domestic violence, sexual assault, and human trafficking.",
+     "url": "https://apichaya.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=API+Chaya+helpline+and+survivor+services+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=API+Chaya+helpline+and+survivor+services&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22API+Chaya+helpline+and+survivor+services%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://apichaya.org/get-help",
+  "source_publisher": "API Chaya",
+  "source_record_id": null,
+  "source_url": "https://apichaya.org/get-help",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from apichaya.org"
+ },
+ {
+  "id": "curated:c740b0575b93",
+  "name": "DAWN 24-hour advocacy line and confidential shelter",
+  "org": "DAWN (Domestic Abuse Women's Network)",
+  "sector": "nonprofit",
+  "service_tags": [
+   "domestic_violence",
+   "emergency_shelter",
+   "mental_health"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 656-7867",
+  "url": "https://dawnrising.org",
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "hours": "Support line 24 hours",
+  "eligibility_notes": "24-hour advocacy and support line; confidential emergency shelter for individuals and families at high risk from an intimate partner (call to check openings); advocacy anywhere in King County, in person, by phone or virtually; free counseling. Shelter address is confidential.",
+  "attributes": {},
+  "modality": [
+   "phone",
+   "in_person",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "individuals and families experiencing intimate partner abuse"
+  ],
+  "eligibility_requirements": "Individuals and families experiencing intimate partner abuse at high risk of danger",
+  "evidence": {
+   "hours": [
+    {
+     "value": "24 hours",
+     "quote": "You can call our 24-hour advocacy and support line to speak directly with one of our advocates.",
+     "url": "https://dawnrising.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:19+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "No, DAWN services are offered for free and are confidential.",
+     "url": "https://dawnrising.org/mental-health-services/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:20+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Individuals and families experiencing intimate partner abuse at high risk of danger",
+     "quote": "Our shelter is for individuals and families experiencing intimate partner abuse who are high risk of danger from their abuser and who need to escape into a safe confidential setting.",
+     "url": "https://dawnrising.org/confidential-emergency-shelter/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:21+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "individuals and families experiencing intimate partner abuse"
+     ],
+     "quote": "Our shelter is for individuals and families experiencing intimate partner abuse",
+     "url": "https://dawnrising.org/confidential-emergency-shelter/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:22+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": [
+      "English",
+      "Spanish"
+     ],
+     "quote": "Español & Other Languages",
+     "url": "https://dawnrising.org",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:22+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=DAWN+24-hour+advocacy+line+and+confidential+shelter+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=DAWN+24-hour+advocacy+line+and+confidential+shelter&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22DAWN+24-hour+advocacy+line+and+confidential+shelter%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://dawnrising.org/confidential-emergency-shelter/",
+  "source_publisher": "DAWN",
+  "source_record_id": null,
+  "source_url": "https://dawnrising.org/confidential-emergency-shelter/",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from dawnrising.org"
+ },
+ {
+  "id": "curated:7deff5b365d8",
+  "name": "LifeWire domestic violence advocacy",
+  "org": "LifeWire",
+  "sector": "nonprofit",
+  "service_tags": [
+   "domestic_violence",
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 562-8840",
+  "url": "https://www.lifewire.org/get-help/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Call to be connected with a trained advocate: confidential advocacy and safety planning, emergency assistance, housing stability services (Housing First) and referrals for survivors of domestic violence and their children. No street address published.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "survivors of domestic violence and their children"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "survivors of domestic violence and their children"
+     ],
+     "quote": "LifeWire is a leading provider of safety, stability, and healing for survivors of domestic violence in Washington State.",
+     "url": "https://lifewire.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:22+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=LifeWire+domestic+violence+advocacy+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=LifeWire+domestic+violence+advocacy&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22LifeWire+domestic+violence+advocacy%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.lifewire.org/get-help/",
+  "source_publisher": "LifeWire",
+  "source_record_id": null,
+  "source_url": "https://www.lifewire.org/get-help/",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from lifewire.org"
+ },
+ {
+  "id": "curated:f1baa031faf1",
+  "name": "KCSARC 24-hour resource line and family services",
+  "org": "King County Sexual Assault Resource Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "mental_health",
+   "parenting_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(888) 998-6423",
+  "url": "https://www.kcsarc.org/en/services/family-services/",
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "hours": "24 hours a day, 7 days a week",
+  "eligibility_notes": "24-hour resource line, advocacy through legal and medical systems, therapy, and support for parents and caregivers of children and teens who experienced sexual assault. Spanish line 425-282-0324.",
+  "attributes": {},
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "adults, children and their families affected by sexual assault"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Get free, confidential support",
+     "url": "https://kcsarc.org",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:24+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": [
+      "English",
+      "Spanish"
+     ],
+     "quote": "all of our services are in Spanish and English",
+     "url": "https://kcsarc.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:26+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "adults, children and their families affected by sexual assault"
+     ],
+     "quote": "We serve adults, children and their families",
+     "url": "https://kcsarc.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:26+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "24 hours a day, 7 days a week",
+     "quote": "Free, confidential help — 24 hours a day",
+     "url": "https://www.kcsarc.org/en/services/resource-line/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:26+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours",
+   "Can start by phone"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=KCSARC+24-hour+resource+line+and+family+services+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=KCSARC+24-hour+resource+line+and+family+services&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22KCSARC+24-hour+resource+line+and+family+services%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.kcsarc.org/en/services/family-services/",
+  "source_publisher": "KCSARC",
+  "source_record_id": null,
+  "source_url": "https://www.kcsarc.org/en/services/family-services/",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from kcsarc.org"
+ },
+ {
+  "id": "curated:ef5d91925480",
+  "name": "Lahai Health free clinic (Haller Lake)",
+  "org": "Lahai Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "primary_care",
+   "mental_health"
+  ],
+  "programs": [],
+  "address": "2152 N. 122nd Street",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98133",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King",
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 363-4105",
+  "url": "https://lahai.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free primary care for people who are uninsured with low incomes, plus dental (Lynnwood) and counseling ($10 suggested co-pay, appointment only; bring two months of income proof). Christian faith-based clinic.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "people who are uninsured and living on low incomes"
+  ],
+  "eligibility_requirements": "Bring two consecutive months of income proof to the first counseling appointment",
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Lahai Health is the largest and only free comprehensive primary care clinic serving people who are uninsured and living on low incomes in the Puget Sound.",
+     "url": "https://lahai.org",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:27+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "people who are uninsured and living on low incomes"
+     ],
+     "quote": "serving people who are uninsured and living on low incomes in the Puget Sound",
+     "url": "https://lahai.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:29+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Bring two consecutive months of income proof to the first counseling appointment",
+     "quote": "Please also bring two consecutive months of income proof",
+     "url": "https://lahai.org/services/counseling/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:29+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Appointment Only",
+     "url": "https://lahai.org/services/counseling/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:30+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "show Christ's love to everyone",
+     "url": "https://lahai.org/services/counseling/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:30+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Lahai+Health+free+clinic+%28Haller+Lake%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Lahai+Health+free+clinic+%28Haller+Lake%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Lahai+Health+free+clinic+%28Haller+Lake%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://lahai.org/services/counseling/",
+  "source_publisher": "Lahai Health",
+  "source_record_id": null,
+  "source_url": "https://lahai.org/services/counseling/",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from lahai.org"
+ },
+ {
+  "id": "curated:802ccfd5256b",
+  "name": "Hopelink Shoreline Food Market",
+  "org": "Hopelink",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "17837 Aurora Avenue N.",
+  "city": "Shoreline",
+  "state": "WA",
+  "zip": "98133",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.hopelink.org/programs/food-program/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free groceries for households enrolled in the Hopelink Food Assistance Program (enroll online, by phone or in person; renew every 12 months). Other markets in Redmond, Bellevue, Kirkland and Carnation.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Must be enrolled in the Food Assistance Program; renew every 12 months",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "Must be enrolled in the Food Assistance Program; renew every 12 months",
+     "quote": "All shoppers must be enrolled in the Food Assistance Program.",
+     "url": "https://www.hopelink.org/programs/food-program/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:30+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Community members can shop for free at Hopelink's five Food Markets",
+     "url": "https://www.hopelink.org/programs/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:31+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Hopelink+Shoreline+Food+Market+Shoreline+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Hopelink+Shoreline+Food+Market&find_loc=Shoreline%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Hopelink+Shoreline+Food+Market%22+Shoreline"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.hopelink.org/programs/food-program/",
+  "source_publisher": "Hopelink",
+  "source_record_id": null,
+  "source_url": "https://www.hopelink.org/programs/food-program/",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from hopelink.org"
+ },
+ {
+  "id": "curated:28af43d17fc3",
+  "name": "Highline Area Food Bank",
+  "org": "Highline Area Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "18300 4th Avenue South",
+  "city": "Burien",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 433-9900",
+  "url": "https://highlineareafoodbank.org/need-help",
+  "languages": [],
+  "hours": "Tue 12:00-2:30pm; Thu 10:00am-12:30pm; 2nd Tuesday evening 5:30-7:00pm",
+  "eligibility_notes": "Each household may shop twice a month (full shop, then produce/bakery/frozen). No proof of residency or income; basic household information collected on the first visit. At Manhattan Community Hall.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Each household may shop twice per month",
+  "evidence": {
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "You do NOT need to provide proof of residency or income to shop at HAFB",
+     "url": "https://highlineareafoodbank.org/need-help",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:33+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tue 12:00-2:30pm; Thu 10:00am-12:30pm; 2nd Tuesday evening 5:30-7:00pm",
+     "quote": "Thursdays 10:00am - 12:30pm",
+     "url": "https://highlineareafoodbank.org/need-help",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:35+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Each household may shop twice per month",
+     "quote": "Each household is eligible to shop TWICE per month.",
+     "url": "https://highlineareafoodbank.org/need-help",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:35+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Highline+Area+Food+Bank+Burien+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Highline+Area+Food+Bank&find_loc=Burien%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Highline+Area+Food+Bank%22+Burien"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://highlineareafoodbank.org/need-help",
+  "source_publisher": "Highline Area Food Bank",
+  "source_record_id": null,
+  "source_url": "https://highlineareafoodbank.org/need-help",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from highlineareafoodbank.org"
+ },
+ {
+  "id": "curated:ae2b54a57af4",
+  "name": "Des Moines Area Food Bank",
+  "org": "Des Moines Area Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank",
+   "meal_program"
+  ],
+  "programs": [],
+  "address": "22225 9th Avenue South",
+  "city": "Des Moines",
+  "state": "WA",
+  "zip": "98198",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 878-2660",
+  "url": "https://myfoodbank.org",
+  "languages": [],
+  "hours": "Full service Mon, Wed, Fri 9:00-11:45am; bread & produce Mon-Fri 9:00am-2:30pm; evening service 3rd Tuesday 6:00-8:00pm",
+  "eligibility_notes": "Serves Des Moines, SeaTac and west hill of Kent. Monthly full-service shop plus weekday bread and produce; free summer meals for kids and teens ages 1-18.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "residents of Des Moines, SeaTac and west hill of Kent"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Full service Mon, Wed, Fri 9:00-11:45am; bread & produce Mon-Fri 9:00am-2:30pm; evening service 3rd Tuesday 6:00-8:00pm",
+     "quote": "We are OPEN for Full Service every Mon, Wed, and Fri, from 9:00am to 11:45am.",
+     "url": "https://myfoodbank.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:35+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "residents of Des Moines, SeaTac and west hill of Kent"
+     ],
+     "quote": "Proudly serving the communities of Des Moines, SeaTac, and west hill of Kent since 1966.",
+     "url": "https://myfoodbank.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:38+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Evening or weekend hours"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Des+Moines+Area+Food+Bank+Des+Moines+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Des+Moines+Area+Food+Bank&find_loc=Des+Moines%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Des+Moines+Area+Food+Bank%22+Des+Moines"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://myfoodbank.org",
+  "source_publisher": "Des Moines Area Food Bank",
+  "source_record_id": null,
+  "source_url": "https://myfoodbank.org",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from myfoodbank.org"
+ },
+ {
+  "id": "curated:554d61738633",
+  "name": "Renewal Food Bank",
+  "org": "Renewal Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank",
+   "baby_supplies"
+  ],
+  "programs": [],
+  "address": "15022 Bel-Red Road",
+  "city": "Bellevue",
+  "state": "WA",
+  "zip": "98007",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 736-8132",
+  "url": "https://renewalfoodbank.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Weekly shopping for produce, meat, groceries, baby supplies, pet food and hygiene items. Registration in 6 languages; many staff and volunteers speak languages other than English.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "We have a wide selection of fresh and non-perishable foods all for free.",
+     "url": "https://renewalfoodbank.org",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:38+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Renewal+Food+Bank+Bellevue+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Renewal+Food+Bank&find_loc=Bellevue%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Renewal+Food+Bank%22+Bellevue"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://renewalfoodbank.org/our-mission",
+  "source_publisher": "Renewal Food Bank",
+  "source_record_id": null,
+  "source_url": "https://renewalfoodbank.org/our-mission",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from renewalfoodbank.org"
+ },
+ {
+  "id": "curated:3aee07ccb934",
+  "name": "Solid Ground confidential DV shelter for parents",
+  "org": "Solid Ground",
+  "sector": "nonprofit",
+  "service_tags": [
+   "domestic_violence",
+   "emergency_shelter"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 299-2500",
+  "url": "https://solid-ground.org/get-help/housing",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Confidential domestic violence shelter for survivor-led households with parents of any gender identity; call for intake. Address confidential.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "survivor-led households with parents of all gender identities"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "survivor-led households with parents of all gender identities"
+     ],
+     "quote": "Solid Ground's confidential DV shelter for survivor-led households with parents of all gender identities",
+     "url": "https://solid-ground.org/get-help/housing",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:39+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Solid+Ground+confidential+DV+shelter+for+parents+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Solid+Ground+confidential+DV+shelter+for+parents&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Solid+Ground+confidential+DV+shelter+for+parents%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://solid-ground.org/get-help/housing",
+  "source_publisher": "Solid Ground",
+  "source_record_id": null,
+  "source_url": "https://solid-ground.org/get-help/housing",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from solid-ground.org"
+ },
+ {
+  "id": "curated:796ab873f57e",
+  "name": "Northwest Family Life counseling",
+  "org": "Northwest Family Life",
+  "sector": "nonprofit",
+  "service_tags": [
+   "mental_health",
+   "domestic_violence",
+   "parenting_support"
+  ],
+  "programs": [],
+  "address": "12360 Lake City Way NE, Suite 420",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98125",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 363-9601",
+  "url": "https://northwestfamilylife.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Faith-based counselors: individual, couples and parenting counseling, play therapy for children, domestic violence survivor support groups (online, 10 weeks; scholarships for single moms). By appointment only.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "domestic violence survivors",
+   "single moms"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "by appointment only",
+     "url": "https://northwestfamilylife.org/contact/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:40+00:00"
+    }
+   ],
+   "modality": [
+    {
+     "value": "virtual",
+     "quote": "Groups are online and go for 10 weeks.",
+     "url": "https://northwestfamilylife.org/survivor-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:43+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "domestic violence survivors",
+      "single moms"
+     ],
+     "quote": "We offer scholarships for single moms",
+     "url": "https://northwestfamilylife.org/survivor-services/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:45+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Northwest+Family+Life+counseling+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Northwest+Family+Life+counseling&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Northwest+Family+Life+counseling%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://northwestfamilylife.org/contact/",
+  "source_publisher": "Northwest Family Life",
+  "source_record_id": null,
+  "source_url": "https://northwestfamilylife.org/contact/",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from northwestfamilylife.org"
+ },
+ {
+  "id": "curated:73adbbbd2067",
+  "name": "Cedar River Clinics Renton",
+  "org": "Feminist Women's Health Center (Cedar River Clinics)",
+  "sector": "nonprofit",
+  "service_tags": [
+   "family_planning",
+   "pregnancy_testing"
+  ],
+  "programs": [],
+  "address": "601 S Carr Road Suite 200",
+  "city": "Renton",
+  "state": "WA",
+  "zip": "98055",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 572-4223",
+  "url": "https://cedarriverclinics.org/renton/",
+  "languages": [],
+  "hours": "Phones answered Monday-Friday 8:00AM-5:00PM",
+  "eligibility_notes": "Reproductive health clinic: abortion care, birth control (free or low cost through the WA Family Planning Program for most), free walk-in pregnancy tests during clinic hours, in-clinic and online appointments, sliding fee scale, free interpreters.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in_or_appointment",
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Phones answered Monday-Friday 8:00AM-5:00PM",
+     "quote": "Monday-Friday 8:00AM-5:00PM",
+     "url": "https://cedarriverclinics.org/renton/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:45+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "We offer a sliding fee scale and can assist with funding resources",
+     "url": "https://cedarriverclinics.org/wellness/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:03:47+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "walk_in_or_appointment",
+     "quote": "Free walk-in pregnancy test anytime during clinic hours",
+     "url": "https://cedarriverclinics.org/wellness/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:49+00:00"
+    }
+   ],
+   "modality": [
+    {
+     "value": "virtual",
+     "quote": "In-clinic and online appointments available now!",
+     "url": "https://cedarriverclinics.org/wellness/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:03:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Cedar+River+Clinics+Renton+Renton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Cedar+River+Clinics+Renton&find_loc=Renton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Cedar+River+Clinics+Renton%22+Renton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://cedarriverclinics.org/renton/",
+  "source_publisher": "Cedar River Clinics",
+  "source_record_id": null,
+  "source_url": "https://cedarriverclinics.org/renton/",
+  "retrieved_at": "2026-12-04",
+  "source_updated_at": null,
+  "license": "Facts from cedarriverclinics.org"
  }
 ]
