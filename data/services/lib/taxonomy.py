@@ -94,7 +94,7 @@ ACCESS_MODES = {"walk_in": "No appointment needed", "appointment": "Appointment 
                 "walk_in_or_appointment": "Either", "referral_only": "Families are referred by a partner agency"}
 COSTS = {"free": "No cost to the client", "sliding_scale": "Fees based on income; nobody turned away for inability to pay"}
 
-# Optional intake question `community` ("Would you like services run by or for a specific community?"), any number
+# Optional intake question `community` ("Would you like services for a specific community?"), any number
 # or skip. Ranking only: never eligibility, never inferred from language, name, immigration answer or anything else.
 # code: (label, parent). Naming a narrow group also matches sites for its parent group (and for communities of color
 # when it is one); naming only the broad group does not match a site for one narrow group.

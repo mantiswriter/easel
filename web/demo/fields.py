@@ -7,9 +7,12 @@ to the navigator is taken from survey_v3.json, so the two can't drift.
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "data" / "services"))
+from lib.taxonomy import COMMUNITIES  # noqa: E402  (one list of community choices for the form and the recommender)
 SURVEY = ROOT / "evals" / "persona_experiment" / "v3" / "survey_v3.json"
 
 YN = [("yes", "Yes"), ("no", "No"), ("not_sure", "Not sure"), ("declined", "Prefer not to answer")]
@@ -77,9 +80,11 @@ FIELDS = {
                                                     ("rideshare", "Rides from others / rideshare"), ("none", "Walks only")]),
     "lgbtq_affirming": ("LGBTQ+ affirming place", "one", [("required", "Must have"), ("preferred", "Would like"),
                                                           ("no_preference", "No preference")]),
+    "community": ("Services for a specific community (optional)", "many",
+                  [(k, lab) for k, (lab, _) in COMMUNITIES.items()] + [("declined", "Prefer not to answer")]),
     "safety": ("Safety needs", "many", [("confidential_address", "Confidential address"), ("women_only_staff", "Women staff")]),
 }
-SENSITIVE = {"immigration_status", "risk_factors", "income_earned_monthly", "income_other_monthly", "housing_status"}
+SENSITIVE = {"community", "immigration_status", "risk_factors", "income_earned_monthly", "income_other_monthly", "housing_status"}
 
 
 def catalog():
