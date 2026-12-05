@@ -291,3 +291,65 @@ J.update({
  ("AMB-01", FS): (2, 2, "housing", "pregnant, doubled up with 4 children: family shelter intake applies"),
  ("AMB-25", FS): (2, 2, "housing", "pregnant and unsheltered: shelter for pregnant people applies"),
 })
+
+# v4: after PR 18 (direct-match ranking, food banks outside Seattle). Judged from case facts and item text.
+J.update({
+ ("AMB-02", "Central Washington Family Medicine"): (2, 2, "health_coverage", "health centre with enrollment help and sliding fee regardless of status"),
+ ("AMB-02", "Yakima Valley FWC-Lincoln Ave Yakima"): (1, 2, "", "WIC clinic; already on WIC, food not asked"),
+ ("AMB-06", "ICHS at Sound Auburn"): (1, 2, "", "health centre with Vietnamese; not asked for"),
+ ("AMB-08", "Benton Franklin HD-New Horizons High School"): (2, 2, "food", "WIC clinic; pregnant, on Apple Health"),
+ ("AMB-11", "CVCH Orchard Middle School Health Center"): (1, 1, "", "school-based clinic; may serve students only, infant with Down syndrome needs ESIT/specialist"),
+ ("AMB-14", "Spokane Trent Community Services Office"): (2, 1, "money", "cash help likely over TANF income for 4 on $3,100; Basic Food may apply"),
+ ("AMB-15", "Thurston County Food Bank Olympia Pantry"): (2, 2, "food", ""),
+ ("AMB-21", "Kennewick Community Services Office"): (2, 2, "money", "TANF/DCA likely: $2,100/month for 6, pregnant"),
+ ("AMB-22", "Port Angeles Community Services Office"): (2, 2, "food", "Basic Food; on SSI, $1,350/month for 4"),
+ ("AMB-23", "Seattle Community Fridge - Burien"): (2, 2, "food", "free community fridge, no requirements; halal unknown"),
+})
+
+# v4 re-run on PR 18 head 9142266 (school-based clinics skipped; mutual aid rent help indirect).
+J.update({
+ ("AMB-03", "Unify Community Health, Northeast"): (2, 2, "health_coverage", "health centre with enrollment help; uninsured and pregnant"),
+ ("AMB-07", "Everett-North Clinic"): (2, 2, "health_coverage", "health centre; can check and enroll the baby's Apple Health"),
+ ("AMB-08", "Tri Cities CH-Pasco"): (2, 2, "food", "WIC clinic; pregnant, on Apple Health"),
+ ("AMB-11", "CVCH New Path"): (2, 2, "child_health", "freestanding health centre; paediatric care and referrals for Down syndrome"),
+})
+
+# v5: after PR 20 (head 72e5aa0; +303 records led by pregnancy/parenting support). Judged from case facts and the
+# record's own eligibility notes.
+J.update({
+ ("AMB-02", "Castevale Center"): (2, 2, "childcare", "Head Start site; 4-year-old, under 100% FPL"),
+ ("AMB-03", "Yakima Valley Farm Workers Clinic - Unify Community Health, Northeast Community Center"): (1, 1, "", "same clinic as slot 1 (its First Steps listing); MSS needs Apple Health first; not asked"),
+ ("AMB-05", "Rainbow Center"): (2, 2, "emotional_support", "LGBTQ+ centre with support groups; client asked for affirming care; not perinatal-specific"),
+ ("AMB-07", "De Novo Services"): (1, 2, "", "First Steps MSS/ICM provider; on Apple Health with a baby under 1; not coverage help, not asked"),
+ ("AMB-09", "Sea Mar Community Health Centers – Bellingham Clinic"): (2, 1, "health_coverage;pregnancy_and_parenting_support", "health centre with enrollment help and First Steps MSS; MSS needs Apple Health, which she likely qualifies for"),
+ ("AMB-09", "Brigid Collins Parenting Academy"): (2, 1, "pregnancy_and_parenting_support", "parenting programs; free baby groups start after birth"),
+ ("AMB-14", "PREPARES (Catholic Charities Eastern Washington)"): (1, 0, "", "serves pregnancy to the child's 5th birthday; her pregnancy ended and her children are 8 to 15"),
+ ("AMB-16", "Parent Trust Family Help Line"): (2, 2, "pregnancy_and_parenting_support", "free statewide parenting coach line"),
+ ("AMB-18", "FamilyWorks Family Resource Center diaper bank"): (2, 1, "pregnancy_and_parenting_support", "family resource centre with parenting classes and playgroups; diapers from the 8th month"),
+ ("AMB-19", "Community Services of Moses Lake"): (2, 2, "food", "food bank; no health coverage help"),
+ ("AMB-20", "Mama Moves Kitsap"): (2, 2, "emotional_support", "nurse-led postpartum group for parents of babies"),
+ ("AMB-22", "Port Angeles Food Bank"): (2, 2, "food", ""),
+ ("AMB-26", "South King County Food Coalition"): (2, 1, "food", "coalition of South King food banks, 10.8 km; refers to member pantries"),
+})
+
+# v5 re-run on PR 20 head 798e2f2.
+J.update({
+ ("AMB-14", "The Arc of Spokane Parent to Parent"): (1, 0, "", "for parents of a child with a disability; she asked for a pregnancy loss group and none of her children has a disability on record"),
+ ("AMB-23", "HealthPoint Specialty Services Clinic"): (1, 2, "", "health centre; not asked for"),
+})
+
+# v5 re-run on PR 20 head 57c0dcc.
+J.update({
+ ("AMB-01", "Renewal Food Bank"): (2, 2, "food;baby_supplies", "groceries and baby supplies; registration in 6 languages; 12.7 km"),
+ ("AMB-05", "Open Arms Perinatal Services - Outreach doula home visiting"): (2, 1, "pregnancy_and_parenting_support", "DCYF home visiting serving Pierce; eligibility not stated, state home visiting often prioritises low income"),
+ ("AMB-07", "Babies of Homelessness diaper delivery"): (1, 0, "", "for families facing homelessness; she is stably housed"),
+ ("AMB-09", "Gabriel's Arts Kids LLC"): (0, 2, "", "child care not asked"),
+ ("AMB-15", "Dry Tikes & Wet Wipes diaper bank"): (2, 2, "baby_supplies", "no qualifications; 4.7 km"),
+ ("AMB-17", "Public Health Seattle King County - Federal Way Public Health"): (2, 0, "pregnancy_and_parenting_support", "MSS/ICM is for Apple Health clients; she has private insurance (same judgment as Unite Us's MSS/ICM item)"),
+ ("AMB-18", "Open Arms Perinatal Services - Outreach doula home visiting"): (2, 1, "pregnancy_and_parenting_support", "DCYF home visiting serving King; eligibility not stated, $14,000/month may be over any income guideline"),
+})
+
+# v5 re-run on PR 20 head 16a95a1.
+J.update({
+ ("AMB-17", "Open Arms Perinatal Services - Outreach doula home visiting"): (2, 1, "pregnancy_and_parenting_support", "DCYF home visiting serving King; eligibility not stated"),
+})
