@@ -176,4 +176,12 @@ REJECTED = [
                "read do not mention diapers. Help Me Grow WA, Palouse Resources and similar directories are not used as "
                "fact sources. firststepfamily.org has a TLS hostname mismatch (firststepfamilysupport.org used). "
                "helpinghandoakharbor.org did not resolve."},
+    {"name": "Gap-fill pass 2026-12-05: perinatal emotional support leads not added", "url": "",
+     "reason": "Providence St. Mary Mother/Baby Support Group (Walla Walla) meets at Birthright of Walla Walla: pending team "
+               "decision on crisis pregnancy center venues. Chelan-Douglas New Parent Support Group listings on the PS-WA "
+               "calendar describe spring 2026 cohorts (out of date). Perinatal Support Washington event series last updated "
+               "2022 (Richland, Yakima, Longview, Bingen, Stevenson groups) not used without a current calendar date. Step by "
+               "Step perinatal group: no location or schedule stated. Skagit County perinatal resources PDF did not download. "
+               "Yakima: no current perinatal group found on an official page. Private therapists and directories (Zencare, "
+               "Psychology Today, PSI directory, Parent Trust search) not used."},
 ]
