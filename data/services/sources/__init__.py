@@ -162,4 +162,18 @@ REJECTED = [
                "Parent to Parent, Community Minded Enterprises, Living Well Kent and First Legal Clinic domains tried did not "
                "resolve; Odyssey Youth Movement domain tried did not resolve; Timberland and several other legal aid pages "
                "were not read. None added; re-try with correct URLs."},
+    {"name": "Gap-fill pass 2026-12-05: safety sources", "url": "https://www.wcsap.org/",
+     "reason": "wcsap.org now serves unrelated spam (domain no longer the coalition's site); the WCSAP program list was taken "
+               "from the Washington Courts bench guide appendix instead. OCVA crime victim directory URLs tried and DSHS DV "
+               "page node/3173 returned 404."},
+    {"name": "Gap-fill pass 2026-12-05: diaper and baby supply leads not added", "url": "",
+     "reason": "Grays Harbor County Public Health diaper bank network: only a May 2024 news post, no current program page. "
+               "Pregnancy Aid of Snohomish County (Everett, Arlington): faith-based pregnancy aid listed by the Snohomish "
+               "Health District; pending team decision on crisis pregnancy centers. Lewis County Diaper Bank (Cooks Hill), "
+               "Crossroads Resource Center and Akin Walla Walla diapers: found only in 211-derived or directory listings. "
+               "kidvantage.org, aiccinw.org, crossroadsresourcecenter.org and moseslakefoodbank.org did not resolve; "
+               "CIELO's diaper page has no readable text (script-rendered); lowercolumbiacap.org, WAGAP and PAVE pages "
+               "read do not mention diapers. Help Me Grow WA, Palouse Resources and similar directories are not used as "
+               "fact sources. firststepfamily.org has a TLS hostname mismatch (firststepfamilysupport.org used). "
+               "helpinghandoakharbor.org did not resolve."},
 ]
