@@ -15,6 +15,10 @@ python3 evals/site_recs/edge_cases/run.py
 Runs engine_v3 and `data/services/recommend.py` on each profile and writes `intake.csv`, `recs.json` and
 `RESULTS.md`. Exits 1 if any check fails.
 
+`python3 evals/site_recs/edge_cases/cases_md.py` then writes `CASES.md`: one section per profile with its purpose,
+the intake answers in plain words, a sample intake quote (SYNTHETIC, written by the script from the profile's fields
+only), the checks, and our current top 3.
+
 EDGE-51 to 100 move the spread closer to real users: 15 in King (Rainier Valley, Tukwila, Auburn, Kent, Renton, Bellevue,
 Kirkland, Lake City, Shoreline, Enumclaw, Vashon, Des Moines, White Center, Central District, Capitol Hill), 6 Pierce,
 5 Snohomish, 3 Spokane, 3 Clark, 2 each in Thurston, Kitsap, Yakima and Whatcom, Benton and Franklin, and 8 other
@@ -59,3 +63,15 @@ Colville), and autistic or IDD adults (Spokane, Leavenworth). EDGE-109 (autistic
 - `known_gap` marks a check we expect to miss because the county has no such site yet. It is reported, not failed.
   When a data round fills the gap, remove it from `known_gap` so the check guards it.
 - Warnings (same organization twice, an asked need met only by a hotline) are listed but don't fail.
+
+## Scoring with the benchmark rubric
+
+```
+python3 evals/site_recs/edge_cases/score_ours.py   # after run.py
+```
+
+Scores our top 3 on all profiles with the rubric from `evals/benchmark_unite_us/score.py` and writes `scores.csv`
+and `SCORES.md`. Access, language, contact, eligibility-shown and source are computed the same way. Need match and
+eligibility were rater judgments in the benchmark; here they are rule-based proxies (an upper bound). There is no
+Unite Us column: its terms of service forbid collecting its listings without written consent, so the run stopped
+before any search.
