@@ -104,50 +104,52 @@
     "score": 157.9
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with food, housing; free",
+    "service_id": "curated:e8cf29d250e4",
+    "name": "Mary's Place Allen Family Center",
+    "org": "Mary's Place",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
     "needs_met": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
+     "baby_supplies",
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 2.5,
-    "distance_precision": "county",
+    "distance_km": 8.1,
+    "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
+    "address": "3190 South Martin Luther King Jr. Way, Seattle",
+    "phone": "(206) 584-2832",
+    "url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "hours": "Monday-Friday 9 am-4:30 pm",
+    "access_mode": "walk_in",
     "cost": "free",
     "access_badges": [
-     "No ID needed",
+     "Walk-in, no appointment",
      "Free or sliding fee"
     ],
     "burden_score": 29,
     "access_unknown": [
+     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 152.9
+    "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
+    "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
+    "score": 141.7
    }
   ],
   "excluded": [],
-  "n_candidates": 1418,
-  "unmet_needs": [],
+  "n_candidates": 1405,
+  "unmet_needs": [
+   "housing"
+  ],
   "no_eligible_site": []
  },
  {
@@ -310,7 +312,7 @@
     ]
    }
   ],
-  "n_candidates": 174,
+  "n_candidates": 167,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -462,7 +464,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 242,
+  "n_candidates": 236,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -768,7 +770,7 @@
     ]
    }
   ],
-  "n_candidates": 105,
+  "n_candidates": 82,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -835,44 +837,43 @@
     "score": 157.9
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with money; free",
+    "service_id": "curated:d5e0d049e1e2",
+    "name": "St. Stephen Housing Association family housing",
+    "org": "St Stephen Housing Association",
+    "sector": null,
+    "why": "you asked for help with money",
     "needs_met": [
-     "food",
      "money",
      "utilities"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 18.2,
-    "distance_precision": "county",
+    "distance_km": 10.4,
+    "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
+    "address": "13055 SE 192nd Street, Renton",
+    "phone": "(253) 638-9798",
+    "url": "https://ststephenhousing.org/family-housing-program/",
     "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 144.2
+    "source_url": "https://ststephenhousing.org/family-housing-program/",
+    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
+    "score": 142.2
    },
    {
     "service_id": "dcyf_child_care:2088178",
@@ -934,7 +935,7 @@
     ]
    }
   ],
-  "n_candidates": 1375,
+  "n_candidates": 1355,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -1085,7 +1086,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 610,
+  "n_candidates": 599,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1246,7 +1247,7 @@
     ]
    }
   ],
-  "n_candidates": 107,
+  "n_candidates": 103,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1403,7 +1404,7 @@
     ]
    }
   ],
-  "n_candidates": 155,
+  "n_candidates": 147,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1466,67 +1467,67 @@
     "score": 209.3
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with housing; free",
-    "needs_met": [
-     "food",
-     "housing",
-     "utilities"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 6.4,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 145.1
-   },
-   {
-    "service_id": "curated:9e5247842b88",
-    "name": "THS Pregnant & Parenting Program (P3)",
-    "org": "Therapeutic Health Services",
-    "sector": null,
-    "why": "you asked for help with emotional support; sliding fee",
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support",
     "needs_met": [
      "emotional_support",
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 5.7,
-    "distance_precision": "zip",
+    "distance_km": 2.4,
+    "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 145.2
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-036507",
+    "name": "Harborview Primary Care at Hobson Place Clinic",
+    "org": "King County",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.4,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "5802 Rainier Avenue South, Seattle",
-    "phone": null,
-    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
-    "hours": null,
+    "address": "2120 S Plum St, Seattle",
+    "phone": "(206) 744-2001",
+    "url": null,
+    "hours": "38.75 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -1541,13 +1542,13 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
-    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
-    "score": 145.0
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.6
    }
   ],
   "excluded": [],
-  "n_candidates": 1406,
+  "n_candidates": 1389,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1698,7 +1699,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 71,
+  "n_candidates": 70,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2131,8 +2132,8 @@
     "programs": [
      "housing_coordinated_entry: likely_fit"
     ],
-    "distance_km": 12.5,
-    "distance_precision": "county",
+    "distance_km": 13.3,
+    "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
@@ -2156,7 +2157,7 @@
     ],
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 135.6
+    "score": 135.0
    }
   ],
   "excluded": [
@@ -2325,7 +2326,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 254,
+  "n_candidates": 243,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2486,7 +2487,7 @@
     ]
    }
   ],
-  "n_candidates": 175,
+  "n_candidates": 168,
   "unmet_needs": [
    "transportation"
   ],
@@ -2644,7 +2645,7 @@
     ]
    }
   ],
-  "n_candidates": 1369,
+  "n_candidates": 1350,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2742,9 +2743,9 @@
     "score": 141.4
    },
    {
-    "service_id": "samhsa_findtreatment:d7a491caf51a",
-    "name": "Swedish Medical Center/Ballard (Addiction Recovery Services)",
-    "org": "Swedish Medical Center/Ballard",
+    "service_id": "nppes_perinatal:1013081454",
+    "name": "Gracewinds Perinatal Services, Inc.",
+    "org": null,
     "sector": null,
     "why": "you asked for help with pregnancy and parenting support",
     "needs_met": [
@@ -2752,15 +2753,15 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 2.9,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "distance_km": 3.0,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "5300 Tallman Avenue NW, 5-South, Seattle",
-    "phone": "(206) 781-6048",
-    "url": "https://www.swedish.org",
+    "address": "1415 NW 70th St, Seattle",
+    "phone": "(206) 781-9871",
+    "url": null,
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -2775,9 +2776,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://findtreatment.gov/locator/exportsAsJson/v2?sAddr=%22-122.33%2C47.61%22&limitType=0&limitValue=15&pageSize=2000&page=1",
-    "source_name": "FindTreatment.gov locator export (WA, pregnant/postpartum programs)",
-    "score": 144.2
+    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1013081454",
+    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
+    "score": 144.0
    }
   ],
   "excluded": [
@@ -2799,7 +2800,7 @@
     ]
    }
   ],
-  "n_candidates": 143,
+  "n_candidates": 126,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3085,44 +3086,41 @@
     "score": 141.4
    },
    {
-    "service_id": "curated:9e5247842b88",
-    "name": "THS Pregnant & Parenting Program (P3)",
-    "org": "Therapeutic Health Services",
-    "sector": null,
-    "why": "you asked for help with emotional support; sliding fee",
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support",
     "needs_met": [
      "emotional_support",
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 30.1,
-    "distance_precision": "zip",
+    "distance_km": 26.7,
+    "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "5802 Rainier Avenue South, Seattle",
+    "modality": [],
+    "address": "Seattle",
     "phone": null,
-    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "url": "https://www.focseattle.org/",
     "hours": null,
     "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
-    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
-    "score": 133.8
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 130.0
    }
   ],
   "excluded": [
@@ -3144,7 +3142,7 @@
     ]
    }
   ],
-  "n_candidates": 989,
+  "n_candidates": 976,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3267,8 +3265,8 @@
     "programs": [
      "housing_coordinated_entry: likely_fit"
     ],
-    "distance_km": 12.6,
-    "distance_precision": "county",
+    "distance_km": 0.6,
+    "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
@@ -3292,7 +3290,7 @@
     ],
     "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
     "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 135.6
+    "score": 144.6
    }
   ],
   "excluded": [
@@ -3315,7 +3313,7 @@
     ]
    }
   ],
-  "n_candidates": 107,
+  "n_candidates": 103,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3465,7 +3463,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 47,
+  "n_candidates": 45,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3573,49 +3571,50 @@
     "score": 151.4
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you asked for help with food; free",
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; free",
     "needs_met": [
-     "food",
-     "housing",
-     "money",
-     "utilities"
+     "phone_internet"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 8.4,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 141.1
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 89.3
    }
   ],
   "excluded": [],
-  "n_candidates": 1414,
+  "n_candidates": 1393,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3908,7 +3907,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1426,
+  "n_candidates": 1431,
   "unmet_needs": [
    "housing"
   ],
@@ -4056,7 +4055,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1334,
+  "n_candidates": 1316,
   "unmet_needs": [],
   "no_eligible_site": []
  }

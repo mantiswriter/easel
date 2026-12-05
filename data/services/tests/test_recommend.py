@@ -171,6 +171,22 @@ class TestRecommend(unittest.TestCase):
         p["current_benefits"] = "snap"                          # already on Basic Food: nothing to apply for here
         self.assertNotIn("cso", [t["service_id"] for t in rc.recommend(p, services, places)["top"]])
 
+    def test_treatment_only_with_substance_use(self):
+        sud = site("sud", ["substance_use_treatment", "perinatal_mental_health"])
+        services = self.services + [sud]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="emotional_support"), services, places)
+        self.assertNotIn("sud", [t["service_id"] for t in r["top"]])
+        r = rc.recommend(persona(help_wanted="emotional_support", risk_factors="substance_use"), services, places)
+        self.assertIn("sud", [t["service_id"] for t in r["top"]])
+
+    def test_city_fallback_location(self):
+        s = make_record(id="nocoord", name="n", service_tags=["food_bank"], city="Seattle", county="King",
+                        phone="(206) 555-0101", source_id="t", source_name="t", source_publisher="t",
+                        source_url="https://example.org", retrieved_at="2026-12-04", license="x")
+        loc, prec = self.places.of_site(s)
+        self.assertEqual(prec, "city")
+
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)
         b = rc.recommend(persona(), list(self.services), rc.Places(self.services))

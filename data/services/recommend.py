@@ -82,6 +82,8 @@ TAG_NEEDS = {"energy_assistance": {"utilities"}, "phone_internet_help": {"phone_
 RECEIVING = {"snap": "basic_food", "tanf": "tanf"}
 # Survivor services are suggested only when the person's own answers raise safety (never as a generic match).
 SENSITIVE_TAGS = {"domestic_violence", "sexual_assault"}
+# Treatment programs are suggested only when the person's answers mention substance use.
+SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program"}
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
 GATED_TAGS = {"wic_clinic": "wic", "paid_leave": "paid_family_leave", "phone_internet_help": "lifeline", "nemt_broker": "apple_health_rides", "coordinated_entry": "housing_coordinated_entry",
@@ -110,9 +112,11 @@ class Places:
     """Approximate locations from our own data: mean coordinates of sites per ZIP and per county."""
 
     def __init__(self, services):
-        z, c = defaultdict(list), defaultdict(list)
+        z, c, t = defaultdict(list), defaultdict(list), defaultdict(list)
         for s in services:
             if s["lat"] is not None and s["lon"] is not None:
+                if s["city"]:
+                    t[s["city"].lower()].append((s["lat"], s["lon"]))
                 if s["zip"]:
                     z[s["zip"]].append((s["lat"], s["lon"]))
                 if s["county"]:
@@ -120,6 +124,7 @@ class Places:
         mean = lambda pts: (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))  # noqa: E731
         self.zip = {k: mean(v) for k, v in z.items()}
         self.county = {k: mean(v) for k, v in c.items()}
+        self.city = {k: mean(v) for k, v in t.items()}
 
     def of_person(self, zip_, county):
         if zip_ in self.zip:
@@ -131,6 +136,8 @@ class Places:
             return (s["lat"], s["lon"]), "exact"
         if s["zip"] in self.zip:
             return self.zip[s["zip"]], "zip"
+        if (s["city"] or "").lower() in self.city:
+            return self.city[s["city"].lower()], "city"
         if s["county"] in self.county:
             return self.county[s["county"]], "county"
         return None, None
@@ -183,6 +190,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         return "skip", f"site serves ages {amin or 0}-{amax or 'up'} only"
     if tags & SENSITIVE_TAGS and "safety" not in asked | screened:
         return "skip", "survivor services are offered only when the person's answers point to a safety need"
+    if tags & SUD_TAGS and "substance_use" not in lst(p.get("risk_factors")):
+        return "skip", "substance use treatment is offered only when the person's answers mention substance use"
     linked = [(x["program_id"], x["relation"]) for x in s["programs"] if x["program_id"] in PREFIX]
     gated = [GATED_TAGS[t] for t in tags if t in GATED_TAGS]
     statuses = {pid: res[pid] for pid, _ in linked}

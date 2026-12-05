@@ -97,18 +97,22 @@ What was added to `data/services` (each source checked on the official page; see
 
 Unite Us lists, judgments of old items and the rubric are unchanged. `rerun_ours.py` makes two new top-3 files:
 `pr11` is the current data and recommender (it includes another thread's PR 11 changes) without the three new
-sources, so the difference between `pr11` and `v2` is the gap-fill alone. 19 new items were judged the same way
+sources, so the difference between `pr11` and `v2` is the gap-fill alone. 26 new items were judged the same way
 (they are at the end of `judgments.py`).
 
 | Ours | v1 (above) | pr11 | v2 (gap-fill) | Unite Us as-is | Unite Us navigator-picked |
 |---|---|---|---|---|---|
-| Core fit per slot (/10) | 7.42 | 7.32 | **7.51** | 6.40 | 6.87 |
-| Asked needs covered | 65% | 64% | **73%** | 52% | 83% |
-| Cases with every asked need covered | 9 | 8 | **11** | 6 | 16 |
-| Items that directly match an asked need | 51% | 50% | **56%** | 42% | 88% |
-| Items the person clearly can't use | 5% | 6% | 6% | 41% | 3% |
-| Contact details shown (/2) | 0.99 | 0.95 | **1.06** | 1.37 | 1.45 |
-| Case wins / ties / losses vs navigator-picked | 11 / 3 / 12 | 12 / 2 / 12 | **15 / 0 / 11** | | |
+| Core fit per slot (/10) | 7.42 | 7.51 | **7.74** | 6.40 | 6.87 |
+| Asked needs covered | 65% | 67% | **75%** | 52% | 83% |
+| Cases with every asked need covered | 9 | 9 | **12** | 6 | 16 |
+| Items that directly match an asked need | 51% | 55% | **60%** | 42% | 88% |
+| Items the person clearly can't use | 5% | 4% | 4% | 41% | 3% |
+| Contact details shown (/2) | 0.99 | 1.01 | **1.15** | 1.37 | 1.45 |
+| Case wins / ties / losses vs navigator-picked | 11 / 3 / 12 | 14 / 3 / 9 | **17 / 0 / 9** | | |
+| Case wins / ties / losses vs Unite Us as-is | 18 / 2 / 6 | 20 / 4 / 2 | **22 / 2 / 2** | | |
+
+`pr11` and `v2` include PR 11's latest fixes (substance use programs only for people with substance use; sites
+without coordinates placed at their city's centre), which came from the two problems this re-run flagged.
 
 What changed: utility-bill cases now get their county's energy assistance agency (AMB-04 Omak, AMB-21 Kennewick
 with a shut-off notice), and phone/internet cases get Lifeline (AMB-07, AMB-22, AMB-24). AMB-05 now gets the paid
@@ -122,10 +126,8 @@ What did not change, honestly:
   pages don't list them. We did not guess. The new sources all carry hours where the agency states them.
 - DCYF's child care dataset has a phone column, but only for 252 of 2,543 licenses and tied to a named contact
   person, so we did not use it (privacy). Child care rows still show no phone.
-- Unite Us with a navigator still matches the asked need far more often (88% vs 56%). Our remaining misses
-  are mostly generic fills (the Help Me Grow hotline) and a few PR 11 rows that match too broadly: a substance use
-  treatment program (THS P3) tagged for perinatal mental health is now offered to people with no substance use
-  (AMB-10, AMB-20). That is flagged to the thread that owns those rows.
+- Unite Us with a navigator still matches the asked need far more often (88% vs 60%). Our remaining misses
+  are mostly generic fills (the Help Me Grow hotline in many cases) and unasked needs filling the third slot.
 
 ## Caveats (read before quoting the numbers)
 

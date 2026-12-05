@@ -3,24 +3,24 @@
   "ours": {
    "items": 78,
    "empty_slots": 0,
-   "core_per_item": 7.32,
-   "core_per_slot": 7.32,
-   "total_per_item": 10.91,
-   "total_no_source_per_item": 8.91,
-   "mean_N": 1.38,
-   "mean_E": 1.58,
-   "mean_A": 1.88,
-   "mean_L": 1.53,
-   "mean_C": 0.95,
-   "mean_X": 1.59,
+   "core_per_item": 7.51,
+   "core_per_slot": 7.51,
+   "total_per_item": 11.12,
+   "total_no_source_per_item": 9.12,
+   "mean_N": 1.46,
+   "mean_E": 1.64,
+   "mean_A": 1.86,
+   "mean_L": 1.54,
+   "mean_C": 1.01,
+   "mean_X": 1.6,
    "mean_S": 2,
-   "pct_items_likely_eligible": 0.641,
-   "pct_items_eligible_or_unclear": 0.936,
-   "pct_items_clearly_ineligible": 0.064,
-   "pct_items_direct_need_match": 0.5,
-   "pct_items_good_fit": 0.372,
-   "pct_asked_needs_covered": 0.635,
-   "cases_all_needs_covered": 8
+   "pct_items_likely_eligible": 0.679,
+   "pct_items_eligible_or_unclear": 0.962,
+   "pct_items_clearly_ineligible": 0.038,
+   "pct_items_direct_need_match": 0.551,
+   "pct_items_good_fit": 0.385,
+   "pct_asked_needs_covered": 0.667,
+   "cases_all_needs_covered": 9
   },
   "uniteus_raw": {
    "items": 78,
@@ -67,15 +67,15 @@
    "cases_all_needs_covered": 16
   },
   "ours_vs_uniteus_raw_core_per_slot": {
-   "ours_wins": 18,
-   "ties": 2,
-   "ours_loses": 6,
+   "ours_wins": 20,
+   "ties": 4,
+   "ours_loses": 2,
    "tie_band": "within 0.3 points per slot"
   },
   "ours_vs_uniteus_nav_core_per_slot": {
-   "ours_wins": 12,
-   "ties": 2,
-   "ours_loses": 12,
+   "ours_wins": 14,
+   "ties": 3,
+   "ours_loses": 9,
    "tie_band": "within 0.3 points per slot"
   },
   "overlap": {
@@ -100,15 +100,16 @@
     "items": [
      "PHSKC-Odessa Brown-Othello",
      "Help Me Grow Washington Hotline",
-     "Global Solidarity Network Seattle"
+     "Mary's Place Allen Family Center"
     ],
-    "core_per_slot": 6.33,
-    "total_per_slot": 10.0,
+    "core_per_slot": 7.67,
+    "total_per_slot": 11.33,
     "needs_covered": [
      "baby_supplies",
-     "food"
+     "food",
+     "housing"
     ],
-    "pct_needs": 0.667
+    "pct_needs": 1.0
    },
    "uniteus_raw": {
     "items": [
@@ -312,14 +313,15 @@
     "items": [
      "Fern Infant Feeding And Wellness",
      "Perinatal Support Washington Warm Line",
-     "Adonai Counseling and Employment"
+     "Black Birth"
     ],
-    "core_per_slot": 8.0,
-    "total_per_slot": 11.0,
+    "core_per_slot": 8.33,
+    "total_per_slot": 11.33,
     "needs_covered": [
-     "emotional_support"
+     "emotional_support",
+     "pregnancy_and_parenting_support"
     ],
-    "pct_needs": 0.333
+    "pct_needs": 0.667
    },
    "uniteus_raw": {
     "items": [
@@ -362,7 +364,7 @@
    "ours": {
     "items": [
      "Help Me Grow Washington Hotline",
-     "Global Solidarity Network Seattle",
+     "St. Stephen Housing Association family housing",
      "Bezos Academy"
     ],
     "core_per_slot": 4.67,
@@ -565,11 +567,11 @@
    "ours": {
     "items": [
      "New Beginnings Community Advocacy Program",
-     "Global Solidarity Network Seattle",
-     "THS Pregnant & Parenting Program (P3)"
+     "Families of Color Seattle (FOCS) parent groups",
+     "Harborview Primary Care at Hobson Place Clinic"
     ],
-    "core_per_slot": 6.67,
-    "total_per_slot": 9.67,
+    "core_per_slot": 8.33,
+    "total_per_slot": 11.67,
     "needs_covered": [
      "emotional_support",
      "housing"
@@ -985,10 +987,10 @@
     "items": [
      "Christina Gutierrez Nd Lm Inc Ps",
      "Perinatal Support Washington Warm Line",
-     "Swedish Medical Center/Ballard (Addiction Recovery Services)"
+     "Gracewinds Perinatal Services, Inc."
     ],
-    "core_per_slot": 5.67,
-    "total_per_slot": 8.67,
+    "core_per_slot": 7.0,
+    "total_per_slot": 10.0,
     "needs_covered": [
      "emotional_support"
     ],
@@ -1089,10 +1091,10 @@
     "items": [
      "Marine Drive Childcare",
      "Perinatal Support Washington Warm Line",
-     "THS Pregnant & Parenting Program (P3)"
+     "Families of Color Seattle (FOCS) parent groups"
     ],
-    "core_per_slot": 6.67,
-    "total_per_slot": 9.67,
+    "core_per_slot": 7.67,
+    "total_per_slot": 10.67,
     "needs_covered": [
      "childcare",
      "emotional_support"
@@ -1244,8 +1246,8 @@
      "Hopelink",
      "Global Solidarity Network Seattle"
     ],
-    "core_per_slot": 6.33,
-    "total_per_slot": 10.0,
+    "core_per_slot": 5.67,
+    "total_per_slot": 9.33,
     "needs_covered": [
      "transportation"
     ],

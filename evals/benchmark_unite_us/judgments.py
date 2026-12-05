@@ -251,3 +251,14 @@ J.update({
  ("AMB-24", "Lifeline Support Center (phone and internet discount)"): (2, 2, "phone_internet", "household of 5 on $3,500/month is under 135% FPL; needs a carrier that serves the ranch"),
  ("AMB-25", "Southwest Youth & Family Services"): (1, 1, "", "family support; not low-barrier walk-in for an unsheltered person in active use"),
 })
+# ---- Items that appear after merging PR 11's fixes (SUD gating, city-centre fallback), 2026-12-05.
+J.update({
+ ("AMB-01", "Mary's Place Allen Family Center"): (2, 2, "baby_supplies;housing", "diapers, baby items and housing navigation for families"),
+ ("AMB-05", "Black Birth"): (2, 1, "pregnancy_and_parenting_support", "doula support; focus community not discussed"),
+ ("AMB-06", "St. Stephen Housing Association family housing"): (1, 0, "", "for families experiencing homelessness; she is housed"),
+ ("AMB-10", "Families of Color Seattle (FOCS) parent groups"): (2, 1, "emotional_support", "peer groups for BIPOC parents; race not discussed"),
+ ("AMB-18", "Gracewinds Perinatal Services, Inc."): (1, 2, "", "lactation only; she asked for emotional and pregnancy support"),
+ ("AMB-20", "Families of Color Seattle (FOCS) parent groups"): (2, 1, "emotional_support", "peer groups for BIPOC parents, 27 km; race not discussed"),
+ ("AMB-23", "Lifeline Support Center (phone and internet discount)"): (1, 2, "", "eligible via Apple Health; not asked for"),
+})
+

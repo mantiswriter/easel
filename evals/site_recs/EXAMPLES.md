@@ -26,7 +26,7 @@ Clearly not eligible (sites hidden):
 Asked for: childcare, food. Screening suggests: safety.
 
 1. **Bezos Academy** (0.0 km (same ZIP area)). Why: you asked for help with childcare; not eligible for working connections child care; may cost money. Contact: https://www.findchildcarewa.org/. Source: [DCYF Licensed Childcare Center and School Age Program Providers](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000)
-2. **Hopelink Shoreline Food Market** (29.7 km (approximate (site has no map point))). Why: you asked for help with food; free. Contact: https://www.hopelink.org/programs/food-program/. Source: [Hand-checked entry from https://www.hopelink.org/programs/food-program/](https://www.hopelink.org/programs/food-program/)
+2. **Global Solidarity Network Seattle** (27.8 km (approximate (site has no map point))). Why: you asked for help with food; free. Contact: https://gsnseattle.org/. Source: [Hand-checked entry from https://gsnseattle.org/](https://gsnseattle.org/)
 3. **Help Me Grow Washington Hotline** (by phone). Why: you qualify for help with child health, health coverage; staff speak Spanish; free. Contact: (800) 322-2588. Source: [Hand-checked entry from https://helpmegrowwa.org/hotline](https://helpmegrowwa.org/hotline)
 
 Not covered by these 3: safety.
