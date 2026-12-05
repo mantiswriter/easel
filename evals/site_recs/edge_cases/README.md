@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-132 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+142 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -36,8 +36,13 @@ all preferring text), Deaf or hard of hearing (4, one DeafBlind), blind or low v
 intellectual or developmental (2), mental health (3), brain injury, chronic illness (2), parents of a child with a
 disability (4), someone who declined the question (no disability service may appear) and one who asked for nothing.
 `expect.dis_match` needs a pick that serves that kind of disability. Known gaps: no service run for autistic adults
-outside King and Pierce (and none near Capitol Hill), Deaf services only at the Seattle office of Hearing, Speech & Deaf
-Center (past the travel limit from Tacoma, Aberdeen, Friday Harbor), no mental health peer group outside King.
+outside King, Pierce and Clark (and none near Capitol Hill, Spokane, Wenatchee or Pullman).
+
+EDGE-133 to 142 (round 5) cover the gaps filled that round: diapers in Island, Kittitas and Mason; Deaf and hard of
+hearing people in Kennewick and Spokane (DSHS Office of the Deaf and Hard of Hearing regional offices); NAMI mental
+health groups in Yakima and Walla Walla; a Mixteco speaker in Mount Vernon (CCS Farmworker Center); an autistic parent
+in Vancouver (NAMI SW WA Autism Support Group); a Spanish speaker in Wenatchee (PREPARES). Counties still without a
+checked diaper source: Asotin, Columbia, Garfield, Grays Harbor, Pacific, San Juan, Wahkiakum.
 
 - Per-profile checks are in `personas_src.py` (`expect`): needs that must be met (or met directly), tags and
   programs that must not appear, and fit or language a pick must have.

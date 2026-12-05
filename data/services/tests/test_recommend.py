@@ -392,6 +392,23 @@ class TestRecommend(unittest.TestCase):
         self.assertIn("can be reached the way you prefer (phone)", why(persona(contact_preference="call"))["phone_pantry"])
         self.assertNotIn("the way you prefer", why(persona(contact_preference="in_person"))["phone_pantry"])
 
+    def test_regional_office_reachable_by_phone_is_not_too_far(self):
+        # Same site 120 km away: a walk-in-only office is penalised; one that names the county and answers by phone is not.
+        far = dict(lat=46.50, lon=-122.33, county="Lewis")
+        walk = site("walk_far", ["food_bank"], service_area=["King"], **far)
+        call = site("call_far", ["food_bank"], service_area=["King"], **{**far, "modality": ["in_person", "phone"]})
+        services = self.services + [walk, call]
+        ids = [t["service_id"] for t in rc.recommend(persona(), services, rc.Places(services), top_n=20)["top"]]
+        self.assertLess(ids.index("call_far"), ids.index("walk_far"))
+
+    def test_sign_language_user_reaches_deaf_center(self):
+        deaf = site("deaf_center", ["disability_services"], languages=["ASL"],
+                    attributes={"disabilities_served": ["D/deaf"], "disability_only": True})
+        p = persona(language="Sign language", disability="", help_wanted="disability_support")
+        self.assertNotEqual(rc.evaluate_site(deaf, p, {pid: rc.program_result(p, pid) for pid in rc.PREFIX}, *rc.needs(p))[0], "skip")
+        q = persona(language="English", disability="", help_wanted="disability_support")
+        self.assertEqual(rc.evaluate_site(deaf, q, {pid: rc.program_result(q, pid) for pid in rc.PREFIX}, *rc.needs(q))[0], "skip")
+
     def test_every_disability_wording_is_mapped(self):
         out = Path(__file__).resolve().parent.parent / "out" / "services.json"
         if not out.exists():

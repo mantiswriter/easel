@@ -139,6 +139,8 @@ COMMUNITY_OF_SOURCE_TEXT = {
     "Korean and Korean American families": {"korean"},
     "Ethiopian community": {"ethiopian"},
     "people who are Deaf, hard of hearing or have speech/language differences": {"deaf"},
+    "people who are Deaf, DeafBlind or hard of hearing": {"deaf"},
+    "Indigenous and Latinx farmworker families": {"indigenous_latin_american", "latino"},
 }
 
 
@@ -181,6 +183,9 @@ DISABILITY_OF_SOURCE_TEXT = {
     "Anxiety Disorders": {"mental_health"}, "Mood Disorders": {"mental_health"}, "Emotional": {"mental_health"},
     "Behavioral": {"mental_health"},
     "Head Injury": {"brain_injury"},
+    # Round 23 wording: NAMI affiliates, DSHS Office of the Deaf and Hard of Hearing, NAMI SW WA autism group.
+    "mental health conditions": {"mental_health"}, "Autism": {"autistic"},
+    "Deaf": {"deaf"}, "Late Deafened": {"deaf"}, "DeafDisabled": {"deaf"}, "speech disabilities": {"other"},
 }
 
 

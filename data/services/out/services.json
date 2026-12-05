@@ -460152,5 +460152,3972 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Washington State government public page (facts)"
+ },
+ {
+  "id": "curated:41e271cb2b1c",
+  "name": "NAMI Eastside support groups and classes",
+  "org": "NAMI Eastside",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "16305 NE 87th Street, Suite 122",
+  "city": "Redmond",
+  "state": "WA",
+  "zip": "98052",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 885-6264",
+  "url": "http://www.nami-eastside.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "Each month, our trained facilitators lead 42 support groups for individuals living with mental health conditions and the family members who care about them.",
+     "url": "http://www.nami-eastside.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:01:39+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Eastside+support+groups+and+classes+Redmond+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Eastside+support+groups+and+classes&find_loc=Redmond%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Eastside+support+groups+and+classes%22+Redmond"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.nami-eastside.org",
+  "source_publisher": "NAMI Eastside",
+  "source_record_id": null,
+  "source_url": "http://www.nami-eastside.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.nami-eastside.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:9d71b6d3119b",
+  "name": "NAMI Lewis County support groups and classes",
+  "org": "NAMI Lewis County",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "1641 Kresky Ave. Suite #3",
+  "city": "Centralia",
+  "state": "WA",
+  "zip": "98531",
+  "county": "Lewis",
+  "county_inferred": false,
+  "service_area": [
+   "Lewis"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 559-1363",
+  "url": "http://www.namilewiscountywa.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI Lewis County, WA serves residents in our community with free mental health support, online groups, resources and education.",
+     "url": "http://www.namilewiscountywa.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:01:44+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Lewis+County+support+groups+and+classes+Centralia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Lewis+County+support+groups+and+classes&find_loc=Centralia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Lewis+County+support+groups+and+classes%22+Centralia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namilewiscountywa.org",
+  "source_publisher": "NAMI Lewis County",
+  "source_record_id": null,
+  "source_url": "http://www.namilewiscountywa.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namilewiscountywa.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:4e64bea4853f",
+  "name": "NAMI Thurston-Mason support groups and classes",
+  "org": "NAMI Thurston-Mason",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "4305 Lacey Blvd SE #28",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98503",
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston",
+   "Mason"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 493-6021",
+  "url": "http://www.namitm.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI Thurston-Mason serves residents across Thurston-Mason with free mental health support, online groups, resources and education.",
+     "url": "http://www.namitm.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:01:47+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Thurston-Mason+support+groups+and+classes+Lacey+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Thurston-Mason+support+groups+and+classes&find_loc=Lacey%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Thurston-Mason+support+groups+and+classes%22+Lacey"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namitm.org",
+  "source_publisher": "NAMI Thurston-Mason",
+  "source_record_id": null,
+  "source_url": "http://www.namitm.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namitm.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:d586cf2a7ece",
+  "name": "NAMI Whatcom support groups and classes",
+  "org": "NAMI Whatcom",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Bellingham",
+  "state": "WA",
+  "zip": null,
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 671-4950",
+  "url": "http://www.namiwhatcom.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Whatcom+support+groups+and+classes+Bellingham+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Whatcom+support+groups+and+classes&find_loc=Bellingham%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Whatcom+support+groups+and+classes%22+Bellingham"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namiwhatcom.org",
+  "source_publisher": "NAMI Whatcom",
+  "source_record_id": null,
+  "source_url": "http://www.namiwhatcom.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namiwhatcom.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:43b1a9ffcc15",
+  "name": "NAMI Jefferson County support groups and classes",
+  "org": "NAMI Jefferson County",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Port Townsend",
+  "state": "WA",
+  "zip": "98368",
+  "county": "Jefferson",
+  "county_inferred": false,
+  "service_area": [
+   "Jefferson"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 385-1716",
+  "url": "http://www.namijeffcowa.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI Jefferson County serves residents across our counties with free mental health support, online groups, resources and education.",
+     "url": "http://www.namijeffcowa.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:01:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Jefferson+County+support+groups+and+classes+Port+Townsend+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Jefferson+County+support+groups+and+classes&find_loc=Port+Townsend%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Jefferson+County+support+groups+and+classes%22+Port+Townsend"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namijeffcowa.org",
+  "source_publisher": "NAMI Jefferson County",
+  "source_record_id": null,
+  "source_url": "http://www.namijeffcowa.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namijeffcowa.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:5f39e50174e4",
+  "name": "NAMI North Central WA support groups and classes",
+  "org": "NAMI North Central WA",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "620 Lewis Street, STE 14",
+  "city": "Wenatchee",
+  "state": "WA",
+  "zip": "98801",
+  "county": "Chelan",
+  "county_inferred": false,
+  "service_area": [
+   "Chelan",
+   "Douglas"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 663-8282",
+  "url": "http://www.namincwa.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI North Central WA serves residents in our community with free mental health support, online groups, resources and education.",
+     "url": "http://www.namincwa.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:01:53+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+North+Central+WA+support+groups+and+classes+Wenatchee+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+North+Central+WA+support+groups+and+classes&find_loc=Wenatchee%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+North+Central+WA+support+groups+and+classes%22+Wenatchee"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namincwa.org",
+  "source_publisher": "NAMI North Central WA",
+  "source_record_id": null,
+  "source_url": "http://www.namincwa.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namincwa.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:88953be8257b",
+  "name": "NAMI Skagit support groups and classes",
+  "org": "NAMI Skagit",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "2222 Riverside Drive, Suite 403",
+  "city": "Mount Vernon",
+  "state": "WA",
+  "zip": "98273",
+  "county": "Skagit",
+  "county_inferred": false,
+  "service_area": [
+   "Skagit"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 313-7080",
+  "url": "http://www.namiskagit.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI Skagit serves residents across our counties with free mental health support, online groups, resources and education.",
+     "url": "http://www.namiskagit.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:01:56+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Skagit+support+groups+and+classes+Mount+Vernon+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Skagit+support+groups+and+classes&find_loc=Mount+Vernon%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Skagit+support+groups+and+classes%22+Mount+Vernon"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namiskagit.org",
+  "source_publisher": "NAMI Skagit",
+  "source_record_id": null,
+  "source_url": "http://www.namiskagit.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namiskagit.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:a050bd7caef4",
+  "name": "NAMI Tri-Cities support groups and classes",
+  "org": "NAMI Tri-Cities",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Richland",
+  "state": "WA",
+  "zip": "99352",
+  "county": "Benton",
+  "county_inferred": false,
+  "service_area": [
+   "Benton",
+   "Franklin"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "http://www.namitricities.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI Tri-Cities serves residents across our counties with free mental health support, online groups, resources and education.",
+     "url": "http://www.namitricities.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:39:03+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Tri-Cities+support+groups+and+classes+Richland+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Tri-Cities+support+groups+and+classes&find_loc=Richland%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Tri-Cities+support+groups+and+classes%22+Richland"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namitricities.org",
+  "source_publisher": "NAMI Tri-Cities",
+  "source_record_id": null,
+  "source_url": "http://www.namitricities.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namitricities.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:d584dc09c3d6",
+  "name": "NAMI Yakima support groups and classes",
+  "org": "NAMI Yakima",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Yakima",
+  "state": "WA",
+  "zip": null,
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 453-8229",
+  "url": "http://www.namiyakima.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "Find a support group to help you or a loved one coping with a mental illness.",
+     "url": "http://www.namiyakima.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:39:06+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Yakima+support+groups+and+classes+Yakima+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Yakima+support+groups+and+classes&find_loc=Yakima%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Yakima+support+groups+and+classes%22+Yakima"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namiyakima.org",
+  "source_publisher": "NAMI Yakima",
+  "source_record_id": null,
+  "source_url": "http://www.namiyakima.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namiyakima.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:918019c507d1",
+  "name": "NAMI Kitsap County support groups and classes",
+  "org": "NAMI Kitsap County",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Bremerton",
+  "state": "WA",
+  "zip": null,
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "http://www.namikitsap.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI Kitsap County serves residents across our counties with free mental health support, online groups, resources and education.",
+     "url": "http://www.namikitsap.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:34:31+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Kitsap+County+support+groups+and+classes+Bremerton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Kitsap+County+support+groups+and+classes&find_loc=Bremerton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Kitsap+County+support+groups+and+classes%22+Bremerton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namikitsap.org",
+  "source_publisher": "NAMI Kitsap County",
+  "source_record_id": null,
+  "source_url": "http://www.namikitsap.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namikitsap.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:0d2cd090c3aa",
+  "name": "NAMI Pierce County support groups and classes",
+  "org": "NAMI Pierce County",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "3569 East Roosevelt Avenue",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98404",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 677-6629",
+  "url": "http://www.namipierce.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "We offer free mental health support, education, and resources for individuals and families in Pierce County.",
+     "url": "http://www.namipierce.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:34:34+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Pierce+County+support+groups+and+classes+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Pierce+County+support+groups+and+classes&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Pierce+County+support+groups+and+classes%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namipierce.org",
+  "source_publisher": "NAMI Pierce County",
+  "source_record_id": null,
+  "source_url": "http://www.namipierce.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namipierce.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:bfc51ee0dbbb",
+  "name": "NAMI South King County support groups and classes",
+  "org": "NAMI South King County",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "515 W. Harrison",
+  "city": "Kent",
+  "state": "WA",
+  "zip": "98032",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 854-6264",
+  "url": "http://www.namiskc.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI South King County serves residents across our counties with free mental health support, online groups, resources and education.",
+     "url": "http://www.namiskc.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:37:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+South+King+County+support+groups+and+classes+Kent+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+South+King+County+support+groups+and+classes&find_loc=Kent%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+South+King+County+support+groups+and+classes%22+Kent"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namiskc.org",
+  "source_publisher": "NAMI South King County",
+  "source_record_id": null,
+  "source_url": "http://www.namiskc.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namiskc.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:8d60de2d34b6",
+  "name": "NAMI Walla Walla support groups and classes",
+  "org": "NAMI Walla Walla",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Walla Walla",
+  "state": "WA",
+  "zip": "99362",
+  "county": "Walla Walla",
+  "county_inferred": false,
+  "service_area": [
+   "Walla Walla"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 529-6160",
+  "url": "http://www.namiwallawalla.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI Walla Walla serves residents across Walla Walla County with free mental health support, online groups, resources and education.",
+     "url": "http://www.namiwallawalla.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:37:55+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Walla+Walla+support+groups+and+classes+Walla+Walla+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Walla+Walla+support+groups+and+classes&find_loc=Walla+Walla%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Walla+Walla+support+groups+and+classes%22+Walla+Walla"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namiwallawalla.org",
+  "source_publisher": "NAMI Walla Walla",
+  "source_record_id": null,
+  "source_url": "http://www.namiwallawalla.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namiwallawalla.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:6b3834eb1c31",
+  "name": "NAMI Kittitas County support groups and classes",
+  "org": "NAMI Kittitas County",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Ellensburg",
+  "state": "WA",
+  "zip": null,
+  "county": "Kittitas",
+  "county_inferred": false,
+  "service_area": [
+   "Kittitas"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "http://namikittitas.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI Kittitas County, WA serves residents across our counties with free mental health support, online groups, resources and education.",
+     "url": "http://namikittitas.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:37:58+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Kittitas+County+support+groups+and+classes+Ellensburg+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Kittitas+County+support+groups+and+classes&find_loc=Ellensburg%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Kittitas+County+support+groups+and+classes%22+Ellensburg"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://namikittitas.org",
+  "source_publisher": "NAMI Kittitas County",
+  "source_record_id": null,
+  "source_url": "http://namikittitas.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from namikittitas.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:aba258d0fbd9",
+  "name": "NAMI Southwest Washington support groups and classes",
+  "org": "NAMI Southwest Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "4201 NE 66th Ave., Ste 105",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": null,
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 695-2823",
+  "url": "http://www.namiswwa.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI Family-to-Family is a free, 4-session, evidence-based educational program",
+     "url": "http://www.namiswwa.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:00+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Southwest+Washington+support+groups+and+classes+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Southwest+Washington+support+groups+and+classes&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Southwest+Washington+support+groups+and+classes%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namiswwa.org",
+  "source_publisher": "NAMI Southwest Washington",
+  "source_record_id": null,
+  "source_url": "http://www.namiswwa.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namiswwa.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:4ff0603b7199",
+  "name": "NAMI Spokane support groups and classes",
+  "org": "NAMI Spokane",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "152 S Jefferson St Suite 100",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99201",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 838-5515",
+  "url": "http://www.namispokane.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mental health support groups, classes and resources from NAMI (National Alliance on Mental Illness), for people living with a mental health condition and for their families. Most groups meet online; adult groups are 18+.",
+  "attributes": {
+   "disabilities_served": [
+    "mental health conditions"
+   ]
+  },
+  "modality": [
+   "virtual",
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "NAMI Spokane is dedicated to three cornerstone activities that offer hope and help to people impacted by mental health conditions: support, education, and advocacy.",
+     "url": "http://www.namispokane.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:01+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Spokane+support+groups+and+classes+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Spokane+support+groups+and+classes&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Spokane+support+groups+and+classes%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.namispokane.org",
+  "source_publisher": "NAMI Spokane",
+  "source_record_id": null,
+  "source_url": "http://www.namispokane.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from www.namispokane.org and the NAMI Washington affiliate list"
+ },
+ {
+  "id": "curated:ee271b3f9010",
+  "name": "NAMI Southwest Washington Autism Support Group (Zoom)",
+  "org": "NAMI Southwest Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": null,
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 695-2823",
+  "url": "https://namiswwa.org/support-groups/",
+  "languages": [],
+  "hours": "1st and 3rd Fridays 6:30-8:00 PM",
+  "eligibility_notes": "Peer support group for autistic people, held on Zoom. Free, from NAMI Southwest Washington.",
+  "attributes": {
+   "disabilities_served": [
+    "Autism"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "peer_support",
+     "quote": "Autism Support Group 1st and 3rd Fridays | 6:30 – 8:00 PM Zoom",
+     "url": "https://namiswwa.org/support-groups/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:05+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "1st and 3rd Fridays 6:30-8:00 PM",
+     "quote": "Autism Support Group 1st and 3rd Fridays | 6:30 – 8:00 PM Zoom",
+     "url": "https://namiswwa.org/support-groups/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:06+00:00"
+    }
+   ],
+   "modality": [
+    {
+     "value": "virtual",
+     "quote": "Autism Support Group 1st and 3rd Fridays | 6:30 – 8:00 PM Zoom",
+     "url": "https://namiswwa.org/support-groups/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:06+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours",
+   "Can start by phone"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=NAMI+Southwest+Washington+Autism+Support+Group+%28Zoom%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=NAMI+Southwest+Washington+Autism+Support+Group+%28Zoom%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22NAMI+Southwest+Washington+Autism+Support+Group+%28Zoom%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://namiswwa.org/support-groups/",
+  "source_publisher": "NAMI Southwest Washington",
+  "source_record_id": null,
+  "source_url": "https://namiswwa.org/support-groups/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from namiswwa.org"
+ },
+ {
+  "id": "curated:b682bb392bc8",
+  "name": "DSHS Office of the Deaf and Hard of Hearing case management, North West office",
+  "org": "Washington State DSHS Office of the Deaf and Hard of Hearing",
+  "sector": "government",
+  "service_tags": [
+   "disability_services",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "4101 Meridian St.",
+  "city": "Bellingham",
+  "state": "WA",
+  "zip": null,
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom",
+   "Skagit",
+   "Snohomish",
+   "San Juan",
+   "Island",
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 422-7930",
+  "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "languages": [],
+  "hours": "Tuesdays 10 a.m.-2 p.m. (walk-in)",
+  "eligibility_notes": "Free state case management for people who are Deaf, DeafBlind, hard of hearing, late deafened, DeafDisabled or have speech disabilities: a case manager helps you find local programs for food, cash and medical help and works on access and communication needs. Walk in during office hours, or call or email to reach the office for your county. Voice/TTY (800) 422-7930.",
+  "attributes": {
+   "disabilities_served": [
+    "Deaf",
+    "DeafBlind",
+    "Hard of Hearing",
+    "Late Deafened",
+    "DeafDisabled",
+    "speech disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "in_person",
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "people who are Deaf, DeafBlind or hard of hearing"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:08+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tuesdays 10 a.m.-2 p.m. (walk-in)",
+     "quote": "4101 Meridian St., Bellingham, WA Walk in Hours: Tuesdays, 10 a.m. to 2 p.m.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:09+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+North+West+office+Bellingham+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+North+West+office&find_loc=Bellingham%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+North+West+office%22+Bellingham"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "source_publisher": "Washington State Department of Social and Health Services",
+  "source_record_id": null,
+  "source_url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State government public page (facts)"
+ },
+ {
+  "id": "curated:bf9812ba7dbf",
+  "name": "DSHS Office of the Deaf and Hard of Hearing case management, King/Kitsap office",
+  "org": "Washington State DSHS Office of the Deaf and Hard of Hearing",
+  "sector": "government",
+  "service_tags": [
+   "disability_services",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "1700 E. Cherry Street, 2nd floor",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King",
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 422-7930",
+  "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "languages": [],
+  "hours": "Tuesdays 10 a.m.-3 p.m. (walk-in)",
+  "eligibility_notes": "Free state case management for people who are Deaf, DeafBlind, hard of hearing, late deafened, DeafDisabled or have speech disabilities: a case manager helps you find local programs for food, cash and medical help and works on access and communication needs. Walk in during office hours, or call or email to reach the office for your county. Voice/TTY (800) 422-7930.",
+  "attributes": {
+   "disabilities_served": [
+    "Deaf",
+    "DeafBlind",
+    "Hard of Hearing",
+    "Late Deafened",
+    "DeafDisabled",
+    "speech disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "in_person",
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "people who are Deaf, DeafBlind or hard of hearing"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:09+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tuesdays 10 a.m.-3 p.m. (walk-in)",
+     "quote": "1700 E. Cherry Street Seattle, WA, 2nd floor Walk in Hours: Tuesdays, 10 a.m. to 3 p.m.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:09+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+King%2FKitsap+office+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+King%2FKitsap+office&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+King%2FKitsap+office%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "source_publisher": "Washington State Department of Social and Health Services",
+  "source_record_id": null,
+  "source_url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State government public page (facts)"
+ },
+ {
+  "id": "curated:112dc98df148",
+  "name": "DSHS Office of the Deaf and Hard of Hearing case management, West Central office",
+  "org": "Washington State DSHS Office of the Deaf and Hard of Hearing",
+  "sector": "government",
+  "service_tags": [
+   "disability_services",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "1949 South State St., 2nd floor",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Clallam",
+   "Jefferson",
+   "Grays Harbor",
+   "Mason",
+   "Pierce",
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 422-7930",
+  "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "languages": [],
+  "hours": "Wednesdays 10 a.m.-3:30 p.m. (walk-in)",
+  "eligibility_notes": "Free state case management for people who are Deaf, DeafBlind, hard of hearing, late deafened, DeafDisabled or have speech disabilities: a case manager helps you find local programs for food, cash and medical help and works on access and communication needs. Walk in during office hours, or call or email to reach the office for your county. Voice/TTY (800) 422-7930.",
+  "attributes": {
+   "disabilities_served": [
+    "Deaf",
+    "DeafBlind",
+    "Hard of Hearing",
+    "Late Deafened",
+    "DeafDisabled",
+    "speech disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "in_person",
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "people who are Deaf, DeafBlind or hard of hearing"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:09+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Wednesdays 10 a.m.-3:30 p.m. (walk-in)",
+     "quote": "1949 South State Str. 2nd floor Tacoma, WA Walk in Hours: Wednesdays, 10 a.m. to 3:30 p.m.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:09+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+West+Central+office+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+West+Central+office&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+West+Central+office%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "source_publisher": "Washington State Department of Social and Health Services",
+  "source_record_id": null,
+  "source_url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State government public page (facts)"
+ },
+ {
+  "id": "curated:e1ae09844d18",
+  "name": "DSHS Office of the Deaf and Hard of Hearing case management, North East office",
+  "org": "Washington State DSHS Office of the Deaf and Hard of Hearing",
+  "sector": "government",
+  "service_tags": [
+   "disability_services",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "1330 N. Washington Street Ste. 3000",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": null,
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Chelan",
+   "Douglas",
+   "Ferry",
+   "Grant",
+   "Lincoln",
+   "Okanogan",
+   "Pend Oreille",
+   "Spokane",
+   "Stevens",
+   "Whitman"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 422-7930",
+  "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "languages": [],
+  "hours": "Thursdays 10 a.m.-2 p.m. (walk-in)",
+  "eligibility_notes": "Free state case management for people who are Deaf, DeafBlind, hard of hearing, late deafened, DeafDisabled or have speech disabilities: a case manager helps you find local programs for food, cash and medical help and works on access and communication needs. Walk in during office hours, or call or email to reach the office for your county. Voice/TTY (800) 422-7930.",
+  "attributes": {
+   "disabilities_served": [
+    "Deaf",
+    "DeafBlind",
+    "Hard of Hearing",
+    "Late Deafened",
+    "DeafDisabled",
+    "speech disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "in_person",
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "people who are Deaf, DeafBlind or hard of hearing"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:09+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Thursdays 10 a.m.-2 p.m. (walk-in)",
+     "quote": "1330 N. Washington Street Ste. 3000 Spokane, WA Walk-in Hours: Thursdays 10 a.m. to 2 p.m.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:09+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+North+East+office+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+North+East+office&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+North+East+office%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "source_publisher": "Washington State Department of Social and Health Services",
+  "source_record_id": null,
+  "source_url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State government public page (facts)"
+ },
+ {
+  "id": "curated:a79707072a4a",
+  "name": "DSHS Office of the Deaf and Hard of Hearing case management, South East office",
+  "org": "Washington State DSHS Office of the Deaf and Hard of Hearing",
+  "sector": "government",
+  "service_tags": [
+   "disability_services",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "7113 W Okanogan Place",
+  "city": "Kennewick",
+  "state": "WA",
+  "zip": null,
+  "county": "Benton",
+  "county_inferred": false,
+  "service_area": [
+   "Adams",
+   "Asotin",
+   "Benton",
+   "Columbia",
+   "Franklin",
+   "Garfield",
+   "Walla Walla",
+   "Kittitas",
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 422-7930",
+  "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "languages": [],
+  "hours": "Tuesdays 10 a.m.-2 p.m. (walk-in)",
+  "eligibility_notes": "Free state case management for people who are Deaf, DeafBlind, hard of hearing, late deafened, DeafDisabled or have speech disabilities: a case manager helps you find local programs for food, cash and medical help and works on access and communication needs. Walk in during office hours, or call or email to reach the office for your county. Voice/TTY (800) 422-7930.",
+  "attributes": {
+   "disabilities_served": [
+    "Deaf",
+    "DeafBlind",
+    "Hard of Hearing",
+    "Late Deafened",
+    "DeafDisabled",
+    "speech disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "in_person",
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "people who are Deaf, DeafBlind or hard of hearing"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:09+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tuesdays 10 a.m.-2 p.m. (walk-in)",
+     "quote": "7113 W Okanogan Place Kennewick, WA Walk-in Hours: Tuesdays 10 a.m. to 2 p.m.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:09+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+South+East+office+Kennewick+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+South+East+office&find_loc=Kennewick%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+South+East+office%22+Kennewick"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "source_publisher": "Washington State Department of Social and Health Services",
+  "source_record_id": null,
+  "source_url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State government public page (facts)"
+ },
+ {
+  "id": "curated:2ca71b934896",
+  "name": "DSHS Office of the Deaf and Hard of Hearing case management, South West office",
+  "org": "Washington State DSHS Office of the Deaf and Hard of Hearing",
+  "sector": "government",
+  "service_tags": [
+   "disability_services",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "800 NE 136th Ave, Ste 220",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": null,
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Pacific",
+   "Wahkiakum",
+   "Lewis",
+   "Cowlitz",
+   "Clark",
+   "Skamania",
+   "Thurston",
+   "Klickitat"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 422-7930",
+  "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "languages": [],
+  "hours": "Tuesdays and Wednesdays 10 a.m.-2 p.m. (walk-in)",
+  "eligibility_notes": "Free state case management for people who are Deaf, DeafBlind, hard of hearing, late deafened, DeafDisabled or have speech disabilities: a case manager helps you find local programs for food, cash and medical help and works on access and communication needs. Walk in during office hours, or call or email to reach the office for your county. Voice/TTY (800) 422-7930.",
+  "attributes": {
+   "disabilities_served": [
+    "Deaf",
+    "DeafBlind",
+    "Hard of Hearing",
+    "Late Deafened",
+    "DeafDisabled",
+    "speech disabilities"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "in_person",
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "people who are Deaf, DeafBlind or hard of hearing"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:09+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tuesdays and Wednesdays 10 a.m.-2 p.m. (walk-in)",
+     "quote": "800 NE 136th Ave, Ste 220 Vancouver, WA Walk-in Hours: Tues. & Weds. 10 a.m. to 2 p.m.",
+     "url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:09+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+South+West+office+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+South+West+office&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22DSHS+Office+of+the+Deaf+and+Hard+of+Hearing+case+management%2C+South+West+office%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "source_publisher": "Washington State Department of Social and Health Services",
+  "source_record_id": null,
+  "source_url": "https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Washington State government public page (facts)"
+ },
+ {
+  "id": "curated:0314f2632356",
+  "name": "Mother Mentors Parent Pantry, South (Langley)",
+  "org": "Mother Mentors of Whidbey Island",
+  "sector": "nonprofit",
+  "service_tags": [
+   "diaper_bank",
+   "baby_supplies",
+   "free_store"
+  ],
+  "programs": [],
+  "address": "5476 Maxwelton Road",
+  "city": "Langley",
+  "state": "WA",
+  "zip": null,
+  "county": "Island",
+  "county_inferred": false,
+  "service_area": [
+   "Island"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 321-1484",
+  "url": "https://mothermentors.org/parent-pantry",
+  "languages": [],
+  "hours": "2nd and 4th Saturday 9 a.m.-12 p.m.",
+  "eligibility_notes": "Free diapers, formula, wipes, clothing (preemie to 6T), shoes and baby essentials. No forms, no questions: stop by during open hours and take what you need.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Everything is free. No forms, no questions, just community caring for community.",
+     "url": "https://mothermentors.org/parent-pantry",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T17:38:13+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "Everything is free. No forms, no questions, just community caring for community.",
+     "url": "https://mothermentors.org/parent-pantry",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:13+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "walk_in",
+     "quote": "Stop by during open hours. Look around. Take what you need.",
+     "url": "https://mothermentors.org/parent-pantry",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:13+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "2nd and 4th Saturday 9 a.m.-12 p.m.",
+     "quote": "South Parent Pantry Open 9 am to 12 pm every 2nd & 4th Saturday. Refer to the calendar for upcoming dates. Located at 5476 Maxwelton Road, Langley",
+     "url": "https://mothermentors.org/parent-pantry",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:13+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "No ID needed",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 57,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Mother+Mentors+Parent+Pantry%2C+South+%28Langley%29+Langley+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Mother+Mentors+Parent+Pantry%2C+South+%28Langley%29&find_loc=Langley%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Mother+Mentors+Parent+Pantry%2C+South+%28Langley%29%22+Langley"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://mothermentors.org/parent-pantry",
+  "source_publisher": "Mother Mentors of Whidbey Island",
+  "source_record_id": null,
+  "source_url": "https://mothermentors.org/parent-pantry",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from mothermentors.org"
+ },
+ {
+  "id": "curated:1cf08f55a63b",
+  "name": "Mother Mentors Parent Pantry, North (Oak Harbor)",
+  "org": "Mother Mentors of Whidbey Island",
+  "sector": "nonprofit",
+  "service_tags": [
+   "diaper_bank",
+   "baby_supplies",
+   "free_store"
+  ],
+  "programs": [],
+  "address": "1148 SE 8th Avenue (Whidbey Presbyterian Church)",
+  "city": "Oak Harbor",
+  "state": "WA",
+  "zip": null,
+  "county": "Island",
+  "county_inferred": false,
+  "service_area": [
+   "Island"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 321-1484",
+  "url": "https://mothermentors.org/parent-pantry",
+  "languages": [],
+  "hours": "1st and 3rd Saturday 9 a.m.-12 p.m.",
+  "eligibility_notes": "Free diapers, formula, wipes, clothing (preemie to 6T), shoes and baby essentials. No forms, no questions: stop by during open hours and take what you need.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Everything is free. No forms, no questions, just community caring for community.",
+     "url": "https://mothermentors.org/parent-pantry",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T17:38:13+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "Everything is free. No forms, no questions, just community caring for community.",
+     "url": "https://mothermentors.org/parent-pantry",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:13+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "walk_in",
+     "quote": "Stop by during open hours. Look around. Take what you need.",
+     "url": "https://mothermentors.org/parent-pantry",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:13+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "1st and 3rd Saturday 9 a.m.-12 p.m.",
+     "quote": "North Parent Pantry Open from 9 am to 12 pm the 1st & and 3rd Saturday of every month. Located at Whidbey Presbyterian Church 1148 SE 8th Avenue, Oak Harbor",
+     "url": "https://mothermentors.org/parent-pantry",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:13+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "No ID needed",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 57,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Mother+Mentors+Parent+Pantry%2C+North+%28Oak+Harbor%29+Oak+Harbor+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Mother+Mentors+Parent+Pantry%2C+North+%28Oak+Harbor%29&find_loc=Oak+Harbor%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Mother+Mentors+Parent+Pantry%2C+North+%28Oak+Harbor%29%22+Oak+Harbor"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://mothermentors.org/parent-pantry",
+  "source_publisher": "Mother Mentors of Whidbey Island",
+  "source_record_id": null,
+  "source_url": "https://mothermentors.org/parent-pantry",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from mothermentors.org"
+ },
+ {
+  "id": "curated:fc2b36d3b7d3",
+  "name": "FISH Community Food Bank Diaper Bank (Ellensburg)",
+  "org": "FISH Community Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "diaper_bank",
+   "baby_supplies"
+  ],
+  "programs": [],
+  "address": "804 Elmview Rd.",
+  "city": "Ellensburg",
+  "state": "WA",
+  "zip": "98926",
+  "county": "Kittitas",
+  "county_inferred": false,
+  "service_area": [
+   "Kittitas"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 925-5990",
+  "url": "https://kvfish.org/diaper-bank/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Diapers and wipes for children under 3 (up to 2 packs of each a week; up to 3 for size 0-1). No income limits; families register with names and birthdates.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Any household with young children; no income limit; registration required",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "diaper_bank",
+     "quote": "Children under age 3: up to 2 packs of diapers and 2 packs of wipes per week",
+     "url": "https://kvfish.org/diaper-bank/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:13+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Any household with young children; no income limit; registration required",
+     "quote": "There are no income limits. Any household with young children is welcome to use the Diaper Bank.",
+     "url": "https://kvfish.org/diaper-bank/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T17:38:15+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=FISH+Community+Food+Bank+Diaper+Bank+%28Ellensburg%29+Ellensburg+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=FISH+Community+Food+Bank+Diaper+Bank+%28Ellensburg%29&find_loc=Ellensburg%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22FISH+Community+Food+Bank+Diaper+Bank+%28Ellensburg%29%22+Ellensburg"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://kvfish.org/diaper-bank/",
+  "source_publisher": "FISH Community Food Bank",
+  "source_record_id": null,
+  "source_url": "https://kvfish.org/diaper-bank/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from kvfish.org"
+ },
+ {
+  "id": "curated:f65a4c8063a4",
+  "name": "PREPARES pregnancy and parenting support (Catholic Charities Central Washington, Richland)",
+  "org": "Catholic Charities Serving Central Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "pregnant_postpartum_program",
+   "diaper_bank",
+   "baby_supplies"
+  ],
+  "programs": [],
+  "address": "2139 Van Giesen",
+  "city": "Richland",
+  "state": "WA",
+  "zip": null,
+  "county": "Benton",
+  "county_inferred": false,
+  "service_area": [
+   "Benton",
+   "Franklin"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 946-4645",
+  "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "PREPARES: free pregnancy and parenting support from pregnancy to a child's fifth birthday, open to all families regardless of faith. Trained volunteers (English and Spanish), PREPARES Bags of supplies including clothing and diapers, and free parent-child play groups.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "PREPARES is free and open to all families regardless of their faith.",
+     "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T17:38:18+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "Our trained volunteers walk alongside English/Spanish speaking families",
+     "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:18+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Richland%29+Richland+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Richland%29&find_loc=Richland%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Richland%29%22+Richland"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "source_publisher": "Catholic Charities Serving Central Washington",
+  "source_record_id": null,
+  "source_url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from catholiccharitiescw.org"
+ },
+ {
+  "id": "curated:5859c209653e",
+  "name": "PREPARES pregnancy and parenting support (Catholic Charities Central Washington, Yakima)",
+  "org": "Catholic Charities Serving Central Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "pregnant_postpartum_program",
+   "diaper_bank",
+   "baby_supplies"
+  ],
+  "programs": [],
+  "address": "5301 Tieton Drive",
+  "city": "Yakima",
+  "state": "WA",
+  "zip": null,
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima",
+   "Kittitas",
+   "Klickitat"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 965-7100",
+  "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "PREPARES: free pregnancy and parenting support from pregnancy to a child's fifth birthday, open to all families regardless of faith. Trained volunteers (English and Spanish), PREPARES Bags of supplies including clothing and diapers, and free parent-child play groups.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "PREPARES is free and open to all families regardless of their faith.",
+     "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T17:38:18+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "Our trained volunteers walk alongside English/Spanish speaking families",
+     "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:18+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Yakima%29+Yakima+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Yakima%29&find_loc=Yakima%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Yakima%29%22+Yakima"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "source_publisher": "Catholic Charities Serving Central Washington",
+  "source_record_id": null,
+  "source_url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from catholiccharitiescw.org"
+ },
+ {
+  "id": "curated:a8c51ae26803",
+  "name": "PREPARES pregnancy and parenting support (Catholic Charities Central Washington, Moses Lake)",
+  "org": "Catholic Charities Serving Central Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "pregnant_postpartum_program",
+   "diaper_bank",
+   "baby_supplies"
+  ],
+  "programs": [],
+  "address": "524 E 3rd Ave",
+  "city": "Moses Lake",
+  "state": "WA",
+  "zip": null,
+  "county": "Grant",
+  "county_inferred": false,
+  "service_area": [
+   "Grant"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 436-7015",
+  "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "PREPARES: free pregnancy and parenting support from pregnancy to a child's fifth birthday, open to all families regardless of faith. Trained volunteers (English and Spanish), PREPARES Bags of supplies including clothing and diapers, and free parent-child play groups.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "PREPARES is free and open to all families regardless of their faith.",
+     "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T17:38:18+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "Our trained volunteers walk alongside English/Spanish speaking families",
+     "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:18+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Moses+Lake%29+Moses+Lake+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Moses+Lake%29&find_loc=Moses+Lake%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Moses+Lake%29%22+Moses+Lake"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "source_publisher": "Catholic Charities Serving Central Washington",
+  "source_record_id": null,
+  "source_url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from catholiccharitiescw.org"
+ },
+ {
+  "id": "curated:db1ded73a477",
+  "name": "PREPARES pregnancy and parenting support (Catholic Charities Central Washington, Wenatchee)",
+  "org": "Catholic Charities Serving Central Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "pregnant_postpartum_program",
+   "diaper_bank",
+   "baby_supplies"
+  ],
+  "programs": [],
+  "address": "145 S Worthen Street",
+  "city": "Wenatchee",
+  "state": "WA",
+  "zip": null,
+  "county": "Chelan",
+  "county_inferred": false,
+  "service_area": [
+   "Chelan",
+   "Douglas"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 662-6761",
+  "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "PREPARES: free pregnancy and parenting support from pregnancy to a child's fifth birthday, open to all families regardless of faith. Trained volunteers (English and Spanish), PREPARES Bags of supplies including clothing and diapers, and free parent-child play groups.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "PREPARES is free and open to all families regardless of their faith.",
+     "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T17:38:18+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "Our trained volunteers walk alongside English/Spanish speaking families",
+     "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:18+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Wenatchee%29+Wenatchee+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Wenatchee%29&find_loc=Wenatchee%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22PREPARES+pregnancy+and+parenting+support+%28Catholic+Charities+Central+Washington%2C+Wenatchee%29%22+Wenatchee"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "source_publisher": "Catholic Charities Serving Central Washington",
+  "source_record_id": null,
+  "source_url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from catholiccharitiescw.org"
+ },
+ {
+  "id": "curated:b29318b82baa",
+  "name": "Hope Plaza food and diaper bank (Shelton)",
+  "org": "Hope Plaza",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "1900 King St",
+  "city": "Shelton",
+  "state": "WA",
+  "zip": null,
+  "county": "Mason",
+  "county_inferred": false,
+  "service_area": [
+   "Mason"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 358-6105",
+  "url": "https://www.hope-plaza.org/",
+  "languages": [],
+  "hours": "3rd Thursday 4-6 p.m.",
+  "eligibility_notes": "Food and diaper bank, listed by Mason County Public Health. Open the third Thursday of the month.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "3rd Thursday 4-6 p.m.",
+     "quote": "Hope Plaza 1900 King St, Shelton, WA (360) 358-6105 Every 3rd Thursday, 4 pm - 6 pm www.hope-plaza.org Food and diaper bank",
+     "url": "https://www.healthymasoncounty.com/community_health/community_resources/other_support_resources/food_banks.php",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:27+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Evening or weekend hours"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Hope+Plaza+food+and+diaper+bank+%28Shelton%29+Shelton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Hope+Plaza+food+and+diaper+bank+%28Shelton%29&find_loc=Shelton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Hope+Plaza+food+and+diaper+bank+%28Shelton%29%22+Shelton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.healthymasoncounty.com/community_health/community_resources/other_support_resources/food_banks.php",
+  "source_publisher": "Mason County Public Health",
+  "source_record_id": null,
+  "source_url": "https://www.healthymasoncounty.com/community_health/community_resources/other_support_resources/food_banks.php",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Mason County government public page (facts)"
+ },
+ {
+  "id": "curated:17ed97e4aeb1",
+  "name": "Babies In Need diaper bank (Vancouver)",
+  "org": "Babies In Need",
+  "sector": "nonprofit",
+  "service_tags": [
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "2206 NW 99th Street (All Saints Episcopal Church)",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": "98665",
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark",
+   "Skamania",
+   "Cowlitz",
+   "Klickitat"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 573-8106",
+  "url": "https://www.babiesinneed.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "All-volunteer diaper bank: diapers for children of all ages in Southwest Washington, picked up on Diaper Days. Call for an appointment first; a friend can pick up for you.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "diaper_bank",
+     "quote": "We provide diapers for children of all ages in SW Washington.",
+     "url": "https://www.babiesinneed.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:27+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "for an appointment, then she or a friend can pick up her child",
+     "url": "https://www.babiesinneed.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:31+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Babies+In+Need+diaper+bank+%28Vancouver%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Babies+In+Need+diaper+bank+%28Vancouver%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Babies+In+Need+diaper+bank+%28Vancouver%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.babiesinneed.org/",
+  "source_publisher": "Babies In Need",
+  "source_record_id": null,
+  "source_url": "https://www.babiesinneed.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from babiesinneed.org"
+ },
+ {
+  "id": "curated:13514ddc534e",
+  "name": "CCS Farmworker Center (Mount Vernon)",
+  "org": "Catholic Community Services of Western Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "baby_supplies",
+   "diaper_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "2727 East College Way",
+  "city": "Mount Vernon",
+  "state": "WA",
+  "zip": "98273",
+  "county": "Skagit",
+  "county_inferred": false,
+  "service_area": [
+   "Skagit"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 424-8655",
+  "url": "https://ccsww.org/services/farmworker-center/",
+  "languages": [
+   "Spanish",
+   "Mixteco",
+   "Spanish;Mixteco"
+  ],
+  "hours": null,
+  "eligibility_notes": "Welcoming place for Skagit Valley Indigenous and Latinx farmworker families: baby baskets and baby showers for new parents, diapers at the Immaculate Conception Church distribution in Mount Vernon (call the center for details), resource and legal referrals. Staff speak English, Spanish and Mixteco.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "Indigenous and Latinx farmworker families"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "baby_supplies",
+     "quote": "Baby baskets and baby showers for new parents",
+     "url": "https://ccsww.org/services/farmworker-center/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:31+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers for babies at Immaculate Conception Church (Mount Vernon) distribution. Please call Farmworker Center for more information.",
+     "url": "https://ccsww.org/services/farmworker-center/",
+     "confidence": "medium",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T17:38:34+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish;Mixteco",
+     "quote": "Farmworker Center staff speak English, Spanish and Mixteco",
+     "url": "https://ccsww.org/services/farmworker-center/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:34+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": "Indigenous and Latinx farmworker families",
+     "quote": "The CCS Farmworker Center provides a welcoming place for Skagit Valley Indigenous/Latinx families",
+     "url": "https://ccsww.org/services/farmworker-center/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T17:38:34+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CCS+Farmworker+Center+%28Mount+Vernon%29+Mount+Vernon+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CCS+Farmworker+Center+%28Mount+Vernon%29&find_loc=Mount+Vernon%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CCS+Farmworker+Center+%28Mount+Vernon%29%22+Mount+Vernon"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ccsww.org/services/farmworker-center/",
+  "source_publisher": "Catholic Community Services of Western Washington",
+  "source_record_id": null,
+  "source_url": "https://ccsww.org/services/farmworker-center/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ccsww.org"
+ },
+ {
+  "id": "curated:ceb320c971f0",
+  "name": "Lewis County Diaper Bank (Cooks Hill Community Church)",
+  "org": "Cooks Hill Community Church",
+  "sector": "nonprofit",
+  "service_tags": [
+   "diaper_bank",
+   "baby_supplies"
+  ],
+  "programs": [],
+  "address": "2400 Cooks Hill Rd",
+  "city": "Centralia",
+  "state": "WA",
+  "zip": "98531",
+  "county": "Lewis",
+  "county_inferred": false,
+  "service_area": [
+   "Lewis"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 736-6133",
+  "url": "https://www.cookshillcc.org/diapers",
+  "languages": [],
+  "hours": "Thursdays 9 a.m.-12 p.m.",
+  "eligibility_notes": "Free diapers for Lewis County residents: a 3-day supply of diapers and one package of wipes each month per diaper-wearing child, refilled every 30 days with a voucher. First visit: bring your ID and proof of relationship to the child (birth certificate or health insurance card).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Lewis+County+Diaper+Bank+%28Cooks+Hill+Community+Church%29+Centralia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Lewis+County+Diaper+Bank+%28Cooks+Hill+Community+Church%29&find_loc=Centralia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Lewis+County+Diaper+Bank+%28Cooks+Hill+Community+Church%29%22+Centralia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.cookshillcc.org/diapers",
+  "source_publisher": "Cooks Hill Community Church",
+  "source_record_id": null,
+  "source_url": "https://www.cookshillcc.org/diapers",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from cookshillcc.org and lcmaternity.org"
  }
 ]

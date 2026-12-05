@@ -100,46 +100,48 @@
     "score": 150.0
    },
    {
-    "service_id": "dcyf_strengthening_families:52b2dd1b8149",
-    "name": "Open Arms Perinatal Services - Outreach doula home visiting",
-    "org": "Open Arms Perinatal Services",
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support; free",
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support",
     "needs_met": [
-     "pregnancy_and_parenting_support"
+     "emotional_support"
     ],
     "needs_met_directly": [
-     "pregnancy_and_parenting_support"
+     "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [],
+    "programs": [
+     "perinatal_support_wa: likely_fit"
+    ],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "home_visit"
+     "phone"
     ],
     "address": null,
-    "phone": null,
-    "url": "https://www.openarmsps.org/",
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
     "hours": null,
     "access_mode": null,
-    "cost": "free",
+    "cost": null,
     "access_badges": [
-     "Free or sliding fee"
+     "Can start by phone"
     ],
     "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
-    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
-    "score": 146.4
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 151.4
    }
   ],
   "excluded": [
@@ -548,7 +550,7 @@
     ]
    }
   ],
-  "n_candidates": 192,
+  "n_candidates": 194,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -715,7 +717,7 @@
     ]
    }
   ],
-  "n_candidates": 127,
+  "n_candidates": 128,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2023,7 +2025,7 @@
     ]
    }
   ],
-  "n_candidates": 1383,
+  "n_candidates": 1385,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -2658,11 +2660,11 @@
     "score": 156.2
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:0d2cd090c3aa",
+    "name": "NAMI Pierce County support groups and classes",
+    "org": "NAMI Pierce County",
     "sector": "nonprofit",
-    "why": "your answers suggest emotional support",
+    "why": "your answers suggest emotional support; free",
     "needs_met": [
      "emotional_support"
     ],
@@ -2670,36 +2672,36 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "programs": [],
+    "distance_km": 4.6,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
+     "virtual",
+     "in_person",
      "phone"
     ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "address": "3569 East Roosevelt Avenue, Tacoma",
+    "phone": "(253) 677-6629",
+    "url": "http://www.namipierce.org",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 101.4
+    "source_url": "http://www.namipierce.org",
+    "source_name": "Hand-checked entry from http://www.namipierce.org",
+    "score": 114.5
    }
   ],
   "excluded": [
@@ -2722,7 +2724,7 @@
     ]
    }
   ],
-  "n_candidates": 819,
+  "n_candidates": 820,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2909,7 +2911,7 @@
     ]
    }
   ],
-  "n_candidates": 41,
+  "n_candidates": 42,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3295,9 +3297,9 @@
     "score": 217.3
    },
    {
-    "service_id": "curated:56c5e70027df",
-    "name": "Diaper Bank of Skagit County",
-    "org": "United Way of Skagit County",
+    "service_id": "curated:13514ddc534e",
+    "name": "CCS Farmworker Center (Mount Vernon)",
+    "org": "Catholic Community Services of Western Washington",
     "sector": "nonprofit",
     "why": "you asked for help with baby supplies",
     "needs_met": [
@@ -3308,30 +3310,34 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 10.2,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Sedro-Woolley",
-    "phone": "(360) 755-9521",
-    "url": "https://www.unitedwayskagit.org/diaper-bank-of-skagit-county",
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person",
+     "phone"
+    ],
+    "address": "2727 East College Way, Mount Vernon",
+    "phone": "(360) 424-8655",
+    "url": "https://ccsww.org/services/farmworker-center/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.unitedwayskagit.org/diaper-bank-of-skagit-county",
-    "source_name": "Hand-checked entry from https://www.unitedwayskagit.org/diaper-bank-of-skagit-county",
-    "score": 134.7
+    "source_url": "https://ccsww.org/services/farmworker-center/",
+    "source_name": "Hand-checked entry from https://ccsww.org/services/farmworker-center/",
+    "score": 151.4
    },
    {
     "service_id": "dshs_cso:576c284c9e90",
@@ -3385,7 +3391,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 175,
+  "n_candidates": 176,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3540,7 +3546,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 197,
+  "n_candidates": 198,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3701,7 +3707,7 @@
     ]
    }
   ],
-  "n_candidates": 129,
+  "n_candidates": 130,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4396,7 +4402,7 @@
     ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 116.4
+    "score": 126.4
    }
   ],
   "excluded": [
@@ -4427,7 +4433,7 @@
     ]
    }
   ],
-  "n_candidates": 44,
+  "n_candidates": 45,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5618,7 +5624,7 @@
     ]
    }
   ],
-  "n_candidates": 194,
+  "n_candidates": 195,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6585,7 +6591,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 640,
+  "n_candidates": 641,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8015,7 +8021,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 121,
+  "n_candidates": 122,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8235,6 +8241,51 @@
     "score": 165.2
    },
    {
+    "service_id": "curated:db1ded73a477",
+    "name": "PREPARES pregnancy and parenting support (Catholic Charities Central Washington, Wenatchee)",
+    "org": "Catholic Charities Serving Central Washington",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; free",
+    "needs_met": [
+     "baby_supplies",
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "baby_supplies",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.1,
+    "distance_precision": "city",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person",
+     "phone"
+    ],
+    "address": "145 S Worthen Street, Wenatchee",
+    "phone": "(509) 662-6761",
+    "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+    "source_name": "Hand-checked entry from https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+    "score": 157.7
+   },
+   {
     "service_id": "dcyf_child_care:1703183",
     "name": "Chelan Douglas Child Services Association Org",
     "org": "Chelan Douglas Child Services Association Methow Site",
@@ -8276,48 +8327,6 @@
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 150.0
-   },
-   {
-    "service_id": "curated:db3ed8e1a6ff",
-    "name": "Parent Trust Family Help Line",
-    "org": "Parent Trust for Washington Children",
-    "sector": "nonprofit",
-    "why": "you asked for help with pregnancy and parenting support",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "needs_met_directly": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(800) 932-4673",
-    "url": "https://parenttrust.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://parenttrust.org/",
-    "source_name": "Hand-checked entry from https://parenttrust.org/",
-    "score": 141.4
    }
   ],
   "excluded": [
@@ -8371,7 +8380,7 @@
     ]
    }
   ],
-  "n_candidates": 63,
+  "n_candidates": 64,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -8707,11 +8716,11 @@
   ],
   "top": [
    {
-    "service_id": "curated:f42effcdafa9",
-    "name": "St. Vincent Center Food Bank and Resource Center",
+    "service_id": "curated:5859c209653e",
+    "name": "PREPARES pregnancy and parenting support (Catholic Charities Central Washington, Yakima)",
     "org": "Catholic Charities Serving Central Washington",
     "sector": "nonprofit",
-    "why": "you asked for help with baby supplies",
+    "why": "you asked for help with baby supplies; free",
     "needs_met": [
      "baby_supplies"
     ],
@@ -8720,40 +8729,41 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 6.6,
-    "distance_precision": "zip",
+    "distance_km": 3.4,
+    "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
     "modality": [
-     "in_person"
+     "in_person",
+     "phone"
     ],
-    "address": "2629 Main Street, Union Gap",
-    "phone": null,
-    "url": "https://catholiccharitiescw.org/st-vincent",
-    "hours": "Food bank: Tuesday and Friday 8am-11am. Store: Monday-Saturday 9am-7pm. Hours may vary on holidays.",
+    "address": "5301 Tieton Drive, Yakima",
+    "phone": "(509) 965-7100",
+    "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+    "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
-     "Evening or weekend hours"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "no_waitlist",
-     "phone_option"
+     "evening_weekend",
+     "no_waitlist"
     ],
-    "source_url": "https://catholiccharitiescw.org/st-vincent",
-    "source_name": "Hand-checked entry from https://catholiccharitiescw.org/st-vincent",
-    "score": 141.5
+    "source_url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+    "source_name": "Hand-checked entry from https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+    "score": 152.8
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:d584dc09c3d6",
+    "name": "NAMI Yakima support groups and classes",
+    "org": "NAMI Yakima",
     "sector": "nonprofit",
-    "why": "your answers suggest emotional support",
+    "why": "your answers suggest emotional support; free",
     "needs_met": [
      "emotional_support"
     ],
@@ -8761,36 +8771,36 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "programs": [],
+    "distance_km": 3.4,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
+     "virtual",
+     "in_person",
      "phone"
     ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "address": "Yakima",
+    "phone": "(509) 453-8229",
+    "url": "http://www.namiyakima.org",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 101.4
+    "source_url": "http://www.namiyakima.org",
+    "source_name": "Hand-checked entry from http://www.namiyakima.org",
+    "score": 112.8
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-005555",
@@ -8876,7 +8886,7 @@
     ]
    }
   ],
-  "n_candidates": 59,
+  "n_candidates": 61,
   "unmet_needs": [
    "housing"
   ],
@@ -9037,7 +9047,7 @@
     ]
    }
   ],
-  "n_candidates": 1018,
+  "n_candidates": 1019,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9222,11 +9232,11 @@
   ],
   "top": [
    {
-    "service_id": "curated:ae6be5b3e495",
-    "name": "Families of Color Seattle (FOCS) parent groups",
-    "org": "Families of Color Seattle",
-    "sector": "nonprofit",
-    "why": "you asked for help with pregnancy and parenting support",
+    "service_id": "curated:9e5247842b88",
+    "name": "THS Pregnant & Parenting Program (P3)",
+    "org": "Therapeutic Health Services",
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support; sliding fee",
     "needs_met": [
      "emotional_support",
      "pregnancy_and_parenting_support"
@@ -9237,30 +9247,33 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 0.9,
-    "distance_precision": "city",
+    "distance_km": 8.8,
+    "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Seattle",
+    "modality": [
+     "in_person"
+    ],
+    "address": "5802 Rainier Avenue South, Seattle",
     "phone": null,
-    "url": "https://www.focseattle.org/",
+    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.focseattle.org/",
-    "source_name": "Hand-checked entry from https://www.focseattle.org/",
-    "score": 208.2
+    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "score": 208.8
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-004690",
@@ -9374,7 +9387,7 @@
     ]
    }
   ],
-  "n_candidates": 1378,
+  "n_candidates": 1380,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -9693,6 +9706,50 @@
   "needs_screened": [],
   "top": [
    {
+    "service_id": "curated:0d2cd090c3aa",
+    "name": "NAMI Pierce County support groups and classes",
+    "org": "NAMI Pierce County",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 5.6,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "virtual",
+     "in_person",
+     "phone"
+    ],
+    "address": "3569 East Roosevelt Avenue, Tacoma",
+    "phone": "(253) 677-6629",
+    "url": "http://www.namipierce.org",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "http://www.namipierce.org",
+    "source_name": "Hand-checked entry from http://www.namipierce.org",
+    "score": 149.5
+   },
+   {
     "service_id": "dcyf_strengthening_families:52b2dd1b8149",
     "name": "Open Arms Perinatal Services - Outreach doula home visiting",
     "org": "Open Arms Perinatal Services",
@@ -9733,50 +9790,6 @@
     "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
     "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
     "score": 146.4
-   },
-   {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 141.4
    },
    {
     "service_id": "nppes_perinatal:1447198445",
@@ -9846,7 +9859,7 @@
     ]
    }
   ],
-  "n_candidates": 88,
+  "n_candidates": 89,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9915,6 +9928,51 @@
     "score": 165.8
    },
    {
+    "service_id": "curated:f65a4c8063a4",
+    "name": "PREPARES pregnancy and parenting support (Catholic Charities Central Washington, Richland)",
+    "org": "Catholic Charities Serving Central Washington",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
+    "needs_met": [
+     "baby_supplies",
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "baby_supplies",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 11.9,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person",
+     "phone"
+    ],
+    "address": "2139 Van Giesen, Richland",
+    "phone": "(509) 946-4645",
+    "url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+    "source_name": "Hand-checked entry from https://catholiccharitiescw.org/services/prepares-pregnancy-and-parenting-support",
+    "score": 140.1
+   },
+   {
     "service_id": "statewide_lines:6e8e5d662284",
     "name": "Paid Family and Medical Leave customer care",
     "org": "WA Employment Security Department",
@@ -9960,54 +10018,12 @@
     "source_url": "https://paidleave.wa.gov/get-help/",
     "source_name": "Hand-checked entry from https://paidleave.wa.gov/get-help/",
     "score": 137.9
-   },
-   {
-    "service_id": "curated:ffe30c4db870",
-    "name": "Informing Families (guides for families and self-advocates)",
-    "org": "Informing Families",
-    "sector": "nonprofit",
-    "why": "your answers suggest disability support; free",
-    "needs_met": [
-     "disability_support"
-    ],
-    "needs_met_directly": [
-     "disability_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "virtual"
-    ],
-    "address": null,
-    "phone": null,
-    "url": "https://informingfamilies.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://informingfamilies.org/",
-    "source_name": "Hand-checked entry from https://informingfamilies.org/",
-    "score": 107.9
    }
   ],
   "excluded": [],
-  "n_candidates": 127,
+  "n_candidates": 128,
   "unmet_needs": [
-   "baby_supplies"
+   "disability_support"
   ],
   "no_eligible_site": []
  },
@@ -10259,7 +10275,7 @@
     ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 101.4
+    "score": 111.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-000985",
@@ -10321,7 +10337,7 @@
     ]
    }
   ],
-  "n_candidates": 278,
+  "n_candidates": 279,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10473,7 +10489,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 147,
+  "n_candidates": 148,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10832,7 +10848,7 @@
     ]
    }
   ],
-  "n_candidates": 147,
+  "n_candidates": 148,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11393,7 +11409,7 @@
     ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 101.4
+    "score": 111.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-001599",
@@ -11487,7 +11503,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 71,
+  "n_candidates": 72,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12815,7 +12831,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 71,
+  "n_candidates": 72,
   "unmet_needs": [
    "food"
   ],
@@ -12987,7 +13003,7 @@
     ]
    }
   ],
-  "n_candidates": 204,
+  "n_candidates": 205,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13136,7 +13152,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 154,
+  "n_candidates": 155,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13623,7 +13639,7 @@
     ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 101.4
+    "score": 111.4
    }
   ],
   "excluded": [
@@ -13637,7 +13653,7 @@
     ]
    }
   ],
-  "n_candidates": 1405,
+  "n_candidates": 1407,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13817,7 +13833,7 @@
     ]
    }
   ],
-  "n_candidates": 204,
+  "n_candidates": 205,
   "unmet_needs": [
    "baby_supplies"
   ],
@@ -13968,11 +13984,11 @@
     ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 101.4
+    "score": 111.4
    }
   ],
   "excluded": [],
-  "n_candidates": 46,
+  "n_candidates": 47,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14125,7 +14141,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 148,
+  "n_candidates": 149,
   "unmet_needs": [
    "transportation"
   ],
@@ -14308,7 +14324,7 @@
     ]
    }
   ],
-  "n_candidates": 125,
+  "n_candidates": 126,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14637,7 +14653,7 @@
     ]
    }
   ],
-  "n_candidates": 111,
+  "n_candidates": 112,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15539,7 +15555,7 @@
     ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 141.4
+    "score": 151.4
    },
    {
     "service_id": "doh_wic_clinics:108",
