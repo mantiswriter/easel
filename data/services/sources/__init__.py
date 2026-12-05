@@ -49,6 +49,37 @@ REJECTED = [
      "url": "https://crisisconnections.org/wp-content/uploads/2026/04/ESB-Seattle-Food-Services_Q2_2026_DESKTOP-PRINT.pdf",
      "reason": "Current (Q2 2026) and useful, but Crisis Connections runs King County 2-1-1 and the brochure gives no "
                "source or reuse terms, so it may be 211-derived. Link out for navigators; do not import."},
+    {"name": "OIC of Washington diaper bank (Henry Beauchamp Community Center, Yakima)", "url": "https://www.oicofwa.org/",
+     "reason": "Listed in 211 and directory sites, but oicofwa.org itself does not describe a diaper bank, its hours or rules "
+               "(checked 2026-12-04). OIC's own food bank page is used instead. Add when OIC's site lists it."},
+    {"name": "OIC 'Food Banks in the Yakima and Lower Valley' flyer (PDF)", "url": "https://www.oicofwa.org/programs/support/nutrition/",
+     "reason": "Pending lead: OIC supplies these pantries and links the flyer from its nutrition page. Not imported; each "
+               "pantry should be checked on its own site (most small pantries have none)."},
+    {"name": "Triumph Treatment Services (Yakima) diaper bank", "url": "https://triumphtx.org/",
+     "reason": "Only directories list a Triumph diaper bank; triumphtx.org mentions diapers only as a donation need. Not listed."},
+    {"name": "Camp Hope / Transform Yakima Together; Sunrise Outreach Center; Northwest Community Action Center", "url": "",
+     "reason": "No official site reachable under the names tried (2026-12-04); facts only from 211 and directories. Pending."},
+    {"name": "Seattle food bank sites without usable details on their own pages", "url": "https://svdpseattle.org/get-help/food-bank/",
+     "reason": "Evidence pass 2026-12-04: St. Vincent de Paul Seattle refused automated reads (HTTP 511); Blessed Sacrament "
+               "outreach page 404; Salvation Army Greenwood loads hours by script; First AME and Cultivate South Park pages give "
+               "no pantry details; SODO Community Market sits on northwestharvest.org, whose terms forbid automated collection "
+               "(pages fetched by mistake were discarded unused). Rows kept; hidden characteristics left unknown."},
+    {"name": "Emerald City Resource Guide (Real Change)", "url": "https://www.emeraldcityresourceguide.org/",
+     "reason": "Current (8th ed., June 2026) and useful, but no reuse terms or export, and Real Change has said King "
+               "County 2-1-1 helped identify its listings, so bulk import could carry 211 data. Link out; use it only to "
+               "discover orgs, then add each from its own site. To import, ask Real Change for permission."},
+    {"name": "Emerald City guide orgs added without a stated sector", "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+     "reason": "THS Pregnant & Parenting Program, New Traditions, Consejo, New Beginnings, St. Stephen Housing and Northwest "
+               "Justice Project (CLEAR line) were added from their own sites on 2026-12-05, but none of the pages read says "
+               "who runs them, so sector is left blank."},
+    {"name": "Emerald City guide orgs not added", "url": "https://www.emeraldcityresourceguide.org/",
+     "reason": "Discovery pass 2026-12-04. Already in the data: Refugee Women's Alliance, Neighborhood House (Head Start sites), "
+               "Odessa Brown WIC; Catholic Community Services family page lists no pregnancy/parenting program. Not for "
+               "families: Hospitality House and Sophia Way (single adult women), Teen Feed (unaccompanied youth), You Grow Girl "
+               "(youth 11-25). Closed or not yet open: Gifts of Hope (holiday window over), KCBA family law clinics (closed to "
+               "applications until early 2027), Filipino Community Village 2 housing (being built). No direct intake: LIHI and "
+               "Compass family housing (via Coordinated Entry or no intake info). Unreadable: The NW Network (robots.txt "
+               "disallows), CISC and Tukwila Pantry (no readable text), UW Medicine maternity page (fetch failed)."},
     {"name": "PantryMap (UW research map of community fridges and micro-pantries)", "url": "https://www.pantrymap.org/map",
      "reason": "Official and current (UW researchers, KUOW May 2026), but no export, API or reuse terms, and many "
                "micro-pantries sit at private homes; it also lists a site on the Port Madison Reservation (tribal, link-only). "

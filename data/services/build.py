@@ -32,13 +32,16 @@ sys.path.insert(0, str(HERE))
 
 from lib.common import OUT_DIR, RAW_DIR, WA_COUNTIES, now_iso, review_links  # noqa: E402
 from lib import referrals as referrals_lib  # noqa: E402
+from lib import burden as burden_lib  # noqa: E402
+from lib import evidence as evidence_lib  # noqa: E402
 from lib.enrich import enrich  # noqa: E402
 from lib.schema import FIELDS, make_record  # noqa: E402
 from lib.taxonomy import PROGRAM_IDS, PROGRAM_RELATIONS, SERVICE_TAGS  # noqa: E402
 from lib.validate import find_possible_duplicates, infer_counties, validate  # noqa: E402
 from sources import ORDER, REJECTED  # noqa: E402
 
-LIST_FIELDS = ("service_tags", "service_area", "languages", "modality", "fit_tags", "culturally_specific_for")
+LIST_FIELDS = ("service_tags", "service_area", "languages", "modality", "fit_tags", "culturally_specific_for",
+               "populations_served", "access_badges")
 
 
 def load_sources(only=None):
@@ -83,7 +86,7 @@ def write_sqlite(path, records, issues, dups, sources, info, referrals=()):
         UNION
         SELECT c.county AS for_county, s.* FROM services s JOIN service_areas a ON a.service_id = s.id
         CROSS JOIN counties c WHERE a.area = 'statewide';
-    """ % ", ".join(f"{c} {'REAL' if FIELDS[c][0] == 'float' else 'TEXT'}" for c in cols))
+    """ % ", ".join(f"{c} {'REAL' if FIELDS[c][0] == 'float' else 'INTEGER' if FIELDS[c][0] == 'int' else 'TEXT'}" for c in cols))
     for r in records:
         row = []
         for c in cols:
@@ -127,7 +130,7 @@ def write_csv(path, records):
             for k in LIST_FIELDS:
                 row[k] = ";".join(r[k])
             row["programs"] = ";".join(f"{p['program_id']}:{p['relation']}" for p in r["programs"])
-            for k in ("attributes", "review_links"):
+            for k in ("attributes", "review_links", "evidence", "burden_inputs"):
                 row[k] = json.dumps(r[k], ensure_ascii=False, sort_keys=True)
             w.writerow(row)
 
@@ -164,6 +167,8 @@ def main(argv=None):
     ap.add_argument("--referrals", type=Path, default=None,
                     help="referral follow-up CSV (lib/referrals.py FIELDS); its feedback_note fills community_feedback. "
                          "The published build passes none, so no synthetic notes leak into real outputs")
+    ap.add_argument("--evidence", type=Path, default=HERE / "evidence" / "characteristics.jsonl",
+                    help="verified characteristic claims (see lib/evidence.py)")
     ap.add_argument("--reuse-out", action="store_true",
                     help="for a source with no raw cache, reuse its records from the previous out/services.json "
                          "(lets a machine without the raw downloads rebuild after a schema or curated change)")
@@ -201,9 +206,10 @@ def main(argv=None):
         except FileNotFoundError as e:
             if previous.get(name):
                 derived = ("sector", "review_links", "community_feedback", "modality", "access_basis", "cost",
-                           "accepts_apple_health")  # recomputed below
+                           "accepts_apple_health", "evidence", "access_badges", "burden_score", "burden_inputs",
+                           "populations_served", "eligibility_requirements")  # recomputed below
                 recs = [make_record(**{k: v for k, v in r.items() if k in FIELDS and k not in derived})
-                        for r in previous[name]]
+                        for r in map(evidence_lib.strip_applied, previous[name])]
                 meta["build_status"] = "reused previous build"
             else:
                 recs, meta["build_status"] = [], "no raw data"
@@ -227,6 +233,14 @@ def main(argv=None):
     fb = referrals_lib.feedback_by_service(refs)
     for r in records:
         r["community_feedback"] = r.get("community_feedback") or fb.get(r["id"])
+
+    COVER = ("cost", "access_mode", "id_required", "languages", "populations_served", "eligibility_requirements",
+             "hours", "fit_tags", "waitlist_status")
+    cov_before = {f: sum(1 for r in records if r.get(f)) for f in COVER}
+    ev_report = evidence_lib.apply(records, evidence_lib.load(a.evidence))
+    cov_after = {f: sum(1 for r in records if r.get(f)) for f in COVER}
+    for r in records:
+        burden_lib.apply(r)
 
     infer_counties(records)
     kept, issues = validate(records)
@@ -257,6 +271,11 @@ def main(argv=None):
         "field_coverage": {f: sum(1 for r in kept if r.get(f)) for f in
                            ("lat", "languages", "hours", "modality", "fit_tags", "access_mode", "cost", "id_required",
                             "transit_access", "waitlist_status", "accepts_apple_health", "community_feedback")},
+        "evidence": {**{k: v for k, v in ev_report.items() if k != "rejected"}, "rejected": ev_report["rejected"][:100],
+                     "rejected_count": len(ev_report["rejected"]),
+                     "coverage_before": cov_before, "coverage_after": cov_after},
+        "burden_score_mean": round(sum(r["burden_score"] for r in kept) / max(len(kept), 1), 1),
+        "badges": dict(Counter(b for r in kept for b in r["access_badges"]).most_common()),
         "referrals": {"rows": len(refs), "problems": ref_problems},
         "counties_covered": len({r["county"] for r in kept if r["county"]}),
         "errors": [i for i in issues if i["level"] == "error"][:200],

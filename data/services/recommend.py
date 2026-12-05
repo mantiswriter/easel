@@ -11,6 +11,7 @@ Deterministic and explainable: no LLM, no network. Program eligibility comes fro
           + eligibility     (eligible_now 30, likely_fit 15, open to anyone 20, eligible_later 10, unsure 5)
           + distance        (in person: up to 30, falling to 0 at the person's travel limit; phone lines: 20)
           + fit             (language spoken +15, LGBTQ+ affirming when wanted +20/+10, free or sliding fee +5)
+          + access          (burden_score / 10: confirmed easy-access signs; unknown earns nothing)
 
 Sites are excluded only when they are *clearly* ineligible: every program the site exists to deliver is
 `not_eligible` for this person (the engine's note and rule ids are carried through), or the site needs a
@@ -56,11 +57,12 @@ NEED_PROGRAMS = {
     "time_off_work": ["paid_family_leave"],
     "pregnancy_and_parenting_support": ["nurse_family_partnership", "first_steps", "early_head_start"],
     "child_health": ["cyshcn", "apple_health_kids"],
+    "safety": [],  # no program; met by advocacy sites below
 }
 # Service tags that meet a need without any program gate.
 NEED_TAGS = {
     "food": {"food_bank", "community_fridge", "meal_program"},
-    "baby_supplies": {"diaper_bank"},
+    "baby_supplies": {"diaper_bank", "baby_supplies"},
     "emotional_support": {"perinatal_mental_health", "peer_support"},
     "pregnancy_and_parenting_support": {"parenting_support", "prenatal_care", "midwife", "doula", "lactation",
                                         "birth_center", "pregnant_postpartum_program"},
@@ -68,8 +70,13 @@ NEED_TAGS = {
     "childcare": {"child_care_center", "infant_care"},
     "child_health": {"health_center", "primary_care"},
     "money": {"rent_utility_help"},
-    "housing": {"rent_utility_help"},
+    "housing": {"rent_utility_help", "emergency_shelter"},
+    "safety": {"domestic_violence", "sexual_assault"},
 }
+# Survivor services are suggested only when the person's own answers raise safety (never as a generic match).
+SENSITIVE_TAGS = {"domestic_violence", "sexual_assault"}
+# Treatment programs are suggested only when the person's answers mention substance use.
+SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program"}
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
 GATED_TAGS = {"wic_clinic": "wic", "nemt_broker": "apple_health_rides", "coordinated_entry": "housing_coordinated_entry",
@@ -98,9 +105,11 @@ class Places:
     """Approximate locations from our own data: mean coordinates of sites per ZIP and per county."""
 
     def __init__(self, services):
-        z, c = defaultdict(list), defaultdict(list)
+        z, c, t = defaultdict(list), defaultdict(list), defaultdict(list)
         for s in services:
             if s["lat"] is not None and s["lon"] is not None:
+                if s["city"]:
+                    t[s["city"].lower()].append((s["lat"], s["lon"]))
                 if s["zip"]:
                     z[s["zip"]].append((s["lat"], s["lon"]))
                 if s["county"]:
@@ -108,6 +117,7 @@ class Places:
         mean = lambda pts: (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))  # noqa: E731
         self.zip = {k: mean(v) for k, v in z.items()}
         self.county = {k: mean(v) for k, v in c.items()}
+        self.city = {k: mean(v) for k, v in t.items()}
 
     def of_person(self, zip_, county):
         if zip_ in self.zip:
@@ -119,6 +129,8 @@ class Places:
             return (s["lat"], s["lon"]), "exact"
         if s["zip"] in self.zip:
             return self.zip[s["zip"]], "zip"
+        if (s["city"] or "").lower() in self.city:
+            return self.city[s["city"].lower()], "city"
         if s["county"] in self.county:
             return self.county[s["county"]], "county"
         return None, None
@@ -133,6 +145,8 @@ def needs(p):
         screened.add("housing")
     if p.get("transport_barrier") == "yes":
         screened.add("transportation")
+    if "intimate_partner_violence" in lst(p.get("risk_factors")):
+        screened.add("safety")
     if p.get("child_special_health_needs") == "yes":
         screened.add("child_health")
     if "perinatal_mental_health" in lst(p.get("risk_factors")) or p.get("pregnancy_status") == "pregnancy_ended_no_birth":
@@ -163,6 +177,14 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     if tags == {"head_start"}:  # preschool for ages 3-5 only
         if not any(3 <= a <= 5 for a in (int(x) for x in lst(p.get("children_ages")) if x.isdigit())):
             return "skip", "Head Start preschool is for ages 3 to 5"
+    attrs = s.get("attributes") or {}
+    amin, amax, age = attrs.get("age_min"), attrs.get("age_max"), str(p.get("age") or "")
+    if (amin or amax) and age.isdigit() and ((amin and int(age) < amin) or (amax and int(age) > amax)):
+        return "skip", f"site serves ages {amin or 0}-{amax or 'up'} only"
+    if tags & SENSITIVE_TAGS and "safety" not in asked | screened:
+        return "skip", "survivor services are offered only when the person's answers point to a safety need"
+    if tags & SUD_TAGS and "substance_use" not in lst(p.get("risk_factors")):
+        return "skip", "substance use treatment is offered only when the person's answers mention substance use"
     linked = [(x["program_id"], x["relation"]) for x in s["programs"] if x["program_id"] in PREFIX]
     gated = [GATED_TAGS[t] for t in tags if t in GATED_TAGS]
     statuses = {pid: res[pid] for pid, _ in linked}
@@ -235,6 +257,7 @@ def recommend(p, services, places, top_n=3):
         if s["cost"] in ("free", "sliding_scale"):
             score += 5
             why.append("free" if s["cost"] == "free" else "sliding fee")
+        score += (s.get("burden_score") or 0) / 10
         cands.append({"s": s, "score": round(score, 1), "met": info["met"], "elig_label": info["elig_label"],
                       "statuses": info["statuses"], "screened": screened, "km": dist, "km_precision": prec, "why": why})
     cands.sort(key=lambda c: (-c["score"], c["km"] if c["km"] is not None else 999, c["s"]["name"]))
@@ -295,6 +318,9 @@ def _out(c, asked):
                           else "approximate (site has no map point)" if c["km_precision"] != "exact" else None),
         "modality": s["modality"], "address": ", ".join(x for x in (s["address"], s["city"]) if x) or None,
         "phone": s["phone"], "url": s["url"], "hours": s["hours"], "access_mode": s["access_mode"], "cost": s["cost"],
+        "access_badges": list(s.get("access_badges") or []) + [b for b in c["why"] if b.startswith("staff speak")],
+        "burden_score": s.get("burden_score"),
+        "access_unknown": [k for k, v in (s.get("burden_inputs") or {}).items() if v["value"] == "unknown"],
         "source_url": s["source_url"], "source_name": s["source_name"], "score": c["score"],
     }
 

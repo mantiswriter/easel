@@ -37,6 +37,15 @@ FIELDS = {
     "waitlist_status": ("str", False, "open / waitlist / closed, only from a dated source"),
     "accepts_apple_health": ("str", False, "yes when the source lists Medicaid/Apple Health as accepted payment"),
     "access_basis": ("str", False, "Where the access/cost/modality values come from (rule or page)"),
+    "populations_served": ("list[str]", False, "Who the org says it serves, in its own words (e.g. 'families with "
+                                               "children under 5'). From evidence/ claims only"),
+    "eligibility_requirements": ("str", False, "Requirements the org states (residency, income, referral...). From "
+                                               "evidence/ claims only"),
+    "evidence": ("dict", False, "field -> [{value, quote, url, confidence, needs_human_review}] for values that came "
+                                "from evidence/characteristics.jsonl; every quote was found verbatim on the page"),
+    "access_badges": ("list[str]", False, "Plain-language easy-access signs confirmed for this site (BADGES)"),
+    "burden_score": ("int", False, "0-100: share of access signs CONFIRMED easy. Unknown counts as not confirmed"),
+    "burden_inputs": ("dict", False, "factor -> 'yes' / 'no' / 'unknown', and what each was based on"),
     "review_links": ("dict", False, "Search links to public reviews {google_maps, yelp, reddit}. Links only: "
                                     "Google, Yelp and Reddit terms do not allow copying or storing review text or ratings"),
     "community_feedback": ("str", False, "Short feedback note we may reuse (e.g. from our own navigators), with who "
@@ -60,10 +69,13 @@ def make_record(**kw) -> dict:
         raise KeyError(f"unknown record fields: {sorted(unknown)}")
     rec = {k: None for k in FIELDS}
     rec.update(kw)
-    for k in ("service_tags", "programs", "service_area", "languages", "modality", "fit_tags", "culturally_specific_for"):
+    for k in ("service_tags", "programs", "service_area", "languages", "modality", "fit_tags", "culturally_specific_for",
+              "populations_served", "access_badges"):
         rec[k] = rec[k] or []
     rec["attributes"] = rec["attributes"] or {}
     rec["review_links"] = rec["review_links"] or {}
+    rec["evidence"] = rec["evidence"] or {}
+    rec["burden_inputs"] = rec["burden_inputs"] or {}
     rec["state"] = rec["state"] or "WA"
     rec["county_inferred"] = bool(rec["county_inferred"])
     return rec
