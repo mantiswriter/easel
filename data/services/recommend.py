@@ -97,6 +97,9 @@ GATED_TAGS = {"wic_clinic": "wic", "paid_leave": "paid_family_leave", "phone_int
               "early_head_start": "early_head_start"}
 # Programs whose sites exist only to deliver them (First Steps MSS/ICM providers, Nurse-Family Partnership teams):
 # a site linked to one with relation "delivers" is excluded when the person is not eligible for it.
+PRIVATE_PRACTICE_TAGS = {"doula", "midwife", "lactation", "birth_center", "prenatal_care"}
+# WIC gives food and formula, not diapers: it meets baby_supplies only indirectly.
+INDIRECT_PROGRAM_NEEDS = {("wic", "baby_supplies")}
 # Programs that Apple Health pays for but that are not coverage themselves (support services for people already enrolled).
 COVERAGE_SUPPORT_ONLY = {"first_steps"}
 DELIVERY_ONLY_PROGRAMS = {"first_steps", "nurse_family_partnership"}
@@ -305,7 +308,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     for n in met:
         via_tag = NEED_TAGS.get(n, set()) & (tags - INDIRECT_TAGS - (MUTUAL_AID_INDIRECT_TAGS if "mutual_aid" in tags else set()))
         via_prog = any(pid in NEED_PROGRAMS[n] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
-                       and relation.get(pid, "delivers") not in INDIRECT_RELATIONS for pid in statuses)
+                       and relation.get(pid, "delivers") not in INDIRECT_RELATIONS
+                       and (pid, n) not in INDIRECT_PROGRAM_NEEDS for pid in statuses)
         if via_tag or via_prog:
             direct.append(n)
     best = max((STATUS_POINTS.get(v["status"], 0) for v in statuses.values()), default=0)
@@ -368,6 +372,11 @@ def recommend(p, services, places, top_n=3):
             score += 5
             why.append("free" if s["cost"] == "free" else "sliding fee")
         score += (s.get("burden_score") or 0) / 10
+        # For pregnancy and parenting support, prefer community programs (home visiting, First Steps, family resource
+        # centers, parent groups) over a private practice that bills for care and has no stated free or sliding fee.
+        if (info["met"] == ["pregnancy_and_parenting_support"] and set(s["service_tags"]) <= PRIVATE_PRACTICE_TAGS
+                and s["cost"] not in ("free", "sliding_scale")):
+            score -= 25
         cands.append({"s": s, "score": round(score, 1), "other": round(score - need_pts, 1), "met": info["met"], "direct": info["direct"], "elig_label": info["elig_label"],
                       "statuses": info["statuses"], "screened": screened, "km": dist, "km_precision": prec, "why": why})
     cands.sort(key=lambda c: (-c["score"], c["km"] if c["km"] is not None else 999, c["s"]["name"]))

@@ -268,6 +268,21 @@ class TestRecommend(unittest.TestCase):
         young = persona(help_wanted="emotional_support", children_ages="2")
         self.assertIn("prepares", [t["service_id"] for t in rc.recommend(young, services, places)["top"]])
 
+    def test_diapers_and_community_programs(self):
+        wic = site("wic2", ["wic_clinic"], programs=[prog("wic", "delivers")])
+        diapers = site("diapers", ["diaper_bank"], lat=47.62, lon=-122.33)
+        doula = site("doula_llc", ["doula"])
+        hv = site("home_visiting", ["parenting_support", "pregnant_postpartum_program"], lat=47.63, lon=-122.33, cost="free")
+        services = self.services + [wic, diapers, doula, hv]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="baby_supplies;food", WIC_status="eligible_now", children_ages="0"), services, places)
+        ids = [t["service_id"] for t in r["top"]]
+        self.assertIn("diapers", ids)  # WIC gives formula, not diapers
+        self.assertEqual(next(t for t in r["top"] if t["service_id"] == "wic2")["needs_met_directly"], ["food"])
+        r = rc.recommend(persona(help_wanted="pregnancy_and_parenting_support", pregnancy_status="pregnant"), services, places)
+        ids = [t["service_id"] for t in r["top"]]
+        self.assertLess(ids.index("home_visiting"), ids.index("doula_llc") if "doula_llc" in ids else 99)
+
     def test_treatment_only_with_substance_use(self):
         sud = site("sud", ["substance_use_treatment", "perinatal_mental_health"])
         services = self.services + [sud]
