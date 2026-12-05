@@ -34,7 +34,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 from lib import referrals as referrals_lib  # noqa: E402
-from lib.taxonomy import COMMUNITIES, COMMUNITY_OF_SOURCE_TEXT, expand_communities  # noqa: E402
+from lib.taxonomy import COMMUNITIES, COMMUNITY_OF_SOURCE_TEXT, DISABILITIES, expand_communities, site_disabilities  # noqa: E402
 
 # Engine program id -> column prefix in the persona results (PR 6, run 3).
 PREFIX = {
@@ -60,6 +60,7 @@ NEED_PROGRAMS = {
     "pregnancy_and_parenting_support": ["nurse_family_partnership", "first_steps", "early_head_start"],
     "child_health": ["cyshcn", "apple_health_kids"],
     "safety": [],  # no program; met by advocacy sites below
+    "disability_support": [],  # no program here; met by disability services (independent living, Parent to Parent, DDA)
 }
 # Service tags that meet a need without any program gate.
 NEED_TAGS = {
@@ -76,6 +77,7 @@ NEED_TAGS = {
     "housing": {"rent_utility_help", "emergency_shelter"},
     "safety": {"domestic_violence", "sexual_assault"},
     "transportation": {"transit_fare_help"},
+    "disability_support": {"disability_services"},
 }
 # Sites that deliver a program the engine links to several needs still serve only these needs (a LIHEAP agency
 # pays heating bills, it does not solve housing; Lifeline is a phone/internet discount, not utility help).
@@ -175,6 +177,8 @@ def needs(p):
         screened.add("child_health")
     if "perinatal_mental_health" in lst(p.get("risk_factors")) or p.get("pregnancy_status") == "pregnancy_ended_no_birth":
         screened.add("emotional_support")
+    if person_disabilities(p) or p.get("child_special_health_needs") == "yes":
+        screened.add("disability_support")
     return asked, screened - asked
 
 
@@ -278,6 +282,19 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
             return "skip", f"for families with a child under {lim['child_under']}"
     if lim.get("child_disability") and p.get("child_special_health_needs") != "yes":
         return "skip", "for parents of a child with a disability"
+    dis = site_disabilities(s.get("attributes"))
+    if dis:  # a disability-specific site (attributes.disabilities_served, in the source's words)
+        mine = person_disabilities(p)
+        attrs = s.get("attributes") or {}
+        if "any" in dis:
+            if attrs.get("disability_only") and not mine:
+                return "skip", "for people with a disability (offered when the person says they have one)"
+        else:
+            # The person's own answer, or a depression/anxiety screen for mental health groups (NAMI)
+            if "perinatal_mental_health" in lst(p.get("risk_factors")):
+                mine = mine | {"mental_health"}
+            if not dis & mine and not (attrs.get("serves_families") and p.get("child_special_health_needs") == "yes"):
+                return "skip", "for people with " + "; ".join(attrs.get("disabilities_served") or [])
     if lim.get("lgbtq_only") and p.get("lgbtq_affirming") != "required":
         return "skip", "for LGBTQIA+ people (offered when the person asks for LGBTQ+ affirming care)"
     if lim.get("homeless_only") and p.get("housing_status") not in HOMELESS | {"at_risk"}:
@@ -370,6 +387,9 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     return "candidate", {"met": sorted(met), "direct": sorted(direct), "elig": elig, "elig_label": elig_label, "statuses": statuses}
 
 
+# Optional `contact_preference` answer -> site modality (lib/taxonomy.py MODALITIES).
+CONTACT_MODALITY = {"call": "phone", "text_or_online": "virtual", "in_person": "in_person"}
+MODALITY_WORDS = {"phone": "phone", "virtual": "online", "in_person": "in person"}
 COMMUNITY_CHOICES = {k: v[0] for k, v in COMMUNITIES.items()}  # optional `community` answer (lib/taxonomy.py)
 
 
@@ -389,6 +409,18 @@ def person_communities(p):
     return expand_communities({x for x in v if x in COMMUNITIES})
 
 
+def person_disabilities(p):
+    """Disability codes the person chose on the optional `disability` question (plus Deaf if they chose the Deaf
+    community). Skipped, declined or none = empty. Never inferred from anything else."""
+    v = p.get("disability") or []
+    if isinstance(v, str):
+        v = [x.strip() for x in v.split(";") if x.strip()]
+    out = {x for x in v if x in DISABILITIES}
+    if "deaf" in person_communities(p):
+        out.add("deaf")
+    return out
+
+
 def recommend(p, services, places, top_n=3):
     res = {prog: program_result(p, prog) for prog in PREFIX}
     asked, screened = needs(p)
@@ -399,6 +431,7 @@ def recommend(p, services, places, top_n=3):
     lang = p.get("language") or "English"
     want_lgbtq = p.get("lgbtq_affirming") or "no_preference"
     want_comm = person_communities(p)
+    want_dis = person_disabilities(p)
     cands, excluded = [], defaultdict(lambda: {"sites": 0})
     for s in services:
         if not serves_area(s, p.get("county")):
@@ -442,6 +475,15 @@ def recommend(p, services, places, top_n=3):
         if comm:  # a preference: adds points, never removes a site and never lowers one that names no community
             score += 25
             why.append("run for your community (" + "; ".join(s["culturally_specific_for"]) + ")")
+        sdis = site_disabilities(s.get("attributes"))
+        pref = bool(comm) + bool(want_dis and sdis & want_dis)  # how many of the person's preferences it matches
+        if want_dis and sdis & want_dis:  # a preference, like community: ranks only
+            score += 25
+            why.append("serves people with your disability (" + "; ".join(DISABILITIES[d].lower() for d in sorted(sdis & want_dis)) + ")")
+        how = {CONTACT_MODALITY[x] for x in lst(p.get("contact_preference")) if x in CONTACT_MODALITY}
+        if how & set(s["modality"]):  # optional `contact_preference`: ranks only
+            score += 10
+            why.append("can be reached the way you prefer (" + ", ".join(sorted(MODALITY_WORDS[m] for m in how & set(s["modality"]))) + ")")
         no_subsidy = [pid for pid, v in info["statuses"].items() if v["status"] == "not_eligible"]
         if no_subsidy and info["elig_label"] == "open to anyone":
             why.append("not eligible for " + ", ".join(x.replace("_", " ") for x in no_subsidy) + "; may cost money")
@@ -458,7 +500,7 @@ def recommend(p, services, places, top_n=3):
         else:
             private_pen = 0
         cands.append({"s": s, "score": round(score, 1), "other": round(score - need_pts, 1), "private_pen": private_pen, "met": info["met"], "direct": info["direct"], "elig_label": info["elig_label"],
-                      "statuses": info["statuses"], "screened": screened, "km": dist, "km_precision": prec, "why": why})
+                      "statuses": info["statuses"], "screened": screened, "km": dist, "km_precision": prec, "why": why, "pref": pref})
     cands.sort(key=lambda c: (-c["score"], c["km"] if c["km"] is not None else 999, c["s"]["name"]))
     # Pick top N spread across needs and kinds of place.
     top, cov_direct, cov_any, kinds = [], set(), set(), set()
@@ -483,6 +525,8 @@ def recommend(p, services, places, top_n=3):
             if not gain and d & asked:
                 gain = 30  # a second direct option for something they asked for beats an unasked need,
                 # but not a first (even indirect) option for another asked need (40)
+            if not gain and c["pref"] and set(c["direct"]) & (asked | screened):
+                gain = 30 * c["pref"]  # run for the person's chosen community or disability: worth a second option
             if not gain and (set(c["met"]) - cov_any) & implied:
                 gain = 20
             # The private-practice penalty only applies until a community option for that need is picked.

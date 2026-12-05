@@ -718,6 +718,7 @@ NEED_PROGRAMS = {
     "time_off_work": ["paid_family_leave"],
     "pregnancy_and_parenting_support": ["nurse_family_partnership", "first_steps", "early_head_start"],
     "child_health": ["cyshcn", "apple_health_kids"],
+    "disability_support": [],  # met by disability services sites (data/services/recommend.py), no program here
 }
 
 

@@ -72,6 +72,7 @@ SERVICE_TAGS = {
     # family support / navigation
     "parenting_support": "Parenting help line or classes",
     "resource_navigation": "Helps people find and apply for programs",
+    "disability_services": "Disability services: independent living centers, Parent to Parent, Deaf and Blind services, DDA intake, disability advocacy",
     # misc
     "statewide": "Serves the whole state (phone/online)",
 }
@@ -137,6 +138,7 @@ COMMUNITY_OF_SOURCE_TEXT = {
     "Filipinx community": {"filipino"},
     "Korean and Korean American families": {"korean"},
     "Ethiopian community": {"ethiopian"},
+    "people who are Deaf, hard of hearing or have speech/language differences": {"deaf"},
 }
 
 
@@ -149,4 +151,42 @@ def expand_communities(codes):
             c = COMMUNITIES[c][1]
     if out & POC_GROUPS:
         out.add("poc")
+    return out
+
+
+# Optional intake question `disability` ("Do you have a disability, or are you neurodivergent? Optional."), any number
+# or skip. Like `community` it only ranks: never eligibility, never inferred. Sites keep the disabilities they serve in
+# attributes["disabilities_served"], in the source's own words (the DOH Disability Organizations list or the org's
+# page); each wording maps to codes here ("any" = all disabilities). Tests fail if a wording in the data is unmapped.
+DISABILITIES = {
+    "autistic": "Autistic or neurodivergent (e.g. ADHD)",
+    "deaf": "Deaf, hard of hearing or DeafBlind",
+    "blind_low_vision": "Blind or low vision",
+    "physical": "Physical or mobility disability",
+    "intellectual_developmental": "Intellectual or developmental disability",
+    "mental_health": "Mental health condition",
+    "brain_injury": "Brain injury",
+    "chronic_illness": "Chronic illness or chronic pain",
+    "other": "Another disability",
+}
+DISABILITY_OF_SOURCE_TEXT = {
+    "All Disabilities": {"any"}, "people with disabilities": {"any"}, "persons with disabilities": {"any"},
+    "Autism Spectrum Disorders": {"autistic"}, "ADHD": {"autistic"},
+    # A DeafBlind person picks both deaf and blind_low_vision; a Deaf center listing DeafBlind is still a Deaf service.
+    "D/deaf": {"deaf"}, "DeafBlind": {"deaf"}, "Deafened": {"deaf"}, "Hard of Hearing": {"deaf"},
+    "Blind, Deaf-Blind or Low Vision": {"blind_low_vision"},
+    "Developmental": {"intellectual_developmental"}, "Intellectual": {"intellectual_developmental"},
+    "developmental disability": {"intellectual_developmental"}, "developmental disabilities": {"intellectual_developmental"},
+    "Fetal Alcohol Spectrum Disorder": {"intellectual_developmental"},
+    "Anxiety Disorders": {"mental_health"}, "Mood Disorders": {"mental_health"}, "Emotional": {"mental_health"},
+    "Behavioral": {"mental_health"},
+    "Head Injury": {"brain_injury"},
+}
+
+
+def site_disabilities(attrs):
+    """Codes for the disabilities a site serves, from its source wording (empty = not a disability-specific site)."""
+    out = set()
+    for w in (attrs or {}).get("disabilities_served") or []:
+        out |= DISABILITY_OF_SOURCE_TEXT.get(w, set())
     return out
