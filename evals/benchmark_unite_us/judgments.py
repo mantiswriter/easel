@@ -261,4 +261,33 @@ J.update({
  ("AMB-20", "Families of Color Seattle (FOCS) parent groups"): (2, 1, "emotional_support", "peer groups for BIPOC parents, 27 km; race not discussed"),
  ("AMB-23", "Lifeline Support Center (phone and internet discount)"): (1, 2, "", "eligible via Apple Health; not asked for"),
 })
+# ---- v3: items new after PR 15 (marginal-coverage picks, veterans-only skip, language/hours data), 2026-12-05.
+# Judged from the case facts and the item text only, before looking at v3 scores. Same rater, so still not blind.
+YA = "Additional Access Points for Young Adults (Non-Parenting): For those between 17.5 and 24 years old and experiencing homeless in King County or are at imminent risk of being homeless"
+J.update({
+ ("AMB-01", YA): (1, 0, "", "coordinated entry for non-parenting young adults 17.5-24; she is 36 with 4 children"),
+ ("AMB-01", "Ichs - Holly Park Medical & Dental Clinic"): (1, 2, "", "Somali-speaking staff, sliding fee; health care was not asked for"),
+ ("AMB-03", "Lifeline Support Center (phone and internet discount)"): (1, 2, "", "$1,600/month for 1 is under 135% FPL; not asked for"),
+ ("AMB-06", "King South Community Services Office"): (2, 1, "money", "cash help likely over TANF income for 5 on $5,000; Basic Food may apply"),
+ ("AMB-07", "Help Me Grow Washington Hotline"): (1, 2, "", "referral line; she already has Apple Health"),
+ ("AMB-09", "Birthroot Midwifery Service"): (2, 1, "pregnancy_and_parenting_support", "midwifery care; whether it takes her insurance is not stated"),
+ ("AMB-11", "Lifeline Support Center (phone and internet discount)"): (1, 2, "", "on Apple Health; not asked for"),
+ ("AMB-15", "Help Me Grow Washington Hotline"): (2, 2, "health_coverage", "can help her apply for Apple Health and WIC"),
+ ("AMB-15", "Olympia Community Services Office"): (2, 1, "food", "Basic Food; student rules may limit eligibility"),
+ ("AMB-16", "People for People"): (2, 2, "transportation", "Apple Health ride broker for Yakima County"),
+ ("AMB-17", "ICHS at Sound Auburn"): (1, 2, "", "Tagalog-speaking staff, sliding fee; she asked for child care and pregnancy support"),
+ ("AMB-18", "Families of Color Seattle (FOCS) parent groups"): (2, 2, "emotional_support", "peer parent groups for BIPOC families; Mandarin not stated"),
+ ("AMB-25", "Help Me Grow Washington Hotline"): (2, 2, "health_coverage", "can help with Apple Health enrollment"),
+ ("AMB-25", YA): (1, 0, "", "for young adults 17.5-24; the person is 27"),
+ ("AMB-26", "Help Me Grow Washington Hotline"): (2, 2, "health_coverage", "COFA citizens qualify for Apple Health; can help apply"),
+ ("AMB-26", "PHSKC-Auburn PHC-Auburn"): (2, 2, "food", "WIC; 6 people on $4,000/month is under 185% FPL"),
+})
 
+# ---- v3 after PR 15 f631438 (site-stated limits parsed): the family shelter line replaces the young-adult row.
+FS = ("King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations "
+      "across King County for families with children as well as people who are pregnant. King county does not currently "
+      "use CE for access to shelter")
+J.update({
+ ("AMB-01", FS): (2, 2, "housing", "pregnant, doubled up with 4 children: family shelter intake applies"),
+ ("AMB-25", FS): (2, 2, "housing", "pregnant and unsheltered: shelter for pregnant people applies"),
+})
