@@ -318,7 +318,7 @@
     ]
    }
   ],
-  "n_candidates": 186,
+  "n_candidates": 185,
   "unmet_needs": [
    "transportation"
   ],
@@ -780,20 +780,20 @@
   ],
   "excluded": [
    {
-    "sites": 36,
-    "program": "first_steps",
-    "reason": "Requires Apple Health (parent or infant).",
-    "rule_ids": [
-     "hca-mss-icm-bg-2026-01",
-     "wac-182-505-0115"
-    ]
-   },
-   {
     "sites": 19,
     "program": "early_head_start",
     "reason": "Income $7500 > 130% FPL $2960.",
     "rule_ids": [
      "dcyf-head-start"
+    ]
+   },
+   {
+    "sites": 0,
+    "program": "first_steps",
+    "reason": "Requires Apple Health (parent or infant).",
+    "rule_ids": [
+     "hca-mss-icm-bg-2026-01",
+     "wac-182-505-0115"
     ]
    }
   ],
@@ -976,7 +976,7 @@
     ]
    }
   ],
-  "n_candidates": 1412,
+  "n_candidates": 1361,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -1047,46 +1047,6 @@
     "score": 163.4
    },
    {
-    "service_id": "curated:d84d3aa0503f",
-    "name": "Babies of Homelessness diaper delivery",
-    "org": "Babies of Homelessness",
-    "sector": "nonprofit",
-    "why": "you asked for help with baby supplies; free",
-    "needs_met": [
-     "baby_supplies"
-    ],
-    "needs_met_directly": [
-     "baby_supplies"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [],
-    "address": null,
-    "phone": "(866) 442-6443",
-    "url": "https://www.babiesofhomelessness.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.babiesofhomelessness.org/",
-    "source_name": "Hand-checked entry from https://www.babiesofhomelessness.org/",
-    "score": 126.4
-   },
-   {
     "service_id": "statewide_lines:e3d3a26ed7bf",
     "name": "Lifeline Support Center (phone and internet discount)",
     "org": "Universal Service Administrative Company (USAC)",
@@ -1128,10 +1088,54 @@
     "source_url": "https://www.lifelinesupport.org/get-help/",
     "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
     "score": 159.3
+   },
+   {
+    "service_id": "doh_wic_clinics:246",
+    "name": "Sea MAR CHC-Everett",
+    "org": "Sea Mar Comm Health Centers",
+    "sector": null,
+    "why": "you asked for help with baby supplies",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 2.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "4005 Colby Ave, Everett",
+    "phone": "(425) 252-5303",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 155.4
    }
   ],
   "excluded": [],
-  "n_candidates": 613,
+  "n_candidates": 612,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1401,30 +1405,28 @@
     "score": 156.4
    },
    {
-    "service_id": "dcyf_child_care:2779184",
-    "name": "Gabriel's Arts Kids LLC",
-    "org": "Gabriel's Art Kids - Holly St",
+    "service_id": "nppes_perinatal:1417091638",
+    "name": "Bellingham Birth Center, Inc, Ps",
+    "org": null,
     "sector": null,
-    "why": "you qualify for help with childcare",
+    "why": "you asked for help with pregnancy and parenting support",
     "needs_met": [
-     "childcare"
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
-     "childcare"
+     "pregnancy_and_parenting_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "working_connections_child_care: eligible_now"
-    ],
+    "eligibility": "open to anyone",
+    "programs": [],
     "distance_km": 0.0,
     "distance_precision": "zip",
     "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "322 E. Holly St, Bellingham",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": "2430 Cornwall Ave, Bellingham",
+    "phone": "(360) 752-2229",
+    "url": null,
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -1439,9 +1441,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 90.0
+    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1417091638",
+    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
+    "score": 125.0
    }
   ],
   "excluded": [
@@ -1454,7 +1456,7 @@
     ]
    }
   ],
-  "n_candidates": 161,
+  "n_candidates": 152,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1765,7 +1767,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 65,
+  "n_candidates": 64,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2419,7 +2421,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 269,
+  "n_candidates": 259,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2579,7 +2581,7 @@
     ]
    }
   ],
-  "n_candidates": 187,
+  "n_candidates": 186,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2641,11 +2643,11 @@
     "score": 160.0
    },
    {
-    "service_id": "hca_first_steps_mss:52ea7ceb104f",
-    "name": "Public Health Seattle King County - Federal Way Public Health",
-    "org": "Public Health Seattle King County",
+    "service_id": "dcyf_strengthening_families:52b2dd1b8149",
+    "name": "Open Arms Perinatal Services - Outreach doula home visiting",
+    "org": "Open Arms Perinatal Services",
     "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
+    "why": "you asked for help with pregnancy and parenting support; free",
     "needs_met": [
      "pregnancy_and_parenting_support"
     ],
@@ -2653,36 +2655,34 @@
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "first_steps: eligible_later"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person",
      "home_visit"
     ],
-    "address": "33431 13th Pl. S, Federal Way",
-    "phone": "(206) 477-6800",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "address": null,
+    "phone": null,
+    "url": "https://www.openarmsps.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 150.0
+    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
+    "score": 146.4
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-039885",
@@ -2751,7 +2751,7 @@
     ]
    }
   ],
-  "n_candidates": 1408,
+  "n_candidates": 1357,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2853,11 +2853,11 @@
     "score": 151.4
    },
    {
-    "service_id": "dcyf_strengthening_families:52b2dd1b8149",
-    "name": "Open Arms Perinatal Services - Outreach doula home visiting",
-    "org": "Open Arms Perinatal Services",
+    "service_id": "nppes_perinatal:1558686295",
+    "name": "Christina Gutierrez Nd Lm Inc Ps",
+    "org": null,
     "sector": null,
-    "why": "you asked for help with pregnancy and parenting support; free",
+    "why": "you asked for help with pregnancy and parenting support",
     "needs_met": [
      "pregnancy_and_parenting_support"
     ],
@@ -2866,51 +2866,50 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
-     "home_visit"
+     "in_person"
     ],
-    "address": null,
-    "phone": null,
-    "url": "https://www.openarmsps.org/",
+    "address": "3876 Bridge Way N, Suite 300, Seattle",
+    "phone": "(206) 624-6627",
+    "url": null,
     "hours": null,
     "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
-    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
-    "score": 146.4
+    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1558686295",
+    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
+    "score": 125.0
    }
   ],
   "excluded": [
-   {
-    "sites": 41,
-    "program": "first_steps",
-    "reason": "Requires Apple Health (parent or infant).",
-    "rule_ids": [
-     "hca-mss-icm-bg-2026-01",
-     "wac-182-505-0115"
-    ]
-   },
    {
     "sites": 28,
     "program": "early_head_start",
     "reason": "Income $14000 > 130% FPL $2960.",
     "rule_ids": [
      "dcyf-head-start"
+    ]
+   },
+   {
+    "sites": 0,
+    "program": "first_steps",
+    "reason": "Requires Apple Health (parent or infant).",
+    "rule_ids": [
+     "hca-mss-icm-bg-2026-01",
+     "wac-182-505-0115"
     ]
    }
   ],
@@ -3270,7 +3269,7 @@
     ]
    }
   ],
-  "n_candidates": 991,
+  "n_candidates": 961,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3759,7 +3758,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1447,
+  "n_candidates": 1445,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4225,7 +4224,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1374,
+  "n_candidates": 1372,
   "unmet_needs": [],
   "no_eligible_site": []
  }

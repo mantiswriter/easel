@@ -348,3 +348,8 @@ J.update({
  ("AMB-17", "Public Health Seattle King County - Federal Way Public Health"): (2, 0, "pregnancy_and_parenting_support", "MSS/ICM is for Apple Health clients; she has private insurance (same judgment as Unite Us's MSS/ICM item)"),
  ("AMB-18", "Open Arms Perinatal Services - Outreach doula home visiting"): (2, 1, "pregnancy_and_parenting_support", "DCYF home visiting serving King; eligibility not stated, $14,000/month may be over any income guideline"),
 })
+
+# v5 re-run on PR 20 head 16a95a1.
+J.update({
+ ("AMB-17", "Open Arms Perinatal Services - Outreach doula home visiting"): (2, 1, "pregnancy_and_parenting_support", "DCYF home visiting serving King; eligibility not stated"),
+})

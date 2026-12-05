@@ -3,21 +3,21 @@
   "ours": {
    "items": 78,
    "empty_slots": 0,
-   "core_per_item": 8.1,
-   "core_per_slot": 8.1,
-   "total_per_item": 11.68,
-   "total_no_source_per_item": 9.68,
+   "core_per_item": 8.18,
+   "core_per_slot": 8.18,
+   "total_per_item": 11.76,
+   "total_no_source_per_item": 9.76,
    "mean_N": 1.68,
-   "mean_E": 1.69,
-   "mean_A": 1.88,
+   "mean_E": 1.74,
+   "mean_A": 1.9,
    "mean_L": 1.6,
-   "mean_C": 1.24,
+   "mean_C": 1.26,
    "mean_X": 1.58,
    "mean_S": 2,
-   "pct_items_likely_eligible": 0.731,
-   "pct_items_eligible_or_unclear": 0.962,
-   "pct_items_clearly_ineligible": 0.038,
-   "pct_items_direct_need_match": 0.769,
+   "pct_items_likely_eligible": 0.756,
+   "pct_items_eligible_or_unclear": 0.987,
+   "pct_items_clearly_ineligible": 0.013,
+   "pct_items_direct_need_match": 0.756,
    "pct_items_good_fit": 0.538,
    "pct_asked_needs_covered": 0.952,
    "cases_all_needs_covered": 23
@@ -73,9 +73,9 @@
    "tie_band": "within 0.3 points per slot"
   },
   "ours_vs_uniteus_nav_core_per_slot": {
-   "ours_wins": 15,
+   "ours_wins": 16,
    "ties": 3,
-   "ours_loses": 8,
+   "ours_loses": 7,
    "tie_band": "within 0.3 points per slot"
   },
   "overlap": {
@@ -418,11 +418,11 @@
    "ours": {
     "items": [
      "Everett-North Clinic",
-     "Babies of Homelessness diaper delivery",
-     "Lifeline Support Center (phone and internet discount)"
+     "Lifeline Support Center (phone and internet discount)",
+     "Sea MAR CHC-Everett"
     ],
-    "core_per_slot": 6.67,
-    "total_per_slot": 10.33,
+    "core_per_slot": 7.67,
+    "total_per_slot": 11.67,
     "needs_covered": [
      "health_coverage",
      "phone_internet"
@@ -527,10 +527,10 @@
     "items": [
      "UCNW 218 Unity",
      "Brigid Collins Parenting Academy",
-     "Gabriel's Arts Kids LLC"
+     "Bellingham Birth Center, Inc, Ps"
     ],
-    "core_per_slot": 8.0,
-    "total_per_slot": 11.67,
+    "core_per_slot": 8.67,
+    "total_per_slot": 12.0,
     "needs_covered": [
      "health_coverage",
      "pregnancy_and_parenting_support"
@@ -955,7 +955,7 @@
    "ours": {
     "items": [
      "Christian Faith Federal Way",
-     "Public Health Seattle King County - Federal Way Public Health",
+     "Open Arms Perinatal Services - Outreach doula home visiting",
      "ICHS at Sound Auburn"
     ],
     "core_per_slot": 7.0,
@@ -1004,10 +1004,10 @@
     "items": [
      "Families of Color Seattle (FOCS) parent groups",
      "FamilyWorks Family Resource Center diaper bank",
-     "Open Arms Perinatal Services - Outreach doula home visiting"
+     "Christina Gutierrez Nd Lm Inc Ps"
     ],
-    "core_per_slot": 7.0,
-    "total_per_slot": 10.0,
+    "core_per_slot": 7.33,
+    "total_per_slot": 10.33,
     "needs_covered": [
      "emotional_support",
      "pregnancy_and_parenting_support"

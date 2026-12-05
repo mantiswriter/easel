@@ -193,26 +193,27 @@ Still open:
 
 ## v5: after PR 20 (2026-12-05)
 
-PR 20 (other data thread, head 57c0dcc, includes PR 18) adds 303 records led by pregnancy and parenting support
+PR 20 (other data thread, head 16a95a1, includes PR 18) adds 303 records led by pregnancy and parenting support
 (First Steps MSS/ICM providers, DCYF home visiting, community action agencies, county food lead agencies, diaper
 banks, perinatal mental health, legal aid, transit fare help) and changes the recommender: Migrant & Seasonal Head
 Start is never recommended, First Steps/NFP only when eligible, out-of-area remote services dropped, the same place
 from two sources shown once, a second site for a met need never beats a first site for another asked need, and
 "to the child's Nth birthday" and disability-only limits honored, WIC no longer
-counts as meeting baby supplies directly, and private practices rank below community programs for pregnancy and
-parenting support. 21 new items are judged at the end of `judgments.py`, using each
+counts as meeting baby supplies directly, private practices rank below community programs for pregnancy and
+parenting support until a community option is picked, homelessness-only rows go only to people who are homeless or
+at risk, and First Steps sites are skipped for people with private or other insurance. 22 new items are judged at the end of `judgments.py`, using each
 record's own eligibility notes. Files: `*_v5.*`.
 
 | Ours | v4 (PR 18) | v5 (PR 20) | Unite Us as-is | Unite Us navigator-picked |
 |---|---|---|---|---|
-| Core fit per slot (/10) | 8.13 | 8.10 | 6.40 | 6.87 |
+| Core fit per slot (/10) | 8.13 | **8.18** | 6.40 | 6.87 |
 | Asked needs covered | 86% | **95%** | 52% | 83% |
 | Cases with every asked need covered | 17 | **23** | 6 | 16 |
-| Items that directly match an asked need | 71% | **77%** | 42% | 88% |
-| Items the person clearly can't use | 3% | 4% | 41% | 3% |
+| Items that directly match an asked need | 71% | **76%** | 42% | 88% |
+| Items the person clearly can't use | 3% | **1%** | 41% | 3% |
 | Location fit (/2) | 1.60 | 1.60 | 1.23 | 1.22 |
-| Contact details shown (/2) | 1.27 | 1.24 | 1.37 | 1.45 |
-| Case wins / ties / losses vs navigator-picked | 16 / 2 / 8 | 15 / 3 / 8 | | |
+| Contact details shown (/2) | 1.27 | 1.26 | 1.37 | 1.45 |
+| Case wins / ties / losses vs navigator-picked | 16 / 2 / 8 | 16 / 3 / 7 | | |
 | Case wins / ties / losses vs Unite Us as-is | 23 / 1 / 2 | 22 / 2 / 2 | | |
 
 Gains: AMB-09, AMB-16 and AMB-18 now get a real parenting-support pick (Brigid Collins, Parent Trust's help line,
@@ -221,19 +222,16 @@ banks counted as health coverage, a clinic listed twice, PREPARES and then a dis
 pregnancy loss); all are fixed, and AMB-14 has the Perinatal Support warm line again.
 
 Coverage is now well ahead of a navigator using Unite Us (95% vs 83% of asked needs; 23 vs 16 cases fully
-covered), but fit per slot dipped and case wins fell, because some new picks match the need by type while the
-person can't use them. Still open (reported to the recommender's owner):
+covered), with fit per slot and items the person can't use at least as good as v4. Earlier PR 20 heads had wrong
+picks that matched a need by type while the person couldn't use them (homelessness-only diaper delivery for a housed
+family, First Steps for a privately insured parent); both are fixed. Still open:
 
-- **AMB-07** (housed, Everett) gets Babies of Homelessness, which serves families facing homelessness, in place of
-  the WIC clinic. She still has no usable baby supplies pick.
-- **AMB-17** (postpartum, private insurance) gets PHSKC Federal Way First Steps, which is for Apple Health clients;
-  judged the same as Unite Us's MSS/ICM item for her (not usable now).
-- **AMB-09** slot 3 is now a child care centre (not asked) instead of a birth centre; **AMB-05** and **AMB-18** get
-  DCYF home visiting whose eligibility isn't stated.
+- **AMB-07** (housed, Everett) has no usable baby supplies pick (the WIC clinic gives formula, not diapers).
+- **AMB-05, AMB-17, AMB-18** get DCYF home visiting (Open Arms) whose eligibility the source doesn't state.
 - AMB-06 still misses time off work (self-employed, not opted in to paid leave), and AMB-25's food slot is a
   mutual-aid group 23.5 km away.
 
-Direct need match (77% vs 88%) is the one figure where a navigator using Unite Us is still clearly ahead.
+Direct need match (76% vs 88%) is the one figure where a navigator using Unite Us is still clearly ahead.
 
 ## Caveats (read before quoting the numbers)
 
