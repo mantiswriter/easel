@@ -260,6 +260,11 @@ class TestRecommend(unittest.TestCase):
         self.assertFalse({"clinic", "clinic_fs"} <= set(top))      # one place, two listings: shown once
         older = persona(help_wanted="emotional_support", pregnancy_status="pregnancy_ended_no_birth", children_ages="8;10")
         self.assertNotIn("prepares", [t["service_id"] for t in rc.recommend(older, services, places)["top"]])
+        arc = site("arc", ["parenting_support", "peer_support"], populations_served=["parents of a child with a disability"])
+        s2 = services + [arc]
+        self.assertNotIn("arc", [t["service_id"] for t in rc.recommend(older, s2, rc.Places(s2))["top"]])
+        older["child_special_health_needs"] = "yes"
+        self.assertIn("arc", [t["service_id"] for t in rc.recommend(older, s2, rc.Places(s2))["top"]])
         young = persona(help_wanted="emotional_support", children_ages="2")
         self.assertIn("prepares", [t["service_id"] for t in rc.recommend(young, services, places)["top"]])
 
