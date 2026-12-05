@@ -7101,3 +7101,80 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 3. Hilltop Regional Health Center (child health, health coverage, 1.1 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-287: Wren (Kitsap County)
+
+**Case:** Bremerton 98337, postpartum, uninsured toddler needs school-required shots
+
+**Profile:** Age 30; postpartum, birth 2026-08-20; 2 children (ages 0, 4); Kitsap County (ZIP 98337); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** immunizations
+
+> I had my baby in August. I need immunizations.
+
+**Checks:** must meet immunizations
+
+**Our top 3 today (pass):**
+
+1. Kitsap Public Health free children's vaccine clinics (Bremerton) (immunizations, 0.0 km)
+   - Source quote (service tags): "Free, routine vaccines available for children 18 years and younger. No insurance needed. Appointment required." ([page](https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31))
+   - Source quote (access mode): "Appointments are required. Book an appointment online ." ([page](https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31))
+   - Record source: [Hand-checked entry from https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31](https://www.kitsappublichealth.org/event-details/childrens-vaccine-clinic-31)
+2. PCHS-Bremerton Clinic (child health, health coverage, 0.2 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Bremerton Community Services Office (food, money, 3.7 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-288: Leilani (Kitsap County)
+
+**Case:** Port Orchard 98366, pregnant, wants her new infant seat checked before the birth
+
+**Profile:** Age 27; pregnant, due 2027-01-30; Kitsap County (ZIP 98366); speaks English; works full time; private insurance; stable housing; has a car.
+
+**Needs asked:** car seat
+
+> I'm pregnant, due in January. I need car seat.
+
+**Checks:** must meet car seat
+
+**Our top 3 today (pass):**
+
+1. South Kitsap Fire & Rescue child car seat inspections (Port Orchard) (car_seat, 1.0 km)
+   - Source quote (service tags): "Please request Car Seat Inspections 7 days in advance, if possible." ([page](https://skfr.org/child-car-seat-inspections/))
+   - Source quote (access mode): "I have read the information above and understand that I will bring my car seat instructions and vehicle owner's manual to the appointment." ([page](https://skfr.org/child-car-seat-inspections/))
+   - Record source: [Hand-checked entry from https://skfr.org/child-car-seat-inspections/](https://skfr.org/child-car-seat-inspections/)
+2. Peninsula Community Health Services - Pacific Building (child health, health coverage, 2.3 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. WA Warm Line (peer support line, Crisis Connections) (emotional support)
+   - Source quote (service tags): "Human connection and peer support" ([page](https://crisisconnections.org/wa-warm-line))
+   - Source quote (hours): "2pm – 9pm / 7 Days a Week" ([page](https://crisisconnections.org/wa-warm-line))
+   - Record source: [Hand-checked entry from https://crisisconnections.org/wa-warm-line](https://crisisconnections.org/wa-warm-line)
+
+## EDGE-289: Paloma (Whatcom County)
+
+**Case:** Bellingham 98225, postpartum, food runs out before payday, walks everywhere
+
+**Profile:** Age 23; postpartum, birth 2026-10-05; 1 child (age 0); Whatcom County (ZIP 98225); speaks English; not working; Apple Health (Medicaid); stable housing; no car or transit.
+
+**Needs asked:** food. **Also screened:** transportation
+
+> I had my baby in October. I don't have a car. I need food.
+
+**Checks:** must meet food
+
+**Our top 3 today (pass):**
+
+1. Community Freedge behind The RE Store (Bellingham) (food, 0.0 km)
+   - Source quote (service tags): "It is a community refrigerator packed with free nutritious food that is open to all!" ([page](https://sustainableconnections.org/freedge))
+   - Source quote (hours): "Monday – Saturday: 10am – 6pm" ([page](https://sustainableconnections.org/freedge))
+   - Record source: [Hand-checked entry from https://sustainableconnections.org/freedge](https://sustainableconnections.org/freedge)
+2. Northwest Regional Council/Area Agency on Aging (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Bellingham Food Bank Free Grocery Program (food, 0.0 km)
+   - Source quote (id required): "No ID or mail required" ([page](https://www.bellinghamfoodbank.org/get-food/))
+   - Source quote (hours): "Monday, Wednesday, Friday / 10:00 – 6:00 / 1824 Ellis St" ([page](https://www.bellinghamfoodbank.org/))
+   - Record source: [Hand-checked entry from https://www.bellinghamfoodbank.org/get-food/](https://www.bellinghamfoodbank.org/get-food/)

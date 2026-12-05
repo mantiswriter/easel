@@ -2507,48 +2507,46 @@
     "score": 158.2
    },
    {
-    "service_id": "doh_wic_clinics:238",
-    "name": "Sea Mar CHC-Downtown Bellingham",
-    "org": "Sea Mar Comm Health Centers",
+    "service_id": "curated:8595f3ee1d52",
+    "name": "Community Freedge behind The RE Store (Bellingham)",
+    "org": "Sustainable Connections",
     "sector": null,
-    "why": "your answers suggest food",
+    "why": "your answers suggest food; free",
     "needs_met": [
-     "baby_supplies",
      "food"
     ],
     "needs_met_directly": [
      "food"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "wic: eligible_now"
-    ],
-    "distance_km": 2.4,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "1764 Iowa St, Bellingham",
-    "phone": "(360) 778-4280",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "address": "2316 Kulshan St., Bellingham",
+    "phone": null,
+    "url": "https://sustainableconnections.org/freedge",
+    "hours": "Monday-Saturday 10 am-6 pm",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 43,
     "access_unknown": [
-     "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 118.2
+    "source_url": "https://sustainableconnections.org/freedge",
+    "source_name": "Hand-checked entry from https://sustainableconnections.org/freedge",
+    "score": 119.3
    }
   ],
   "excluded": [
@@ -2579,7 +2577,7 @@
     ]
    }
   ],
-  "n_candidates": 115,
+  "n_candidates": 118,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -8831,7 +8829,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 335,
+  "n_candidates": 333,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11992,7 +11990,7 @@
     ]
    }
   ],
-  "n_candidates": 561,
+  "n_candidates": 559,
   "unmet_needs": [
    "home_repair_safety",
    "legal_help"
@@ -12331,7 +12329,7 @@
     ]
    }
   ],
-  "n_candidates": 570,
+  "n_candidates": 568,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14867,10 +14865,10 @@
   ],
   "top": [
    {
-    "service_id": "curated:d8b449dad2bc",
-    "name": "Bellingham Food Bank Free Grocery Program",
-    "org": "Bellingham Food Bank",
-    "sector": "nonprofit",
+    "service_id": "curated:8595f3ee1d52",
+    "name": "Community Freedge behind The RE Store (Bellingham)",
+    "org": "Sustainable Connections",
+    "sector": null,
     "why": "you asked for help with food; free",
     "needs_met": [
      "food"
@@ -14886,27 +14884,27 @@
     "modality": [
      "in_person"
     ],
-    "address": "1824 Ellis St, Bellingham",
-    "phone": "(360) 676-0392",
-    "url": "https://www.bellinghamfoodbank.org/get-food/",
-    "hours": "Mon, Wed, Fri 10:00-6:00; Tue 3:30-6:30",
-    "access_mode": null,
+    "address": "2316 Kulshan St., Bellingham",
+    "phone": null,
+    "url": "https://sustainableconnections.org/freedge",
+    "hours": "Monday-Saturday 10 am-6 pm",
+    "access_mode": "walk_in",
     "cost": "free",
     "access_badges": [
-     "No ID needed",
-     "Free or sliding fee"
+     "Walk-in, no appointment",
+     "Free or sliding fee",
+     "Evening or weekend hours"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
-     "walk_in",
+     "no_id",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.bellinghamfoodbank.org/get-food/",
-    "source_name": "Hand-checked entry from https://www.bellinghamfoodbank.org/get-food/",
-    "score": 157.9
+    "source_url": "https://sustainableconnections.org/freedge",
+    "source_name": "Hand-checked entry from https://sustainableconnections.org/freedge",
+    "score": 159.3
    },
    {
     "service_id": "statewide_lines:212d31044065",
@@ -15008,7 +15006,7 @@
     ]
    }
   ],
-  "n_candidates": 46,
+  "n_candidates": 49,
   "unmet_needs": [],
   "no_eligible_site": []
  },

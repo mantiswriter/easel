@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T23:06:50+00:00",
- "total_records": 3653,
+ "built_at": "2026-12-05T23:07:55+00:00",
+ "total_records": 3649,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -195,14 +195,14 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 1131,
-   "kept": 1131,
+   "normalized": 1127,
+   "kept": 1127,
    "errors": 0,
-   "warnings": 851
+   "warnings": 849
   }
  ],
  "issue_counts": {
-  "warning:no_coords": 1573,
+  "warning:no_coords": 1571,
   "warning:no_county": 24,
   "warning:stale_source": 466
  },
@@ -294,7 +294,6 @@
   "diabetes_education": 6,
   "internet_device": 4,
   "immigration_legal": 4,
-  "free_recreation": 4,
   "lead_hazard": 3,
   "financial_counseling": 3,
   "pregnancy_loss_support": 3,
@@ -311,11 +310,11 @@
  "field_coverage": {
   "lat": 1525,
   "languages": 179,
-  "hours": 966,
-  "modality": 3541,
+  "hours": 964,
+  "modality": 3537,
   "fit_tags": 70,
-  "access_mode": 181,
-  "cost": 1275,
+  "access_mode": 179,
+  "cost": 1271,
   "id_required": 44,
   "transit_access": 0,
   "waitlist_status": 6,
@@ -323,7 +322,7 @@
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 2351,
+  "accepted": 2345,
   "pending_review": 3,
   "rejected": [
    {
@@ -1127,36 +1126,36 @@
     ]
    }
   ],
-  "rejected_count": 2013,
+  "rejected_count": 2006,
   "coverage_before": {
-   "cost": 1257,
-   "access_mode": 173,
+   "cost": 1253,
+   "access_mode": 171,
    "id_required": 34,
    "languages": 113,
    "populations_served": 0,
    "eligibility_requirements": 0,
-   "hours": 912,
+   "hours": 910,
    "fit_tags": 41,
    "waitlist_status": 6
   },
   "coverage_after": {
-   "cost": 1275,
-   "access_mode": 181,
+   "cost": 1271,
+   "access_mode": 179,
    "id_required": 44,
    "languages": 179,
    "populations_served": 68,
    "eligibility_requirements": 260,
-   "hours": 966,
+   "hours": 964,
    "fit_tags": 70,
    "waitlist_status": 6
   }
  },
  "burden_score_mean": 8.8,
  "badges": {
-  "Free or sliding fee": 1275,
+  "Free or sliding fee": 1271,
   "Can start by phone": 717,
-  "Evening or weekend hours": 158,
-  "Walk-in, no appointment": 84,
+  "Evening or weekend hours": 156,
+  "Walk-in, no appointment": 82,
   "No ID needed": 29
  },
  "referrals": {

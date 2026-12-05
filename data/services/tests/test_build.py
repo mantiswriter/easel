@@ -133,7 +133,7 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertEqual(sectors - {None}, {"nonprofit", "mutual_aid", "government"})
         self.assertTrue(all(r["sector"] is None for r in self.ids("hrsa_health_centers")))
         fridges = [r for r in self.ids("curated") if "community_fridge" in r["service_tags"]]
-        self.assertEqual(len(fridges), 6)
+        self.assertEqual(len(fridges), 9)  # round 19: 3 Whatcom Freedges
         self.assertIn("Peoples Breakfast (U District)", {r["name"] for r in self.ids("curated")})
 
     def test_headstart_types_merged(self):
