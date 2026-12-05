@@ -425756,5 +425756,631 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Thurston County public page (facts)"
+ },
+ {
+  "id": "curated:794fb093df55",
+  "name": "Tri-Cities Diaper Bank",
+  "org": "Adventist Community Services",
+  "sector": "nonprofit",
+  "service_tags": [
+   "diaper_bank",
+   "baby_supplies"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Richland",
+  "state": "WA",
+  "zip": null,
+  "county": "Benton",
+  "county_inferred": false,
+  "service_area": [
+   "Benton",
+   "Franklin"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(928) 241-3153",
+  "url": "https://richlandwa.adventistchurch.org/resources/diaper-bank",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Collects diapers through community drives and gives them out through partner agencies to infants and toddlers up to age 3. Ask your caseworker or a local family agency for a referral.",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "referral_only",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "infants and toddlers up to age 3"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "access_mode": [
+    {
+     "value": "referral_only",
+     "quote": "partners with local agencies who distribute them to infants in need through established programs and guidelines.",
+     "url": "https://richlandwa.adventistchurch.org/resources/diaper-bank",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:14:27+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "infants and toddlers up to age 3"
+     ],
+     "quote": "NOTE: We provide diapers to INFANTS & TODDLERS up to Age 3.",
+     "url": "https://richlandwa.adventistchurch.org/resources/diaper-bank",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:14:31+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Tri-Cities+Diaper+Bank+Richland+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Tri-Cities+Diaper+Bank&find_loc=Richland%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Tri-Cities+Diaper+Bank%22+Richland"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://richlandwa.adventistchurch.org/resources/diaper-bank",
+  "source_publisher": "Richland Seventh-day Adventist Church",
+  "source_record_id": null,
+  "source_url": "https://richlandwa.adventistchurch.org/resources/diaper-bank",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from richlandwa.adventistchurch.org"
+ },
+ {
+  "id": "curated:507326f6e9c9",
+  "name": "Catholic Charities Walla Walla",
+  "org": "Catholic Charities Eastern Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "mental_health",
+   "resource_navigation",
+   "emergency_shelter"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Walla Walla",
+  "state": "WA",
+  "zip": null,
+  "county": "Walla Walla",
+  "county_inferred": false,
+  "service_area": [
+   "Walla Walla"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 525-0572",
+  "url": "https://www.cceasternwa.org/walla-walla",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Regional office of Catholic Charities Eastern Washington: behavioral health services for individuals and families, connects families in need with local PREPARES parishes, and runs The LOFT emergency shelter for youth experiencing homelessness.",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [
+   "individuals and families; youth experiencing homelessness (The LOFT)"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "individuals and families; youth experiencing homelessness (The LOFT)"
+     ],
+     "quote": "CCWW programming provides behavioral health services for individuals and families, connects families in need with local PREPARES parishes, offers emergency shelter to youths experiencing homelessness at The LOFT, and more.",
+     "url": "https://www.cceasternwa.org/walla-walla",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:14:31+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Catholic+Charities+Walla+Walla+Walla+Walla+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Catholic+Charities+Walla+Walla&find_loc=Walla+Walla%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Catholic+Charities+Walla+Walla%22+Walla+Walla"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.cceasternwa.org/walla-walla",
+  "source_publisher": "Catholic Charities Eastern Washington",
+  "source_record_id": null,
+  "source_url": "https://www.cceasternwa.org/walla-walla",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from cceasternwa.org"
+ },
+ {
+  "id": "curated:bc2d0936ddf0",
+  "name": "ORCA LIFT reduced transit fare (King County Metro)",
+  "org": "King County Metro",
+  "sector": "government",
+  "service_tags": [
+   "transit_fare_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 756-5437",
+  "url": "https://kingcounty.gov/en/dept/metro/fares-and-payment/reduced-fares/orca-lift",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Reduced $1.00 fare on Metro buses and many other Puget Sound transit systems for households at or below 200% of the federal poverty level; people on Apple Health, WIC or Basic Food qualify. No card fee. Apply online or at an enrollment office with proof of income and identity; phone is the Community Health Access Program (CHAP) help line. Youth 18 and under ride most regional transit free.",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [],
+  "eligibility_requirements": "Household income at or below 200% of the federal poverty level, or receiving Apple Health, WIC or Basic Food.",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "Household income at or below 200% of the federal poverty level, or receiving Apple Health, WIC or Basic Food.",
+     "quote": "Those receiving Apple Health Medicaid, WIC and Basic Food are eligible for the program.",
+     "url": "https://kingcounty.gov/en/dept/metro/fares-and-payment/reduced-fares/orca-lift",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:16:12+00:00"
+    },
+    {
+     "value": "Gross household income no more than 200% of the federal poverty level.",
+     "quote": "To qualify, your gross household income (before taxes are taken out) must be no more than 200 percent of the Federal Poverty Level",
+     "url": "https://kingcounty.gov/en/dept/metro/fares-and-payment/reduced-fares/orca-lift",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:16:14+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=ORCA+LIFT+reduced+transit+fare+%28King+County+Metro%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=ORCA+LIFT+reduced+transit+fare+%28King+County+Metro%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22ORCA+LIFT+reduced+transit+fare+%28King+County+Metro%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://kingcounty.gov/en/dept/metro/fares-and-payment/reduced-fares/orca-lift",
+  "source_publisher": "King County Metro",
+  "source_record_id": null,
+  "source_url": "https://kingcounty.gov/en/dept/metro/fares-and-payment/reduced-fares/orca-lift",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "King County public page (facts)"
+ },
+ {
+  "id": "curated:e2e14282a944",
+  "name": "Link Transit zero-fare buses",
+  "org": "Link Transit",
+  "sector": "government",
+  "service_tags": [
+   "transit_fare_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "Chelan",
+   "Douglas"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 662-1155",
+  "url": "https://www.linktransit.com/fares",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "All Link Transit fixed route, DART and paratransit service is zero-fare (no fares collected).",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "All Link Transit fixed route, DART and paratransit service is now zero-fare. No fares are being collected on any route.",
+     "url": "https://www.linktransit.com/fares",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:16:14+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Link+Transit+zero-fare+buses+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Link+Transit+zero-fare+buses&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Link+Transit+zero-fare+buses%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.linktransit.com/fares",
+  "source_publisher": "Link Transit",
+  "source_record_id": null,
+  "source_url": "https://www.linktransit.com/fares",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Link Transit public page (facts)"
+ },
+ {
+  "id": "curated:d27f9decc59d",
+  "name": "Valley Transit zero-fare buses (Walla Walla)",
+  "org": "Valley Transit",
+  "sector": "government",
+  "service_tags": [
+   "transit_fare_help"
+  ],
+  "programs": [],
+  "address": "1401 W. Rose Street",
+  "city": "Walla Walla",
+  "state": "WA",
+  "zip": "99362",
+  "county": "Walla Walla",
+  "county_inferred": false,
+  "service_area": [
+   "Walla Walla"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 525-9140",
+  "url": "https://www.valleytransit.com/fares",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Most Valley Transit modes are zero-fare (no cash fare collected). Job Access monthly pass $12.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is currently no cash fare collected as most modes are under the Zero-Fare Program.",
+     "url": "https://www.valleytransit.com/fares",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:16:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Valley+Transit+zero-fare+buses+%28Walla+Walla%29+Walla+Walla+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Valley+Transit+zero-fare+buses+%28Walla+Walla%29&find_loc=Walla+Walla%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Valley+Transit+zero-fare+buses+%28Walla+Walla%29%22+Walla+Walla"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.valleytransit.com/fares",
+  "source_publisher": "Valley Transit",
+  "source_record_id": null,
+  "source_url": "https://www.valleytransit.com/fares",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Valley Transit public page (facts)"
+ },
+ {
+  "id": "curated:4caeb6d5f82e",
+  "name": "Free transit for riders under 18 (Washington statewide)",
+  "org": "Washington State Department of Transportation",
+  "sector": "government",
+  "service_tags": [
+   "transit_fare_help",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://wsdot.wa.gov/about/news/2024/fare-free-transit-programs-boost-youth-ridership-public-transportation-statewide",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Every transit agency in Washington lets passengers under 18 ride free (Climate Commitment Act); also Washington State Ferries and Amtrak Cascades.",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "passengers under 18"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "passengers under 18"
+     ],
+     "quote": "Nearly 15 million kids rode for free after every transit agency in Washington eliminates fares for passengers under 18",
+     "url": "https://wsdot.wa.gov/about/news/2024/fare-free-transit-programs-boost-youth-ridership-public-transportation-statewide",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:16:21+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+transit+for+riders+under+18+%28Washington+statewide%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+transit+for+riders+under+18+%28Washington+statewide%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+transit+for+riders+under+18+%28Washington+statewide%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://wsdot.wa.gov/about/news/2024/fare-free-transit-programs-boost-youth-ridership-public-transportation-statewide",
+  "source_publisher": "WSDOT",
+  "source_record_id": null,
+  "source_url": "https://wsdot.wa.gov/about/news/2024/fare-free-transit-programs-boost-youth-ridership-public-transportation-statewide",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "WSDOT public page (facts)"
  }
 ]

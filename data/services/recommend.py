@@ -74,6 +74,7 @@ NEED_TAGS = {
     "utilities": {"energy_assistance", "rent_utility_help"},
     "housing": {"rent_utility_help", "emergency_shelter"},
     "safety": {"domestic_violence", "sexual_assault"},
+    "transportation": {"transit_fare_help"},
 }
 # Sites that deliver a program the engine links to several needs still serve only these needs (a LIHEAP agency
 # pays heating bills, it does not solve housing; Lifeline is a phone/internet discount, not utility help).
