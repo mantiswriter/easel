@@ -1,11 +1,11 @@
 {
- "built_at": "2026-12-05T02:15:52+00:00",
- "total_records": 3872,
+ "built_at": "2026-12-05T02:31:18+00:00",
+ "total_records": 3955,
  "per_source": [
   {
    "id": "hrsa_health_centers",
    "status": "PASS",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 443,
    "kept": 443,
    "errors": 0,
@@ -14,16 +14,16 @@
   {
    "id": "samhsa_findtreatment",
    "status": "PASS",
-   "build_status": "ok",
-   "normalized": 84,
+   "build_status": "reused previous build",
+   "normalized": 83,
    "kept": 83,
-   "errors": 1,
-   "warnings": 7
+   "errors": 0,
+   "warnings": 5
   },
   {
    "id": "headstart_locator",
    "status": "PASS",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 278,
    "kept": 278,
    "errors": 0,
@@ -32,7 +32,7 @@
   {
    "id": "doh_wic_clinics",
    "status": "PASS (caveat)",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 207,
    "kept": 207,
    "errors": 0,
@@ -41,16 +41,16 @@
   {
    "id": "dcyf_child_care",
    "status": "PASS",
-   "build_status": "ok",
-   "normalized": 1894,
+   "build_status": "reused previous build",
+   "normalized": 1886,
    "kept": 1886,
-   "errors": 8,
+   "errors": 0,
    "warnings": 489
   },
   {
    "id": "dcyf_eceap",
    "status": "PASS (caveat)",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 469,
    "kept": 469,
    "errors": 0,
@@ -59,16 +59,16 @@
   {
    "id": "nppes_perinatal",
    "status": "PASS (caveat)",
-   "build_status": "ok",
-   "normalized": 298,
+   "build_status": "reused previous build",
+   "normalized": 296,
    "kept": 296,
-   "errors": 2,
-   "warnings": 545
+   "errors": 0,
+   "warnings": 540
   },
   {
    "id": "commerce_coordinated_entry",
    "status": "PASS (caveat)",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 96,
    "kept": 96,
    "errors": 0,
@@ -77,7 +77,7 @@
   {
    "id": "hca_nemt_brokers",
    "status": "PASS",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 39,
    "kept": 39,
    "errors": 0,
@@ -95,11 +95,38 @@
   {
    "id": "seattle_food_committee",
    "status": "PASS (caveat)",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 29,
    "kept": 29,
    "errors": 0,
    "warnings": 49
+  },
+  {
+   "id": "commerce_liheap",
+   "status": "PASS",
+   "build_status": "ok",
+   "normalized": 30,
+   "kept": 30,
+   "errors": 0,
+   "warnings": 23
+  },
+  {
+   "id": "dshs_cso",
+   "status": "PASS",
+   "build_status": "ok",
+   "normalized": 51,
+   "kept": 51,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "id": "statewide_lines",
+   "status": "PASS",
+   "build_status": "ok",
+   "normalized": 2,
+   "kept": 2,
+   "errors": 0,
+   "warnings": 0
   },
   {
    "id": "curated",
@@ -112,15 +139,12 @@
   }
  ],
  "issue_counts": {
-  "error:coords_outside_wa": 6,
-  "error:duplicate_id": 3,
-  "error:duplicate_row": 2,
-  "warning:no_coords": 946,
-  "warning:no_county": 10,
-  "warning:stale_source": 469
+  "warning:no_coords": 966,
+  "warning:no_county": 8,
+  "warning:stale_source": 467
  },
  "fetch_errors": {},
- "possible_duplicates": 692,
+ "possible_duplicates": 698,
  "per_program": {
   "working_connections_child_care": 1886,
   "apple_health_pregnancy": 446,
@@ -128,8 +152,13 @@
   "wic": 210,
   "early_head_start": 104,
   "housing_coordinated_entry": 96,
+  "basic_food": 54,
+  "tanf": 51,
+  "pregnant_women_assistance": 51,
   "apple_health_rides": 39,
-  "basic_food": 3,
+  "liheap": 30,
+  "paid_family_leave": 1,
+  "lifeline": 1,
   "perinatal_support_wa": 1,
   "diaper_program": 1
  },
@@ -149,26 +178,30 @@
   "pregnant_postpartum_program": 85,
   "birth_center": 69,
   "doula": 62,
+  "benefits_office": 51,
   "lactation": 50,
   "nemt_broker": 39,
   "food_bank": 38,
   "migrant_seasonal_head_start": 30,
+  "energy_assistance": 30,
   "aian_head_start": 27,
   "mutual_aid": 10,
   "parenting_support": 10,
   "mental_health": 10,
   "domestic_violence": 8,
   "resource_navigation": 7,
+  "statewide": 6,
   "emergency_shelter": 6,
   "community_fridge": 5,
   "meal_program": 5,
-  "statewide": 4,
   "rent_utility_help": 4,
   "perinatal_mental_health": 3,
   "peer_support": 3,
   "free_store": 3,
   "baby_supplies": 3,
   "diaper_bank": 2,
+  "paid_leave": 1,
+  "phone_internet_help": 1,
   "sexual_assault": 1,
   "family_planning": 1,
   "pregnancy_testing": 1,
@@ -176,16 +209,16 @@
   "legal_aid": 1
  },
  "field_coverage": {
-  "lat": 2871,
-  "languages": 73,
-  "hours": 478,
-  "modality": 3869,
+  "lat": 2922,
+  "languages": 74,
+  "hours": 544,
+  "modality": 3952,
   "fit_tags": 9,
   "access_mode": 24,
-  "cost": 750,
+  "cost": 803,
   "id_required": 12,
   "transit_access": 0,
-  "waitlist_status": 0,
+  "waitlist_status": 3,
   "accepts_apple_health": 79,
   "community_feedback": 0
  },
@@ -195,33 +228,33 @@
   "rejected": [],
   "rejected_count": 0,
   "coverage_before": {
-   "cost": 745,
+   "cost": 798,
    "access_mode": 17,
    "id_required": 3,
-   "languages": 68,
+   "languages": 69,
    "populations_served": 0,
    "eligibility_requirements": 0,
-   "hours": 459,
+   "hours": 525,
    "fit_tags": 4,
-   "waitlist_status": 0
+   "waitlist_status": 3
   },
   "coverage_after": {
-   "cost": 750,
+   "cost": 803,
    "access_mode": 24,
    "id_required": 12,
-   "languages": 73,
+   "languages": 74,
    "populations_served": 30,
    "eligibility_requirements": 34,
-   "hours": 478,
+   "hours": 544,
    "fit_tags": 9,
-   "waitlist_status": 0
+   "waitlist_status": 3
   }
  },
- "burden_score_mean": 3.1,
+ "burden_score_mean": 3.5,
  "badges": {
-  "Free or sliding fee": 750,
-  "Can start by phone": 57,
-  "Evening or weekend hours": 20,
+  "Free or sliding fee": 803,
+  "Can start by phone": 140,
+  "Evening or weekend hours": 23,
   "Walk-in, no appointment": 16,
   "No ID needed": 11
  },
@@ -230,83 +263,5 @@
   "problems": []
  },
  "counties_covered": 39,
- "errors": [
-  {
-   "service_id": "samhsa_findtreatment:540b218d2013",
-   "source_id": "samhsa_findtreatment",
-   "level": "error",
-   "code": "duplicate_id",
-   "message": "same id already kept"
-  },
-  {
-   "service_id": "dcyf_child_care:748917",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "duplicate_id",
-   "message": "same id already kept"
-  },
-  {
-   "service_id": "dcyf_child_care:967224",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "duplicate_id",
-   "message": "same id already kept"
-  },
-  {
-   "service_id": "dcyf_child_care:748950",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(42.8214, -106.4028)"
-  },
-  {
-   "service_id": "dcyf_child_care:213979",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(37.1808, -87.3839)"
-  },
-  {
-   "service_id": "dcyf_child_care:174070",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(41.6635, -87.6798)"
-  },
-  {
-   "service_id": "dcyf_child_care:1205232",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(44.1908, -88.4519)"
-  },
-  {
-   "service_id": "dcyf_child_care:1120193",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(40.8006, -73.9464)"
-  },
-  {
-   "service_id": "dcyf_child_care:1230195",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(32.7219, -117.1709)"
-  },
-  {
-   "service_id": "nppes_perinatal:1396864823",
-   "source_id": "nppes_perinatal",
-   "level": "error",
-   "code": "duplicate_row",
-   "message": "same name/address as another row from this source"
-  },
-  {
-   "service_id": "nppes_perinatal:1104200823",
-   "source_id": "nppes_perinatal",
-   "level": "error",
-   "code": "duplicate_row",
-   "message": "same name/address as another row from this source"
-  }
- ]
+ "errors": []
 }

@@ -227,3 +227,27 @@ J = {
  ("AMB-26", "Preferred Communities"): (0, 0, "", "refugee resettlement"),
  ("AMB-26", "Chronic Case Management, Care Coordination & Non-Emergency Medical Transportation"): (2, 1, "transportation", ""),
 }
+
+# ---- Items that appear only in the re-runs after the gap-fill (ours_top3_pr11.json, ours_top3_v2.json), 2026-12-05.
+# Same rater, same rubric. Facts from extractions.json.
+J.update({
+ ("AMB-04", "Energy assistance (LIHEAP) - Okanogan County Community Action Council"): (2, 2, "utilities", "electric bill; household of 6 on $3,400/month is under 150% FPL; phone scheduling"),
+ ("AMB-05", "Paid Family and Medical Leave customer care"): (2, 1, "time_off_work", "self-employed: covered only if they opted in, not discussed"),
+ ("AMB-06", "Global Solidarity Network Seattle"): (1, 1, "", "mutual aid in Shoreline, about 30 km from Kent; one-off help at most"),
+ ("AMB-07", "Hopelink"): (1, 2, "", "Apple Health ride broker; rides were not asked for"),
+ ("AMB-07", "Lifeline Support Center (phone and internet discount)"): (2, 2, "phone_internet", "on Apple Health, so Lifeline-eligible; she has no cell plan"),
+ ("AMB-10", "New Beginnings Community Advocacy Program"): (2, 2, "housing;emotional_support", "DV advocacy and housing help for a survivor in a motel"),
+ ("AMB-10", "THS Pregnant & Parenting Program (P3)"): (0, 0, "", "substance use treatment program; no substance use in this case"),
+ ("AMB-12", "Perinatal Support Washington Warm Line"): (2, 2, "emotional_support", ""),
+ ("AMB-13", "Paid Family and Medical Leave customer care"): (1, 2, "", "full-time employee, eligible; leave was not asked for"),
+ ("AMB-15", "Lifeline Support Center (phone and internet discount)"): (1, 2, "", "eligible by income; not asked for"),
+ ("AMB-17", "Southwest Youth & Family Services"): (1, 1, "", "family support in West Seattle, about 25 km away"),
+ ("AMB-20", "THS Pregnant & Parenting Program (P3)"): (0, 0, "", "substance use treatment program, 30 km; no substance use in this case"),
+ ("AMB-21", "Early Head Start"): (1, 1, "", "pregnant, so may qualify; child care was not asked for"),
+ ("AMB-21", "Energy assistance (LIHEAP) - Benton-Franklin Community Action Committee"): (2, 2, "utilities", "shut-off notice; $2,100/month for 6 is far under 150% FPL"),
+ ("AMB-22", "Lifeline Support Center (phone and internet discount)"): (2, 2, "phone_internet", "SSI qualifies; voice line, so she needs relay"),
+ ("AMB-22", "Paratransit Services"): (1, 2, "", "ride broker; rides not asked for"),
+ ("AMB-23", "Global Solidarity Network Seattle"): (1, 1, "", "mutual aid in Shoreline; halal and Dari unknown"),
+ ("AMB-24", "Lifeline Support Center (phone and internet discount)"): (2, 2, "phone_internet", "household of 5 on $3,500/month is under 135% FPL; needs a carrier that serves the ranch"),
+ ("AMB-25", "Southwest Youth & Family Services"): (1, 1, "", "family support; not low-barrier walk-in for an unsheltered person in active use"),
+})

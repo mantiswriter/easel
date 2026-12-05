@@ -1,0 +1,1443 @@
+{
+ "aggregate": {
+  "ours": {
+   "items": 78,
+   "empty_slots": 0,
+   "core_per_item": 7.32,
+   "core_per_slot": 7.32,
+   "total_per_item": 10.91,
+   "total_no_source_per_item": 8.91,
+   "mean_N": 1.38,
+   "mean_E": 1.58,
+   "mean_A": 1.88,
+   "mean_L": 1.53,
+   "mean_C": 0.95,
+   "mean_X": 1.59,
+   "mean_S": 2,
+   "pct_items_likely_eligible": 0.641,
+   "pct_items_eligible_or_unclear": 0.936,
+   "pct_items_clearly_ineligible": 0.064,
+   "pct_items_direct_need_match": 0.5,
+   "pct_items_good_fit": 0.372,
+   "pct_asked_needs_covered": 0.635,
+   "cases_all_needs_covered": 8
+  },
+  "uniteus_raw": {
+   "items": 78,
+   "empty_slots": 0,
+   "core_per_item": 6.4,
+   "core_per_slot": 6.4,
+   "total_per_item": 8.26,
+   "total_no_source_per_item": 7.26,
+   "mean_N": 1.04,
+   "mean_E": 0.94,
+   "mean_A": 1.82,
+   "mean_L": 1.23,
+   "mean_C": 1.37,
+   "mean_X": 0.86,
+   "mean_S": 1,
+   "pct_items_likely_eligible": 0.346,
+   "pct_items_eligible_or_unclear": 0.59,
+   "pct_items_clearly_ineligible": 0.41,
+   "pct_items_direct_need_match": 0.423,
+   "pct_items_good_fit": 0.269,
+   "pct_asked_needs_covered": 0.524,
+   "cases_all_needs_covered": 6
+  },
+  "uniteus_nav": {
+   "items": 67,
+   "empty_slots": 11,
+   "core_per_item": 8,
+   "core_per_slot": 6.87,
+   "total_per_item": 9.82,
+   "total_no_source_per_item": 8.82,
+   "mean_N": 1.88,
+   "mean_E": 1.61,
+   "mean_A": 1.84,
+   "mean_L": 1.22,
+   "mean_C": 1.45,
+   "mean_X": 0.82,
+   "mean_S": 1,
+   "pct_items_likely_eligible": 0.642,
+   "pct_items_eligible_or_unclear": 0.97,
+   "pct_items_clearly_ineligible": 0.03,
+   "pct_items_direct_need_match": 0.881,
+   "pct_items_good_fit": 0.567,
+   "pct_asked_needs_covered": 0.825,
+   "cases_all_needs_covered": 16
+  },
+  "ours_vs_uniteus_raw_core_per_slot": {
+   "ours_wins": 18,
+   "ties": 2,
+   "ours_loses": 6,
+   "tie_band": "within 0.3 points per slot"
+  },
+  "ours_vs_uniteus_nav_core_per_slot": {
+   "ours_wins": 12,
+   "ties": 2,
+   "ours_loses": 12,
+   "tie_band": "within 0.3 points per slot"
+  },
+  "overlap": {
+   "cases_with_any_shared_item_raw": 0,
+   "cases_with_any_shared_item_nav": 0,
+   "shared_items_raw": 0,
+   "shared_items_nav": 0,
+   "cases_with_shared_org_any_unite_us_list": 5,
+   "method": "items: exact match on normalised listing name; orgs: substring match on normalised org name, ignoring King County / Public Health"
+  }
+ },
+ "per_case": [
+  {
+   "case_id": "AMB-01",
+   "place": "Seattle (Rainier Valley)",
+   "needs_asked": [
+    "food",
+    "housing",
+    "baby_supplies"
+   ],
+   "ours": {
+    "items": [
+     "PHSKC-Odessa Brown-Othello",
+     "Help Me Grow Washington Hotline",
+     "Global Solidarity Network Seattle"
+    ],
+    "core_per_slot": 6.33,
+    "total_per_slot": 10.0,
+    "needs_covered": [
+     "baby_supplies",
+     "food"
+    ],
+    "pct_needs": 0.667
+   },
+   "uniteus_raw": {
+    "items": [
+     "Senior Nutrition Project's Food Pantry Offered By Filipino Community Of Seattle",
+     "Housing Search Assistance",
+     "Support Services Offered By Catholic Community Services' Pregnancy program"
+    ],
+    "core_per_slot": 6.67,
+    "total_per_slot": 8.67,
+    "needs_covered": [
+     "baby_supplies",
+     "food",
+     "housing"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_nav": {
+    "items": [
+     "Senior Nutrition Project's Food Pantry Offered By Filipino Community Of Seattle",
+     "Housing Search Assistance",
+     "Support Services Offered By Catholic Community Services' Pregnancy program"
+    ],
+    "core_per_slot": 6.67,
+    "total_per_slot": 8.67,
+    "needs_covered": [
+     "baby_supplies",
+     "food",
+     "housing"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-02",
+   "place": "Yakima",
+   "needs_asked": [
+    "health_coverage",
+    "childcare"
+   ],
+   "ours": {
+    "items": [
+     "Help Me Grow Washington Hotline",
+     "Castlevale Head Start",
+     "People for People"
+    ],
+    "core_per_slot": 7.67,
+    "total_per_slot": 11.33,
+    "needs_covered": [
+     "childcare",
+     "health_coverage"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_raw": {
+    "items": [
+     "Foundational Community Supports / FCS Supported Housing",
+     "Youth Mentoring",
+     "The Governor's Opportunity for Supportive Housing (GOSH)"
+    ],
+    "core_per_slot": 5.0,
+    "total_per_slot": 7.0,
+    "needs_covered": [],
+    "pct_needs": 0.0
+   },
+   "uniteus_nav": {
+    "items": [
+     "Health Care Coverage Assistance",
+     "Preschool",
+     "Benefit Navigation: Apple Health/Medicaid Renewal/Enrollment"
+    ],
+    "core_per_slot": 9.0,
+    "total_per_slot": 11.0,
+    "needs_covered": [
+     "childcare",
+     "health_coverage"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-03",
+   "place": "Spokane (Northeast)",
+   "needs_asked": [
+    "health_coverage",
+    "transportation"
+   ],
+   "ours": {
+    "items": [
+     "CHAS Health at Rogers High School",
+     "Special Mobility Services",
+     "Help Me Grow Washington Hotline"
+    ],
+    "core_per_slot": 8.33,
+    "total_per_slot": 12.33,
+    "needs_covered": [
+     "health_coverage",
+     "transportation"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_raw": {
+    "items": [
+     "Health Care Coverage Assistance",
+     "K through 6th Grade",
+     "Medicare Assistance"
+    ],
+    "core_per_slot": 7.33,
+    "total_per_slot": 9.33,
+    "needs_covered": [
+     "health_coverage"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_nav": {
+    "items": [
+     "Health Care Coverage Assistance",
+     "The Community Shuttle",
+     "Health and Wellness"
+    ],
+    "core_per_slot": 9.67,
+    "total_per_slot": 11.33,
+    "needs_covered": [
+     "health_coverage",
+     "transportation"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-04",
+   "place": "Omak (rural Okanogan)",
+   "needs_asked": [
+    "emotional_support",
+    "utilities"
+   ],
+   "ours": {
+    "items": [
+     "Perinatal Support Washington Warm Line",
+     "FHC Omak Dental Clinic",
+     "Colville Confederated Tribes-Omak"
+    ],
+    "core_per_slot": 7.33,
+    "total_per_slot": 11.0,
+    "needs_covered": [
+     "emotional_support"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_raw": {
+    "items": [
+     "Family Health Centers",
+     "Low-Income Emergency Assistance Program (LIHEAP)",
+     "School-Based Services Program"
+    ],
+    "core_per_slot": 7.33,
+    "total_per_slot": 9.33,
+    "needs_covered": [
+     "emotional_support",
+     "utilities"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_nav": {
+    "items": [
+     "Family Health Centers",
+     "Low-Income Emergency Assistance Program (LIHEAP)",
+     "Mental Health Services"
+    ],
+    "core_per_slot": 8.67,
+    "total_per_slot": 10.67,
+    "needs_covered": [
+     "emotional_support",
+     "utilities"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": [
+    "familyhealthcenters"
+   ]
+  },
+  {
+   "case_id": "AMB-05",
+   "place": "Tacoma",
+   "needs_asked": [
+    "pregnancy_and_parenting_support",
+    "emotional_support",
+    "time_off_work"
+   ],
+   "ours": {
+    "items": [
+     "Fern Infant Feeding And Wellness",
+     "Perinatal Support Washington Warm Line",
+     "Adonai Counseling and Employment"
+    ],
+    "core_per_slot": 8.0,
+    "total_per_slot": 11.0,
+    "needs_covered": [
+     "emotional_support"
+    ],
+    "pct_needs": 0.333
+   },
+   "uniteus_raw": {
+    "items": [
+     "Outpatient Treatment For Expectant Mothers",
+     "Mental & Emotional Health Services",
+     "Women's Health Care"
+    ],
+    "core_per_slot": 8.33,
+    "total_per_slot": 10.33,
+    "needs_covered": [
+     "emotional_support"
+    ],
+    "pct_needs": 0.333
+   },
+   "uniteus_nav": {
+    "items": [
+     "Parenting Support Services Offered By Care Net Pregnancy & Family Services",
+     "Mental & Emotional Health Services",
+     "Nurse-Family Partnership"
+    ],
+    "core_per_slot": 8.33,
+    "total_per_slot": 10.33,
+    "needs_covered": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "pct_needs": 0.667
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-06",
+   "place": "Kent",
+   "needs_asked": [
+    "time_off_work",
+    "money"
+   ],
+   "ours": {
+    "items": [
+     "Help Me Grow Washington Hotline",
+     "Global Solidarity Network Seattle",
+     "Bezos Academy"
+    ],
+    "core_per_slot": 4.67,
+    "total_per_slot": 8.33,
+    "needs_covered": [],
+    "pct_needs": 0.0
+   },
+   "uniteus_raw": {
+    "items": [
+     "Supportive Services for Veteran Families (SSVF)",
+     "Adoption Support Program",
+     "Victim Assistance Restitution Offered By King County Prosecuting Attorney"
+    ],
+    "core_per_slot": 3.67,
+    "total_per_slot": 5.67,
+    "needs_covered": [],
+    "pct_needs": 0.0
+   },
+   "uniteus_nav": {
+    "items": [
+     "Shared Bread"
+    ],
+    "core_per_slot": 2.33,
+    "total_per_slot": 3.0,
+    "needs_covered": [
+     "money"
+    ],
+    "pct_needs": 0.5
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-07",
+   "place": "Everett",
+   "needs_asked": [
+    "baby_supplies",
+    "phone_internet",
+    "health_coverage"
+   ],
+   "ours": {
+    "items": [
+     "Everett High School",
+     "Sea MAR CHC-Everett",
+     "Hopelink"
+    ],
+    "core_per_slot": 6.67,
+    "total_per_slot": 10.67,
+    "needs_covered": [
+     "health_coverage"
+    ],
+    "pct_needs": 0.333
+   },
+   "uniteus_raw": {
+    "items": [
+     "Pathway of Hope",
+     "Free or low-cost internet access",
+     "Black Crime Victim Services"
+    ],
+    "core_per_slot": 5.33,
+    "total_per_slot": 7.0,
+    "needs_covered": [
+     "phone_internet"
+    ],
+    "pct_needs": 0.333
+   },
+   "uniteus_nav": {
+    "items": [
+     "Material Goods",
+     "Free or low-cost internet access",
+     "Medical Case Management"
+    ],
+    "core_per_slot": 6.67,
+    "total_per_slot": 8.33,
+    "needs_covered": [
+     "baby_supplies",
+     "phone_internet"
+    ],
+    "pct_needs": 0.667
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-08",
+   "place": "Pasco",
+   "needs_asked": [
+    "food",
+    "childcare",
+    "transportation"
+   ],
+   "ours": {
+    "items": [
+     "Help Me Grow Washington Hotline",
+     "People for People",
+     "Day 1 Academies Org"
+    ],
+    "core_per_slot": 8.0,
+    "total_per_slot": 11.67,
+    "needs_covered": [
+     "childcare",
+     "food",
+     "transportation"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_raw": {
+    "items": [
+     "Boys And Girls Club Benton/Franklin Counties - Food Pantry",
+     "Child Care Aware of Eastern Washington/Early Achievers",
+     "Home Health Care"
+    ],
+    "core_per_slot": 6.33,
+    "total_per_slot": 8.0,
+    "needs_covered": [
+     "childcare",
+     "food"
+    ],
+    "pct_needs": 0.667
+   },
+   "uniteus_nav": {
+    "items": [
+     "Boys And Girls Club Benton/Franklin Counties - Food Pantry",
+     "Child Care Aware of Eastern Washington/Early Achievers",
+     "Fixed Bus Route"
+    ],
+    "core_per_slot": 7.33,
+    "total_per_slot": 8.67,
+    "needs_covered": [
+     "childcare",
+     "food",
+     "transportation"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-09",
+   "place": "Bellingham",
+   "needs_asked": [
+    "pregnancy_and_parenting_support",
+    "health_coverage"
+   ],
+   "ours": {
+    "items": [
+     "UCNW 218 Unity",
+     "Bellingham Birth Center, Inc, Ps",
+     "Help Me Grow Washington Hotline"
+    ],
+    "core_per_slot": 9.0,
+    "total_per_slot": 12.67,
+    "needs_covered": [
+     "health_coverage"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_raw": {
+    "items": [
+     "Early Head Start",
+     "Refugee Medical Assistance",
+     "Nurse-Family Partnership"
+    ],
+    "core_per_slot": 7.67,
+    "total_per_slot": 9.67,
+    "needs_covered": [
+     "pregnancy_and_parenting_support"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_nav": {
+    "items": [
+     "Early Head Start",
+     "Benefit Navigation: Apple Health/Medicaid Renewal/Enrollment",
+     "Nurse-Family Partnership"
+    ],
+    "core_per_slot": 8.67,
+    "total_per_slot": 10.67,
+    "needs_covered": [
+     "health_coverage",
+     "pregnancy_and_parenting_support"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-10",
+   "place": "Seattle (Central District)",
+   "needs_asked": [
+    "housing",
+    "emotional_support"
+   ],
+   "ours": {
+    "items": [
+     "New Beginnings Community Advocacy Program",
+     "Global Solidarity Network Seattle",
+     "THS Pregnant & Parenting Program (P3)"
+    ],
+    "core_per_slot": 6.67,
+    "total_per_slot": 9.67,
+    "needs_covered": [
+     "emotional_support",
+     "housing"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_raw": {
+    "items": [
+     "Disaster Relief Services Offered At American Red Cross",
+     "Behavioral Health Program",
+     "El Patio Affordable Housing & ECR Transitional Housing"
+    ],
+    "core_per_slot": 8.0,
+    "total_per_slot": 10.0,
+    "needs_covered": [
+     "emotional_support",
+     "housing"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_nav": {
+    "items": [
+     "El Patio Affordable Housing & ECR Transitional Housing",
+     "Behavioral Health Program",
+     "Shelter Dispatch Offered At Operation Nightwatch"
+    ],
+    "core_per_slot": 9.0,
+    "total_per_slot": 11.0,
+    "needs_covered": [
+     "emotional_support",
+     "housing"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-11",
+   "place": "Wenatchee",
+   "needs_asked": [
+    "child_health",
+    "childcare"
+   ],
+   "ours": {
+    "items": [
+     "Help Me Grow Washington Hotline",
+     "Chelan Douglas Child Services Association Org",
+     "1300 Kittitas"
+    ],
+    "core_per_slot": 7.33,
+    "total_per_slot": 11.33,
+    "needs_covered": [
+     "child_health",
+     "childcare"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_raw": {
+    "items": [
+     "Out-of-Network Organization",
+     "Out-of-Network Organization",
+     "Children and Youth with Special Health Care Needs (CYSHCN)"
+    ],
+    "core_per_slot": 4.0,
+    "total_per_slot": 5.0,
+    "needs_covered": [
+     "child_health"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_nav": {
+    "items": [
+     "Children and Youth with Special Health Care Needs (CYSHCN)",
+     "Child care",
+     "Early Support for Infants and Toddlers Program"
+    ],
+    "core_per_slot": 7.0,
+    "total_per_slot": 8.67,
+    "needs_covered": [
+     "child_health",
+     "childcare"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-12",
+   "place": "Aberdeen (Grays Harbor)",
+   "needs_asked": [
+    "transportation",
+    "food",
+    "emotional_support"
+   ],
+   "ours": {
+    "items": [
+     "Help Me Grow Washington Hotline",
+     "Paratransit Services",
+     "Perinatal Support Washington Warm Line"
+    ],
+    "core_per_slot": 8.67,
+    "total_per_slot": 12.33,
+    "needs_covered": [
+     "emotional_support",
+     "transportation"
+    ],
+    "pct_needs": 0.667
+   },
+   "uniteus_raw": {
+    "items": [
+     "Fixed Bus Route System Offered At Grays Harbor Transit",
+     "Food Pantry",
+     "Parent To Parent Family Services Offered At ARC Of Grays Harbor"
+    ],
+    "core_per_slot": 7.33,
+    "total_per_slot": 9.33,
+    "needs_covered": [
+     "food",
+     "transportation"
+    ],
+    "pct_needs": 0.667
+   },
+   "uniteus_nav": {
+    "items": [
+     "Medical Transportation (Paratransit)",
+     "Food Pantry",
+     "Peer support specialists"
+    ],
+    "core_per_slot": 9.33,
+    "total_per_slot": 11.33,
+    "needs_covered": [
+     "emotional_support",
+     "food",
+     "transportation"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-13",
+   "place": "Vancouver",
+   "needs_asked": [
+    "childcare"
+   ],
+   "ours": {
+    "items": [
+     "Columbia Esd 112 Ece Center",
+     "Help Me Grow Washington Hotline",
+     "Perinatal Support Washington Warm Line"
+    ],
+    "core_per_slot": 7.33,
+    "total_per_slot": 10.33,
+    "needs_covered": [
+     "childcare"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_raw": {
+    "items": [
+     "Early Care And Education",
+     "Learning Avenues Child Care Centers",
+     "Y's Care Preschool Program"
+    ],
+    "core_per_slot": 6.67,
+    "total_per_slot": 8.67,
+    "needs_covered": [
+     "childcare"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_nav": {
+    "items": [
+     "Early Care And Education"
+    ],
+    "core_per_slot": 2.67,
+    "total_per_slot": 3.33,
+    "needs_covered": [
+     "childcare"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-14",
+   "place": "Spokane Valley",
+   "needs_asked": [
+    "emotional_support",
+    "housing",
+    "money"
+   ],
+   "ours": {
+    "items": [
+     "Help Me Grow Washington Hotline",
+     "Perinatal Support Washington Warm Line",
+     "Catholic Charities of Eastern Washington (CCEW) - Adult Families w/ Children"
+    ],
+    "core_per_slot": 8.33,
+    "total_per_slot": 12.0,
+    "needs_covered": [
+     "emotional_support",
+     "housing"
+    ],
+    "pct_needs": 0.667
+   },
+   "uniteus_raw": {
+    "items": [
+     "Coaching for Suicide Bereavement",
+     "Food, Rent, and Utility Assistance",
+     "Spokane County Regional Veterans Services Center"
+    ],
+    "core_per_slot": 6.33,
+    "total_per_slot": 8.33,
+    "needs_covered": [
+     "housing",
+     "money"
+    ],
+    "pct_needs": 0.667
+   },
+   "uniteus_nav": {
+    "items": [
+     "Hospice & Palliative Care",
+     "Food, Rent, and Utility Assistance",
+     "Financial Assistance"
+    ],
+    "core_per_slot": 8.67,
+    "total_per_slot": 10.33,
+    "needs_covered": [
+     "emotional_support",
+     "housing",
+     "money"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-15",
+   "place": "Olympia",
+   "needs_asked": [
+    "food",
+    "baby_supplies",
+    "health_coverage"
+   ],
+   "ours": {
+    "items": [
+     "Sea Mar CHC - Tumwater Capitol Blvd SE",
+     "Sea Mar CHC-Olympia",
+     "Capitol Childcare Center"
+    ],
+    "core_per_slot": 8.33,
+    "total_per_slot": 12.0,
+    "needs_covered": [
+     "food",
+     "health_coverage"
+    ],
+    "pct_needs": 0.667
+   },
+   "uniteus_raw": {
+    "items": [
+     "COVID-19: Grab 'n Go Meals",
+     "Monthly Food and Supply Bank",
+     "Statewide Health Insurance Benefits Assistance (SHIBA)"
+    ],
+    "core_per_slot": 7.0,
+    "total_per_slot": 9.0,
+    "needs_covered": [
+     "baby_supplies",
+     "food"
+    ],
+    "pct_needs": 0.667
+   },
+   "uniteus_nav": {
+    "items": [
+     "Food Access",
+     "Monthly Food and Supply Bank",
+     "Statewide Health Insurance Benefits Assistance (SHIBA)"
+    ],
+    "core_per_slot": 8.33,
+    "total_per_slot": 10.33,
+    "needs_covered": [
+     "baby_supplies",
+     "food"
+    ],
+    "pct_needs": 0.667
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-16",
+   "place": "Toppenish (Yakama Nation area)",
+   "needs_asked": [
+    "transportation",
+    "food",
+    "pregnancy_and_parenting_support"
+   ],
+   "ours": {
+    "items": [
+     "Yakama Nation-Toppenish",
+     "Help Me Grow Washington Hotline",
+     "Toppenish CDC"
+    ],
+    "core_per_slot": 7.67,
+    "total_per_slot": 11.33,
+    "needs_covered": [
+     "food"
+    ],
+    "pct_needs": 0.333
+   },
+   "uniteus_raw": {
+    "items": [
+     "Home Health Care",
+     "Food Bank",
+     "WIC Program"
+    ],
+    "core_per_slot": 8.0,
+    "total_per_slot": 10.0,
+    "needs_covered": [
+     "food",
+     "pregnancy_and_parenting_support"
+    ],
+    "pct_needs": 0.667
+   },
+   "uniteus_nav": {
+    "items": [
+     "Ride coordination",
+     "Food Bank",
+     "WIC Program"
+    ],
+    "core_per_slot": 8.67,
+    "total_per_slot": 10.33,
+    "needs_covered": [
+     "food",
+     "pregnancy_and_parenting_support",
+     "transportation"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": [
+    "yakamanation"
+   ]
+  },
+  {
+   "case_id": "AMB-17",
+   "place": "Federal Way",
+   "needs_asked": [
+    "childcare",
+    "pregnancy_and_parenting_support"
+   ],
+   "ours": {
+    "items": [
+     "Christian Faith Federal Way",
+     "Doula Tab LLC",
+     "Southwest Youth & Family Services"
+    ],
+    "core_per_slot": 5.67,
+    "total_per_slot": 9.0,
+    "needs_covered": [
+     "childcare"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_raw": {
+    "items": [
+     "Summer day Camps Offered At Federal Way Community Center",
+     "Parenting Support Services Offered By Care Net Pregnancy & Family Services",
+     "Community Activities And Classes Offered At Federal Way Community Center"
+    ],
+    "core_per_slot": 4.33,
+    "total_per_slot": 6.33,
+    "needs_covered": [],
+    "pct_needs": 0.0
+   },
+   "uniteus_nav": {
+    "items": [
+     "Maternity Support Services and Infant Case Management (MSS/ICM)",
+     "Prenatal And Postnatal Care Offered At Healthpoint's Federal Way clinic"
+    ],
+    "core_per_slot": 4.0,
+    "total_per_slot": 5.33,
+    "needs_covered": [
+     "pregnancy_and_parenting_support"
+    ],
+    "pct_needs": 0.5
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-18",
+   "place": "Seattle (Wallingford)",
+   "needs_asked": [
+    "emotional_support",
+    "pregnancy_and_parenting_support"
+   ],
+   "ours": {
+    "items": [
+     "Christina Gutierrez Nd Lm Inc Ps",
+     "Perinatal Support Washington Warm Line",
+     "Swedish Medical Center/Ballard (Addiction Recovery Services)"
+    ],
+    "core_per_slot": 5.67,
+    "total_per_slot": 8.67,
+    "needs_covered": [
+     "emotional_support"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_raw": {
+    "items": [
+     "Cancer Support Services Offered At Cancer Lifeline",
+     "Well Women Care Offered at 3W Medical for Women",
+     "Counseling and Therapy Offered at Seattle Institute for Sex Therapy"
+    ],
+    "core_per_slot": 4.33,
+    "total_per_slot": 6.33,
+    "needs_covered": [],
+    "pct_needs": 0.0
+   },
+   "uniteus_nav": {
+    "items": [
+     "Perinatal Support",
+     "Education And Training Offered At University Of Washington Medical Center",
+     "Behavioral Health Services Offered At Samaritan Center Of Puget Sound"
+    ],
+    "core_per_slot": 6.67,
+    "total_per_slot": 8.67,
+    "needs_covered": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": [
+    "perinatalsupportwashington"
+   ]
+  },
+  {
+   "case_id": "AMB-19",
+   "place": "Moses Lake",
+   "needs_asked": [
+    "health_coverage",
+    "food"
+   ],
+   "ours": {
+    "items": [
+     "Moses Lake Community Health Center",
+     "Kids R Number 1 LLC #2",
+     "Perinatal Support Washington Warm Line"
+    ],
+    "core_per_slot": 7.67,
+    "total_per_slot": 10.67,
+    "needs_covered": [
+     "health_coverage"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_raw": {
+    "items": [
+     "Maternity Support Services (MSS) - Health insurance application assistance",
+     "Food Bank",
+     "Health insurance application assistance"
+    ],
+    "core_per_slot": 8.67,
+    "total_per_slot": 10.0,
+    "needs_covered": [
+     "food",
+     "health_coverage"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_nav": {
+    "items": [
+     "Maternity Support Services (MSS) - Health insurance application assistance",
+     "Food Bank"
+    ],
+    "core_per_slot": 6.0,
+    "total_per_slot": 7.0,
+    "needs_covered": [
+     "food",
+     "health_coverage"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": [
+    "moseslakecommunityhealthcenter"
+   ]
+  },
+  {
+   "case_id": "AMB-20",
+   "place": "Bremerton",
+   "needs_asked": [
+    "childcare",
+    "emotional_support"
+   ],
+   "ours": {
+    "items": [
+     "Marine Drive Childcare",
+     "Perinatal Support Washington Warm Line",
+     "THS Pregnant & Parenting Program (P3)"
+    ],
+    "core_per_slot": 6.67,
+    "total_per_slot": 9.67,
+    "needs_covered": [
+     "childcare",
+     "emotional_support"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_raw": {
+    "items": [
+     "Olympic Educational Service District 114 Early Learning",
+     "Skookum Contract Services",
+     "YMCA Child Watch"
+    ],
+    "core_per_slot": 7.67,
+    "total_per_slot": 9.33,
+    "needs_covered": [
+     "childcare"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_nav": {
+    "items": [
+     "Olympic Educational Service District 114 Early Learning",
+     "Mama Moves Kitsap Offered At Kitsap Public Health District",
+     "Military Family Respite Care"
+    ],
+    "core_per_slot": 9.33,
+    "total_per_slot": 11.33,
+    "needs_covered": [
+     "childcare",
+     "emotional_support"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-21",
+   "place": "Kennewick",
+   "needs_asked": [
+    "housing",
+    "utilities",
+    "money"
+   ],
+   "ours": {
+    "items": [
+     "Help Me Grow Washington Hotline",
+     "Benton County Department of Human Services",
+     "Early Head Start"
+    ],
+    "core_per_slot": 7.67,
+    "total_per_slot": 11.67,
+    "needs_covered": [
+     "housing"
+    ],
+    "pct_needs": 0.333
+   },
+   "uniteus_raw": {
+    "items": [
+     "Supportive Services For Veteran Families",
+     "Overcome Poverty",
+     "Diversion Cash Assistance (DCA)"
+    ],
+    "core_per_slot": 7.0,
+    "total_per_slot": 9.0,
+    "needs_covered": [
+     "money"
+    ],
+    "pct_needs": 0.333
+   },
+   "uniteus_nav": {
+    "items": [
+     "Utility payment assistance - Salvation Army - Pasco Corps",
+     "Diversion Cash Assistance (DCA)"
+    ],
+    "core_per_slot": 5.67,
+    "total_per_slot": 6.67,
+    "needs_covered": [
+     "money",
+     "utilities"
+    ],
+    "pct_needs": 0.667
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-22",
+   "place": "Port Angeles",
+   "needs_asked": [
+    "food",
+    "phone_internet"
+   ],
+   "ours": {
+    "items": [
+     "Clallam CDHHS-Port Angeles",
+     "Help Me Grow Washington Hotline",
+     "Paratransit Services"
+    ],
+    "core_per_slot": 6.33,
+    "total_per_slot": 10.33,
+    "needs_covered": [
+     "food"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_raw": {
+    "items": [
+     "Food And Clothing Bank Offered At The Answer For Youth",
+     "Free or low-cost internet access",
+     "Food Pantry And Commodities Offered At Salvation Army - Clallam"
+    ],
+    "core_per_slot": 6.0,
+    "total_per_slot": 7.67,
+    "needs_covered": [
+     "food"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_nav": {
+    "items": [
+     "Food And Clothing Bank Offered At The Answer For Youth",
+     "Free or low-cost internet access",
+     "Food Pantry And Commodities Offered At Salvation Army - Clallam"
+    ],
+    "core_per_slot": 6.0,
+    "total_per_slot": 7.67,
+    "needs_covered": [
+     "food"
+    ],
+    "pct_needs": 0.5
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-23",
+   "place": "Renton",
+   "needs_asked": [
+    "food",
+    "transportation"
+   ],
+   "ours": {
+    "items": [
+     "Help Me Grow Washington Hotline",
+     "Hopelink",
+     "Global Solidarity Network Seattle"
+    ],
+    "core_per_slot": 6.33,
+    "total_per_slot": 10.0,
+    "needs_covered": [
+     "transportation"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_raw": {
+    "items": [
+     "Food Pantry Offered At Tukwila Pantry",
+     "Home Health Care",
+     "Services"
+    ],
+    "core_per_slot": 5.0,
+    "total_per_slot": 6.67,
+    "needs_covered": [
+     "food"
+    ],
+    "pct_needs": 0.5
+   },
+   "uniteus_nav": {
+    "items": [
+     "Services",
+     "Food Offered At Margie Williams Helping Hands Center"
+    ],
+    "core_per_slot": 4.67,
+    "total_per_slot": 5.67,
+    "needs_covered": [
+     "food"
+    ],
+    "pct_needs": 0.5
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-24",
+   "place": "Colville (rural Stevens County)",
+   "needs_asked": [
+    "health_coverage",
+    "phone_internet",
+    "transportation"
+   ],
+   "ours": {
+    "items": [
+     "NEW Health Colville Dental",
+     "Special Mobility Services",
+     "Help Me Grow Washington Hotline"
+    ],
+    "core_per_slot": 7.33,
+    "total_per_slot": 11.33,
+    "needs_covered": [
+     "health_coverage",
+     "transportation"
+    ],
+    "pct_needs": 0.667
+   },
+   "uniteus_raw": {
+    "items": [
+     "Intensive Case Management Services",
+     "Drop-in Center",
+     "God's Love International"
+    ],
+    "core_per_slot": 5.0,
+    "total_per_slot": 7.0,
+    "needs_covered": [],
+    "pct_needs": 0.0
+   },
+   "uniteus_nav": {
+    "items": [
+     "Project 10Million"
+    ],
+    "core_per_slot": 2.0,
+    "total_per_slot": 2.67,
+    "needs_covered": [
+     "phone_internet"
+    ],
+    "pct_needs": 0.333
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-25",
+   "place": "Seattle (Georgetown / SODO)",
+   "needs_asked": [
+    "housing",
+    "food",
+    "health_coverage"
+   ],
+   "ours": {
+    "items": [
+     "Neighborcare Health at Georgetown",
+     "Sea Mar CHC-Seattle",
+     "Southwest Youth & Family Services"
+    ],
+    "core_per_slot": 8.67,
+    "total_per_slot": 12.33,
+    "needs_covered": [
+     "food",
+     "health_coverage"
+    ],
+    "pct_needs": 0.667
+   },
+   "uniteus_raw": {
+    "items": [
+     "Severe Weather Shelter Offered By Urban League Of Metropolitan Seattle",
+     "Food Pantry Offered At Providence Regina House",
+     "Community Health Plan of Washington (benefits navigation)"
+    ],
+    "core_per_slot": 8.67,
+    "total_per_slot": 10.33,
+    "needs_covered": [
+     "food",
+     "health_coverage",
+     "housing"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_nav": {
+    "items": [
+     "Severe Weather Shelter Offered By Urban League Of Metropolitan Seattle",
+     "Food Bank",
+     "Community Health Plan of Washington (benefits navigation)"
+    ],
+    "core_per_slot": 9.33,
+    "total_per_slot": 11.0,
+    "needs_covered": [
+     "food",
+     "health_coverage",
+     "housing"
+    ],
+    "pct_needs": 1.0
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": []
+  },
+  {
+   "case_id": "AMB-26",
+   "place": "Auburn",
+   "needs_asked": [
+    "health_coverage",
+    "food",
+    "transportation"
+   ],
+   "ours": {
+    "items": [
+     "HealthPoint Auburn",
+     "PHSKC-HealthPoint-Auburn",
+     "Hopelink"
+    ],
+    "core_per_slot": 8.0,
+    "total_per_slot": 12.0,
+    "needs_covered": [
+     "food",
+     "health_coverage",
+     "transportation"
+    ],
+    "pct_needs": 1.0
+   },
+   "uniteus_raw": {
+    "items": [
+     "Medication Assisted Treatment Offered By Healthpoint",
+     "Food Bags Offered At Messiah Lutheran Church",
+     "Preferred Communities"
+    ],
+    "core_per_slot": 4.67,
+    "total_per_slot": 6.67,
+    "needs_covered": [
+     "food"
+    ],
+    "pct_needs": 0.333
+   },
+   "uniteus_nav": {
+    "items": [
+     "Food Bags Offered At Messiah Lutheran Church",
+     "Chronic Case Management, Care Coordination & Non-Emergency Medical Transportation"
+    ],
+    "core_per_slot": 4.0,
+    "total_per_slot": 5.33,
+    "needs_covered": [
+     "food",
+     "transportation"
+    ],
+    "pct_needs": 0.667
+   },
+   "overlap_ours_raw": 0,
+   "overlap_ours_nav": 0,
+   "shared_orgs": [
+    "healthpoint"
+   ]
+  }
+ ]
+}

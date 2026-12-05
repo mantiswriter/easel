@@ -17,16 +17,18 @@ Rubric, 7 dimensions, each 0-2 (max 14):
 X and S are features we built on purpose, so the headline is the core fit score N+E+A+L+C (max 10). Totals with
 X and S are reported too.
 """
-import csv, json, random, re
+import csv, json, random, re, sys
 from collections import defaultdict
 from pathlib import Path
 from statistics import mean
 from judgments import J
 
 HERE = Path(__file__).resolve().parent
-ITEMS = json.loads((HERE / "items.json").read_text())
+# Usage: score.py [ours_file suffix], e.g. score.py ours_top3_v2.json _v2 (default: the baseline, which also writes the sheet)
+OURS_FILE, SUFFIX = (sys.argv[1], sys.argv[2]) if len(sys.argv) > 2 else ("ours_top3.json", "")
+ITEMS = json.loads((HERE / f"items{SUFFIX}.json").read_text())
 CASES = {c["case_id"]: c for c in json.loads((HERE / "extractions.json").read_text())}
-OURS = {r["persona_id"].replace("SYN-", ""): r for r in json.loads((HERE / "ours_top3.json").read_text())}
+OURS = {r["persona_id"].replace("SYN-", ""): r for r in json.loads((HERE / OURS_FILE).read_text())}
 TOOLS = ("ours", "uniteus_raw", "uniteus_nav")
 TRAVEL_KM = {"none": 5, "public_transit": 15, "rideshare": 20, "car": 40}
 LANG_MATCH = {"Chinese": ("mandarin", "chinese"), "Russian": ("russian", "ukrainian"), "Other": ("dari", "persian", "farsi")}
@@ -94,7 +96,7 @@ def norm(s):
 
 def main():
     rows = [score(it) for it in ITEMS]
-    with open(HERE / "scores.csv", "w", newline="") as fh:
+    with open(HERE / f"scores{SUFFIX}.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader(); w.writerows(rows)
 
@@ -155,7 +157,10 @@ def main():
                           cases_with_shared_org_any_unite_us_list=sum(bool(pc["shared_orgs"]) for pc in per_case),
                           method="items: exact match on normalised listing name; orgs: substring match on "
                                  "normalised org name, ignoring King County / Public Health")
-    (HERE / "results.json").write_text(json.dumps(dict(aggregate=agg, per_case=per_case), indent=1) + "\n")
+    (HERE / f"results{SUFFIX}.json").write_text(json.dumps(dict(aggregate=agg, per_case=per_case), indent=1) + "\n")
+    if SUFFIX:
+        print(json.dumps(agg, indent=1))
+        return
 
     # label-shuffled sheet: tool names, our "why"/eligibility labels and source names left out
     rng = random.Random(20261205)

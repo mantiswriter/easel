@@ -186,7 +186,26 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertTrue(all(r["modality"] == ["phone"] for r in self.ids("hca_nemt_brokers")))
         gay_city = next(r for r in self.ids("curated") if r["name"].startswith("Gay City"))
         self.assertEqual((gay_city["fit_tags"], gay_city["access_mode"]), (["lgbtq_affirming"], "walk_in"))
-        self.assertTrue(all(not r["transit_access"] and not r["waitlist_status"] for r in self.records))
+        # waitlist_status is only set where an agency page says intake is closed (LIHEAP rows)
+        self.assertTrue(all(not r["transit_access"] and not r["waitlist_status"] for r in self.records
+                            if r["source_id"] != "commerce_liheap"))
+
+    def test_gap_sources(self):
+        liheap = self.ids("commerce_liheap")
+        covered = {c for r in liheap for c in r["service_area"]}
+        self.assertEqual(len(covered), 39)                       # every WA county has an energy assistance agency
+        self.assertTrue(all(r["phone"] and r["programs"] == [prog("liheap", "delivers")] for r in liheap))
+        self.assertTrue(all(r["waitlist_status"] in (None, "closed") for r in liheap))
+        clark = next(r for r in liheap if r["service_area"] == ["Clark"])
+        self.assertEqual(clark["phone"], "(855) 353-4328")
+        cso = self.ids("dshs_cso")
+        self.assertEqual(len(cso), 51)
+        self.assertTrue(all(r["hours"] and r["lat"] and r["county"] for r in cso))   # county filled from ZIP
+        self.assertFalse(any("Tribe" in r["name"] or "Tribal" in r["name"] for r in cso))
+        lines = {r["name"]: r for r in self.ids("statewide_lines")}
+        pfml = lines["Paid Family and Medical Leave customer care"]
+        self.assertEqual((pfml["phone"], pfml["service_area"]), ("(833) 717-2273", ["statewide"]))
+        self.assertIn("lifeline", [p["program_id"] for p in lines["Lifeline Support Center (phone and internet discount)"]["programs"]])
 
     def test_county_view_includes_statewide(self):
         names = {n for (n,) in self.db.execute(

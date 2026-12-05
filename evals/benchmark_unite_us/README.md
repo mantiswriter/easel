@@ -82,6 +82,51 @@ Unite Us problems seen: "Out-of-Network Organization" placeholder cards (AMB-11)
 for ride coordination, no service type for paid family leave, and no local eviction-prevention results in the
 Tri-Cities.
 
+## Re-run after filling the gaps (2026-12-05)
+
+Isaac asked to fill the gaps this benchmark found: needs with no services, and missing phone numbers and hours.
+What was added to `data/services` (each source checked on the official page; see `data/services/SOURCES.md`):
+
+- **Utility bills:** the LIHEAP energy assistance agency for every one of WA's 39 counties (30 offices), from
+  Commerce's current county list, with phone, hours and rules read on each agency's own page.
+- **Emergency cash and Basic Food:** 51 DSHS Community Services Offices with address, coordinates and hours.
+- **Paid leave:** the Paid Family and Medical Leave customer care line (phone, hours).
+- **Phone and internet:** the Lifeline Support Center (phone, hours, English and Spanish).
+- **Recommender fixes:** those sites count only for the need they really serve, and a benefits office is not
+  offered for a program the person already receives.
+
+Unite Us lists, judgments of old items and the rubric are unchanged. `rerun_ours.py` makes two new top-3 files:
+`pr11` is the current data and recommender (it includes another thread's PR 11 changes) without the three new
+sources, so the difference between `pr11` and `v2` is the gap-fill alone. 19 new items were judged the same way
+(they are at the end of `judgments.py`).
+
+| Ours | v1 (above) | pr11 | v2 (gap-fill) | Unite Us as-is | Unite Us navigator-picked |
+|---|---|---|---|---|---|
+| Core fit per slot (/10) | 7.42 | 7.32 | **7.51** | 6.40 | 6.87 |
+| Asked needs covered | 65% | 64% | **73%** | 52% | 83% |
+| Cases with every asked need covered | 9 | 8 | **11** | 6 | 16 |
+| Items that directly match an asked need | 51% | 50% | **56%** | 42% | 88% |
+| Items the person clearly can't use | 5% | 6% | 6% | 41% | 3% |
+| Contact details shown (/2) | 0.99 | 0.95 | **1.06** | 1.37 | 1.45 |
+| Case wins / ties / losses vs navigator-picked | 11 / 3 / 12 | 12 / 2 / 12 | **15 / 0 / 11** | | |
+
+What changed: utility-bill cases now get their county's energy assistance agency (AMB-04 Omak, AMB-21 Kennewick
+with a shut-off notice), and phone/internet cases get Lifeline (AMB-07, AMB-22, AMB-24). AMB-05 now gets the paid
+leave line. AMB-06 (self-employed, not opted in) correctly still gets no paid leave site: the engine rules say
+she is not eligible.
+
+What did not change, honestly:
+
+- **Hours are still missing for most of our records.** The official datasets for WIC clinics, child care, Head
+  Start, ride brokers, coordinated entry and NPPES publish no hours, and the Help Me Grow and Perinatal Support
+  pages don't list them. We did not guess. The new sources all carry hours where the agency states them.
+- DCYF's child care dataset has a phone column, but only for 252 of 2,543 licenses and tied to a named contact
+  person, so we did not use it (privacy). Child care rows still show no phone.
+- Unite Us with a navigator still matches the asked need far more often (88% vs 56%). Our remaining misses
+  are mostly generic fills (the Help Me Grow hotline) and a few PR 11 rows that match too broadly: a substance use
+  treatment program (THS P3) tagged for perinatal mental health is now offered to people with no substance use
+  (AMB-10, AMB-20). That is flagged to the thread that owns those rows.
+
 ## Caveats (read before quoting the numbers)
 
 - **One rater, not blind.** Need match and eligibility were judged by Claude, the same session that ran the
@@ -116,8 +161,12 @@ Tri-Cities.
 
 ```
 python3 evals/benchmark_unite_us/build_cases.py   # needs data/services/out/services.json (PR 10)
-python3 evals/benchmark_unite_us/assemble.py
+python3 evals/benchmark_unite_us/assemble.py   # baseline; reads services.json for languages, so re-running on newer data changes items.json slightly
 python3 evals/benchmark_unite_us/score.py
+# re-run after the gap-fill (needs data/services/out/services.json from this branch)
+python3 evals/benchmark_unite_us/rerun_ours.py
+python3 evals/benchmark_unite_us/assemble.py ours_top3_pr11.json _pr11 && python3 evals/benchmark_unite_us/score.py ours_top3_pr11.json _pr11
+python3 evals/benchmark_unite_us/assemble.py ours_top3_v2.json _v2 && python3 evals/benchmark_unite_us/score.py ours_top3_v2.json _v2
 ```
 
 The Unite Us step is manual and is not re-run by these scripts.
@@ -139,4 +188,8 @@ findhelp was not run (Isaac: not for now).
 | `data/services/out/services.json` (PR 10) | Our recommendations | Built from the public sources listed in `data/services/` (WA DOH WIC GIS, HRSA health centre sites, DCYF licensed child care, Head Start locator, NPPES, FindTreatment.gov, HCA transport brokers, King County coordinated entry, hand-checked Help Me Grow, Perinatal Support WA, GSN pages); each record keeps its `source_url` |
 | Program rules (engine v3, PR 6) | Eligibility labels on our items | Each rule cites source text, checked in PR 6 |
 
-No new external data source is added by this folder.
+| WA Commerce LIHEAP county list, https://www.commerce.wa.gov/community-opportunities/liheap/ (updated 2026-11-18), and each agency's energy page | Gap-fill: utility bills | Official, current; facts only; 3 weatherization-only rows dropped; checked 2026-12-05 |
+| DSHS office locator, https://www.dshs.wa.gov/office-locations | Gap-fill: emergency cash, Basic Food | Official, current; facts only; tribal-hosted outstations left out; checked 2026-12-05 |
+| paidleave.wa.gov/get-help; lifelinesupport.org/get-help; fcc.gov/lifeline-consumer | Gap-fill: paid leave, phone/internet | Official, current; facts only; checked 2026-12-05 |
+
+The gap-fill sources live in `data/services/` (manual/, sources/, SOURCES.md); this folder adds none of its own.

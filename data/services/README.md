@@ -116,6 +116,15 @@ are usually different services in one building (e.g. WIC inside a health center)
 One-off organizations (statewide lines) go in [`curated/services.csv`](curated/services.csv) with their own
 `source_url` and `checked_on` date.
 
+Hand-recorded tables from official pages that have no download live in [`manual/`](manual/), one CSV per source:
+`commerce_liheap.csv` (energy bill help, one agency office per row, all 39 counties), `dshs_cso.csv` (51 DSHS
+Community Services Offices with hours) and `statewide_lines.csv` (paid leave and Lifeline lines). Each row says
+where its phone came from; re-check them each October when the heating season opens.
+
+In `recommend.py`, `TAG_NEEDS` limits these sites to the need they really serve (a LIHEAP agency meets
+`utilities`, not `housing`; Lifeline meets `phone_internet`, not `utilities`), and a benefits office is not offered
+for a program the person already receives (`current_benefits`).
+
 ## Privacy
 
 Only organizations and public sites. DCYF/ECEAP contact names and emails are dropped at download time.

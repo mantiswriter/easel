@@ -64,6 +64,10 @@ SERVICE_TAGS = {
     "sexual_assault": "Sexual assault advocacy and support",
     "legal_aid": "Free or low-cost civil legal help",
     "rent_utility_help": "Emergency rent or utility help",
+    "energy_assistance": "Help paying heating and electric bills (LIHEAP, SHEAP, utility discounts)",
+    "benefits_office": "State office to apply for cash help and Basic Food",
+    "paid_leave": "Paid family and medical leave",
+    "phone_internet_help": "Discounts on phone or internet service",
     # family support / navigation
     "parenting_support": "Parenting help line or classes",
     "resource_navigation": "Helps people find and apply for programs",

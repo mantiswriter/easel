@@ -1,9 +1,12 @@
 """Assemble the three top-3 lists per case (ours, Unite Us as-is, Unite Us navigator-picked) into items.json."""
 import json
+import sys
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SVC = {s["id"]: s for s in json.loads((HERE.parents[1] / "data/services/out/services.json").read_text())}
-ours = {r["persona_id"].replace("SYN-", ""): r for r in json.loads((HERE / "ours_top3.json").read_text())}
+# Usage: assemble.py [ours_file suffix], e.g. assemble.py ours_top3_v2.json _v2 (default: the baseline ours_top3.json)
+OURS_FILE, SUFFIX = (sys.argv[1], sys.argv[2]) if len(sys.argv) > 2 else ("ours_top3.json", "")
+ours = {r["persona_id"].replace("SYN-", ""): r for r in json.loads((HERE / OURS_FILE).read_text())}
 picks = [json.loads(l) for l in (HERE / "uniteus_picks.jsonl").read_text().splitlines()]
 items = []
 for cid, r in sorted(ours.items()):
@@ -27,5 +30,5 @@ for cid, r in sorted(ours.items()):
                               languages=it["languages"], services=it["services"], eligibility_text=it["eligibility_text"],
                               source="Unite Us listing (Kaiser directory)", url="", source_url="",
                               listing_id=it["listing_id"]))
-(HERE / "items.json").write_text(json.dumps(items, indent=1) + "\n")
+(HERE / f"items{SUFFIX}.json").write_text(json.dumps(items, indent=1) + "\n")
 print(len(items))
