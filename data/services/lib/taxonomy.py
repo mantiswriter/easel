@@ -61,6 +61,7 @@ SERVICE_TAGS = {
     "baby_supplies": "Free baby items (clothing, gear, hygiene) beyond diapers",
     "emergency_shelter": "Emergency shelter beds",
     "domestic_violence": "Domestic violence advocacy, helpline or shelter (location kept confidential)",
+    "sexual_assault": "Sexual assault advocacy and support",
     "rent_utility_help": "Emergency rent or utility help",
     # family support / navigation
     "parenting_support": "Parenting help line or classes",

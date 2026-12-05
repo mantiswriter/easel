@@ -57,6 +57,7 @@ NEED_PROGRAMS = {
     "time_off_work": ["paid_family_leave"],
     "pregnancy_and_parenting_support": ["nurse_family_partnership", "first_steps", "early_head_start"],
     "child_health": ["cyshcn", "apple_health_kids"],
+    "safety": [],  # no program; met by advocacy sites below
 }
 # Service tags that meet a need without any program gate.
 NEED_TAGS = {
@@ -69,8 +70,11 @@ NEED_TAGS = {
     "childcare": {"child_care_center", "infant_care"},
     "child_health": {"health_center", "primary_care"},
     "money": {"rent_utility_help"},
-    "housing": {"rent_utility_help", "emergency_shelter", "domestic_violence"},
+    "housing": {"rent_utility_help", "emergency_shelter"},
+    "safety": {"domestic_violence", "sexual_assault"},
 }
+# Survivor services are suggested only when the person's own answers raise safety (never as a generic match).
+SENSITIVE_TAGS = {"domestic_violence", "sexual_assault"}
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
 GATED_TAGS = {"wic_clinic": "wic", "nemt_broker": "apple_health_rides", "coordinated_entry": "housing_coordinated_entry",
@@ -134,6 +138,8 @@ def needs(p):
         screened.add("housing")
     if p.get("transport_barrier") == "yes":
         screened.add("transportation")
+    if "intimate_partner_violence" in lst(p.get("risk_factors")):
+        screened.add("safety")
     if p.get("child_special_health_needs") == "yes":
         screened.add("child_health")
     if "perinatal_mental_health" in lst(p.get("risk_factors")) or p.get("pregnancy_status") == "pregnancy_ended_no_birth":
@@ -168,6 +174,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     amin, amax, age = attrs.get("age_min"), attrs.get("age_max"), str(p.get("age") or "")
     if (amin or amax) and age.isdigit() and ((amin and int(age) < amin) or (amax and int(age) > amax)):
         return "skip", f"site serves ages {amin or 0}-{amax or 'up'} only"
+    if tags & SENSITIVE_TAGS and "safety" not in asked | screened:
+        return "skip", "survivor services are offered only when the person's answers point to a safety need"
     linked = [(x["program_id"], x["relation"]) for x in s["programs"] if x["program_id"] in PREFIX]
     gated = [GATED_TAGS[t] for t in tags if t in GATED_TAGS]
     statuses = {pid: res[pid] for pid, _ in linked}

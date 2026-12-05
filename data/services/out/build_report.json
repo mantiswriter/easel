@@ -1,11 +1,11 @@
 {
- "built_at": "2026-12-05T02:03:52+00:00",
+ "built_at": "2026-12-05T02:05:17+00:00",
  "total_records": 3866,
  "per_source": [
   {
    "id": "hrsa_health_centers",
    "status": "PASS",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 443,
    "kept": 443,
    "errors": 0,
@@ -14,16 +14,16 @@
   {
    "id": "samhsa_findtreatment",
    "status": "PASS",
-   "build_status": "ok",
-   "normalized": 84,
+   "build_status": "reused previous build",
+   "normalized": 83,
    "kept": 83,
-   "errors": 1,
-   "warnings": 7
+   "errors": 0,
+   "warnings": 5
   },
   {
    "id": "headstart_locator",
    "status": "PASS",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 278,
    "kept": 278,
    "errors": 0,
@@ -32,7 +32,7 @@
   {
    "id": "doh_wic_clinics",
    "status": "PASS (caveat)",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 207,
    "kept": 207,
    "errors": 0,
@@ -41,16 +41,16 @@
   {
    "id": "dcyf_child_care",
    "status": "PASS",
-   "build_status": "ok",
-   "normalized": 1894,
+   "build_status": "reused previous build",
+   "normalized": 1886,
    "kept": 1886,
-   "errors": 8,
+   "errors": 0,
    "warnings": 489
   },
   {
    "id": "dcyf_eceap",
    "status": "PASS (caveat)",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 469,
    "kept": 469,
    "errors": 0,
@@ -59,16 +59,16 @@
   {
    "id": "nppes_perinatal",
    "status": "PASS (caveat)",
-   "build_status": "ok",
-   "normalized": 298,
+   "build_status": "reused previous build",
+   "normalized": 296,
    "kept": 296,
-   "errors": 2,
-   "warnings": 545
+   "errors": 0,
+   "warnings": 540
   },
   {
    "id": "commerce_coordinated_entry",
    "status": "PASS (caveat)",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 96,
    "kept": 96,
    "errors": 0,
@@ -77,7 +77,7 @@
   {
    "id": "hca_nemt_brokers",
    "status": "PASS",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 39,
    "kept": 39,
    "errors": 0,
@@ -95,7 +95,7 @@
   {
    "id": "seattle_food_committee",
    "status": "PASS (caveat)",
-   "build_status": "ok",
+   "build_status": "reused previous build",
    "normalized": 29,
    "kept": 29,
    "errors": 0,
@@ -112,12 +112,9 @@
   }
  ],
  "issue_counts": {
-  "error:coords_outside_wa": 6,
-  "error:duplicate_id": 3,
-  "error:duplicate_row": 2,
-  "warning:no_coords": 943,
-  "warning:no_county": 10,
-  "warning:stale_source": 469
+  "warning:no_coords": 940,
+  "warning:no_county": 8,
+  "warning:stale_source": 467
  },
  "fetch_errors": {},
  "possible_duplicates": 692,
@@ -169,6 +166,7 @@
   "perinatal_mental_health": 2,
   "rent_utility_help": 2,
   "diaper_bank": 2,
+  "sexual_assault": 1,
   "family_planning": 1,
   "pregnancy_testing": 1
  },
@@ -227,83 +225,5 @@
   "problems": []
  },
  "counties_covered": 39,
- "errors": [
-  {
-   "service_id": "samhsa_findtreatment:540b218d2013",
-   "source_id": "samhsa_findtreatment",
-   "level": "error",
-   "code": "duplicate_id",
-   "message": "same id already kept"
-  },
-  {
-   "service_id": "dcyf_child_care:748917",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "duplicate_id",
-   "message": "same id already kept"
-  },
-  {
-   "service_id": "dcyf_child_care:967224",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "duplicate_id",
-   "message": "same id already kept"
-  },
-  {
-   "service_id": "dcyf_child_care:748950",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(42.8214, -106.4028)"
-  },
-  {
-   "service_id": "dcyf_child_care:213979",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(37.1808, -87.3839)"
-  },
-  {
-   "service_id": "dcyf_child_care:174070",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(41.6635, -87.6798)"
-  },
-  {
-   "service_id": "dcyf_child_care:1205232",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(44.1908, -88.4519)"
-  },
-  {
-   "service_id": "dcyf_child_care:1120193",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(40.8006, -73.9464)"
-  },
-  {
-   "service_id": "dcyf_child_care:1230195",
-   "source_id": "dcyf_child_care",
-   "level": "error",
-   "code": "coords_outside_wa",
-   "message": "(32.7219, -117.1709)"
-  },
-  {
-   "service_id": "nppes_perinatal:1396864823",
-   "source_id": "nppes_perinatal",
-   "level": "error",
-   "code": "duplicate_row",
-   "message": "same name/address as another row from this source"
-  },
-  {
-   "service_id": "nppes_perinatal:1104200823",
-   "source_id": "nppes_perinatal",
-   "level": "error",
-   "code": "duplicate_row",
-   "message": "same name/address as another row from this source"
-  }
- ]
+ "errors": []
 }

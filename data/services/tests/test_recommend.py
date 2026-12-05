@@ -139,6 +139,15 @@ class TestRecommend(unittest.TestCase):
         self.assertIn("line", ids)
         self.assertIn("childcare", r["no_eligible_site"])
 
+    def test_survivor_services_only_with_safety_need(self):
+        dv = site("dv", ["domestic_violence", "emergency_shelter"], cost="free")
+        services = self.services + [dv]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="housing"), services, places)
+        self.assertNotIn("dv", [t["service_id"] for t in r["top"]])
+        r = rc.recommend(persona(help_wanted="housing", risk_factors="intimate_partner_violence"), services, places)
+        self.assertEqual(r["top"][0]["service_id"], "dv")
+
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)
         b = rc.recommend(persona(), list(self.services), rc.Places(self.services))
