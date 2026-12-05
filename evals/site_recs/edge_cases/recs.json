@@ -4029,5 +4029,4108 @@
    "known_gap": [],
    "warn": []
   }
+ },
+ {
+  "persona_id": "SYN-EDGE-26",
+  "county": "Adams",
+  "zip": "99344",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "Spanish",
+  "needs_asked": [
+   "childcare",
+   "food"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "doh_wic_clinics:1",
+    "name": "Adams CHD-Othello",
+    "org": "Adams County Health Dept",
+    "sector": null,
+    "why": "you asked for help with food",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 0.4,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "425 E Main St Ste 700, Othello",
+    "phone": "(509) 659-3315",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 159.7
+   },
+   {
+    "service_id": "dcyf_child_care:320338",
+    "name": "Children's Garden Childcare Center, LLC",
+    "org": "Childrens Garden",
+    "sector": null,
+    "why": "you asked for help with childcare",
+    "needs_met": [
+     "childcare"
+    ],
+    "needs_met_directly": [
+     "childcare"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "working_connections_child_care: eligible_now"
+    ],
+    "distance_km": 0.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "615 N 7th Ave, Othello",
+    "phone": null,
+    "url": "https://www.findchildcarewa.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
+    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
+    "score": 159.5
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; staff speak Spanish; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 104.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 50,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-27",
+  "county": "Chelan",
+  "zip": "98801",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "phone_internet",
+   "utilities"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "commerce_liheap:ec1aa6e32cf0",
+    "name": "Energy assistance (LIHEAP) - Chelan-Douglas Community Action Council",
+    "org": "Chelan-Douglas Community Action Council",
+    "sector": null,
+    "why": "you asked for help with utilities",
+    "needs_met": [
+     "utilities"
+    ],
+    "needs_met_directly": [
+     "utilities"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "liheap: likely_fit"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "phone",
+     "in_person"
+    ],
+    "address": "1700 N Wenatchee Ave, Wenatchee",
+    "phone": "(509) 662-6156",
+    "url": "https://cdcac.org/energy-assistance/",
+    "hours": "Mon-Thu 7:30am-5:30pm",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://cdcac.org/energy-assistance/",
+    "source_name": "LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page)",
+    "score": 152.9
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you asked for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 159.3
+   },
+   {
+    "service_id": "dshs_cso:31cc8b900e5b",
+    "name": "Wenatchee Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 2.1,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "805 S Mission St, Wenatchee",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 96.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 72,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": [
+    "phone_internet met only by a hotline or navigator"
+   ]
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-28",
+  "county": "Clallam",
+  "zip": "98362",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "food",
+   "housing"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "dshs_cso:cf5c07f12233",
+    "name": "Port Angeles Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: eligible_now",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 1.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "201 W 1st St, Port Angeles",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 166.9
+   },
+   {
+    "service_id": "commerce_coordinated_entry:0531e768e03b",
+    "name": "Serenity House of Clallam County - Port Angeles Housing Resource Center",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 1.6,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "2203 W 18th St, Port Angeles",
+    "phone": "(360) 452-7224 x1",
+    "url": "https://serenityhouseclallam.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 143.8
+   },
+   {
+    "service_id": "doh_wic_clinics:14",
+    "name": "Clallam CDHHS-Port Angeles",
+    "org": "Clallam County Dept of Health and Human Services",
+    "sector": null,
+    "why": "you asked for help with food",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 0.9,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "111 E 3rd St, Port Angeles",
+    "phone": "(360) 417-2274",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 159.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 64,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-29",
+  "county": "Cowlitz",
+  "zip": "98632",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "child_health"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-009131",
+    "name": "FHC Olympia Way Clinic",
+    "org": "Cowlitz Family Health Center",
+    "sector": null,
+    "why": "you asked for help with child health; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.8,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1717 Olympia Way, Suite 206, Longview",
+    "phone": "(360) 423-7740",
+    "url": "https://www.cowlitzfamilyhealth.oeg",
+    "hours": "50 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 165.8
+   },
+   {
+    "service_id": "dshs_cso:14d94b201154",
+    "name": "Kelso Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 3.4,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "711 Vine St, Kelso",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 95.4
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 89.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 65,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-30",
+  "county": "Douglas",
+  "zip": "98802",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "baby_supplies"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "doh_wic_clinics:10",
+    "name": "Chelan Douglas HD-East Wenatchee",
+    "org": "Chelan Douglas Health District",
+    "sector": null,
+    "why": "you asked for help with baby supplies",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 1.1,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "200 Valley Mall Pkwy, East Wenatchee",
+    "phone": "(509) 886-6408",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 159.2
+   },
+   {
+    "service_id": "dshs_cso:31cc8b900e5b",
+    "name": "Wenatchee Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 1.9,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "805 S Mission St, Wenatchee",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 96.5
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-011087",
+    "name": "CVCH East Wenatchee Express Care",
+    "org": "Columbia Valley Community Health",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "900 Eastmont Ave, East Wenatchee",
+    "phone": "(509) 884-9000",
+    "url": "https://www.cvch.org",
+    "hours": "50 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 96.0
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 76,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [
+    "baby_supplies not met directly by any pick (known data gap)"
+   ],
+   "warn": [
+    "baby_supplies met only by a hotline or navigator"
+   ]
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-31",
+  "county": "Franklin",
+  "zip": "99301",
+  "location_precision": "zip",
+  "transport": "public_transit",
+  "travel_limit_km": 15,
+  "language": "Spanish",
+  "needs_asked": [
+   "health_coverage",
+   "money"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-034806",
+    "name": "TCCH Mobile Dental Clinic",
+    "org": "Tri-Cities Community Health",
+    "sector": null,
+    "why": "you asked for help with health coverage; sliding fee",
+    "needs_met": [
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "715 W Court St, Pasco",
+    "phone": "(509) 547-2204",
+    "url": "https://www.mytcch.org",
+    "hours": "30 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 163.4
+   },
+   {
+    "service_id": "dshs_cso:88a892854eb6",
+    "name": "Kennewick Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you asked for help with money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 7.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "6909 Crosswind Blvd, Kennewick",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 152.5
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; staff speak Spanish; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 104.3
+   }
+  ],
+  "excluded": [
+   {
+    "sites": 1,
+    "program": "paid_family_leave",
+    "reason": "0 h < 820.",
+    "rule_ids": [
+     "rcw-50a-15-010",
+     "pfml-faq-eligibility"
+    ]
+   },
+   {
+    "sites": 0,
+    "program": "pregnant_women_assistance",
+    "reason": "Has children, so TANF (not PWA) is the program to check.",
+    "rule_ids": [
+     "wac-388-400-0055",
+     "wac-388-478-0035"
+    ]
+   }
+  ],
+  "n_candidates": 116,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-32",
+  "county": "Grays Harbor",
+  "zip": "98520",
+  "location_precision": "zip",
+  "transport": "none",
+  "travel_limit_km": 5,
+  "language": "English",
+  "needs_asked": [
+   "transportation"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "hca_nemt_brokers:7e314ef50913",
+    "name": "Paratransit Services",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "needs_met_directly": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(360) 377-7007",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 151.4
+   },
+   {
+    "service_id": "dshs_cso:c2190996b2dd",
+    "name": "Aberdeen Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: eligible_now",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 0.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "415 W Wishkah St, Aberdeen",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 96.1
+   },
+   {
+    "service_id": "hca_first_steps_mss:0999f24b49cc",
+    "name": "Sea Mar Community Health Centers – Aberdeen Clinic",
+    "org": "Sea Mar Community Health Centers",
+    "sector": null,
+    "why": "you qualify for help with pregnancy and parenting support",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "first_steps: eligible_now"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person",
+     "home_visit",
+     "virtual"
+    ],
+    "address": "1813 Sumner Ave., Aberdeen",
+    "phone": "(360) 538-3900",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
+    "score": 91.4
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 62,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-33",
+  "county": "Island",
+  "zip": "98277",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "emotional_support"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 147.9
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-037200",
+    "name": "Sea Mar CHC - Oak Harbor E. Whidbey Ave.",
+    "org": "Sea Mar Community Health Centers",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.4,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "926 E Whidbey Ave, Oak Harbor",
+    "phone": "(360) 679-9216",
+    "url": null,
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 96.1
+   },
+   {
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "perinatal_support_wa: likely_fit"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 141.4
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 61,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-34",
+  "county": "Jefferson",
+  "zip": "98368",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "baby_supplies"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:eac2dbbb8f04",
+    "name": "YMCA of Jefferson County diaper bank",
+    "org": "Olympic Peninsula YMCA",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
+    "needs_met": [
+     "baby_supplies"
+    ],
+    "needs_met_directly": [
+     "baby_supplies"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1919 Blaine Street, Port Townsend",
+    "phone": "(360) 385-5811",
+    "url": "https://www.olympicpeninsulaymca.org/diaper-distribution",
+    "hours": "During branch hours",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.olympicpeninsulaymca.org/diaper-distribution",
+    "source_name": "Hand-checked entry from https://www.olympicpeninsulaymca.org/diaper-distribution",
+    "score": 157.9
+   },
+   {
+    "service_id": "dshs_cso:c5a24eda7efd",
+    "name": "Port Townsend Branch Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 0.9,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "2507 Evans Vista, Port Townsend",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 97.2
+   },
+   {
+    "service_id": "dcyf_child_care:1479206",
+    "name": "Olympic Community Action Programs",
+    "org": "Port Townsend Head Start Early Head Start",
+    "sector": null,
+    "why": "you qualify for help with childcare",
+    "needs_met": [
+     "childcare"
+    ],
+    "needs_met_directly": [
+     "childcare"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "working_connections_child_care: eligible_now"
+    ],
+    "distance_km": 0.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1351 7th St Ste Y, Port Townsend",
+    "phone": null,
+    "url": "https://www.findchildcarewa.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
+    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
+    "score": 89.5
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 90,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-35",
+  "county": "Kittitas",
+  "zip": "98926",
+  "location_precision": "zip",
+  "transport": "public_transit",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "food",
+   "transportation"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "dshs_cso:6623de41cfd7",
+    "name": "Ellensburg Branch Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: eligible_now",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 1.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1100 W University Way, Ellensburg",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 164.5
+   },
+   {
+    "service_id": "hca_nemt_brokers:1e804410f879",
+    "name": "People for People",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "needs_met_directly": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(509) 248-6793",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 151.4
+   },
+   {
+    "service_id": "doh_wic_clinics:32",
+    "name": "Comm Health CW-Ellensburg",
+    "org": "Comm Health of Central Washington",
+    "sector": null,
+    "why": "you asked for help with food",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 1.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "607 E Mountain View Ave, Ellensburg",
+    "phone": "(509) 962-7077",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 156.8
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 43,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-36",
+  "county": "Lewis",
+  "zip": "98531",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "pregnancy_and_parenting_support"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "hca_first_steps_mss:b5e47380f039",
+    "name": "Answers Counseling, Consultation & Case Management Services",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "first_steps: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "home_visit"
+    ],
+    "address": null,
+    "phone": "(360) 493-4088",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
+    "score": 150.0
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-024677",
+    "name": "Valley View Health Center Centralia Pediatric Dental",
+    "org": "Lewis County Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_later"
+    ],
+    "distance_km": 0.8,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "711 Harrison Ave, Centralia",
+    "phone": "(360) 736-5405",
+    "url": "https://www.vvhc.org",
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.8
+   },
+   {
+    "service_id": "nppes_perinatal:1710341300",
+    "name": "Compass Birthing Services",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1728 S Gold St, Centralia",
+    "phone": "(360) 807-4421",
+    "url": null,
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1710341300",
+    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
+    "score": 125.0
+   }
+  ],
+  "excluded": [
+   {
+    "sites": 0,
+    "program": "early_head_start",
+    "reason": "Income $2900 > 130% FPL $2344.",
+    "rule_ids": [
+     "dcyf-head-start"
+    ]
+   }
+  ],
+  "n_candidates": 141,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-37",
+  "county": "Mason",
+  "zip": "98584",
+  "location_precision": "zip",
+  "transport": "public_transit",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "transportation"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "hca_nemt_brokers:dfb59f0c8ff9",
+    "name": "Paratransit Services",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "needs_met_directly": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(360) 377-7007",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 151.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-024981",
+    "name": "Peninsula Community Health Services - Franklin Street",
+    "org": "Peninsula Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "627 W Franklin St, Shelton",
+    "phone": "(360) 377-3776",
+    "url": "https://www.pchsweb.org",
+    "hours": "45 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 94.0
+   },
+   {
+    "service_id": "dshs_cso:05d9689b4bf3",
+    "name": "Shelton Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 2.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "2505 Olympic Hwy N, Shelton",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 92.7
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 141,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-38",
+  "county": "Pacific",
+  "zip": "98577",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "safety"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "dshs_dv_programs:37ddaae8b329",
+    "name": "Crisis Support Network",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with safety",
+    "needs_met": [
+     "safety"
+    ],
+    "needs_met_directly": [
+     "safety"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": "Raymond",
+    "phone": "(800) 435-7276",
+    "url": "http://crisis-support.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.domesticviolenceinforeferral.org/domestic-violence-programs",
+    "source_name": "Domestic Violence Programs by county (Washington Domestic Violence Information & Referral)",
+    "score": 141.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-009286",
+    "name": "Valley View Health Center - Raymond",
+    "org": "Lewis County Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "300 Ocean Ave, Raymond",
+    "phone": "(360) 942-3040",
+    "url": "https://www.vvhc.org",
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 96.0
+   },
+   {
+    "service_id": "dshs_cso:55b7a15cc2de",
+    "name": "South Bend Branch Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 5.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "307 Robert Bush Dr E, South Bend",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 94.0
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 52,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-39",
+  "county": "Skagit",
+  "zip": "98273",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "housing"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "commerce_coordinated_entry:f6fff486adb3",
+    "name": "Centralized Intake - Volunteers of America Western Washington (VOA)",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 2.9,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "n/a",
+    "phone": "(360) 862-4357",
+    "url": "https://www.voaww.org/connect",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 142.8
+   },
+   {
+    "service_id": "dshs_cso:576c284c9e90",
+    "name": "Mount Vernon Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 1.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "900 E College Way, Mount Vernon",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 96.8
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-001468",
+    "name": "Sea Mar CHC - Mt. Vernon N. LaVenture Rd.",
+    "org": "Sea Mar Community Health Centers",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1400 N Laventure Rd, Mount Vernon",
+    "phone": "(360) 428-4075",
+    "url": "https://www.seamar.org",
+    "hours": "48 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 96.0
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 177,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-40",
+  "county": "Skamania",
+  "zip": "98648",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "health_coverage"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-037654",
+    "name": "One Community Health - Stevenson",
+    "org": "One Community Health",
+    "sector": null,
+    "why": "you asked for help with health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_later"
+    ],
+    "distance_km": 1.9,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "875 SW Rock Creek Dr, Stevenson",
+    "phone": "(509) 493-2133",
+    "url": null,
+    "hours": "50 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 165.0
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 89.3
+   },
+   {
+    "service_id": "doh_wic_clinics:167",
+    "name": "Skamania County Health Department",
+    "org": "Skamania County Health Dept",
+    "sector": null,
+    "why": "you qualify for help with baby supplies, food",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 1.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "710 SW Rock Creek Dr, Stevenson",
+    "phone": "(509) 427-3850",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 88.7
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 34,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-41",
+  "county": "Stevens",
+  "zip": "99114",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "childcare"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "dcyf_child_care:2732180",
+    "name": "Jungle Kids",
+    "org": "Jungle Kids Early Learning Childcare Center LLC",
+    "sector": null,
+    "why": "you asked for help with childcare",
+    "needs_met": [
+     "childcare"
+    ],
+    "needs_met_directly": [
+     "childcare"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "working_connections_child_care: eligible_now"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "282 W 1st Ave, Colville",
+    "phone": null,
+    "url": "https://www.findchildcarewa.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
+    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
+    "score": 160.0
+   },
+   {
+    "service_id": "dshs_cso:075568d1e653",
+    "name": "Tri County-Colville Community Service Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 0.8,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1100 S Main St, Colville",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 97.3
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-029775",
+    "name": "NEW Health Colville Dental",
+    "org": "New Health Programs Association",
+    "sector": null,
+    "why": "you qualify for help with health coverage; sliding fee",
+    "needs_met": [
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "161 E 3rd Ave, Colville",
+    "phone": "(509) 684-1440",
+    "url": "https://www.newhealth.org",
+    "hours": "50 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 96.0
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 50,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-42",
+  "county": "Walla Walla",
+  "zip": "99362",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "emotional_support"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:413aa4e8d0ee",
+    "name": "PSI Queer & Trans Parent Support Group (online)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 147.9
+   },
+   {
+    "service_id": "dshs_cso:1c6e642d0594",
+    "name": "Walla Walla Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 2.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1371 W Pine St, Walla Walla",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 96.2
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-003694",
+    "name": "Family Medical Center",
+    "org": "Yakima Valley Farm Workers Clinic",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1120 W Rose St, Walla Walla",
+    "phone": "(509) 525-6695",
+    "url": "https://www.yvfwc.com",
+    "hours": "66.5 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.5
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 39,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-43",
+  "county": "Whatcom",
+  "zip": "98225",
+  "location_precision": "zip",
+  "transport": "public_transit",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "baby_supplies"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:8bf008c748fc",
+    "name": "Bellingham Food Bank Drive Thru (diapers and formula)",
+    "org": "Bellingham Food Bank",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "baby_supplies",
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1824 Ellis St, Bellingham",
+    "phone": "(360) 676-0392",
+    "url": "https://www.bellinghamfoodbank.org/get-food",
+    "hours": "Tuesday 3:30-6:30 PM",
+    "access_mode": "appointment",
+    "cost": null,
+    "access_badges": [
+     "Evening or weekend hours"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.bellinghamfoodbank.org/get-food",
+    "source_name": "Hand-checked entry from https://www.bellinghamfoodbank.org/get-food",
+    "score": 151.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-012801",
+    "name": "UCNW 218 Unity",
+    "org": "Unity Care Northwest",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "218 Unity St, Bellingham",
+    "phone": "(360) 752-7406",
+    "url": "https://www.unitycarenw.org",
+    "hours": "55.5 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.2
+   },
+   {
+    "service_id": "dshs_cso:0c5690c9071e",
+    "name": "Bellingham Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 4.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "4101 Meridian St, Bellingham",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 89.5
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 165,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-44",
+  "county": "King",
+  "zip": "98104",
+  "location_precision": "zip",
+  "transport": "public_transit",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "housing"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "commerce_coordinated_entry:9e4d41a07d60",
+    "name": "North King County: Solid Ground - North Seattle",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with housing",
+    "needs_met": [
+     "housing"
+    ],
+    "needs_met_directly": [
+     "housing"
+    ],
+    "eligibility": "likely_fit",
+    "programs": [
+     "housing_coordinated_entry: likely_fit"
+    ],
+    "distance_km": 0.6,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1501 N 45th St, Seattle",
+    "phone": "(206) 694-6833",
+    "url": null,
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
+    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
+    "score": 143.8
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-000603",
+    "name": "Tb Control Program-Public Health",
+    "org": "King County",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "325 9th Ave, Seattle",
+    "phone": "(206) 744-4579",
+    "url": "http://www.kingcounty.gov/healthservices/health/communicable/tb.aspx",
+    "hours": "37.5 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.8
+   },
+   {
+    "service_id": "dshs_cso:8fd03afb2981",
+    "name": "Capitol Hill Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 1.4,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1700 E Cherry St, Seattle",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 95.1
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 1389,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-45",
+  "county": "Pierce",
+  "zip": "98404",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "Vietnamese",
+  "needs_asked": [
+   "food"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "dshs_cso:426e81b4f81e",
+    "name": "Pierce Central Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 2.1,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1301 E 72nd St, Tacoma",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 166.3
+   },
+   {
+    "service_id": "doh_wic_clinics:234",
+    "name": "MultiCare HS-Eastside Family Support",
+    "org": "MultiCare Health Systems",
+    "sector": null,
+    "why": "you asked for help with food",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 1.9,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "3569 E Roosevelt Ave, Tacoma",
+    "phone": "(253) 403-1349",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 158.6
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-039885",
+    "name": "ICHS at Sound Auburn",
+    "org": "International Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; staff speak Vietnamese; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 20.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "4238 Auburn Way N, Auburn",
+    "phone": "(253) 444-0106",
+    "url": "https://www.ichs.com",
+    "hours": "45 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee",
+     "staff speak Vietnamese"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 96.0
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 742,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-46",
+  "county": "Yakima",
+  "zip": "98901",
+  "location_precision": "zip",
+  "transport": "none",
+  "travel_limit_km": 5,
+  "language": "English",
+  "needs_asked": [
+   "food",
+   "housing"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:5bd837b72747",
+    "name": "Rod's House Resource Center (ages 13-24)",
+    "org": "Rod's House",
+    "sector": "nonprofit",
+    "why": "you asked for help with food, housing; free",
+    "needs_met": [
+     "food",
+     "housing"
+    ],
+    "needs_met_directly": [
+     "food",
+     "housing"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "204 S Naches Ave, Yakima",
+    "phone": "(509) 895-2665",
+    "url": "https://rodshouse.org/2-all-locations/",
+    "hours": "Mon, Tue, Thu, Fri: ages 18-24 9:30am-12:30pm, ages 13-17 1:30-4:30pm. Wed: ages 18-24 10am-12pm, ages 13-17 12:30-3pm.",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://rodshouse.org/2-all-locations/",
+    "source_name": "Hand-checked entry from https://rodshouse.org/2-all-locations/",
+    "score": 156.4
+   },
+   {
+    "service_id": "curated:3a7c72748c22",
+    "name": "Highland Food Bank",
+    "org": "Highland Food Bank",
+    "sector": null,
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "416 Maple St, Tieton",
+    "phone": "(509) 901-7800",
+    "url": "http://www.highlandfoodbank.org/",
+    "hours": "Sat 8-10am",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://yakimacounty.us/3101/Food-Banks",
+    "source_name": "Hand-checked entry from https://yakimacounty.us/3101/Food-Banks",
+    "score": 157.9
+   },
+   {
+    "service_id": "doh_wic_clinics:205",
+    "name": "Yakima NHS-Yakima",
+    "org": "Yakima Neighborhood Health Services",
+    "sector": null,
+    "why": "you asked for help with food",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 0.8,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "12 S 8th St, Yakima",
+    "phone": "(509) 454-4143",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 155.2
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 206,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-47",
+  "county": "King",
+  "zip": "98052",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "food"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:554d61738633",
+    "name": "Renewal Food Bank",
+    "org": "Renewal Food Bank",
+    "sector": "nonprofit",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 5.6,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "15022 Bel-Red Road, Bellevue",
+    "phone": "(425) 736-8132",
+    "url": "https://renewalfoodbank.org",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://renewalfoodbank.org/our-mission",
+    "source_name": "Hand-checked entry from https://renewalfoodbank.org/our-mission",
+    "score": 152.2
+   },
+   {
+    "service_id": "curated:2a1ad9d95535",
+    "name": "Free Food For All Really (Really) Free Market",
+    "org": "Free Food For All",
+    "sector": "nonprofit",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 14.4,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Outside Yesler Community Center, 917 E Yesler Way, Seattle",
+    "phone": null,
+    "url": "https://www.freefoodforall.org/",
+    "hours": "Every Saturday and Sunday, year round",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "No ID needed",
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 57,
+    "access_unknown": [
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.freefoodforall.org/about-us.html",
+    "source_name": "Hand-checked entry from https://www.freefoodforall.org/about-us.html",
+    "score": 149.9
+   },
+   {
+    "service_id": "curated:d83233191150",
+    "name": "Seattle Community Fridge - Capitol Hill",
+    "org": "Seattle Community Fridge",
+    "sector": "mutual_aid",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 13.6,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "745 19th Ave E, Seattle",
+    "phone": null,
+    "url": "https://www.seattlecommunityfridge.org/",
+    "hours": null,
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.seattlecommunityfridge.org/locations",
+    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
+    "score": 149.1
+   }
+  ],
+  "excluded": [
+   {
+    "sites": 50,
+    "program": "wic",
+    "reason": "Income $9500 > $4212 for 3.",
+    "rule_ids": [
+     "cfr-7-246-7",
+     "doh-wic-eligibility"
+    ]
+   },
+   {
+    "sites": 0,
+    "program": "basic_food",
+    "reason": "Income $9500 > $3607 for SNAP household of 2 (unborn not counted).",
+    "rule_ids": [
+     "wac-388-414-0001",
+     "dshs-eaz-basic-food-ce",
+     "dshs-hr1-impact-2025"
+    ]
+   }
+  ],
+  "n_candidates": 51,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-48",
+  "county": "King",
+  "zip": "98003",
+  "location_precision": "zip",
+  "transport": "public_transit",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "baby_supplies",
+   "childcare",
+   "food",
+   "housing",
+   "transportation",
+   "utilities"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "doh_wic_clinics:94",
+    "name": "PHSKC-Federal Way PCH-Federal Way",
+    "org": "Public Health Seattle King County",
+    "sector": null,
+    "why": "you asked for help with baby supplies, food",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 0.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "33431 13th Pl S, Federal Way",
+    "phone": "(206) 477-6800",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": "Monday - Friday: 8 am to 5 pm",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 158.8
+   },
+   {
+    "service_id": "commerce_liheap:e34cdf1756ab",
+    "name": "Energy assistance (LIHEAP) - Multi-Service Center",
+    "org": "Multi-Service Center",
+    "sector": null,
+    "why": "you asked for help with utilities",
+    "needs_met": [
+     "utilities"
+    ],
+    "needs_met_directly": [
+     "utilities"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "liheap: likely_fit"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "phone",
+     "in_person"
+    ],
+    "address": "1200 S 336th St, Federal Way",
+    "phone": "(253) 517-2263",
+    "url": "https://mschelps.org/ill_resources/energy-assistance/",
+    "hours": "Appointment line 24 hours",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend"
+    ],
+    "source_url": "https://mschelps.org/ill_resources/energy-assistance/",
+    "source_name": "LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page)",
+    "score": 151.4
+   },
+   {
+    "service_id": "hca_nemt_brokers:481902ec14ea",
+    "name": "Hopelink",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "needs_met_directly": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(800) 923-7433",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 151.4
+   }
+  ],
+  "excluded": [
+   {
+    "sites": 0,
+    "program": "working_connections_child_care",
+    "reason": "Needs an approved activity (work, school, WorkFirst or BFET plan).",
+    "rule_ids": [
+     "dcyf-wccc",
+     "dcyf-wccc-copay-2026"
+    ]
+   }
+  ],
+  "n_candidates": 1409,
+  "unmet_needs": [
+   "childcare",
+   "housing"
+  ],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": [
+    "baby_supplies met only by a hotline or navigator"
+   ]
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-49",
+  "county": "Pierce",
+  "zip": "98499",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "phone_internet"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you asked for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 159.3
+   },
+   {
+    "service_id": "dshs_cso:cc8ee6ba013f",
+    "name": "Lakewood Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: eligible_now",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 1.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "5712 Main St SW, Lakewood",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 96.7
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-004478",
+    "name": "Lakewood Clinic",
+    "org": "Community Health Care",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_later"
+    ],
+    "distance_km": 1.8,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "10510 Gravelly Lake Dr SW, Lakewood",
+    "phone": "(253) 589-7030",
+    "url": "https://www.commhealth.org",
+    "hours": "60 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.1
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 649,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": [
+    "phone_internet met only by a hotline or navigator"
+   ]
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-50",
+  "county": "Benton",
+  "zip": "99352",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "time_off_work"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "statewide_lines:6e8e5d662284",
+    "name": "Paid Family and Medical Leave customer care",
+    "org": "WA Employment Security Department",
+    "sector": "government",
+    "why": "you asked for help with time off work; free",
+    "needs_met": [
+     "money",
+     "time_off_work"
+    ],
+    "needs_met_directly": [
+     "money",
+     "time_off_work"
+    ],
+    "eligibility": "eligible_later",
+    "programs": [
+     "paid_family_leave: eligible_later"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(833) 717-2273",
+    "url": "https://paidleave.wa.gov/",
+    "hours": "Mon-Fri 8:30am-4:30pm (closed holidays)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://paidleave.wa.gov/get-help/",
+    "source_name": "Hand-checked entry from https://paidleave.wa.gov/get-help/",
+    "score": 137.9
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-018890",
+    "name": "TCCH Richland - Endocrinology & Diabetes Center",
+    "org": "Tri-Cities Community Health",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; not eligible for apple health pregnancy; may cost money; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "apple_health_pregnancy: not_eligible",
+     "apple_health_kids: eligible_later"
+    ],
+    "distance_km": 0.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "915 Goethals Dr, Richland",
+    "phone": "(509) 547-2204 x50954",
+    "url": null,
+    "hours": "50 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 86.2
+   },
+   {
+    "service_id": "dcyf_child_care:2282183",
+    "name": "Goose & Rev Academy",
+    "org": "Abcdino Academy 2",
+    "sector": null,
+    "why": "you qualify for help with childcare",
+    "needs_met": [
+     "childcare"
+    ],
+    "needs_met_directly": [
+     "childcare"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "working_connections_child_care: eligible_later"
+    ],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "814 Comstock Street, Richland",
+    "phone": null,
+    "url": "https://www.findchildcarewa.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
+    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
+    "score": 80.0
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 99,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
  }
 ]

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the 25 synthetic edge-case profiles through engine_v3 and recommend.py, then check the top 3.
+"""Run the 50 synthetic edge-case profiles through engine_v3 and recommend.py, then check the top 3.
 
     python3 evals/site_recs/edge_cases/run.py
 

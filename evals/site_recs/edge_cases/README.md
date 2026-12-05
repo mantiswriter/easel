@@ -1,9 +1,12 @@
 # Edge-case profiles for site recommendations
 
-25 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+50 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
+EDGE-26 to 50 add one profile in each of the other 18 counties (so all 39 are covered) and more edge cases: a family
+shelter resident, a Vietnamese speaker, an unsheltered 17-year-old, a high-income person asking for food, six needs at
+once, phone and internet only, an employee eligible for paid leave, and an undocumented person needing coverage.
 
 ```
 python3 evals/site_recs/edge_cases/run.py
