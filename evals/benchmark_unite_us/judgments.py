@@ -305,3 +305,11 @@ J.update({
  ("AMB-22", "Port Angeles Community Services Office"): (2, 2, "food", "Basic Food; on SSI, $1,350/month for 4"),
  ("AMB-23", "Seattle Community Fridge - Burien"): (2, 2, "food", "free community fridge, no requirements; halal unknown"),
 })
+
+# v4 re-run on PR 18 head 9142266 (school-based clinics skipped; mutual aid rent help indirect).
+J.update({
+ ("AMB-03", "Unify Community Health, Northeast"): (2, 2, "health_coverage", "health centre with enrollment help; uninsured and pregnant"),
+ ("AMB-07", "Everett-North Clinic"): (2, 2, "health_coverage", "health centre; can check and enroll the baby's Apple Health"),
+ ("AMB-08", "Tri Cities CH-Pasco"): (2, 2, "food", "WIC clinic; pregnant, on Apple Health"),
+ ("AMB-11", "CVCH New Path"): (2, 2, "child_health", "freestanding health centre; paediatric care and referrals for Down syndrome"),
+})
