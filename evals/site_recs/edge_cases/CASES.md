@@ -518,7 +518,7 @@ Notes: no pick lists Dari (known data gap)
 
 **Profile:** Age 29; pregnant, due 2027-03-05; Spokane County (ZIP 99202); speaks English; not working; Apple Health (Medicaid); stable housing; uses public transit; substance use.
 
-**Needs asked:** emotional support
+**Needs asked:** emotional support. **Also screened:** substance_use_support
 
 > I'm pregnant, due in March. I need someone to talk to.
 
@@ -529,13 +529,12 @@ Notes: no pick lists Dari (known data gap)
 1. Refugee & Immigrant Connections Spokane (RICS) - perinatal mental health program (emotional support, 2.4 km)
    - Source note (our summary, not a quote): State-funded perinatal mental health program (prenatal to two years postpartum): emotional well-being, screening pathways and links to community support (DCYF). Contact the organization for what it offers. Serves Spokane county.
    - Source: Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health) ([link](https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf))
-2. Perry Street Clinic (child health, health coverage, 0.7 km)
+2. Parent-Child Assistance Program (PCAP) at New Horizon Care Centers (Spokane) (pregnancy and parenting support, substance_use_support, 2.6 km)
+   - Source quote (service tags): "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy" ([page](https://pcap.psychiatry.uw.edu/))
+   - Record source: [Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/](https://pcap.psychiatry.uw.edu/how-to-make-a-referral/)
+3. Perry Street Clinic (child health, health coverage, 0.7 km)
    - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
-3. PREPARES (Catholic Charities Eastern Washington) (baby supplies, emotional support, pregnancy and parenting support, 2.6 km)
-   - Source quote (populations served): "PREPARES walks beside families as they nurture their children from pregnancy to the child’s 5th birthday." ([page](https://www.cceasternwa.org/capa))
-   - Source quote (cost): "PREPARES offers free supportive services for parents and caregivers to build loving bonds with their children preparing them for healthy futures." ([page](https://www.cceasternwa.org/capa))
-   - Record source: [Hand-checked entry from https://www.cceasternwa.org/capa](https://www.cceasternwa.org/capa)
 
 ## EDGE-22: Shayla (Benton County)
 
@@ -1026,7 +1025,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Profile:** Age 29; postpartum, birth 2026-10-15; 1 child (age 0); Walla Walla County (ZIP 99362); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; substance use.
 
-**Needs asked:** emotional support
+**Needs asked:** emotional support. **Also screened:** substance_use_support
 
 > I had my baby in October. I need someone to talk to.
 
@@ -1038,12 +1037,11 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Source quote (populations served): "providing peer support to parents in need" ([page](https://perinatalsupport.org/about-us/))
    - Source quote (languages): "Call or text our toll free peer support line (se habla español)." ([page](https://perinatalsupport.org/))
    - Record source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
-2. Walla Walla Community Services Office (food, money, 2.2 km)
+2. Comprehensive Healthcare (Walla Walla) (pregnancy and parenting support, substance_use_support, 2.6 km)
+   - Source: FindTreatment.gov locator export (WA, pregnant/postpartum programs) ([link](https://findtreatment.gov/locator/exportsAsJson/v2?sAddr=%22-122.33%2C47.61%22&limitType=0&limitValue=15&pageSize=2000&page=1))
+3. Walla Walla Community Services Office (food, money, 2.2 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. Family Medical Center (child health, health coverage, 1.2 km)
-   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
-   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
 
 ## EDGE-43: Riley (Whatcom County)
 
@@ -1881,7 +1879,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Profile:** Age 27; postpartum, birth 2026-08-08; 1 child (age 0); Snohomish County (ZIP 98270); speaks English; not working; Apple Health (Medicaid); at risk of losing housing; has a car; substance use.
 
-**Needs asked:** pregnancy and parenting support. **Also screened:** housing, legal_help
+**Needs asked:** pregnancy and parenting support. **Also screened:** housing, legal_help, substance_use_support
 
 > I had my baby in August. I might lose our place soon. I need help with the pregnancy and parenting.
 
@@ -1889,15 +1887,15 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. First Legal Clinic - Legal and Parent Ally Support (legal_help, pregnancy and parenting support)
-   - Source note (our summary, not a quote): State-funded community-based child abuse prevention program: parent education and support (DCYF). Serves King, Pierce, Snohomish counties.
-   - Source: Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health) ([link](https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf))
+1. Parent-Child Assistance Program (PCAP) at Sound Pathways (Everett) (pregnancy and parenting support, substance_use_support, 15.1 km)
+   - Source quote (service tags): "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy" ([page](https://pcap.psychiatry.uw.edu/))
+   - Record source: [Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/](https://pcap.psychiatry.uw.edu/how-to-make-a-referral/)
 2. Centralized Intake (housing, 15.3 km)
    - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
-3. Sea Mar Community Centers – Marysville Clinic (pregnancy and parenting support, 0.0 km)
-   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
-   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
-   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
+3. Eviction Defense Screening Line (free lawyer for renters facing eviction) (legal_help)
+   - Source quote (eligibility requirements): "the tenant earns less than 200% of the Federal poverty level" ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
+   - Source quote (service tags): "Renters who have a low income in Washington State may be appointed a free lawyer before a court can proceed with an eviction lawsuit." ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
+   - Record source: [Hand-checked entry from https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state)
 
 ## EDGE-77: Grace (Spokane County)
 
@@ -2505,10 +2503,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
 2. PHSKC-Odessa Brown-Othello (baby supplies, food, 0.5 km)
    - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
-3. Ethiopian Community in Seattle (ECS) (health coverage, 0.0 km)
+3. Ethiopian Community in Seattle (social services) (health coverage, 0.0 km)
+   - Source quote (service tags): "ECS supports the community to gain access and utilize various social services, including health, education, housing, and employment." ([page](https://ecseattle.org/social-services/))
    - Source quote (service tags): "Focusing on education, health, and housing, the organization helps community members navigate the complexities of social services." ([page](https://www.ecseattle.org/))
-   - Source quote (culturally specific for): "build a healthy, thriving Ethiopian and East African community" ([page](https://www.ecseattle.org/))
-   - Record source: [Hand-checked entry from https://www.ecseattle.org/](https://www.ecseattle.org/)
+   - Record source: [Hand-checked entry from https://ecseattle.org/social-services/](https://ecseattle.org/social-services/)
 
 ## EDGE-102: Nia (King County)
 
@@ -4608,9 +4606,9 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Our top 3 today (pass):**
 
-1. Humane Society for Southwest Washington CHOW free pet food (Vancouver) (pet_care, 5.9 km)
-   - Source quote (service tags): "Our CHOW program is available to any family or individual in need of pet food assistance." ([page](https://southwesthumane.org/services/pet-food-assistance))
-   - Record source: [Hand-checked entry from https://southwesthumane.org/services/pet-food-assistance](https://southwesthumane.org/services/pet-food-assistance)
+1. Humane Society for Southwest Washington CHOW free pet food (ReTails, Vancouver) (pet_care, 5.9 km)
+   - Source quote (service tags): "Our CHOW program is available to any family or individual in need of pet food assistance." ([page](https://www.southwesthumane.org/services/pet-food-assistance))
+   - Record source: [Hand-checked entry from https://www.southwesthumane.org/services/pet-food-assistance](https://www.southwesthumane.org/services/pet-food-assistance)
 2. Columbia River Community Services Office (food, money, 0.6 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
@@ -4899,7 +4897,7 @@ Notes: warning: same organization twice: Special Mobility Services
 
 **Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Thurston County (ZIP 98512); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; substance use.
 
-**Needs asked:** pregnancy and parenting support
+**Needs asked:** pregnancy and parenting support. **Also screened:** substance_use_support
 
 > I'm pregnant, due in March. I need help with the pregnancy and parenting.
 
@@ -4907,7 +4905,7 @@ Notes: warning: same organization twice: Special Mobility Services
 
 **Our top 3 today (pass):**
 
-1. Parent-Child Assistance Program (PCAP) at Family Education and Support Services (Tumwater) (pregnancy and parenting support, 1.9 km)
+1. Parent-Child Assistance Program (PCAP) at Family Education and Support Services (Tumwater) (pregnancy and parenting support, substance_use_support, 1.9 km)
    - Source quote (service tags): "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy" ([page](https://pcap.psychiatry.uw.edu/))
    - Record source: [Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/](https://pcap.psychiatry.uw.edu/how-to-make-a-referral/)
 2. Sea Mar Community Health Center – Olympia MSS / WIC (pregnancy and parenting support, 3.6 km)
@@ -4924,7 +4922,7 @@ Notes: warning: same organization twice: Special Mobility Services
 
 **Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Spokane County (ZIP 99201); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit; substance use.
 
-**Needs asked:** pregnancy and parenting support
+**Needs asked:** pregnancy and parenting support. **Also screened:** substance_use_support
 
 > I had my baby in October. I need help with the pregnancy and parenting.
 
@@ -4932,7 +4930,7 @@ Notes: warning: same organization twice: Special Mobility Services
 
 **Our top 3 today (pass):**
 
-1. Parent-Child Assistance Program (PCAP) at New Horizon Care Centers (Spokane) (pregnancy and parenting support, 2.6 km)
+1. Parent-Child Assistance Program (PCAP) at New Horizon Care Centers (Spokane) (pregnancy and parenting support, substance_use_support, 2.6 km)
    - Source quote (service tags): "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy" ([page](https://pcap.psychiatry.uw.edu/))
    - Record source: [Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/](https://pcap.psychiatry.uw.edu/how-to-make-a-referral/)
 2. Community Health Association of Spokane - Denny Murphy Clinic (pregnancy and parenting support, 0.0 km)
@@ -5427,10 +5425,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
 1. Ichs - Holly Park Medical & Dental Clinic (child health, health coverage, 0.6 km)
    - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
-2. Ethiopian Community in Seattle (ECS) (health coverage, 0.0 km)
+2. Ethiopian Community in Seattle (social services) (health coverage, 0.0 km)
+   - Source quote (service tags): "ECS supports the community to gain access and utilize various social services, including health, education, housing, and employment." ([page](https://ecseattle.org/social-services/))
    - Source quote (service tags): "Focusing on education, health, and housing, the organization helps community members navigate the complexities of social services." ([page](https://www.ecseattle.org/))
-   - Source quote (culturally specific for): "build a healthy, thriving Ethiopian and East African community" ([page](https://www.ecseattle.org/))
-   - Record source: [Hand-checked entry from https://www.ecseattle.org/](https://www.ecseattle.org/)
+   - Record source: [Hand-checked entry from https://ecseattle.org/social-services/](https://ecseattle.org/social-services/)
 3. Public Health Seattle King County - Columbia Center for Health (pregnancy and parenting support, 0.0 km)
    - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
    - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
@@ -6954,3 +6952,152 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 3. Pierce North Community Services Office (food, money, 3.7 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-281: Marisol (Thurston County)
+
+**Case:** Olympia 98506, postpartum, lost coverage, can't afford her blood pressure pills
+
+**Profile:** Age 33; postpartum, birth 2025-10-30; 1 child (age 1); Thurston County (ZIP 98506); speaks English; works part time; no insurance; stable housing; has a car.
+
+**Needs asked:** medications
+
+> I had my baby in October. I need medications.
+
+**Checks:** must meet medications
+
+**Our top 3 today (pass):**
+
+1. The Olympia Free Clinic - medical care (adults, uninsured or underinsured) (child health, medications, 0.0 km)
+   - Source quote (service tags): "We are happy to provide initial care for chronic medical conditions such as diabetes, high blood pressure, depression, and other conditions." ([page](https://www.theolympiafreeclinic.org/services))
+   - Source quote (service tags): "We have an in-house pharmacy with a limited supply of common prescription medications to help meet your immediate needs." ([page](https://www.theolympiafreeclinic.org/services))
+   - Record source: [Hand-checked entry from https://www.theolympiafreeclinic.org/clinic-hours](https://www.theolympiafreeclinic.org/clinic-hours)
+2. Sea Mar CHC - Olympia Ensign Rd NE (child health, health coverage, 1.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Olympia Community Services Office (food, money, 9.7 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-282: Delphine (Thurston County)
+
+**Case:** Lacey 98503, pregnant, new rear-facing car seat, wants it checked before the birth
+
+**Profile:** Age 26; pregnant, due 2027-02-14; Thurston County (ZIP 98503); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** car seat
+
+> I'm pregnant, due in February. I need car seat.
+
+**Checks:** must meet car seat
+
+**Our top 3 today (pass):**
+
+1. Thurston County Public Health free car seat inspections (Olympia) (car_seat, 4.8 km)
+   - Source quote (service tags): "We are now offering FREE car seat inspections for families at our Lilly Road building." ([page](https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health))
+   - Source quote (access mode): "Fill out this form to request an appointment to ensure your baby and/or child is riding correctly in the car!" ([page](https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health))
+   - Record source: [Hand-checked entry from https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health](https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health)
+2. Sea Mar CHC - Lacey Woodland Square Loop (child health, health coverage, 2.0 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+
+## EDGE-283: Kasey (Spokane County)
+
+**Case:** Spokane 99201, postpartum, drinking more since the birth, asked for food help: recovery help is offered because she named substance use
+
+**Profile:** Age 29; postpartum, birth 2026-09-10; 1 child (age 0); Spokane County (ZIP 99201); speaks English; not working; Apple Health (Medicaid); stable housing; bus; substance use.
+
+**Needs asked:** food. **Also screened:** substance_use_support
+
+> I had my baby in September. I need food.
+
+**Checks:** must meet food, substance use support
+
+**Our top 3 today (pass):**
+
+1. Spokane Maple Community Services Office (food, money, 1.0 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+2. Parent-Child Assistance Program (PCAP) at New Horizon Care Centers (Spokane) (pregnancy and parenting support, substance_use_support, 2.6 km)
+   - Source quote (service tags): "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy" ([page](https://pcap.psychiatry.uw.edu/))
+   - Record source: [Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/](https://pcap.psychiatry.uw.edu/how-to-make-a-referral/)
+3. Our Place Community Outreach food market (food, 0.0 km)
+   - Source quote (cost): "All services are 100% free, no ID or documentation required, no judgement." ([page](https://www.ourplacespokane.org/services))
+   - Source quote (hours): "Wednesdays 3:30 - 6 PM" ([page](https://www.ourplacespokane.org/services))
+   - Record source: [Hand-checked entry from https://www.ourplacespokane.org/services](https://www.ourplacespokane.org/services)
+
+## EDGE-284: Noor (King County)
+
+**Case:** Seattle 98134, pregnant, lonely and anxious, no substance use: recovery groups must not be offered
+
+**Profile:** Age 31; pregnant, due 2027-03-08; King County (ZIP 98134); speaks English; works full time; private insurance; stable housing; bus.
+
+**Needs asked:** emotional support
+
+> I'm pregnant, due in March. I need someone to talk to.
+
+**Checks:** must meet emotional support; must not offer recovery support
+
+**Our top 3 today (pass):**
+
+1. PEPS parent peer-support groups (emotional support, 3.0 km)
+   - Source quote (service tags): "PEPS brings parents together through peer-support groups, gatherings, and workshops." ([page](https://www.peps.org/))
+   - Source quote (cost): "Flexible pricing so cost isn't a barrier." ([page](https://www.peps.org/))
+   - Record source: [Hand-checked entry from https://www.peps.org/](https://www.peps.org/)
+2. Perinatal Support Washington Warm Line (emotional support)
+   - Source quote (populations served): "providing peer support to parents in need" ([page](https://perinatalsupport.org/about-us/))
+   - Source quote (languages): "Call or text our toll free peer support line (se habla español)." ([page](https://perinatalsupport.org/))
+   - Record source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
+3. Families of Color Seattle (FOCS) parent groups (emotional support, 3.0 km)
+   - Source quote (culturally specific for): "Connecting BIPOC families to build a loving community where they can be their full selves." ([page](https://www.focseattle.org/))
+   - Record source: [Hand-checked entry from https://www.focseattle.org/](https://www.focseattle.org/)
+
+## EDGE-285: Annika (Pierce County)
+
+**Case:** Tacoma 98402, postpartum, new to town and isolated, asked for ways to meet people
+
+**Profile:** Age 27; postpartum, birth 2026-08-01; 1 child (age 0); Pierce County (ZIP 98402); speaks English; not working; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** social connection
+
+> I had my baby in August. I need to meet other parents, I feel alone.
+
+**Checks:** must meet social connection
+
+**Our top 3 today (pass):**
+
+1. WA Warm Line (peer support line, Crisis Connections) (emotional support, social_connection)
+   - Source quote (service tags): "Human connection and peer support" ([page](https://crisisconnections.org/wa-warm-line))
+   - Source quote (hours): "2pm – 9pm / 7 Days a Week" ([page](https://crisisconnections.org/wa-warm-line))
+   - Record source: [Hand-checked entry from https://crisisconnections.org/wa-warm-line](https://crisisconnections.org/wa-warm-line)
+2. Hilltop Regional Health Center (child health, health coverage, 1.1 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Pierce North Community Services Office (food, money, 2.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-286: Tova (Pierce County)
+
+**Case:** Tacoma 98402, pregnant, asked only for food: free museum nights and theatre must not take a slot
+
+**Profile:** Age 24; pregnant, due 2027-04-11; 1 child (age 4); Pierce County (ZIP 98402); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** food
+
+> I'm pregnant, due in April. I need food.
+
+**Checks:** must meet food; must not offer free recreation
+
+**Our top 3 today (pass):**
+
+1. Pierce North Community Services Office (food, money, 2.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+2. Sea Mar CHC-Tacoma (baby supplies, food, 1.6 km)
+   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+3. Hilltop Regional Health Center (child health, health coverage, 1.1 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))

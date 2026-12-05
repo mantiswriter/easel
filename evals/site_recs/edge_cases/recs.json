@@ -1760,7 +1760,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 578,
+  "n_candidates": 577,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2393,7 +2393,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 161,
+  "n_candidates": 160,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3047,7 +3047,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 100,
+  "n_candidates": 101,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3211,7 +3211,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 763,
+  "n_candidates": 762,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3233,7 +3233,9 @@
   "needs_asked": [
    "emotional_support"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "substance_use_support"
+  ],
   "top": [
    {
     "service_id": "dcyf_strengthening_families:476da1f305cc",
@@ -3273,6 +3275,51 @@
     "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
     "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
     "score": 155.2
+   },
+   {
+    "service_id": "curated:453ece5fc165",
+    "name": "Parent-Child Assistance Program (PCAP) at New Horizon Care Centers (Spokane)",
+    "org": "New Horizon Care Centers",
+    "sector": "nonprofit",
+    "why": "your answers suggest substance use support; for parents who used alcohol or drugs during pregnancy",
+    "needs_met": [
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.6,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person",
+     "phone"
+    ],
+    "address": "Spokane",
+    "phone": "(509) 838-6092",
+    "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "score": 121.2
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-014535",
@@ -3320,54 +3367,10 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 95.0
-   },
-   {
-    "service_id": "curated:419fef207dfc",
-    "name": "PREPARES (Catholic Charities Eastern Washington)",
-    "org": "Catholic Charities Eastern Washington",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support; free",
-    "needs_met": [
-     "baby_supplies",
-     "emotional_support",
-     "pregnancy_and_parenting_support"
-    ],
-    "needs_met_directly": [
-     "baby_supplies",
-     "emotional_support",
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 2.6,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Spokane",
-    "phone": "(509) 455-4986",
-    "url": "https://www.cceasternwa.org/capa",
-    "hours": "Essentials walk-in Mon-Thu 10 am-2 pm",
-    "access_mode": "walk_in",
-    "cost": "free",
-    "access_badges": [
-     "Walk-in, no appointment",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.cceasternwa.org/capa",
-    "source_name": "Hand-checked entry from https://www.cceasternwa.org/capa",
-    "score": 152.7
    }
   ],
   "excluded": [],
-  "n_candidates": 139,
+  "n_candidates": 141,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6636,7 +6639,9 @@
   "needs_asked": [
    "emotional_support"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "substance_use_support"
+  ],
   "top": [
    {
     "service_id": "curated:c63cafe14367",
@@ -6681,6 +6686,49 @@
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
     "score": 151.4
+   },
+   {
+    "service_id": "samhsa_findtreatment:b60b480ac271",
+    "name": "Comprehensive Healthcare (Walla Walla)",
+    "org": "Comprehensive Healthcare",
+    "sector": null,
+    "why": "your answers suggest substance use support",
+    "needs_met": [
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1250 SE Commercial Drive, College Place",
+    "phone": "(509) 548-4084",
+    "url": null,
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://findtreatment.gov/locator/exportsAsJson/v2?sAddr=%22-122.33%2C47.61%22&limitType=0&limitValue=15&pageSize=2000&page=1",
+    "source_name": "FindTreatment.gov locator export (WA, pregnant/postpartum programs)",
+    "score": 108.0
    },
    {
     "service_id": "dshs_cso:1c6e642d0594",
@@ -6731,57 +6779,10 @@
     "source_url": "https://www.dshs.wa.gov/office-locations",
     "source_name": "DSHS Community Services Office locations",
     "score": 96.2
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-003694",
-    "name": "Family Medical Center",
-    "org": "Yakima Valley Farm Workers Clinic",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 1.2,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "1120 W Rose St, Walla Walla",
-    "phone": "(509) 525-6695",
-    "url": "https://www.yvfwc.com",
-    "hours": "66.5 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.5
    }
   ],
   "excluded": [],
-  "n_candidates": 34,
+  "n_candidates": 36,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7095,7 +7096,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 722,
+  "n_candidates": 721,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7762,7 +7763,7 @@
     ]
    }
   ],
-  "n_candidates": 783,
+  "n_candidates": 782,
   "unmet_needs": [
    "legal_help"
   ],
@@ -8246,7 +8247,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 622,
+  "n_candidates": 621,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8426,7 +8427,7 @@
     ]
    }
   ],
-  "n_candidates": 579,
+  "n_candidates": 578,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8600,7 +8601,7 @@
     ]
    }
   ],
-  "n_candidates": 726,
+  "n_candidates": 725,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8768,7 +8769,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 540,
+  "n_candidates": 539,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8926,7 +8927,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 746,
+  "n_candidates": 745,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9103,7 +9104,7 @@
     ]
    }
   ],
-  "n_candidates": 338,
+  "n_candidates": 337,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9278,7 +9279,7 @@
     ]
    }
   ],
-  "n_candidates": 350,
+  "n_candidates": 349,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9447,7 +9448,7 @@
     ]
    }
   ],
-  "n_candidates": 573,
+  "n_candidates": 572,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9611,7 +9612,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 296,
+  "n_candidates": 295,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9776,7 +9777,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 698,
+  "n_candidates": 697,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9936,7 +9937,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 517,
+  "n_candidates": 516,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10102,7 +10103,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 579,
+  "n_candidates": 578,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10263,7 +10264,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 590,
+  "n_candidates": 589,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10431,7 +10432,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 570,
+  "n_candidates": 569,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10597,7 +10598,7 @@
     ]
    }
   ],
-  "n_candidates": 346,
+  "n_candidates": 345,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -12235,49 +12236,54 @@
   ],
   "needs_screened": [
    "housing",
-   "legal_help"
+   "legal_help",
+   "substance_use_support"
   ],
   "top": [
    {
-    "service_id": "dcyf_strengthening_families:32c0173f8f74",
-    "name": "First Legal Clinic - Legal and Parent Ally Support",
-    "org": "First Legal Clinic",
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
+    "service_id": "curated:f6653cf4f354",
+    "name": "Parent-Child Assistance Program (PCAP) at Sound Pathways (Everett)",
+    "org": "Sound Pathways",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; for parents who used alcohol or drugs during pregnancy",
     "needs_met": [
-     "legal_help",
-     "pregnancy_and_parenting_support"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
     "needs_met_directly": [
-     "legal_help",
-     "pregnancy_and_parenting_support"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [],
-    "address": null,
-    "phone": null,
-    "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+    "distance_km": 15.1,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person",
+     "phone"
+    ],
+    "address": "Everett",
+    "phone": "(425) 259-7142",
+    "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
-    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
-    "score": 180.0
+    "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "score": 215.1
    },
    {
     "service_id": "commerce_coordinated_entry:8cf1d48b1cc9",
@@ -12323,50 +12329,47 @@
     "score": 93.5
    },
    {
-    "service_id": "hca_first_steps_mss:ab2a0f692e48",
-    "name": "Sea Mar Community Centers – Marysville Clinic",
-    "org": "Sea Mar Community Centers",
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
+    "service_id": "curated:976f091a3f77",
+    "name": "Eviction Defense Screening Line (free lawyer for renters facing eviction)",
+    "org": "Northwest Justice Project",
+    "sector": "nonprofit",
+    "why": "your answers suggest legal help; free",
     "needs_met": [
-     "pregnancy_and_parenting_support"
+     "legal_help"
     ],
     "needs_met_directly": [
-     "pregnancy_and_parenting_support"
+     "legal_help"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "first_steps: eligible_now"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person",
-     "home_visit",
+     "phone",
      "virtual"
     ],
-    "address": "9710 St. Ave., Marysville",
-    "phone": "(360) 657-3082",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "address": "Seattle",
+    "phone": "(855) 657-8387",
+    "url": "https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 161.4
+    "source_url": "https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state",
+    "source_name": "Hand-checked entry from https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state",
+    "score": 107.9
    }
   ],
   "excluded": [
@@ -12379,7 +12382,7 @@
     ]
    }
   ],
-  "n_candidates": 185,
+  "n_candidates": 186,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13527,7 +13530,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 96,
+  "n_candidates": 97,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13691,7 +13694,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 154,
+  "n_candidates": 155,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16444,11 +16447,11 @@
     "score": 159.0
    },
    {
-    "service_id": "curated:c0767618e114",
-    "name": "Ethiopian Community in Seattle (ECS)",
+    "service_id": "curated:60501c76d45e",
+    "name": "Ethiopian Community in Seattle (social services)",
     "org": "Ethiopian Community in Seattle",
     "sector": "nonprofit",
-    "why": "you qualify for help with health coverage; run for your community (Ethiopian and East African community); free",
+    "why": "you qualify for help with health coverage; run for your community (Ethiopian and East African community)",
     "needs_met": [
      "health_coverage"
     ],
@@ -16463,29 +16466,28 @@
     ],
     "address": "8323 Rainier Ave S, Suite A, Seattle",
     "phone": "(206) 325-0304",
-    "url": "https://www.ecseattle.org/",
+    "url": "https://ecseattle.org/",
     "hours": "Monday-Friday 10 am-5 pm",
     "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.ecseattle.org/",
-    "source_name": "Hand-checked entry from https://www.ecseattle.org/",
-    "score": 111.4
+    "source_url": "https://ecseattle.org/social-services/",
+    "source_name": "Hand-checked entry from https://ecseattle.org/social-services/",
+    "score": 105.0
    }
   ],
   "excluded": [],
-  "n_candidates": 739,
+  "n_candidates": 738,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16651,7 +16653,7 @@
     ]
    }
   ],
-  "n_candidates": 543,
+  "n_candidates": 542,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17130,7 +17132,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 786,
+  "n_candidates": 785,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17292,7 +17294,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 566,
+  "n_candidates": 565,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17623,7 +17625,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 565,
+  "n_candidates": 564,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18739,7 +18741,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 176,
+  "n_candidates": 177,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18898,7 +18900,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 177,
+  "n_candidates": 176,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19911,7 +19913,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 773,
+  "n_candidates": 772,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23364,7 +23366,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 109,
+  "n_candidates": 110,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23523,7 +23525,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 585,
+  "n_candidates": 586,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25621,7 +25623,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 614,
+  "n_candidates": 613,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26764,7 +26766,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 570,
+  "n_candidates": 569,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26928,7 +26930,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 564,
+  "n_candidates": 563,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -28217,7 +28219,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 110,
+  "n_candidates": 111,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28542,7 +28544,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 577,
+  "n_candidates": 576,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30186,10 +30188,10 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:737b6aacae20",
-    "name": "Humane Society for Southwest Washington CHOW free pet food (Vancouver)",
+    "service_id": "curated:896cdb70aea0",
+    "name": "Humane Society for Southwest Washington CHOW free pet food (ReTails, Vancouver)",
     "org": "Humane Society for Southwest Washington",
-    "sector": "nonprofit",
+    "sector": null,
     "why": "you asked for help with pet care",
     "needs_met": [
      "pet_care"
@@ -30205,16 +30207,17 @@
     "modality": [
      "in_person"
     ],
-    "address": "1100 NE 192nd Ave, Vancouver",
-    "phone": null,
-    "url": "https://southwesthumane.org/services/pet-food-assistance",
+    "address": "5000 E Fourth Plain Blvd, Vancouver",
+    "phone": "(360) 693-4746",
+    "url": "https://www.southwesthumane.org/services/pet-food-assistance",
     "hours": null,
-    "access_mode": null,
+    "access_mode": "walk_in",
     "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "access_badges": [
+     "Walk-in, no appointment"
+    ],
+    "burden_score": 14,
     "access_unknown": [
-     "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
@@ -30222,9 +30225,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://southwesthumane.org/services/pet-food-assistance",
-    "source_name": "Hand-checked entry from https://southwesthumane.org/services/pet-food-assistance",
-    "score": 145.6
+    "source_url": "https://www.southwesthumane.org/services/pet-food-assistance",
+    "source_name": "Hand-checked entry from https://www.southwesthumane.org/services/pet-food-assistance",
+    "score": 147.0
    },
    {
     "service_id": "dshs_cso:ea5e508482af",
@@ -30325,7 +30328,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 77,
+  "n_candidates": 79,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30649,7 +30652,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 567,
+  "n_candidates": 566,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31606,7 +31609,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 586,
+  "n_candidates": 585,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31762,7 +31765,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 574,
+  "n_candidates": 573,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31925,7 +31928,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 574,
+  "n_candidates": 573,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -32103,7 +32106,9 @@
   "needs_asked": [
    "pregnancy_and_parenting_support"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "substance_use_support"
+  ],
   "top": [
    {
     "service_id": "curated:d8671d8c635f",
@@ -32112,10 +32117,12 @@
     "sector": "nonprofit",
     "why": "you asked for help with pregnancy and parenting support; for parents who used alcohol or drugs during pregnancy",
     "needs_met": [
-     "pregnancy_and_parenting_support"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
     "needs_met_directly": [
-     "pregnancy_and_parenting_support"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -32146,7 +32153,7 @@
     ],
     "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
     "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
-    "score": 165.0
+    "score": 225.0
    },
    {
     "service_id": "hca_first_steps_mss:4fc98f1887be",
@@ -32246,7 +32253,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 115,
+  "n_candidates": 117,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -32266,7 +32273,9 @@
   "needs_asked": [
    "pregnancy_and_parenting_support"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "substance_use_support"
+  ],
   "top": [
    {
     "service_id": "curated:453ece5fc165",
@@ -32275,10 +32284,12 @@
     "sector": "nonprofit",
     "why": "you asked for help with pregnancy and parenting support; for parents who used alcohol or drugs during pregnancy",
     "needs_met": [
-     "pregnancy_and_parenting_support"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
     "needs_met_directly": [
-     "pregnancy_and_parenting_support"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -32309,7 +32320,7 @@
     ],
     "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
     "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
-    "score": 161.2
+    "score": 221.2
    },
    {
     "service_id": "hca_first_steps_mss:5806019f9699",
@@ -32416,7 +32427,7 @@
     ]
    }
   ],
-  "n_candidates": 140,
+  "n_candidates": 142,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -32744,7 +32755,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 596,
+  "n_candidates": 595,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -33225,7 +33236,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 136,
+  "n_candidates": 137,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -33539,7 +33550,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 580,
+  "n_candidates": 579,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35526,11 +35537,11 @@
     "score": 180.2
    },
    {
-    "service_id": "curated:c0767618e114",
-    "name": "Ethiopian Community in Seattle (ECS)",
+    "service_id": "curated:60501c76d45e",
+    "name": "Ethiopian Community in Seattle (social services)",
     "org": "Ethiopian Community in Seattle",
     "sector": "nonprofit",
-    "why": "you asked for help with health coverage; run for your community (Ethiopian and East African community); free",
+    "why": "you asked for help with health coverage; run for your community (Ethiopian and East African community)",
     "needs_met": [
      "health_coverage"
     ],
@@ -35545,25 +35556,24 @@
     ],
     "address": "8323 Rainier Ave S, Suite A, Seattle",
     "phone": "(206) 325-0304",
-    "url": "https://www.ecseattle.org/",
+    "url": "https://ecseattle.org/",
     "hours": "Monday-Friday 10 am-5 pm",
     "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.ecseattle.org/",
-    "source_name": "Hand-checked entry from https://www.ecseattle.org/",
-    "score": 181.4
+    "source_url": "https://ecseattle.org/social-services/",
+    "source_name": "Hand-checked entry from https://ecseattle.org/social-services/",
+    "score": 175.0
    },
    {
     "service_id": "hca_first_steps_mss:09bafc53fba2",
@@ -35611,7 +35621,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 568,
+  "n_candidates": 567,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35774,7 +35784,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 571,
+  "n_candidates": 570,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35932,7 +35942,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 567,
+  "n_candidates": 566,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36088,7 +36098,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 567,
+  "n_candidates": 566,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36256,7 +36266,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 569,
+  "n_candidates": 568,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36418,7 +36428,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 563,
+  "n_candidates": 562,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36577,7 +36587,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 575,
+  "n_candidates": 574,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36732,7 +36742,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 562,
+  "n_candidates": 561,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36896,7 +36906,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 562,
+  "n_candidates": 561,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -37081,7 +37091,7 @@
     ]
    }
   ],
-  "n_candidates": 586,
+  "n_candidates": 585,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -38556,7 +38566,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 171,
+  "n_candidates": 172,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39413,7 +39423,7 @@
     ]
    }
   ],
-  "n_candidates": 579,
+  "n_candidates": 578,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39574,7 +39584,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 606,
+  "n_candidates": 605,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39735,7 +39745,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 588,
+  "n_candidates": 587,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39891,7 +39901,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 571,
+  "n_candidates": 570,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -40074,7 +40084,7 @@
     ]
    }
   ],
-  "n_candidates": 588,
+  "n_candidates": 587,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -40232,7 +40242,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 571,
+  "n_candidates": 570,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -40713,7 +40723,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 174,
+  "n_candidates": 175,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41210,7 +41220,7 @@
     ]
    }
   ],
-  "n_candidates": 778,
+  "n_candidates": 777,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41368,7 +41378,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 569,
+  "n_candidates": 568,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41523,7 +41533,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 525,
+  "n_candidates": 524,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -42162,7 +42172,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 574,
+  "n_candidates": 573,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -42958,7 +42968,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 552,
+  "n_candidates": 551,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -43926,7 +43936,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 746,
+  "n_candidates": 745,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -44248,7 +44258,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 557,
+  "n_candidates": 556,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -44878,7 +44888,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 96,
+  "n_candidates": 97,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -45527,6 +45537,969 @@
   ],
   "excluded": [],
   "n_candidates": 299,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-281",
+  "county": "Thurston",
+  "zip": "98506",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "medications"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:37117c877754",
+    "name": "The Olympia Free Clinic - medical care (adults, uninsured or underinsured)",
+    "org": "The Olympia Free Clinic",
+    "sector": null,
+    "why": "you asked for help with medications; free",
+    "needs_met": [
+     "child_health",
+     "medications"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "medications"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "520 Lilly Rd. NE, Building 3, Olympia",
+    "phone": "(360) 890-4074",
+    "url": "https://www.theolympiafreeclinic.org/clinic-hours",
+    "hours": "General medical clinic Fridays 11 am-1 pm (call or text to book)",
+    "access_mode": "walk_in_or_appointment",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.theolympiafreeclinic.org/clinic-hours",
+    "source_name": "Hand-checked entry from https://www.theolympiafreeclinic.org/clinic-hours",
+    "score": 157.9
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-024906",
+    "name": "Sea Mar CHC - Olympia Ensign Rd NE",
+    "org": "Sea Mar Community Health Centers",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: not_eligible",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "3622 Ensign Rd NE, Olympia",
+    "phone": "(360) 742-5000",
+    "url": null,
+    "hours": "77 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.3
+   },
+   {
+    "service_id": "dshs_cso:7e36164ec670",
+    "name": "Olympia Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 9.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "6860 Capitol Blvd SE, Tumwater",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 90.6
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 132,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-282",
+  "county": "Thurston",
+  "zip": "98503",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "car_seat"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:d2dad2f018ed",
+    "name": "Thurston County Public Health free car seat inspections (Olympia)",
+    "org": "Thurston County Public Health and Social Services",
+    "sector": "government",
+    "why": "you asked for help with car seat; free",
+    "needs_met": [
+     "car_seat"
+    ],
+    "needs_met_directly": [
+     "car_seat"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 4.8,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Olympia",
+    "phone": "(360) 867-2500",
+    "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health",
+    "hours": null,
+    "access_mode": "appointment",
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health",
+    "source_name": "Hand-checked entry from https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health",
+    "score": 152.8
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-009600",
+    "name": "Sea Mar CHC - Lacey Woodland Square Loop",
+    "org": "Sea Mar Community Health Centers",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_later"
+    ],
+    "distance_km": 2.0,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "669 Woodland Square Loop SE, Lacey",
+    "phone": "(360) 359-4840",
+    "url": "https://www.seamar.org",
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 94.9
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 89.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 136,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-283",
+  "county": "Spokane",
+  "zip": "99201",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "food"
+  ],
+  "needs_screened": [
+   "substance_use_support"
+  ],
+  "top": [
+   {
+    "service_id": "dshs_cso:2983bad310a3",
+    "name": "Spokane Maple Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 1.0,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1313 N Maple St, Spokane",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 165.9
+   },
+   {
+    "service_id": "curated:453ece5fc165",
+    "name": "Parent-Child Assistance Program (PCAP) at New Horizon Care Centers (Spokane)",
+    "org": "New Horizon Care Centers",
+    "sector": "nonprofit",
+    "why": "your answers suggest substance use support; for parents who used alcohol or drugs during pregnancy",
+    "needs_met": [
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.6,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person",
+     "phone"
+    ],
+    "address": "Spokane",
+    "phone": "(509) 838-6092",
+    "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "score": 121.2
+   },
+   {
+    "service_id": "curated:1322431fc9ea",
+    "name": "Our Place Community Outreach food market",
+    "org": "Our Place Community Outreach",
+    "sector": "nonprofit",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1509 W College Ave, Spokane",
+    "phone": "(509) 326-7267",
+    "url": "https://www.ourplacespokane.org/services",
+    "hours": "Wed 3:30-6 PM; Thu 10 AM-12:30 PM; last Sat of month 10 AM-12:30 PM",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.ourplacespokane.org/services",
+    "source_name": "Hand-checked entry from https://www.ourplacespokane.org/services",
+    "score": 159.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 141,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-284",
+  "county": "King",
+  "zip": "98134",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "emotional_support"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:d3d59b5dc175",
+    "name": "PEPS parent peer-support groups",
+    "org": "PEPS (Program for Early Parent Support)",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support; sliding fee",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 3.0,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person",
+     "virtual"
+    ],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.peps.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.peps.org/",
+    "source_name": "Hand-checked entry from https://www.peps.org/",
+    "score": 151.9
+   },
+   {
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "perinatal_support_wa: likely_fit"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 151.4
+   },
+   {
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 3.0,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 144.0
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 169,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-285",
+  "county": "Pierce",
+  "zip": "98402",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "social_connection"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:049f542af202",
+    "name": "WA Warm Line (peer support line, Crisis Connections)",
+    "org": "Crisis Connections",
+    "sector": "nonprofit",
+    "why": "you asked for help with social connection; free",
+    "needs_met": [
+     "emotional_support",
+     "social_connection"
+    ],
+    "needs_met_directly": [
+     "emotional_support",
+     "social_connection"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": "Seattle",
+    "phone": "(877) 500-9276",
+    "url": "https://crisisconnections.org/wa-warm-line",
+    "hours": "Every day 2pm-9pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://crisisconnections.org/wa-warm-line",
+    "source_name": "Hand-checked entry from https://crisisconnections.org/wa-warm-line",
+    "score": 149.3
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-013951",
+    "name": "Hilltop Regional Health Center",
+    "org": "Community Health Care",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.1,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1202 Martin Luther King Jr Way, Tacoma",
+    "phone": "(253) 597-3813",
+    "url": null,
+    "hours": "70 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 94.2
+   },
+   {
+    "service_id": "dshs_cso:0b14912ae31c",
+    "name": "Pierce North Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: needs_review",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 2.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1949 S State St, Tacoma",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 93.5
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 332,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-286",
+  "county": "Pierce",
+  "zip": "98402",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "food"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "dshs_cso:0b14912ae31c",
+    "name": "Pierce North Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 2.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1949 S State St, Tacoma",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 163.5
+   },
+   {
+    "service_id": "doh_wic_clinics:149",
+    "name": "Sea Mar CHC-Tacoma",
+    "org": "Sea Mar Comm Health Centers",
+    "sector": null,
+    "why": "you asked for help with food",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 1.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1516 S 11th St, Tacoma",
+    "phone": "(253) 280-9851",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 156.8
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-013951",
+    "name": "Hilltop Regional Health Center",
+    "org": "Community Health Care",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.1,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1202 Martin Luther King Jr Way, Tacoma",
+    "phone": "(253) 597-3813",
+    "url": null,
+    "hours": "70 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 94.2
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 507,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {

@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-280 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+286 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -116,3 +116,6 @@ EDGE-268 to 272 (round 15) check new coverage: free child vaccines in Everett an
 EDGE-273 to 276 (round 16) check utility bill help in Everett, Spokane (Avista) and Vancouver (Clark Public Utilities past-due plan), and low-cost dental care in Olympia.
 
 EDGE-277 to 280 (round 17) check help paying for medicines in Spokane and Vancouver (uninsured), a toddler's shots in Spokane, and free tax filing in Tacoma.
+
+
+EDGE-281 to 286 (round 18) check medicines for an uninsured mother in Olympia, a car seat check in Lacey, recovery help offered only when substance use is named (Spokane) and never otherwise (Seattle), and free recreation offered only when someone asks to meet people (Tacoma).
