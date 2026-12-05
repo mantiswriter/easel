@@ -5080,7 +5080,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. Free Washington birth certificate for people experiencing homelessness (DOH, through an agency) (id_documents)
    - Source quote (service tags): "A birth certificate for homeless persons living in Washington state (only available from the Department of Health)." ([page](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances))
    - Record source: [Hand-checked entry from https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances)
-3. Queen Anne Helpline resource center (clothing, hygiene items, bus tickets, food bag) (food, transportation, 0.6 km)
+3. Queen Anne Helpline resource center (clothing, hygiene items, bus tickets, food bag) (transportation, 0.6 km)
    - Source quote (service tags): "Up to 8 hygiene items (such as soap, toothbrushes, etc)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
    - Source quote (service tags): "Bus tickets for King County Metro (amount depending on availability)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
    - Record source: [Hand-checked entry from https://www.queenannehelpline.org/nonfinancial-services](https://www.queenannehelpline.org/nonfinancial-services)
@@ -5445,7 +5445,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 1. ORCA LIFT reduced-fare transit cards at Columbia City Center for Health (transportation, 0.0 km)
    - Source quote (service tags): "ORCA-LIFT cards Available at this location to those who qualify." ([page](https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city))
    - Record source: [Hand-checked entry from https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city](https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city)
-2. Queen Anne Helpline resource center (clothing, hygiene items, bus tickets, food bag) (food, transportation, 8.1 km)
+2. Queen Anne Helpline resource center (clothing, hygiene items, bus tickets, food bag) (transportation, 8.1 km)
    - Source quote (service tags): "Up to 8 hygiene items (such as soap, toothbrushes, etc)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
    - Source quote (service tags): "Bus tickets for King County Metro (amount depending on availability)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
    - Record source: [Hand-checked entry from https://www.queenannehelpline.org/nonfinancial-services](https://www.queenannehelpline.org/nonfinancial-services)
@@ -6080,7 +6080,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Queen Anne Helpline resource center (clothing, hygiene items, bus tickets, food bag) (clothing_household, food, transportation, 6.6 km)
+1. Queen Anne Helpline resource center (clothing, hygiene items, bus tickets, food bag) (clothing_household, transportation, 6.6 km)
    - Source quote (service tags): "Up to 8 hygiene items (such as soap, toothbrushes, etc)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
    - Source quote (service tags): "Bus tickets for King County Metro (amount depending on availability)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
    - Record source: [Hand-checked entry from https://www.queenannehelpline.org/nonfinancial-services](https://www.queenannehelpline.org/nonfinancial-services)
