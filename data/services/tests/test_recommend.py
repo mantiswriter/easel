@@ -185,6 +185,25 @@ class TestRecommend(unittest.TestCase):
         p["current_benefits"] = "snap"                          # already on Basic Food: nothing to apply for here
         self.assertNotIn("cso", [t["service_id"] for t in rc.recommend(p, services, places)["top"]])
 
+    def test_direct_site_beats_hotline_for_asked_need(self):
+        hotline = make_record(id="hotline", name="hotline", service_tags=["resource_navigation", "statewide"],
+                              programs=[prog("basic_food", "enrollment_help")], service_area=["statewide"],
+                              phone="(800) 555-0102", modality=["phone"], cost="free", source_id="t", source_name="t",
+                              source_publisher="t", source_url="https://example.org", retrieved_at="2026-12-04", license="x")
+        services = self.services + [hotline]
+        p = persona(help_wanted="food", BF_status="eligible_now")
+        top = rc.recommend(p, services, rc.Places(services))["top"]
+        ids = [t["service_id"] for t in top]
+        self.assertEqual(ids[0], "food_near")
+        self.assertEqual(top[0]["needs_met_directly"], ["food"])
+        if "hotline" in ids:
+            self.assertEqual(next(t for t in top if t["service_id"] == "hotline")["needs_met_directly"], [])
+        # With no site that gives food directly, the hotline still fills the need.
+        only = [s for s in self.services if not set(s["service_tags"]) & {"food_bank", "community_fridge"}] + [hotline]
+        r = rc.recommend(p, only, rc.Places(only))
+        self.assertIn("hotline", [t["service_id"] for t in r["top"]])
+        self.assertNotIn("food", r["unmet_needs"])
+
     def test_treatment_only_with_substance_use(self):
         sud = site("sud", ["substance_use_treatment", "perinatal_mental_health"])
         services = self.services + [sud]

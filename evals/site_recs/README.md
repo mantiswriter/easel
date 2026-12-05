@@ -46,3 +46,9 @@ link-level.
   (PFML, Lifeline, LIHEAP) with no local site, or areas outside Seattle with no food bank or diaper bank data yet.
 - Fit data is thin: only Gay City is tagged LGBTQ+ affirming (21 personas require it), and staff languages come
   only from FindTreatment.gov and hand-checked rows. Those fields stay blank until a source states them.
+
+## Direct vs indirect matches
+
+A site meets a need **directly** when it gives the help itself (a food bank for food). A hotline or navigator that only helps people apply (`enrollment_help`, `refers`, `resource_navigation`) meets it **indirectly**. Ranking gives indirect matches 40% of the points, so a generic line takes a slot only when no direct site covers that need. Each pick lists `needs_met_directly`.
+
+On the 100 run 3 personas (before → after this change): asked needs met directly by the top 3 went from 76% to 89%; top-3 picks that directly meet an asked need went from 45% to 52%; Help Me Grow picks dropped from 42 to 9. Asked needs met at all (direct or indirect) went from 97% to 95%.
