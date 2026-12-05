@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-170 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+193 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -28,8 +28,7 @@ kosher diets; and profiles with five needs, none asked but positive screens, or 
 
 EDGE-101 to 107 test the optional `community` question (ranking only): someone who chose a community should get
 a pick whose own page names it (`expect.community`), and anyone who skipped it must never get the community bonus.
-Deaf (EDGE-106) and Latino safety near Kent (EDGE-105) are known gaps until more services carry checked community
-quotes.
+EDGE-105 (Latino safety near Kent) passes since round 7 (Consejo).
 
 EDGE-108 to 132 test the optional `disability` question and disability services across 20 counties: autistic (4,
 all preferring text), Deaf or hard of hearing (4, one DeafBlind), blind or low vision (2), physical or mobility (3),
@@ -50,6 +49,14 @@ Spokane, Bellingham), jobs (Kelso without Basic Food, Omak, Seattle on Basic Foo
 credit help (Yakima, Port Angeles), a renter facing eviction (Vancouver), Kaiser home problems (no heat in Colville, mold
 in Aberdeen, lead in Rainier Valley, no smoke alarm in Kent: a known gap), rides for daily needs (Aberdeen, Walla Walla,
 Colville), and autistic or IDD adults (Spokane, Leavenworth). EDGE-109 (autistic, Spokane) is no longer a gap.
+
+EDGE-171 to 193 (round 7) cover the new health and paperwork needs (prescriptions, quitting tobacco, birth control in
+Olympia and Ellensburg, ABCD dental in Seattle and Wenatchee, vaccines, child support, an ID for someone without a steady
+place, baby supplies, pregnancy loss), city and fire district smoke alarm programs (Lakewood, Yakima, and Eatonville, which
+no program reaches, so no alarm program may appear), lead in Lake Stevens, pet food in Vancouver and Bremerton, home
+repair in Kent and Tacoma, rides in Omak and Davenport, parenting support in Friday Harbor and DVR jobs in Clarkston.
+Still known gaps: smoke alarms in Kent (EDGE-165), autistic adults near Capitol Hill, Wenatchee and Pullman, and the
+Dari, Marshallese, Mam, sign language, Tagalog, Arabic, Mixteco (Yakima), Punjabi and Pashto language checks.
 
 - Per-profile checks are in `personas_src.py` (`expect`): needs that must be met (or met directly), tags and
   programs that must not appear, and fit or language a pick must have.
