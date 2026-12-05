@@ -18,71 +18,32 @@
   ],
   "top": [
    {
-    "service_id": "curated:ae6be5b3e495",
-    "name": "Families of Color Seattle (FOCS) parent groups",
-    "org": "Families of Color Seattle",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support, pregnancy and parenting support",
-    "needs_met": [
-     "emotional_support",
-     "pregnancy_and_parenting_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support",
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 13.5,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Seattle",
-    "phone": null,
-    "url": "https://www.focseattle.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.focseattle.org/",
-    "source_name": "Hand-checked entry from https://www.focseattle.org/",
-    "score": 80.0
-   },
-   {
-    "service_id": "dcyf_child_care:2331200",
-    "name": "Child Academy Child Care Center LLC",
-    "org": "Child Academy Child Care Center LLC",
+    "service_id": "dcyf_strengthening_families:e78d9abef935",
+    "name": "Denise Louie Education Center - Early Head Start home visiting",
+    "org": "Denise Louie Education Center",
     "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "why": "you asked for help with childcare, pregnancy and parenting support; not eligible for early head start; may cost money",
     "needs_met": [
-     "childcare"
+     "childcare",
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
-     "childcare"
+     "childcare",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [
-     "working_connections_child_care: not_eligible"
+     "early_head_start: not_eligible"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "home_visit"
     ],
-    "address": "14862 International Blvd, Tukwila",
+    "address": null,
     "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -97,9 +58,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
+    "score": 140.0
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -143,6 +104,49 @@
     ],
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 151.4
+   },
+   {
+    "service_id": "curated:2180f38d0455",
+    "name": "Postpartum Support International HelpLine",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 944-4773",
+    "url": "https://postpartum.net/get-help/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
     "score": 151.4
    }
   ],
@@ -199,7 +203,7 @@
     ]
    }
   ],
-  "n_candidates": 1155,
+  "n_candidates": 196,
   "unmet_needs": [
    "phone_internet",
    "transportation"
@@ -224,11 +228,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:2092179",
-    "name": "Bezos Academy",
-    "org": "Bezos Academy Everett-Downtown",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; staff speak Spanish; not eligible for working connections child care; may cost money; free",
     "needs_met": [
      "childcare"
     ],
@@ -239,32 +243,35 @@
     "programs": [
      "working_connections_child_care: not_eligible"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "3201 Smith Ave, Everett",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 162.9
    },
    {
     "service_id": "curated:62bd12a3c6c4",
@@ -389,7 +396,7 @@
     ]
    }
   ],
-  "n_candidates": 490,
+  "n_candidates": 64,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -459,11 +466,11 @@
     "score": 209.3
    },
    {
-    "service_id": "dcyf_child_care:2675175",
-    "name": "Blossoms Early Learning Center Ii",
-    "org": "Esd 105 Early Learning East Yakima",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money; free",
     "needs_met": [
      "childcare"
     ],
@@ -474,32 +481,34 @@
     "programs": [
      "working_connections_child_care: not_eligible"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "1604 E Race St, Yakima",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 147.9
    },
    {
     "service_id": "statewide_lines:6e8e5d662284",
@@ -566,7 +575,7 @@
     ]
    }
   ],
-  "n_candidates": 202,
+  "n_candidates": 118,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -681,11 +690,11 @@
     "score": 167.9
    },
    {
-    "service_id": "dcyf_child_care:2074204",
-    "name": "Boys & Girls Club- Discovery Nursery At Legacy",
-    "org": "Boys & Girls Club- Discovery Nursery At Legacy",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -696,32 +705,34 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "4624 W 10th Ave-P2, Kennewick",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
    }
   ],
   "excluded": [
@@ -735,7 +746,7 @@
     ]
    }
   ],
-  "n_candidates": 131,
+  "n_candidates": 76,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -808,11 +819,11 @@
     "score": 185.0
    },
    {
-    "service_id": "dcyf_child_care:2200241",
-    "name": "Christian Faith Federal Way",
-    "org": "Christian Faith Federal Way",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -823,32 +834,34 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "33645 20th Ave S, Federal Way",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
    },
    {
     "service_id": "dshs_cso:c9114a5d9190",
@@ -902,7 +915,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1475,
+  "n_candidates": 607,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1083,7 +1096,7 @@
     ]
    }
   ],
-  "n_candidates": 612,
+  "n_candidates": 230,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1242,7 +1255,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 255,
+  "n_candidates": 156,
   "unmet_needs": [
    "transportation"
   ],
@@ -1265,11 +1278,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:2995194",
-    "name": "Cherubs Nursery School LLC Seattle",
-    "org": "Cherubs Nursery School LLC Seattle",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -1280,32 +1293,34 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "3704 S Ferdinand St, Seattle",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
    },
    {
     "service_id": "curated:f1baa031faf1",
@@ -1403,7 +1418,7 @@
     ]
    }
   ],
-  "n_candidates": 1451,
+  "n_candidates": 526,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1425,11 +1440,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:2200241",
-    "name": "Christian Faith Federal Way",
-    "org": "Christian Faith Federal Way",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -1440,32 +1455,34 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "33645 20th Ave S, Federal Way",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
    },
    {
     "service_id": "curated:3ff6728d1394",
@@ -1554,7 +1571,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1456,
+  "n_candidates": 535,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1709,7 +1726,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 888,
+  "n_candidates": 265,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2036,7 +2053,7 @@
     ]
    }
   ],
-  "n_candidates": 1456,
+  "n_candidates": 557,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2056,11 +2073,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "dcyf_child_care:2331200",
-    "name": "Child Academy Child Care Center LLC",
-    "org": "Child Academy Child Care Center LLC",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; staff speak Spanish; not eligible for working connections child care; may cost money; free",
     "needs_met": [
      "childcare"
     ],
@@ -2071,32 +2088,35 @@
     "programs": [
      "working_connections_child_care: not_eligible"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "14862 International Blvd, Tukwila",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 162.9
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-005436",
@@ -2211,7 +2231,7 @@
     ]
    }
   ],
-  "n_candidates": 1132,
+  "n_candidates": 174,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2369,7 +2389,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 619,
+  "n_candidates": 237,
   "unmet_needs": [
    "food"
   ],
@@ -2558,7 +2578,7 @@
     ]
    }
   ],
-  "n_candidates": 168,
+  "n_candidates": 110,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2736,7 +2756,7 @@
     ]
    }
   ],
-  "n_candidates": 828,
+  "n_candidates": 325,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -3119,11 +3139,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:2087237",
-    "name": "Capitol Childcare Center",
-    "org": "Capitol Childcare Center",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money; free",
     "needs_met": [
      "childcare"
     ],
@@ -3134,32 +3154,34 @@
     "programs": [
      "working_connections_child_care: not_eligible"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "106 Maple Park Ave SE, Olympia",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 147.9
    },
    {
     "service_id": "dcyf_strengthening_families:528ce9814473",
@@ -3286,7 +3308,7 @@
     ]
    }
   ],
-  "n_candidates": 198,
+  "n_candidates": 37,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3445,7 +3467,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 197,
+  "n_candidates": 116,
   "unmet_needs": [
    "transportation"
   ],
@@ -3556,30 +3578,31 @@
     "score": 95.7
    },
    {
-    "service_id": "dcyf_child_care:2675175",
-    "name": "Blossoms Early Learning Center Ii",
-    "org": "Esd 105 Early Learning East Yakima",
+    "service_id": "hca_first_steps_mss:c708a05ced88",
+    "name": "Yakima Valley Farm Workers Clinic - Yakima Medical Dental Clinic",
+    "org": "Yakima Valley Farm Workers Clinic",
     "sector": null,
-    "why": "you qualify for help with childcare",
+    "why": "you qualify for help with pregnancy and parenting support",
     "needs_met": [
-     "childcare"
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
-     "childcare"
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "eligible_now",
     "programs": [
-     "working_connections_child_care: eligible_now"
+     "first_steps: eligible_now"
     ],
     "distance_km": 0.0,
     "distance_precision": "zip",
     "distance_note": "same ZIP area",
     "modality": [
-     "in_person"
+     "in_person",
+     "home_visit"
     ],
-    "address": "1604 E Race St, Yakima",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": "602 E Nob Hill Blvd., Yakima",
+    "phone": "(509) 248-3334",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -3594,13 +3617,13 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
     "score": 90.0
    }
   ],
   "excluded": [],
-  "n_candidates": 207,
+  "n_candidates": 123,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3762,7 +3785,7 @@
     ]
    }
   ],
-  "n_candidates": 136,
+  "n_candidates": 81,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3783,11 +3806,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:2995194",
-    "name": "Cherubs Nursery School LLC Seattle",
-    "org": "Cherubs Nursery School LLC Seattle",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; staff speak Spanish; not eligible for working connections child care; may cost money; free",
     "needs_met": [
      "childcare"
     ],
@@ -3798,32 +3821,35 @@
     "programs": [
      "working_connections_child_care: not_eligible"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "3704 S Ferdinand St, Seattle",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 162.9
    },
    {
     "service_id": "curated:2c768b7c85dc",
@@ -3946,7 +3972,7 @@
     ]
    }
   ],
-  "n_candidates": 1319,
+  "n_candidates": 394,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4127,7 +4153,7 @@
     ]
    }
   ],
-  "n_candidates": 612,
+  "n_candidates": 186,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -4151,49 +4177,6 @@
   ],
   "needs_screened": [],
   "top": [
-   {
-    "service_id": "dcyf_child_care:2331200",
-    "name": "Child Academy Child Care Center LLC",
-    "org": "Child Academy Child Care Center LLC",
-    "sector": null,
-    "why": "you asked for help with childcare",
-    "needs_met": [
-     "childcare"
-    ],
-    "needs_met_directly": [
-     "childcare"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "working_connections_child_care: eligible_now"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "14862 International Blvd, Tukwila",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
-   },
    {
     "service_id": "curated:29dfc1e57c68",
     "name": "Seattle Community Fridge - Burien",
@@ -4235,6 +4218,51 @@
     "source_url": "https://www.seattlecommunityfridge.org/locations",
     "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
     "score": 159.3
+   },
+   {
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
+    "needs_met": [
+     "childcare"
+    ],
+    "needs_met_directly": [
+     "childcare"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "working_connections_child_care: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
    },
    {
     "service_id": "curated:13c6c5be58c0",
@@ -4300,7 +4328,7 @@
     ]
    }
   ],
-  "n_candidates": 1447,
+  "n_candidates": 488,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -4662,7 +4690,7 @@
     ]
    }
   ],
-  "n_candidates": 625,
+  "n_candidates": 199,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4890,11 +4918,11 @@
     "score": 96.0
    },
    {
-    "service_id": "dcyf_child_care:2995194",
-    "name": "Cherubs Nursery School LLC Seattle",
-    "org": "Cherubs Nursery School LLC Seattle",
-    "sector": null,
-    "why": "you qualify for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you qualify for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -4905,32 +4933,34 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "3704 S Ferdinand St, Seattle",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 90.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 87.9
    },
    {
     "service_id": "curated:ed0376614fa3",
@@ -4976,7 +5006,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1277,
+  "n_candidates": 352,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5141,7 +5171,7 @@
     ]
    }
   ],
-  "n_candidates": 1505,
+  "n_candidates": 546,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -5208,11 +5238,11 @@
     "score": 162.6
    },
    {
-    "service_id": "dcyf_child_care:128201",
-    "name": "Child's Time",
-    "org": "Childs Time Iii",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money; free",
     "needs_met": [
      "childcare"
     ],
@@ -5223,32 +5253,34 @@
     "programs": [
      "working_connections_child_care: not_eligible"
     ],
-    "distance_km": 1.0,
-    "distance_precision": "exact",
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "11415 Pacific Ave, Tacoma",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 149.2
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 147.9
    },
    {
     "service_id": "curated:a8b811d1e9dc",
@@ -5355,7 +5387,7 @@
     ]
    }
   ],
-  "n_candidates": 473,
+  "n_candidates": 71,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5421,11 +5453,11 @@
     "score": 155.9
    },
    {
-    "service_id": "dcyf_child_care:174070",
-    "name": "Kids Country Inc/Everett",
-    "org": "Kids Country Inc/Everett",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -5436,32 +5468,34 @@
     "programs": [
      "working_connections_child_care: missing_info"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "12625 4th Ave W, Suite 100, Everett",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 147.9
    },
    {
     "service_id": "curated:d84d3aa0503f",
@@ -5505,7 +5539,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 755,
+  "n_candidates": 132,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -5531,11 +5565,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:2985209",
-    "name": "Castevale Center",
-    "org": "Community Development Institute Head Start Yakima Site",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; staff speak Spanish; free",
     "needs_met": [
      "childcare"
     ],
@@ -5546,32 +5580,35 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "2902 Castlevale Road, Suite B, Yakima",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 172.9
    },
    {
     "service_id": "curated:3c1c92cae956",
@@ -5676,7 +5713,7 @@
     ]
    }
   ],
-  "n_candidates": 214,
+  "n_candidates": 156,
   "unmet_needs": [
    "transportation"
   ],
@@ -5838,7 +5875,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 283,
+  "n_candidates": 122,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6314,7 +6351,7 @@
     ]
    }
   ],
-  "n_candidates": 1271,
+  "n_candidates": 555,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6333,11 +6370,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "dcyf_child_care:2496183",
-    "name": "Inspire Childcare Center",
-    "org": "Inspire Child Care",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -6348,32 +6385,34 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "24415 104th Ave SE, Kent",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-013991",
@@ -6423,46 +6462,47 @@
     "score": 96.0
    },
    {
-    "service_id": "curated:049f542af202",
-    "name": "WA Warm Line (peer support line, Crisis Connections)",
-    "org": "Crisis Connections",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support; free",
+    "service_id": "dcyf_strengthening_families:e78d9abef935",
+    "name": "Denise Louie Education Center - Early Head Start home visiting",
+    "org": "Denise Louie Education Center",
+    "sector": null,
+    "why": "you asked for help with childcare; not eligible for early head start; may cost money",
     "needs_met": [
-     "emotional_support"
+     "childcare"
     ],
     "needs_met_directly": [
-     "emotional_support"
+     "childcare"
     ],
     "eligibility": "open to anyone",
-    "programs": [],
+    "programs": [
+     "early_head_start: not_eligible"
+    ],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "home_visit"
     ],
-    "address": "Seattle",
-    "phone": "(877) 500-9276",
-    "url": "https://crisisconnections.org/wa-warm-line",
-    "hours": "Every day 2pm-9pm",
+    "address": null,
+    "phone": null,
+    "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+    "hours": null,
     "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Evening or weekend hours",
-     "Can start by phone"
-    ],
-    "burden_score": 43,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
-     "no_waitlist"
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://crisisconnections.org/wa-warm-line",
-    "source_name": "Hand-checked entry from https://crisisconnections.org/wa-warm-line",
-    "score": 79.3
+    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
+    "score": 140.0
    }
   ],
   "excluded": [
@@ -6475,7 +6515,7 @@
     ]
    }
   ],
-  "n_candidates": 1057,
+  "n_candidates": 158,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -6601,11 +6641,11 @@
     "score": 107.9
    },
    {
-    "service_id": "dcyf_child_care:128201",
-    "name": "Child's Time",
-    "org": "Childs Time Iii",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; staff speak Spanish; free",
     "needs_met": [
      "childcare"
     ],
@@ -6616,36 +6656,39 @@
     "programs": [
      "working_connections_child_care: missing_info"
     ],
-    "distance_km": 1.0,
-    "distance_precision": "exact",
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "11415 Pacific Ave, Tacoma",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 144.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 162.9
    }
   ],
   "excluded": [],
-  "n_candidates": 651,
+  "n_candidates": 249,
   "unmet_needs": [
    "home_repair_safety",
    "transportation"
@@ -6713,11 +6756,11 @@
     "score": 96.1
    },
    {
-    "service_id": "dcyf_child_care:1120193",
-    "name": "Pacific First Montessori",
-    "org": "Pacific First Montessori",
-    "sector": null,
-    "why": "you qualify for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you qualify for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -6728,32 +6771,34 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "1420 5th Ave, 300, Seattle",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 90.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 87.9
    },
    {
     "service_id": "curated:e8cf29d250e4",
@@ -6799,7 +6844,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1238,
+  "n_candidates": 339,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -6954,7 +6999,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1417,
+  "n_candidates": 496,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7125,11 +7170,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "dcyf_child_care:2496183",
-    "name": "Inspire Childcare Center",
-    "org": "Inspire Child Care",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; staff speak Spanish; free",
     "needs_met": [
      "childcare"
     ],
@@ -7140,32 +7185,35 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "24415 104th Ave SE, Kent",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 172.9
    },
    {
     "service_id": "curated:2c768b7c85dc",
@@ -7266,7 +7314,7 @@
     ]
    }
   ],
-  "n_candidates": 1425,
+  "n_candidates": 709,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -7521,11 +7569,11 @@
     "score": 149.3
    },
    {
-    "service_id": "dcyf_child_care:2155248",
-    "name": "Learning Train Academy",
-    "org": "Learning Train Academy",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money; free",
     "needs_met": [
      "childcare"
     ],
@@ -7536,32 +7584,34 @@
     "programs": [
      "working_connections_child_care: not_eligible"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "309 W. 39th St. Suite 100, Vancouver",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 147.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -7635,7 +7685,7 @@
     ]
    }
   ],
-  "n_candidates": 95,
+  "n_candidates": 6,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7789,7 +7839,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1441,
+  "n_candidates": 542,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7954,7 +8004,7 @@
     ]
    }
   ],
-  "n_candidates": 1480,
+  "n_candidates": 555,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8105,7 +8155,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 125,
+  "n_candidates": 70,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8257,7 +8307,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1431,
+  "n_candidates": 526,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8370,11 +8420,11 @@
     "score": 157.7
    },
    {
-    "service_id": "dcyf_child_care:1703183",
-    "name": "Chelan Douglas Child Services Association Org",
-    "org": "Chelan Douglas Child Services Association Methow Site",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money; free",
     "needs_met": [
      "childcare"
     ],
@@ -8385,32 +8435,34 @@
     "programs": [
      "working_connections_child_care: not_eligible"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "1321 Methow St, Wenatchee",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 147.9
    }
   ],
   "excluded": [
@@ -8464,7 +8516,7 @@
     ]
    }
   ],
-  "n_candidates": 71,
+  "n_candidates": 50,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -8627,7 +8679,7 @@
     ]
    }
   ],
-  "n_candidates": 875,
+  "n_candidates": 252,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8779,7 +8831,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 829,
+  "n_candidates": 326,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9127,7 +9179,7 @@
     ]
    }
   ],
-  "n_candidates": 1021,
+  "n_candidates": 275,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9289,7 +9341,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1498,
+  "n_candidates": 592,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9458,7 +9510,7 @@
     ]
    }
   ],
-  "n_candidates": 1448,
+  "n_candidates": 583,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -10111,7 +10163,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 132,
+  "n_candidates": 77,
   "unmet_needs": [
    "disability_support",
    "transportation"
@@ -10582,7 +10634,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 137,
+  "n_candidates": 48,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10600,11 +10652,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "dcyf_child_care:174070",
-    "name": "Kids Country Inc/Everett",
-    "org": "Kids Country Inc/Everett",
-    "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; staff speak Spanish; not eligible for working connections child care; may cost money; free",
     "needs_met": [
      "childcare"
     ],
@@ -10615,32 +10667,35 @@
     "programs": [
      "working_connections_child_care: not_eligible"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "12625 4th Ave W, Suite 100, Everett",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 162.9
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -10751,7 +10806,7 @@
     ]
    }
   ],
-  "n_candidates": 629,
+  "n_candidates": 6,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10941,7 +10996,7 @@
     ]
    }
   ],
-  "n_candidates": 154,
+  "n_candidates": 65,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10961,11 +11016,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:174070",
-    "name": "Kids Country Inc/Everett",
-    "org": "Kids Country Inc/Everett",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -10976,32 +11031,34 @@
     "programs": [
      "working_connections_child_care: declined"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "12625 4th Ave W, Suite 100, Everett",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 147.9
    },
    {
     "service_id": "curated:3f1bbcdf3eea",
@@ -11089,7 +11146,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 644,
+  "n_candidates": 35,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11587,7 +11644,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 77,
+  "n_candidates": 55,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11857,11 +11914,11 @@
     "score": 147.9
    },
    {
-    "service_id": "dcyf_child_care:2496183",
-    "name": "Inspire Childcare Center",
-    "org": "Inspire Child Care",
+    "service_id": "headstart_locator:155899",
+    "name": "KYFS KENT FAMILY CENTER",
+    "org": "Puget Sound Educational Service District - HS",
     "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -11869,35 +11926,34 @@
      "childcare"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "working_connections_child_care: not_eligible"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "programs": [],
+    "distance_km": 2.6,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "24415 104th Ave SE, Kent",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": "13111 SE 274th St, Kent",
+    "phone": "(425) 917-7700",
+    "url": null,
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
+    "source_name": "Head Start Center Locator (WA)",
+    "score": 151.2
    }
   ],
   "excluded": [
@@ -11935,7 +11991,7 @@
     ]
    }
   ],
-  "n_candidates": 1270,
+  "n_candidates": 554,
   "unmet_needs": [
    "home_repair_safety",
    "legal_help"
@@ -12274,7 +12330,7 @@
     ]
    }
   ],
-  "n_candidates": 1482,
+  "n_candidates": 557,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12339,49 +12395,6 @@
     "score": 147.9
    },
    {
-    "service_id": "dcyf_child_care:2496183",
-    "name": "Inspire Childcare Center",
-    "org": "Inspire Child Care",
-    "sector": null,
-    "why": "you asked for help with childcare",
-    "needs_met": [
-     "childcare"
-    ],
-    "needs_met_directly": [
-     "childcare"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "working_connections_child_care: eligible_now"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "24415 104th Ave SE, Kent",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
-   },
-   {
     "service_id": "doh_wic_clinics:108",
     "name": "PHSKC-Kent PHC-East Hill",
     "org": "Public Health Seattle King County",
@@ -12424,6 +12437,51 @@
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 158.8
+   },
+   {
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
+    "needs_met": [
+     "childcare"
+    ],
+    "needs_met_directly": [
+     "childcare"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "working_connections_child_care: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
    }
   ],
   "excluded": [
@@ -12454,7 +12512,7 @@
     ]
    }
   ],
-  "n_candidates": 1430,
+  "n_candidates": 525,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12474,11 +12532,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:2995194",
-    "name": "Cherubs Nursery School LLC Seattle",
-    "org": "Cherubs Nursery School LLC Seattle",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -12489,32 +12547,34 @@
     "programs": [
      "working_connections_child_care: missing_info"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "3704 S Ferdinand St, Seattle",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 147.9
    },
    {
     "service_id": "curated:ed0376614fa3",
@@ -12612,7 +12672,7 @@
     ]
    }
   ],
-  "n_candidates": 965,
+  "n_candidates": 40,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12634,11 +12694,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:2331200",
-    "name": "Child Academy Child Care Center LLC",
-    "org": "Child Academy Child Care Center LLC",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -12649,32 +12709,34 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "14862 International Blvd, Tukwila",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
    },
    {
     "service_id": "curated:d84d3aa0503f",
@@ -12787,7 +12849,7 @@
     ]
    }
   ],
-  "n_candidates": 1362,
+  "n_candidates": 403,
   "unmet_needs": [
    "transportation"
   ],
@@ -13018,11 +13080,11 @@
     "score": 214.7
    },
    {
-    "service_id": "dcyf_child_care:2985209",
-    "name": "Castevale Center",
-    "org": "Community Development Institute Head Start Yakima Site",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; staff speak Spanish; free",
     "needs_met": [
      "childcare"
     ],
@@ -13033,32 +13095,35 @@
     "programs": [
      "working_connections_child_care: missing_info"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "2902 Castlevale Road, Suite B, Yakima",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 162.9
    },
    {
     "service_id": "curated:64f5d138a893",
@@ -13116,7 +13181,7 @@
     ]
    }
   ],
-  "n_candidates": 202,
+  "n_candidates": 118,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13267,7 +13332,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 160,
+  "n_candidates": 86,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -13378,11 +13443,11 @@
     "score": 156.4
    },
    {
-    "service_id": "dcyf_child_care:128201",
-    "name": "Child's Time",
-    "org": "Childs Time Iii",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -13393,32 +13458,34 @@
     "programs": [
      "working_connections_child_care: missing_info"
     ],
-    "distance_km": 1.0,
-    "distance_precision": "exact",
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "11415 Pacific Ave, Tacoma",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 144.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 147.9
    }
   ],
   "excluded": [
@@ -13432,7 +13499,7 @@
     ]
    }
   ],
-  "n_candidates": 652,
+  "n_candidates": 250,
   "unmet_needs": [
    "home_repair_safety",
    "transportation"
@@ -13456,11 +13523,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:2200241",
-    "name": "Christian Faith Federal Way",
-    "org": "Christian Faith Federal Way",
+    "service_id": "headstart_locator:155900",
+    "name": "THE LIGHTHOUSE",
+    "org": "Puget Sound Educational Service District - HS",
     "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -13468,35 +13535,34 @@
      "childcare"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "working_connections_child_care: not_eligible"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "programs": [],
+    "distance_km": 8.2,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "33645 20th Ave S, Federal Way",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": "100 N St SE, Auburn",
+    "phone": "(425) 917-7700",
+    "url": null,
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
+    "source_name": "Head Start Center Locator (WA)",
+    "score": 150.2
    },
    {
     "service_id": "doh_wic_clinics:94",
@@ -13597,7 +13663,7 @@
     ]
    }
   ],
-  "n_candidates": 1418,
+  "n_candidates": 550,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13781,7 +13847,7 @@
     ]
    }
   ],
-  "n_candidates": 1522,
+  "n_candidates": 601,
   "unmet_needs": [
    "emotional_support",
    "home_repair_safety"
@@ -13898,11 +13964,11 @@
     "score": 206.5
    },
    {
-    "service_id": "dcyf_child_care:2675175",
-    "name": "Blossoms Early Learning Center Ii",
-    "org": "Esd 105 Early Learning East Yakima",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -13913,32 +13979,34 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "1604 E Race St, Yakima",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
    }
   ],
   "excluded": [
@@ -13961,7 +14029,7 @@
     ]
    }
   ],
-  "n_candidates": 216,
+  "n_candidates": 132,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -14142,11 +14210,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:2626198",
-    "name": "Educational Opportunities For Children & Families",
-    "org": "Eocf Selway Early Learning Center",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -14157,32 +14225,34 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "4404 NE 124th Ave, Vancouver",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
    },
    {
     "service_id": "doh_wic_clinics:153",
@@ -14270,7 +14340,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 162,
+  "n_candidates": 117,
   "unmet_needs": [
    "housing"
   ],
@@ -14445,7 +14515,7 @@
     ]
    }
   ],
-  "n_candidates": 130,
+  "n_candidates": 104,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -14613,7 +14683,7 @@
     ]
    }
   ],
-  "n_candidates": 270,
+  "n_candidates": 210,
   "unmet_needs": [
    "food",
    "home_repair_safety",
@@ -14775,7 +14845,7 @@
     ]
    }
   ],
-  "n_candidates": 124,
+  "n_candidates": 98,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14795,49 +14865,6 @@
    "transportation"
   ],
   "top": [
-   {
-    "service_id": "dcyf_child_care:2779184",
-    "name": "Gabriel's Arts Kids LLC",
-    "org": "Gabriel's Art Kids - Holly St",
-    "sector": null,
-    "why": "you asked for help with childcare",
-    "needs_met": [
-     "childcare"
-    ],
-    "needs_met_directly": [
-     "childcare"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "working_connections_child_care: eligible_now"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "322 E. Holly St, Bellingham",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
-   },
    {
     "service_id": "curated:d8b449dad2bc",
     "name": "Bellingham Food Bank Free Grocery Program",
@@ -14878,6 +14905,51 @@
     ],
     "source_url": "https://www.bellinghamfoodbank.org/get-food/",
     "source_name": "Hand-checked entry from https://www.bellinghamfoodbank.org/get-food/",
+    "score": 157.9
+   },
+   {
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
+    "needs_met": [
+     "childcare"
+    ],
+    "needs_met_directly": [
+     "childcare"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "working_connections_child_care: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
     "score": 157.9
    },
    {
@@ -14935,7 +15007,7 @@
     ]
    }
   ],
-  "n_candidates": 123,
+  "n_candidates": 44,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15000,47 +15072,50 @@
     "score": 141.6
    },
    {
-    "service_id": "dcyf_child_care:174070",
-    "name": "Kids Country Inc/Everett",
-    "org": "Kids Country Inc/Everett",
+    "service_id": "headstart_locator:153182",
+    "name": "Centrepointe Green",
+    "org": "Edmonds College - Head Start & Early Head Start",
     "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
-     "childcare"
+     "childcare",
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
-     "childcare"
+     "childcare",
+     "pregnancy_and_parenting_support"
     ],
-    "eligibility": "open to anyone",
+    "eligibility": "likely_fit",
     "programs": [
-     "working_connections_child_care: not_eligible"
+     "early_head_start: likely_fit"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": 2.0,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "12625 4th Ave W, Suite 100, Everett",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": "8600 18th Ave W, Everett",
+    "phone": "(425) 712-9000",
+    "url": null,
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
+    "source_name": "Head Start Center Locator (WA)",
+    "score": 149.9
    },
    {
     "service_id": "dshs_cso:6f3dd786a2f3",
@@ -15104,7 +15179,7 @@
     ]
    }
   ],
-  "n_candidates": 887,
+  "n_candidates": 264,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -15258,7 +15333,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1447,
+  "n_candidates": 548,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -15418,7 +15493,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1442,
+  "n_candidates": 543,
   "unmet_needs": [
    "home_repair_safety",
    "phone_internet"
@@ -15443,11 +15518,11 @@
   ],
   "top": [
    {
-    "service_id": "dcyf_child_care:1120193",
-    "name": "Pacific First Montessori",
-    "org": "Pacific First Montessori",
-    "sector": null,
-    "why": "you asked for help with childcare",
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
      "childcare"
     ],
@@ -15458,32 +15533,34 @@
     "programs": [
      "working_connections_child_care: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone",
+     "virtual"
     ],
-    "address": "1420 5th Ave, 300, Seattle",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
    },
    {
     "service_id": "curated:e8cf29d250e4",
@@ -15579,7 +15656,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1439,
+  "n_candidates": 540,
   "unmet_needs": [
    "disability_support"
   ],
@@ -15752,7 +15829,7 @@
     ]
    }
   ],
-  "n_candidates": 1441,
+  "n_candidates": 586,
   "unmet_needs": [
    "food",
    "home_repair_safety",
@@ -15777,49 +15854,6 @@
    "home_repair_safety"
   ],
   "top": [
-   {
-    "service_id": "dcyf_child_care:2647183",
-    "name": "The Kids' Place At Walla Walla Community College",
-    "org": "The Kids' Place At Walla Walla Community College",
-    "sector": null,
-    "why": "you asked for help with childcare",
-    "needs_met": [
-     "childcare"
-    ],
-    "needs_met_directly": [
-     "childcare"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "working_connections_child_care: eligible_now"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "611 Water Center Drive, Walla Walla",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 160.0
-   },
    {
     "service_id": "doh_wic_clinics:194",
     "name": "Walla Walla CDCH-Walla Walla",
@@ -15865,6 +15899,51 @@
     "score": 219.2
    },
    {
+    "service_id": "statewide_lines:212d31044065",
+    "name": "Child Care Aware of Washington Family Center (child care referral line)",
+    "org": "Child Care Aware of Washington",
+    "sector": "government",
+    "why": "you asked for help with childcare; free",
+    "needs_met": [
+     "childcare"
+    ],
+    "needs_met_directly": [
+     "childcare"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "working_connections_child_care: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 446-1114",
+    "url": "https://childcareawarewa.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://childcareawarewa.org/families/",
+    "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
+    "score": 157.9
+   },
+   {
     "service_id": "curated:f8df4cfe99e1",
     "name": "PREPARES baby supplies (Catholic Charities Walla Walla)",
     "org": "Catholic Charities Eastern Washington",
@@ -15907,7 +15986,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 41,
+  "n_candidates": 32,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -16074,7 +16153,7 @@
     ]
    }
   ],
-  "n_candidates": 1490,
+  "n_candidates": 736,
   "unmet_needs": [
    "transportation"
   ],
@@ -16253,7 +16332,7 @@
     ]
    }
   ],
-  "n_candidates": 818,
+  "n_candidates": 314,
   "unmet_needs": [
    "home_repair_safety",
    "transportation"
@@ -16411,7 +16490,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1437,
+  "n_candidates": 686,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16526,47 +16605,50 @@
     "score": 206.5
    },
    {
-    "service_id": "dcyf_child_care:2331200",
-    "name": "Child Academy Child Care Center LLC",
-    "org": "Child Academy Child Care Center LLC",
+    "service_id": "headstart_locator:143209",
+    "name": "Seola Garden",
+    "org": "NEIGHBORHOOD HOUSE, INC",
     "sector": null,
-    "why": "you asked for help with childcare; not eligible for working connections child care; may cost money",
+    "why": "you asked for help with childcare; free",
     "needs_met": [
-     "childcare"
+     "childcare",
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
-     "childcare"
+     "childcare",
+     "pregnancy_and_parenting_support"
     ],
-    "eligibility": "open to anyone",
+    "eligibility": "likely_fit",
     "programs": [
-     "working_connections_child_care: not_eligible"
+     "early_head_start: likely_fit"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": 3.6,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "14862 International Blvd, Tukwila",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
+    "address": "11195 5th Ave SW, Seattle",
+    "phone": "(206) 461-8430",
+    "url": null,
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 150.0
+    "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
+    "source_name": "Head Start Center Locator (WA)",
+    "score": 148.7
    }
   ],
   "excluded": [
@@ -16580,7 +16662,7 @@
     ]
    }
   ],
-  "n_candidates": 1523,
+  "n_candidates": 564,
   "unmet_needs": [
    "caregiver_support",
    "home_repair_safety"
@@ -16771,7 +16853,7 @@
     ]
    }
   ],
-  "n_candidates": 843,
+  "n_candidates": 340,
   "unmet_needs": [
    "child_health",
    "disability_support",

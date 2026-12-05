@@ -7,9 +7,9 @@ Excluded programs list the engine's rule ids (see `evals/persona_experiment/v3/S
 
 Asked for: childcare, emotional support, phone internet, pregnancy and parenting support. Screening suggests: transportation.
 
-1. **Families of Color Seattle (FOCS) parent groups** (13.5 km (approximate (site has no map point))). Why: you asked for help with emotional support, pregnancy and parenting support. Contact: https://www.focseattle.org/. Source: [Hand-checked entry from https://www.focseattle.org/](https://www.focseattle.org/)
-2. **Child Academy Child Care Center LLC** (0.0 km (same ZIP area)). Why: you asked for help with childcare; not eligible for working connections child care; may cost money. Contact: https://www.findchildcarewa.org/. Source: [DCYF Licensed Childcare Center and School Age Program Providers](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000)
-3. **Perinatal Support Washington Warm Line** (by phone). Why: you asked for help with emotional support. Contact: (888) 404-7763. Source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
+1. **Denise Louie Education Center - Early Head Start home visiting** (distance unknown). Why: you asked for help with childcare, pregnancy and parenting support; not eligible for early head start; may cost money. Contact: https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf. Source: [Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)](https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf)
+2. **Perinatal Support Washington Warm Line** (by phone). Why: you asked for help with emotional support. Contact: (888) 404-7763. Source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
+3. **Postpartum Support International HelpLine** (distance unknown). Why: you asked for help with emotional support. Contact: (800) 944-4773. Source: [Hand-checked entry from https://postpartum.net/get-help/](https://postpartum.net/get-help/)
 
 Not covered by these 3: phone internet, transportation.
 
@@ -26,7 +26,7 @@ Clearly not eligible (sites hidden):
 
 Asked for: childcare, food. Screening suggests: home repair safety, safety.
 
-1. **Bezos Academy** (0.0 km (same ZIP area)). Why: you asked for help with childcare; not eligible for working connections child care; may cost money. Contact: https://www.findchildcarewa.org/. Source: [DCYF Licensed Childcare Center and School Age Program Providers](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000)
+1. **Child Care Aware of Washington Family Center (child care referral line)** (distance unknown). Why: you asked for help with childcare; staff speak Spanish; not eligible for working connections child care; may cost money; free. Contact: (800) 446-1114. Source: [Hand-checked entry from https://childcareawarewa.org/families/](https://childcareawarewa.org/families/)
 2. **Marysville Community Food Bank** (9.2 km (approximate (site has no map point))). Why: you asked for help with food; free. Contact: (360) 658-1054. Source: [Hand-checked entry from https://www.marysvillefoodbank.org/get-food](https://www.marysvillefoodbank.org/get-food)
 3. **Domestic Violence Services of Snohomish County** (by phone). Why: your answers suggest safety. Contact: (425) 252-2873. Source: [Domestic Violence Programs by county (Washington Domestic Violence Information & Referral)](https://www.domesticviolenceinforeferral.org/domestic-violence-programs)
 

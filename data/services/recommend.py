@@ -83,7 +83,7 @@ NEED_TAGS = {
     "pregnancy_and_parenting_support": {"parenting_support", "prenatal_care", "midwife", "doula", "lactation",
                                         "birth_center", "pregnant_postpartum_program"},
     "health_coverage": {"resource_navigation", "health_center"},
-    "childcare": {"child_care_center", "infant_care"},
+    "childcare": {"early_head_start", "head_start", "eceap", "child_care_referral", "child_care_subsidy"},
     "child_health": {"health_center", "primary_care"},
     "money": {"rent_utility_help"},
     "utilities": {"energy_assistance", "rent_utility_help"},
@@ -167,10 +167,16 @@ def km(a, b):
     return 12742 * math.asin(math.sqrt(h))
 
 
-class Places:
-    """Approximate locations from our own data: mean coordinates of sites per ZIP and per county."""
+AREA_CENTROIDS = Path(__file__).resolve().parent / "geo" / "area_centroids.json"
 
-    def __init__(self, services):
+
+class Places:
+    """Approximate locations from our own data: mean coordinates of sites per ZIP and per county.
+
+    With frozen=True (the real build and the demo), areas in geo/area_centroids.json keep their frozen point, so a
+    person's assumed location does not move when rows are added or removed; areas not in it use the live mean."""
+
+    def __init__(self, services, frozen=False):
         z, c, t = defaultdict(list), defaultdict(list), defaultdict(list)
         for s in services:
             if s["lat"] is not None and s["lon"] is not None:
@@ -184,6 +190,10 @@ class Places:
         self.zip = {k: mean(v) for k, v in z.items()}
         self.county = {k: mean(v) for k, v in c.items()}
         self.city = {k: mean(v) for k, v in t.items()}
+        if frozen and AREA_CENTROIDS.exists():
+            base = json.loads(AREA_CENTROIDS.read_text())
+            for attr in ("zip", "county", "city"):
+                getattr(self, attr).update({k: tuple(v) for k, v in base[attr].items()})
 
     def of_person(self, zip_, county):
         if zip_ in self.zip:
@@ -382,6 +392,9 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     if tags == {"head_start"}:  # preschool for ages 3-5 only
         if not any(3 <= a <= 5 for a in (int(x) for x in lst(p.get("children_ages")) if x.isdigit())):
             return "skip", "Head Start preschool is for ages 3 to 5"
+    if tags == {"eceap"}:  # state preschool for ages 3-4
+        if not any(3 <= a <= 4 for a in (int(x) for x in lst(p.get("children_ages")) if x.isdigit())):
+            return "skip", "ECEAP preschool is for ages 3 and 4"
     attrs = s.get("attributes") or {}
     amin, amax, age = attrs.get("age_min"), attrs.get("age_max"), str(p.get("age") or "")
     if (amin or amax) and age.isdigit() and ((amin and int(age) < amin) or (amax and int(age) > amax)):
@@ -745,7 +758,7 @@ def main(argv=None):
     ap.add_argument("--today", default="2026-12-04", help="date_sent for the synthetic referral log")
     a = ap.parse_args(argv)
     services = json.loads(a.services.read_text())
-    places = Places(services)
+    places = Places(services, frozen=True)
     with open(a.personas, newline="", encoding="utf-8") as f:
         personas = [p for p in csv.DictReader(f) if (p.get("persona_id") or "").startswith("SYN")]
     a.out_dir.mkdir(parents=True, exist_ok=True)

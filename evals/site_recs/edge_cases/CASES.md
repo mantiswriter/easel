@@ -25,11 +25,12 @@ Each case has:
 
 **Our top 3 today (pass):**
 
-1. Parent Trust Family Help Line (pregnancy and parenting support)
+1. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
+2. Parent Trust Family Help Line (pregnancy and parenting support)
    - Source note (our summary, not a quote): Call line with a parenting coach.
    - Source: Hand-checked entry from https://parenttrust.org/ ([link](https://parenttrust.org/))
-2. YWCA Rosemary's Place (child care, 33.8 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
 3. Garfield CHD-Pomeroy (baby supplies, food, 0.0 km)
    - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
 
@@ -177,8 +178,9 @@ Notes: warning: same organization twice: Family Crisis Network
 
 **Our top 3 today (pass):**
 
-1. Hearts Gathered Childcare (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+1. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
@@ -305,8 +307,9 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 2. Everett-South Clinic (child health, health coverage, 0.7 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Kids Country Inc/Everett (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
 
 ## EDGE-13: Lily (Spokane County)
 
@@ -381,8 +384,9 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 2. ICHS Bellevue Medical and Dental Clinic (child health, health coverage, 1.2 km)
    - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
-3. Bellevue Children's Academy (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 
 ## EDGE-16: Lauren (Snohomish County)
 
@@ -453,8 +457,10 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 2. Sea Mar CHC - 2502 E. Fourth Plain Blvd. (child health, health coverage, 1.4 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Columbia Esd 112 Ece Center (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. WA Warm Line (peer support line, Crisis Connections) (emotional support)
+   - Source quote (service tags): "Human connection and peer support" ([page](https://crisisconnections.org/wa-warm-line))
+   - Source quote (hours): "2pm – 9pm / 7 Days a Week" ([page](https://crisisconnections.org/wa-warm-line))
+   - Record source: [Hand-checked entry from https://crisisconnections.org/wa-warm-line](https://crisisconnections.org/wa-warm-line)
 
 ## EDGE-19: Jordan (Thurston County)
 
@@ -642,10 +648,11 @@ Notes: no pick lists Dari (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Adams CHD-Othello (baby supplies, food, 0.4 km)
+1. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
+2. Adams CHD-Othello (baby supplies, food, 0.4 km)
    - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
-2. Children's Garden Childcare Center, LLC (child care, 0.7 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
 3. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
@@ -842,8 +849,9 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. Port Townsend Branch Community Services Office (food, money, 0.9 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. Olympic Community Action Programs (child care, 0.7 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
 
 ## EDGE-35: Abby (Kittitas County)
 
@@ -1003,8 +1011,9 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Jungle Kids (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+1. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 2. Tri County-Colville Community Service Office (food, money, 0.8 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
@@ -1181,8 +1190,8 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. PHSKC-Federal Way PCH-Federal Way (baby supplies, food, 0.6 km)
    - Source quote (hours): "Monday - Friday: 8 am to 5 pm" ([page](https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx))
    - Record source: [WIC Clinics (WA DOH GIS)](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json)
-3. Christian Faith Federal Way (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. College for Kids Greenacres Learning Center Federal Way (child care, 0.8 km)
+   - Source: DCYF ECEAP Sites ([link](https://data.wa.gov/resource/f8ky-qzze.json?%24limit=50000))
 
 Notes: warning: baby_supplies met only by a hotline or navigator
 
@@ -1232,8 +1241,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. TCCH Richland - Endocrinology & Diabetes Center (child health, health coverage, 0.3 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Goose & Rev Academy (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. WA Warm Line (peer support line, Crisis Connections) (emotional support)
+   - Source quote (service tags): "Human connection and peer support" ([page](https://crisisconnections.org/wa-warm-line))
+   - Source quote (hours): "2pm – 9pm / 7 Days a Week" ([page](https://crisisconnections.org/wa-warm-line))
+   - Record source: [Hand-checked entry from https://crisisconnections.org/wa-warm-line](https://crisisconnections.org/wa-warm-line)
 
 ## EDGE-51: Hodan (King County)
 
@@ -1331,8 +1342,9 @@ Notes: no pick lists Marshallese (known data gap); warning: Afghan Health Initia
 2. Paid Family and Medical Leave customer care (time off work)
    - Source note (our summary, not a quote): Apply for paid leave to bond with a new child or recover from birth, or ask how self-employed people can opt in.
    - Source: Hand-checked entry from https://paidleave.wa.gov/get-help/ ([link](https://paidleave.wa.gov/get-help/))
-3. Cosmic Education Americas (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 
 ## EDGE-55: Meron (King County)
 
@@ -1374,8 +1386,9 @@ Notes: no pick lists Marshallese (known data gap); warning: Afghan Health Initia
 
 **Our top 3 today (pass, warning):**
 
-1. Bellevue Children's Academy (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+1. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 2. ICHS Bellevue Medical and Dental Clinic (child health, health coverage, 1.2 km)
    - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
@@ -1504,11 +1517,12 @@ Notes: warning: same organization twice: International Community Health Services
 1. Hopelink (transportation)
    - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
    - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
-2. Huckleberry Nature Connection Foundation (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
-3. Sea Mar CHC - Vashon Island (child health, health coverage, 1.2 km)
+2. Sea Mar CHC - Vashon Island (child health, health coverage, 1.2 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 
 ## EDGE-62: Tamara (King County)
 
@@ -1674,8 +1688,9 @@ Notes: no pick lists Tagalog (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Heritage Early Learning Academy (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+1. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 2. Kiosk at South Hill Mall Community Services Office Outstation (food, money, 5.7 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
@@ -1796,8 +1811,9 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 
 **Our top 3 today (pass, warning):**
 
-1. A Plus Kids Care (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+1. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
@@ -2121,8 +2137,9 @@ Notes: no pick lists Arabic (known data gap)
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
 2. Housing Solutions Center – North Kitsap (housing, 0.0 km)
    - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
-3. Little Ducklings Childcare & Preschool (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Babies of Homelessness (free diapers, wipes and formula) (baby supplies)
+   - Source quote (service tags): "We are a 501(3)(c) that provides diapers, wipes and formula – free of charge – to families in Western Washington facing homelessness." ([page](https://www.babiesofhomelessness.org/))
+   - Record source: [Hand-checked entry from https://www.babiesofhomelessness.org/](https://www.babiesofhomelessness.org/)
 
 ## EDGE-87: Felicitas (Yakima County)
 
@@ -2138,8 +2155,9 @@ Notes: no pick lists Arabic (known data gap)
 
 **Our top 3 today (known gap):**
 
-1. Castevale Center (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+1. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 2. Yakima Valley FWC-Lincoln Ave Yakima (baby supplies, food, 0.7 km)
    - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
 3. People for People (transportation)
@@ -2236,8 +2254,9 @@ Notes: no pick lists Punjabi (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Barefeet Farm School (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+1. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 2. Sea Mar CHC - Bellingham Behavioral Health (child health, health coverage, 0.4 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
@@ -2265,8 +2284,9 @@ Notes: no pick lists Punjabi (known data gap)
 2. Sea Mar CHC - Everson Hannegan Rd. (child health, health coverage, 7.1 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Washington State Migrant Council (child care, 2.2 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 
 ## EDGE-93: Allison (Skagit County)
 
@@ -2387,8 +2407,9 @@ Notes: no pick lists Pashto (known data gap)
 2. Valley View Health Center - Chehalis (child health, health coverage, 5.4 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Curtis Hill Childcare & Preschool #2 (child care, 0.4 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
 
 ## EDGE-98: Andrea (Walla Walla County)
 
@@ -2536,7 +2557,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. Alderwood Community Services Office (food, money, 0.3 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. ICHS Shoreline Medical and Dental Clinic (child health, health coverage, 8.0 km)
+3. ICHS Shoreline Medical and Dental Clinic (child health, health coverage, 8.1 km)
    - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
 
@@ -2586,10 +2607,9 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
-3. Help Me Grow Washington Hotline (baby supplies, child health, food, health coverage, money)
-   - Source quote (eligibility requirements): "Help Me Grow services are free and available to anyone in Washington state" ([page](https://helpmegrowwa.org/hotline))
-   - Source quote (languages): "We have bilingual and bicultural staff who speak Spanish. Other languages are served using interpreters via the AT&T Language Line." ([page](https://helpmegrowwa.org/hotline))
-   - Record source: [Hand-checked entry from https://helpmegrowwa.org/hotline](https://helpmegrowwa.org/hotline)
+3. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 
 ## EDGE-106: Avery (King County)
 
@@ -2890,8 +2910,9 @@ Notes: warning: same organization twice: Community Transit
 
 **Our top 3 today (pass):**
 
-1. Marine Drive Childcare (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+1. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 2. Brain Northwest (Brain Injury Alliance of Washington) resources and support groups (disability_support, emotional support, 26.7 km)
    - Source quote (service tags): "Online and in-person support groups provide the chance to connect with others and their family members living with the effects of brain injury." ([page](https://www.biawa.org/))
    - Source quote (cost): "providing free, trauma-informed resources that foster connection and empowerment" ([page](https://www.biawa.org/))
@@ -3568,10 +3589,9 @@ Notes: no pick for people who are autistic (known data gap)
 2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
-3. Help Me Grow Washington Hotline (baby supplies, child health, food, health coverage, money)
-   - Source quote (eligibility requirements): "Help Me Grow services are free and available to anyone in Washington state" ([page](https://helpmegrowwa.org/hotline))
-   - Source quote (languages): "We have bilingual and bicultural staff who speak Spanish. Other languages are served using interpreters via the AT&T Language Line." ([page](https://helpmegrowwa.org/hotline))
-   - Record source: [Hand-checked entry from https://helpmegrowwa.org/hotline](https://helpmegrowwa.org/hotline)
+3. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 
 ## EDGE-145: Luz (Clallam County)
 
@@ -3640,11 +3660,12 @@ Notes: no pick for people who are autistic (known data gap)
    - Source quote (service tags): "Human connection and peer support" ([page](https://crisisconnections.org/wa-warm-line))
    - Source quote (hours): "2pm – 9pm / 7 Days a Week" ([page](https://crisisconnections.org/wa-warm-line))
    - Record source: [Hand-checked entry from https://crisisconnections.org/wa-warm-line](https://crisisconnections.org/wa-warm-line)
-2. Dylan Jude Harrell Community Center - Ilwaco Campus (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
-3. Lifeline Support Center (phone and internet discount) (phone or internet)
+2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+3. South Bend Branch Community Services Office (food, money, 12.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
 
 ## EDGE-148: Odette (Grant County)
 
@@ -4079,8 +4100,9 @@ Notes: no pick for people who are autistic (known data gap)
 2. Sea Mar CHC - Kent 233 2nd Ave. S. (child health, health coverage, 1.3 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Bezos Academy (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
 
 Notes: no pick tagged smoke_alarm (known data gap)
 
@@ -4197,12 +4219,13 @@ Notes: no pick tagged smoke_alarm (known data gap)
 1. Tierra Learning Center Trails day program (Leavenworth) (disability_support, social_connection, 0.0 km)
    - Source quote (service tags): "Trails , Tierra’s day program, serves local adults with IDD and empowers individuals to be leaders of their own lives through occupational training, creative arts, outdoor education, and meaningful community connections." ([page](https://www.ddc.wa.gov/agency-spotlights/tierra-learning-center))
    - Record source: [Hand-checked entry from https://www.ddc.wa.gov/agency-spotlights/tierra-learning-center](https://www.ddc.wa.gov/agency-spotlights/tierra-learning-center)
-2. Willow Program (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
-3. WA Warm Line (peer support line, Crisis Connections) (emotional support, social_connection)
+2. WA Warm Line (peer support line, Crisis Connections) (emotional support, social_connection)
    - Source quote (service tags): "Human connection and peer support" ([page](https://crisisconnections.org/wa-warm-line))
    - Source quote (hours): "2pm – 9pm / 7 Days a Week" ([page](https://crisisconnections.org/wa-warm-line))
    - Record source: [Hand-checked entry from https://crisisconnections.org/wa-warm-line](https://crisisconnections.org/wa-warm-line)
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
 
 ## EDGE-171: Nell (Pierce County)
 
@@ -4534,11 +4557,12 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 1. MultiCare HS-Eatonville (baby supplies, food, 0.0 km)
    - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
-2. Shumway LLC (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
-3. Lifeline Support Center (phone and internet discount) (phone or internet)
+2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+3. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 
 ## EDGE-185: Dina (Snohomish County)
 
@@ -4859,10 +4883,9 @@ Notes: warning: same organization twice: Special Mobility Services
 2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
-3. Help Me Grow Washington Hotline (baby supplies, child health, food, health coverage, money)
-   - Source quote (eligibility requirements): "Help Me Grow services are free and available to anyone in Washington state" ([page](https://helpmegrowwa.org/hotline))
-   - Source quote (languages): "We have bilingual and bicultural staff who speak Spanish. Other languages are served using interpreters via the AT&T Language Line." ([page](https://helpmegrowwa.org/hotline))
-   - Record source: [Hand-checked entry from https://helpmegrowwa.org/hotline](https://helpmegrowwa.org/hotline)
+3. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 
 ## EDGE-198: Renata (Thurston County)
 
@@ -4960,10 +4983,9 @@ Notes: warning: same organization twice: Special Mobility Services
 2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
-3. Help Me Grow Washington Hotline (baby supplies, child health, food, health coverage)
-   - Source quote (eligibility requirements): "Help Me Grow services are free and available to anyone in Washington state" ([page](https://helpmegrowwa.org/hotline))
-   - Source quote (languages): "We have bilingual and bicultural staff who speak Spanish. Other languages are served using interpreters via the AT&T Language Line." ([page](https://helpmegrowwa.org/hotline))
-   - Record source: [Hand-checked entry from https://helpmegrowwa.org/hotline](https://helpmegrowwa.org/hotline)
+3. Child Care Aware of Washington Family Center (child care referral line) (child care)
+   - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
+   - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
 
 ## EDGE-202: Wanda (Walla Walla County)
 
@@ -4985,8 +5007,9 @@ Notes: warning: same organization twice: Special Mobility Services
 2. Family Medical Center (child health, health coverage, 1.2 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. The Kids' Place At Walla Walla Community College (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
 
 ## EDGE-203: Xochitl (Kittitas County)
 
@@ -5401,8 +5424,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Source quote (service tags): "Focusing on education, health, and housing, the organization helps community members navigate the complexities of social services." ([page](https://www.ecseattle.org/))
    - Source quote (culturally specific for): "build a healthy, thriving Ethiopian and East African community" ([page](https://www.ecseattle.org/))
    - Record source: [Hand-checked entry from https://www.ecseattle.org/](https://www.ecseattle.org/)
-3. Cherubs Nursery School LLC Seattle (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Public Health Seattle King County - Columbia Center for Health (pregnancy and parenting support, 0.0 km)
+   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
 
 ## EDGE-220: Hiwot (King County)
 
@@ -5575,8 +5600,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Source quote (service tags): "We provide culturally and linguistically appropriate support to connect you to community services and resources." ([page](https://mschelps.org/ill_resources/immigrant-and-refugee-services/))
    - Source quote (culturally specific for): "Do you identify as a newly arrived refugee or humanitarian immigrant in Washington State?" ([page](https://mschelps.org/ill_resources/immigrant-and-refugee-services/))
    - Record source: [Hand-checked entry from https://mschelps.org/ill_resources/immigrant-and-refugee-services/](https://mschelps.org/ill_resources/immigrant-and-refugee-services/)
-3. Christian Faith Federal Way (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Public Health Seattle King County - Federal Way Public Health (pregnancy and parenting support, 0.0 km)
+   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
 
 ## EDGE-227: Losa (King County)
 
@@ -5697,8 +5724,9 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. People for People (transportation)
    - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
    - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
-3. A Childs Place Early Learning (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Yvfwc - Toppenish (child health, health coverage, 1.1 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
 
 ## EDGE-232: Brenda (Yakima County)
 
@@ -5992,8 +6020,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. ICHS Shoreline Medical and Dental Clinic (child health, health coverage, 2.6 km)
    - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
-3. Ballinger Shoreline Kindercare (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Public Health Seattle King County - Shoreline at Shoreline Family Support Center (pregnancy and parenting support, 0.0 km)
+   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
 
 ## EDGE-244: Ifrah (King County)
 
@@ -6040,8 +6070,9 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. Neighborcare Health Homeless Youth Clinic (child health, health coverage, 2.5 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. El Jardin De Los Ninos (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
 
 ## EDGE-246: Kalani (King County)
 

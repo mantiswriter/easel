@@ -31,7 +31,7 @@ As of **2026-12-05 ~07:00 UTC**, main at PR 25. Update this page when something 
 - `docs/api.md` doesn't yet describe survey v3 statuses (`likely_fit`, `declined`), top 3 or follow-ups.
 - Hours missing for most records (WIC, child care, Head Start, NPPES, coordinated entry publish none).
 - Thin fit data: languages and LGBTQ+-affirming tags only where an org states them.
-- Non-subsidy child care for families above WCCC / Early Head Start lines isn't sourced.
+- Private child care centers are not listed by design (2026-12-05); families are pointed to the Child Care Aware referral line.
 - Engine open items: Early Head Start homeless rule for **expectant** families unverified; WCCC rules for students;
   how to book NEMT rides not sourced.
 - Translations: question ids are stable, but no translations (needs a qualified translator).

@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T21:23:17+00:00",
- "total_records": 5377,
+ "built_at": "2026-12-05T21:31:34+00:00",
+ "total_records": 3487,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -18,7 +18,7 @@
    "normalized": 84,
    "kept": 84,
    "errors": 0,
-   "warnings": 5
+   "warnings": 6
   },
   {
    "id": "headstart_locator",
@@ -39,15 +39,6 @@
    "warnings": 207
   },
   {
-   "id": "dcyf_child_care",
-   "status": "PASS",
-   "build_status": "ok",
-   "normalized": 1892,
-   "kept": 1892,
-   "errors": 0,
-   "warnings": 495
-  },
-  {
    "id": "dcyf_eceap",
    "status": "PASS (caveat)",
    "build_status": "ok",
@@ -63,7 +54,7 @@
    "normalized": 295,
    "kept": 295,
    "errors": 0,
-   "warnings": 538
+   "warnings": 555
   },
   {
    "id": "commerce_coordinated_entry",
@@ -195,8 +186,8 @@
    "id": "statewide_lines",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 2,
-   "kept": 2,
+   "normalized": 4,
+   "kept": 4,
    "errors": 0,
    "warnings": 0
   },
@@ -211,14 +202,13 @@
   }
  ],
  "issue_counts": {
-  "warning:no_coords": 1959,
-  "warning:no_county": 7,
+  "warning:no_coords": 1464,
+  "warning:no_county": 25,
   "warning:stale_source": 466
  },
  "fetch_errors": {},
- "possible_duplicates": 1025,
+ "possible_duplicates": 639,
  "per_program": {
-  "working_connections_child_care": 1892,
   "apple_health_pregnancy": 446,
   "apple_health_kids": 446,
   "wic": 210,
@@ -232,14 +222,13 @@
   "cyshcn": 34,
   "liheap": 30,
   "nurse_family_partnership": 13,
+  "working_connections_child_care": 2,
   "paid_family_leave": 1,
   "lifeline": 1,
   "perinatal_support_wa": 1,
   "diaper_program": 1
  },
  "per_tag": {
-  "child_care_center": 1892,
-  "infant_care": 911,
   "primary_care": 555,
   "eceap": 469,
   "health_center": 443,
@@ -269,7 +258,7 @@
   "sexual_assault": 45,
   "diaper_bank": 44,
   "nemt_broker": 39,
-  "statewide": 37,
+  "statewide": 39,
   "caregiver_support": 37,
   "meal_program": 36,
   "legal_aid": 35,
@@ -306,6 +295,8 @@
   "id_documents": 2,
   "paid_leave": 1,
   "phone_internet_help": 1,
+  "child_care_referral": 1,
+  "child_care_subsidy": 1,
   "opioid_treatment_program": 1,
   "breast_pump": 1,
   "child_support": 1,
@@ -316,13 +307,13 @@
   "food_benefit": 1
  },
  "field_coverage": {
-  "lat": 2922,
-  "languages": 171,
+  "lat": 1525,
+  "languages": 172,
   "hours": 899,
-  "modality": 5265,
+  "modality": 3375,
   "fit_tags": 64,
   "access_mode": 100,
-  "cost": 1224,
+  "cost": 1226,
   "id_required": 42,
   "transit_access": 0,
   "waitlist_status": 6,
@@ -1136,10 +1127,10 @@
   ],
   "rejected_count": 1658,
   "coverage_before": {
-   "cost": 1206,
+   "cost": 1208,
    "access_mode": 92,
    "id_required": 32,
-   "languages": 105,
+   "languages": 106,
    "populations_served": 0,
    "eligibility_requirements": 0,
    "hours": 848,
@@ -1147,10 +1138,10 @@
    "waitlist_status": 6
   },
   "coverage_after": {
-   "cost": 1224,
+   "cost": 1226,
    "access_mode": 100,
    "id_required": 42,
-   "languages": 171,
+   "languages": 172,
    "populations_served": 68,
    "eligibility_requirements": 250,
    "hours": 899,
@@ -1158,10 +1149,10 @@
    "waitlist_status": 6
   }
  },
- "burden_score_mean": 5.6,
+ "burden_score_mean": 8.6,
  "badges": {
-  "Free or sliding fee": 1224,
-  "Can start by phone": 680,
+  "Free or sliding fee": 1226,
+  "Can start by phone": 682,
   "Evening or weekend hours": 117,
   "Walk-in, no appointment": 69,
   "No ID needed": 29

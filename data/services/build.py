@@ -205,7 +205,7 @@ def main(argv=None):
             meta["build_status"] = "ok" if name not in fetch_errors else "fetch failed; used cached raw"
         except FileNotFoundError as e:
             if previous.get(name):
-                derived = ("sector", "review_links", "community_feedback", "modality", "access_basis", "cost",
+                derived = ("sector", "review_links", "community_feedback", "cost",
                            "accepts_apple_health", "evidence", "access_badges", "burden_score", "burden_inputs",
                            "populations_served", "eligibility_requirements")  # recomputed below
                 recs = [make_record(**{k: v for k, v in r.items() if k in FIELDS and k not in derived})
