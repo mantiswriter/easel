@@ -393475,8 +393475,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(360) 378-5246",
+  "url": "https://www.sjifrc.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded perinatal mental health program (prenatal to two years postpartum): emotional well-being, screening pathways and links to community support (DCYF). Contact the organization for what it offers. Serves San Juan county.",
@@ -393564,8 +393564,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(360) 922-3600",
+  "url": "https://brigidcollins.org/parenting-academy/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded community-based child abuse prevention program: parent education and support (DCYF). Serves Skagit county.",
@@ -393742,8 +393742,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(509) 209-2384",
+  "url": "https://www.ricspokane.org/our-programs.html",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded perinatal mental health program (prenatal to two years postpartum): emotional well-being, screening pathways and links to community support (DCYF). Contact the organization for what it offers. Serves Spokane county.",
@@ -393831,8 +393831,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(509) 824-6753",
+  "url": "https://www.theshadesofmotherhoodnetwork.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded perinatal mental health program (prenatal to two years postpartum): emotional well-being, screening pathways and links to community support (DCYF). Contact the organization for what it offers. Serves Spokane county.",
@@ -393921,7 +393921,7 @@
   "lat": null,
   "lon": null,
   "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "url": "https://spofi.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded community-based child abuse prevention program: parent education and support (DCYF). Serves Spokane county.",
@@ -394166,6 +394166,2192 @@
   "retrieved_at": "2026-12-05T00:00:00+00:00",
   "source_updated_at": null,
   "license": "Public state publication (facts: program names and counties). Attribute DCYF."
+ },
+ {
+  "id": "wsda_efap_leads:1769ff6cf8e0",
+  "name": "Alternatives to Hunger",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "1824 Ellis St",
+  "city": "Bellingham",
+  "state": "WA",
+  "zip": "98225",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 676-0392",
+  "url": "https://www.bellinghamfoodbank.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Whatcom. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Whatcom"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Alternatives+to+Hunger+Bellingham+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Alternatives+to+Hunger&find_loc=Bellingham%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Alternatives+to+Hunger%22+Bellingham"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:bd89a4411c50",
+  "name": "Blue Mountain Action Council",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "8 E Cherry St",
+  "city": "Walla Walla",
+  "state": "WA",
+  "zip": "99362",
+  "county": "Walla Walla",
+  "county_inferred": true,
+  "service_area": [
+   "Asotin",
+   "Columbia",
+   "Garfield",
+   "Walla Walla"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 529-4980",
+  "url": "https://www.bmacww.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Asotin, Columbia, Garfield, Walla Walla. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Asotin, Columbia, Garfield, Walla Walla"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Blue+Mountain+Action+Council+Walla+Walla+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Blue+Mountain+Action+Council&find_loc=Walla+Walla%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Blue+Mountain+Action+Council%22+Walla+Walla"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:0620a8ea4116",
+  "name": "Chelan-Douglas Community Action Council",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "1700 N Wenatchee Ave",
+  "city": "Wenatchee",
+  "state": "WA",
+  "zip": "98801",
+  "county": "Chelan",
+  "county_inferred": true,
+  "service_area": [
+   "Chelan",
+   "Douglas"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 662-6156",
+  "url": "https://cdcac.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Chelan, Douglas. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Chelan, Douglas"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Chelan-Douglas+Community+Action+Council+Wenatchee+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Chelan-Douglas+Community+Action+Council&find_loc=Wenatchee%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Chelan-Douglas+Community+Action+Council%22+Wenatchee"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:04b661278c88",
+  "name": "Clark County Food Bank",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "6502 NE 47th Ave",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": "98661",
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 693-0939",
+  "url": "https://www.clarkcountyfoodbank.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Clark. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Clark"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Clark+County+Food+Bank+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Clark+County+Food+Bank&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Clark+County+Food+Bank%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:42d57b991654",
+  "name": "Coastal Harvest",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Hoquiam",
+  "state": "WA",
+  "zip": "98550",
+  "county": "Grays Harbor",
+  "county_inferred": true,
+  "service_area": [
+   "Grays Harbor",
+   "Pacific"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 532-6315",
+  "url": "https://coastalharvest.us",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Grays Harbor, Pacific. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Grays Harbor, Pacific"
+  },
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Coastal+Harvest+Hoquiam+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Coastal+Harvest&find_loc=Hoquiam%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Coastal+Harvest%22+Hoquiam"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:e9f16a9bdf7d",
+  "name": "Skagit County Community Action Agency",
+  "org": "Community Action of Skagit County",
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "330 Pacific Place",
+  "city": "Mount Vernon",
+  "state": "WA",
+  "zip": "98273",
+  "county": "Skagit",
+  "county_inferred": true,
+  "service_area": [
+   "San Juan",
+   "Skagit"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 416-7585",
+  "url": "https://www.communityactionskagit.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving San Juan, Skagit. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "San Juan, Skagit"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Skagit+County+Community+Action+Agency+Mount+Vernon+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Skagit+County+Community+Action+Agency&find_loc=Mount+Vernon%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Skagit+County+Community+Action+Agency%22+Mount+Vernon"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:816238812f03",
+  "name": "Community Services of Moses Lake",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Moses Lake",
+  "state": "WA",
+  "zip": "98837",
+  "county": "Grant",
+  "county_inferred": true,
+  "service_area": [
+   "Adams",
+   "Benton",
+   "Grant",
+   "Lincoln",
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 765-8101",
+  "url": "https://www.mlfood.org/welcome",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Adams, Benton, Grant, Lincoln, Yakima. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Adams, Benton, Grant, Lincoln, Yakima"
+  },
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Services+of+Moses+Lake+Moses+Lake+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Services+of+Moses+Lake&find_loc=Moses+Lake%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Services+of+Moses+Lake%22+Moses+Lake"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:dc1ef6e98ccf",
+  "name": "Emergency Food Network",
+  "org": "Emergency Food Network of Tacoma and Pierce County",
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "3318 92nd St S",
+  "city": "Lakewood",
+  "state": "WA",
+  "zip": "98499",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 584-1040",
+  "url": "https://www.efoodnet.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Pierce. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Pierce"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Emergency+Food+Network+Lakewood+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Emergency+Food+Network&find_loc=Lakewood%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Emergency+Food+Network%22+Lakewood"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:64875fcccaac",
+  "name": "FISH Food Bank",
+  "org": "FISH",
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Ellensburg",
+  "state": "WA",
+  "zip": "98926",
+  "county": "Kittitas",
+  "county_inferred": false,
+  "service_area": [
+   "Kittitas"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 925-5990",
+  "url": "https://kvfish.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Kittitas. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Kittitas"
+  },
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=FISH+Food+Bank+Ellensburg+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=FISH+Food+Bank&find_loc=Ellensburg%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22FISH+Food+Bank%22+Ellensburg"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:e536d9d19bdc",
+  "name": "Hopelink",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "11011 120th Ave NE",
+  "city": "Kirkland",
+  "state": "WA",
+  "zip": "98033",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 889-7880",
+  "url": "https://www.hopelink.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving North East King. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "North East King"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Hopelink+Kirkland+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Hopelink&find_loc=Kirkland%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Hopelink%22+Kirkland"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:d998704cd71f",
+  "name": "Lewis County Food Bank",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Chehalis",
+  "state": "WA",
+  "zip": "98532",
+  "county": "Lewis",
+  "county_inferred": false,
+  "service_area": [
+   "Lewis"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 330-1519",
+  "url": "https://lcfbc.net/contact-us",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Lewis. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Lewis"
+  },
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Lewis+County+Food+Bank+Chehalis+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Lewis+County+Food+Bank&find_loc=Chehalis%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Lewis+County+Food+Bank%22+Chehalis"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:44447350b295",
+  "name": "Lower Columbia CAP",
+  "org": "Lower Columbia Community Action Council",
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "1526 Commerce Ave",
+  "city": "Longview",
+  "state": "WA",
+  "zip": "98632",
+  "county": "Cowlitz",
+  "county_inferred": true,
+  "service_area": [
+   "Cowlitz",
+   "Wahkiakum"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 425-3430",
+  "url": "https://lowercolumbiacap.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Cowlitz, Wahkiakum. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Cowlitz, Wahkiakum"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Lower+Columbia+CAP+Longview+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Lower+Columbia+CAP&find_loc=Longview%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Lower+Columbia+CAP%22+Longview"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:94c0fb5a5e4e",
+  "name": "North Whidbey Help Inc.",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "1091 SE Hathaway St",
+  "city": "Oak Harbor",
+  "state": "WA",
+  "zip": "98227",
+  "county": "Island",
+  "county_inferred": false,
+  "service_area": [
+   "Island"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 675-0681",
+  "url": "https://northwhidbeyhelphouse.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Island. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Island"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=North+Whidbey+Help+Inc.+Oak+Harbor+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=North+Whidbey+Help+Inc.&find_loc=Oak+Harbor%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22North+Whidbey+Help+Inc.%22+Oak+Harbor"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:4c838c7738dc",
+  "name": "Okanogan County Community Action Council",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Okanogan",
+  "state": "WA",
+  "zip": "98840",
+  "county": "Okanogan",
+  "county_inferred": false,
+  "service_area": [
+   "Okanogan"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 422-4041",
+  "url": "https://occac.com",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Okanogan. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Okanogan"
+  },
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Okanogan+County+Community+Action+Council+Okanogan+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Okanogan+County+Community+Action+Council&find_loc=Okanogan%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Okanogan+County+Community+Action+Council%22+Okanogan"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:9740f6eaf445",
+  "name": "Partners Inland Northwest",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "10814 E. Broadway Ave",
+  "city": "Spokane Valley",
+  "state": "WA",
+  "zip": "99206",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 927-1153",
+  "url": "https://www.partnersinw.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Spokane. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Spokane"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Partners+Inland+Northwest+Spokane+Valley+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Partners+Inland+Northwest&find_loc=Spokane+Valley%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Partners+Inland+Northwest%22+Spokane+Valley"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:4e447209bfce",
+  "name": "Port Angeles Food Bank",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "632 N Oakridge Dr",
+  "city": "Port Angeles",
+  "state": "WA",
+  "zip": "98362",
+  "county": "Clallam",
+  "county_inferred": true,
+  "service_area": [
+   "Clallam",
+   "Jefferson"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 452-8568",
+  "url": "https://www.portangelesfoodbank.org/home",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Clallam, Jefferson. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Clallam, Jefferson"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Port+Angeles+Food+Bank+Port+Angeles+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Port+Angeles+Food+Bank&find_loc=Port+Angeles%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Port+Angeles+Food+Bank%22+Port+Angeles"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:4800ce5271e6",
+  "name": "Rural Resources Community Action",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "956 S Main St",
+  "city": "Colville",
+  "state": "WA",
+  "zip": "99114",
+  "county": "Stevens",
+  "county_inferred": true,
+  "service_area": [
+   "Ferry",
+   "Pend Oreille",
+   "Stevens"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 684-8421",
+  "url": "https://ruralresources.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Ferry, Pend Oreille, Stevens. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Ferry, Pend Oreille, Stevens"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Rural+Resources+Community+Action+Colville+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Rural+Resources+Community+Action&find_loc=Colville%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Rural+Resources+Community+Action%22+Colville"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:f1b9bc7fbb25",
+  "name": "Saint Vincent De Paul Conference of Our Lady Star of the Sea",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "1117 N Callow",
+  "city": "Bremerton",
+  "state": "WA",
+  "zip": "98312",
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 377-2929 x7",
+  "url": "https://www.svdpbremerton.com",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Kitsap. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Kitsap"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Saint+Vincent+De+Paul+Conference+of+Our+Lady+Star+of+the+Sea+Bremerton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Saint+Vincent+De+Paul+Conference+of+Our+Lady+Star+of+the+Sea&find_loc=Bremerton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Saint+Vincent+De+Paul+Conference+of+Our+Lady+Star+of+the+Sea%22+Bremerton"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:972704821a94",
+  "name": "Society of St Vincent de Paul St. Patrick Conference",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Pasco",
+  "state": "WA",
+  "zip": "99302",
+  "county": "Franklin",
+  "county_inferred": false,
+  "service_area": [
+   "Franklin"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 544-9315",
+  "url": "https://svdppasco.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Franklin. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Franklin"
+  },
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Society+of+St+Vincent+de+Paul+St.+Patrick+Conference+Pasco+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Society+of+St+Vincent+de+Paul+St.+Patrick+Conference&find_loc=Pasco%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Society+of+St+Vincent+de+Paul+St.+Patrick+Conference%22+Pasco"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:6ac8cde7ab1e",
+  "name": "Solid Ground",
+  "org": "Solid Ground Washington",
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "1501 N 45th St",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98103",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 694-6700",
+  "url": "https://www.solid-ground.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Seattle (King). It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Seattle (King)"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Solid+Ground+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Solid+Ground&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Solid+Ground%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:1a6ac514ae97",
+  "name": "South King County Food Coalition",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "22225 9th Ave S",
+  "city": "Des Moines",
+  "state": "WA",
+  "zip": "98198",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 878-2660",
+  "url": "https://www.skcfc.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving South King. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "South King"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=South+King+County+Food+Coalition+Des+Moines+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=South+King+County+Food+Coalition&find_loc=Des+Moines%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22South+King+County+Food+Coalition%22+Des+Moines"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:39a3ce458b35",
+  "name": "Thurston County Food Bank",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "2260 Mottman Rd SW",
+  "city": "Tumwater",
+  "state": "WA",
+  "zip": "98512",
+  "county": "Thurston",
+  "county_inferred": true,
+  "service_area": [
+   "Mason",
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 352-8597",
+  "url": "https://tcfb.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Mason, Thurston. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Mason, Thurston"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Thurston+County+Food+Bank+Tumwater+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Thurston+County+Food+Bank&find_loc=Tumwater%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Thurston+County+Food+Bank%22+Tumwater"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:c80e63a8b464",
+  "name": "Volunteers of America Western Washington",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Everett",
+  "state": "WA",
+  "zip": "98206",
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 259-3191",
+  "url": "https://www.voaww.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Snohomish. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Snohomish"
+  },
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Volunteers+of+America+Western+Washington+Everett+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Volunteers+of+America+Western+Washington&find_loc=Everett%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Volunteers+of+America+Western+Washington%22+Everett"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
+ },
+ {
+  "id": "wsda_efap_leads:8be9a1e148f8",
+  "name": "Washington Gorge Action Programs",
+  "org": null,
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "115 W Steuben St",
+  "city": "Bingen",
+  "state": "WA",
+  "zip": "98605",
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "Klickitat",
+   "Skamania"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 493-2662",
+  "url": "https://www.wagap.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "County lead agency for the state Emergency Food Assistance Program (EFAP), serving Klickitat, Skamania. It runs or supplies local food banks: call to find the food bank or pantry nearest you.",
+  "attributes": {
+   "efap_service_area": "Klickitat, Skamania"
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {},
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Washington+Gorge+Action+Programs+Bingen+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Washington+Gorge+Action+Programs&find_loc=Bingen%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Washington+Gorge+Action+Programs%22+Bingen"
+  },
+  "community_feedback": null,
+  "source_id": "wsda_efap_leads",
+  "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+  "source_publisher": "WA State Department of Agriculture (WSDA)",
+  "source_record_id": null,
+  "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+  "retrieved_at": "2026-12-05T05:05:37+00:00",
+  "source_updated_at": null,
+  "license": "Public state web page (facts: agency names, addresses, phones, counties). Attribute WSDA."
  },
  {
   "id": "seattle_food_committee:bae6cc738619",
@@ -419756,5 +421942,1171 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "WA Office of Civil Legal Aid public page (facts)"
+ },
+ {
+  "id": "curated:419fef207dfc",
+  "name": "PREPARES (Catholic Charities Eastern Washington)",
+  "org": "Catholic Charities Eastern Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "pregnant_postpartum_program",
+   "diaper_bank",
+   "baby_supplies",
+   "peer_support",
+   "lactation"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Spokane",
+  "state": "WA",
+  "zip": null,
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 455-4986",
+  "url": "https://www.cceasternwa.org/capa",
+  "languages": [],
+  "hours": "Essentials walk-in Mon-Thu 10 am-2 pm",
+  "eligibility_notes": "Free support for parents and caregivers from pregnancy to the child's 5th birthday: diapers, wipes and formula once every 30 days; baby clothing (newborn-2T) and essential items every 60 days; parenting classes (Circle of Security, Baby Care 101); weekly Prepared Moms drop-in group with childcare; case management; mentoring; breastfeeding counseling. All are welcome.",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "families from pregnancy to the child's 5th birthday"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "PREPARES offers free supportive services for parents and caregivers to build loving bonds with their children preparing them for healthy futures.",
+     "url": "https://www.cceasternwa.org/capa",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:09:40+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "families from pregnancy to the child's 5th birthday"
+     ],
+     "quote": "PREPARES walks beside families as they nurture their children from pregnancy to the child’s 5th birthday.",
+     "url": "https://www.cceasternwa.org/capa",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:42+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Essentials walk-in Mon-Thu 10 am-2 pm",
+     "quote": "Walk-In Hours are Monday-Thursday from 10 am - 2 pm.",
+     "url": "https://www.cceasternwa.org/capa",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:42+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=PREPARES+%28Catholic+Charities+Eastern+Washington%29+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=PREPARES+%28Catholic+Charities+Eastern+Washington%29&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22PREPARES+%28Catholic+Charities+Eastern+Washington%29%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.cceasternwa.org/capa",
+  "source_publisher": "Catholic Charities Eastern Washington",
+  "source_record_id": null,
+  "source_url": "https://www.cceasternwa.org/capa",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from cceasternwa.org"
+ },
+ {
+  "id": "curated:6b22db7b0b29",
+  "name": "Health & Justice Recovery Alliance family and recovery services",
+  "org": "Health & Justice Recovery Alliance",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "pregnant_postpartum_program"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Spokane",
+  "state": "WA",
+  "zip": null,
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 321-7996",
+  "url": "https://www.healthjusticerecoveryalliance.org/services",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Wellness Center services: support during birth and early parenthood, parent-child attachment, parenting plans, in-home support for families in recovery, counseling, peer support, groups, housing and employment help; therapeutic residential program for women and their children (6-18 months). Apply with the online referral form.",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [
+   "individuals and families navigating destabilization, recovery, and crisis",
+   "women and their children (residential program)"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "individuals and families navigating destabilization, recovery, and crisis"
+     ],
+     "quote": "Health & Justice Recovery Alliance offers healing-centered services for individuals and families navigating destabilization, recovery, and crisis.",
+     "url": "https://www.healthjusticerecoveryalliance.org/referral",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:42+00:00"
+    },
+    {
+     "value": [
+      "women and their children (residential program)"
+     ],
+     "quote": "HJRA’s therapeutic residential program offers real homes — warm, safe, and supportive spaces for women and their children to live for 6 to 18 months.",
+     "url": "https://www.healthjusticerecoveryalliance.org/services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:43+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Health+%26+Justice+Recovery+Alliance+family+and+recovery+services+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Health+%26+Justice+Recovery+Alliance+family+and+recovery+services&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Health+%26+Justice+Recovery+Alliance+family+and+recovery+services%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.healthjusticerecoveryalliance.org/services",
+  "source_publisher": "Health & Justice Recovery Alliance",
+  "source_record_id": null,
+  "source_url": "https://www.healthjusticerecoveryalliance.org/services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from healthjusticerecoveryalliance.org"
+ },
+ {
+  "id": "curated:c60461aa0860",
+  "name": "Refugee and Immigrant Connections Spokane - Growing Connections",
+  "org": "Refugee and Immigrant Connections Spokane",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "35 W. Main Ste. 205",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99201",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 209-2384",
+  "url": "https://www.ricspokane.org/our-programs.html",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "With Launch Northwest: social and peer support for new and expecting immigrant and refugee parents with children birth to five, resource navigation in Spokane, and at-home early social-emotional skills support.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [
+   "refugees",
+   "immigrants"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [
+   "new and expecting immigrant and refugee parents with children birth to five"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "new and expecting immigrant and refugee parents with children birth to five"
+     ],
+     "quote": "Growing Connections was established to support new and expecting immigrant and refugee parents and families with children from birth to five years old.",
+     "url": "https://www.ricspokane.org/our-programs.html",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:45+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Refugee+and+Immigrant+Connections+Spokane+-+Growing+Connections+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Refugee+and+Immigrant+Connections+Spokane+-+Growing+Connections&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Refugee+and+Immigrant+Connections+Spokane+-+Growing+Connections%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ricspokane.org/our-programs.html",
+  "source_publisher": "Refugee and Immigrant Connections Spokane",
+  "source_record_id": null,
+  "source_url": "https://www.ricspokane.org/our-programs.html",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ricspokane.org"
+ },
+ {
+  "id": "curated:a249b229df7b",
+  "name": "The Arc of Spokane Parent to Parent",
+  "org": "The Arc of Spokane",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": "320 E. Second Avenue",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99202",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 328-6326",
+  "url": "https://www.arc-spokane.org/p2p",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free emotional support and information for parents of a child with a disability: Coffee Talk parent groups, trained Helping Parent volunteers matched by diagnosis, referrals to disability services in Spokane County, Sibshops.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [
+   "parents of a child with a disability"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "All services are free of charge.",
+     "url": "https://www.arc-spokane.org/p2p",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:09:46+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "parents of a child with a disability"
+     ],
+     "quote": "we empower and support parents of a child with a disability.",
+     "url": "https://www.arc-spokane.org/p2p",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:48+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=The+Arc+of+Spokane+Parent+to+Parent+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=The+Arc+of+Spokane+Parent+to+Parent&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22The+Arc+of+Spokane+Parent+to+Parent%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.arc-spokane.org/p2p",
+  "source_publisher": "The Arc of Spokane",
+  "source_record_id": null,
+  "source_url": "https://www.arc-spokane.org/p2p",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arc-spokane.org"
+ },
+ {
+  "id": "curated:d17711e812a7",
+  "name": "Shades of Motherhood Network - diaper access",
+  "org": "Shades of Motherhood Network",
+  "sector": "nonprofit",
+  "service_tags": [
+   "diaper_bank",
+   "baby_supplies"
+  ],
+  "programs": [],
+  "address": "4750 North Division",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99207",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 824-6753",
+  "url": "https://www.theshadesofmotherhoodnetwork.org/",
+  "languages": [],
+  "hours": "Tue-Thu 11 am-4 pm",
+  "eligibility_notes": "Free diapers and wipes at the Health & Wellness District in Northtown Mall. The network also offers family navigators, peer support groups and doula services for Black mothers and mothers of color.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [
+   "Black mothers",
+   "mothers of color"
+  ],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Tue-Thu 11 am-4 pm",
+     "quote": "Access Diapers at our Health & Wellness District in the Northtown Mall Tuesday - Thursdays 11am-4pm",
+     "url": "https://www.theshadesofmotherhoodnetwork.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:48+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Do you or anyone you know need free diapers, wipes, or more?",
+     "url": "https://www.theshadesofmotherhoodnetwork.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:09:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Shades+of+Motherhood+Network+-+diaper+access+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Shades+of+Motherhood+Network+-+diaper+access&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Shades+of+Motherhood+Network+-+diaper+access%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.theshadesofmotherhoodnetwork.org/",
+  "source_publisher": "Shades of Motherhood Network",
+  "source_record_id": null,
+  "source_url": "https://www.theshadesofmotherhoodnetwork.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from theshadesofmotherhoodnetwork.org"
+ },
+ {
+  "id": "curated:579d3b25d788",
+  "name": "Brigid Collins Parenting Academy",
+  "org": "Brigid Collins Family Support Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support"
+  ],
+  "programs": [],
+  "address": "303 Potter St.",
+  "city": "Bellingham",
+  "state": "WA",
+  "zip": "98225",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom",
+   "Skagit"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 922-3600",
+  "url": "https://brigidcollins.org/parenting-academy/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Evidence-based parenting programs (PCIT, Incredible Years, Triple P, Promoting First Relationships). Incredible Years Baby groups (0-12 months) are free for Whatcom and Skagit residents; some seminars cost $10. Call to schedule a complimentary assessment.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Source lists a street address for the site | Read on the row's source_url page",
+  "populations_served": [
+   "parents of infants and toddlers (Incredible Years)"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Cost: Free through the Whatcom Healthy Children’s Fund",
+     "url": "https://brigidcollins.org/parenting-academy/",
+     "confidence": "medium",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:09:49+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "parents of infants and toddlers (Incredible Years)"
+     ],
+     "quote": "This program helps parents and caregivers feel confident and connected to their infant or toddler during the first 3 years of life",
+     "url": "https://brigidcollins.org/parenting-academy/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Brigid+Collins+Parenting+Academy+Bellingham+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Brigid+Collins+Parenting+Academy&find_loc=Bellingham%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Brigid+Collins+Parenting+Academy%22+Bellingham"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://brigidcollins.org/parenting-academy/",
+  "source_publisher": "Brigid Collins Family Support Center",
+  "source_record_id": null,
+  "source_url": "https://brigidcollins.org/parenting-academy/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from brigidcollins.org"
+ },
+ {
+  "id": "curated:b6fe52ff900c",
+  "name": "Kitsap Public Health Pregnancy & Parenting Support Line",
+  "org": "Kitsap Public Health District",
+  "sector": "government",
+  "service_tags": [
+   "resource_navigation",
+   "parenting_support",
+   "pregnant_postpartum_program"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 728-2229",
+  "url": "https://www.kitsappublichealth.org/pch/home",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": "Mon-Fri 8 am-4 pm",
+  "eligibility_notes": "Public health professionals refer new and expecting parents to pregnancy care, mental health support, lactation, early learning, parenting, home visiting, support groups and developmental services. 360-728-BABY.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "new and expecting parents"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon-Fri 8 am-4 pm",
+     "quote": "Monday-Friday, 8 a.m.-4 p.m.",
+     "url": "https://www.kitsappublichealth.org/pch/home",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:52+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": [
+      "Spanish"
+     ],
+     "quote": "¡Hablamos español!",
+     "url": "https://www.kitsappublichealth.org/pch/home",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:53+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "new and expecting parents"
+     ],
+     "quote": "Helping new and expecting parents find services and resources they need.",
+     "url": "https://www.kitsappublichealth.org/pch/home",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:53+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Kitsap+Public+Health+Pregnancy+%26+Parenting+Support+Line+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Kitsap+Public+Health+Pregnancy+%26+Parenting+Support+Line&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Kitsap+Public+Health+Pregnancy+%26+Parenting+Support+Line%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.kitsappublichealth.org/pch/home",
+  "source_publisher": "Kitsap Public Health District",
+  "source_record_id": null,
+  "source_url": "https://www.kitsappublichealth.org/pch/home",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Kitsap Public Health District public page (facts)"
+ },
+ {
+  "id": "curated:0f5ca2247ce3",
+  "name": "Kitsap Public Health Nurse-Family Partnership",
+  "org": "Kitsap Public Health District",
+  "sector": "government",
+  "service_tags": [
+   "parenting_support",
+   "pregnant_postpartum_program"
+  ],
+  "programs": [
+   {
+    "program_id": "nurse_family_partnership",
+    "relation": "delivers"
+   }
+  ],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.kitsappublichealth.org/pch/home",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free nurse home visiting for people pregnant with their first baby. Call the Pregnancy & Parenting Support Line 360-728-2229 to be referred.",
+  "attributes": {},
+  "modality": [
+   "home_visit"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Pregnant with a first baby.",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "Pregnant with a first baby.",
+     "quote": "We provide a free nurse for people who are pregnant with their first baby.",
+     "url": "https://www.kitsappublichealth.org/pch/home",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:09:53+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Kitsap+Public+Health+Nurse-Family+Partnership+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Kitsap+Public+Health+Nurse-Family+Partnership&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Kitsap+Public+Health+Nurse-Family+Partnership%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.kitsappublichealth.org/pch/home",
+  "source_publisher": "Kitsap Public Health District",
+  "source_record_id": null,
+  "source_url": "https://www.kitsappublichealth.org/pch/home",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Kitsap Public Health District public page (facts)"
+ },
+ {
+  "id": "curated:d27b3a7a7291",
+  "name": "Mama Moves Kitsap",
+  "org": "Kitsap Public Health District",
+  "sector": "government",
+  "service_tags": [
+   "peer_support",
+   "parenting_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.kitsappublichealth.org/pch/home",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Nurse-led postpartum support group with healthy movement and social time for parents of babies; open to all parents and caregivers.",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [
+   "parents of babies",
+   "all parents and caregivers"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "parents of babies"
+     ],
+     "quote": "We host a nurse-led group that encourages healthy movement and social time for parents of babies.",
+     "url": "https://www.kitsappublichealth.org/pch/home",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:53+00:00"
+    },
+    {
+     "value": [
+      "all parents and caregivers"
+     ],
+     "quote": "Our nurse-led postpartum support group is open to all parents and caregivers.",
+     "url": "https://kitsappublichealth.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:53+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Mama+Moves+Kitsap+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Mama+Moves+Kitsap&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Mama+Moves+Kitsap%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.kitsappublichealth.org/pch/home",
+  "source_publisher": "Kitsap Public Health District",
+  "source_record_id": null,
+  "source_url": "https://www.kitsappublichealth.org/pch/home",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Kitsap Public Health District public page (facts)"
+ },
+ {
+  "id": "curated:c3243bae7690",
+  "name": "Thurston County Parenting & Postpartum Support Group",
+  "org": "Thurston County Public Health and Social Services",
+  "sector": "government",
+  "service_tags": [
+   "peer_support",
+   "parenting_support",
+   "pregnant_postpartum_program"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 867-2500",
+  "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health/maternal-and-child-health-services",
+  "languages": [],
+  "hours": "3rd Wednesday of each month (Zoom)",
+  "eligibility_notes": "Monthly virtual group for parents navigating pregnancy, postpartum and parenting infants. Phone is the county Parent Child Health Program.",
+  "attributes": {},
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "parents in pregnancy, postpartum and with infants"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "3rd Wednesday of each month (Zoom)",
+     "quote": "Thurston County Parenting and Postpartum Support Group : 3rd Wednesday of each month (via Zoom)",
+     "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health/maternal-and-child-health-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:54+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "parents in pregnancy, postpartum and with infants"
+     ],
+     "quote": "Join other parents navigating the highs and lows of pregnancy, postpartum, and parenting infants",
+     "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health/maternal-and-child-health-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:09:56+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Thurston+County+Parenting+%26+Postpartum+Support+Group+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Thurston+County+Parenting+%26+Postpartum+Support+Group&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Thurston+County+Parenting+%26+Postpartum+Support+Group%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health/maternal-and-child-health-services",
+  "source_publisher": "Thurston County",
+  "source_record_id": null,
+  "source_url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health/maternal-and-child-health-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Thurston County public page (facts)"
  }
 ]
