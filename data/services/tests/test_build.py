@@ -130,7 +130,8 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertEqual((sfc["address"], sfc["zip"], sfc["phone"]), ("1522 14th Ave", "98122", "(206) 324-3664"))
         self.assertEqual(sfc["source_updated_at"], "2026-10-01")
         sectors = {r["sector"] for r in self.ids("curated")}
-        self.assertEqual(sectors, {"nonprofit", "mutual_aid"})
+        # blank when the org's own pages do not say who runs it
+        self.assertEqual(sectors - {None}, {"nonprofit", "mutual_aid"})
         self.assertTrue(all(r["sector"] is None for r in self.ids("hrsa_health_centers")))
         fridges = [r for r in self.ids("curated") if "community_fridge" in r["service_tags"]]
         self.assertEqual(len(fridges), 5)

@@ -378177,5 +378177,858 @@
   "retrieved_at": "2026-12-04",
   "source_updated_at": null,
   "license": "Facts from cedarriverclinics.org"
+ },
+ {
+  "id": "curated:9e5247842b88",
+  "name": "THS Pregnant & Parenting Program (P3)",
+  "org": "Therapeutic Health Services",
+  "sector": null,
+  "service_tags": [
+   "substance_use_treatment",
+   "opioid_treatment_program",
+   "pregnant_postpartum_program",
+   "perinatal_mental_health"
+  ],
+  "programs": [],
+  "address": "5802 Rainier Avenue South",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98118",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King",
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Substance use treatment for pregnant women and moms of children up to 18: counseling, medication if needed, perinatal/postpartum depression support, childcare during appointments at every opioid treatment location, referrals to WIC, PCAP, Parent Trust and Public Health. No referral needed; call or use the Get Help form.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "pregnant women",
+   "mothers of children up to age 18"
+  ],
+  "eligibility_requirements": "No referral needed",
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "pregnant women",
+      "mothers of children up to age 18"
+     ],
+     "quote": "For women who are pregnant or parenting children up to age 18.",
+     "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:29+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "We accept Apple Health (Medicaid) and most private insurance, with a sliding fee scale available.",
+     "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:15:30+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No referral needed",
+     "quote": "No referral needed",
+     "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:15:30+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=THS+Pregnant+%26+Parenting+Program+%28P3%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=THS+Pregnant+%26+Parenting+Program+%28P3%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22THS+Pregnant+%26+Parenting+Program+%28P3%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+  "source_publisher": "Therapeutic Health Services",
+  "source_record_id": null,
+  "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ths-wa.org"
+ },
+ {
+  "id": "curated:2a06cde160cd",
+  "name": "New Family Traditions (women's substance use treatment)",
+  "org": "New Traditions",
+  "sector": null,
+  "service_tags": [
+   "substance_use_treatment",
+   "pregnant_postpartum_program",
+   "parenting_support"
+  ],
+  "programs": [],
+  "address": "9045 16th Avenue SW.",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98106",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 762-7207",
+  "url": "https://new-traditions.org",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Gender-based outpatient substance use treatment for women 18+, most of them pregnant or parenting: evaluations, intensive outpatient, individual/family/group counseling, family case management, free on-site childcare, help with CPS/DCYF and family court. Walk-in assessments and same-day appointments.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in_or_appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "female-identifying adults 18+",
+   "pregnant or parenting women",
+   "parents needing childcare during treatment"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "access_mode": [
+    {
+     "value": "walk_in_or_appointment",
+     "quote": "Walk-in assessments Same-day appointments",
+     "url": "https://new-traditions.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:30+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "female-identifying adults 18+"
+     ],
+     "quote": "Are female identifying adults (18 years and up)",
+     "url": "https://new-traditions.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:32+00:00"
+    },
+    {
+     "value": [
+      "pregnant or parenting women"
+     ],
+     "quote": "Are pregnant or parenting",
+     "url": "https://new-traditions.org",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:32+00:00"
+    },
+    {
+     "value": [
+      "parents needing childcare during treatment"
+     ],
+     "quote": "Free on-site Childcare",
+     "url": "https://www.new-traditions.org/projects-2-1",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:32+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=New+Family+Traditions+%28women%27s+substance+use+treatment%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=New+Family+Traditions+%28women%27s+substance+use+treatment%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22New+Family+Traditions+%28women%27s+substance+use+treatment%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://new-traditions.org",
+  "source_publisher": "New Traditions",
+  "source_record_id": null,
+  "source_url": "https://new-traditions.org",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from new-traditions.org"
+ },
+ {
+  "id": "curated:af9eb5097e97",
+  "name": "Consejo Counseling & Referral Services",
+  "org": "Consejo Counseling & Referral Services",
+  "sector": null,
+  "service_tags": [
+   "mental_health",
+   "substance_use_treatment",
+   "domestic_violence"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King",
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 461-4880",
+  "url": "https://consejocounseling.org/",
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "Bilingual (Spanish/English) behavioral health: therapy for children, adults and families, substance use services, domestic violence and sexual assault survivor services, transitional housing. Eligibility decided at a free initial consultation, regardless of immigration status or finances. King County sites in Renton, South Park, Lake City and Bellevue.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "virtual"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "Latinx communities"
+  ],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Decided at an initial consultation; serves people regardless of immigration status and financial situation",
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "English",
+      "Spanish"
+     ],
+     "quote": "We offer bilingual services to ensure accessibility for everyone, including Spanish and English, along with translation services for other languages.",
+     "url": "https://consejocounseling.org/new-patient-information",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:33+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Decided at an initial consultation; serves people regardless of immigration status and financial situation",
+     "quote": "We are committed to serving everyone who seeks our help, regardless of immigration status and financial situation.",
+     "url": "https://consejocounseling.org/new-patient-information",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:15:35+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": [
+      "Latinx communities"
+     ],
+     "quote": "recognizing and addressing the unique challenges faced by Latinx, BIPOC, and underserved communities",
+     "url": "https://consejocounseling.org/new-patient-information",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:35+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "We will schedule a consultation to review your eligibility and understand your needs",
+     "url": "https://consejocounseling.org/new-patient-information",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:35+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Consejo+Counseling+%26+Referral+Services+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Consejo+Counseling+%26+Referral+Services&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Consejo+Counseling+%26+Referral+Services%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://consejocounseling.org/new-patient-information",
+  "source_publisher": "Consejo",
+  "source_record_id": null,
+  "source_url": "https://consejocounseling.org/new-patient-information",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from consejocounseling.org"
+ },
+ {
+  "id": "curated:2259eb302faa",
+  "name": "New Beginnings Community Advocacy Program",
+  "org": "New Beginnings",
+  "sector": null,
+  "service_tags": [
+   "domestic_violence",
+   "mental_health",
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 737-0242",
+  "url": "https://newbegin.org/community-advocacy-program-cap/",
+  "languages": [],
+  "hours": "DVHopeline 6am-10pm daily; CAP Monday-Thursday business hours",
+  "eligibility_notes": "Free, confidential advocacy for survivors of intimate partner violence and their children in King County: safety planning, support groups, counseling, legal advocacy, a weekly family law clinic, and Rapid Rehousing for families facing homelessness and DV. Start by emailing the CAP referrals address or calling the DVHopeline. No public address.",
+  "attributes": {},
+  "modality": [
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "survivors of intimate partner violence and their children"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "All services are confidential and provided at no cost to eligible survivors in King County.",
+     "url": "https://newbegin.org/community-advocacy-program-cap/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:15:35+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "survivors of intimate partner violence and their children"
+     ],
+     "quote": "survivors of intimate partner violence and their children throughout King County",
+     "url": "https://newbegin.org/community-advocacy-program-cap/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:37+00:00"
+    }
+   ],
+   "modality": [
+    {
+     "value": "phone",
+     "quote": "Services are available by phone, Zoom",
+     "url": "https://newbegin.org/community-advocacy-program-cap/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:37+00:00"
+    },
+    {
+     "value": "virtual",
+     "quote": "Services are available by phone, Zoom",
+     "url": "https://newbegin.org/community-advocacy-program-cap/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:37+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "DVHopeline 6am-10pm daily",
+     "quote": "advocacy support line from 6am-10pm daily",
+     "url": "https://newbegin.org/community-advocacy-program-cap/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:37+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours",
+   "Can start by phone"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=New+Beginnings+Community+Advocacy+Program+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=New+Beginnings+Community+Advocacy+Program&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22New+Beginnings+Community+Advocacy+Program%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://newbegin.org/community-advocacy-program-cap/",
+  "source_publisher": "New Beginnings",
+  "source_record_id": null,
+  "source_url": "https://newbegin.org/community-advocacy-program-cap/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from newbegin.org"
+ },
+ {
+  "id": "curated:d5e0d049e1e2",
+  "name": "St. Stephen Housing Association family housing",
+  "org": "St Stephen Housing Association",
+  "sector": null,
+  "service_tags": [
+   "emergency_shelter",
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": "13055 SE 192nd Street",
+  "city": "Renton",
+  "state": "WA",
+  "zip": "98058",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 638-9798",
+  "url": "https://ststephenhousing.org/family-housing-program/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Family Housing Program for families experiencing homelessness: housing plus case management (money management, parenting skills, health referrals, permanent housing search). Rent and utility assistance (households under 50% AMI) is out of funding until January 2027.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "families experiencing homelessness"
+  ],
+  "eligibility_requirements": "Families experiencing homelessness",
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "families experiencing homelessness"
+     ],
+     "quote": "Helping families return to permanent and stable housing is the heart of our mission.",
+     "url": "https://ststephenhousing.org/family-housing-program/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:37+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Families experiencing homelessness",
+     "quote": "For families experiencing homelessness and looking for housing.",
+     "url": "https://ststephenhousing.org/get-help/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:15:39+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=St.+Stephen+Housing+Association+family+housing+Renton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=St.+Stephen+Housing+Association+family+housing&find_loc=Renton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22St.+Stephen+Housing+Association+family+housing%22+Renton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
+  "source_publisher": "St Stephen Housing Association",
+  "source_record_id": null,
+  "source_url": "https://ststephenhousing.org/family-housing-program/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ststephenhousing.org"
+ },
+ {
+  "id": "curated:f20e21c285b9",
+  "name": "Northwest Justice Project CLEAR legal intake line",
+  "org": "Northwest Justice Project",
+  "sector": null,
+  "service_tags": [
+   "legal_aid"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "Adams",
+   "Asotin",
+   "Benton",
+   "Chelan",
+   "Clallam",
+   "Clark",
+   "Columbia",
+   "Cowlitz",
+   "Douglas",
+   "Ferry",
+   "Franklin",
+   "Garfield",
+   "Grant",
+   "Grays Harbor",
+   "Island",
+   "Jefferson",
+   "Kitsap",
+   "Kittitas",
+   "Klickitat",
+   "Lewis",
+   "Lincoln",
+   "Mason",
+   "Okanogan",
+   "Pacific",
+   "Pend Oreille",
+   "Pierce",
+   "San Juan",
+   "Skagit",
+   "Skamania",
+   "Snohomish",
+   "Spokane",
+   "Stevens",
+   "Thurston",
+   "Wahkiakum",
+   "Walla Walla",
+   "Whatcom",
+   "Whitman",
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(888) 201-1014",
+  "url": "https://nwjustice.org/get-legal-help",
+  "languages": [
+   "Interpreters available"
+  ],
+  "hours": "Monday-Friday 9:15am-12:15pm",
+  "eligibility_notes": "Toll-free civil legal aid intake for people with low incomes and legal issues outside King County (King County issues: start with 211). Screening first; may give advice, referrals or rarely representation. Free interpreters. Online application also available statewide. Eviction defense line 1-855-657-8387 for all WA residents.",
+  "attributes": {},
+  "modality": [
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Low income; legal issue outside King County",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday-Friday 9:15am-12:15pm",
+     "quote": "Hours: Monday – Friday, 9:15am – 12:15pm",
+     "url": "https://nwjustice.org/get-legal-help",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:41+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no charge for NJP services.",
+     "url": "https://nwjustice.org/get-legal-help",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:15:42+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Low income; legal issue outside King County",
+     "quote": "CLEAR is a toll-free legal intake line for people with low incomes facing legal issues outside of King County in Washington State.",
+     "url": "https://nwjustice.org/get-legal-help",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T02:15:42+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": [
+      "Interpreters available"
+     ],
+     "quote": "Free interpreter services are available.",
+     "url": "https://nwjustice.org/get-legal-help",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T02:15:42+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Northwest+Justice+Project+CLEAR+legal+intake+line+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Northwest+Justice+Project+CLEAR+legal+intake+line&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Northwest+Justice+Project+CLEAR+legal+intake+line%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://nwjustice.org/get-legal-help",
+  "source_publisher": "Northwest Justice Project",
+  "source_record_id": null,
+  "source_url": "https://nwjustice.org/get-legal-help",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from nwjustice.org"
  }
 ]

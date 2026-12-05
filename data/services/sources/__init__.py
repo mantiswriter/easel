@@ -68,11 +68,10 @@ REJECTED = [
      "reason": "Current (8th ed., June 2026) and useful, but no reuse terms or export, and Real Change has said King "
                "County 2-1-1 helped identify its listings, so bulk import could carry 211 data. Link out; use it only to "
                "discover orgs, then add each from its own site. To import, ask Real Change for permission."},
-    {"name": "Emerald City guide orgs held: sector not stated on own pages read", "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
-     "reason": "Discovery pass 2026-12-04 (names and links only taken from the guide). THS Pregnant & Parenting Program, New Traditions "
-               "(women's outpatient SUD treatment), Consejo Counseling, New Beginnings, St. Stephen Housing and Northwest Justice "
-               "Project read well on their own sites, but none of the pages read says the org is a nonprofit, so the sector "
-               "cannot be confirmed (NJP also has no legal-aid tag yet). Pending."},
+    {"name": "Emerald City guide orgs added without a stated sector", "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+     "reason": "THS Pregnant & Parenting Program, New Traditions, Consejo, New Beginnings, St. Stephen Housing and Northwest "
+               "Justice Project (CLEAR line) were added from their own sites on 2026-12-05, but none of the pages read says "
+               "who runs them, so sector is left blank."},
     {"name": "Emerald City guide orgs not added", "url": "https://www.emeraldcityresourceguide.org/",
      "reason": "Discovery pass 2026-12-04. Already in the data: Refugee Women's Alliance, Neighborhood House (Head Start sites), "
                "Odessa Brown WIC; Catholic Community Services family page lists no pregnancy/parenting program. Not for "

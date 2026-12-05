@@ -180,7 +180,7 @@
     ]
    }
   ],
-  "n_candidates": 1106,
+  "n_candidates": 1108,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -368,7 +368,7 @@
     ]
    }
   ],
-  "n_candidates": 496,
+  "n_candidates": 497,
   "unmet_needs": [
    "safety"
   ],
@@ -854,7 +854,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1364,
+  "n_candidates": 1367,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1021,7 +1021,7 @@
     ]
    }
   ],
-  "n_candidates": 604,
+  "n_candidates": 605,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -1329,7 +1329,7 @@
     ]
    }
   ],
-  "n_candidates": 1359,
+  "n_candidates": 1364,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1473,7 +1473,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1364,
+  "n_candidates": 1367,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1622,7 +1622,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 907,
+  "n_candidates": 908,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1764,7 +1764,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 5,
+  "n_candidates": 7,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1936,7 +1936,7 @@
     ]
    }
   ],
-  "n_candidates": 1353,
+  "n_candidates": 1356,
   "unmet_needs": [
    "emotional_support",
    "transportation"
@@ -2104,7 +2104,7 @@
     ]
    }
   ],
-  "n_candidates": 1162,
+  "n_candidates": 1163,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2257,7 +2257,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 604,
+  "n_candidates": 605,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -2611,7 +2611,7 @@
     ]
    }
   ],
-  "n_candidates": 831,
+  "n_candidates": 834,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2815,10 +2815,10 @@
   ],
   "top": [
    {
-    "service_id": "curated:166a542516eb",
-    "name": "API Chaya helpline and survivor services",
-    "org": "API Chaya",
-    "sector": "nonprofit",
+    "service_id": "curated:2259eb302faa",
+    "name": "New Beginnings Community Advocacy Program",
+    "org": "New Beginnings",
+    "sector": null,
     "why": "your answers suggest safety; free",
     "needs_met": [
      "safety"
@@ -2829,29 +2829,30 @@
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "phone",
+     "virtual"
     ],
-    "address": "Seattle",
-    "phone": "(206) 325-0325",
-    "url": "https://apichaya.org/get-help",
-    "hours": "Helpline Monday-Friday 10am-4pm",
+    "address": null,
+    "phone": "(206) 737-0242",
+    "url": "https://newbegin.org/community-advocacy-program-cap/",
+    "hours": "DVHopeline 6am-10pm daily; CAP Monday-Thursday business hours",
     "access_mode": null,
     "cost": "free",
     "access_badges": [
      "Free or sliding fee",
+     "Evening or weekend hours",
      "Can start by phone"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
-     "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://apichaya.org/get-help",
-    "source_name": "Hand-checked entry from https://apichaya.org/get-help",
-    "score": 107.9
+    "source_url": "https://newbegin.org/community-advocacy-program-cap/",
+    "source_name": "Hand-checked entry from https://newbegin.org/community-advocacy-program-cap/",
+    "score": 109.3
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -2936,7 +2937,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 8,
+  "n_candidates": 11,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3735,7 +3736,7 @@
     ]
    }
   ],
-  "n_candidates": 1256,
+  "n_candidates": 1259,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3902,7 +3903,7 @@
     ]
    }
   ],
-  "n_candidates": 604,
+  "n_candidates": 605,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4068,7 +4069,7 @@
     ]
    }
   ],
-  "n_candidates": 1401,
+  "n_candidates": 1404,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -4417,7 +4418,7 @@
     ]
    }
   ],
-  "n_candidates": 604,
+  "n_candidates": 605,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4481,40 +4482,43 @@
     "score": 156.2
    },
    {
-    "service_id": "curated:ae6be5b3e495",
-    "name": "Families of Color Seattle (FOCS) parent groups",
-    "org": "Families of Color Seattle",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support",
+    "service_id": "curated:9e5247842b88",
+    "name": "THS Pregnant & Parenting Program (P3)",
+    "org": "Therapeutic Health Services",
+    "sector": null,
+    "why": "you asked for help with emotional support; sliding fee",
     "needs_met": [
      "emotional_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 7.9,
-    "distance_precision": "county",
+    "distance_km": 6.2,
+    "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Seattle",
+    "modality": [
+     "in_person"
+    ],
+    "address": "5802 Rainier Avenue South, Seattle",
     "phone": null,
-    "url": "https://www.focseattle.org/",
+    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.focseattle.org/",
-    "source_name": "Hand-checked entry from https://www.focseattle.org/",
-    "score": 144.1
+    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "score": 151.8
    },
    {
     "service_id": "hca_nemt_brokers:481902ec14ea",
@@ -4568,7 +4572,7 @@
     ]
    }
   ],
-  "n_candidates": 204,
+  "n_candidates": 207,
   "unmet_needs": [
    "safety"
   ],
@@ -4669,46 +4673,48 @@
     "score": 90.0
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
-    "why": "you qualify for help with money; free",
+    "service_id": "curated:9e5247842b88",
+    "name": "THS Pregnant & Parenting Program (P3)",
+    "org": "Therapeutic Health Services",
+    "sector": null,
+    "why": "you qualify for help with emotional support, pregnancy and parenting support; sliding fee",
     "needs_met": [
-     "money"
+     "emotional_support",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 2.5,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "Shoreline",
+    "address": "5802 Rainier Avenue South, Seattle",
     "phone": null,
-    "url": "https://gsnseattle.org/",
+    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
     "hours": null,
-    "access_mode": "appointment",
-    "cost": "free",
+    "access_mode": null,
+    "cost": "sliding_scale",
     "access_badges": [
-     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 86.0
+    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "score": 86.4
    }
   ],
   "excluded": [],
-  "n_candidates": 1256,
+  "n_candidates": 1259,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4865,7 +4871,7 @@
     ]
    }
   ],
-  "n_candidates": 1451,
+  "n_candidates": 1454,
   "unmet_needs": [
    "housing"
   ],
@@ -4969,45 +4975,42 @@
     "score": 149.2
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support",
+    "service_id": "curated:d5e0d049e1e2",
+    "name": "St. Stephen Housing Association family housing",
+    "org": "St Stephen Housing Association",
+    "sector": null,
+    "why": "you asked for help with housing",
     "needs_met": [
-     "emotional_support"
+     "housing"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "programs": [],
+    "distance_km": 39.1,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "address": "13055 SE 192nd Street, Renton",
+    "phone": "(253) 638-9798",
+    "url": "https://ststephenhousing.org/family-housing-program/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 71.4
+    "source_url": "https://ststephenhousing.org/family-housing-program/",
+    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
+    "score": 120.7
    }
   ],
   "excluded": [
@@ -5072,13 +5075,9 @@
     ]
    }
   ],
-  "n_candidates": 478,
-  "unmet_needs": [
-   "housing"
-  ],
-  "no_eligible_site": [
-   "housing"
-  ]
+  "n_candidates": 479,
+  "unmet_needs": [],
+  "no_eligible_site": []
  },
  {
   "persona_id": "SYN3-WA-032",
@@ -5222,7 +5221,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 876,
+  "n_candidates": 877,
   "unmet_needs": [
    "baby_supplies"
   ],
@@ -5696,7 +5695,7 @@
     ]
    }
   ],
-  "n_candidates": 13,
+  "n_candidates": 14,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5902,6 +5901,45 @@
     "score": 95.5
    },
    {
+    "service_id": "curated:d5e0d049e1e2",
+    "name": "St. Stephen Housing Association family housing",
+    "org": "St Stephen Housing Association",
+    "sector": null,
+    "why": "your answers suggest housing",
+    "needs_met": [
+     "housing",
+     "money"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.9,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "13055 SE 192nd Street, Renton",
+    "phone": "(253) 638-9798",
+    "url": "https://ststephenhousing.org/family-housing-program/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://ststephenhousing.org/family-housing-program/",
+    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
+    "score": 95.2
+   },
+   {
     "service_id": "dcyf_child_care:2496183",
     "name": "Inspire Childcare Center",
     "org": "Inspire Child Care",
@@ -5940,44 +5978,6 @@
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
-   },
-   {
-    "service_id": "nppes_perinatal:1861333684",
-    "name": "Maternity Care, Pllc",
-    "org": null,
-    "sector": null,
-    "why": "you qualify for help with pregnancy and parenting support",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "435 Van De Vanter Ave, Kent",
-    "phone": "(206) 753-9694",
-    "url": null,
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1861333684",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 80.0
    }
   ],
   "excluded": [
@@ -5990,10 +5990,8 @@
     ]
    }
   ],
-  "n_candidates": 1254,
-  "unmet_needs": [
-   "housing"
-  ],
+  "n_candidates": 1257,
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -6144,7 +6142,7 @@
     ]
    }
   ],
-  "n_candidates": 1081,
+  "n_candidates": 1082,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6299,7 +6297,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 613,
+  "n_candidates": 614,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6440,7 +6438,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1214,
+  "n_candidates": 1216,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6581,7 +6579,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1364,
+  "n_candidates": 1367,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6730,7 +6728,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 176,
+  "n_candidates": 178,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6890,7 +6888,7 @@
     ]
    }
   ],
-  "n_candidates": 1317,
+  "n_candidates": 1320,
   "unmet_needs": [
    "utilities"
   ],
@@ -6950,45 +6948,44 @@
     "score": 150.0
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support",
+    "service_id": "curated:9e5247842b88",
+    "name": "THS Pregnant & Parenting Program (P3)",
+    "org": "Therapeutic Health Services",
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support; sliding fee",
     "needs_met": [
-     "emotional_support"
+     "emotional_support",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "programs": [],
+    "distance_km": 49.6,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "address": "5802 Rainier Avenue South, Seattle",
+    "phone": null,
+    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "sliding_scale",
     "access_badges": [
-     "Can start by phone"
+     "Free or sliding fee"
     ],
     "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 71.4
+    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "score": 86.4
    },
    {
     "service_id": "nppes_perinatal:1336407089",
@@ -7056,7 +7053,7 @@
     ]
    }
   ],
-  "n_candidates": 78,
+  "n_candidates": 79,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7368,7 +7365,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1337,
+  "n_candidates": 1340,
   "unmet_needs": [
    "food"
   ],
@@ -7387,6 +7384,46 @@
   ],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "curated:9e5247842b88",
+    "name": "THS Pregnant & Parenting Program (P3)",
+    "org": "Therapeutic Health Services",
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support; sliding fee",
+    "needs_met": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "5802 Rainier Avenue South, Seattle",
+    "phone": null,
+    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "score": 156.4
+   },
    {
     "service_id": "curated:e8cf29d250e4",
     "name": "Mary's Place Allen Family Center",
@@ -7469,43 +7506,6 @@
     "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
     "source_name": "Head Start Center Locator (WA)",
     "score": 149.4
-   },
-   {
-    "service_id": "curated:ae6be5b3e495",
-    "name": "Families of Color Seattle (FOCS) parent groups",
-    "org": "Families of Color Seattle",
-    "sector": "nonprofit",
-    "why": "you asked for help with pregnancy and parenting support",
-    "needs_met": [
-     "emotional_support",
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 2.5,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Seattle",
-    "phone": null,
-    "url": "https://www.focseattle.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.focseattle.org/",
-    "source_name": "Hand-checked entry from https://www.focseattle.org/",
-    "score": 145.0
    }
   ],
   "excluded": [
@@ -7518,7 +7518,7 @@
     ]
    }
   ],
-  "n_candidates": 1379,
+  "n_candidates": 1382,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7807,7 +7807,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1337,
+  "n_candidates": 1340,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8154,7 +8154,7 @@
     ]
    }
   ],
-  "n_candidates": 902,
+  "n_candidates": 903,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8304,7 +8304,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 831,
+  "n_candidates": 834,
   "unmet_needs": [
    "transportation"
   ],
@@ -8582,30 +8582,27 @@
     "score": 101.4
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-002221",
-    "name": "PCHS-Bremerton Clinic",
-    "org": "Peninsula Community Health Services",
+    "service_id": "curated:9e5247842b88",
+    "name": "THS Pregnant & Parenting Program (P3)",
+    "org": "Therapeutic Health Services",
     "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "why": "your answers suggest emotional support; sliding fee",
     "needs_met": [
-     "child_health",
-     "health_coverage"
+     "emotional_support",
+     "pregnancy_and_parenting_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 0.2,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 26.6,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "616 6th St, Bremerton",
-    "phone": "(360) 377-3776",
-    "url": "https://www.pchsweb.org",
-    "hours": "61.25 hours/week",
+    "address": "5802 Rainier Avenue South, Seattle",
+    "phone": null,
+    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "hours": null,
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -8620,9 +8617,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 96.2
+    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "score": 96.5
    }
   ],
   "excluded": [
@@ -8635,7 +8632,7 @@
     ]
    }
   ],
-  "n_candidates": 1084,
+  "n_candidates": 1087,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8787,7 +8784,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1426,
+  "n_candidates": 1429,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8810,41 +8807,44 @@
   ],
   "top": [
    {
-    "service_id": "curated:ae6be5b3e495",
-    "name": "Families of Color Seattle (FOCS) parent groups",
-    "org": "Families of Color Seattle",
-    "sector": "nonprofit",
-    "why": "you asked for help with pregnancy and parenting support",
+    "service_id": "curated:9e5247842b88",
+    "name": "THS Pregnant & Parenting Program (P3)",
+    "org": "Therapeutic Health Services",
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support; sliding fee",
     "needs_met": [
      "emotional_support",
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 9.6,
-    "distance_precision": "county",
+    "distance_km": 8.8,
+    "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Seattle",
+    "modality": [
+     "in_person"
+    ],
+    "address": "5802 Rainier Avenue South, Seattle",
     "phone": null,
-    "url": "https://www.focseattle.org/",
+    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.focseattle.org/",
-    "source_name": "Hand-checked entry from https://www.focseattle.org/",
-    "score": 190.8
+    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "score": 198.8
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -8957,7 +8957,7 @@
     ]
    }
   ],
-  "n_candidates": 1337,
+  "n_candidates": 1340,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -8976,6 +8976,45 @@
   "needs_asked": [],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "curated:9e5247842b88",
+    "name": "THS Pregnant & Parenting Program (P3)",
+    "org": "Therapeutic Health Services",
+    "sector": null,
+    "why": "you qualify for help with emotional support; sliding fee",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 20.0,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "5802 Rainier Avenue South, Seattle",
+    "phone": null,
+    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "score": 71.4
+   },
    {
     "service_id": "curated:c63cafe14367",
     "name": "Perinatal Support Washington Warm Line",
@@ -9056,46 +9095,10 @@
     "source_url": "https://postpartum.net/get-help/",
     "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
     "score": 71.4
-   },
-   {
-    "service_id": "curated:ae6be5b3e495",
-    "name": "Families of Color Seattle (FOCS) parent groups",
-    "org": "Families of Color Seattle",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 20.2,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Seattle",
-    "phone": null,
-    "url": "https://www.focseattle.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.focseattle.org/",
-    "source_name": "Hand-checked entry from https://www.focseattle.org/",
-    "score": 64.8
    }
   ],
   "excluded": [],
-  "n_candidates": 3,
+  "n_candidates": 4,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9408,7 +9411,7 @@
     ]
    }
   ],
-  "n_candidates": 102,
+  "n_candidates": 104,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9871,7 +9874,7 @@
     ]
    }
   ],
-  "n_candidates": 304,
+  "n_candidates": 306,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10178,7 +10181,7 @@
     ]
    }
   ],
-  "n_candidates": 627,
+  "n_candidates": 628,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10498,7 +10501,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 660,
+  "n_candidates": 661,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10833,7 +10836,7 @@
     ]
    }
   ],
-  "n_candidates": 46,
+  "n_candidates": 48,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11129,7 +11132,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 283,
+  "n_candidates": 284,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11227,47 +11230,43 @@
     "score": 150.0
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-013991",
-    "name": "Kent Public Health Center",
-    "org": "King County",
+    "service_id": "curated:d5e0d049e1e2",
+    "name": "St. Stephen Housing Association family housing",
+    "org": "St Stephen Housing Association",
     "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "why": "you asked for help with housing",
     "needs_met": [
-     "child_health",
-     "health_coverage"
+     "housing",
+     "money"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 0.6,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 9.9,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "25742 104th Ave SE, Kent",
-    "phone": "(206) 477-6950",
-    "url": null,
-    "hours": "50 hours/week",
+    "address": "13055 SE 192nd Street, Renton",
+    "phone": "(253) 638-9798",
+    "url": "https://ststephenhousing.org/family-housing-program/",
+    "hours": null,
     "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.2
+    "source_url": "https://ststephenhousing.org/family-housing-program/",
+    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
+    "score": 130.2
    }
   ],
   "excluded": [
@@ -11305,10 +11304,8 @@
     ]
    }
   ],
-  "n_candidates": 1234,
-  "unmet_needs": [
-   "housing"
-  ],
+  "n_candidates": 1237,
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -11453,7 +11450,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 141,
+  "n_candidates": 142,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11621,7 +11618,7 @@
     ]
    }
   ],
-  "n_candidates": 1379,
+  "n_candidates": 1382,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11799,7 +11796,7 @@
     ]
    }
   ],
-  "n_candidates": 1337,
+  "n_candidates": 1340,
   "unmet_needs": [
    "utilities"
   ],
@@ -11861,40 +11858,43 @@
     "score": 150.0
    },
    {
-    "service_id": "curated:ae6be5b3e495",
-    "name": "Families of Color Seattle (FOCS) parent groups",
-    "org": "Families of Color Seattle",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support",
+    "service_id": "curated:9e5247842b88",
+    "name": "THS Pregnant & Parenting Program (P3)",
+    "org": "Therapeutic Health Services",
+    "sector": null,
+    "why": "you qualify for help with emotional support; sliding fee",
     "needs_met": [
      "emotional_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 2.5,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Seattle",
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "5802 Rainier Avenue South, Seattle",
     "phone": null,
-    "url": "https://www.focseattle.org/",
+    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.focseattle.org/",
-    "source_name": "Hand-checked entry from https://www.focseattle.org/",
-    "score": 76.2
+    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "score": 86.4
    },
    {
     "service_id": "headstart_locator:143208",
@@ -11939,7 +11939,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 958,
+  "n_candidates": 959,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12109,7 +12109,7 @@
     ]
    }
   ],
-  "n_candidates": 1302,
+  "n_candidates": 1305,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12694,27 +12694,26 @@
     "score": 144.0
    },
    {
-    "service_id": "commerce_coordinated_entry:42b4764cb537",
-    "name": "Associated Ministries",
-    "org": null,
+    "service_id": "curated:d5e0d049e1e2",
+    "name": "St. Stephen Housing Association family housing",
+    "org": "St Stephen Housing Association",
     "sector": null,
-    "why": "your answers suggest housing",
+    "why": "you asked for help with money",
     "needs_met": [
-     "housing"
+     "housing",
+     "money"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 3.2,
-    "distance_precision": "county",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 39.1,
+    "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "901 S 13th St Tacoma",
-    "phone": "(253) 383-3056",
-    "url": "https://associatedministries.org/",
+    "address": "13055 SE 192nd Street, Renton",
+    "phone": "(253) 638-9798",
+    "url": "https://ststephenhousing.org/family-housing-program/",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -12729,9 +12728,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 85.8
+    "source_url": "https://ststephenhousing.org/family-housing-program/",
+    "source_name": "Hand-checked entry from https://ststephenhousing.org/family-housing-program/",
+    "score": 140.0
    }
   ],
   "excluded": [
@@ -12745,7 +12744,7 @@
     ]
    }
   ],
-  "n_candidates": 626,
+  "n_candidates": 627,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12899,7 +12898,7 @@
     ]
    }
   ],
-  "n_candidates": 1364,
+  "n_candidates": 1367,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13061,7 +13060,7 @@
     ]
    }
   ],
-  "n_candidates": 1364,
+  "n_candidates": 1367,
   "unmet_needs": [
    "utilities"
   ],
@@ -14365,7 +14364,7 @@
     ]
    }
   ],
-  "n_candidates": 917,
+  "n_candidates": 918,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14515,7 +14514,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1353,
+  "n_candidates": 1356,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14661,7 +14660,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1337,
+  "n_candidates": 1340,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -14816,7 +14815,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1337,
+  "n_candidates": 1340,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14980,7 +14979,7 @@
     ]
    }
   ],
-  "n_candidates": 1356,
+  "n_candidates": 1359,
   "unmet_needs": [
    "phone_internet",
    "time_off_work"
@@ -15205,12 +15204,13 @@
     "score": 157.9
    },
    {
-    "service_id": "nppes_perinatal:1285553024",
-    "name": "Fresh Fruit Doula LLC",
-    "org": null,
+    "service_id": "curated:9e5247842b88",
+    "name": "THS Pregnant & Parenting Program (P3)",
+    "org": "Therapeutic Health Services",
     "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
+    "why": "you asked for help with pregnancy and parenting support; sliding fee",
     "needs_met": [
+     "emotional_support",
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
@@ -15221,26 +15221,27 @@
     "modality": [
      "in_person"
     ],
-    "address": "4527 Rainier Ave S Apt 403s, Seattle",
-    "phone": "(206) 229-5184",
-    "url": null,
+    "address": "5802 Rainier Avenue South, Seattle",
+    "phone": null,
+    "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1285553024",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 150.0
+    "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
+    "score": 156.4
    },
    {
     "service_id": "headstart_locator:143208",
@@ -15295,7 +15296,7 @@
     ]
    }
   ],
-  "n_candidates": 1394,
+  "n_candidates": 1397,
   "unmet_needs": [
    "housing"
   ],
@@ -15453,7 +15454,7 @@
     ]
    }
   ],
-  "n_candidates": 852,
+  "n_candidates": 855,
   "unmet_needs": [
    "money"
   ],
@@ -15602,7 +15603,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1353,
+  "n_candidates": 1356,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15766,7 +15767,7 @@
     ]
    }
   ],
-  "n_candidates": 1451,
+  "n_candidates": 1454,
   "unmet_needs": [
    "childcare",
    "housing",
@@ -15954,7 +15955,7 @@
     ]
    }
   ],
-  "n_candidates": 850,
+  "n_candidates": 853,
   "unmet_needs": [],
   "no_eligible_site": []
  }
