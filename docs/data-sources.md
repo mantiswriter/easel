@@ -60,7 +60,8 @@ then added each from its own website (17 orgs at first, more later). To import i
 - Instagram-only mutual aid groups: no own site, personal contacts. Not listed.
 - DCYF child care contact phone: tied to a named person, may be personal. Not used.
 - DOH provider credential data: individuals, privacy risk.
-- Google / Yelp / Reddit reviews: terms forbid storing them; we keep search links only.
+- Google / Yelp / Reddit reviews: terms forbid storing them; we keep search links only. Google ratings and reviews are
+  shown live through the Places API (place IDs only stored, `data/services/places/`); nothing from Google is saved.
 
 ## Privacy rules for data
 
