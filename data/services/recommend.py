@@ -83,6 +83,11 @@ TAG_NEEDS = {"energy_assistance": {"utilities"}, "phone_internet_help": {"phone_
 RECEIVING = {"snap": "basic_food", "tanf": "tanf"}
 # Survivor services are suggested only when the person's own answers raise safety (never as a generic match).
 SENSITIVE_TAGS = {"domestic_violence", "sexual_assault"}
+# A site that only helps people apply or points them elsewhere meets a need indirectly.
+INDIRECT_RELATIONS = {"enrollment_help", "refers"}
+INDIRECT_TAGS = {"resource_navigation"}
+# A mutual aid group's rent or utility help is small and depends on donations: count it as indirect.
+MUTUAL_AID_INDIRECT_TAGS = {"rent_utility_help"}
 # Treatment programs are suggested only when the person's answers mention substance use.
 SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program"}
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
@@ -180,6 +185,8 @@ _VETERAN = re.compile(r"\bveterans?\b", re.I)
 _AGE_RANGE = re.compile(r"(?:ages?|between|adults?)\s*(\d+(?:\.\d+)?)\s*(?:-|to|and)\s*(\d+)", re.I)
 _TO_AGE = re.compile(r"\bto age (\d+)", re.I)
 _NO_KIDS = re.compile(r"non-parenting|(?<!with or )without children", re.I)
+# School-based health centers (named for a school or "SBHC") mainly serve that school's students.
+_SCHOOL_BASED = re.compile(r"\b(school[- ]based|SBHC|(elementary|middle|junior high|high|secondary) school|school district)\b", re.I)
 _HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
 
 
@@ -196,6 +203,8 @@ def stated_restrictions(s):
         r["no_children"] = True
     if _VETERAN.search(s.get("name") or ""):
         r["veterans"] = True
+    if _SCHOOL_BASED.search(s.get("name") or "") or (s.get("attributes") or {}).get("location_setting") == "Co-located with School":
+        r["school_based"] = True
     if _HEN_ONLY.search(t):
         r["hen_only"] = True  # Housing and Essential Needs referral required (DSHS incapacity criteria)
     return r
@@ -216,6 +225,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         return "skip", f"for ages {lim['age'][0]:g} to {lim['age'][1]:g}"
     if lim.get("no_children") and is_parent(p):
         return "skip", "for people without children"
+    if lim.get("school_based"):  # we don't know which school the children attend
+        return "skip", "school-based clinic, mainly for its own students"
     if lim.get("hen_only") and p.get("hen_referral") not in ("yes", True):
         return "skip", "Housing and Essential Needs clients only"
     tags = set(s["service_tags"])
@@ -255,11 +266,21 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         met = [n for n in met if n in set().union(*limits)]
     if not met:
         return "skip", "meets none of this person's needs"
+    # Direct = the site itself delivers the help (a food bank for food, a WIC clinic for WIC).
+    # Indirect = it only helps people apply or points elsewhere (hotlines, navigators, enrollment help).
+    relation = {pid: rel for pid, rel in linked}
+    direct = []
+    for n in met:
+        via_tag = NEED_TAGS.get(n, set()) & (tags - INDIRECT_TAGS - (MUTUAL_AID_INDIRECT_TAGS if "mutual_aid" in tags else set()))
+        via_prog = any(pid in NEED_PROGRAMS[n] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
+                       and relation.get(pid, "delivers") not in INDIRECT_RELATIONS for pid in statuses)
+        if via_tag or via_prog:
+            direct.append(n)
     best = max((STATUS_POINTS.get(v["status"], 0) for v in statuses.values()), default=0)
     elig = best if statuses and not open_tags else max(best, 20)
     elig_label = (max(statuses.values(), key=lambda v: STATUS_POINTS.get(v["status"], 0))["status"]
                   if statuses and best >= 20 or (statuses and not open_tags) else "open to anyone")
-    return "candidate", {"met": sorted(met), "elig": elig, "elig_label": elig_label, "statuses": statuses}
+    return "candidate", {"met": sorted(met), "direct": sorted(direct), "elig": elig, "elig_label": elig_label, "statuses": statuses}
 
 
 def recommend(p, services, places, top_n=3):
@@ -313,26 +334,34 @@ def recommend(p, services, places, top_n=3):
             score += 5
             why.append("free" if s["cost"] == "free" else "sliding fee")
         score += (s.get("burden_score") or 0) / 10
-        cands.append({"s": s, "score": round(score, 1), "other": round(score - need_pts, 1), "met": info["met"], "elig_label": info["elig_label"],
+        cands.append({"s": s, "score": round(score, 1), "other": round(score - need_pts, 1), "met": info["met"], "direct": info["direct"], "elig_label": info["elig_label"],
                       "statuses": info["statuses"], "screened": screened, "km": dist, "km_precision": prec, "why": why})
     cands.sort(key=lambda c: (-c["score"], c["km"] if c["km"] is not None else 999, c["s"]["name"]))
     # Pick top N spread across needs and kinds of place.
-    top, covered, kinds = [], set(), set()
+    top, cov_direct, cov_any, kinds = [], set(), set(), set()
     pool = list(cands)
     while pool and len(top) < top_n:
         def eff(c):
             # Marginal value: each asked need this pick would newly cover is worth 100, each screened need 60.
             # So a pick that covers two uncovered asked needs beats one that repeats a covered need.
-            fresh = set(c["met"]) - covered
-            gain = 100 * len(fresh & asked) + 60 * len(fresh & screened)
-            if not gain and set(c["met"]) & asked:
-                gain = 50  # a second option for something they asked for beats an unasked need
-            if not gain and fresh & implied:
+            # A site that meets a need directly is worth full points; a hotline or navigator that only helps
+            # people apply is worth 40%, so it takes a slot only when no direct site covers that need.
+            # A site that meets directly a need a hotline covered only indirectly still gains 70% of the points.
+            d = set(c["direct"])
+            fd = d - cov_any
+            fu = (d & cov_any) - cov_direct
+            fi = set(c["met"]) - d - cov_any
+            gain = (100 * len(fd & asked) + 60 * len(fd & screened) + 70 * len(fu & asked) + 42 * len(fu & screened)
+                    + 40 * len(fi & asked) + 24 * len(fi & screened))
+            if not gain and d & asked:
+                gain = 50  # a second direct option for something they asked for beats an unasked need
+            if not gain and (set(c["met"]) - cov_any) & implied:
                 gain = 30
             return gain + c["other"] - (50 if _kind(c["s"]) in kinds else 0)
         best = max(pool, key=lambda c: (eff(c), -pool.index(c)))
         top.append(best)
-        covered |= set(best["met"])
+        cov_any |= set(best["met"])
+        cov_direct |= set(best["direct"])
         kinds.add(_kind(best["s"]))
         pool = [c for c in pool if c is not best]
     # Programs this person is clearly ineligible for that would have met a need, even with no site nearby.
@@ -374,7 +403,7 @@ def _out(c, asked):
     return {
         "service_id": s["id"], "name": s["name"], "org": s["org"], "sector": s["sector"],
         "why": "; ".join([lead] + c["why"]),
-        "needs_met": met, "eligibility": c["elig_label"], "programs": progs,
+        "needs_met": met, "needs_met_directly": list(c["direct"]), "eligibility": c["elig_label"], "programs": progs,
         "distance_km": c["km"], "distance_precision": c["km_precision"],
         "distance_note": (None if c["km"] is None else "same ZIP area" if c["km"] < 0.5 and c["km_precision"] != "exact"
                           else "approximate (site has no map point)" if c["km_precision"] != "exact" else None),

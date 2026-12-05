@@ -186,9 +186,10 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertTrue(all(r["modality"] == ["phone"] for r in self.ids("hca_nemt_brokers")))
         gay_city = next(r for r in self.ids("curated") if r["name"].startswith("Gay City"))
         self.assertEqual((gay_city["fit_tags"], gay_city["access_mode"]), (["lgbtq_affirming"], "walk_in"))
-        # waitlist_status is only set where an agency page says intake is closed (LIHEAP rows)
+        # waitlist_status is only set where an agency's own page states it (LIHEAP rows, hand-checked curated rows)
         self.assertTrue(all(not r["transit_access"] and not r["waitlist_status"] for r in self.records
-                            if r["source_id"] != "commerce_liheap"))
+                            if r["source_id"] not in ("commerce_liheap", "curated")))
+        self.assertTrue(all(r["waitlist_status"] in (None, "", "open", "waitlist", "closed") for r in self.ids("curated")))
 
     def test_gap_sources(self):
         liheap = self.ids("commerce_liheap")

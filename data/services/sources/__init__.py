@@ -79,6 +79,19 @@ REJECTED = [
                "Somali Family Safety Task Force (site unreadable / not found), ukrainiancommunitycenter.org (a New Jersey org), "
                "Marshallese American Network (no official site found). Child care, Head Start and ECEAP hours not filled: "
                "findchildcarewa.org failed TLS verification and its provider pages load by script; dcyf.wa.gov has no per-site hours."},
+    {"name": "Direct-match pass 2026-12-05: pages and orgs not used", "url": "",
+     "reason": "Dari: no WA org page read states Dari-speaking staff except ReWA, whose page lists a Dari brochure and "
+               "'over 65 languages' (too indirect to claim a staffed language; not added). IRC Seattle pages cover overseas "
+               "Afghanistan work; World Relief Spokane's Afghan page is links only; LCSNW, JFS Seattle and Refugee Connections "
+               "Spokane pages state no Dari service; rrowa.org did not resolve; Kandelia's Dari refers to students. "
+               "Food banks: Benton/Franklin none added: tri-citiesfoodbanks.org failed TLS verification, BFCAC refers to food "
+               "banks but runs none, and searches found only directories and 211 entries. Share Vancouver (meals and shelter, not "
+               "a pantry) skipped. Nourish Pierce County hours are only in a PDF/script, so hours left blank. Marysville hours "
+               "are in a column layout that does not read reliably, so left blank. Yakima County's list: Northwest Harvest "
+               "(terms forbid automated collection), McKinley Indian Mission and Yakama Nation (tribal, link-only) and veterans-, "
+               "student- and 60+-only programs not added. Head Start / ECEAP hours: none filled; grantee pages (EOCF, Spokane "
+               "Public Schools, Inspire Development Centers) give no per-site hours; the hours found online were on directories, "
+               "211 and ccwa.doh.wa.gov (same record ids as WA 211), which are not used."},
     {"name": "Emerald City guide orgs added without a stated sector", "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
      "reason": "THS Pregnant & Parenting Program, New Traditions, Consejo, New Beginnings, St. Stephen Housing and Northwest "
                "Justice Project (CLEAR line) were added from their own sites on 2026-12-05, but none of the pages read says "
