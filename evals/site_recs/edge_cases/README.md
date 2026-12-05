@@ -63,3 +63,15 @@ Colville), and autistic or IDD adults (Spokane, Leavenworth). EDGE-109 (autistic
 - `known_gap` marks a check we expect to miss because the county has no such site yet. It is reported, not failed.
   When a data round fills the gap, remove it from `known_gap` so the check guards it.
 - Warnings (same organization twice, an asked need met only by a hotline) are listed but don't fail.
+
+## Scoring with the benchmark rubric
+
+```
+python3 evals/site_recs/edge_cases/score_ours.py   # after run.py
+```
+
+Scores our top 3 on all profiles with the rubric from `evals/benchmark_unite_us/score.py` and writes `scores.csv`
+and `SCORES.md`. Access, language, contact, eligibility-shown and source are computed the same way. Need match and
+eligibility were rater judgments in the benchmark; here they are rule-based proxies (an upper bound). There is no
+Unite Us column: its terms of service forbid collecting its listings without written consent, so the run stopped
+before any search.
