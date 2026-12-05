@@ -96,6 +96,13 @@ SERVICE_TAGS = {
     "car_seat": "Child car seat inspection or free car seats",
     "breast_pump": "Breast pump coverage or loans",
     "pregnancy_loss_support": "Support after miscarriage, stillbirth or infant death",
+    # round 8
+    "pcap": "Parent-Child Assistance Program: case management for parents who used alcohol or drugs in pregnancy",
+    "deaf_mental_health": "Counseling and mental health care for Deaf and hard of hearing people, in sign language",
+    "hygiene_center": "Free showers, laundry or hygiene supplies",
+    "internet_device": "Low-cost computers, devices or internet service",
+    "immigration_legal": "Immigration legal help (consultations, applications, court representation)",
+    "diabetes_education": "Diabetes education, support groups or diabetes prevention classes",
     "tenant_rights": "Free legal help and eviction prevention for renters (eviction defense, repairs, deposits, back-rent help)",
     "rides_general": "Rides for work, shopping and daily needs (not only medical): dial-a-ride, volunteer drivers, community vans",
     # misc

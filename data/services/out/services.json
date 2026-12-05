@@ -513215,5 +513215,2773 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from consejocounseling.org"
+ },
+ {
+  "id": "curated:e7ca2ab17604",
+  "name": "Washington $35 insulin cap (state law for health plans; Insurance Commissioner help line)",
+  "org": "Washington State Office of the Insurance Commissioner",
+  "sector": "government",
+  "service_tags": [
+   "medication_help",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 562-6900",
+  "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=48.43.780",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "State law: a Washington health plan that covers insulin must cap what you pay at $35 for a 30-day supply, with no deductible first. If you are charged more, call the Insurance Commissioner consumer advocacy line (free) for help with your plan. Does not apply to people with no insurance (see ArrayRx) and some employer plans regulated by federal law.",
+  "attributes": {},
+  "modality": [
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "must cap the total amount that an enrollee is required to pay for a covered insulin drug at an amount not to exceed $35 per 30-day supply of the drug",
+     "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=48.43.780",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:40+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Washington+%2435+insulin+cap+%28state+law+for+health+plans%3B+Insurance+Commissioner+help+line%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Washington+%2435+insulin+cap+%28state+law+for+health+plans%3B+Insurance+Commissioner+help+line%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Washington+%2435+insulin+cap+%28state+law+for+health+plans%3B+Insurance+Commissioner+help+line%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://app.leg.wa.gov/RCW/default.aspx?cite=48.43.780",
+  "source_publisher": "Washington State Office of the Insurance Commissioner",
+  "source_record_id": null,
+  "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=48.43.780",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from app.leg.wa.gov"
+ },
+ {
+  "id": "curated:132af556d2af",
+  "name": "Parent-Child Assistance Program (PCAP) at Elijah Family Homes (Kennewick)",
+  "org": "Elijah Family Homes",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Kennewick",
+  "state": "WA",
+  "zip": null,
+  "county": "Benton",
+  "county_inferred": false,
+  "service_area": [
+   "Benton"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 943-6610",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:45+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Elijah+Family+Homes+%28Kennewick%29+Kennewick+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Elijah+Family+Homes+%28Kennewick%29&find_loc=Kennewick%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Elijah+Family+Homes+%28Kennewick%29%22+Kennewick"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Elijah Family Homes",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:aab8436097f6",
+  "name": "Parent-Child Assistance Program (PCAP) at Elijah Family Homes (Richland)",
+  "org": "Elijah Family Homes",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Richland",
+  "state": "WA",
+  "zip": null,
+  "county": "Benton",
+  "county_inferred": false,
+  "service_area": [
+   "Franklin"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 578-1501",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Elijah+Family+Homes+%28Richland%29+Richland+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Elijah+Family+Homes+%28Richland%29&find_loc=Richland%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Elijah+Family+Homes+%28Richland%29%22+Richland"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Elijah Family Homes",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:c6bfef010661",
+  "name": "Parent-Child Assistance Program (PCAP) at Pathways to Parenting (Wenatchee)",
+  "org": "Pathways to Parenting",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Wenatchee",
+  "state": "WA",
+  "zip": null,
+  "county": "Chelan",
+  "county_inferred": false,
+  "service_area": [
+   "Chelan"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 888-6945",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Pathways+to+Parenting+%28Wenatchee%29+Wenatchee+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Pathways+to+Parenting+%28Wenatchee%29&find_loc=Wenatchee%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Pathways+to+Parenting+%28Wenatchee%29%22+Wenatchee"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Pathways to Parenting",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:264f578e08bb",
+  "name": "Parent-Child Assistance Program (PCAP) at First Step Family Support Center (Port Angeles)",
+  "org": "First Step Family Support Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Port Angeles",
+  "state": "WA",
+  "zip": null,
+  "county": "Clallam",
+  "county_inferred": false,
+  "service_area": [
+   "Clallam",
+   "Jefferson"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 808-5517",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+First+Step+Family+Support+Center+%28Port+Angeles%29+Port+Angeles+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+First+Step+Family+Support+Center+%28Port+Angeles%29&find_loc=Port+Angeles%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+First+Step+Family+Support+Center+%28Port+Angeles%29%22+Port+Angeles"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "First Step Family Support Center",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:98788d354153",
+  "name": "Parent-Child Assistance Program (PCAP) at Sea Mar Community Services Northwest (Vancouver)",
+  "org": "Sea Mar Community Services Northwest",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": null,
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 831-0908",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Sea+Mar+Community+Services+Northwest+%28Vancouver%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Sea+Mar+Community+Services+Northwest+%28Vancouver%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Sea+Mar+Community+Services+Northwest+%28Vancouver%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Sea Mar Community Services Northwest",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:224fe243e46f",
+  "name": "Parent-Child Assistance Program (PCAP) at Cowlitz Family Health Center (Longview)",
+  "org": "Cowlitz Family Health Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Longview",
+  "state": "WA",
+  "zip": null,
+  "county": "Cowlitz",
+  "county_inferred": false,
+  "service_area": [
+   "Cowlitz"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 353-3444",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Cowlitz+Family+Health+Center+%28Longview%29+Longview+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Cowlitz+Family+Health+Center+%28Longview%29&find_loc=Longview%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Cowlitz+Family+Health+Center+%28Longview%29%22+Longview"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Cowlitz Family Health Center",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:d8671d8c635f",
+  "name": "Parent-Child Assistance Program (PCAP) at Family Education and Support Services (Tumwater)",
+  "org": "Family Education and Support Services",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Tumwater",
+  "state": "WA",
+  "zip": null,
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Grays Harbor",
+   "Lewis",
+   "Mason",
+   "Pacific",
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 878-4267",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Family+Education+and+Support+Services+%28Tumwater%29+Tumwater+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Family+Education+and+Support+Services+%28Tumwater%29&find_loc=Tumwater%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Family+Education+and+Support+Services+%28Tumwater%29%22+Tumwater"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Family Education and Support Services",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:4da7c262906e",
+  "name": "Parent-Child Assistance Program (PCAP) at Evergreen Recovery Centers (Seattle)",
+  "org": "Evergreen Recovery Centers",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 739-5467",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Evergreen+Recovery+Centers+%28Seattle%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Evergreen+Recovery+Centers+%28Seattle%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Evergreen+Recovery+Centers+%28Seattle%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Evergreen Recovery Centers",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:911fb57512f7",
+  "name": "Parent-Child Assistance Program (PCAP) at Agapé Kitsap (Bremerton)",
+  "org": "Agapé Kitsap",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Bremerton",
+  "state": "WA",
+  "zip": null,
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 377-0370",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Agap%C3%A9+Kitsap+%28Bremerton%29+Bremerton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Agap%C3%A9+Kitsap+%28Bremerton%29&find_loc=Bremerton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Agap%C3%A9+Kitsap+%28Bremerton%29%22+Bremerton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Agapé Kitsap",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:17c1b5167545",
+  "name": "Parent-Child Assistance Program (PCAP) at Evergreen Recovery Centers (Tacoma)",
+  "org": "Evergreen Recovery Centers",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 475-0623",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Evergreen+Recovery+Centers+%28Tacoma%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Evergreen+Recovery+Centers+%28Tacoma%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Evergreen+Recovery+Centers+%28Tacoma%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Evergreen Recovery Centers",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:91788e306887",
+  "name": "Parent-Child Assistance Program (PCAP) at Brigid Collins Family Support Center (Mount Vernon)",
+  "org": "Brigid Collins Family Support Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Mount Vernon",
+  "state": "WA",
+  "zip": null,
+  "county": "Skagit",
+  "county_inferred": false,
+  "service_area": [
+   "Skagit"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 428-6622",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Brigid+Collins+Family+Support+Center+%28Mount+Vernon%29+Mount+Vernon+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Brigid+Collins+Family+Support+Center+%28Mount+Vernon%29&find_loc=Mount+Vernon%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Brigid+Collins+Family+Support+Center+%28Mount+Vernon%29%22+Mount+Vernon"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Brigid Collins Family Support Center",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:f6653cf4f354",
+  "name": "Parent-Child Assistance Program (PCAP) at Sound Pathways (Everett)",
+  "org": "Sound Pathways",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Everett",
+  "state": "WA",
+  "zip": null,
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 259-7142",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Sound+Pathways+%28Everett%29+Everett+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Sound+Pathways+%28Everett%29&find_loc=Everett%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Sound+Pathways+%28Everett%29%22+Everett"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Sound Pathways",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:453ece5fc165",
+  "name": "Parent-Child Assistance Program (PCAP) at New Horizon Care Centers (Spokane)",
+  "org": "New Horizon Care Centers",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Spokane",
+  "state": "WA",
+  "zip": null,
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 838-6092",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+New+Horizon+Care+Centers+%28Spokane%29+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+New+Horizon+Care+Centers+%28Spokane%29&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+New+Horizon+Care+Centers+%28Spokane%29%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "New Horizon Care Centers",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:2d8ca42c07dc",
+  "name": "Parent-Child Assistance Program (PCAP) at Brigid Collins Family Support Center (Bellingham)",
+  "org": "Brigid Collins Family Support Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Bellingham",
+  "state": "WA",
+  "zip": null,
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 734-4616",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Brigid+Collins+Family+Support+Center+%28Bellingham%29+Bellingham+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Brigid+Collins+Family+Support+Center+%28Bellingham%29&find_loc=Bellingham%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Brigid+Collins+Family+Support+Center+%28Bellingham%29%22+Bellingham"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Brigid Collins Family Support Center",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:8b5e5949a16b",
+  "name": "Parent-Child Assistance Program (PCAP) at Triumph Treatment Services (Yakima)",
+  "org": "Triumph Treatment Services",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "pcap"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Yakima",
+  "state": "WA",
+  "zip": null,
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 203-1006",
+  "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "PCAP: intensive case management for adults who used alcohol or drugs during their most recent pregnancy (pregnant or up to 24 months postpartum), including people on methadone or buprenorphine. A case manager helps with recovery, housing, health care, family planning and services. Call the county PCAP line to refer yourself.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pcap",
+     "quote": "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy",
+     "url": "https://pcap.psychiatry.uw.edu/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Parent-Child+Assistance+Program+%28PCAP%29+at+Triumph+Treatment+Services+%28Yakima%29+Yakima+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Parent-Child+Assistance+Program+%28PCAP%29+at+Triumph+Treatment+Services+%28Yakima%29&find_loc=Yakima%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Parent-Child+Assistance+Program+%28PCAP%29+at+Triumph+Treatment+Services+%28Yakima%29%22+Yakima"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "source_publisher": "Triumph Treatment Services",
+  "source_record_id": null,
+  "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcap.psychiatry.uw.edu"
+ },
+ {
+  "id": "curated:09e4f24b8649",
+  "name": "SOUND Deaf Services Program (counseling in ASL, Tukwila)",
+  "org": "SOUND Behavioral Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "deaf_mental_health",
+   "mental_health"
+  ],
+  "programs": [],
+  "address": "6400 Southcenter Blvd.",
+  "city": "Tukwila",
+  "state": "WA",
+  "zip": "98188",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 901-2000",
+  "url": "https://www.sound.health/tertiary-services/deaf-services-program",
+  "languages": [
+   "ASL"
+  ],
+  "hours": null,
+  "eligibility_notes": "Mental health and substance use care for Deaf, hard of hearing, DeafBlind and late-deafened adults and children, in American Sign Language with Deaf and signing clinicians: counseling, trauma recovery, parenting guidance and help connecting to housing and other supports. In person (main office Tukwila East) or by telehealth.",
+  "attributes": {
+   "disabilities_served": [
+    "Deaf",
+    "Hard of Hearing"
+   ],
+   "disability_only": true
+  },
+  "modality": [
+   "in_person",
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "deaf_mental_health",
+     "quote": "Our team includes experienced clinicians who specialize in working with Deaf, Hard of Hearing, Deafblind, and late-deafened adults and children.",
+     "url": "https://www.sound.health/tertiary-services/deaf-services-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:50+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "ASL",
+     "quote": "provides care in American Sign Language, other forms of signed language and/or technology",
+     "url": "https://www.sound.health/tertiary-services/deaf-services-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:51+00:00"
+    }
+   ],
+   "modality": [
+    {
+     "value": "virtual",
+     "quote": "Services are available in person or through telehealth.",
+     "url": "https://www.sound.health/tertiary-services/deaf-services-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:51+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=SOUND+Deaf+Services+Program+%28counseling+in+ASL%2C+Tukwila%29+Tukwila+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=SOUND+Deaf+Services+Program+%28counseling+in+ASL%2C+Tukwila%29&find_loc=Tukwila%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22SOUND+Deaf+Services+Program+%28counseling+in+ASL%2C+Tukwila%29%22+Tukwila"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.sound.health/tertiary-services/deaf-services-program",
+  "source_publisher": "SOUND Behavioral Health",
+  "source_record_id": null,
+  "source_url": "https://www.sound.health/tertiary-services/deaf-services-program",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from sound.health"
+ },
+ {
+  "id": "curated:13f3d0a1283d",
+  "name": "Urban Rest Stop Downtown (free showers and laundry, Seattle)",
+  "org": "Low Income Housing Institute",
+  "sector": "nonprofit",
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "1925 9th Ave",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 332-0110",
+  "url": "https://www.lihihousing.org/urbanreststops",
+  "languages": [],
+  "hours": "Mon-Fri 6:30am-4pm",
+  "eligibility_notes": "Free hygiene center for individuals and families experiencing homelessness (unsheltered): showers, laundry and restrooms, with toiletries provided. One shower a day and one load of laundry every other day; same-day sign-up.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "The Urban Rest Stop is a clean, safe and welcoming hygiene facility where unsheltered individuals and families can access running water and utilize restroom, shower and laundry services.",
+     "url": "https://www.lihihousing.org/urbanreststops",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:52+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "All services are provided at no cost to patrons.",
+     "url": "https://www.lihihousing.org/urbanreststops",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T19:25:54+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Urban+Rest+Stop+Downtown+%28free+showers+and+laundry%2C+Seattle%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Urban+Rest+Stop+Downtown+%28free+showers+and+laundry%2C+Seattle%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Urban+Rest+Stop+Downtown+%28free+showers+and+laundry%2C+Seattle%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.lihihousing.org/urbanreststops",
+  "source_publisher": "Low Income Housing Institute",
+  "source_record_id": null,
+  "source_url": "https://www.lihihousing.org/urbanreststops",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from lihihousing.org"
+ },
+ {
+  "id": "curated:a2cb8a0234ca",
+  "name": "Urban Rest Stop Ballard (free showers and laundry, Seattle)",
+  "org": "Low Income Housing Institute",
+  "sector": "nonprofit",
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "2014B NW 57th St",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 258-3626",
+  "url": "https://www.lihihousing.org/urbanreststops",
+  "languages": [],
+  "hours": "Mon-Fri 6:30am-1:30pm",
+  "eligibility_notes": "Free hygiene center for individuals and families experiencing homelessness (unsheltered): showers, laundry and restrooms, with toiletries provided. One shower a day and one load of laundry every other day; same-day sign-up.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "The Urban Rest Stop is a clean, safe and welcoming hygiene facility where unsheltered individuals and families can access running water and utilize restroom, shower and laundry services.",
+     "url": "https://www.lihihousing.org/urbanreststops",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:54+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "All services are provided at no cost to patrons.",
+     "url": "https://www.lihihousing.org/urbanreststops",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T19:25:54+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Urban+Rest+Stop+Ballard+%28free+showers+and+laundry%2C+Seattle%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Urban+Rest+Stop+Ballard+%28free+showers+and+laundry%2C+Seattle%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Urban+Rest+Stop+Ballard+%28free+showers+and+laundry%2C+Seattle%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.lihihousing.org/urbanreststops",
+  "source_publisher": "Low Income Housing Institute",
+  "source_record_id": null,
+  "source_url": "https://www.lihihousing.org/urbanreststops",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from lihihousing.org"
+ },
+ {
+  "id": "curated:20ab8044fadd",
+  "name": "Free Washington birth certificate for people experiencing homelessness (DOH, through an agency)",
+  "org": "Washington State Department of Health",
+  "sector": "government",
+  "service_tags": [
+   "id_documents",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "A free birth certificate for people experiencing homelessness who were born in and live in Washington. A government agency or homeless service provider must mail the request for you with a letter on its letterhead and the order form. Ask your case manager or shelter to send it. One certificate per request; not available online, by phone or in person.",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": null,
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "id_documents",
+     "quote": "A birth certificate for homeless persons living in Washington state (only available from the Department of Health).",
+     "url": "https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:54+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+Washington+birth+certificate+for+people+experiencing+homelessness+%28DOH%2C+through+an+agency%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+Washington+birth+certificate+for+people+experiencing+homelessness+%28DOH%2C+through+an+agency%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+Washington+birth+certificate+for+people+experiencing+homelessness+%28DOH%2C+through+an+agency%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances",
+  "source_publisher": "Washington State Department of Health",
+  "source_record_id": null,
+  "source_url": "https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from doh.wa.gov"
+ },
+ {
+  "id": "curated:38d79ec7ea26",
+  "name": "PCs for People Washington (low-cost computers and internet)",
+  "org": "PCs for People",
+  "sector": "nonprofit",
+  "service_tags": [
+   "internet_device",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(877) 450-8585",
+  "url": "https://www.pcsforpeople.org/locations/seattle-wa/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Low-cost refurbished computers, low-cost internet and tech support for people and families with low income across Washington (shop online at pcsrefurbished.org). Took over InterConnection in Seattle in 2025.",
+  "attributes": {},
+  "modality": [
+   "virtual",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "internet_device",
+     "quote": "equipping families and individuals in underserved communities with low-cost computers, reliable internet and ongoing tech support",
+     "url": "https://www.pcsforpeople.org/locations/seattle-wa/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:25:55+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=PCs+for+People+Washington+%28low-cost+computers+and+internet%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=PCs+for+People+Washington+%28low-cost+computers+and+internet%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22PCs+for+People+Washington+%28low-cost+computers+and+internet%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.pcsforpeople.org/locations/seattle-wa/",
+  "source_publisher": "PCs for People",
+  "source_record_id": null,
+  "source_url": "https://www.pcsforpeople.org/locations/seattle-wa/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from pcsforpeople.org"
+ },
+ {
+  "id": "curated:e0556b76a07e",
+  "name": "Colectiva Legal del Pueblo (immigration legal help, Burien)",
+  "org": "Colectiva Legal del Pueblo",
+  "sector": "nonprofit",
+  "service_tags": [
+   "legal_aid",
+   "immigration_legal"
+  ],
+  "programs": [],
+  "address": "13838 1st Ave S.",
+  "city": "Burien",
+  "state": "WA",
+  "zip": "98168",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King",
+   "Pierce",
+   "Benton",
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 931-1514",
+  "url": "https://colectivalegal.org/get-help/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Immigration legal help by and for undocumented immigrants: free legal consultations, help for people in detention and know-your-rights education. State-funded for immigration court representation for people with low income.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immigration_legal",
+     "quote": "If you or someone you know needs legal support or community resources, please reach out to Colectiva Legal del Pueblo",
+     "url": "https://colectivalegal.org/get-help/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:26:00+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Colectiva+Legal+del+Pueblo+%28immigration+legal+help%2C+Burien%29+Burien+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Colectiva+Legal+del+Pueblo+%28immigration+legal+help%2C+Burien%29&find_loc=Burien%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Colectiva+Legal+del+Pueblo+%28immigration+legal+help%2C+Burien%29%22+Burien"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://colectivalegal.org/get-help/",
+  "source_publisher": "Colectiva Legal del Pueblo",
+  "source_record_id": null,
+  "source_url": "https://colectivalegal.org/get-help/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from colectivalegal.org"
+ },
+ {
+  "id": "curated:d2b87b4b6a42",
+  "name": "Central Washington Justice for Our Neighbors (immigration legal services)",
+  "org": "Central Washington Justice for Our Neighbors",
+  "sector": "nonprofit",
+  "service_tags": [
+   "legal_aid",
+   "immigration_legal"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Walla Walla",
+  "state": "WA",
+  "zip": null,
+  "county": "Walla Walla",
+  "county_inferred": false,
+  "service_area": [
+   "Adams",
+   "Benton",
+   "Columbia",
+   "Franklin",
+   "Grant",
+   "Kittitas",
+   "Walla Walla",
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 300-1101",
+  "url": "https://www.cwjfon.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Immigration legal services for immigrant communities in central and eastern Washington. State-funded for immigration court representation for people with low income. Call for an appointment.",
+  "attributes": {},
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immigration_legal",
+     "quote": "Our mission is to provide high quality, accessible legal services and build power with immigrant communities to advance immigrant justice in central and eastern Washington.",
+     "url": "https://www.cwjfon.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:26:02+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Central+Washington+Justice+for+Our+Neighbors+%28immigration+legal+services%29+Walla+Walla+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Central+Washington+Justice+for+Our+Neighbors+%28immigration+legal+services%29&find_loc=Walla+Walla%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Central+Washington+Justice+for+Our+Neighbors+%28immigration+legal+services%29%22+Walla+Walla"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.cwjfon.org/",
+  "source_publisher": "Central Washington Justice for Our Neighbors",
+  "source_record_id": null,
+  "source_url": "https://www.cwjfon.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from cwjfon.org"
+ },
+ {
+  "id": "curated:e9daf00bdecf",
+  "name": "Entre Hermanos immigration legal clinics (Latine LGBTQ+, Seattle and Yakima)",
+  "org": "Entre Hermanos",
+  "sector": "nonprofit",
+  "service_tags": [
+   "legal_aid",
+   "immigration_legal"
+  ],
+  "programs": [],
+  "address": "1621 S Jackson St. Suite 202",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98144",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King",
+   "Pierce",
+   "Skagit",
+   "Thurston",
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 434-0948",
+  "url": "https://entrehermanos.org/immigration/",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "Free immigration clinics for the LGBTQ community, including LGBTQ+ asylum cases (detained and not detained), from Seattle's Latine LGBTQ+ organization. Phone consultations Tuesdays and Thursdays; call or book online. Offices in Seattle and Yakima.",
+  "attributes": {},
+  "modality": [
+   "phone",
+   "in_person"
+  ],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immigration_legal",
+     "quote": "Entre Hermanos offers free immigration clinics to our LGBTQ community.",
+     "url": "https://entrehermanos.org/immigration/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:26:09+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Entre Hermanos – Seattle's Latine LGBTQ+ Organization",
+     "url": "https://www.entrehermanos.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:26:11+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Entre+Hermanos+immigration+legal+clinics+%28Latine+LGBTQ%2B%2C+Seattle+and+Yakima%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Entre+Hermanos+immigration+legal+clinics+%28Latine+LGBTQ%2B%2C+Seattle+and+Yakima%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Entre+Hermanos+immigration+legal+clinics+%28Latine+LGBTQ%2B%2C+Seattle+and+Yakima%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://entrehermanos.org/immigration/",
+  "source_publisher": "Entre Hermanos",
+  "source_record_id": null,
+  "source_url": "https://entrehermanos.org/immigration/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from entrehermanos.org"
+ },
+ {
+  "id": "curated:395fa6a2c30e",
+  "name": "Yakima Neighborhood Health diabetes classes and Diabetes Prevention Program",
+  "org": "Yakima Neighborhood Health Services",
+  "sector": "nonprofit",
+  "service_tags": [
+   "diabetes_education"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Yakima",
+  "state": "WA",
+  "zip": null,
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 454-4143",
+  "url": "https://www.ynhs.org/programs/education",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": null,
+  "eligibility_notes": "Diabetes education and support group with a diabetes educator (\"A Healthier Me\" / \"Yo Más Saludable\"), in English and Spanish, free to Yakima Neighborhood Health patients. Also a free Diabetes Prevention Program (\"Setting the Pace\" / \"Marcando el Paso\") for people at risk of type 2 diabetes.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "diabetes_education",
+     "quote": "Yakima Neighborhood Health offers comprehensive care to our patients living with Diabetes.",
+     "url": "https://www.ynhs.org/programs/education",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:26:13+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "Groups are offered in English and Spanish, and are free to our YNHS patients.",
+     "url": "https://www.ynhs.org/programs/education",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:26:15+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Yakima+Neighborhood+Health+diabetes+classes+and+Diabetes+Prevention+Program+Yakima+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Yakima+Neighborhood+Health+diabetes+classes+and+Diabetes+Prevention+Program&find_loc=Yakima%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Yakima+Neighborhood+Health+diabetes+classes+and+Diabetes+Prevention+Program%22+Yakima"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ynhs.org/programs/education",
+  "source_publisher": "Yakima Neighborhood Health Services",
+  "source_record_id": null,
+  "source_url": "https://www.ynhs.org/programs/education",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ynhs.org"
+ },
+ {
+  "id": "curated:5d5e3e93542c",
+  "name": "Concern for Animals Pet Food Bank (Olympia, Elma, McCleary)",
+  "org": "Concern for Animals",
+  "sector": "nonprofit",
+  "service_tags": [
+   "pet_care"
+  ],
+  "programs": [],
+  "address": "1414 State Ave NE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98506",
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston",
+   "Mason",
+   "Lewis",
+   "Grays Harbor"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 456-8176",
+  "url": "https://www.concernforanimals.org/pet-food-bank",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free weekly pet food bank for pet owners in Thurston, Mason, Lewis or Grays Harbor counties who meet income limits. Call to sign up by Friday for the next week. Tuesdays at 1414 State Ave NE, Olympia; fourth Tuesday at Elma Senior Center and Eddie Biers Kitchen in McCleary. Also help with vet costs.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pet_care",
+     "quote": "Concern for Animals offers a free weekly pet food bank for qualified pet owners.",
+     "url": "https://www.concernforanimals.org/pet-food-bank",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T19:26:15+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Concern+for+Animals+Pet+Food+Bank+%28Olympia%2C+Elma%2C+McCleary%29+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Concern+for+Animals+Pet+Food+Bank+%28Olympia%2C+Elma%2C+McCleary%29&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Concern+for+Animals+Pet+Food+Bank+%28Olympia%2C+Elma%2C+McCleary%29%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.concernforanimals.org/pet-food-bank",
+  "source_publisher": "Concern for Animals",
+  "source_record_id": null,
+  "source_url": "https://www.concernforanimals.org/pet-food-bank",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from concernforanimals.org"
  }
 ]

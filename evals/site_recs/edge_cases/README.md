@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-193 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+206 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -59,8 +59,14 @@ Olympia and Ellensburg, ABCD dental in Seattle and Wenatchee, vaccines, child su
 place, baby supplies, pregnancy loss), city and fire district smoke alarm programs (Lakewood, Yakima, and Eatonville, which
 no program reaches, so no alarm program may appear), lead in Lake Stevens, pet food in Vancouver and Bremerton, home
 repair in Kent and Tacoma, rides in Omak and Davenport, parenting support in Friday Harbor and DVR jobs in Clarkston.
+
+EDGE-194 to 206 (round 8) cover counseling in ASL (SOUND, Tukwila), showers and laundry for someone without a steady
+place in Seattle (and none for someone housed: those sites are homeless-only), diabetes classes in Yakima in Spanish,
+PCAP for a parent who used alcohol or drugs (Tumwater, Spokane) and never without substance use, immigration legal help
+(Burien, Walla Walla), a computer and internet, pet food in Olympia, insulin costs on a job plan (the state $35 cap)
+and a free birth certificate for someone without a steady place. EDGE-64 (ASL, Central District) passes since round 8.
 Still known gaps: smoke alarms in Kent (EDGE-165), autistic adults near Capitol Hill, Wenatchee and Pullman, and the
-Dari, Marshallese, Mam, sign language, Tagalog, Arabic, Mixteco (Yakima), Punjabi and Pashto language checks.
+Dari, Marshallese, Mam, Tagalog, Arabic, Mixteco (Yakima), Punjabi and Pashto language checks.
 
 - Per-profile checks are in `personas_src.py` (`expect`): needs that must be met (or met directly), tags and
   programs that must not appear, and fit or language a pick must have.
