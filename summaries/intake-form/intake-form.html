@@ -1,0 +1,248 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Intake form</title><style>
+@page { size: Letter; margin: 0.6in 0.65in 0.7in; }
+* { box-sizing: border-box; }
+body { font-family: Inter, 'DejaVu Sans', sans-serif; color: #1d2433; font-size: 10.5pt; line-height: 1.38; margin: 0; }
+h1 { font-size: 22pt; margin: 0 0 2px; letter-spacing: -0.3px; }
+.sub { color: #5a6273; margin: 0 0 14px; font-size: 10.5pt; }
+h2 { font-size: 13.5pt; margin: 18px 0 8px; padding: 5px 10px; background: #26456e; color: #fff; border-radius: 4px;
+     break-after: avoid; }
+h3 { font-size: 11pt; margin: 12px 0 6px; color: #26456e; border-bottom: 1px solid #c9d3e3; padding-bottom: 2px;
+     break-after: avoid; }
+.intro { color: #444c5c; font-style: italic; margin: 0 0 8px; }
+.q { border: 1px solid #dde2ea; border-radius: 6px; padding: 7px 11px 7px; margin: 0 0 7px; break-inside: avoid; }
+.qhead { display: flex; gap: 9px; align-items: baseline; }
+.num { flex: none; min-width: 20px; height: 20px; border-radius: 10px; background: #e8eef7; color: #26456e;
+       font-weight: 700; font-size: 9pt; text-align: center; line-height: 20px; }
+.qtext { font-weight: 600; font-size: 11pt; }
+.pick { font-weight: 400; font-style: italic; color: #5a6273; font-size: 9.5pt; white-space: nowrap; }
+.tags { margin: 4px 0 5px 29px; }
+.tag { display: inline-block; font-size: 8pt; padding: 1px 7px; border-radius: 9px; margin-right: 5px; font-weight: 600; }
+.always { background: #e4f2e7; color: #23633a; }
+.when { background: #fff3dc; color: #7a5200; }
+.opt-tag { background: #ece6f7; color: #523a8a; }
+.nav { background: #e3eef9; color: #1f4f80; }
+.opts { margin: 0 0 4px 29px; display: grid; column-gap: 14px; row-gap: 1px; }
+.opts.c1 { grid-template-columns: 1fr; } .opts.c2 { grid-template-columns: 1fr 1fr; }
+.opts.c3 { grid-template-columns: 1fr 1fr 1fr; }
+.opt { font-size: 10pt; padding-left: 18px; text-indent: -18px; }
+.box { display: inline-block; width: 18px; text-indent: 0; font-size: 11pt; color: #26456e; }
+.soft { color: #6b7280; font-style: italic; }
+.blank { display: flex; align-items: flex-end; gap: 8px; margin: 3px 0 4px; }
+.blank .lbl { font-size: 9.5pt; color: #5a6273; min-width: 70px; }
+.blank .line { flex: none; width: 2.6in; border-bottom: 1px solid #8a93a3; height: 14px; }
+.why { margin-left: 29px; font-size: 8.8pt; color: #5a6273; }
+.why b { color: #444c5c; font-weight: 600; }
+.note { margin: 5px 0 0 29px; font-size: 8.8pt; background: #f4f6f9; border-left: 3px solid #26456e; padding: 3px 8px; }
+.box-panel { border: 1px solid #c9d3e3; background: #f7f9fc; border-radius: 6px; padding: 9px 13px; margin: 0 0 10px;
+             font-size: 9.6pt; break-inside: avoid; }
+.box-panel p { margin: 3px 0; } .box-panel ul { margin: 3px 0 0; padding-left: 18px; }
+.say { font-style: italic; }
+.legend span.tag { margin-right: 2px; }
+table { border-collapse: collapse; width: 100%; font-size: 8.3pt; }
+th, td { border: 1px solid #dde2ea; padding: 3px 6px; vertical-align: top; text-align: left; }
+th { background: #eef2f8; }
+tr { break-inside: avoid; }
+code { font-family: 'DejaVu Sans Mono', monospace; font-size: 8pt; }
+.appendix { break-before: page; }
+.appendix h2 { margin-top: 0; }
+.small { font-size: 9pt; color: #5a6273; }
+</style></head><body>
+<h1>Perinatal benefits navigator: intake form</h1>
+<p class="sub">Washington State. What a navigator asks a pregnant or postpartum client. Survey v3.0, as of 2026-12-05. 33 questions.</p>
+<div class="box-panel legend">
+  <p><b>How to read this form.</b> Questions are in the order a navigator asks them, read aloud or filled in on a phone.
+  The client can skip <b>any</b> question; most also offer <span class="soft">Prefer not to answer</span>.
+  A skipped, “Not sure” or “Prefer not to answer” answer is treated as missing information, never as “no”.</p>
+  <p><span class="tag always">Always asked</span> asked of everyone.
+  <span class="tag when">Ask: …</span> asked only in that situation; many are asked only when the answer could change a result.
+  <span class="tag opt-tag">Optional</span> the client chooses whether to answer.
+  <span class="tag nav">Navigator fills in</span> not read aloud.</p>
+  <p><b>Used for</b> says whether an answer decides eligibility or only changes the order of the results.
+  Eligibility is decided by fixed rules, never by AI.</p>
+</div>
+<div class="box-panel">
+  <p><b>Opening (read aloud):</b> <span class="say">“I&#x27;m going to ask some questions to find programs that can help you and your family. It takes about 10 minutes. You can skip any question. Your answers are private and are only used to find help. We can update them any time your situation changes.”</span></p>
+  <p class="small"><b>Navigator note:</b> Ask permission before starting. If the client seems upset, pause and offer to continue later.</p>
+</div>
+<section><h2>Language</h2><div class="q">
+  <div class="qhead"><span class="num">1</span><div class="qtext">What language would you like to use today? </div></div>
+  <div class="tags"><span class="tag always">Always asked</span></div>
+  <div class="opts c3"><div class="opt"><span class="box">☐</span>English</div><div class="opt"><span class="box">☐</span>Spanish</div><div class="opt"><span class="box">☐</span>Vietnamese</div><div class="opt"><span class="box">☐</span>Russian</div><div class="opt"><span class="box">☐</span>Ukrainian</div><div class="opt"><span class="box">☐</span>Somali</div><div class="opt"><span class="box">☐</span>Chinese</div><div class="opt"><span class="box">☐</span>Tagalog</div><div class="opt"><span class="box">☐</span>Marshallese</div><div class="opt"><span class="box">☐</span>Other</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> So we can get you an interpreter at no cost.</div><div class="why"><b>Used for:</b> Getting an interpreter only</div>
+</div></section><section><h2>What you&#x27;d like help with</h2><div class="q">
+  <div class="qhead"><span class="num">2</span><div class="qtext">What would you like help with today? Pick as many as you want. <span class="pick">Pick all that apply</span></div></div>
+  <div class="tags"><span class="tag always">Always asked</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Food</div><div class="opt"><span class="box">☐</span>A safe place to live</div><div class="opt"><span class="box">☐</span>Health insurance</div><div class="opt"><span class="box">☐</span>Money for bills</div><div class="opt"><span class="box">☐</span>Child care</div><div class="opt"><span class="box">☐</span>Rides (to appointments, work or errands)</div><div class="opt"><span class="box">☐</span>Diapers and baby supplies</div><div class="opt"><span class="box">☐</span>Heat or electric bills</div><div class="opt"><span class="box">☐</span>Phone or internet</div><div class="opt"><span class="box">☐</span>Feeling stressed, sad or worried</div><div class="opt"><span class="box">☐</span>Time off work for the baby</div><div class="opt"><span class="box">☐</span>Support during pregnancy or with a new baby</div><div class="opt"><span class="box">☐</span>My child&#x27;s health needs</div><div class="opt"><span class="box">☐</span>Disability support (for me or my child)</div><div class="opt"><span class="box">☐</span>Feeling lonely or want to meet other parents</div><div class="opt"><span class="box">☐</span>Caring for a family member (caregiver support)</div><div class="opt"><span class="box">☐</span>Pet food or vet care</div><div class="opt"><span class="box">☐</span>Finding a job or job training</div><div class="opt"><span class="box">☐</span>GED, school or English classes</div><div class="opt"><span class="box">☐</span>Trouble paying for basics, budgeting or free tax help</div><div class="opt"><span class="box">☐</span>Legal help</div><div class="opt"><span class="box">☐</span>Clothing or household items</div><div class="opt"><span class="box">☐</span>Repairs or safety problems at home</div><div class="opt"><span class="box">☐</span>Paying for prescriptions</div><div class="opt"><span class="box">☐</span>Dental care</div><div class="opt"><span class="box">☐</span>Birth control or family planning</div><div class="opt"><span class="box">☐</span>Quitting smoking or vaping</div><div class="opt"><span class="box">☐</span>Vaccines</div><div class="opt"><span class="box">☐</span>Child support</div><div class="opt"><span class="box">☐</span>Getting an ID</div><div class="opt"><span class="box">☐</span>Car seat</div><div class="opt"><span class="box">☐</span>Breast pump</div><div class="opt soft"><span class="box">☐</span>Nothing right now</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> So we show you the help you asked for first.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div><div class="note"><b>Navigator note:</b> &#x27;Nothing right now&#x27; is a real answer, not missing info, and is different from &#x27;Prefer not to answer&#x27;. It can&#x27;t be picked together with other needs.</div>
+</div></section><section><h2>Pregnancy and baby</h2><div class="q">
+  <div class="qhead"><span class="num">3</span><div class="qtext">Are you pregnant now, or have you been pregnant in the last year? </div></div>
+  <div class="tags"><span class="tag always">Always asked</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>I&#x27;m pregnant now</div><div class="opt"><span class="box">☐</span>I had a baby in the last year</div><div class="opt"><span class="box">☐</span>My pregnancy ended in the last year, without a birth</div><div class="opt"><span class="box">☐</span>No</div><div class="opt soft"><span class="box">☐</span>Not sure</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> Many programs are for pregnancy and the year after.</div><div class="why"><b>Used for:</b> Eligibility</div><div class="note"><b>Navigator note:</b> Pregnancy loss: say &#x27;I&#x27;m sorry for your loss.&#x27; Coverage after a pregnancy ends still applies. Don&#x27;t ask about the reason.</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">4</span><div class="qtext">When is your baby due? A month is fine. </div></div>
+  <div class="tags"><span class="tag when">Ask: If pregnant now</span></div>
+  <div class="opts c1"><div class="opt blank"><span class="lbl">Date</span><span class="line"></span></div><div class="opt soft"><span class="box">☐</span>Not sure</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> Some programs have deadlines tied to your due date.</div><div class="why"><b>Used for:</b> Eligibility, follow-up dates</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">5</span><div class="qtext">What is your baby&#x27;s birth date? </div></div>
+  <div class="tags"><span class="tag when">Ask: If they had a baby in the last year</span></div>
+  <div class="opts c1"><div class="opt blank"><span class="lbl">Date</span><span class="line"></span></div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> Some help lasts for the baby&#x27;s first year.</div><div class="why"><b>Used for:</b> Eligibility, follow-up dates</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">6</span><div class="qtext">Are you expecting one baby, or twins or more? </div></div>
+  <div class="tags"><span class="tag when">Ask: If pregnant, and only when it could change a result</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>One</div><div class="opt"><span class="box">☐</span>Twins or more</div><div class="opt soft"><span class="box">☐</span>Not sure</div></div>
+  <div class="why"><b>Why we ask:</b> It can change income limits.</div><div class="why"><b>Used for:</b> Eligibility (rarely)</div>
+</div></section><section><h2>Your household</h2><div class="q">
+  <div class="qhead"><span class="num">7</span><div class="qtext">How many adults live with you and share money or food, counting you? </div></div>
+  <div class="tags"><span class="tag always">Always asked</span></div>
+  <div class="opts c1"><div class="opt blank"><span class="lbl">Number</span><span class="line"></span></div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> Programs count your household in different ways. We do the math for you.</div><div class="why"><b>Used for:</b> Eligibility</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">8</span><div class="qtext">How old are the children who live with you? Don&#x27;t count a baby you&#x27;re expecting. </div></div>
+  <div class="tags"><span class="tag always">Always asked</span></div>
+  <div class="opts c1"><div class="opt blank"><span class="lbl">Ages</span><span class="line"></span></div><div class="opt"><span class="box">☐</span>None</div><div class="opt soft"><span class="box">☐</span>Not sure</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> Some help is for children of certain ages.</div><div class="why"><b>Used for:</b> Eligibility</div>
+</div></section><section><h2>Money</h2><div class="q">
+  <div class="qhead"><span class="num">9</span><div class="qtext">About how much money does your household get each month, before taxes? Count pay from work and any other money, like child support or disability pay. </div></div>
+  <div class="tags"><span class="tag always">Always asked</span></div>
+  <div class="opts c1"><div class="opt blank"><span class="lbl">$ per month</span><span class="line"></span></div><div class="opt soft"><span class="box">☐</span>Not sure</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> Most programs have income limits. A close guess is OK.</div><div class="why"><b>Used for:</b> Eligibility</div><div class="note"><b>Navigator note:</b> One number for everyone in the home: pay from work plus other money (child support, unemployment, SSI or disability, Social Security, cash help). Food benefits don&#x27;t count. If the answer is close to a limit (the tool shows this), double-check it with the client.</div>
+</div></section><section><h2>Home and getting around</h2><div class="q">
+  <div class="qhead"><span class="num">10</span><div class="qtext">Which best describes where you&#x27;re staying now? </div></div>
+  <div class="tags"><span class="tag always">Always asked</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>My own place (I rent or own)</div><div class="opt"><span class="box">☐</span>My own place, but I&#x27;m worried about losing it</div><div class="opt"><span class="box">☐</span>With family or friends because I can&#x27;t afford my own place</div><div class="opt"><span class="box">☐</span>A shelter</div><div class="opt"><span class="box">☐</span>A hotel or motel</div><div class="opt"><span class="box">☐</span>No steady place (car, outside, moving around)</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> Some programs give priority to families without a stable home, including families staying with others.</div><div class="why"><b>Used for:</b> Eligibility (Early Head Start priority, free child care) and order of results</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">11</span><div class="qtext">ZIP code and county </div></div>
+  <div class="tags"><span class="tag nav">Navigator fills in</span></div>
+  <div class="opts c1"><div class="opt blank"><span class="lbl">ZIP code</span><span class="line"></span></div><div class="opt blank"><span class="lbl">County</span><span class="line"></span></div></div>
+  <div class="why"><b>Why we ask:</b> So we can show places near the client and county programs.</div><div class="why"><b>Used for:</b> Which places are shown, and county programs</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">12</span><div class="qtext">How do you usually get around? By car, by bus or train, or neither? </div></div>
+  <div class="tags"><span class="tag always">Always asked</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Car</div><div class="opt"><span class="box">☐</span>Transit (bus or train)</div><div class="opt"><span class="box">☐</span>None (I walk or get rides)</div></div>
+  <div class="why"><b>Why we ask:</b> So we show places you can get to. If you have no car or bus, we also show help with rides.</div><div class="why"><b>Used for:</b> Order of results only (how far a place can be; none adds help with rides)</div>
+</div></section><section><h2>Social needs</h2><p class="intro">These questions help us put the right help first. They never change what you qualify for.</p><div class="q">
+  <div class="qhead"><span class="num">13</span><div class="qtext">How hard is it for you to pay for the very basics like food, housing, medical care, and heating? Would you say it is very hard, somewhat hard, or not hard at all? </div></div>
+  <div class="tags"><span class="tag when">Ask: Skip if they already picked “Money for bills”</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Very hard</div><div class="opt"><span class="box">☐</span>Somewhat hard</div><div class="opt"><span class="box">☐</span>Not hard at all</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> So we can show help with money and bills first.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">14</span><div class="qtext">In the last 12 months, did you worry that your food would run out before you got money to buy more? Was that often true, sometimes true, or never true? </div></div>
+  <div class="tags"><span class="tag when">Ask: Skip if they already picked “Food”</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Often true</div><div class="opt"><span class="box">☐</span>Sometimes true</div><div class="opt"><span class="box">☐</span>Never true</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> So we can point you to food help first.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">15</span><div class="qtext">In the last 12 months, did the food you bought run out, and you didn&#x27;t have money to get more? Was that often true, sometimes true, or never true? </div></div>
+  <div class="tags"><span class="tag when">Ask: Skip if they picked “Food”, or if the last answer was often or sometimes true</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Often true</div><div class="opt"><span class="box">☐</span>Sometimes true</div><div class="opt"><span class="box">☐</span>Never true</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> So we can point you to food help first.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">16</span><div class="qtext">In the last 12 months, was there a time you could not pay your rent or mortgage on time? </div></div>
+  <div class="tags"><span class="tag when">Ask: If they have their own place, and didn’t pick “A safe place to live”</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Yes</div><div class="opt"><span class="box">☐</span>No</div><div class="opt"><span class="box">☐</span>I don&#x27;t pay rent or a mortgage</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> Some programs help with back rent and can stop an eviction.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">17</span><div class="qtext">Think about the place you live. Do you have problems with any of the following? Pick all that apply. <span class="pick">Pick all that apply</span></div></div>
+  <div class="tags"><span class="tag when">Ask: Not asked if they are in a shelter or have no steady place</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Pests such as bugs, ants, or mice</div><div class="opt"><span class="box">☐</span>Mold</div><div class="opt"><span class="box">☐</span>Lead paint or pipes</div><div class="opt"><span class="box">☐</span>Lack of heat</div><div class="opt"><span class="box">☐</span>Oven or stove not working</div><div class="opt"><span class="box">☐</span>Smoke detectors missing or not working</div><div class="opt"><span class="box">☐</span>Water leaks</div><div class="opt soft"><span class="box">☐</span>None of the above</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> Some programs fix homes for free, and lead or no heat can harm a baby.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div><div class="note"><b>Navigator note:</b> If lead is picked and there is a child under 6 or a pregnancy, mention that a doctor can order a blood lead test.</div>
+</div></section><section><h2>Health coverage, benefits and work</h2><div class="q">
+  <div class="qhead"><span class="num">18</span><div class="qtext">Do you or anyone in your home get any of these now? <span class="pick">Pick all that apply</span></div></div>
+  <div class="tags"><span class="tag when">Ask: Only when it could change a result</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Apple Health (Medicaid)</div><div class="opt"><span class="box">☐</span>Basic Food (EBT)</div><div class="opt"><span class="box">☐</span>WIC</div><div class="opt"><span class="box">☐</span>TANF cash</div><div class="opt"><span class="box">☐</span>SSI</div><div class="opt"><span class="box">☐</span>Public housing or Section 8</div><div class="opt"><span class="box">☐</span>None</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> If you already get one, you may qualify for others faster.</div><div class="why"><b>Used for:</b> Eligibility</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">19</span><div class="qtext">What health insurance do you have now? </div></div>
+  <div class="tags"><span class="tag when">Ask: Only when it could change a result</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Apple Health (Medicaid)</div><div class="opt"><span class="box">☐</span>Through a job or bought myself</div><div class="opt"><span class="box">☐</span>Other</div><div class="opt"><span class="box">☐</span>None</div><div class="opt soft"><span class="box">☐</span>Not sure</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> To see if you can get coverage or extra services.</div><div class="why"><b>Used for:</b> Eligibility</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">20</span><div class="qtext">Are you working or in school right now? </div></div>
+  <div class="tags"><span class="tag always">Always asked</span></div>
+  <div class="opts c3"><div class="opt"><span class="box">☐</span>Full time</div><div class="opt"><span class="box">☐</span>Part time</div><div class="opt"><span class="box">☐</span>More than one job</div><div class="opt"><span class="box">☐</span>Self-employed</div><div class="opt"><span class="box">☐</span>In school</div><div class="opt"><span class="box">☐</span>Not working right now</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> For paid leave and child care help.</div><div class="why"><b>Used for:</b> Eligibility</div>
+</div></section><section><h2>Health</h2><div class="q">
+  <div class="qhead"><span class="num">21</span><div class="qtext">Do any of your kids have a health problem or disability that needs extra care? </div></div>
+  <div class="tags"><span class="tag when">Ask: If they have children or a baby</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Yes</div><div class="opt"><span class="box">☐</span>No</div><div class="opt soft"><span class="box">☐</span>Not sure</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> There are local coordinators who help families with this, at no cost.</div><div class="why"><b>Used for:</b> Eligibility (care coordination for children) and order</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">22</span><div class="qtext">Are you breastfeeding or giving breast milk? </div></div>
+  <div class="tags"><span class="tag when">Ask: If they had a baby in the last year, and only when it could change a result</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Yes</div><div class="opt"><span class="box">☐</span>No</div><div class="opt soft"><span class="box">☐</span>Not sure</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> WIC can support you longer if you are.</div><div class="why"><b>Used for:</b> Eligibility (rarely)</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">23</span><div class="qtext">Is this your first baby? </div></div>
+  <div class="tags"><span class="tag when">Ask: Only when it could change a result</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Yes</div><div class="opt"><span class="box">☐</span>No</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> Some home-visit programs are for first-time parents.</div><div class="why"><b>Used for:</b> Eligibility</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">24</span><div class="qtext">Do any of these apply to you? You can skip this. <span class="pick">Pick all that apply</span></div></div>
+  <div class="tags"><span class="tag opt-tag">Optional</span><span class="tag when">Ask: Only when it could change a result</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>High blood pressure</div><div class="opt"><span class="box">☐</span>Diabetes</div><div class="opt"><span class="box">☐</span>A high-risk pregnancy</div><div class="opt"><span class="box">☐</span>Feeling depressed or anxious</div><div class="opt"><span class="box">☐</span>Help with alcohol or drugs</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> To connect you with support that fits.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div><div class="note"><b>Navigator note:</b> Don&#x27;t ask about violence at home in front of others. If the client raises safety, use your agency&#x27;s safety protocol.</div>
+</div></section><section><h2>About you</h2><div class="q">
+  <div class="qhead"><span class="num">25</span><div class="qtext">How old are you? </div></div>
+  <div class="tags"><span class="tag when">Ask: Only when it could change a result</span></div>
+  <div class="opts c1"><div class="opt blank"><span class="lbl">Number</span><span class="line"></span></div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> Rules can be different for people under 18.</div><div class="why"><b>Used for:</b> Flags rules that differ for people under 18</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">26</span><div class="qtext">Do you live with a parent or guardian? </div></div>
+  <div class="tags"><span class="tag when">Ask: If under 18</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Yes</div><div class="opt"><span class="box">☐</span>No</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> It changes whose income counts.</div><div class="why"><b>Used for:</b> Eligibility (whose income counts)</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">27</span><div class="qtext">This last one is optional. Some programs ask about immigration status. Apple Health for pregnancy, WIC and many others do not. Would you like to tell us your status? </div></div>
+  <div class="tags"><span class="tag opt-tag">Optional</span><span class="tag when">Ask: Only when it could change a result. Always asked last</span></div>
+  <div class="opts c3"><div class="opt"><span class="box">☐</span>U.S. citizen</div><div class="opt"><span class="box">☐</span>Green card 5+ years</div><div class="opt"><span class="box">☐</span>Green card under 5 years</div><div class="opt"><span class="box">☐</span>Refugee or asylee</div><div class="opt"><span class="box">☐</span>Other lawful status</div><div class="opt"><span class="box">☐</span>DACA</div><div class="opt"><span class="box">☐</span>Undocumented</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> It matters only for Basic Food and cash help. We never share it.</div><div class="why"><b>Used for:</b> Eligibility for Basic Food and cash help only</div>
+</div></section><section><h2>How you want help</h2><div class="q">
+  <div class="qhead"><span class="num">28</span><div class="qtext">How would you like to get help with this? </div></div>
+  <div class="tags"><span class="tag when">Ask: Unless they picked “Nothing right now”</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>I&#x27;d like someone to call me</div><div class="opt"><span class="box">☐</span>Text me the next steps</div><div class="opt"><span class="box">☐</span>I&#x27;ll call the places myself</div><div class="opt"><span class="box">☐</span>I&#x27;ll look online myself</div><div class="opt soft"><span class="box">☐</span>Prefer not to answer</div></div>
+  <div class="why"><b>Why we ask:</b> So we follow up the way that works for you.</div><div class="why"><b>Used for:</b> Follow-up only</div><div class="note"><b>Navigator note:</b> Ask for a phone number only in a real deployment. This project stores no real contact details.</div>
+</div></section><section><h2>Optional: what makes a program a good fit</h2><p class="intro">All optional. None of these change what the client qualifies for; they only move good fits up the list.</p><div class="q">
+  <div class="qhead"><span class="num">29</span><div class="qtext">Is there anything that would make a place feel safe or right for you? For example: faith-based or not, food needs, or keeping your address private. </div></div>
+  <div class="tags"><span class="tag opt-tag">Optional</span></div>
+  <div class="opts c1"><div class="opt blank"><span class="lbl">Write in</span><span class="line"></span></div><div class="opt soft"><span class="box">☐</span>Skip</div></div>
+  <div class="why"><b>Why we ask:</b> To sort programs. It never changes what you qualify for.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div>
+</div><h3>Identity-matched care preferences</h3><div class="q">
+  <div class="qhead"><span class="num">30</span><div class="qtext">Would you like a place with LGBTQ-friendly staff? Is that a must, nice to have, or no preference? </div></div>
+  <div class="tags"><span class="tag opt-tag">Optional</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Must have</div><div class="opt"><span class="box">☐</span>Would like</div><div class="opt soft"><span class="box">☐</span>No preference</div></div>
+  <div class="why"><b>Why we ask:</b> Some places say they welcome LGBTQ+ families. This only moves them up your list.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">31</span><div class="qtext">Would you like services for a specific community? You can pick more than one, or skip. <span class="pick">Pick all that apply</span></div></div>
+  <div class="tags"><span class="tag opt-tag">Optional</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Black or African American</div><div class="opt"><span class="box">☐</span>African immigrant or refugee</div><div class="opt"><span class="box">☐</span>Ethiopian</div><div class="opt"><span class="box">☐</span>Eritrean</div><div class="opt"><span class="box">☐</span>Somali</div><div class="opt"><span class="box">☐</span>Latino/a/x or Hispanic</div><div class="opt"><span class="box">☐</span>Indigenous from Mexico or Central America (e.g. Mam, Mixteco)</div><div class="opt"><span class="box">☐</span>American Indian or Alaska Native</div><div class="opt"><span class="box">☐</span>Asian or Asian American</div><div class="opt"><span class="box">☐</span>Chinese</div><div class="opt"><span class="box">☐</span>Filipino/a/x</div><div class="opt"><span class="box">☐</span>Korean</div><div class="opt"><span class="box">☐</span>Vietnamese</div><div class="opt"><span class="box">☐</span>South Asian (e.g. Punjabi)</div><div class="opt"><span class="box">☐</span>Native Hawaiian or Pacific Islander</div><div class="opt"><span class="box">☐</span>Marshallese</div><div class="opt"><span class="box">☐</span>Middle Eastern or North African</div><div class="opt"><span class="box">☐</span>Afghan</div><div class="opt"><span class="box">☐</span>Immigrant or refugee (any country)</div><div class="opt"><span class="box">☐</span>Deaf or hard of hearing</div><div class="opt soft"><span class="box">☐</span>Skip</div></div>
+  <div class="why"><b>Why we ask:</b> Some programs are run for a particular community. This only moves those programs up your list. It never changes what you qualify for, and we never guess it.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">32</span><div class="qtext">Do you have a disability, or are you neurodivergent? This is optional. You can pick more than one, or skip. <span class="pick">Pick all that apply</span></div></div>
+  <div class="tags"><span class="tag opt-tag">Optional</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Autistic or neurodivergent (e.g. ADHD)</div><div class="opt"><span class="box">☐</span>Deaf, hard of hearing or DeafBlind</div><div class="opt"><span class="box">☐</span>Blind or low vision</div><div class="opt"><span class="box">☐</span>Physical or mobility disability</div><div class="opt"><span class="box">☐</span>Intellectual or developmental disability</div><div class="opt"><span class="box">☐</span>Mental health condition</div><div class="opt"><span class="box">☐</span>Brain injury</div><div class="opt"><span class="box">☐</span>Chronic illness or chronic pain</div><div class="opt"><span class="box">☐</span>Another disability</div><div class="opt"><span class="box">☐</span>No</div><div class="opt soft"><span class="box">☐</span>Skip</div></div>
+  <div class="why"><b>Why we ask:</b> Some programs are run by and for disabled people, and some are for one kind of disability. This only moves those programs up your list and adds disability services. It never changes what you qualify for, and we never guess it.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div>
+</div><div class="q">
+  <div class="qhead"><span class="num">33</span><div class="qtext">What is the easiest way for you to reach a service: a phone call, text or online, or in person? <span class="pick">Pick all that apply</span></div></div>
+  <div class="tags"><span class="tag opt-tag">Optional</span></div>
+  <div class="opts c2"><div class="opt"><span class="box">☐</span>Phone call</div><div class="opt"><span class="box">☐</span>Text, email or online</div><div class="opt"><span class="box">☐</span>In person</div><div class="opt soft"><span class="box">☐</span>Skip</div></div>
+  <div class="why"><b>Why we ask:</b> Some people would rather not make phone calls. We move services you can reach your way up the list.</div><div class="why"><b>Used for:</b> Order of results only, never eligibility</div>
+</div></section>
+<div class="box-panel">
+  <p><b>Closing (read aloud):</b> <span class="say">“Thank you. Here are the top next steps for you. I can text them to you with the official websites, so you know they&#x27;re real. I&#x27;ll check in with you on the dates we set.”</span></p>
+</div>
+<div class="appendix">
+<h2>Appendix: field codes</h2>
+<p class="small">For engineers and for matching against other forms. Each question number maps to the field name the tool
+stores and the values it can take. The contract is <code>docs/intake-fields.md</code>; the question wording is
+<code>evals/persona_experiment/v3/survey_v3.json</code>. Synthetic data only: no real client answers are stored.</p>
+<table><tr><th>#</th><th>Field</th><th>Stored values</th></tr><tr><td>1</td><td><code>language</code></td><td>language name as written (English, Spanish, ...)</td></tr><tr><td>2</td><td><code>help_wanted</code></td><td>food, housing, health_insurance, bills, child_care, rides, baby_supplies, utilities, phone_internet, emotional_support, time_off_work, pregnancy_baby_support, child_health_needs, disability_support, social_connection, caregiver_support, pet_care, employment, education, financial_strain, legal_help, clothing_household, home_repair_safety, medications, dental, family_planning, quit_tobacco, immunizations, child_support, id_documents, car_seat, breast_pump, none_right_now, declined</td></tr><tr><td>3</td><td><code>pregnancy_status</code></td><td>pregnant, postpartum, pregnancy_ended_no_birth, not_pregnant, not_sure, declined</td></tr><tr><td>4</td><td><code>due_date</code></td><td>date (YYYY-MM-DD), not_sure, declined</td></tr><tr><td>5</td><td><code>birth_date</code></td><td>date (YYYY-MM-DD), declined</td></tr><tr><td>6</td><td><code>expected_babies</code></td><td>one, twins_or_more, not_sure</td></tr><tr><td>7</td><td><code>adults_in_household</code></td><td>number, declined</td></tr><tr><td>8</td><td><code>children_ages</code></td><td>list of ages in years, none, not_sure, declined</td></tr><tr><td>9</td><td><code>household_income_monthly</code></td><td>dollars per month, not_sure, declined</td></tr><tr><td>10</td><td><code>housing_status</code></td><td>stable, at_risk, doubled_up, shelter, hotel_motel, no_steady_place, declined</td></tr><tr><td>11</td><td><code>zip, county</code></td><td>zip, county (text)</td></tr><tr><td>12</td><td><code>transport</code></td><td>car, public_transit, none</td></tr><tr><td>13</td><td><code>financial_strain</code></td><td>very_hard, somewhat_hard, not_hard, declined</td></tr><tr><td>14</td><td><code>hvs_worried_food</code></td><td>often, sometimes, never, declined</td></tr><tr><td>15</td><td><code>hvs_food_ran_out</code></td><td>often, sometimes, never, declined</td></tr><tr><td>16</td><td><code>rent_late_12mo</code></td><td>yes, no, not_applicable, declined</td></tr><tr><td>17</td><td><code>home_problems</code></td><td>pests, mold, lead, no_heat, stove, smoke_alarm, water_leaks, none, declined</td></tr><tr><td>18</td><td><code>current_benefits</code></td><td>apple_health, basic_food, wic, tanf, ssi, public_housing, none, declined</td></tr><tr><td>19</td><td><code>insurance</code></td><td>medicaid, private, other, none, not_sure, declined</td></tr><tr><td>20</td><td><code>employment</code></td><td>full_time, part_time, multiple_jobs, self_employed, in_school, not_working, declined</td></tr><tr><td>21</td><td><code>child_special_health_needs</code></td><td>yes, no, not_sure, declined</td></tr><tr><td>22</td><td><code>breastfeeding</code></td><td>yes, no, not_sure, declined</td></tr><tr><td>23</td><td><code>first_pregnancy</code></td><td>yes, no, declined</td></tr><tr><td>24</td><td><code>risk_factors</code></td><td>high_blood_pressure, diabetes, high_risk_pregnancy, depression_anxiety, substance_use, declined</td></tr><tr><td>25</td><td><code>age</code></td><td>number, declined</td></tr><tr><td>26</td><td><code>minor_lives_with_parents</code></td><td>yes, no, declined</td></tr><tr><td>27</td><td><code>immigration_status</code></td><td>us_citizen, lpr_5yr_plus, lpr_under_5yr, refugee_asylee, other_lawfully_present, daca, undocumented, declined</td></tr><tr><td>28</td><td><code>followup_preference</code></td><td>navigator_call, text, client_calls, self_serve_online, declined</td></tr><tr><td>29</td><td><code>religion, diet, safety</code></td><td>religion, diet, safety (free text)</td></tr><tr><td>30</td><td><code>lgbtq_affirming</code></td><td>required, preferred, no_preference</td></tr><tr><td>31</td><td><code>community</code></td><td>black, african, ethiopian, eritrean, somali, latino, indigenous_latin_american, american_indian_alaska_native, asian, chinese, filipino, korean, vietnamese, south_asian, pacific_islander, marshallese, middle_eastern_north_african, afghan, immigrant_refugee, deaf, declined</td></tr><tr><td>32</td><td><code>disability</code></td><td>autistic, deaf, blind_low_vision, physical, intellectual_developmental, mental_health, brain_injury, chronic_illness, other, none, declined</td></tr><tr><td>33</td><td><code>contact_preference</code></td><td>call, text_or_online, in_person</td></tr></table>
+<p class="small" style="margin-top:8px"><b>Not asked, worked out by the tool:</b> <code>household_size</code>
+(adults + children + babies expected), weeks pregnant (from the due date), time since birth (from the birth date),
+<code>state</code> (Washington).</p>
+<p class="small"><b>Social needs screening items</b> are cited as required: Hunger Vital Sign (Hager et al., Pediatrics 2010),
+adapted to first person; AHC HRSN financial strain and housing quality items, used as published under CMS’s citation terms.</p>
+</div>
+</body></html>
