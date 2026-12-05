@@ -313,3 +313,21 @@ J.update({
  ("AMB-08", "Tri Cities CH-Pasco"): (2, 2, "food", "WIC clinic; pregnant, on Apple Health"),
  ("AMB-11", "CVCH New Path"): (2, 2, "child_health", "freestanding health centre; paediatric care and referrals for Down syndrome"),
 })
+
+# v5: after PR 20 (head 72e5aa0; +303 records led by pregnancy/parenting support). Judged from case facts and the
+# record's own eligibility notes.
+J.update({
+ ("AMB-02", "Castevale Center"): (2, 2, "childcare", "Head Start site; 4-year-old, under 100% FPL"),
+ ("AMB-03", "Yakima Valley Farm Workers Clinic - Unify Community Health, Northeast Community Center"): (1, 1, "", "same clinic as slot 1 (its First Steps listing); MSS needs Apple Health first; not asked"),
+ ("AMB-05", "Rainbow Center"): (2, 2, "emotional_support", "LGBTQ+ centre with support groups; client asked for affirming care; not perinatal-specific"),
+ ("AMB-07", "De Novo Services"): (1, 2, "", "First Steps MSS/ICM provider; on Apple Health with a baby under 1; not coverage help, not asked"),
+ ("AMB-09", "Sea Mar Community Health Centers – Bellingham Clinic"): (2, 1, "health_coverage;pregnancy_and_parenting_support", "health centre with enrollment help and First Steps MSS; MSS needs Apple Health, which she likely qualifies for"),
+ ("AMB-09", "Brigid Collins Parenting Academy"): (2, 1, "pregnancy_and_parenting_support", "parenting programs; free baby groups start after birth"),
+ ("AMB-14", "PREPARES (Catholic Charities Eastern Washington)"): (1, 0, "", "serves pregnancy to the child's 5th birthday; her pregnancy ended and her children are 8 to 15"),
+ ("AMB-16", "Parent Trust Family Help Line"): (2, 2, "pregnancy_and_parenting_support", "free statewide parenting coach line"),
+ ("AMB-18", "FamilyWorks Family Resource Center diaper bank"): (2, 1, "pregnancy_and_parenting_support", "family resource centre with parenting classes and playgroups; diapers from the 8th month"),
+ ("AMB-19", "Community Services of Moses Lake"): (2, 2, "food", "food bank; no health coverage help"),
+ ("AMB-20", "Mama Moves Kitsap"): (2, 2, "emotional_support", "nurse-led postpartum group for parents of babies"),
+ ("AMB-22", "Port Angeles Food Bank"): (2, 2, "food", ""),
+ ("AMB-26", "South King County Food Coalition"): (2, 1, "food", "coalition of South King food banks, 10.8 km; refers to member pantries"),
+})

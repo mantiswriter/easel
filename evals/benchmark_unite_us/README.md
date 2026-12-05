@@ -191,6 +191,38 @@ Still open:
 - An earlier PR 18 head had two wrong picks (a mutual-aid group as housing for AMB-25, a middle school clinic for
   an infant in AMB-11); both are fixed at 9142266.
 
+## v5: after PR 20 (2026-12-05)
+
+PR 20 (other data thread, head 72e5aa0, includes PR 18) adds 303 records led by pregnancy and parenting support
+(First Steps MSS/ICM providers, DCYF home visiting, community action agencies, county food lead agencies, diaper
+banks, perinatal mental health, legal aid, transit fare help) and changes the recommender (Migrant & Seasonal Head
+Start never recommended, First Steps/NFP only when eligible, out-of-area remote services dropped). 13 new items are
+judged at the end of `judgments.py`, using each record's own eligibility notes. Files: `*_v5.*`.
+
+| Ours | v4 (PR 18) | v5 (PR 20) | Unite Us as-is | Unite Us navigator-picked |
+|---|---|---|---|---|
+| Core fit per slot (/10) | 8.13 | 8.10 | 6.40 | 6.87 |
+| Asked needs covered | 86% | 86% | 52% | 83% |
+| Cases with every asked need covered | 17 | **18** | 6 | 16 |
+| Items that directly match an asked need | 71% | **73%** | 42% | 88% |
+| Items the person clearly can't use | 3% | 3% | 41% | 3% |
+| Location fit (/2) | 1.60 | 1.63 | 1.23 | 1.22 |
+| Contact details shown (/2) | 1.27 | 1.22 | 1.37 | 1.45 |
+| Case wins / ties / losses vs navigator-picked | 16 / 2 / 8 | **17 / 1 / 8** | | |
+| Case wins / ties / losses vs Unite Us as-is | 23 / 1 / 2 | 23 / 1 / 2 | | |
+
+Gains: AMB-09, AMB-16 and AMB-18 now get a real parenting-support pick (Sea Mar First Steps and Brigid Collins,
+Parent Trust's help line, FamilyWorks), and AMB-20 gets a nurse-led postpartum group.
+
+Losses that cancel most of it (reported to the recommender's owner):
+
+- **County food lead agencies and First Steps providers are tagged as meeting health coverage.** A Port Angeles
+  food bank then took AMB-22's third slot as a third food site, pushing out Lifeline (phone/internet asked), and
+  a First Steps provider pushed Lifeline out of AMB-07 too. AMB-03's third slot is the same clinic as slot 1 under
+  its First Steps listing.
+- **AMB-14** (pregnancy ended, children 8 to 15) gets PREPARES, which serves pregnancy to a child's 5th birthday,
+  in place of the Perinatal Support warm line; she loses emotional support.
+
 ## Caveats (read before quoting the numbers)
 
 - **One rater, not blind.** Need match and eligibility were judged by Claude, the same session that ran the
