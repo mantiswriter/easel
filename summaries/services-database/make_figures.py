@@ -46,14 +46,14 @@ h = rows("headline")[0]
 os.makedirs(OUT, exist_ok=True)
 
 nd = rows("needs")
-hbar([r["need"] for r in nd], [[r["main"] for r in nd], [r["added_by_pr29"] for r in nd]], [BLUE, ORANGE],
-     "Child care dominates; paid leave and phone help are one statewide line each",
-     "Services that meet each client need. A service can meet several needs.", "needs.png",
-     legend=["On main", "Added by PR 29"])
+hbar([r["need"] for r in nd], [[r["services"] - r["statewide"] for r in nd], [r["statewide"] for r in nd]], [BLUE, ORANGE],
+     f"Child care leads; {sum(r['gap_counties'] == 'statewide lines only' for r in nd)} of the {h['needs']} needs have only a statewide line",
+     "Services that meet each client need, by the recommender's rules. A service can meet several needs.", "needs.png",
+     legend=["Local services", "Statewide lines"], height_per=0.24)
 
 ct = rows("counties")
 hbar([r["county"] for r in ct], [[r["other"] for r in ct], [r["child_care_preschool"] for r in ct]], [BLUE, GREY],
-     f"King has {h['king']:,} services; Garfield has {h['smallest']}",
+     f"King has {h['king']:,} services; {h['smallest_county']} has {h['smallest']}",
      "Services sited in or serving each county (statewide lines not counted).", "counties.png",
      legend=["Other services", "Child care and preschool"], height_per=0.22)
 
@@ -77,6 +77,11 @@ NAMES = {"dcyf_child_care": "DCYF child care", "dcyf_eceap": "DCYF ECEAP prescho
          "wsda_efap_leads": "WSDA food leads", "statewide_lines": "Statewide lines"}
 sr = rows("sources")
 hbar([NAMES.get(r["source"], r["source"]) for r in sr], [[r["rows"] for r in sr]], [BLUE],
-     f"{h['sources']} official sources; two DCYF files make up half the rows",
-     "Services contributed by each source on main.", "sources.png", height_per=0.24)
+     f"{h['sources']} official sources; two DCYF child care files make up 46% of the rows",
+     "Services contributed by each source.", "sources.png", height_per=0.24)
+rt = rows("ratings")
+hbar([f"{r['group'].split(' (')[0]}: {r['label']}" for r in rt], [[r["rows"] for r in rt]], [BLUE],
+     f"{h['rated_services']:,} services carry an official quality rating",
+     "DCYF Early Achievers levels for child care; HRSA quality badges and first-trimester prenatal start for health centers.",
+     "ratings.png", height_per=0.3)
 print("wrote", sorted(os.listdir(OUT)))
