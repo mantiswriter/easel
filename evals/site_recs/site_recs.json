@@ -296,51 +296,46 @@
     "score": 149.5
    },
    {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "you qualify for help with child health, health coverage; staff speak Spanish; free",
+    "service_id": "dshs_dv_programs:d2c61dd5bda3",
+    "name": "Domestic Violence Services of Snohomish County",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest safety",
     "needs_met": [
-     "child_health",
-     "health_coverage"
+     "safety"
     ],
-    "needs_met_directly": [],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now",
-     "wic: not_eligible",
-     "basic_food: not_eligible"
+    "needs_met_directly": [
+     "safety"
     ],
+    "eligibility": "open to anyone",
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
      "phone"
     ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
+    "address": "Everett",
+    "phone": "(425) 252-2873",
+    "url": "http://dvs-snoco.org/",
     "hours": null,
     "access_mode": null,
-    "cost": "free",
+    "cost": null,
     "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone",
-     "staff speak Spanish"
+     "Can start by phone"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 102.9
+    "source_url": "https://www.domesticviolenceinforeferral.org/domestic-violence-programs",
+    "source_name": "Domestic Violence Programs by county (Washington Domestic Violence Information & Referral)",
+    "score": 101.4
    }
   ],
   "excluded": [
@@ -381,10 +376,8 @@
     ]
    }
   ],
-  "n_candidates": 492,
-  "unmet_needs": [
-   "safety"
-  ],
+  "n_candidates": 500,
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -557,7 +550,7 @@
     ]
    }
   ],
-  "n_candidates": 177,
+  "n_candidates": 189,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -671,11 +664,11 @@
     "score": 160.0
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support",
+    "service_id": "curated:99496f6a4c74",
+    "name": "Moms in Community support group (Benton-Franklin Health District)",
+    "org": "Benton-Franklin Health District",
+    "sector": "government",
+    "why": "you asked for help with emotional support; free",
     "needs_met": [
      "emotional_support"
     ],
@@ -683,36 +676,34 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "programs": [],
+    "distance_km": 5.3,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
-    "hours": null,
+    "address": "1320 W. Hopkins St, Pasco",
+    "phone": "(509) 480-2248",
+    "url": "https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health",
+    "hours": "2nd Saturday of the month, 11:30 AM-12:30 PM",
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
-     "Can start by phone"
+     "Free or sliding fee",
+     "Evening or weekend hours"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 141.4
+    "source_url": "https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health",
+    "source_name": "Hand-checked entry from https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health",
+    "score": 147.3
    }
   ],
   "excluded": [
@@ -726,7 +717,7 @@
     ]
    }
   ],
-  "n_candidates": 110,
+  "n_candidates": 126,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -888,7 +879,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1429,
+  "n_candidates": 1432,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1069,7 +1060,7 @@
     ]
    }
   ],
-  "n_candidates": 612,
+  "n_candidates": 618,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1223,7 +1214,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 255,
+  "n_candidates": 267,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1391,7 +1382,7 @@
     ]
    }
   ],
-  "n_candidates": 1361,
+  "n_candidates": 1379,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1546,7 +1537,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1412,
+  "n_candidates": 1415,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1699,7 +1690,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 913,
+  "n_candidates": 918,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2032,7 +2023,7 @@
     ]
    }
   ],
-  "n_candidates": 1391,
+  "n_candidates": 1393,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -2207,7 +2198,7 @@
     ]
    }
   ],
-  "n_candidates": 1126,
+  "n_candidates": 1127,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2367,7 +2358,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 608,
+  "n_candidates": 614,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2555,7 +2546,7 @@
     ]
    }
   ],
-  "n_candidates": 165,
+  "n_candidates": 175,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2915,7 +2906,7 @@
     ]
    }
   ],
-  "n_candidates": 39,
+  "n_candidates": 42,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2932,6 +2923,48 @@
    "safety"
   ],
   "top": [
+   {
+    "service_id": "aoc_csap:a62d921a8f6c",
+    "name": "Rebuilding Hope Sexual Assault Center",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest safety",
+    "needs_met": [
+     "safety"
+    ],
+    "needs_met_directly": [
+     "safety"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(855) 757-7273",
+    "url": "https://www.sexualassaultcenter.com",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.courts.wa.gov/content/manuals/SexualOffense/CHAPTER_1_Appendix_A_CSAP_Information_2024.pdf",
+    "source_name": "Washington Community Sexual Assault Programs by County (Sexual Violence Bench Guide, Appendix A)",
+    "score": 101.4
+   },
    {
     "service_id": "curated:13f8a87a01be",
     "name": "Rainbow Center",
@@ -2974,11 +3007,11 @@
     "score": 80.0
    },
    {
-    "service_id": "curated:f1baa031faf1",
-    "name": "KCSARC 24-hour resource line and family services",
-    "org": "King County Sexual Assault Resource Center",
-    "sector": "nonprofit",
-    "why": "your answers suggest safety; free",
+    "service_id": "dshs_dv_programs:dd41f9c3a16b",
+    "name": "YWCA of Pierce County",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest safety",
     "needs_met": [
      "safety"
     ],
@@ -2987,60 +3020,15 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 36.2,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "phone",
-     "in_person"
-    ],
-    "address": null,
-    "phone": "(888) 998-6423",
-    "url": "https://www.kcsarc.org/en/services/family-services/",
-    "hours": "24 hours a day, 7 days a week",
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Evening or weekend hours",
-     "Can start by phone"
-    ],
-    "burden_score": 43,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.kcsarc.org/en/services/family-services/",
-    "source_name": "Hand-checked entry from https://www.kcsarc.org/en/services/family-services/",
-    "score": 49.3
-   },
-   {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
      "phone"
     ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "address": "Tacoma",
+    "phone": "(253) 383-2593",
+    "url": "https://www.ywcapiercecounty.org/",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -3056,13 +3044,13 @@
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 71.4
+    "source_url": "https://www.domesticviolenceinforeferral.org/domestic-violence-programs",
+    "source_name": "Domestic Violence Programs by county (Washington Domestic Violence Information & Referral)",
+    "score": 101.4
    }
   ],
   "excluded": [],
-  "n_candidates": 5,
+  "n_candidates": 13,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3237,7 +3225,7 @@
     ]
    }
   ],
-  "n_candidates": 194,
+  "n_candidates": 195,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3301,6 +3289,45 @@
     "score": 217.3
    },
    {
+    "service_id": "curated:56c5e70027df",
+    "name": "Diaper Bank of Skagit County",
+    "org": "United Way of Skagit County",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies",
+    "needs_met": [
+     "baby_supplies"
+    ],
+    "needs_met_directly": [
+     "baby_supplies"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 10.2,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Sedro-Woolley",
+    "phone": "(360) 755-9521",
+    "url": "https://www.unitedwayskagit.org/diaper-bank-of-skagit-county",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.unitedwayskagit.org/diaper-bank-of-skagit-county",
+    "source_name": "Hand-checked entry from https://www.unitedwayskagit.org/diaper-bank-of-skagit-county",
+    "score": 134.7
+   },
+   {
     "service_id": "dshs_cso:576c284c9e90",
     "name": "Mount Vernon Community Services Office",
     "org": "WA DSHS",
@@ -3349,57 +3376,10 @@
     "source_url": "https://www.dshs.wa.gov/office-locations",
     "source_name": "DSHS Community Services Office locations",
     "score": 125.7
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-001468",
-    "name": "Sea Mar CHC - Mt. Vernon N. LaVenture Rd.",
-    "org": "Sea Mar Community Health Centers",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_later"
-    ],
-    "distance_km": 0.6,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "1400 N Laventure Rd, Mount Vernon",
-    "phone": "(360) 428-4075",
-    "url": "https://www.seamar.org",
-    "hours": "48 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.5
    }
   ],
   "excluded": [],
-  "n_candidates": 175,
+  "n_candidates": 187,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3554,7 +3534,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 183,
+  "n_candidates": 195,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3715,7 +3695,7 @@
     ]
    }
   ],
-  "n_candidates": 114,
+  "n_candidates": 130,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3905,7 +3885,7 @@
     ]
    }
   ],
-  "n_candidates": 1272,
+  "n_candidates": 1274,
   "unmet_needs": [
    "housing"
   ],
@@ -4087,7 +4067,7 @@
     ]
    }
   ],
-  "n_candidates": 612,
+  "n_candidates": 618,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4259,7 +4239,7 @@
     ]
    }
   ],
-  "n_candidates": 1394,
+  "n_candidates": 1396,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -4623,7 +4603,7 @@
     ]
    }
   ],
-  "n_candidates": 624,
+  "n_candidates": 630,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4784,7 +4764,7 @@
     ]
    }
   ],
-  "n_candidates": 172,
+  "n_candidates": 187,
   "unmet_needs": [
    "safety"
   ],
@@ -4940,7 +4920,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1227,
+  "n_candidates": 1228,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5101,7 +5081,7 @@
     ]
    }
   ],
-  "n_candidates": 1458,
+  "n_candidates": 1460,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5471,7 +5451,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 891,
+  "n_candidates": 896,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5638,7 +5618,7 @@
     ]
    }
   ],
-  "n_candidates": 179,
+  "n_candidates": 191,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5797,7 +5777,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 280,
+  "n_candidates": 292,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6120,7 +6100,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 24,
+  "n_candidates": 25,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6279,7 +6259,7 @@
     ]
    }
   ],
-  "n_candidates": 1228,
+  "n_candidates": 1230,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6441,7 +6421,7 @@
     ]
    }
   ],
-  "n_candidates": 1049,
+  "n_candidates": 1051,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6750,7 +6730,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1186,
+  "n_candidates": 1187,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6901,7 +6881,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1363,
+  "n_candidates": 1366,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7216,7 +7196,7 @@
     ]
    }
   ],
-  "n_candidates": 1380,
+  "n_candidates": 1383,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7447,6 +7427,48 @@
     "score": 150.0
    },
    {
+    "service_id": "curated:4193422c2a0b",
+    "name": "Baby Blues Connection peer support (Clark County)",
+    "org": "Baby Blues Connection",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": "Portland",
+    "phone": null,
+    "url": "https://babybluesconnection.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://babybluesconnection.org/support-groups",
+    "source_name": "Hand-checked entry from https://babybluesconnection.org/support-groups",
+    "score": 147.9
+   },
+   {
     "service_id": "curated:c63cafe14367",
     "name": "Perinatal Support Washington Warm Line",
     "org": "Perinatal Support Washington",
@@ -7489,49 +7511,6 @@
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
     "score": 141.4
-   },
-   {
-    "service_id": "curated:2180f38d0455",
-    "name": "Postpartum Support International HelpLine",
-    "org": "Postpartum Support International",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone",
-     "virtual"
-    ],
-    "address": null,
-    "phone": "(800) 944-4773",
-    "url": "https://postpartum.net/get-help/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://postpartum.net/get-help/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 141.4
    }
   ],
   "excluded": [
@@ -7561,7 +7540,7 @@
     ]
    }
   ],
-  "n_candidates": 93,
+  "n_candidates": 94,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7717,7 +7696,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1378,
+  "n_candidates": 1381,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7882,7 +7861,7 @@
     ]
    }
   ],
-  "n_candidates": 1411,
+  "n_candidates": 1413,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8033,7 +8012,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 104,
+  "n_candidates": 120,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8186,7 +8165,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1385,
+  "n_candidates": 1388,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8390,7 +8369,7 @@
     ]
    }
   ],
-  "n_candidates": 58,
+  "n_candidates": 64,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -8556,7 +8535,7 @@
     ]
    }
   ],
-  "n_candidates": 896,
+  "n_candidates": 900,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8902,7 +8881,7 @@
     ]
    }
   ],
-  "n_candidates": 46,
+  "n_candidates": 58,
   "unmet_needs": [
    "housing"
   ],
@@ -8964,9 +8943,9 @@
     "score": 112.6
    },
    {
-    "service_id": "commerce_coordinated_entry:2c2b8f8126d8",
-    "name": "Housing Solutions Center – Bremerton",
-    "org": null,
+    "service_id": "wscap_caa:7c050040359d",
+    "name": "Kitsap Community Resources",
+    "org": "Kitsap Community Resources",
     "sector": null,
     "why": "your answers suggest housing",
     "needs_met": [
@@ -8975,19 +8954,15 @@
     "needs_met_directly": [
      "housing"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 2.1,
-    "distance_precision": "city",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 4.3,
+    "distance_precision": "county",
     "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "1201 Park Ave, Bremerton",
-    "phone": "(360) 473-2035",
-    "url": "https://www.kcr.org/housing/",
+    "modality": [],
+    "address": null,
+    "phone": "(360) 478-2301",
+    "url": "https://www.wapartnership.org/agencies",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -9002,9 +8977,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 103.4
+    "source_url": "https://www.wapartnership.org/agencies",
+    "source_name": "Find Your Community Action Agency (WA community action agencies by county)",
+    "score": 106.8
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-040622",
@@ -9064,7 +9039,7 @@
     ]
    }
   ],
-  "n_candidates": 1045,
+  "n_candidates": 1046,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9222,7 +9197,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1434,
+  "n_candidates": 1437,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9397,7 +9372,7 @@
     ]
    }
   ],
-  "n_candidates": 1380,
+  "n_candidates": 1382,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -10027,7 +10002,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 105,
+  "n_candidates": 121,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10180,7 +10155,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 19,
+  "n_candidates": 20,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10496,7 +10471,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 142,
+  "n_candidates": 144,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10855,7 +10830,7 @@
     ]
    }
   ],
-  "n_candidates": 143,
+  "n_candidates": 145,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11510,7 +11485,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 61,
+  "n_candidates": 70,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11664,7 +11639,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 297,
+  "n_candidates": 300,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11845,7 +11820,7 @@
     ]
    }
   ],
-  "n_candidates": 1208,
+  "n_candidates": 1210,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12178,7 +12153,7 @@
     ]
    }
   ],
-  "n_candidates": 1425,
+  "n_candidates": 1428,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12358,7 +12333,7 @@
     ]
    }
   ],
-  "n_candidates": 1384,
+  "n_candidates": 1387,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12682,7 +12657,7 @@
     ]
    }
   ],
-  "n_candidates": 1327,
+  "n_candidates": 1329,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13007,7 +12982,7 @@
     ]
    }
   ],
-  "n_candidates": 190,
+  "n_candidates": 202,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13072,6 +13047,46 @@
     "score": 217.8
    },
    {
+    "service_id": "curated:e5565e544ef4",
+    "name": "Clark County Food Bank Diaper Bank",
+    "org": "Clark County Food Bank",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
+    "needs_met": [
+     "baby_supplies"
+    ],
+    "needs_met_directly": [
+     "baby_supplies"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 6.7,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Vancouver",
+    "phone": "(360) 693-0939",
+    "url": "https://clarkcountyfoodbank.org/diaper-bank",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://clarkcountyfoodbank.org/diaper-bank",
+    "source_name": "Hand-checked entry from https://clarkcountyfoodbank.org/diaper-bank",
+    "score": 151.4
+   },
+   {
     "service_id": "statewide_lines:e3d3a26ed7bf",
     "name": "Lifeline Support Center (phone and internet discount)",
     "org": "Universal Service Administrative Company (USAC)",
@@ -13113,57 +13128,10 @@
     "source_url": "https://www.lifelinesupport.org/get-help/",
     "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
     "score": 159.3
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-027107",
-    "name": "Sea Mar CHC - Vancouver 317 E 39th St",
-    "org": "Sea Mar Community Health Centers",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 1.5,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "317 E 39th St, Vancouver",
-    "phone": "(360) 546-1722",
-    "url": null,
-    "hours": "42.5 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.3
    }
   ],
   "excluded": [],
-  "n_candidates": 151,
+  "n_candidates": 153,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13494,7 +13462,7 @@
     ]
    }
   ],
-  "n_candidates": 1362,
+  "n_candidates": 1365,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13664,7 +13632,7 @@
     ]
    }
   ],
-  "n_candidates": 1429,
+  "n_candidates": 1432,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13844,7 +13812,7 @@
     ]
    }
   ],
-  "n_candidates": 190,
+  "n_candidates": 202,
   "unmet_needs": [
    "baby_supplies"
   ],
@@ -13999,7 +13967,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 46,
+  "n_candidates": 47,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14153,7 +14121,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 144,
+  "n_candidates": 146,
   "unmet_needs": [
    "housing"
   ],
@@ -14176,100 +14144,47 @@
   ],
   "top": [
    {
-    "service_id": "commerce_liheap:8b94d0a13344",
-    "name": "Energy assistance (LIHEAP) - Benton-Franklin Community Action Committee",
-    "org": "Benton-Franklin Community Action Committee",
+    "service_id": "wscap_caa:038d097fa84e",
+    "name": "Benton-Franklin Community Action Connections (BFCAC)",
+    "org": "Benton-Franklin Community Action Connections (BFCAC)",
     "sector": null,
-    "why": "you asked for help with utilities",
+    "why": "you asked for help with money, utilities",
     "needs_met": [
+     "housing",
+     "money",
      "utilities"
     ],
     "needs_met_directly": [
+     "housing",
+     "money",
      "utilities"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "liheap: likely_fit"
-    ],
-    "distance_km": 5.3,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "phone",
-     "in_person",
-     "virtual"
-    ],
-    "address": "720 W Court St, Pasco",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [],
+    "address": null,
     "phone": "(509) 545-4042",
-    "url": "https://www.bfcac.org/energy-assistance/index.html",
-    "hours": "Mon-Fri 8:00-11:30am and 1:00-4:00pm",
+    "url": "https://www.wapartnership.org/agencies",
+    "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.bfcac.org/energy-assistance/index.html",
-    "source_name": "LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page)",
-    "score": 140.8
-   },
-   {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "you asked for help with money; staff speak Spanish; free",
-    "needs_met": [
-     "baby_supplies",
-     "child_health",
-     "food",
-     "health_coverage",
-     "money"
-    ],
-    "needs_met_directly": [],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now",
-     "wic: eligible_now",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone",
-     "staff speak Spanish"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 232.9
+    "source_url": "https://www.wapartnership.org/agencies",
+    "source_name": "Find Your Community Action Agency (WA community action agencies by county)",
+    "score": 120.0
    },
    {
     "service_id": "doh_wic_clinics:6",
@@ -14314,6 +14229,50 @@
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 112.6
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; staff speak Spanish; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone",
+     "staff speak Spanish"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 104.3
    }
   ],
   "excluded": [
@@ -14345,7 +14304,7 @@
     ]
    }
   ],
-  "n_candidates": 108,
+  "n_candidates": 125,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14509,7 +14468,7 @@
     ]
    }
   ],
-  "n_candidates": 256,
+  "n_candidates": 260,
   "unmet_needs": [
    "food"
   ],
@@ -14572,6 +14531,49 @@
     "score": 94.0
    },
    {
+    "service_id": "curated:fa9f9f6ebd0e",
+    "name": "Mamás en Comunidad grupo de apoyo (Benton-Franklin Health District)",
+    "org": "Benton-Franklin Health District",
+    "sector": "government",
+    "why": "you qualify for help with emotional support; staff speak Spanish; free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1320 W. Hopkins St, Pasco",
+    "phone": "(509) 398-4247",
+    "url": "https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health",
+    "hours": "4th Saturday of the month, 12:30-1:30 PM",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "staff speak Spanish"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health",
+    "source_name": "Hand-checked entry from https://www.bfhd.wa.gov/health_topics/health_development/healthy_pregnancies/maternal_mental_health",
+    "score": 102.9
+   },
+   {
     "service_id": "curated:bdfc561e97bc",
     "name": "Help Me Grow Washington Hotline",
     "org": "WithinReach",
@@ -14619,49 +14621,6 @@
     "source_url": "https://helpmegrowwa.org/hotline",
     "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
     "score": 102.9
-   },
-   {
-    "service_id": "dcyf_child_care:2074276",
-    "name": "Day 1 Academies Org",
-    "org": "Bezos Academy Pasco",
-    "sector": null,
-    "why": "you qualify for help with childcare",
-    "needs_met": [
-     "childcare"
-    ],
-    "needs_met_directly": [
-     "childcare"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "working_connections_child_care: eligible_now"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "333 W Court St, Pasco",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 90.0
    }
   ],
   "excluded": [
@@ -14674,7 +14633,7 @@
     ]
    }
   ],
-  "n_candidates": 108,
+  "n_candidates": 112,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14835,7 +14794,7 @@
     ]
    }
   ],
-  "n_candidates": 118,
+  "n_candidates": 128,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14997,7 +14956,7 @@
     ]
    }
   ],
-  "n_candidates": 919,
+  "n_candidates": 923,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15152,7 +15111,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1364,
+  "n_candidates": 1366,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15307,7 +15266,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1365,
+  "n_candidates": 1368,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15464,7 +15423,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1365,
+  "n_candidates": 1367,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15635,7 +15594,7 @@
     ]
    }
   ],
-  "n_candidates": 1402,
+  "n_candidates": 1404,
   "unmet_needs": [
    "phone_internet",
    "time_off_work"
@@ -15748,55 +15707,49 @@
     "score": 219.2
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-003694",
-    "name": "Family Medical Center",
-    "org": "Yakima Valley Farm Workers Clinic",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "service_id": "curated:f8df4cfe99e1",
+    "name": "PREPARES baby supplies (Catholic Charities Walla Walla)",
+    "org": "Catholic Charities Eastern Washington",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies",
     "needs_met": [
-     "child_health",
-     "health_coverage"
+     "baby_supplies"
     ],
     "needs_met_directly": [
-     "child_health",
-     "health_coverage"
+     "baby_supplies"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 1.2,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "city",
+    "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "1120 W Rose St, Walla Walla",
-    "phone": "(509) 525-6695",
-    "url": "https://www.yvfwc.com",
-    "hours": "66.5 hours/week",
+    "address": "408 W. Poplar St., Walla Walla",
+    "phone": "(509) 525-0572",
+    "url": "https://www.cceasternwa.org/ww-prepares",
+    "hours": null,
     "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.5
+    "source_url": "https://www.cceasternwa.org/ww-prepares",
+    "source_name": "Hand-checked entry from https://www.cceasternwa.org/ww-prepares",
+    "score": 150.0
    }
   ],
   "excluded": [],
-  "n_candidates": 32,
+  "n_candidates": 35,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15956,7 +15909,7 @@
     ]
    }
   ],
-  "n_candidates": 1440,
+  "n_candidates": 1442,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16277,7 +16230,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1377,
+  "n_candidates": 1379,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16443,7 +16396,7 @@
     ]
    }
   ],
-  "n_candidates": 1487,
+  "n_candidates": 1489,
   "unmet_needs": [
    "housing"
   ],

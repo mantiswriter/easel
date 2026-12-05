@@ -134,6 +134,21 @@ each provider's service settings, Apple Health from the program rule), `dcyf_str
 (community action agencies by county from WSCAP, all 39 counties). Transit fare help (ORCA LIFT, zero-fare systems,
 free youth fares) uses the tag `transit_fare_help`, which meets the `transportation` need.
 
+Gap-fill pass (2026-12-05), county gaps found in the need-by-county grid:
+- `dshs_dv_programs`: DSHS Domestic Violence Information & Referral directory (62 programs, all 39 counties; tribal
+  programs left out; no street addresses). The site's robots.txt asks for 10 s between requests, and `fetch` waits that long.
+- `aoc_csap`: community sexual assault programs, transcribed from the Washington Courts Sexual Violence Bench Guide
+  appendix (2024) into [`curated/aoc_csap.csv`](curated/aoc_csap.csv); 44 programs, all 39 counties.
+- `cms_rhc`: CMS Rural Health Clinic Enrollments (111 WA clinics, `primary_care`). The file has no county, so the
+  county comes from the Census ZCTA-county file only when 90% of the ZIP's land is in one county; otherwise the
+  county is blank and the service area lists each county holding 10% or more.
+- Curated rows: diaper banks and depots (Clallam, Jefferson, Clark, Whatcom, Skagit, Walla Walla), perinatal
+  support groups (Benton-Franklin Health District, Baby Blues Connection, Perinatal Support Washington calendar
+  groups in Lewis, Kittitas, Okanogan and Jefferson) and Pullman food banks.
+- Evidence claims may now add a `service_tags` value the organization states on its own site (one tag per claim).
+  Community action agencies use it for rent help and emergency shelter; their own hosts are in
+  [`evidence/org_sites.csv`](evidence/org_sites.csv) because their rows link to the WSCAP list page.
+
 Sites that exist only to deliver one program (First Steps MSS/ICM providers, Nurse-Family Partnership teams) are left out when the
 person is not eligible for it, and a phone or online service limited to other counties is not offered.
 
