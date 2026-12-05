@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-291 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+295 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
