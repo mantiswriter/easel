@@ -130,8 +130,8 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertEqual((sfc["address"], sfc["zip"], sfc["phone"]), ("1522 14th Ave", "98122", "(206) 324-3664"))
         self.assertEqual(sfc["source_updated_at"], "2026-10-01")
         sectors = {r["sector"] for r in self.ids("curated")}
-        # blank when the org's own pages do not say who runs it
-        self.assertEqual(sectors - {None}, {"nonprofit", "mutual_aid"})
+        # blank when the org's own pages do not say who runs it; government only for an agency's own page
+        self.assertEqual(sectors - {None}, {"nonprofit", "mutual_aid", "government"})
         self.assertTrue(all(r["sector"] is None for r in self.ids("hrsa_health_centers")))
         fridges = [r for r in self.ids("curated") if "community_fridge" in r["service_tags"]]
         self.assertEqual(len(fridges), 5)
@@ -190,6 +190,44 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertTrue(all(not r["transit_access"] and not r["waitlist_status"] for r in self.records
                             if r["source_id"] not in ("commerce_liheap", "curated")))
         self.assertTrue(all(r["waitlist_status"] in (None, "", "open", "waitlist", "closed") for r in self.ids("curated")))
+
+    def test_first_steps_and_dcyf_lists(self):
+        mss = {r["county"]: r for r in self.ids("hca_first_steps_mss")}
+        self.assertEqual(set(mss), {"Adams", "Kitsap", "Whatcom"})
+        self.assertEqual(mss["Adams"]["modality"], ["in_person", "home_visit", "virtual"])
+        self.assertIn("pregnant_postpartum_program", mss["Adams"]["service_tags"])
+        self.assertIsNone(mss["Kitsap"]["address"])
+        self.assertEqual(mss["Kitsap"]["modality"], ["home_visit"])
+        self.assertEqual((mss["Whatcom"]["city"], mss["Whatcom"]["zip"]), ("Bellingham", "98225"))
+        self.assertNotIn("pregnant_postpartum_program", mss["Whatcom"]["service_tags"])  # ICM only
+        self.assertTrue(all(r["accepts_apple_health"] == "yes" for r in mss.values()))
+        sf = self.ids("dcyf_strengthening_families")
+        self.assertGreater(len(sf), 50)
+        tribal_govts = ("Cowlitz Indian Tribe", "Lummi", "Suquamish", "Tulalip", "Nisqually")  # link-level only
+        self.assertFalse(any(t in (r["org"] or "") for r in sf for t in tribal_govts))
+        nfp = [r for r in sf if r["attributes"]["model"] == "NFP"]
+        self.assertTrue(all({"program_id": "nurse_family_partnership", "relation": "delivers"} in r["programs"]
+                            for r in nfp))
+
+    def test_wscap_caa(self):
+        caa = {r["name"]: r for r in self.ids("wscap_caa")}
+        self.assertNotIn("Seattle Conservation Corps (City of Seattle)", caa)
+        bf = caa["Benton-Franklin Community Action Connections (BFCAC)"]
+        self.assertEqual((bf["phone"], bf["service_area"], bf["county"]), ("(509) 545-4042", ["Benton", "Franklin"], None))
+        self.assertEqual(caa["Hopelink"]["service_area"], ["King"])
+        asotin = caa["Community Action Partnership (serving Asotin County)"]
+        self.assertIsNone(asotin["county"])
+        self.assertIn("Idaho", asotin["eligibility_notes"])
+
+    def test_efap_leads(self):
+        efap = {r["name"]: r for r in self.ids("wsda_efap_leads")}
+        bmac = efap["Blue Mountain Action Council"]
+        self.assertEqual(bmac["service_area"], ["Asotin", "Columbia", "Garfield", "Walla Walla"])
+        self.assertEqual((bmac["phone"], bmac["url"]), ("(509) 529-4980", "https://www.bmacww.org"))
+        skagit = efap["Skagit County Community Action Agency"]
+        self.assertEqual(skagit["org"], "Community Action of Skagit County")
+        self.assertIsNone(skagit["address"])  # PO Box is not a site address
+        self.assertEqual(efap["South King County Food Coalition"]["service_area"], ["King"])
 
     def test_gap_sources(self):
         liheap = self.ids("commerce_liheap")

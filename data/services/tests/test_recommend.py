@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import sys
 import unittest
+import zlib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -12,8 +13,9 @@ from lib.schema import make_record, prog  # noqa: E402
 
 
 def site(id, tags, lat=47.60, lon=-122.33, zip="98101", county="King", programs=(), **kw):
-    return make_record(id=id, name=id, service_tags=list(tags), programs=list(programs), address="1 Main St",
-                       city="Seattle", zip=zip, county=county, lat=lat, lon=lon, phone="(206) 555-0100",
+    n = zlib.crc32(id.encode()) % 10000  # each test site is its own place (distinct address and phone)
+    return make_record(id=id, name=id, service_tags=list(tags), programs=list(programs), address=f"{n} Main St",
+                       city="Seattle", zip=zip, county=county, lat=lat, lon=lon, phone=f"(206) 555-{n:04d}",
                        source_id="t", source_name="t", source_publisher="t", source_url="https://example.org",
                        retrieved_at="2026-12-04", license="x", modality=["in_person"], **kw)
 
@@ -150,8 +152,27 @@ class TestRecommend(unittest.TestCase):
         r = rc.recommend(persona(help_wanted="childcare;emotional_support"), self.services, self.places)
         ids = [t["service_id"] for t in r["top"]]
         self.assertNotIn("aian", ids)
+        mshs = site("mshs", ["migrant_seasonal_head_start", "early_head_start"], programs=[prog("early_head_start", "delivers")])
+        r2 = rc.recommend(persona(help_wanted="childcare", EHS_status="eligible_now", children_ages="1"), self.services + [mshs],
+                          rc.Places(self.services + [mshs]))
+        self.assertNotIn("mshs", [t["service_id"] for t in r2["top"]])
         self.assertIn("line", ids)
         self.assertIn("childcare", r["no_eligible_site"])
+
+    def test_delivery_only_program_and_out_of_area_remote(self):
+        mss = site("mss", ["pregnant_postpartum_program", "parenting_support"], programs=[prog("first_steps", "delivers")])
+        group = make_record(id="thurston_group", name="g", service_tags=["peer_support", "parenting_support"],
+                            county="Thurston", service_area=["Thurston"], modality=["virtual"], source_id="t",
+                            source_name="t", source_publisher="t", source_url="https://example.org",
+                            retrieved_at="2026-12-04", license="x")
+        svc = self.services + [mss, group]
+        p = persona(help_wanted="pregnancy_and_parenting_support", pregnancy_status="pregnant")
+        r = rc.recommend(p, svc, rc.Places(svc))
+        ids = [t["service_id"] for t in r["top"]]
+        self.assertNotIn("mss", ids)  # First Steps not eligible
+        self.assertNotIn("thurston_group", ids)  # online group for another county
+        r2 = rc.recommend(dict(p, FS_status="eligible_now"), svc, rc.Places(svc))
+        self.assertIn("mss", [t["service_id"] for t in r2["top"]])
 
     def test_survivor_services_only_with_safety_need(self):
         dv = site("dv", ["domestic_violence", "emergency_shelter"], cost="free")
@@ -219,6 +240,60 @@ class TestRecommend(unittest.TestCase):
         self.assertIn("clinic", ids)
         self.assertIn("shelter", ids)  # mutual aid rent help is indirect, so a shelter still gets the housing slot
         self.assertNotIn("housing", next((t["needs_met_directly"] for t in r["top"] if t["service_id"] == "ma"), []))
+
+    def test_benchmark_v5_fixes(self):
+        fs = site("fs", ["pregnant_postpartum_program", "parenting_support", "resource_navigation"],
+                  programs=[prog("first_steps", "delivers")])
+        efap = site("efap", ["food_bank", "resource_navigation"])
+        prepares = site("prepares", ["parenting_support", "peer_support"],
+                        eligibility_notes="Free support for parents from pregnancy to the child's 5th birthday.")
+        clinic = site("clinic", ["health_center"])
+        dup = site("clinic_fs", ["pregnant_postpartum_program"], programs=[prog("first_steps", "delivers")])
+        dup["phone"] = clinic["phone"]
+        services = self.services + [fs, efap, prepares, clinic, dup]
+        places = rc.Places(services)
+        p = persona(help_wanted="food;health_coverage;emotional_support", FS_status="eligible_now", pregnancy_status="pregnant")
+        r = rc.recommend(p, services, places)
+        top = {t["service_id"]: t["needs_met"] for t in r["top"]}
+        for sid in ("fs", "efap"):
+            self.assertNotIn("health_coverage", top.get(sid, []))  # support programs and food banks are not coverage help
+        self.assertFalse({"clinic", "clinic_fs"} <= set(top))      # one place, two listings: shown once
+        older = persona(help_wanted="emotional_support", pregnancy_status="pregnancy_ended_no_birth", children_ages="8;10")
+        self.assertNotIn("prepares", [t["service_id"] for t in rc.recommend(older, services, places)["top"]])
+        arc = site("arc", ["parenting_support", "peer_support"], populations_served=["parents of a child with a disability"])
+        s2 = services + [arc]
+        self.assertNotIn("arc", [t["service_id"] for t in rc.recommend(older, s2, rc.Places(s2))["top"]])
+        older["child_special_health_needs"] = "yes"
+        self.assertIn("arc", [t["service_id"] for t in rc.recommend(older, s2, rc.Places(s2))["top"]])
+        young = persona(help_wanted="emotional_support", children_ages="2")
+        self.assertIn("prepares", [t["service_id"] for t in rc.recommend(young, services, places)["top"]])
+
+    def test_diapers_and_community_programs(self):
+        wic = site("wic2", ["wic_clinic"], programs=[prog("wic", "delivers")])
+        diapers = site("diapers", ["diaper_bank"], lat=47.62, lon=-122.33)
+        doula = site("doula_llc", ["doula"])
+        hv = site("home_visiting", ["parenting_support", "pregnant_postpartum_program"], lat=47.63, lon=-122.33, cost="free")
+        services = self.services + [wic, diapers, doula, hv]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="baby_supplies;food", WIC_status="eligible_now", children_ages="0"), services, places)
+        ids = [t["service_id"] for t in r["top"]]
+        self.assertIn("diapers", ids)  # WIC gives formula, not diapers
+        self.assertEqual(next(t for t in r["top"] if t["service_id"] == "wic2")["needs_met_directly"], ["food"])
+        r = rc.recommend(persona(help_wanted="pregnancy_and_parenting_support", pregnancy_status="pregnant"), services, places)
+        ids = [t["service_id"] for t in r["top"]]
+        self.assertLess(ids.index("home_visiting"), ids.index("doula_llc") if "doula_llc" in ids else 99)
+
+    def test_homeless_only_and_first_steps_insurance(self):
+        boh = site("boh", ["diaper_bank"], eligibility_notes="Free diapers for families facing homelessness.")
+        fs = site("fs2", ["pregnant_postpartum_program"], programs=[prog("first_steps", "delivers")])
+        services = self.services + [boh, fs]
+        places = rc.Places(services)
+        ids = lambda p: [t["service_id"] for t in rc.recommend(p, services, places)["top"]]  # noqa: E731
+        self.assertNotIn("boh", ids(persona(help_wanted="baby_supplies", housing_status="stable", children_ages="0")))
+        self.assertIn("boh", ids(persona(help_wanted="baby_supplies", housing_status="shelter", children_ages="0")))
+        p = persona(help_wanted="pregnancy_and_parenting_support", FS_status="eligible_now", pregnancy_status="pregnant")
+        self.assertNotIn("fs2", ids(dict(p, insurance="private")))
+        self.assertIn("fs2", ids(dict(p, insurance="medicaid")))
 
     def test_treatment_only_with_substance_use(self):
         sud = site("sud", ["substance_use_treatment", "perinatal_mental_health"])
