@@ -10,7 +10,9 @@ Claims live in evidence/characteristics.jsonl, one JSON object per line:
 A person or Claude proposes claims from the org's own public pages; evidence/check.py then downloads each
 page (honoring robots.txt) and confirms the quote appears verbatim. The build applies a claim only if:
   - check.quote_found is true and robots_ok is true,
-  - the URL is on the organization's own site (same host as the row's url or source_url),
+  - the URL is on the organization's own site: same host as the row's url or source_url, or a host listed for
+    the row's org in evidence/org_sites.csv (rows whose dataset url is a state directory, e.g. WIC clinics on
+    doh.wa.gov, can then take facts from the operator's own site),
   - the value is valid for the field, and confidence is high or medium (low stays pending review).
 Applied claims never overwrite a value that came from the source dataset; list fields are merged.
 """
@@ -37,6 +39,26 @@ def host(u):
     return h[4:] if h.startswith("www.") else h
 
 
+ORG_SITES_PATH = Path(__file__).resolve().parents[1] / "evidence" / "org_sites.csv"
+
+
+def load_org_sites(path: Path = ORG_SITES_PATH) -> dict[str, set[str]]:
+    """org name (exactly as in the data) -> official hosts, from the reviewed table evidence/org_sites.csv."""
+    import csv
+    out: dict[str, set[str]] = {}
+    if path.exists():
+        for r in csv.DictReader(path.open(encoding="utf-8")):
+            out.setdefault(r["org"], set()).add(r["host"].lower().removeprefix("www."))
+    return out
+
+
+ORG_SITES = load_org_sites()
+
+
+def own_hosts(rec: dict) -> set[str]:
+    return ({host(rec.get("url")), host(rec.get("source_url"))} | ORG_SITES.get(rec.get("org") or "", set())) - {""}
+
+
 def load(path: Path) -> list[dict]:
     if not path.exists():
         return []
@@ -51,8 +73,10 @@ def load(path: Path) -> list[dict]:
 
 def problems(c: dict, rec: dict | None) -> list[str]:
     p = []
+    if c.get("_org_field_not_allowed"):
+        p.append(f"field {c.get('field')!r} must be claimed per site, not per org")
     if rec is None:
-        p.append("unknown service_id")
+        p.append("unknown service_id (or no row of that org on the claim's host)")
     f = c.get("field")
     if f not in FIELDS:
         p.append(f"field {f!r} not allowed")
@@ -67,16 +91,39 @@ def problems(c: dict, rec: dict | None) -> list[str]:
         p.append("quote not verified on page" if chk else "not checked yet")
     if chk and not chk.get("robots_ok", False):
         p.append("robots.txt disallows")
-    if rec is not None and host(c.get("url")) not in {host(rec.get("url")), host(rec.get("source_url"))} - {""}:
+    if rec is not None and host(c.get("url")) not in own_hosts(rec):
         p.append("url is not on the organization's own site")
     return p
+
+
+ORG_WIDE = {"languages", "populations_served", "culturally_specific_for", "fit_tags", "cost"}
+
+
+def expand_org_claims(records: list[dict], claims: list[dict]) -> list[dict]:
+    """A claim with "org" instead of "service_id" states an organization-wide fact (e.g. "interpreters in 70
+    languages at all clinics"). It applies to every row of that org whose own url is on the claim's host.
+    Only ORG_WIDE fields may be stated this way; hours or access rules must be claimed per site."""
+    out = []
+    for c in claims:
+        if c.get("service_id") or not c.get("org"):
+            out.append(c)
+            continue
+        if c.get("field") not in ORG_WIDE:
+            out.append({**c, "service_id": f"org:{c['org']}", "_org_field_not_allowed": True})
+            continue
+        targets = [r for r in records if (r.get("org") or r.get("name")) == c["org"]
+                   and (host(r.get("url")) == host(c.get("url")) or host(c.get("url")) in ORG_SITES.get(c["org"], set()))]
+        if not targets:
+            out.append({**c, "service_id": f"org:{c['org']}"})  # rejected below as unknown service_id
+        out += [{**c, "service_id": r["id"]} for r in targets]
+    return out
 
 
 def apply(records: list[dict], claims: list[dict]) -> dict:
     """Apply accepted claims in place. Returns a report {accepted, pending, rejected}."""
     by_id = {r["id"]: r for r in records}
     rep = {"accepted": 0, "pending_review": 0, "rejected": []}
-    for c in claims:
+    for c in expand_org_claims(records, claims):
         rec = by_id.get(c.get("service_id"))
         bad = problems(c, rec)
         if bad:

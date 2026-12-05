@@ -24,11 +24,15 @@ database can be traced to the exact words on the org's own page.
      `low` when it is a judgment call. Low claims are stored as evidence but **not applied** until a person
      reviews them. Set `needs_human_review: true` for anything sensitive (eligibility rules, fees).
    - Never infer identity fit from a name, a photo, or a host building. Only the org's own words count.
+   - **Org-wide facts**: use `"org": "<org name exactly as in the data>"` instead of `service_id` for
+     `languages`, `populations_served`, `culturally_specific_for`, `fit_tags` or `cost` when the org's page
+     states it for all its sites. It applies to every row of that org whose `url` is on the claim's host.
+     Hours and access rules must be claimed per site.
 2. **Check (deterministic).** `python3 data/services/evidence/check.py` downloads each page (honoring
    robots.txt, 1 s between requests) and records whether the quote appears verbatim. Pages are not stored,
    only their hash.
 3. **Build.** `build.py` applies a claim only if the quote was found, robots allowed it, the URL is on the
-   org's own site (same host as the row's `url` or `source_url`), the value is valid, and confidence is high
+   org's own site (same host as the row's `url` or `source_url`, or a host listed for the row's `org` in `org_sites.csv`, e.g. kingcounty.gov for the county's WIC clinics whose dataset url is the state WIC page), the value is valid, and confidence is high
    or medium. It never overwrites a value from the source dataset. Each applied value appears in the row's
    `evidence` column with its quote and URL. `build_report.json` → `evidence` shows accepted, pending and
    rejected claims and field coverage before/after.

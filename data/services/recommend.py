@@ -25,6 +25,7 @@ import csv
 import datetime as dt
 import json
 import math
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -175,8 +176,48 @@ def remote(s):
     return bool(s["modality"]) and "in_person" not in s["modality"]
 
 
+_VETERAN = re.compile(r"\bveterans?\b", re.I)
+_AGE_RANGE = re.compile(r"(?:ages?|between|adults?)\s*(\d+(?:\.\d+)?)\s*(?:-|to|and)\s*(\d+)", re.I)
+_TO_AGE = re.compile(r"\bto age (\d+)", re.I)
+_NO_KIDS = re.compile(r"non-parenting|(?<!with or )without children", re.I)
+_HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
+
+
+def stated_restrictions(s):
+    """Population limits the source states in the site's own name or notes (never guessed)."""
+    t = " ".join(x for x in (s.get("name"), s.get("eligibility_notes")) if x)
+    r = {}
+    m = _AGE_RANGE.search(t)
+    if m:
+        r["age"] = (float(m.group(1)), float(m.group(2)))
+    elif _TO_AGE.search(t):
+        r["age"] = (0.0, float(_TO_AGE.search(t).group(1)))
+    if _NO_KIDS.search(t):
+        r["no_children"] = True
+    if _VETERAN.search(s.get("name") or ""):
+        r["veterans"] = True
+    if _HEN_ONLY.search(t):
+        r["hen_only"] = True  # Housing and Essential Needs referral required (DSHS incapacity criteria)
+    return r
+
+
+def is_parent(p):
+    return p.get("pregnancy_status") in ("pregnant", "postpartum") or bool(lst(p.get("children_ages")))
+
+
 def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     """Return (kind, info): kind is 'candidate', 'excluded' or 'skip'."""
+    # Limits the source states for this site (veterans, age band, no children, HEN referral only).
+    lim = stated_restrictions(s)
+    if lim.get("veterans") and p.get("veteran") not in ("yes", "true", "TRUE", True):
+        return "skip", "for veterans only"
+    age = str(p.get("age") or "")
+    if "age" in lim and age.isdigit() and not (lim["age"][0] <= int(age) <= lim["age"][1]):
+        return "skip", f"for ages {lim['age'][0]:g} to {lim['age'][1]:g}"
+    if lim.get("no_children") and is_parent(p):
+        return "skip", "for people without children"
+    if lim.get("hen_only") and p.get("hen_referral") not in ("yes", True):
+        return "skip", "Housing and Essential Needs clients only"
     tags = set(s["service_tags"])
     for t, why in NOT_SCREENED_TAGS.items():
         if t in tags and not (tags - set(NOT_SCREENED_TAGS) - {"head_start"}):
@@ -246,7 +287,8 @@ def recommend(p, services, places, top_n=3):
         if kind != "candidate":
             continue
         met = set(info["met"])
-        score = 100 * bool(met & asked) + 60 * bool(met & screened) + 30 * bool(met & implied and not met & (asked | screened)) + info["elig"]
+        need_pts = 100 * bool(met & asked) + 60 * bool(met & screened) + 30 * bool(met & implied and not met & (asked | screened))
+        score = need_pts + info["elig"]
         why = []
         dist, prec = None, None
         if remote(s):
@@ -271,7 +313,7 @@ def recommend(p, services, places, top_n=3):
             score += 5
             why.append("free" if s["cost"] == "free" else "sliding fee")
         score += (s.get("burden_score") or 0) / 10
-        cands.append({"s": s, "score": round(score, 1), "met": info["met"], "elig_label": info["elig_label"],
+        cands.append({"s": s, "score": round(score, 1), "other": round(score - need_pts, 1), "met": info["met"], "elig_label": info["elig_label"],
                       "statuses": info["statuses"], "screened": screened, "km": dist, "km_precision": prec, "why": why})
     cands.sort(key=lambda c: (-c["score"], c["km"] if c["km"] is not None else 999, c["s"]["name"]))
     # Pick top N spread across needs and kinds of place.
@@ -279,8 +321,15 @@ def recommend(p, services, places, top_n=3):
     pool = list(cands)
     while pool and len(top) < top_n:
         def eff(c):
+            # Marginal value: each asked need this pick would newly cover is worth 100, each screened need 60.
+            # So a pick that covers two uncovered asked needs beats one that repeats a covered need.
             fresh = set(c["met"]) - covered
-            return c["score"] - (100 if not fresh else 0) - (50 if _kind(c["s"]) in kinds else 0)
+            gain = 100 * len(fresh & asked) + 60 * len(fresh & screened)
+            if not gain and set(c["met"]) & asked:
+                gain = 50  # a second option for something they asked for beats an unasked need
+            if not gain and fresh & implied:
+                gain = 30
+            return gain + c["other"] - (50 if _kind(c["s"]) in kinds else 0)
         best = max(pool, key=lambda c: (eff(c), -pool.index(c)))
         top.append(best)
         covered |= set(best["met"])

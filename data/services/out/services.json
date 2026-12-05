@@ -1162,7 +1162,11 @@
   "lon": -117.42579468,
   "phone": "(509) 444-8200",
   "url": "https://chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "52.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -1185,7 +1189,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -1368,7 +1387,31 @@
   "lon": -122.3221804,
   "phone": "(206) 788-3700",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Amharic",
+   "Chinese",
+   "Cantonese",
+   "Mandarin",
+   "Toisanese",
+   "Filipino",
+   "Tagalog",
+   "Ilocano",
+   "Visayan",
+   "French",
+   "Japanese",
+   "Khmer",
+   "Korean",
+   "Lao",
+   "Mien",
+   "Russian",
+   "Samoan",
+   "Somali",
+   "Spanish",
+   "Taiwanese",
+   "Thai",
+   "Tigrinya",
+   "Vietnamese"
+  ],
   "hours": "12 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -1391,7 +1434,42 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Amharic",
+      "Chinese",
+      "Cantonese",
+      "Mandarin",
+      "Toisanese",
+      "Filipino",
+      "Tagalog",
+      "Ilocano",
+      "Visayan",
+      "French",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Lao",
+      "Mien",
+      "Russian",
+      "Samoan",
+      "Somali",
+      "Spanish",
+      "Taiwanese",
+      "Thai",
+      "Tigrinya",
+      "Vietnamese"
+     ],
+     "quote": "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese",
+     "url": "https://www.ichs.com/interpreter-services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -1483,7 +1561,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -1494,7 +1574,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -3131,7 +3222,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -3142,7 +3235,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -3440,7 +3544,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -3451,7 +3557,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -4870,7 +4987,11 @@
   "lon": -117.4068675,
   "phone": "(509) 444-8200",
   "url": "https://www.chas.org",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "52.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -4893,7 +5014,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -6415,7 +6551,11 @@
   "lon": -117.04595197,
   "phone": "(208) 848-8300",
   "url": "http://www.chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "52.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -6438,7 +6578,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -6930,7 +7085,31 @@
   "lon": -122.3221804,
   "phone": "(206) 445-8454",
   "url": "https://www.ichs.com",
-  "languages": [],
+  "languages": [
+   "Amharic",
+   "Chinese",
+   "Cantonese",
+   "Mandarin",
+   "Toisanese",
+   "Filipino",
+   "Tagalog",
+   "Ilocano",
+   "Visayan",
+   "French",
+   "Japanese",
+   "Khmer",
+   "Korean",
+   "Lao",
+   "Mien",
+   "Russian",
+   "Samoan",
+   "Somali",
+   "Spanish",
+   "Taiwanese",
+   "Thai",
+   "Tigrinya",
+   "Vietnamese"
+  ],
   "hours": "32 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -6953,7 +7132,42 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Amharic",
+      "Chinese",
+      "Cantonese",
+      "Mandarin",
+      "Toisanese",
+      "Filipino",
+      "Tagalog",
+      "Ilocano",
+      "Visayan",
+      "French",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Lao",
+      "Mien",
+      "Russian",
+      "Samoan",
+      "Somali",
+      "Spanish",
+      "Taiwanese",
+      "Thai",
+      "Tigrinya",
+      "Vietnamese"
+     ],
+     "quote": "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese",
+     "url": "https://www.ichs.com/interpreter-services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -8590,7 +8804,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -8601,7 +8817,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -8681,7 +8908,11 @@
   "lon": -117.43715065,
   "phone": "(509) 444-8888",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "47.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -8704,7 +8935,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -8899,7 +9145,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -8910,7 +9158,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -9105,7 +9364,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -9116,7 +9377,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -11062,7 +11334,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -11073,7 +11347,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -11462,7 +11747,31 @@
   "lon": -122.28405539,
   "phone": "(206) 788-3500",
   "url": "https://www.ichs.com",
-  "languages": [],
+  "languages": [
+   "Amharic",
+   "Chinese",
+   "Cantonese",
+   "Mandarin",
+   "Toisanese",
+   "Filipino",
+   "Tagalog",
+   "Ilocano",
+   "Visayan",
+   "French",
+   "Japanese",
+   "Khmer",
+   "Korean",
+   "Lao",
+   "Mien",
+   "Russian",
+   "Samoan",
+   "Somali",
+   "Spanish",
+   "Taiwanese",
+   "Thai",
+   "Tigrinya",
+   "Vietnamese"
+  ],
   "hours": "75 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -11485,7 +11794,42 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Amharic",
+      "Chinese",
+      "Cantonese",
+      "Mandarin",
+      "Toisanese",
+      "Filipino",
+      "Tagalog",
+      "Ilocano",
+      "Visayan",
+      "French",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Lao",
+      "Mien",
+      "Russian",
+      "Samoan",
+      "Somali",
+      "Spanish",
+      "Taiwanese",
+      "Thai",
+      "Tigrinya",
+      "Vietnamese"
+     ],
+     "quote": "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese",
+     "url": "https://www.ichs.com/interpreter-services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -12813,7 +13157,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -12824,7 +13170,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -12904,7 +13261,11 @@
   "lon": -117.43562816,
   "phone": "(509) 444-8200",
   "url": "http://www.chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "61.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -12927,7 +13288,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -13843,7 +14219,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -13854,7 +14232,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -13934,7 +14323,11 @@
   "lon": -117.38597771,
   "phone": "(509) 444-8200",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "42.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -13957,7 +14350,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -14655,7 +15063,11 @@
   "lon": -117.36500283,
   "phone": "(509) 444-8200",
   "url": "https://chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "61.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -14678,7 +15090,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -15800,7 +16227,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -15811,7 +16240,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -16715,7 +17155,11 @@
   "lon": -117.36539997,
   "phone": "(509) 444-8200",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "47.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -16738,7 +17182,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -17448,7 +17907,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -17459,7 +17920,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -18260,7 +18732,11 @@
   "lon": -117.40678528,
   "phone": "(509) 444-8200",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "52.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -18283,7 +18759,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -18569,7 +19060,11 @@
   "lon": -117.47649547,
   "phone": "(509) 444-8200",
   "url": "https://chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "52.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -18592,7 +19087,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -20744,7 +21254,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -20755,7 +21267,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -23101,7 +23624,11 @@
   "lon": -117.40678528,
   "phone": "(866) 907-8200",
   "url": "http://www.chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "78 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -23124,7 +23651,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -23422,7 +23964,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -23433,7 +23977,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -23513,7 +24068,11 @@
   "lon": -117.42676136,
   "phone": "(509) 444-8200",
   "url": "https://www.chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "61.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -23536,7 +24095,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -23719,7 +24293,31 @@
   "lon": -122.29726309,
   "phone": "(206) 788-3700",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Amharic",
+   "Chinese",
+   "Cantonese",
+   "Mandarin",
+   "Toisanese",
+   "Filipino",
+   "Tagalog",
+   "Ilocano",
+   "Visayan",
+   "French",
+   "Japanese",
+   "Khmer",
+   "Korean",
+   "Lao",
+   "Mien",
+   "Russian",
+   "Samoan",
+   "Somali",
+   "Spanish",
+   "Taiwanese",
+   "Thai",
+   "Tigrinya",
+   "Vietnamese"
+  ],
   "hours": "16 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -23742,7 +24340,42 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Amharic",
+      "Chinese",
+      "Cantonese",
+      "Mandarin",
+      "Toisanese",
+      "Filipino",
+      "Tagalog",
+      "Ilocano",
+      "Visayan",
+      "French",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Lao",
+      "Mien",
+      "Russian",
+      "Samoan",
+      "Somali",
+      "Spanish",
+      "Taiwanese",
+      "Thai",
+      "Tigrinya",
+      "Vietnamese"
+     ],
+     "quote": "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese",
+     "url": "https://www.ichs.com/interpreter-services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -24131,7 +24764,31 @@
   "lon": -122.34595709,
   "phone": "(206) 533-2600",
   "url": "https://www.ichs.com",
-  "languages": [],
+  "languages": [
+   "Amharic",
+   "Chinese",
+   "Cantonese",
+   "Mandarin",
+   "Toisanese",
+   "Filipino",
+   "Tagalog",
+   "Ilocano",
+   "Visayan",
+   "French",
+   "Japanese",
+   "Khmer",
+   "Korean",
+   "Lao",
+   "Mien",
+   "Russian",
+   "Samoan",
+   "Somali",
+   "Spanish",
+   "Taiwanese",
+   "Thai",
+   "Tigrinya",
+   "Vietnamese"
+  ],
   "hours": "59 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -24154,7 +24811,42 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Amharic",
+      "Chinese",
+      "Cantonese",
+      "Mandarin",
+      "Toisanese",
+      "Filipino",
+      "Tagalog",
+      "Ilocano",
+      "Visayan",
+      "French",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Lao",
+      "Mien",
+      "Russian",
+      "Samoan",
+      "Somali",
+      "Spanish",
+      "Taiwanese",
+      "Thai",
+      "Tigrinya",
+      "Vietnamese"
+     ],
+     "quote": "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese",
+     "url": "https://www.ichs.com/interpreter-services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -24452,7 +25144,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -24463,7 +25157,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -25585,7 +26290,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -25596,7 +26303,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -26603,7 +27321,11 @@
   "lon": -117.41971788,
   "phone": "(509) 444-8888",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "47.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -26626,7 +27348,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -26809,7 +27546,11 @@
   "lon": -117.39075346,
   "phone": "(509) 444-8200",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "52.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -26832,7 +27573,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -27118,7 +27874,11 @@
   "lon": -117.40678528,
   "phone": "(509) 444-8200",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "50 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -27141,7 +27901,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -28057,7 +28832,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -28068,7 +28845,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -28869,7 +29657,11 @@
   "lon": -117.36940928,
   "phone": "(509) 444-8200",
   "url": "https://chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "52.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -28892,7 +29684,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -29075,7 +29882,11 @@
   "lon": -117.42154531,
   "phone": "(509) 444-8888",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "40 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -29098,7 +29909,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -29293,7 +30119,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -29304,7 +30132,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -30826,7 +31665,11 @@
   "lon": -117.37770845,
   "phone": "(509) 444-8200",
   "url": "https://www.chas.org",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "50 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -30849,7 +31692,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -30929,7 +31787,31 @@
   "lon": -122.15305958,
   "phone": "(425) 373-3000",
   "url": "https://www.ichs.com",
-  "languages": [],
+  "languages": [
+   "Amharic",
+   "Chinese",
+   "Cantonese",
+   "Mandarin",
+   "Toisanese",
+   "Filipino",
+   "Tagalog",
+   "Ilocano",
+   "Visayan",
+   "French",
+   "Japanese",
+   "Khmer",
+   "Korean",
+   "Lao",
+   "Mien",
+   "Russian",
+   "Samoan",
+   "Somali",
+   "Spanish",
+   "Taiwanese",
+   "Thai",
+   "Tigrinya",
+   "Vietnamese"
+  ],
   "hours": "60 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -30952,7 +31834,42 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Amharic",
+      "Chinese",
+      "Cantonese",
+      "Mandarin",
+      "Toisanese",
+      "Filipino",
+      "Tagalog",
+      "Ilocano",
+      "Visayan",
+      "French",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Lao",
+      "Mien",
+      "Russian",
+      "Samoan",
+      "Somali",
+      "Spanish",
+      "Taiwanese",
+      "Thai",
+      "Tigrinya",
+      "Vietnamese"
+     ],
+     "quote": "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese",
+     "url": "https://www.ichs.com/interpreter-services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -32062,7 +32979,11 @@
   "lon": -117.31717293,
   "phone": "(509) 444-8200",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "40 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -32085,7 +33006,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -32795,7 +33731,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -32806,7 +33744,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -33504,7 +34453,31 @@
   "lon": -122.3221804,
   "phone": "(206) 788-3700",
   "url": "https://www.ichs.com",
-  "languages": [],
+  "languages": [
+   "Amharic",
+   "Chinese",
+   "Cantonese",
+   "Mandarin",
+   "Toisanese",
+   "Filipino",
+   "Tagalog",
+   "Ilocano",
+   "Visayan",
+   "French",
+   "Japanese",
+   "Khmer",
+   "Korean",
+   "Lao",
+   "Mien",
+   "Russian",
+   "Samoan",
+   "Somali",
+   "Spanish",
+   "Taiwanese",
+   "Thai",
+   "Tigrinya",
+   "Vietnamese"
+  ],
   "hours": "60 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -33527,7 +34500,42 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Amharic",
+      "Chinese",
+      "Cantonese",
+      "Mandarin",
+      "Toisanese",
+      "Filipino",
+      "Tagalog",
+      "Ilocano",
+      "Visayan",
+      "French",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Lao",
+      "Mien",
+      "Russian",
+      "Samoan",
+      "Somali",
+      "Spanish",
+      "Taiwanese",
+      "Thai",
+      "Tigrinya",
+      "Vietnamese"
+     ],
+     "quote": "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese",
+     "url": "https://www.ichs.com/interpreter-services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -34019,7 +35027,11 @@
   "lon": -117.23362346,
   "phone": "(509) 444-8200",
   "url": "https://chas.org/location/east-mission-dental-clinic/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "84.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -34042,7 +35054,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -34122,7 +35149,11 @@
   "lon": -117.36643899,
   "phone": "(509) 444-8200",
   "url": "https://chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "52.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -34145,7 +35176,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -34946,7 +35992,31 @@
   "lon": -122.14032713,
   "phone": "(425) 373-3135",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Amharic",
+   "Chinese",
+   "Cantonese",
+   "Mandarin",
+   "Toisanese",
+   "Filipino",
+   "Tagalog",
+   "Ilocano",
+   "Visayan",
+   "French",
+   "Japanese",
+   "Khmer",
+   "Korean",
+   "Lao",
+   "Mien",
+   "Russian",
+   "Samoan",
+   "Somali",
+   "Spanish",
+   "Taiwanese",
+   "Thai",
+   "Tigrinya",
+   "Vietnamese"
+  ],
   "hours": "35 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -34969,7 +36039,42 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Amharic",
+      "Chinese",
+      "Cantonese",
+      "Mandarin",
+      "Toisanese",
+      "Filipino",
+      "Tagalog",
+      "Ilocano",
+      "Visayan",
+      "French",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Lao",
+      "Mien",
+      "Russian",
+      "Samoan",
+      "Somali",
+      "Spanish",
+      "Taiwanese",
+      "Thai",
+      "Tigrinya",
+      "Vietnamese"
+     ],
+     "quote": "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese",
+     "url": "https://www.ichs.com/interpreter-services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -35255,7 +36360,11 @@
   "lon": -117.40678528,
   "phone": "(509) 444-8888",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "40 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -35278,7 +36387,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -36606,7 +37730,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -36617,7 +37743,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -37533,7 +38670,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -37544,7 +38683,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -38551,7 +39701,11 @@
   "lon": -117.5657122,
   "phone": "(509) 444-8200",
   "url": "https://www.chas.org",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "52.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -38574,7 +39728,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -39993,7 +41162,11 @@
   "lon": -117.23362346,
   "phone": "(509) 444-8204",
   "url": "https://chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "78 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -40016,7 +41189,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -40817,7 +42005,11 @@
   "lon": -117.40125716,
   "phone": "(509) 444-8200",
   "url": "https://chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "40 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -40840,7 +42032,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -41229,7 +42436,31 @@
   "lon": -122.31656947,
   "phone": "(206) 462-7162",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Amharic",
+   "Chinese",
+   "Cantonese",
+   "Mandarin",
+   "Toisanese",
+   "Filipino",
+   "Tagalog",
+   "Ilocano",
+   "Visayan",
+   "French",
+   "Japanese",
+   "Khmer",
+   "Korean",
+   "Lao",
+   "Mien",
+   "Russian",
+   "Samoan",
+   "Somali",
+   "Spanish",
+   "Taiwanese",
+   "Thai",
+   "Tigrinya",
+   "Vietnamese"
+  ],
   "hours": "42.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -41252,7 +42483,42 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Amharic",
+      "Chinese",
+      "Cantonese",
+      "Mandarin",
+      "Toisanese",
+      "Filipino",
+      "Tagalog",
+      "Ilocano",
+      "Visayan",
+      "French",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Lao",
+      "Mien",
+      "Russian",
+      "Samoan",
+      "Somali",
+      "Spanish",
+      "Taiwanese",
+      "Thai",
+      "Tigrinya",
+      "Vietnamese"
+     ],
+     "quote": "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese",
+     "url": "https://www.ichs.com/interpreter-services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -41744,7 +43010,31 @@
   "lon": -122.22165296,
   "phone": "(253) 444-0106",
   "url": "https://www.ichs.com",
-  "languages": [],
+  "languages": [
+   "Amharic",
+   "Chinese",
+   "Cantonese",
+   "Mandarin",
+   "Toisanese",
+   "Filipino",
+   "Tagalog",
+   "Ilocano",
+   "Visayan",
+   "French",
+   "Japanese",
+   "Khmer",
+   "Korean",
+   "Lao",
+   "Mien",
+   "Russian",
+   "Samoan",
+   "Somali",
+   "Spanish",
+   "Taiwanese",
+   "Thai",
+   "Tigrinya",
+   "Vietnamese"
+  ],
   "hours": "45 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -41767,7 +43057,42 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Amharic",
+      "Chinese",
+      "Cantonese",
+      "Mandarin",
+      "Toisanese",
+      "Filipino",
+      "Tagalog",
+      "Ilocano",
+      "Visayan",
+      "French",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Lao",
+      "Mien",
+      "Russian",
+      "Samoan",
+      "Somali",
+      "Spanish",
+      "Taiwanese",
+      "Thai",
+      "Tigrinya",
+      "Vietnamese"
+     ],
+     "quote": "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese",
+     "url": "https://www.ichs.com/interpreter-services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -42053,7 +43378,11 @@
   "lon": -117.40678528,
   "phone": "(509) 444-8888",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "40 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -42076,7 +43405,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -42568,7 +43912,11 @@
   "lon": -117.38912913,
   "phone": "(509) 444-8200",
   "url": "https://chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "52.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -42591,7 +43939,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -43095,7 +44458,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -43106,7 +44471,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -43919,7 +45295,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -43930,7 +45308,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -44319,7 +45708,11 @@
   "lon": -117.19197437,
   "phone": "(509) 444-8200",
   "url": "http://chas.org/",
-  "languages": [],
+  "languages": [
+   "Marshallese",
+   "Spanish",
+   "Russian"
+  ],
   "hours": "61.5 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -44342,7 +45735,22 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Marshallese",
+      "Spanish",
+      "Russian"
+     ],
+     "quote": "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers.",
+     "url": "https://chas.org/for-patients/patient-resources/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:57+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -44434,7 +45842,9 @@
   "modality": [
    "in_person"
   ],
-  "fit_tags": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
   "culturally_specific_for": [],
   "access_mode": null,
   "cost": "sliding_scale",
@@ -44445,7 +45855,18 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "Our services for LGBTQIA2S+ patients include:",
+     "url": "https://www.healthpointchc.org/health-services/gender-affirming-care",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:58+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -44834,7 +46255,31 @@
   "lon": -122.30928635,
   "phone": "(206) 332-7160",
   "url": null,
-  "languages": [],
+  "languages": [
+   "Amharic",
+   "Chinese",
+   "Cantonese",
+   "Mandarin",
+   "Toisanese",
+   "Filipino",
+   "Tagalog",
+   "Ilocano",
+   "Visayan",
+   "French",
+   "Japanese",
+   "Khmer",
+   "Korean",
+   "Lao",
+   "Mien",
+   "Russian",
+   "Samoan",
+   "Somali",
+   "Spanish",
+   "Taiwanese",
+   "Thai",
+   "Tigrinya",
+   "Vietnamese"
+  ],
   "hours": "35 hours/week",
   "eligibility_notes": "Serves everyone regardless of ability to pay; sliding fee scale.",
   "attributes": {
@@ -44857,7 +46302,42 @@
   "access_basis": "Source lists a street address for the site | HRSA Health Center Program Compliance Manual ch. 9: health centers must have a sliding fee discount program and 'no patient shall be denied service due to an individual's inability to pay' (https://bphc.hrsa.gov/compliance/compliance-manual/chapter9)",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Amharic",
+      "Chinese",
+      "Cantonese",
+      "Mandarin",
+      "Toisanese",
+      "Filipino",
+      "Tagalog",
+      "Ilocano",
+      "Visayan",
+      "French",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Lao",
+      "Mien",
+      "Russian",
+      "Samoan",
+      "Somali",
+      "Spanish",
+      "Taiwanese",
+      "Thai",
+      "Tigrinya",
+      "Vietnamese"
+     ],
+     "quote": "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese",
+     "url": "https://www.ichs.com/interpreter-services",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [
    "Free or sliding fee"
   ],
@@ -88717,7 +90197,7 @@
   "phone": "(206) 477-0600",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday - Friday: 7:30 am to 6 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C01",
@@ -88737,9 +90217,22 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [],
-  "burden_score": 0,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday - Friday: 7:30 am to 6 pm",
+     "quote": "Monday - Friday: 7:30 am to 6 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Evening or weekend hours"
+  ],
+  "burden_score": 14,
   "burden_inputs": {
    "walk_in": {
     "value": "unknown",
@@ -88758,8 +90251,8 @@
     "based_on": "transit_access"
    },
    "evening_weekend": {
-    "value": "unknown",
-    "based_on": "no hours listed"
+    "value": "yes",
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -88811,7 +90304,7 @@
   "phone": "(206) 263-2460",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Tuesday: 8:30 am to 12 pm, 1 pm to 5 pm; Closed for lunch: 12 pm to 1 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C02",
@@ -88831,7 +90324,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Tuesday: 8:30 am to 12 pm, 1 pm to 5 pm; Closed for lunch: 12 pm to 1 pm",
+     "quote": "Tuesday: 8:30 am to 12 pm, 1 pm to 5 pm Closed for lunch: 12 pm to 1 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -88853,7 +90357,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -88999,7 +90503,7 @@
   "phone": "(206) 263-7908",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday - Friday , 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C04",
@@ -89019,7 +90523,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday - Friday , 8 am to 5 pm",
+     "quote": "Monday - Friday , 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -89041,7 +90556,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -89187,7 +90702,7 @@
   "phone": "(206) 477-2335",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday: 8 am to 5 pm; Wednesday: 9 am to 6 pm; Thursday: 8 am to 5 pm; Friday: 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C08",
@@ -89207,9 +90722,22 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [],
-  "burden_score": 0,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday: 8 am to 5 pm; Wednesday: 9 am to 6 pm; Thursday: 8 am to 5 pm; Friday: 8 am to 5 pm",
+     "quote": "Monday: 8 am to 5 pm Wednesday: 9 am to 6 pm Thursday: 8 am to 5 pm Friday: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Evening or weekend hours"
+  ],
+  "burden_score": 14,
   "burden_inputs": {
    "walk_in": {
     "value": "unknown",
@@ -89228,8 +90756,8 @@
     "based_on": "transit_access"
    },
    "evening_weekend": {
-    "value": "unknown",
-    "based_on": "no hours listed"
+    "value": "yes",
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -89281,7 +90809,7 @@
   "phone": "(206) 477-2335",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "2nd and 4th Tuesdays of the month: 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C07",
@@ -89301,7 +90829,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "2nd and 4th Tuesdays of the month: 8 am to 5 pm",
+     "quote": "2nd and 4th Tuesdays of the month: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -89323,7 +90862,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -89375,7 +90914,7 @@
   "phone": "(206) 477-6800",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday - Friday: 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C10",
@@ -89395,7 +90934,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday - Friday: 8 am to 5 pm",
+     "quote": "Monday - Friday: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -89417,7 +90967,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -89469,7 +91019,7 @@
   "phone": "(206) 263-2460",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday only: 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C16",
@@ -89489,7 +91039,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday only: 8 am to 5 pm",
+     "quote": "Monday only: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -89511,7 +91072,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -89563,7 +91124,7 @@
   "phone": "(206) 263-2460",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday and Tuesday: Closed; Every 1st and 3rd Wednesday per month: 8 am to 5 pm; Thursday and Friday: Closed",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C17",
@@ -89583,7 +91144,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday and Tuesday: Closed; Every 1st and 3rd Wednesday per month: 8 am to 5 pm; Thursday and Friday: Closed",
+     "quote": "Monday and Tuesday: Closed Every 1st and 3rd Wednesday per month: 8 am to 5 pm Thursday and Friday: Closed",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -89605,7 +91177,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -89751,7 +91323,7 @@
   "phone": "(206) 477-1870",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Tuesday 8 am to 5 pm; Wednesday 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C18",
@@ -89771,7 +91343,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Tuesday 8 am to 5 pm; Wednesday 8 am to 5 pm",
+     "quote": "Tuesday: 8 am to 5 pm Wednesday: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -89793,7 +91376,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -89939,7 +91522,7 @@
   "phone": "(206) 477-1870",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Friday: 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C19",
@@ -89959,7 +91542,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Friday: 8 am to 5 pm",
+     "quote": "Friday: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -89981,7 +91575,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -90597,7 +92191,7 @@
   "phone": "(206) 477-6950",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday - Friday: 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C23",
@@ -90617,7 +92211,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday - Friday: 8 am to 5 pm",
+     "quote": "Monday - Friday: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -90639,7 +92244,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -90691,7 +92296,7 @@
   "phone": "(206) 263-2460",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday, Wednesday, Thursday and Friday: 8 am to 4:30 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C22",
@@ -90711,7 +92316,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday, Wednesday, Thursday and Friday: 8 am to 4:30 pm",
+     "quote": "Monday, Wednesday, Thursday and Friday: 8 am to 4:30 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -90733,7 +92349,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -90785,7 +92401,7 @@
   "phone": "(206) 477-0014",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Thursdays: 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C24",
@@ -90805,7 +92421,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Thursdays: 8 am to 5 pm",
+     "quote": "Thursdays: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -90827,7 +92454,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -90973,7 +92600,7 @@
   "phone": "(206) 477-0014",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday, Wednesday and Friday: 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C26",
@@ -90993,7 +92620,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday, Wednesday and Friday: 8 am to 5 pm",
+     "quote": "Monday, Wednesday and Friday: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -91015,7 +92653,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -91161,7 +92799,7 @@
   "phone": "(206) 477-0014",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Tuesdays: 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C30",
@@ -91181,7 +92819,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Tuesdays: 8 am to 5 pm",
+     "quote": "Tuesdays: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -91203,7 +92852,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -91349,7 +92998,7 @@
   "phone": "(206) 477-0014",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday through Thursday: 8 am to 5 pm; Friday: Closed",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C28",
@@ -91369,7 +93018,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday through Thursday: 8 am to 5 pm; Friday: Closed",
+     "quote": "Monday through Thursday: 8 am to 5 pm Friday: Closed",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -91391,7 +93051,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -91631,7 +93291,7 @@
   "phone": "(206) 477-0100",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday - Friday: 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C32",
@@ -91651,7 +93311,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday - Friday: 8 am to 5 pm",
+     "quote": "Monday - Friday: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -91673,7 +93344,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -91819,7 +93490,7 @@
   "phone": "(206) 870-3588",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday to Friday: 8 am to 5 pm; Saturday: 8 am - 1 pm every 2nd and 4th Saturday of the month",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C39",
@@ -91839,9 +93510,22 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [],
-  "burden_score": 0,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday to Friday: 8 am to 5 pm; Saturday: 8 am - 1 pm every 2nd and 4th Saturday of the month",
+     "quote": "Monday to Friday: 8 am to 5 pm Saturday: 8 am - 1 pm every 2nd and 4th Saturday of the month",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Evening or weekend hours"
+  ],
+  "burden_score": 14,
   "burden_inputs": {
    "walk_in": {
     "value": "unknown",
@@ -91860,8 +93544,8 @@
     "based_on": "transit_access"
    },
    "evening_weekend": {
-    "value": "unknown",
-    "based_on": "no hours listed"
+    "value": "yes",
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -91913,7 +93597,7 @@
   "phone": "(206) 477-1870",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Monday and Thursday: 8 am to 5 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C36",
@@ -91933,7 +93617,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Monday and Thursday: 8 am to 5 pm",
+     "quote": "Monday and Thursday: 8 am to 5 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -91955,7 +93650,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -92007,7 +93702,7 @@
   "phone": "(206) 477-1870",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Every 3rd Wed of the month: 10 am to 2:30 pm; Closed for lunch: 12 pm to 1 pm",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L35C37",
@@ -92027,7 +93722,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Every 3rd Wed of the month: 10 am to 2:30 pm; Closed for lunch: 12 pm to 1 pm",
+     "quote": "Every 3rd Wed of the month: 10 am to 2:30 pm Closed for lunch: 12 pm to 1 pm",
+     "url": "https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -92049,7 +93755,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -96425,7 +98131,7 @@
   "phone": "(509) 323-2830",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu, phone appointments only: 7 a.m.-12 p.m., 12:30-4:30 p.m.",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L47C03",
@@ -96445,7 +98151,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu, phone appointments only: 7 a.m.-12 p.m., 12:30-4:30 p.m.",
+     "quote": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu, phone appointments only: 7 a.m.-12 p.m., 12:30-4:30 p.m.",
+     "url": "https://srhd.org/programs-and-services/wic/wic-locations",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -96467,7 +98184,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -96519,7 +98236,7 @@
   "phone": "(509) 276-3770",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Thu: 7:30 a.m.-12 p.m., 12:30-4:30 p.m.",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L47C01",
@@ -96539,7 +98256,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Thu: 7:30 a.m.-12 p.m., 12:30-4:30 p.m.",
+     "quote": "Thu: 7:30 a.m.-12 p.m., 12:30-4:30 p.m.",
+     "url": "https://srhd.org/programs-and-services/wic/wic-locations",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -96561,7 +98289,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -96613,7 +98341,7 @@
   "phone": "(509) 324-1508",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Second Tuesday of each month during the school year: 8:30 a.m.-12 p.m., 12:30-3:30 p.m.",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L47C07",
@@ -96633,7 +98361,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Second Tuesday of each month during the school year: 8:30 a.m.-12 p.m., 12:30-3:30 p.m.",
+     "quote": "Second Tuesday of each month during the school year: 8:30 a.m.-12 p.m., 12:30-3:30 p.m.",
+     "url": "https://srhd.org/programs-and-services/wic/wic-locations",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -96655,7 +98394,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -96707,7 +98446,7 @@
   "phone": "(509) 323-2828",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu: 7 a.m.-12 p.m., 12:30-4:30 p.m.",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L47C05",
@@ -96727,7 +98466,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu: 7 a.m.-12 p.m., 12:30-4:30 p.m.",
+     "quote": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu: 7 a.m.-12 p.m., 12:30-4:30 p.m.",
+     "url": "https://srhd.org/programs-and-services/wic/wic-locations",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -96749,7 +98499,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -96989,7 +98739,7 @@
   "phone": "(509) 323-2800",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu: 7 a.m.-12 p.m., 12:30-4:30 p.m.",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L47C06",
@@ -97009,7 +98759,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu: 7 a.m.-12 p.m., 12:30-4:30 p.m.",
+     "quote": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu: 7 a.m.-12 p.m., 12:30-4:30 p.m.",
+     "url": "https://srhd.org/programs-and-services/wic/wic-locations",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -97031,7 +98792,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -100373,7 +102134,7 @@
   "phone": "(509) 323-2818",
   "url": "https://doh.wa.gov/you-and-your-family/wic",
   "languages": [],
-  "hours": null,
+  "hours": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu: 7 a.m-12 p.m., 12:30-4:30 p.m.",
   "eligibility_notes": null,
   "attributes": {
    "alternate_id": "L47C04",
@@ -100393,7 +102154,18 @@
   "access_basis": "Source lists a street address for the site",
   "populations_served": [],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu: 7 a.m-12 p.m., 12:30-4:30 p.m.",
+     "quote": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu: 7 a.m-12 p.m., 12:30-4:30 p.m.",
+     "url": "https://srhd.org/programs-and-services/wic/wic-locations",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:38:55+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -100415,7 +102187,7 @@
    },
    "evening_weekend": {
     "value": "unknown",
-    "based_on": "no hours listed"
+    "based_on": "hours"
    },
    "no_waitlist": {
     "value": "unknown",
@@ -387211,8 +388983,7 @@
   "org": "St Stephen Housing Association",
   "sector": null,
   "service_tags": [
-   "emergency_shelter",
-   "rent_utility_help"
+   "emergency_shelter"
   ],
   "programs": [],
   "address": "13055 SE 192nd Street",
@@ -387492,5 +389263,718 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from nwjustice.org"
+ },
+ {
+  "id": "curated:5bf29258573f",
+  "name": "CISC Seattle Family Resource Center",
+  "org": "Chinese Information and Service Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "611 S Lane St",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98104",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 624-5633",
+  "url": "https://cisc-seattle.org/family-support/",
+  "languages": [
+   "Cantonese",
+   "Mandarin",
+   "Chinese"
+  ],
+  "hours": "Mon-Fri 8:30 AM-5:00 PM",
+  "eligibility_notes": "Family resource center for immigrant families: parent and caregiver education, parent-child activities, workshops, information and referral; bilingual staff.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "immigrants who speak Cantonese, Mandarin, Russian, Vietnamese, Ukrainian, Spanish"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "immigrants and their families"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Cantonese",
+      "Mandarin",
+      "Chinese"
+     ],
+     "quote": "CISC Seattle Family Resource Center Location: CISC Seattle Languages offered: Cantonese, Mandarin",
+     "url": "https://cisc-seattle.org/family-support/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:11+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Mon-Fri 8:30 AM-5:00 PM",
+     "quote": "Hours of Operation: Mon thru Fri, From 8:30 AM to 5:00 PM",
+     "url": "https://cisc-seattle.org/contact/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:15+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "immigrants and their families"
+     ],
+     "quote": "CISC is a nonprofit organization working to support immigrants and their families",
+     "url": "https://cisc-seattle.org/about/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:17+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": [
+      "immigrants who speak Cantonese, Mandarin, Russian, Vietnamese, Ukrainian, Spanish"
+     ],
+     "quote": "Our team of bilingual staff provides linguistically and culturally appropriate information, referral, advocacy, social, and support services to immigrants who speak Cantonese, Mandarin, Russian, Vietnamese, Ukrainian, Spanish, and many more languages.",
+     "url": "https://cisc-seattle.org/about/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:20+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "culturally_specific",
+     "quote": "linguistically and culturally appropriate information, referral, advocacy, social, and support services to immigrants",
+     "url": "https://cisc-seattle.org/about/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:20+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CISC+Seattle+Family+Resource+Center+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CISC+Seattle+Family+Resource+Center&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CISC+Seattle+Family+Resource+Center%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://cisc-seattle.org/family-support/",
+  "source_publisher": "CISC",
+  "source_record_id": null,
+  "source_url": "https://cisc-seattle.org/family-support/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from cisc-seattle.org"
+ },
+ {
+  "id": "curated:c502ad37f343",
+  "name": "CISC South King County Family Resource Center (Renton)",
+  "org": "Chinese Information and Service Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "725 Powell Ave SW #100",
+  "city": "Renton",
+  "state": "WA",
+  "zip": "98057",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 624-5633",
+  "url": "https://cisc-seattle.org/family-support/",
+  "languages": [
+   "Cantonese",
+   "Mandarin",
+   "Vietnamese",
+   "Chinese"
+  ],
+  "hours": null,
+  "eligibility_notes": "Family resource center for immigrant families: parent and caregiver education, parent-child activities, workshops; bilingual staff. By appointment only.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "immigrants who speak Cantonese, Mandarin, Russian, Vietnamese, Ukrainian, Spanish"
+  ],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "languages": [
+    {
+     "value": [
+      "Cantonese",
+      "Mandarin",
+      "Vietnamese",
+      "Chinese"
+     ],
+     "quote": "CISC South King County Family Resource Center Location: CISC Renton Languages offered: Cantonese, Mandarin, Vietnamese",
+     "url": "https://cisc-seattle.org/family-support/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:20+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Fax Number: 253-277-2953 Hours of Operation: By Appointment Only",
+     "url": "https://cisc-seattle.org/contact/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:20+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": [
+      "immigrants who speak Cantonese, Mandarin, Russian, Vietnamese, Ukrainian, Spanish"
+     ],
+     "quote": "Our team of bilingual staff provides linguistically and culturally appropriate information, referral, advocacy, social, and support services to immigrants who speak Cantonese, Mandarin, Russian, Vietnamese, Ukrainian, Spanish, and many more languages.",
+     "url": "https://cisc-seattle.org/about/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:20+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "culturally_specific",
+     "quote": "linguistically and culturally appropriate information, referral, advocacy, social, and support services to immigrants",
+     "url": "https://cisc-seattle.org/about/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:20+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CISC+South+King+County+Family+Resource+Center+%28Renton%29+Renton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CISC+South+King+County+Family+Resource+Center+%28Renton%29&find_loc=Renton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CISC+South+King+County+Family+Resource+Center+%28Renton%29%22+Renton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://cisc-seattle.org/family-support/",
+  "source_publisher": "CISC",
+  "source_record_id": null,
+  "source_url": "https://cisc-seattle.org/family-support/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from cisc-seattle.org"
+ },
+ {
+  "id": "curated:f3e31fb41bbf",
+  "name": "Afghan Health Initiative family programs",
+  "org": "Afghan Health Initiative",
+  "sector": "nonprofit",
+  "service_tags": [
+   "baby_supplies",
+   "resource_navigation",
+   "mental_health"
+  ],
+  "programs": [],
+  "address": "16720 SE 271st St, Suite #204",
+  "city": "Covington",
+  "state": "WA",
+  "zip": "98042",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.afghanhealth.org/programs-and-services",
+  "languages": [],
+  "hours": "Walk-in Mon & Fri 10am-2pm, Tue 11am-12pm; other times by appointment",
+  "eligibility_notes": "For immigrant and refugee families: diapers, hygiene kits and household essentials, case management for housing, health care and food assistance, health navigation and mental health support, lead-poisoning home visits, free English classes. Led by and for Afghan immigrants.",
+  "attributes": {},
+  "modality": [
+   "in_person",
+   "home_visit"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "Afghan immigrants and refugees"
+  ],
+  "access_mode": "walk_in_or_appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "immigrant and refugee families"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Walk-in Mon & Fri 10am-2pm, Tue 11am-12pm; other times by appointment",
+     "quote": "Public Walk-In Hours: 10am-2pm Monday & Friday 11am-12pm Tuesday Other times by appointment.",
+     "url": "https://www.afghanhealth.org/contact-us",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:20+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "walk_in_or_appointment",
+     "quote": "Public Walk-In Hours: 10am-2pm Monday & Friday 11am-12pm Tuesday Other times by appointment.",
+     "url": "https://www.afghanhealth.org/contact-us",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:21+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "immigrant and refugee families"
+     ],
+     "quote": "We provide wraparound services that strengthen family well-being by offering essentials like diapers, hygiene kits, and other household necessities",
+     "url": "https://www.afghanhealth.org/programs-and-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:21+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": [
+      "Afghan immigrants and refugees"
+     ],
+     "quote": "As the only nonprofit in Washington State led by and for Afghan immigrants",
+     "url": "https://www.afghanhealth.org/our-mission",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:23+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "culturally_specific",
+     "quote": "AHI provides culturally responsive and linguistically appropriate social services and health advocacy, ensuring Afghan immigrants and refugees",
+     "url": "https://www.afghanhealth.org/our-mission",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:25+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Afghan+Health+Initiative+family+programs+Covington+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Afghan+Health+Initiative+family+programs&find_loc=Covington%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Afghan+Health+Initiative+family+programs%22+Covington"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.afghanhealth.org/programs-and-services",
+  "source_publisher": "Afghan Health Initiative",
+  "source_record_id": null,
+  "source_url": "https://www.afghanhealth.org/programs-and-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from afghanhealth.org"
+ },
+ {
+  "id": "curated:2d2d4a86e352",
+  "name": "Filipino Community of Seattle food bank",
+  "org": "Filipino Community of Seattle",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "5740 Martin Luther King Jr Way S",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98118",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 430-7030",
+  "url": "https://www.filcommsea.org/senior-services",
+  "languages": [],
+  "hours": "Mondays, Tuesdays & Thursdays 12:30-1:00 PM",
+  "eligibility_notes": "Weekly food bank with fresh, culturally appropriate produce and pantry items for families in the area, at the Filipino Community Center.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "culturally_specific"
+  ],
+  "culturally_specific_for": [
+   "Filipinx community"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "elderly, disabled, low income, limited English speaking and immigrant residents"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mondays, Tuesdays & Thursdays 12:30-1:00 PM",
+     "quote": "Food Bank Mondays, Tuesdays & Thursdays | 12:30 PM - 1:00 PM",
+     "url": "https://www.filcommsea.org/senior-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:25+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "elderly, disabled, low income, limited English speaking and immigrant residents"
+     ],
+     "quote": "We serve the elderly, disabled, low income, limited English speaking, immigrant’s lives in Seattle and King County.",
+     "url": "https://www.filcommsea.org/senior-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:26+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": [
+      "Filipinx community"
+     ],
+     "quote": "To foster the well-being of Filipinx in Greater Seattle through culturally appropriate services and gathering spaces.",
+     "url": "https://www.filcommsea.org/about",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:26+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "culturally_specific",
+     "quote": "To foster the well-being of Filipinx in Greater Seattle through culturally appropriate services",
+     "url": "https://www.filcommsea.org/about",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:27+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Filipino+Community+of+Seattle+food+bank+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Filipino+Community+of+Seattle+food+bank&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Filipino+Community+of+Seattle+food+bank%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.filcommsea.org/senior-services",
+  "source_publisher": "Filipino Community of Seattle",
+  "source_record_id": null,
+  "source_url": "https://www.filcommsea.org/senior-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from filcommsea.org"
+ },
+ {
+  "id": "curated:3b25da612847",
+  "name": "Ingersoll Gender Center peer support groups",
+  "org": "Ingersoll Gender Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "peer_support",
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://ingersollgendercenter.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Peer-led support groups for trans, gender nonconforming and questioning people and their friends, family and allies; help navigating resources, including a gender-affirming provider database. Mail only at a Seattle address; contact through the site.",
+  "attributes": {},
+  "modality": [],
+  "fit_tags": [
+   "lgbtq_affirming"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "trans, gender nonconforming and questioning people",
+   "friends, family and community allies"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "fit_tags": [
+    {
+     "value": "lgbtq_affirming",
+     "quote": "An organization by and for transgender and gender nonconforming people providing mutual support through peer led support groups",
+     "url": "https://ingersollgendercenter.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:27+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "trans, gender nonconforming and questioning people",
+      "friends, family and community allies"
+     ],
+     "quote": "Our peer support groups provide a great place for trans folks, gender nonconforming and questioning folks, friends, family and community allies to come together for mutual support.",
+     "url": "https://ingersollgendercenter.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T03:39:29+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Ingersoll+Gender+Center+peer+support+groups+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Ingersoll+Gender+Center+peer+support+groups&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Ingersoll+Gender+Center+peer+support+groups%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ingersollgendercenter.org/",
+  "source_publisher": "Ingersoll Gender Center",
+  "source_record_id": null,
+  "source_url": "https://ingersollgendercenter.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ingersollgendercenter.org"
  }
 ]

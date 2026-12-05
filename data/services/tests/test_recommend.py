@@ -94,6 +94,20 @@ class TestEvidence(unittest.TestCase):
         r2 = evidence.strip_applied(r)
         self.assertEqual(r2["languages"], [])
 
+    def test_org_wide_claims(self):
+        from lib import evidence
+        a = site("a", ["health_center"], org="Clinic Co", url="https://clinic.example/a")
+        b = site("b", ["health_center"], org="Clinic Co", url="https://www.clinic.example/b")
+        c = site("c", ["health_center"], org="Clinic Co", url=None)
+        base = self.claim(field="languages", value=["Spanish"], quote="Se habla español", url="https://clinic.example/lang")
+        base.pop("service_id")
+        rep = evidence.apply([a, b, c], [{**base, "org": "Clinic Co"}])
+        self.assertEqual((a["languages"], b["languages"], c["languages"]), (["Spanish"], ["Spanish"], []))
+        self.assertEqual(rep["accepted"], 2)
+        rep = evidence.apply([a], [{**base, "org": "Clinic Co", "field": "hours", "value": "9-5"}])
+        self.assertEqual(rep["accepted"], 0)
+        self.assertIn("per site", rep["rejected"][0]["why"][0])
+
     def test_quote_normalizer(self):
         sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "evidence"))
         import check
@@ -186,6 +200,33 @@ class TestRecommend(unittest.TestCase):
                         source_url="https://example.org", retrieved_at="2026-12-04", license="x")
         loc, prec = self.places.of_site(s)
         self.assertEqual(prec, "city")
+
+    def test_veteran_only_sites(self):
+        v = site("vet", ["coordinated_entry"])
+        v["name"] = "Additional Access Points for Veterans"
+        services = self.services + [v]
+        places = rc.Places(services)
+        p = persona(help_wanted="housing", HOUSING_status="eligible_now")
+        self.assertNotIn("vet", [t["service_id"] for t in rc.recommend(p, services, places)["top"]])
+        p["veteran"] = "yes"
+        self.assertIn("vet", [t["service_id"] for t in rc.recommend(p, services, places)["top"]])
+
+    def test_stated_restrictions(self):
+        def name_site(n):
+            x = site("x", ["coordinated_entry"])
+            x["name"] = n
+            return rc.stated_restrictions(x)
+        self.assertEqual(name_site("Additional Access Points for Young Adults (Non-Parenting): For those between 17.5 and 24 years old"),
+                         {"age": (17.5, 24.0), "no_children": True})
+        self.assertEqual(name_site("Northwest Youth Services - Youth & Young Adults 13-24"), {"age": (13.0, 24.0)})
+        self.assertEqual(name_site("Community Youth Services - Youth & Young Adults to Age 24"), {"age": (0.0, 24.0)})
+        self.assertEqual(name_site("VOA - Youth & Young Adult Singles and Families with or without Children"), {})
+        self.assertEqual(name_site("Share and Care House - HEN Clients Only"), {"hen_only": True})
+        y = site("young", ["coordinated_entry"])
+        y["name"] = "Young Adults (Non-Parenting) between 17.5 and 24 years old"
+        services = self.services + [y]
+        p = persona(help_wanted="housing", HOUSING_status="eligible_now", age="22", pregnancy_status="pregnant")
+        self.assertNotIn("young", [t["service_id"] for t in rc.recommend(p, services, rc.Places(services))["top"]])
 
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)
