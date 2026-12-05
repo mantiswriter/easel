@@ -12,3 +12,4 @@ Every number comes from counting the repo's data, not from earlier reports.
 | Summary | What it covers | As of |
 |---|---|---|
 | [WA local services database](services-database/README.md) | What is in `data/services`: totals, needs, counties, languages and community fit, sources and checks, field completeness, gaps | 2026-12-05 |
+| [Variables in the navigator](variables/README.md) | Every intake form field and services database column: meaning, allowed values, % filled; how pregnancy status is captured | 2026-12-05 |
