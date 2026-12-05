@@ -318,6 +318,16 @@ class TestRecommend(unittest.TestCase):
         self.assertIn("qt_group", ids(persona(help_wanted="emotional_support;food", lgbtq_affirming="required")))
         self.assertIn("affirming_pantry", ids(persona(help_wanted="food")))  # affirming and open to all
 
+    def test_urgent_housing_first(self):
+        shelter = site("shelter2", ["emergency_shelter"], lat=47.70, lon=-122.33)
+        extra = [site(f"x{i}", [tag]) for i, tag in enumerate(["energy_assistance", "food_bank", "diaper_bank"])]
+        extra[0]["programs"] = [prog("liheap", "delivers")]
+        services = self.services + [shelter] + extra
+        p = persona(help_wanted="utilities;food;baby_supplies;housing", housing_status="at_risk", LIHEAP_status="eligible_now",
+                    children_ages="0")
+        ids = [t["service_id"] for t in rc.recommend(p, services, rc.Places(services))["top"]]
+        self.assertIn("shelter2", ids)  # at risk of losing housing: housing beats a third convenience need
+
     def test_treatment_only_with_substance_use(self):
         sud = site("sud", ["substance_use_treatment", "perinatal_mental_health"])
         services = self.services + [sud]
