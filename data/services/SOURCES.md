@@ -28,7 +28,7 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [`commerce_liheap`](https://www.commerce.wa.gov/community-opportunities/liheap/) LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page) | WA Department of Commerce; each local agency | **PASS** | 30  | 2026-12-05 | Public state web page and agency pages (facts: agency names, phones, addresses, hours). Attribute WA Commerce. | Commerce page last updated 2026-11-18; agency pages read 2026-12-05. Re-check each heating season (October). |
 | [`dshs_cso`](https://www.dshs.wa.gov/office-locations) DSHS Community Services Office locations | WA Department of Social and Health Services | **PASS** | 51  | 2026-12-05 | Public state web page (facts: office names, addresses, phone, hours, coordinates). Attribute WA DSHS. | Read 2026-12-05 from the locator (Service = Community Services Office) and each office's own page. |
 | [`statewide_lines`](manual/statewide_lines.csv) Statewide program lines (see data/services/manual/statewide_lines.csv) | Each row cites its own official page | **PASS** | 2  | 2026-12-05 | Facts from each row's official page | Manual. Re-check rows older than 180 days. |
-| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 739  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
+| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 864  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
 
 ## What each check found
 
@@ -160,8 +160,19 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [ADWAS (Deaf survivors)](https://www.adwas.org/) | Already covered by the DSHS domestic violence program list; it is survivor services only, not general emotional support in ASL. |
 | [DOH lead program pages, DOH diabetes pages, DOH birth certificates, DCS office list node, BFHD car seats, Digital Navigator program]() | Not found (404) or blocked at fetch time; nothing to quote. |
 | [USDA, People for People, Mt Adams Transportation, Skamania County, Orcas Island pages]() | Blocked by robots.txt, DNS failure or not found at fetch time. |
-| [WorkSource office list (PDF) and Parent Support newsletter (PDF)]() | PDF only, which our quote checker cannot read. |
+| [WorkSource office list (PDF) and Parent Support newsletter (PDF)]() | PDF only; not re-tried in round 8 (the WorkSource list names staff and the newsletter is not a service page). |
 | [Seattle Fire smoke alarm program]() | Limited to low-income homeowners 65 and older; still left out as in earlier rounds. |
-| [Pregnant and Parenting Women Case Management (PCAP) site list]() | No current HTML page listing sites to check; not added. |
-| [Washington $35 insulin copay cap (OIC and HCA)](https://www.insurance.wa.gov/) | Only described in PDFs (mandated benefits reports, work group slides), which our quote checker cannot read; OIC and HCA insulin pages not found (404). Medicines are covered by ArrayRx for now. |
 | [DOH Diabetes Prevention and Management page](https://doh.wa.gov/public-health-provider-resources/healthcare-professions-and-facilities/patient-care-resources/diabetes-prevention-and-management) | A provider page that sends people to 2-1-1 to find a program; no program sites of its own. 211-derived listings (ccwa) are not used. |
+| [Catholic Charities Eastern Washington PREPARES (Asotin, Columbia, Garfield)](https://www.cceasternwa.org/) | Its own page names no counties; only a 2-1-1 listing says it serves these counties, and 211 data is not used. |
+| [St Vincent de Paul Clarkston and Babies in Need (diapers)]() | Only found through 2-1-1 listings or news stories; no current program page of their own. |
+| [Catholic Charities Eastern Washington immigration, KIND and Manzanita House]() | Not found (404) or DNS failure at fetch time; nothing to quote. |
+| [Lutheran Community Services Northwest immigration legal services](https://lcsnw.org/) | Page had no service content to quote at fetch time. |
+| [Refugee Women's Alliance (Arabic, Dari and Pashto counseling)](https://www.rewa.org/) | Those languages appear only as translated information downloads, not as languages staff serve in; language claim not made. |
+| [Square Pegs autistic adult group]() | A Meetup page with a personal email contact; not an organization's service page. |
+| [New Alliance Counseling Davenport (Lincoln County)]() | No official site found; Lincoln County emotional support stays a known gap. |
+| [Virginia Mason Franciscan diabetes education]() | Page gives no location or phone to check. |
+| [Providence diabetes education (Boldt)]() | No address in the fetched page. |
+| [Ronald McDonald House Charities (NICU family support)]() | DNS failure at fetch time; nothing to quote. |
+| [Free crib programs in Washington]() | No Washington crib program with its own current page found; cribs stay a known gap. |
+| [Raising Girls]() | School-age youth program, not perinatal or parenting support. |
+| [WSDOT transportation provider directory (PDF)]() | Lists staff personal contacts; reason from earlier rounds stands even though PDFs can now be checked. |

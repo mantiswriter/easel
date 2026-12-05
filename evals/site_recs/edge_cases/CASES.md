@@ -863,8 +863,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. Ellensburg Branch Community Services Office (food, money, 1.7 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. Comm Health CW-Ellensburg (baby supplies, food, 1.6 km)
-   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+3. FISH Community Lunch at Open Table (Ellensburg) (food, 0.0 km)
+   - Source quote (service tags): "FISH welcomes anyone in need of a hot meal to join us for lunch Monday-Friday from 1:00-2:00." ([page](https://kvfish.org/get-a-hot-meal/))
+   - Source quote (hours): "lunch Monday-Friday from 1:00-2:00" ([page](https://kvfish.org/get-a-hot-meal/))
+   - Record source: [Hand-checked entry from https://kvfish.org/get-a-hot-meal/](https://kvfish.org/get-a-hot-meal/)
 
 ## EDGE-36: Cassidy (Lewis County)
 
@@ -2315,14 +2317,17 @@ Notes: no pick lists Punjabi (known data gap)
 
 **Our top 3 today (known gap):**
 
-1. CVCH Connect Mobile Unit (child health, health coverage, 11.7 km)
+1. Cashmere Community Church free community meal (food, 0.0 km)
+   - Source quote (service tags): "Free weekly community meal" ([page](https://cdhd.wa.gov/files/2b1fd841c/Chelan+County+Food+Resources+List+-+English.pdf))
+   - Source quote (hours): "Thursdays 5 - 6:30pm" ([page](https://cdhd.wa.gov/files/2b1fd841c/Chelan+County+Food+Resources+List+-+English.pdf))
+   - Record source: [Hand-checked entry from https://cdhd.wa.gov/files/2b1fd841c/Chelan+County+Food+Resources+List+-+English.pdf](https://cdhd.wa.gov/files/2b1fd841c/Chelan+County+Food+Resources+List+-+English.pdf)
+2. CVCH Connect Mobile Unit (child health, health coverage, 11.7 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-2. Columbia Valley CH-Wenatchee (baby supplies, food, 15.9 km)
-   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
-3. Lifeline Support Center (phone and internet discount) (phone or internet)
-   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
-   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+3. Cashmere Food Pantry (food, 0.0 km)
+   - Source quote (service tags): "Cashmere Food Pantry" ([page](https://cdhd.wa.gov/files/2b1fd841c/Chelan+County+Food+Resources+List+-+English.pdf))
+   - Source quote (hours): "2 nd & 4 th Wednesday: 3:00pm - 4:30pm" ([page](https://cdhd.wa.gov/files/2b1fd841c/Chelan+County+Food+Resources+List+-+English.pdf))
+   - Record source: [Hand-checked entry from https://cdhd.wa.gov/files/2b1fd841c/Chelan+County+Food+Resources+List+-+English.pdf](https://cdhd.wa.gov/files/2b1fd841c/Chelan+County+Food+Resources+List+-+English.pdf)
 
 Notes: no pick lists Pashto (known data gap)
 
@@ -3294,10 +3299,10 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Our top 3 today (pass):**
 
-1. FISH Community Food Bank Diaper Bank (Ellensburg) (baby supplies, 0.0 km)
-   - Source quote (eligibility requirements): "There are no income limits. Any household with young children is welcome to use the Diaper Bank." ([page](https://kvfish.org/diaper-bank/))
-   - Source quote (service tags): "Children under age 3: up to 2 packs of diapers and 2 packs of wipes per week" ([page](https://kvfish.org/diaper-bank/))
-   - Record source: [Hand-checked entry from https://kvfish.org/diaper-bank/](https://kvfish.org/diaper-bank/)
+1. FISH Ellensburg Pantry (baby supplies, food, 0.0 km)
+   - Source quote (service tags): "The Pantry at FISH" ([page](https://kvfish.org/find-groceries/))
+   - Source quote (service tags): "Infant care supplies including diapers, wipes, and hygiene items are available during pantry hours." ([page](https://kvfish.org/find-groceries/))
+   - Record source: [Hand-checked entry from https://kvfish.org/find-groceries/](https://kvfish.org/find-groceries/)
 2. Ellensburg Branch Community Services Office (food, money, 1.7 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
@@ -3692,11 +3697,13 @@ Notes: no pick for people who are autistic (known data gap)
 1. San Juan County Health & Community Services Community Living Connections and family caregiver support (Friday Harbor) (caregiver_support, 0.0 km)
    - Source note (our summary, not a quote): Your county's Community Living Connections office (the Area Agency on Aging): free information and help for older adults, people with disabilities and their families, including the Family Caregiver Support Program for unpaid family caregivers (respite, training, counseling and supplies). Call to talk with someone about what you need.
    - Source: Hand-checked entry from https://washingtoncommunitylivingconnections.org/consumersite/connect/ ([link](https://washingtoncommunitylivingconnections.org/consumersite/connect/))
-2. Sea Mar CHC - Lopez Island (child health, health coverage, 8.1 km)
+2. Friday Harbor Food Bank (food, 0.0 km)
+   - Source quote (service tags): "All are welcome at the Friday Harbor Food Bank." ([page](https://fridayharborfoodbank.org/get-food.html))
+   - Source quote (access mode): "Come any service day, as often as you need." ([page](https://fridayharborfoodbank.org/get-food.html))
+   - Record source: [Hand-checked entry from https://fridayharborfoodbank.org/get-food.html](https://fridayharborfoodbank.org/get-food.html)
+3. Sea Mar CHC - Lopez Island (child health, health coverage, 8.1 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Hope Harbor Children's Center At Saint David's (child care, 0.0 km)
-   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
 
 ## EDGE-151: Selena (Spokane County)
 
@@ -4711,9 +4718,10 @@ Notes: warning: same organization twice: Special Mobility Services
 2. Joyce L. Sobel Family Resource Center (Friday Harbor) (pregnancy and parenting support, 0.0 km)
    - Source quote (service tags): "Join our Rain or Shine Outdoor Playgroups!" ([page](https://www.sjifrc.org/))
    - Record source: [Hand-checked entry from https://www.sjifrc.org/](https://www.sjifrc.org/)
-3. Sea Mar CHC - Lopez Island (child health, health coverage, 8.1 km)
-   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
-   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Friday Harbor Food Bank (food, 0.0 km)
+   - Source quote (service tags): "All are welcome at the Friday Harbor Food Bank." ([page](https://fridayharborfoodbank.org/get-food.html))
+   - Source quote (access mode): "Come any service day, as often as you need." ([page](https://fridayharborfoodbank.org/get-food.html))
+   - Record source: [Hand-checked entry from https://fridayharborfoodbank.org/get-food.html](https://fridayharborfoodbank.org/get-food.html)
 
 ## EDGE-193: Lena (Asotin County)
 
@@ -5059,3 +5067,297 @@ Notes: warning: phone_internet met only by a hotline or navigator
 3. Hopelink (transportation)
    - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
    - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+
+## EDGE-207: Bethany (Pacific County)
+
+**Case:** Raymond (Pacific), rural, no car, pregnant: food
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Pacific County (ZIP 98577); speaks English; works part time; Apple Health (Medicaid); stable housing; no car or transit; food insecure.
+
+**Needs asked:** food. **Also screened:** transportation
+
+> I'm pregnant, due in March. I don't have a car. I need food.
+
+**Checks:** must meet directly food
+
+**Our top 3 today (pass):**
+
+1. North Pacific County Food Bank (Raymond) (food, 0.0 km)
+   - Source quote (service tags): "North Pacific County Food Bank" ([page](https://www.coastalcap.org/health-and-nutrition/food-banks/))
+   - Source quote (hours): "Thurs 3 pm – 6 pm" ([page](https://www.coastalcap.org/health-and-nutrition/food-banks/))
+   - Record source: [Hand-checked entry from https://www.coastalcap.org/health-and-nutrition/food-banks/](https://www.coastalcap.org/health-and-nutrition/food-banks/)
+2. Paratransit Services (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Valley View Health Center - Raymond (child health, health coverage, 0.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-208: Carmen (Ferry County)
+
+**Case:** Republic (Ferry), rural, no car, postpartum: food
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Ferry County (ZIP 99166); speaks English; not working; Apple Health (Medicaid); stable housing; no car or transit; food insecure.
+
+**Needs asked:** food. **Also screened:** transportation
+
+> I had my baby in October. I don't have a car. I need food.
+
+**Checks:** must meet directly food
+
+**Our top 3 today (pass):**
+
+1. Republic Community Services Office (food, money, 0.5 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+2. Special Mobility Services (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Grace Christian Academy free dinner (Republic) (food, 0.0 km)
+   - Source quote (service tags): "Grace Christian Academy free dinner" ([page](https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt))
+   - Source quote (hours): "Tuesdays, 5:30 pm 35 N Clark Ave, Republic" ([page](https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt))
+   - Record source: [Hand-checked entry from https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt](https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt)
+
+## EDGE-209: Darla (Lincoln County)
+
+**Case:** Davenport (Lincoln), rural, pregnant: food
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Lincoln County (ZIP 99122); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; food insecure.
+
+**Needs asked:** food
+
+> I'm pregnant, due in March. I need food.
+
+**Checks:** must meet directly food
+
+**Our top 3 today (pass):**
+
+1. Lincoln CHD-Davenport (baby supplies, food, 1.0 km)
+   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+2. Lincoln County Care & Share (Davenport) (food, 0.0 km)
+   - Source quote (service tags): "Lincoln County Care & Share" ([page](https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt))
+   - Source quote (hours): "Wednesdays 10:00am - 4:00pm Saturdays, 10:00am - 2:00pm 203 Morgan St, Davenport" ([page](https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt))
+   - Record source: [Hand-checked entry from https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt](https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt)
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+
+## EDGE-210: Evelyn (Klickitat County)
+
+**Case:** Goldendale (Klickitat), rural, no car, pregnant: food
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Klickitat County (ZIP 98620); speaks English; works part time; Apple Health (Medicaid); stable housing; no car or transit; food insecure.
+
+**Needs asked:** food. **Also screened:** transportation
+
+> I'm pregnant, due in March. I don't have a car. I need food.
+
+**Checks:** must meet directly food
+
+**Our top 3 today (pass):**
+
+1. Goldendale Branch Community Services Office (food, money, 0.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+2. Community in Motion (formerly Human Services Council) (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Goldendale Food Bank (WAGAP) (food, 0.0 km)
+   - Source quote (service tags): "Goldendale Food Bank" ([page](https://www.wagap.org/food-banks-nutrition))
+   - Source quote (hours): "Open Monday 9:00 - 3:30 pm (closed 12-1:00 for lunch) Wednesday 12:30 - 4:30 pm" ([page](https://www.wagap.org/food-banks-nutrition))
+   - Record source: [Hand-checked entry from https://www.wagap.org/food-banks-nutrition](https://www.wagap.org/food-banks-nutrition)
+
+## EDGE-211: Francine (Jefferson County)
+
+**Case:** Port Townsend (Jefferson), bus, postpartum: food
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Jefferson County (ZIP 98368); speaks English; not working; Apple Health (Medicaid); stable housing; uses public transit; food insecure.
+
+**Needs asked:** food
+
+> I had my baby in October. I need food.
+
+**Checks:** must meet directly food
+
+**Our top 3 today (pass):**
+
+1. Port Townsend Branch Community Services Office (food, money, 0.9 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+2. Jefferson CPH-Port Townsend (baby supplies, food, 0.3 km)
+   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+3. Port Townsend Food Bank (JCFBA) (food, 0.0 km)
+   - Source quote (service tags): "The Port Townsend Food Bank plays a crucial role in addressing the issue of food insecurity." ([page](https://www.jcfba.org/locations))
+   - Source quote (hours): "Families & individuals: Wednesday 10:00am - 3:00pm" ([page](https://www.jcfba.org/locations))
+   - Record source: [Hand-checked entry from https://www.jcfba.org/locations](https://www.jcfba.org/locations)
+
+## EDGE-212: Glenda (San Juan County)
+
+**Case:** Friday Harbor (San Juan), island, no car, pregnant: food
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); San Juan County (ZIP 98250); speaks English; works part time; Apple Health (Medicaid); stable housing; no car or transit; food insecure.
+
+**Needs asked:** food. **Also screened:** transportation
+
+> I'm pregnant, due in March. I don't have a car. I need food.
+
+**Checks:** must meet directly food
+
+**Our top 3 today (pass):**
+
+1. Friday Harbor Food Bank (food, 0.0 km)
+   - Source quote (service tags): "All are welcome at the Friday Harbor Food Bank." ([page](https://fridayharborfoodbank.org/get-food.html))
+   - Source quote (access mode): "Come any service day, as often as you need." ([page](https://fridayharborfoodbank.org/get-food.html))
+   - Record source: [Hand-checked entry from https://fridayharborfoodbank.org/get-food.html](https://fridayharborfoodbank.org/get-food.html)
+2. Northwest Regional Council/Area Agency on Aging (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. San Juan CHCS-Friday Harbor (baby supplies, food, 0.3 km)
+   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+
+## EDGE-213: Harriet (Wahkiakum County)
+
+**Case:** Cathlamet (Wahkiakum), smallest-county food, postpartum: food
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Wahkiakum County (ZIP 98612); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; food insecure.
+
+**Needs asked:** food
+
+> I had my baby in October. I need food.
+
+**Checks:** must meet directly food
+
+**Our top 3 today (pass):**
+
+1. Wahkiakum HHS-Cathlamet (baby supplies, food, 1.6 km)
+   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+2. Helping Hand Food Bank (Cathlamet) (food, 0.0 km)
+   - Source quote (service tags): "Helping Hand Food Bank" ([page](https://coastalharvest.us/find-services/list-of-locations/))
+   - Source quote (hours): "Thursday 10:00am – 2:00pm" ([page](https://coastalharvest.us/find-services/list-of-locations/))
+   - Record source: [Hand-checked entry from https://coastalharvest.us/find-services/list-of-locations/](https://coastalharvest.us/find-services/list-of-locations/)
+3. Cathlamet Clinic (child health, health coverage, 0.6 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-214: Inez (Kittitas County)
+
+**Case:** Ellensburg (Kittitas), Spanish, pregnant: food and diapers
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 1); Kittitas County (ZIP 98926); speaks Spanish; works part time; Apple Health (Medicaid); stable housing; has a car; food insecure.
+
+**Needs asked:** food, baby supplies
+
+> I'm pregnant, due in March. I need food and diapers and baby things. (said in Spanish)
+
+**Checks:** must meet directly food; one pick lists language Spanish
+
+**Our top 3 today (pass):**
+
+1. FISH Ellensburg Pantry (baby supplies, food, 0.0 km)
+   - Source quote (service tags): "The Pantry at FISH" ([page](https://kvfish.org/find-groceries/))
+   - Source quote (service tags): "Infant care supplies including diapers, wipes, and hygiene items are available during pantry hours." ([page](https://kvfish.org/find-groceries/))
+   - Record source: [Hand-checked entry from https://kvfish.org/find-groceries/](https://kvfish.org/find-groceries/)
+2. Ellensburg Branch Community Services Office (food, money, 1.7 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+
+## EDGE-215: Jolene (Skagit County)
+
+**Case:** Mount Vernon (Skagit), halal diet, no car, pregnant: food
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Skagit County (ZIP 98273); speaks English; works part time; Apple Health (Medicaid); stable housing; no car or transit; religion: muslim; diet: halal; food insecure.
+
+**Needs asked:** food. **Also screened:** transportation
+
+> I'm pregnant, due in March. I don't have a car. I need food.
+
+**Checks:** must meet directly food
+
+**Our top 3 today (pass):**
+
+1. Mount Vernon Community Services Office (food, money, 1.5 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+2. Northwest Regional Council/Area Agency on Aging (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Friendship House Cafe (daily lunch and dinner) (food, 0.2 km)
+   - Source quote (service tags): "Friendship House Café" ([page](https://www.communityactionskagit.org/meal-programs/))
+   - Source quote (hours): "Daily Dinner: 5:30pm-6:30 p.m." ([page](https://www.communityactionskagit.org/meal-programs/))
+   - Record source: [Hand-checked entry from https://www.communityactionskagit.org/meal-programs/](https://www.communityactionskagit.org/meal-programs/)
+
+## EDGE-216: Katrina (Okanogan County)
+
+**Case:** Omak (Okanogan), rural, postpartum: food
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Okanogan County (ZIP 98841); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; food insecure.
+
+**Needs asked:** food
+
+> I had my baby in October. I need food.
+
+**Checks:** must meet directly food
+
+**Our top 3 today (pass):**
+
+1. Okanogan County Community Services Office (food, money, 1.0 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+2. Colville Confederated Tribes-Omak (baby supplies, food, 1.2 km)
+   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+3. Omak food pantry (OCCAC network) (food, 0.0 km)
+   - Source quote (service tags): "To apply for food assistance, you can visit the food pantry closest to you and fill out an intake form during the days and times that they are open." ([page](https://occac.com/get-help/food-programs/))
+   - Record source: [Hand-checked entry from https://occac.com/get-help/food-programs/](https://occac.com/get-help/food-programs/)
+
+## EDGE-217: Lucia (Douglas County)
+
+**Case:** Waterville (Douglas), rural, pregnant: food
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Douglas County (ZIP 98858); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; food insecure.
+
+**Needs asked:** food
+
+> I'm pregnant, due in March. I need food.
+
+**Checks:** must meet directly food
+
+**Our top 3 today (pass):**
+
+1. Mansfield Food Bank (food, 0.0 km)
+   - Source quote (service tags): "Mansfield Food Bank" ([page](https://cdhd.wa.gov/files/fabaca599/Douglas+County+Food+Resources+List+-+English.pdf))
+   - Source quote (hours): "1st & 3rd Saturday 10:00am-11:00am" ([page](https://cdhd.wa.gov/files/fabaca599/Douglas+County+Food+Resources+List+-+English.pdf))
+   - Record source: [Hand-checked entry from https://cdhd.wa.gov/files/fabaca599/Douglas+County+Food+Resources+List+-+English.pdf](https://cdhd.wa.gov/files/fabaca599/Douglas+County+Food+Resources+List+-+English.pdf)
+2. Wenatchee Community Services Office (food, money, 23.1 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+
+## EDGE-218: Mabel (Pend Oreille County)
+
+**Case:** Newport (Pend Oreille), rural, no car, postpartum: food
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Pend Oreille County (ZIP 99156); speaks English; not working; Apple Health (Medicaid); stable housing; no car or transit; food insecure.
+
+**Needs asked:** food. **Also screened:** transportation
+
+> I had my baby in October. I don't have a car. I need food.
+
+**Checks:** must meet directly food
+
+**Our top 3 today (pass):**
+
+1. Newport Branch Community Services Office (food, money, 0.6 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+2. Special Mobility Services (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Newport Food Bank (food, 0.0 km)
+   - Source quote (service tags): "Newport Food Bank" ([page](https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt))
+   - Source quote (hours): "Tuesdays, 10:00am-2:00pm 310 ½ W Pine St, Newport" ([page](https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt))
+   - Record source: [Hand-checked entry from https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt](https://docs.google.com/document/d/12O0fEn51-oFosQYZNu8m_R0b61AzhhXx/export?format=txt)
