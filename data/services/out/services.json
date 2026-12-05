@@ -389976,5 +389976,2965 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from ingersollgendercenter.org"
+ },
+ {
+  "id": "curated:4e0fb06625a9",
+  "name": "World Relief Western WA Kids & Families home visiting",
+  "org": "World Relief Western Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "parenting_support"
+  ],
+  "programs": [],
+  "address": "23835 Pacific Hwy S, Suite 100",
+  "city": "Kent",
+  "state": "WA",
+  "zip": "98032",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 277-1121",
+  "url": "https://worldrelief.org/western-wa/access-services/kids-families/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Home visiting for refugee and immigrant parents of children ages 2.5-5 in King County: 1:1 guidance on goals for their children, school readiness. Join the waitlist through the page.",
+  "attributes": {},
+  "modality": [
+   "home_visit"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [
+   "Afghan families"
+  ],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": "waitlist",
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "refugee and immigrant parents"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "waitlist_status": [
+    {
+     "value": "waitlist",
+     "quote": "Inquire below to be added to our waitlist!",
+     "url": "https://worldrelief.org/western-wa/access-services/kids-families/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:08+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "refugee and immigrant parents"
+     ],
+     "quote": "Refugee and immigrant parents in our programs may work 1:1 with a staff member at World Relief to receive personalized guidance on goals for their children.",
+     "url": "https://worldrelief.org/western-wa/access-services/kids-families/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:09+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": [
+      "Afghan families"
+     ],
+     "quote": "More information and resources for Afghan families can be found here .",
+     "url": "https://worldrelief.org/western-wa/access-services/resettlement/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:09+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "no",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=World+Relief+Western+WA+Kids+%26+Families+home+visiting+Kent+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=World+Relief+Western+WA+Kids+%26+Families+home+visiting&find_loc=Kent%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22World+Relief+Western+WA+Kids+%26+Families+home+visiting%22+Kent"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://worldrelief.org/western-wa/access-services/kids-families/",
+  "source_publisher": "World Relief",
+  "source_record_id": null,
+  "source_url": "https://worldrelief.org/western-wa/access-services/kids-families/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from worldrelief.org"
+ },
+ {
+  "id": "curated:b3e74a7b01d4",
+  "name": "Lynnwood Food Bank",
+  "org": "Lynnwood Food Bank",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "5320 176th Street SW",
+  "city": "Lynnwood",
+  "state": "WA",
+  "zip": "98037",
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 745-1635",
+  "url": "https://www.lynnwoodfoodbank.org/",
+  "languages": [],
+  "hours": "Wed 11am-5pm; Fri 10am-1pm",
+  "eligibility_notes": "Free groceries. Proof of income and proof of address are not required.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No proof of income or address required.",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Wed 11am-5pm; Fri 10am-1pm",
+     "quote": "Main schedule: Wednesdays 11am - 5pm and Fridays 10am - 1pm.",
+     "url": "https://www.lynnwoodfoodbank.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:10+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No proof of income or address required.",
+     "quote": "Proof of income is NOT required for service.",
+     "url": "https://www.lynnwoodfoodbank.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:11+00:00"
+    },
+    {
+     "value": "No proof of income or address required.",
+     "quote": "Proof of address/location is NOT required for service.",
+     "url": "https://www.lynnwoodfoodbank.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:11+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Lynnwood+Food+Bank+Lynnwood+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Lynnwood+Food+Bank&find_loc=Lynnwood%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Lynnwood+Food+Bank%22+Lynnwood"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.lynnwoodfoodbank.org/",
+  "source_publisher": "Lynnwood Food Bank",
+  "source_record_id": null,
+  "source_url": "https://www.lynnwoodfoodbank.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from lynnwoodfoodbank.org"
+ },
+ {
+  "id": "curated:905d4a0edf6b",
+  "name": "Edmonds Food Bank",
+  "org": "Edmonds Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "828 Caspers St, L100",
+  "city": "Edmonds",
+  "state": "WA",
+  "zip": "98020",
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 778-5833",
+  "url": "https://edmondsfoodbank.org/get-food/",
+  "languages": [],
+  "hours": "Mon 2:30-5:30 PM; Tue 9:00 AM-12:00 PM",
+  "eligibility_notes": "Free groceries.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon 2:30-5:30 PM; Tue 9:00 AM-12:00 PM",
+     "quote": "Mondays: 2:30–5:30 PM",
+     "url": "https://edmondsfoodbank.org/get-food/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:11+00:00"
+    },
+    {
+     "value": "Mon 2:30-5:30 PM; Tue 9:00 AM-12:00 PM",
+     "quote": "Tuesdays: 9:00 AM–12:00 PM",
+     "url": "https://edmondsfoodbank.org/get-food/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:13+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Edmonds+Food+Bank+Edmonds+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Edmonds+Food+Bank&find_loc=Edmonds%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Edmonds+Food+Bank%22+Edmonds"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://edmondsfoodbank.org/get-food/",
+  "source_publisher": "Edmonds Food Bank",
+  "source_record_id": null,
+  "source_url": "https://edmondsfoodbank.org/get-food/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from edmondsfoodbank.org"
+ },
+ {
+  "id": "curated:62bd12a3c6c4",
+  "name": "Marysville Community Food Bank",
+  "org": "Marysville Community Food Bank",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "4150 88th Street NE",
+  "city": "Marysville",
+  "state": "WA",
+  "zip": "98270",
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 658-1054",
+  "url": "https://www.marysvillefoodbank.org/get-food",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free groceries; households may visit once per week for complete service. Check the site for appointment booking. Hours on the site.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Once per week per household.",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "Once per week per household.",
+     "quote": "Households may visit the Food Bank once per week for complete service.",
+     "url": "https://www.marysvillefoodbank.org/get-food",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:13+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Marysville+Community+Food+Bank+Marysville+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Marysville+Community+Food+Bank&find_loc=Marysville%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Marysville+Community+Food+Bank%22+Marysville"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.marysvillefoodbank.org/get-food",
+  "source_publisher": "Marysville Community Food Bank",
+  "source_record_id": null,
+  "source_url": "https://www.marysvillefoodbank.org/get-food",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from marysvillefoodbank.org"
+ },
+ {
+  "id": "curated:3f02ef98cb89",
+  "name": "Arlington Community Food Bank",
+  "org": "Arlington Community Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "19118 63rd Ave NE",
+  "city": "Arlington",
+  "state": "WA",
+  "zip": "98223",
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.arlingtonfoodbank.org/market/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free groceries by weekly appointment; no ID needed.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "No ID is necessary.",
+     "url": "https://www.arlingtonfoodbank.org/market/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:14+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Weekly appointments necessary.",
+     "url": "https://www.arlingtonfoodbank.org/market/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:15+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Arlington+Community+Food+Bank+Arlington+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Arlington+Community+Food+Bank&find_loc=Arlington%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Arlington+Community+Food+Bank%22+Arlington"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.arlingtonfoodbank.org/market/",
+  "source_publisher": "Arlington Community Food Bank",
+  "source_record_id": null,
+  "source_url": "https://www.arlingtonfoodbank.org/market/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from arlingtonfoodbank.org"
+ },
+ {
+  "id": "curated:d437dc91047e",
+  "name": "Nourish Edgewood Food Bank",
+  "org": "Nourish Pierce County",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "3607 122nd Ave E Suite B",
+  "city": "Edgewood",
+  "state": "WA",
+  "zip": "98372",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 826-4654",
+  "url": "https://nourishpc.org/need-food/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free groceries; no ID, proof of address or proof of income needed. Visit no more than one Nourish site a week. Hours on nourishpc.org.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No ID, address or income proof; visit one Nourish site per week.",
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Nourish Food Banks are Free",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:15+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "No identification, proof of address or proof of income are needed.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No ID, address or income proof; visit one Nourish site per week.",
+     "quote": "Customers are asked to visit no more than one Nourish site weekly.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Nourish+Edgewood+Food+Bank+Edgewood+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Nourish+Edgewood+Food+Bank&find_loc=Edgewood%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Nourish+Edgewood+Food+Bank%22+Edgewood"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://nourishpc.org/contact-us/",
+  "source_publisher": "Nourish Pierce County",
+  "source_record_id": null,
+  "source_url": "https://nourishpc.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from nourishpc.org"
+ },
+ {
+  "id": "curated:c362bd445542",
+  "name": "Nourish Graham Food Bank",
+  "org": "Nourish Pierce County",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "10425 187th St E",
+  "city": "Puyallup",
+  "state": "WA",
+  "zip": "98374",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 846-3805",
+  "url": "https://nourishpc.org/need-food/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free groceries; no ID, proof of address or proof of income needed. Visit no more than one Nourish site a week. Hours on nourishpc.org.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No ID, address or income proof; visit one Nourish site per week.",
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Nourish Food Banks are Free",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "No identification, proof of address or proof of income are needed.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No ID, address or income proof; visit one Nourish site per week.",
+     "quote": "Customers are asked to visit no more than one Nourish site weekly.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Nourish+Graham+Food+Bank+Puyallup+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Nourish+Graham+Food+Bank&find_loc=Puyallup%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Nourish+Graham+Food+Bank%22+Puyallup"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://nourishpc.org/contact-us/",
+  "source_publisher": "Nourish Pierce County",
+  "source_record_id": null,
+  "source_url": "https://nourishpc.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from nourishpc.org"
+ },
+ {
+  "id": "curated:e9750400136d",
+  "name": "Nourish Jackson Street Food Bank",
+  "org": "Nourish Pierce County",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "7410 South 12th St",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98465",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 232-6943",
+  "url": "https://nourishpc.org/need-food/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free groceries; no ID, proof of address or proof of income needed. Visit no more than one Nourish site a week. Hours on nourishpc.org.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No ID, address or income proof; visit one Nourish site per week.",
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Nourish Food Banks are Free",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "No identification, proof of address or proof of income are needed.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No ID, address or income proof; visit one Nourish site per week.",
+     "quote": "Customers are asked to visit no more than one Nourish site weekly.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Nourish+Jackson+Street+Food+Bank+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Nourish+Jackson+Street+Food+Bank&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Nourish+Jackson+Street+Food+Bank%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://nourishpc.org/contact-us/",
+  "source_publisher": "Nourish Pierce County",
+  "source_record_id": null,
+  "source_url": "https://nourishpc.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from nourishpc.org"
+ },
+ {
+  "id": "curated:78ca01ad89d6",
+  "name": "Nourish Lakes Food Bank",
+  "org": "Nourish Pierce County",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "6900 Steilacoom Blvd SW",
+  "city": "Lakewood",
+  "state": "WA",
+  "zip": "98499",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 581-1116",
+  "url": "https://nourishpc.org/need-food/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free groceries; no ID, proof of address or proof of income needed. Visit no more than one Nourish site a week. Hours on nourishpc.org.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No ID, address or income proof; visit one Nourish site per week.",
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Nourish Food Banks are Free",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "No identification, proof of address or proof of income are needed.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No ID, address or income proof; visit one Nourish site per week.",
+     "quote": "Customers are asked to visit no more than one Nourish site weekly.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Nourish+Lakes+Food+Bank+Lakewood+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Nourish+Lakes+Food+Bank&find_loc=Lakewood%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Nourish+Lakes+Food+Bank%22+Lakewood"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://nourishpc.org/contact-us/",
+  "source_publisher": "Nourish Pierce County",
+  "source_record_id": null,
+  "source_url": "https://nourishpc.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from nourishpc.org"
+ },
+ {
+  "id": "curated:a9456b71f152",
+  "name": "Nourish Northwest Food Bank",
+  "org": "Nourish Pierce County",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "2710 North Madison St",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98407",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 756-4974",
+  "url": "https://nourishpc.org/need-food/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free groceries; no ID, proof of address or proof of income needed. Visit no more than one Nourish site a week. Hours on nourishpc.org.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No ID, address or income proof; visit one Nourish site per week.",
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Nourish Food Banks are Free",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "No identification, proof of address or proof of income are needed.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No ID, address or income proof; visit one Nourish site per week.",
+     "quote": "Customers are asked to visit no more than one Nourish site weekly.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Nourish+Northwest+Food+Bank+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Nourish+Northwest+Food+Bank&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Nourish+Northwest+Food+Bank%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://nourishpc.org/contact-us/",
+  "source_publisher": "Nourish Pierce County",
+  "source_record_id": null,
+  "source_url": "https://nourishpc.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from nourishpc.org"
+ },
+ {
+  "id": "curated:3b8df53ee5b5",
+  "name": "Nourish Southeast Food Bank",
+  "org": "Nourish Pierce County",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "1704 E 85th",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98445",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 531-4530",
+  "url": "https://nourishpc.org/need-food/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free groceries; no ID, proof of address or proof of income needed. Visit no more than one Nourish site a week. Hours on nourishpc.org.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No ID, address or income proof; visit one Nourish site per week.",
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Nourish Food Banks are Free",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "No identification, proof of address or proof of income are needed.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No ID, address or income proof; visit one Nourish site per week.",
+     "quote": "Customers are asked to visit no more than one Nourish site weekly.",
+     "url": "https://nourishpc.org/need-food/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Nourish+Southeast+Food+Bank+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Nourish+Southeast+Food+Bank&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Nourish+Southeast+Food+Bank%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://nourishpc.org/contact-us/",
+  "source_publisher": "Nourish Pierce County",
+  "source_record_id": null,
+  "source_url": "https://nourishpc.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from nourishpc.org"
+ },
+ {
+  "id": "curated:1322431fc9ea",
+  "name": "Our Place Community Outreach food market",
+  "org": "Our Place Community Outreach",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "1509 W College Ave",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99201",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 326-7267",
+  "url": "https://www.ourplacespokane.org/services",
+  "languages": [],
+  "hours": "Wed 3:30-6 PM; Thu 10 AM-12:30 PM; last Sat of month 10 AM-12:30 PM",
+  "eligibility_notes": "Free food market; no ID or documentation required.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Wed 3:30-6 PM; Thu 10 AM-12:30 PM; last Sat of month 10 AM-12:30 PM",
+     "quote": "Wednesdays 3:30 - 6 PM",
+     "url": "https://www.ourplacespokane.org/services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:17+00:00"
+    },
+    {
+     "value": "Wed 3:30-6 PM; Thu 10 AM-12:30 PM; last Sat of month 10 AM-12:30 PM",
+     "quote": "Thursdays 10 AM - 12:30 PM",
+     "url": "https://www.ourplacespokane.org/services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:18+00:00"
+    },
+    {
+     "value": "Wed 3:30-6 PM; Thu 10 AM-12:30 PM; last Sat of month 10 AM-12:30 PM",
+     "quote": "plus last Saturday of each month 10 AM - 12:30 PM",
+     "url": "https://www.ourplacespokane.org/services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:18+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "All services are 100% free, no ID or documentation required, no judgement.",
+     "url": "https://www.ourplacespokane.org/services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:18+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "All services are 100% free, no ID or documentation required, no judgement.",
+     "url": "https://www.ourplacespokane.org/services",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:18+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Our+Place+Community+Outreach+food+market+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Our+Place+Community+Outreach+food+market&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Our+Place+Community+Outreach+food+market%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ourplacespokane.org/services",
+  "source_publisher": "Our Place Community Outreach",
+  "source_record_id": null,
+  "source_url": "https://www.ourplacespokane.org/services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ourplacespokane.org"
+ },
+ {
+  "id": "curated:6d49b15a927e",
+  "name": "Partners Inland Northwest food, clothing and diaper bank",
+  "org": "Partners Inland Northwest",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "10814 E Broadway Ave",
+  "city": "Spokane Valley",
+  "state": "WA",
+  "zip": "99206",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 927-1153",
+  "url": "https://partnersinw.org/get-help/food-bank/",
+  "languages": [],
+  "hours": "Mon-Fri 9:00 AM-3:00 PM",
+  "eligibility_notes": "Food bank, clothing bank and diaper bank.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon-Fri 9:00 AM-3:00 PM",
+     "quote": "Food Bank, Clothing Bank, and Diaper Bank services are available Monday-Friday from 9:00 AM-3:00 PM .",
+     "url": "https://partnersinw.org/get-help/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:18+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Partners+Inland+Northwest+food%2C+clothing+and+diaper+bank+Spokane+Valley+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Partners+Inland+Northwest+food%2C+clothing+and+diaper+bank&find_loc=Spokane+Valley%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Partners+Inland+Northwest+food%2C+clothing+and+diaper+bank%22+Spokane+Valley"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://partnersinw.org/get-help/food-bank/",
+  "source_publisher": "Partners Inland Northwest",
+  "source_record_id": null,
+  "source_url": "https://partnersinw.org/get-help/food-bank/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from partnersinw.org"
+ },
+ {
+  "id": "curated:96989d30e079",
+  "name": "FISH of Vancouver food pantry",
+  "org": "FISH of Vancouver",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "906 Harney St",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": "98660",
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 695-4903",
+  "url": "https://fishvancouver.org/food-pantry/",
+  "languages": [],
+  "hours": "Mon-Fri 9:30am-1:30pm; third Sat 10am-noon",
+  "eligibility_notes": "Free groceries; ID not required but helps. Fresh food weekly, pantry staples monthly.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Fresh food once a week; pantry staples once a month.",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon-Fri 9:30am-1:30pm; third Sat 10am-noon",
+     "quote": "Monday to Friday, 9:30am to 1:30pm",
+     "url": "https://fishvancouver.org/food-pantry/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:20+00:00"
+    },
+    {
+     "value": "Mon-Fri 9:30am-1:30pm; third Sat 10am-noon",
+     "quote": "Third Saturdays, 10am to noon",
+     "url": "https://fishvancouver.org/food-pantry/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:21+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Fresh food once a week; pantry staples once a month.",
+     "quote": "Once a week for fresh foods, and once a month for pantry staples.",
+     "url": "https://fishvancouver.org/food-pantry/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:21+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=FISH+of+Vancouver+food+pantry+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=FISH+of+Vancouver+food+pantry&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22FISH+of+Vancouver+food+pantry%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://fishvancouver.org/food-pantry/",
+  "source_publisher": "FISH of Vancouver",
+  "source_record_id": null,
+  "source_url": "https://fishvancouver.org/food-pantry/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from fishvancouver.org"
+ },
+ {
+  "id": "curated:d8b449dad2bc",
+  "name": "Bellingham Food Bank Free Grocery Program",
+  "org": "Bellingham Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "1824 Ellis St",
+  "city": "Bellingham",
+  "state": "WA",
+  "zip": "98225",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 676-0392",
+  "url": "https://www.bellinghamfoodbank.org/get-food/",
+  "languages": [],
+  "hours": "Mon, Wed, Fri 10:00-6:00; Tue 3:30-6:30",
+  "eligibility_notes": "Free groceries; no ID or mail required.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon, Wed, Fri 10:00-6:00; Tue 3:30-6:30",
+     "quote": "Monday, Wednesday, Friday | 10:00 – 6:00 | 1824 Ellis St",
+     "url": "https://www.bellinghamfoodbank.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:21+00:00"
+    },
+    {
+     "value": "Mon, Wed, Fri 10:00-6:00; Tue 3:30-6:30",
+     "quote": "Tuesday | 3:30 – 6:30 | 1824 Ellis St",
+     "url": "https://www.bellinghamfoodbank.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:22+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "No ID or mail required",
+     "url": "https://www.bellinghamfoodbank.org/get-food/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:22+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Bellingham+Food+Bank+Free+Grocery+Program+Bellingham+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Bellingham+Food+Bank+Free+Grocery+Program&find_loc=Bellingham%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Bellingham+Food+Bank+Free+Grocery+Program%22+Bellingham"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.bellinghamfoodbank.org/get-food/",
+  "source_publisher": "Bellingham Food Bank",
+  "source_record_id": null,
+  "source_url": "https://www.bellinghamfoodbank.org/get-food/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from bellinghamfoodbank.org"
+ },
+ {
+  "id": "curated:1e23ff60b0d3",
+  "name": "Ferndale Food Bank",
+  "org": "Ferndale Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "1671 Main Street",
+  "city": "Ferndale",
+  "state": "WA",
+  "zip": "98248",
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 380-2527",
+  "url": "https://www.ferndalefoodbank.org/",
+  "languages": [],
+  "hours": "Mon, Wed, Sat 9AM-11AM",
+  "eligibility_notes": "Free groceries; individuals and families may visit once a week.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Once a week.",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon, Wed, Sat 9AM-11AM",
+     "quote": "We are open for distribution from 9AM-11AM on Mondays, Wednesdays, and Saturdays.",
+     "url": "https://www.ferndalefoodbank.org/appointments",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:23+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Once a week.",
+     "quote": "Single individuals and families can visit once a week",
+     "url": "https://www.ferndalefoodbank.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:25+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Ferndale+Food+Bank+Ferndale+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Ferndale+Food+Bank&find_loc=Ferndale%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Ferndale+Food+Bank%22+Ferndale"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ferndalefoodbank.org/",
+  "source_publisher": "Ferndale Food Bank",
+  "source_record_id": null,
+  "source_url": "https://www.ferndalefoodbank.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ferndalefoodbank.org"
+ },
+ {
+  "id": "curated:4d9a4068dae2",
+  "name": "Thurston County Food Bank Olympia Pantry",
+  "org": "Thurston County Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "220 Thurston Ave NE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98501",
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 352-8597",
+  "url": "https://tcfb.org/services/food-services/pantries-satellites/",
+  "languages": [],
+  "hours": "Mon, Wed, Fri 10:30 AM-3 PM",
+  "eligibility_notes": "Free; no income guidelines; photo ID helpful but not required. 2 full visits a month plus 1 supplemental visit a week across all TCFB sites.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No income guidelines; 2 full visits a month and 1 supplemental visit a week.",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon, Wed, Fri 10:30 AM-3 PM",
+     "quote": "Monday, Wednesday, and Friday: 10:30 AM–3 PM",
+     "url": "https://tcfb.org/services/food-services/pantries-satellites/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:26+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "A photo ID is helpful, but not required.",
+     "url": "https://tcfb.org/services/food-services/new-to-our-food-bank/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:30+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No income guidelines; 2 full visits a month and 1 supplemental visit a week.",
+     "quote": "Visits to the Food Bank are free of charge and there are no income guidelines to access regular services.",
+     "url": "https://tcfb.org/services/food-services/new-to-our-food-bank/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:32+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Visits to the Food Bank are free of charge",
+     "url": "https://tcfb.org/services/food-services/new-to-our-food-bank/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:32+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Thurston+County+Food+Bank+Olympia+Pantry+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Thurston+County+Food+Bank+Olympia+Pantry&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Thurston+County+Food+Bank+Olympia+Pantry%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://tcfb.org/services/food-services/pantries-satellites/",
+  "source_publisher": "Thurston County Food Bank",
+  "source_record_id": null,
+  "source_url": "https://tcfb.org/services/food-services/pantries-satellites/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from tcfb.org"
+ },
+ {
+  "id": "curated:571254b8c59c",
+  "name": "Thurston County Food Bank Lacey Pantry",
+  "org": "Thurston County Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "7027 Martin Way E",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98516",
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 352-8597",
+  "url": "https://tcfb.org/services/food-services/pantries-satellites/",
+  "languages": [],
+  "hours": "Tue, Thu 10 AM-2 PM; 2nd & 4th Wed 5-6:30 PM",
+  "eligibility_notes": "Free; no income guidelines; photo ID helpful but not required. 2 full visits a month plus 1 supplemental visit a week across all TCFB sites.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No income guidelines; 2 full visits a month and 1 supplemental visit a week.",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Tue, Thu 10 AM-2 PM; 2nd & 4th Wed 5-6:30 PM",
+     "quote": "Tuesday and Thursday: 10 AM–2 PM",
+     "url": "https://tcfb.org/services/food-services/pantries-satellites/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:32+00:00"
+    },
+    {
+     "value": "Tue, Thu 10 AM-2 PM; 2nd & 4th Wed 5-6:30 PM",
+     "quote": "2nd & 4th Wednesday of each month: 5–6:30 PM",
+     "url": "https://tcfb.org/services/food-services/pantries-satellites/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:32+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "A photo ID is helpful, but not required.",
+     "url": "https://tcfb.org/services/food-services/new-to-our-food-bank/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:32+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No income guidelines; 2 full visits a month and 1 supplemental visit a week.",
+     "quote": "Visits to the Food Bank are free of charge and there are no income guidelines to access regular services.",
+     "url": "https://tcfb.org/services/food-services/new-to-our-food-bank/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:32+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Visits to the Food Bank are free of charge",
+     "url": "https://tcfb.org/services/food-services/new-to-our-food-bank/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:32+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Thurston+County+Food+Bank+Lacey+Pantry+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Thurston+County+Food+Bank+Lacey+Pantry&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Thurston+County+Food+Bank+Lacey+Pantry%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://tcfb.org/services/food-services/pantries-satellites/",
+  "source_publisher": "Thurston County Food Bank",
+  "source_record_id": null,
+  "source_url": "https://tcfb.org/services/food-services/pantries-satellites/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from tcfb.org"
+ },
+ {
+  "id": "curated:324e3b8039ee",
+  "name": "Granger Food Bank",
+  "org": "Granger Food Bank",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "118 S Main",
+  "city": "Granger",
+  "state": "WA",
+  "zip": "98932",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 930-0800",
+  "url": "https://www.grangerchamber.net/granger-food-bank/",
+  "languages": [],
+  "hours": "Mon 3:30-5:00pm",
+  "eligibility_notes": "Valid proof of ID and proof of residency in Granger required.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Valid proof of ID and proof of residency in Granger required.",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon 3:30-5:00pm",
+     "quote": "Monday: 3:30-5:00pm",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:32+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Valid proof of ID and proof of residency in Granger required.",
+     "quote": "Valid proof of ID and Proof of Residency in Granger",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Granger+Food+Bank+Granger+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Granger+Food+Bank&find_loc=Granger%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Granger+Food+Bank%22+Granger"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3101/Food-Banks",
+  "source_publisher": "Yakima County",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3101/Food-Banks",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Yakima County government web page (public information)"
+ },
+ {
+  "id": "curated:3a7c72748c22",
+  "name": "Highland Food Bank",
+  "org": "Highland Food Bank",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "416 Maple St",
+  "city": "Tieton",
+  "state": "WA",
+  "zip": "98901",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 901-7800",
+  "url": "http://www.highlandfoodbank.org/",
+  "languages": [],
+  "hours": "Sat 8-10am",
+  "eligibility_notes": "No requirements.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No requirements.",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Sat 8-10am",
+     "quote": "Open Saturday 8-10am",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No requirements.",
+     "quote": "No requirements Open Saturday 8-10am",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Highland+Food+Bank+Tieton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Highland+Food+Bank&find_loc=Tieton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Highland+Food+Bank%22+Tieton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3101/Food-Banks",
+  "source_publisher": "Yakima County",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3101/Food-Banks",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Yakima County government web page (public information)"
+ },
+ {
+  "id": "curated:528a770c5ad3",
+  "name": "Selah Food Bank",
+  "org": "Selah Food Bank",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "810 N Park Dr",
+  "city": "Selah",
+  "state": "WA",
+  "zip": "98942",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 698-2336",
+  "url": "https://selahnachesfoodbank.org/",
+  "languages": [],
+  "hours": "Mon & Fri 9:00-11:00am; Wed 5:00-7:00pm",
+  "eligibility_notes": "Visit once per month.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Visit once per month.",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Mon & Fri 9:00-11:00am; Wed 5:00-7:00pm",
+     "quote": "Monday & Friday: 9:00-11:00am Wednesday: 5:00-7:00pm",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Visit once per month.",
+     "quote": "Requirements: Visit once per month",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Selah+Food+Bank+Selah+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Selah+Food+Bank&find_loc=Selah%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Selah+Food+Bank%22+Selah"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3101/Food-Banks",
+  "source_publisher": "Yakima County",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3101/Food-Banks",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Yakima County government web page (public information)"
+ },
+ {
+  "id": "curated:622a7a9b9c7f",
+  "name": "Seventh-Day Adventist Food Pantry Grandview",
+  "org": "Seventh-Day Adventist Food Pantry Grandview",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "110 N Elm",
+  "city": "Grandview",
+  "state": "WA",
+  "zip": "98930",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 882-1314",
+  "url": "https://grandviewsda.org/",
+  "languages": [],
+  "hours": "Wed 9am-11am",
+  "eligibility_notes": "No requirements.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No requirements.",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Wed 9am-11am",
+     "quote": "Wednesday 9am - 11am",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No requirements.",
+     "quote": "No requirements Wednesday 9am - 11am",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Seventh-Day+Adventist+Food+Pantry+Grandview+Grandview+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Seventh-Day+Adventist+Food+Pantry+Grandview&find_loc=Grandview%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Seventh-Day+Adventist+Food+Pantry+Grandview%22+Grandview"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3101/Food-Banks",
+  "source_publisher": "Yakima County",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3101/Food-Banks",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Yakima County government web page (public information)"
+ },
+ {
+  "id": "curated:c7671b89235c",
+  "name": "Sunrise Outreach Center Sunnyside food pantry",
+  "org": "Sunrise Outreach Center Sunnyside food pantry",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "529 S 9th St",
+  "city": "Sunnyside",
+  "state": "WA",
+  "zip": "98944",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 225-9310",
+  "url": "https://www.socyakima.com/",
+  "languages": [],
+  "hours": "Fri 9:30-11:30am",
+  "eligibility_notes": "Annual intake form required for TEFAP food; serves Sunnyside and Outlook.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "Annual intake form required for TEFAP food; serves Sunnyside and Outlook.",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Fri 9:30-11:30am",
+     "quote": "Friday: 9:30-11:30am 529 S 9th St",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "Annual intake form required for TEFAP food; serves Sunnyside and Outlook.",
+     "quote": "Requirements: Annual intake form required for TEFAP Food serving Sunnyside and Outlook",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Sunrise+Outreach+Center+Sunnyside+food+pantry+Sunnyside+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Sunrise+Outreach+Center+Sunnyside+food+pantry&find_loc=Sunnyside%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Sunrise+Outreach+Center+Sunnyside+food+pantry%22+Sunnyside"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3101/Food-Banks",
+  "source_publisher": "Yakima County",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3101/Food-Banks",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Yakima County government web page (public information)"
+ },
+ {
+  "id": "curated:90a8f6da8adb",
+  "name": "Yakima Rotary Food Bank",
+  "org": "Yakima Rotary Food Bank",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "703 Central Ave",
+  "city": "Yakima",
+  "state": "WA",
+  "zip": "98901",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 853-8918",
+  "url": "https://yakimarotaryfoodbank.org/",
+  "languages": [],
+  "hours": "Fri 8:30-12:00pm",
+  "eligibility_notes": "No requirements.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No requirements.",
+  "evidence": {
+   "hours": [
+    {
+     "value": "Fri 8:30-12:00pm",
+     "quote": "Friday: 8:30-12:00pm 703 Central Ave",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "No requirements.",
+     "quote": "Yakima Rotary Food Bank No Requirements",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Yakima+Rotary+Food+Bank+Yakima+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Yakima+Rotary+Food+Bank&find_loc=Yakima%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Yakima+Rotary+Food+Bank%22+Yakima"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3101/Food-Banks",
+  "source_publisher": "Yakima County",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3101/Food-Banks",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Yakima County government web page (public information)"
+ },
+ {
+  "id": "curated:3897230da463",
+  "name": "Peacekeepers Society food bank",
+  "org": "Peacekeepers Society food bank",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "212 S Toppenish Ave",
+  "city": "Toppenish",
+  "state": "WA",
+  "zip": "98948",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 902-9043",
+  "url": "https://www.peacekeepersociety.com/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "No ID or enrollment required; open to everyone; fill out a data survey. Up to 3 bags per household.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "No ID or enrollment required; open to everyone; fill out a data survey. Up to 3 bags per household.",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "No ID or enrollment required; open to everyone; fill out a data survey. Up to 3 bags per household.",
+     "quote": "We do not require any ID’s or enrollment - Open to everyone",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "We do not require any ID’s or enrollment - Open to everyone",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": [
+      "Spanish"
+     ],
+     "quote": "We know limited Spanish please be patient",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "low",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:10:34+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Peacekeepers+Society+food+bank+Toppenish+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Peacekeepers+Society+food+bank&find_loc=Toppenish%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Peacekeepers+Society+food+bank%22+Toppenish"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3101/Food-Banks",
+  "source_publisher": "Yakima County",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3101/Food-Banks",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Yakima County government web page (public information)"
  }
 ]

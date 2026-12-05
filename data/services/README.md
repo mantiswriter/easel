@@ -70,7 +70,11 @@ transit_access, waitlist_status, accepts_apple_health, access_basis, review_link
   - `accepts_apple_health = yes` when FindTreatment.gov lists Medicaid.
   - `fit_tags` (`lgbtq_affirming`, `culturally_specific`, `faith_based`) only when the organization says so
     itself. A church hosting a fridge is not `faith_based`.
-  - `transit_access` and `waitlist_status` stay blank until a transit dataset or a dated waitlist source is joined.
+  - `transit_access` stays blank until a transit dataset is joined. `waitlist_status` is set only for LIHEAP rows
+    (agency page says intake is closed) and curated rows whose own page states a waitlist.
+- Curated food banks outside Seattle (Snohomish, Pierce, Spokane, Clark, Whatcom, Thurston) cite each food bank's
+  own site. Yakima food banks cite Yakima County's public list (yakimacounty.us/3101/Food-Banks) and keep `sector`
+  blank, as for other government-directory rows.
   - `build_report.json` → `field_coverage` shows how many rows have each field.
 - `review_links` holds Google Maps, Yelp and Reddit search links built from the name and city, so a
   navigator can read public reviews there. We store links only: Google's Places policies forbid caching

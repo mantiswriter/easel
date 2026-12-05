@@ -256,47 +256,46 @@
     "score": 150.0
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
+    "service_id": "curated:62bd12a3c6c4",
+    "name": "Marysville Community Food Bank",
+    "org": "Marysville Community Food Bank",
+    "sector": null,
     "why": "you asked for help with food; free",
     "needs_met": [
-     "food",
-     "money"
+     "food"
     ],
     "needs_met_directly": [
-     "food",
-     "money"
+     "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 27.9,
-    "distance_precision": "city",
+    "distance_km": 9.2,
+    "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
+    "address": "4150 88th Street NE, Marysville",
+    "phone": "(360) 658-1054",
+    "url": "https://www.marysvillefoodbank.org/get-food",
     "hours": null,
-    "access_mode": "appointment",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 137.0
+    "source_url": "https://www.marysvillefoodbank.org/get-food",
+    "source_name": "Hand-checked entry from https://www.marysvillefoodbank.org/get-food",
+    "score": 149.5
    },
    {
     "service_id": "curated:bdfc561e97bc",
@@ -384,7 +383,7 @@
     ]
    }
   ],
-  "n_candidates": 496,
+  "n_candidates": 500,
   "unmet_needs": [
    "safety"
   ],
@@ -560,7 +559,7 @@
     ]
    }
   ],
-  "n_candidates": 157,
+  "n_candidates": 164,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -891,7 +890,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1375,
+  "n_candidates": 1381,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1072,7 +1071,7 @@
     ]
    }
   ],
-  "n_candidates": 599,
+  "n_candidates": 603,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1184,51 +1183,50 @@
     "score": 137.9
    },
    {
-    "service_id": "dcyf_child_care:2087237",
-    "name": "Capitol Childcare Center",
-    "org": "Capitol Childcare Center",
-    "sector": null,
-    "why": "you qualify for help with childcare",
+    "service_id": "curated:4d9a4068dae2",
+    "name": "Thurston County Food Bank Olympia Pantry",
+    "org": "Thurston County Food Bank",
+    "sector": "nonprofit",
+    "why": "you asked for help with food; free",
     "needs_met": [
-     "childcare"
+     "food"
     ],
     "needs_met_directly": [
-     "childcare"
+     "food"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "working_connections_child_care: eligible_now"
-    ],
+    "eligibility": "open to anyone",
+    "programs": [],
     "distance_km": 0.0,
     "distance_precision": "zip",
     "distance_note": "same ZIP area",
     "modality": [
      "in_person"
     ],
-    "address": "106 Maple Park Ave SE, Olympia",
-    "phone": null,
-    "url": "https://www.findchildcarewa.org/",
-    "hours": null,
+    "address": "220 Thurston Ave NE, Olympia",
+    "phone": "(360) 352-8597",
+    "url": "https://tcfb.org/services/food-services/pantries-satellites/",
+    "hours": "Mon, Wed, Fri 10:30 AM-3 PM",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
-     "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
-    "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
-    "score": 90.0
+    "source_url": "https://tcfb.org/services/food-services/pantries-satellites/",
+    "source_name": "Hand-checked entry from https://tcfb.org/services/food-services/pantries-satellites/",
+    "score": 157.9
    }
   ],
   "excluded": [],
-  "n_candidates": 240,
+  "n_candidates": 245,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1396,7 +1394,7 @@
     ]
    }
   ],
-  "n_candidates": 1371,
+  "n_candidates": 1376,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1551,7 +1549,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1358,
+  "n_candidates": 1364,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1705,7 +1703,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 912,
+  "n_candidates": 916,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2043,7 +2041,7 @@
     ]
    }
   ],
-  "n_candidates": 1359,
+  "n_candidates": 1362,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -2379,7 +2377,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 595,
+  "n_candidates": 599,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2564,7 +2562,7 @@
     ]
    }
   ],
-  "n_candidates": 152,
+  "n_candidates": 154,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2677,48 +2675,46 @@
     "score": 156.2
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "your answers suggest emotional support",
+    "service_id": "curated:e9750400136d",
+    "name": "Nourish Jackson Street Food Bank",
+    "org": "Nourish Pierce County",
+    "sector": null,
+    "why": "you asked for help with food; free",
     "needs_met": [
-     "emotional_support"
+     "food"
     ],
     "needs_met_directly": [
-     "emotional_support"
+     "food"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "programs": [],
+    "distance_km": 6.7,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
+    "address": "7410 South 12th St, Tacoma",
+    "phone": "(253) 232-6943",
+    "url": "https://nourishpc.org/need-food/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
-     "Can start by phone"
+     "No ID needed",
+     "Free or sliding fee"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
-     "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 101.4
+    "source_url": "https://nourishpc.org/contact-us/",
+    "source_name": "Hand-checked entry from https://nourishpc.org/contact-us/",
+    "score": 152.9
    }
   ],
   "excluded": [
@@ -2741,8 +2737,10 @@
     ]
    }
   ],
-  "n_candidates": 830,
-  "unmet_needs": [],
+  "n_candidates": 837,
+  "unmet_needs": [
+   "emotional_support"
+  ],
   "no_eligible_site": []
  },
  {
@@ -3425,7 +3423,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 164,
+  "n_candidates": 166,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3581,7 +3579,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 165,
+  "n_candidates": 172,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4111,7 +4109,7 @@
     ]
    }
   ],
-  "n_candidates": 599,
+  "n_candidates": 603,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4278,7 +4276,7 @@
     ]
    }
   ],
-  "n_candidates": 1393,
+  "n_candidates": 1401,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -4642,7 +4640,7 @@
     ]
    }
   ],
-  "n_candidates": 611,
+  "n_candidates": 615,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5123,7 +5121,7 @@
     ]
    }
   ],
-  "n_candidates": 1455,
+  "n_candidates": 1463,
   "unmet_needs": [
    "housing"
   ],
@@ -5659,7 +5657,7 @@
     ]
    }
   ],
-  "n_candidates": 159,
+  "n_candidates": 166,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5818,7 +5816,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 255,
+  "n_candidates": 260,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5838,10 +5836,10 @@
   ],
   "top": [
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
+    "service_id": "curated:62bd12a3c6c4",
+    "name": "Marysville Community Food Bank",
+    "org": "Marysville Community Food Bank",
+    "sector": null,
     "why": "you asked for help with food; free",
     "needs_met": [
      "food"
@@ -5851,32 +5849,33 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 27.9,
-    "distance_precision": "city",
+    "distance_km": 9.2,
+    "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
+    "address": "4150 88th Street NE, Marysville",
+    "phone": "(360) 658-1054",
+    "url": "https://www.marysvillefoodbank.org/get-food",
     "hours": null,
-    "access_mode": "appointment",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 137.0
+    "source_url": "https://www.marysvillefoodbank.org/get-food",
+    "source_name": "Hand-checked entry from https://www.marysvillefoodbank.org/get-food",
+    "score": 149.5
    },
    {
     "service_id": "curated:c63cafe14367",
@@ -5986,7 +5985,7 @@
     ]
    }
   ],
-  "n_candidates": 14,
+  "n_candidates": 18,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6146,7 +6145,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 19,
+  "n_candidates": 21,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6629,7 +6628,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 612,
+  "n_candidates": 620,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6931,7 +6930,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1358,
+  "n_candidates": 1364,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7251,7 +7250,7 @@
     ]
    }
   ],
-  "n_candidates": 1328,
+  "n_candidates": 1334,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7752,7 +7751,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1347,
+  "n_candidates": 1350,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7913,7 +7912,7 @@
     ]
    }
   ],
-  "n_candidates": 1374,
+  "n_candidates": 1379,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8219,7 +8218,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1332,
+  "n_candidates": 1338,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8591,7 +8590,7 @@
     ]
    }
   ],
-  "n_candidates": 894,
+  "n_candidates": 898,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8703,55 +8702,50 @@
     "score": 110.2
    },
    {
-    "service_id": "dshs_cso:0b14912ae31c",
-    "name": "Pierce North Community Services Office",
-    "org": "WA DSHS",
-    "sector": "government",
-    "why": "you qualify for help with money; free",
+    "service_id": "curated:e9750400136d",
+    "name": "Nourish Jackson Street Food Bank",
+    "org": "Nourish Pierce County",
+    "sector": null,
+    "why": "you asked for help with food; free",
     "needs_met": [
-     "money"
+     "food"
     ],
     "needs_met_directly": [
-     "money"
+     "food"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "tanf: not_eligible",
-     "pregnant_women_assistance: eligible_now"
-    ],
-    "distance_km": 2.2,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 6.7,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "in_person",
-     "phone",
-     "virtual"
+     "in_person"
     ],
-    "address": "1949 S State St, Tacoma",
-    "phone": "(877) 501-2233",
-    "url": "https://www.washingtonconnection.org/home/",
-    "hours": "Mon-Fri 8:00am-5:00pm",
+    "address": "7410 South 12th St, Tacoma",
+    "phone": "(253) 232-6943",
+    "url": "https://nourishpc.org/need-food/",
+    "hours": null,
     "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone"
+     "No ID needed",
+     "Free or sliding fee"
     ],
     "burden_score": 29,
     "access_unknown": [
      "walk_in",
-     "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.dshs.wa.gov/office-locations",
-    "source_name": "DSHS Community Services Office locations",
-    "score": 96.2
+    "source_url": "https://nourishpc.org/contact-us/",
+    "source_name": "Hand-checked entry from https://nourishpc.org/contact-us/",
+    "score": 152.9
    }
   ],
   "excluded": [],
-  "n_candidates": 831,
+  "n_candidates": 838,
   "unmet_needs": [
    "transportation"
   ],
@@ -9256,7 +9250,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1434,
+  "n_candidates": 1442,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9432,7 +9426,7 @@
     ]
    }
   ],
-  "n_candidates": 1349,
+  "n_candidates": 1352,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -9687,51 +9681,50 @@
     "score": 137.9
    },
    {
-    "service_id": "doh_wic_clinics:180",
-    "name": "Spokane RHD-Northeast Comm Center",
-    "org": "Spokane Regional Health District",
-    "sector": null,
-    "why": "you asked for help with baby supplies",
+    "service_id": "curated:6d49b15a927e",
+    "name": "Partners Inland Northwest food, clothing and diaper bank",
+    "org": "Partners Inland Northwest",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies; free",
     "needs_met": [
      "baby_supplies"
     ],
     "needs_met_directly": [
      "baby_supplies"
     ],
-    "eligibility": "missing_info",
-    "programs": [
-     "wic: missing_info"
-    ],
-    "distance_km": 1.0,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 10.7,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "4001 N Cook St, Spokane",
-    "phone": "(509) 323-2828",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": "Mon-Wed: 7 a.m.-12 p.m., 12:30-5 p.m. Thu: 7 a.m.-12 p.m., 12:30-4:30 p.m.",
+    "address": "10814 E Broadway Ave, Spokane Valley",
+    "phone": "(509) 927-1153",
+    "url": "https://partnersinw.org/get-help/food-bank/",
+    "hours": "Mon-Fri 9:00 AM-3:00 PM",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 133.0
+    "source_url": "https://partnersinw.org/get-help/food-bank/",
+    "source_name": "Hand-checked entry from https://partnersinw.org/get-help/food-bank/",
+    "score": 135.0
    }
   ],
   "excluded": [],
-  "n_candidates": 60,
+  "n_candidates": 61,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10382,7 +10375,7 @@
     ]
    }
   ],
-  "n_candidates": 288,
+  "n_candidates": 295,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10536,7 +10529,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 139,
+  "n_candidates": 140,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10890,7 +10883,7 @@
     ]
    }
   ],
-  "n_candidates": 140,
+  "n_candidates": 141,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10953,32 +10946,30 @@
     "score": 150.0
    },
    {
-    "service_id": "curated:c4873970ccd6",
-    "name": "Global Solidarity Network Seattle",
-    "org": "Global Solidarity Network Seattle",
-    "sector": "mutual_aid",
+    "service_id": "curated:b3e74a7b01d4",
+    "name": "Lynnwood Food Bank",
+    "org": "Lynnwood Food Bank",
+    "sector": null,
     "why": "your answers suggest food; free",
     "needs_met": [
-     "food",
-     "money"
+     "food"
     ],
     "needs_met_directly": [
-     "food",
-     "money"
+     "food"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 18.4,
-    "distance_precision": "city",
+    "distance_km": 7.3,
+    "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "Shoreline",
-    "phone": null,
-    "url": "https://gsnseattle.org/",
-    "hours": null,
-    "access_mode": "appointment",
+    "address": "5320 176th Street SW, Lynnwood",
+    "phone": "(425) 745-1635",
+    "url": "https://www.lynnwoodfoodbank.org/",
+    "hours": "Wed 11am-5pm; Fri 10am-1pm",
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
      "No ID needed",
@@ -10986,14 +10977,15 @@
     ],
     "burden_score": 29,
     "access_unknown": [
+     "walk_in",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://gsnseattle.org/",
-    "source_name": "Hand-checked entry from https://gsnseattle.org/",
-    "score": 104.1
+    "source_url": "https://www.lynnwoodfoodbank.org/",
+    "source_name": "Hand-checked entry from https://www.lynnwoodfoodbank.org/",
+    "score": 112.4
    },
    {
     "service_id": "statewide_lines:6e8e5d662284",
@@ -11044,7 +11036,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 662,
+  "n_candidates": 666,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11064,6 +11056,48 @@
   ],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "curated:3b8df53ee5b5",
+    "name": "Nourish Southeast Food Bank",
+    "org": "Nourish Pierce County",
+    "sector": null,
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 1.9,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1704 E 85th, Tacoma",
+    "phone": "(253) 531-4530",
+    "url": "https://nourishpc.org/need-food/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://nourishpc.org/contact-us/",
+    "source_name": "Hand-checked entry from https://nourishpc.org/contact-us/",
+    "score": 156.5
+   },
    {
     "service_id": "hca_nemt_brokers:de38b793164d",
     "name": "Paratransit Services",
@@ -11148,48 +11182,6 @@
     "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1134785975",
     "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
     "score": 145.3
-   },
-   {
-    "service_id": "curated:29dfc1e57c68",
-    "name": "Seattle Community Fridge - Burien",
-    "org": "Seattle Community Fridge",
-    "sector": "mutual_aid",
-    "why": "you asked for help with food; free",
-    "needs_met": [
-     "food"
-    ],
-    "needs_met_directly": [
-     "food"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 37.9,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "11860 12th Ave S, Burien",
-    "phone": null,
-    "url": "https://www.seattlecommunityfridge.org/",
-    "hours": null,
-    "access_mode": "walk_in",
-    "cost": "free",
-    "access_badges": [
-     "Walk-in, no appointment",
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 43,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.seattlecommunityfridge.org/locations",
-    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 130.9
    }
   ],
   "excluded": [
@@ -11226,7 +11218,7 @@
     ]
    }
   ],
-  "n_candidates": 78,
+  "n_candidates": 86,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -11395,7 +11387,7 @@
     ]
    }
   ],
-  "n_candidates": 48,
+  "n_candidates": 51,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11703,7 +11695,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 311,
+  "n_candidates": 317,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12216,7 +12208,7 @@
     ]
    }
   ],
-  "n_candidates": 1389,
+  "n_candidates": 1394,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12400,7 +12392,7 @@
     ]
    }
   ],
-  "n_candidates": 1331,
+  "n_candidates": 1337,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12876,7 +12868,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 61,
+  "n_candidates": 68,
   "unmet_needs": [
    "food"
   ],
@@ -13051,7 +13043,7 @@
     ]
    }
   ],
-  "n_candidates": 171,
+  "n_candidates": 178,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13208,7 +13200,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 141,
+  "n_candidates": 142,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13376,7 +13368,7 @@
     ]
    }
   ],
-  "n_candidates": 623,
+  "n_candidates": 631,
   "unmet_needs": [
    "housing"
   ],
@@ -13543,7 +13535,7 @@
     ]
    }
   ],
-  "n_candidates": 1358,
+  "n_candidates": 1364,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13716,7 +13708,7 @@
     ]
    }
   ],
-  "n_candidates": 1375,
+  "n_candidates": 1381,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -13893,7 +13885,7 @@
     ]
    }
   ],
-  "n_candidates": 171,
+  "n_candidates": 178,
   "unmet_needs": [
    "money"
   ],
@@ -14204,7 +14196,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 141,
+  "n_candidates": 142,
   "unmet_needs": [
    "housing"
   ],
@@ -14562,7 +14554,7 @@
     ]
    }
   ],
-  "n_candidates": 236,
+  "n_candidates": 238,
   "unmet_needs": [
    "food"
   ],
@@ -14789,6 +14781,48 @@
     "score": 160.0
    },
    {
+    "service_id": "curated:d8b449dad2bc",
+    "name": "Bellingham Food Bank Free Grocery Program",
+    "org": "Bellingham Food Bank",
+    "sector": "nonprofit",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1824 Ellis St, Bellingham",
+    "phone": "(360) 676-0392",
+    "url": "https://www.bellinghamfoodbank.org/get-food/",
+    "hours": "Mon, Wed, Fri 10:00-6:00; Tue 3:30-6:30",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "No ID needed",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.bellinghamfoodbank.org/get-food/",
+    "source_name": "Hand-checked entry from https://www.bellinghamfoodbank.org/get-food/",
+    "score": 157.9
+   },
+   {
     "service_id": "doh_wic_clinics:238",
     "name": "Sea Mar CHC-Downtown Bellingham",
     "org": "Sea Mar Comm Health Centers",
@@ -14832,53 +14866,6 @@
     "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
     "source_name": "WIC Clinics (WA DOH GIS)",
     "score": 145.6
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-012801",
-    "name": "UCNW 218 Unity",
-    "org": "Unity Care Northwest",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: not_eligible",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 0.6,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "218 Unity St, Bellingham",
-    "phone": "(360) 752-7406",
-    "url": "https://www.unitycarenw.org",
-    "hours": "55.5 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 92.8
    }
   ],
   "excluded": [
@@ -14891,7 +14878,7 @@
     ]
    }
   ],
-  "n_candidates": 117,
+  "n_candidates": 119,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15059,7 +15046,7 @@
     ]
    }
   ],
-  "n_candidates": 918,
+  "n_candidates": 922,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15214,7 +15201,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1373,
+  "n_candidates": 1376,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15369,7 +15356,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1335,
+  "n_candidates": 1338,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -15529,7 +15516,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1334,
+  "n_candidates": 1337,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15705,7 +15692,7 @@
     ]
    }
   ],
-  "n_candidates": 1348,
+  "n_candidates": 1354,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -16028,7 +16015,7 @@
     ]
    }
   ],
-  "n_candidates": 1402,
+  "n_candidates": 1407,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16197,7 +16184,7 @@
     ]
    }
   ],
-  "n_candidates": 831,
+  "n_candidates": 838,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16354,7 +16341,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1345,
+  "n_candidates": 1348,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16523,7 +16510,7 @@
     ]
    }
   ],
-  "n_candidates": 1436,
+  "n_candidates": 1444,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16713,7 +16700,7 @@
     ]
    }
   ],
-  "n_candidates": 844,
+  "n_candidates": 851,
   "unmet_needs": [],
   "no_eligible_site": []
  }

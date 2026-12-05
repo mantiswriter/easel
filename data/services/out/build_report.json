@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T03:41:27+00:00",
- "total_records": 3960,
+ "built_at": "2026-12-05T04:11:41+00:00",
+ "total_records": 3985,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -132,17 +132,17 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 51,
-   "kept": 51,
+   "normalized": 76,
+   "kept": 76,
    "errors": 0,
-   "warnings": 33
+   "warnings": 58
   }
  ],
  "issue_counts": {
   "error:coords_outside_wa": 6,
   "error:duplicate_id": 3,
   "error:duplicate_row": 2,
-  "warning:no_coords": 973,
+  "warning:no_coords": 998,
   "warning:no_county": 10,
   "warning:stale_source": 469
  },
@@ -180,15 +180,15 @@
   "substance_use_treatment": 86,
   "pregnant_postpartum_program": 85,
   "birth_center": 69,
+  "food_bank": 63,
   "doula": 62,
   "benefits_office": 51,
   "lactation": 50,
   "nemt_broker": 39,
-  "food_bank": 39,
   "migrant_seasonal_head_start": 30,
   "energy_assistance": 30,
   "aian_head_start": 27,
-  "parenting_support": 12,
+  "parenting_support": 13,
   "resource_navigation": 11,
   "mental_health": 11,
   "mutual_aid": 10,
@@ -202,7 +202,7 @@
   "perinatal_mental_health": 3,
   "free_store": 3,
   "rent_utility_help": 3,
-  "diaper_bank": 2,
+  "diaper_bank": 3,
   "paid_leave": 1,
   "phone_internet_help": 1,
   "sexual_assault": 1,
@@ -214,52 +214,52 @@
  "field_coverage": {
   "lat": 2922,
   "languages": 115,
-  "hours": 573,
-  "modality": 3956,
+  "hours": 588,
+  "modality": 3981,
   "fit_tags": 37,
-  "access_mode": 26,
-  "cost": 803,
-  "id_required": 12,
+  "access_mode": 27,
+  "cost": 827,
+  "id_required": 25,
   "transit_access": 0,
-  "waitlist_status": 3,
+  "waitlist_status": 4,
   "accepts_apple_health": 79,
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 309,
-  "pending_review": 1,
+  "accepted": 375,
+  "pending_review": 2,
   "rejected": [],
   "rejected_count": 0,
   "coverage_before": {
-   "cost": 798,
-   "access_mode": 19,
-   "id_required": 3,
+   "cost": 822,
+   "access_mode": 20,
+   "id_required": 16,
    "languages": 69,
    "populations_served": 0,
    "eligibility_requirements": 0,
-   "hours": 528,
+   "hours": 543,
    "fit_tags": 9,
-   "waitlist_status": 3
+   "waitlist_status": 4
   },
   "coverage_after": {
-   "cost": 803,
-   "access_mode": 26,
-   "id_required": 12,
+   "cost": 827,
+   "access_mode": 27,
+   "id_required": 25,
    "languages": 115,
-   "populations_served": 34,
-   "eligibility_requirements": 34,
-   "hours": 573,
+   "populations_served": 35,
+   "eligibility_requirements": 53,
+   "hours": 588,
    "fit_tags": 37,
-   "waitlist_status": 3
+   "waitlist_status": 4
   }
  },
- "burden_score_mean": 3.5,
+ "burden_score_mean": 3.7,
  "badges": {
-  "Free or sliding fee": 803,
+  "Free or sliding fee": 827,
   "Can start by phone": 140,
-  "Evening or weekend hours": 26,
-  "Walk-in, no appointment": 17,
-  "No ID needed": 11
+  "Evening or weekend hours": 33,
+  "No ID needed": 24,
+  "Walk-in, no appointment": 17
  },
  "referrals": {
   "rows": 0,
