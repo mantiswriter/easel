@@ -25,6 +25,18 @@ FIELDS = {
     "hours": ("str", False, "Free text, only if the source gives it"),
     "eligibility_notes": ("str", False, "Short plain-language note from the source"),
     "attributes": ("dict", False, "Source-specific extras (slots, payment types, ...)"),
+    "modality": ("list[str]", False, "How people use it: in_person / phone / virtual / home_visit (MODALITIES). Only "
+                                     "from the source or a rule in lib/enrich.py; blank = unknown"),
+    "fit_tags": ("list[str]", False, "Identity fit the organization itself states: lgbtq_affirming, culturally_specific, "
+                                     "faith_based (FIT_TAGS). Never inferred from a name"),
+    "culturally_specific_for": ("list[str]", False, "Communities a culturally specific service names, in its own words"),
+    "access_mode": ("str", False, "walk_in / appointment / walk_in_or_appointment / referral_only (ACCESS_MODES)"),
+    "cost": ("str", False, "free / sliding_scale (COSTS). Blank = unknown"),
+    "id_required": ("str", False, "yes / no, only when the source says so"),
+    "transit_access": ("str", False, "Reserved: near a transit stop. Blank until a transit dataset is joined"),
+    "waitlist_status": ("str", False, "open / waitlist / closed, only from a dated source"),
+    "accepts_apple_health": ("str", False, "yes when the source lists Medicaid/Apple Health as accepted payment"),
+    "access_basis": ("str", False, "Where the access/cost/modality values come from (rule or page)"),
     "review_links": ("dict", False, "Search links to public reviews {google_maps, yelp, reddit}. Links only: "
                                     "Google, Yelp and Reddit terms do not allow copying or storing review text or ratings"),
     "community_feedback": ("str", False, "Short feedback note we may reuse (e.g. from our own navigators), with who "
@@ -48,7 +60,7 @@ def make_record(**kw) -> dict:
         raise KeyError(f"unknown record fields: {sorted(unknown)}")
     rec = {k: None for k in FIELDS}
     rec.update(kw)
-    for k in ("service_tags", "programs", "service_area", "languages"):
+    for k in ("service_tags", "programs", "service_area", "languages", "modality", "fit_tags", "culturally_specific_for"):
         rec[k] = rec[k] or []
     rec["attributes"] = rec["attributes"] or {}
     rec["review_links"] = rec["review_links"] or {}

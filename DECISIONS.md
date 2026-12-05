@@ -4,6 +4,9 @@ Log decisions here, newest first. One line of context, the decision, and who agr
 
 | Date | Decision | Why | Who |
 |------|----------|-----|-----|
+| 2026-12-04 | Service records gain access/fit fields (modality, fit_tags, access_mode, cost, id_required, transit_access, waitlist_status, accepts_apple_health), filled only from a source or cited rule; blank = unknown, and unknown never excludes or lowers a site | "Never guess": a wrong "LGBTQ+ affirming" or "free" is worse than a blank | Isaac (via coordinator), PR |
+| 2026-12-04 | Site recommendations are a ranking layer on top of engine results: top 3 by need, eligibility, distance, fit. A site is excluded only when every program it exists for is `not_eligible`, citing the engine's rule ids | Keeps decisions in the engine; the site layer stays explainable | Isaac (via coordinator), PR |
+| 2026-12-04 | `community_feedback` comes from our own referral follow-up notes, never copied from Google/Yelp/Reddit (links only) | Those platforms' terms forbid storing reviews | Isaac, PR 9 |
 | 2026-12-04 | Deterministic rules engine; no LLM at decision time | Explainable, testable, auditable results | Team |
 | 2026-12-04 | Every rule carries a verbatim `source_quote` + `source_doc` + `page` | Click-to-source and reviewer trust | Team |
 | 2026-12-04 | Repo split into lanes A–D by folder | Parallel work with few merge conflicts | Team |
