@@ -52,7 +52,7 @@ memory and never written to disk.
 
 | | Names agree (overlap at least half) | Names differ |
 |---|---|---|
-| **At our address** | `auto` | `auto`, with the note "names differ; same address as Google" |
+| **At our address** | `auto` | `needs_review`, with the note "names differ; same address as Google" |
 | **Elsewhere** | `needs_review` | `no_match`, place ID not kept |
 
 A Google place that two of our rows share always goes to `needs_review`, whatever the table says.

@@ -18,11 +18,11 @@ class MatchPlacesTest(unittest.TestCase):
         self.assertLess(M.name_score(["Apple Health pregnancy coverage"], "Washington State Health Care Authority"), 0.5)
 
     def test_classify_reviewers_rule(self):
-        # at our address (same street address, or pin within 150 m): counts, whatever the names say
+        # at our address (same street address, or pin within 150 m): counts if the names agree, else a person checks
         self.assertEqual(M.classify(0.9, None, 1, True), "auto")
-        self.assertEqual(M.classify(0.0, None, 1, True), "auto")
         self.assertEqual(M.classify(0.9, 40, 1), "auto")
-        self.assertEqual(M.classify(0.2, 40, 1), "auto")
+        self.assertEqual(M.classify(0.0, None, 1, True), "needs_review")
+        self.assertEqual(M.classify(0.2, 40, 1), "needs_review")
         # somewhere else: a person checks it if the names agree, otherwise it is not a match
         self.assertEqual(M.classify(0.9, 400, 1), "needs_review")
         self.assertEqual(M.classify(0.9, None, 1), "needs_review")
@@ -125,7 +125,7 @@ class MatchPlacesTest(unittest.TestCase):
             finally:
                 M.search, M.load_services, M.api_key, M.time.sleep = saved
         rows = self._with_tmp_out(run)
-        self.assertEqual(rows["s1"]["status"], "auto")
+        self.assertEqual(rows["s1"]["status"], "needs_review")
         self.assertIn("names differ", rows["s1"]["review_note"])
         self.assertEqual(rows["s2"]["status"], "needs_review")
         self.assertEqual((rows["s3"]["status"], rows["s3"]["place_id"]), ("no_match", ""))
