@@ -1161,13 +1161,14 @@ Notes: warning: phone_internet met only by a hotline or navigator
 1. Renewal Food Bank (food, 5.6 km)
    - Source quote (cost): "We have a wide selection of fresh and non-perishable foods all for free." ([page](https://renewalfoodbank.org))
    - Record source: [Hand-checked entry from https://renewalfoodbank.org/our-mission](https://renewalfoodbank.org/our-mission)
-2. Free Food For All Really (Really) Free Market (food, 14.4 km)
+2. Onelife Community Dinner Church (Magnuson Park, Mondays) (food, 12.5 km)
+   - Source quote (service tags): "Come check out our FREE Community Dinner Church! This service happens every Monday night from 5-6:30pm located inside the lower Santos Community Room in the Santos Place Apartments in Magnuson Park." ([page](https://onelifeseattle.org/community-dinner))
+   - Source quote (fit tags): "Second, we take time to encourage the soul by retelling a short story about Christ and offering prayer for those who want to stay." ([page](https://onelifeseattle.org/community-dinner))
+   - Record source: [Hand-checked entry from https://onelifeseattle.org/community-dinner](https://onelifeseattle.org/community-dinner)
+3. Free Food For All Really (Really) Free Market (food, 14.4 km)
    - Source quote (eligibility requirements): "All are welcome to participate in this program, and the resource sharing is not restricted by ID, zip code, or income verification." ([page](https://www.freefoodforall.org/about-us.html))
    - Source quote (access mode): "we have options for people to either wait in line to select each item they receive or have a customized To-Go bag made for them" ([page](https://www.freefoodforall.org/about-us.html))
    - Record source: [Hand-checked entry from https://www.freefoodforall.org/about-us.html](https://www.freefoodforall.org/about-us.html)
-3. Seattle Community Fridge - Capitol Hill (food, 13.6 km)
-   - Source quote (eligibility requirements): "All food and other necessities are freely available to all, without restriction, judgment, or access control." ([page](https://www.seattlecommunityfridge.org/about))
-   - Record source: [Hand-checked entry from https://www.seattlecommunityfridge.org/locations](https://www.seattlecommunityfridge.org/locations)
 
 ## EDGE-48: Brianna (King County)
 
@@ -4240,9 +4241,10 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Our top 3 today (pass):**
 
-1. ArrayRx prescription discount card (WA Prescription Drug Program) (medications)
-   - Source quote (service tags): "The Washington Prescription Drug Program (WPDP) offers a state-sponsored prescription drug discount card to provide savings to Washingtonians." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions))
-   - Record source: [Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions](https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions)
+1. Community Health Care pharmacy (Hilltop) (medications, 3.1 km)
+   - Source quote (eligibility requirements): "Pharmacy services at each of our clinics are available only for use by Community Health Care (CHC) Patients." ([page](https://www.commhealth.org/services/pharmacy/))
+   - Source quote (service tags): "Customers who are uninsured, or are under-insured may qualify for a sliding fee discount based on income and family size." ([page](https://www.commhealth.org/services/pharmacy/))
+   - Record source: [Hand-checked entry from https://www.commhealth.org/services/pharmacy/](https://www.commhealth.org/services/pharmacy/)
 2. Pierce North Community Services Office (food, money, 0.8 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
@@ -5079,9 +5081,9 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. ArrayRx prescription discount card (WA Prescription Drug Program) (medications)
-   - Source quote (service tags): "The Washington Prescription Drug Program (WPDP) offers a state-sponsored prescription drug discount card to provide savings to Washingtonians." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions))
-   - Record source: [Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions](https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions)
+1. Community Health Center of Snohomish County pharmacies (medications, 5.9 km)
+   - Source quote (service tags): "patients can access lower-priced prescriptions, patient-focused care, and six convenient pharmacy locations." ([page](https://www.chcsno.org/services/pharmacy/))
+   - Record source: [Hand-checked entry from https://www.chcsno.org/services/pharmacy/](https://www.chcsno.org/services/pharmacy/)
 2. Everett Community Services Office (food, money, 1.3 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
@@ -5547,16 +5549,16 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Federal Way Community Services Office (food, money, 1.9 km)
-   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
-   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+1. PICA-WA Federal Way food pantry (food, 0.0 km)
+   - Source quote (service tags): "We open our office up as a no-cost food pantry for community to shop our available food items (availability varies)." ([page](https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800))
+   - Source quote (culturally specific for): "advocate to further the wellness of our Native Hawaiian/Pacific Islander (NH/PI) communities" ([page](https://www.picawa.org/))
+   - Record source: [Hand-checked entry from https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800](https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800)
 2. Hopelink (transportation)
    - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
    - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
-3. Market at Redondo Heights Food Bank (Multi-Service Center) (food, 0.0 km)
-   - Source quote (service tags): "MSC’s Redondo Heights Food Bank Market is by appointment and serves clients in a market-style food pantry with a variety of fresh and shelf stable foods that are culturally relevant." ([page](https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/))
-   - Source quote (hours): "Tuesday-Thursday: 10am-4pm" ([page](https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/))
-   - Record source: [Hand-checked entry from https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/](https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/)
+3. Federal Way Community Services Office (food, money, 1.9 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
 
 ## EDGE-225: Ji-yeon (King County)
 
@@ -5624,16 +5626,16 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Federal Way Community Services Office (food, money, 1.9 km)
+1. PICA-WA Federal Way food pantry (food, 0.0 km)
+   - Source quote (service tags): "We open our office up as a no-cost food pantry for community to shop our available food items (availability varies)." ([page](https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800))
+   - Source quote (culturally specific for): "advocate to further the wellness of our Native Hawaiian/Pacific Islander (NH/PI) communities" ([page](https://www.picawa.org/))
+   - Record source: [Hand-checked entry from https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800](https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800)
+2. Federal Way Community Services Office (food, money, 1.9 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-2. ICHS at Sound Auburn (child health, health coverage, 8.5 km)
+3. ICHS at Sound Auburn (child health, health coverage, 8.5 km)
    - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
-3. PSI online support group: Asian, Pacific Islander, and Desi Moms (emotional support)
-   - Source quote (service tags): "This group is for anyone pregnant or postpartum (up to two years) and identifies as Asian, South Asian, Pacific Islander, or Asian American." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
-   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
-   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 ## EDGE-228: Tanisha (King County)
 
@@ -6634,3 +6636,128 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
 
 Notes: warning: same organization twice: Sea Mar Community Health Centers
+
+## EDGE-268: Nhung (Snohomish County)
+
+**Case:** Everett 98201, postpartum, 4-year-old behind on shots: free child vaccines
+
+**Profile:** Age 29; postpartum, birth 2026-10-02; 2 children (ages 0, 4); Snohomish County (ZIP 98201); speaks English; not working; uninsured; stable housing; has a car.
+
+**Needs asked:** immunizations
+
+> I had my baby in October. I need immunizations.
+
+**Checks:** must meet immunizations; one pick tagged immunization
+
+**Our top 3 today (pass):**
+
+1. Snohomish County Health Department Public Health Clinic vaccines (Everett) (immunizations, 0.0 km)
+   - Source quote (service tags): "We can vaccinate all children through age 18 that reside within Snohomish County, at no cost, regardless of insurance coverage." ([page](https://snohd.org/Faq.aspx?QID=587))
+   - Source quote (cost): "at no cost, regardless of insurance coverage" ([page](https://snohd.org/Faq.aspx?QID=587))
+   - Record source: [Hand-checked entry from https://snohd.org/Faq.aspx?QID=587](https://snohd.org/Faq.aspx?QID=587)
+2. Everett Community Services Office (food, money, 1.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Everett-North Clinic (child health, health coverage, 1.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-269: Odalys (Pierce County)
+
+**Case:** Tacoma 98409, pregnant, kindergartner needs school shots: free child vaccines
+
+**Profile:** Age 31; pregnant, due 2027-05-01; 1 child (age 5); Pierce County (ZIP 98409); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** immunizations
+
+> I'm pregnant, due in May. I need immunizations.
+
+**Checks:** must meet immunizations; one pick tagged immunization
+
+**Our top 3 today (pass):**
+
+1. Mary Bridge Children's Immunization Clinic (Tacoma) (immunizations, 0.0 km)
+   - Source quote (service tags): "Vaccines are free for kids 0–18 years old at Washington healthcare providers and pharmacies that participate in the Vaccines for Children program." ([page](https://tpchd.org/health/immunizations/children/))
+   - Source quote (access mode): "Call (253) 403-1767 to schedule an appointment. No walk-ins." ([page](https://tpchd.org/health/immunizations/children/))
+   - Record source: [Hand-checked entry from https://tpchd.org/health/immunizations/children/](https://tpchd.org/health/immunizations/children/)
+2. Sea Mar CHC - Tacoma S. Cedar St. (child health, health coverage, 1.6 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Pierce North Community Services Office (food, money, 3.7 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-270: Thuy (King County)
+
+**Case:** Rainier Valley 98118, Vietnamese speaker, pregnant, uninsured: help paying for medicines
+
+**Profile:** Age 30; pregnant, due 2027-04-10; 1 child (age 3); King County (ZIP 98118); speaks Vietnamese; works part time; uninsured; stable housing; bus.
+
+**Needs asked:** medications
+
+> I'm pregnant, due in April. I need medications. (said in Vietnamese)
+
+**Checks:** must meet medications; one pick tagged medication help
+
+**Our top 3 today (pass):**
+
+1. ICHS pharmacy (Holly Park) (medications, 0.0 km)
+   - Source quote (service tags): "Financial assistance to pay for pharmacy prescriptions is available to qualifying ICHS patients." ([page](https://ichs.com/services/pharmacy))
+   - Source quote (languages): "quickly order refills in English, Cantonese, Mandarin, and Vietnamese over the phone" ([page](https://ichs.com/services/pharmacy))
+   - Record source: [Hand-checked entry from https://ichs.com/services/pharmacy](https://ichs.com/services/pharmacy)
+2. Acrs (child health, health coverage, 3.6 km)
+   - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+3. Rainier Community Services Office (food, money, 0.9 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-271: Kirsten (Spokane County)
+
+**Case:** Spokane 99201, postpartum, owns an old house with no working smoke alarm
+
+**Profile:** Age 33; postpartum, birth 2026-11-01; 2 children (ages 0, 6); Spokane County (ZIP 99201); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
+
+**Needs asked:** none. **Also screened:** home_repair_safety
+
+> I had my baby in November. I'm not sure what I need.
+
+**Checks:** one pick tagged smoke alarm
+
+**Our top 3 today (pass):**
+
+1. Spokane Fire Department smoke alarm installation program (home_repair_safety, 2.6 km)
+   - Source quote (service tags): "The City of Spokane Fire Department provides and installs smoke alarms for free in qualifying homes." ([page](https://my.spokanecity.org/fire/prevention/education/))
+   - Record source: [Hand-checked entry from https://my.spokanecity.org/fire/prevention/education/](https://my.spokanecity.org/fire/prevention/education/)
+2. Spokane Maple Community Services Office (food, money, 1.0 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Denny Murphy Clinic (child health, health coverage, 1.0 km)
+   - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+
+## EDGE-272: Mallory (King County)
+
+**Case:** Queen Anne 98109, pregnant, food runs out by midmonth: a free meal or pantry nearby
+
+**Profile:** Age 26; pregnant, due 2027-03-20; King County (ZIP 98109); speaks English; works part time; Apple Health (Medicaid); stable housing; walk.
+
+**Needs asked:** food
+
+> I'm pregnant, due in March. I need food.
+
+**Checks:** must meet food; must meet directly food
+
+**Our top 3 today (pass):**
+
+1. Belltown Community Services Office (food, money, 2.0 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+2. Bethany Presbyterian Church Wednesday Night Dinner (Queen Anne) (food, 0.0 km)
+   - Source quote (service tags): "WE SERVE A FREE COMMUNITY MEAL ONCE WEEKLY" ([page](https://www.bethanypc.org/ministries/wednesday-night-dinner/))
+   - Source quote (cost): "And the food is always free." ([page](https://www.bethanypc.org/ministries/wednesday-night-dinner/))
+   - Record source: [Hand-checked entry from https://www.bethanypc.org/ministries/wednesday-night-dinner/](https://www.bethanypc.org/ministries/wednesday-night-dinner/)
+3. Queen Anne Food Bank at Sacred Heart (food, 0.0 km)
+   - Source quote (eligibility requirements): "We serve everyone who comes to our door with a smile, with respect, and without discrimination." ([page](https://ccsww.org/services/the-queen-anne-food-bank/))
+   - Source quote (cost): "we open up our space to allow people to come in and shop for free" ([page](https://ccsww.org/services/the-queen-anne-food-bank/))
+   - Record source: [Seattle Food Committee food bank list](https://www.seattlefoodcommittee.org/food_bank/queen-anne-food-bank-at-sacred-heart/)
