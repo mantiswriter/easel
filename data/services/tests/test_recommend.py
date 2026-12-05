@@ -556,6 +556,28 @@ class TestRecommend(unittest.TestCase):
         unknown = rc.recommend(persona(help_wanted="", home_problems="smoke_alarm", zip=""), services, places)
         self.assertNotIn("alarm", [t["service_id"] for t in unknown["top"]])  # county only: we can't tell the district
 
+    def test_round8_needs_pcap_and_immigration(self):
+        # Showers, diabetes classes and computers meet only their own needs; PCAP only with substance use.
+        shower = site("shower", ["hygiene_center"])
+        dm = site("dm", ["diabetes_education"])
+        pc = site("pc", ["internet_device", "statewide"], modality=["phone", "virtual"])
+        pcap = site("pcap", ["pregnant_postpartum_program", "pcap"])
+        fam = site("fam", ["parenting_support"])
+        imm = site("imm", ["legal_aid", "immigration_legal"])
+        law = site("law", ["legal_aid"])
+        services = [shower, dm, pc, pcap, fam, imm, law]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="hygiene;diabetes;phone_internet"), services, places)
+        top = {t["service_id"]: t["needs_met"] for t in r["top"]}
+        self.assertEqual(top, {"shower": ["hygiene"], "dm": ["diabetes"], "pc": ["phone_internet"]})
+        r = rc.recommend(persona(help_wanted="pregnancy_and_parenting_support"), services, places)
+        self.assertNotIn("pcap", [t["service_id"] for t in r["top"]])
+        r = rc.recommend(persona(help_wanted="pregnancy_and_parenting_support", risk_factors="substance_use"), services, places)
+        self.assertEqual(r["top"][0]["service_id"], "pcap")
+        # An immigration lawyer first for a non-citizen; for a citizen it is one legal option among others.
+        r = rc.recommend(persona(help_wanted="legal_help", immigration_status="undocumented"), services, places)
+        self.assertEqual(r["top"][0]["service_id"], "imm")
+
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)
         b = rc.recommend(persona(), list(self.services), rc.Places(self.services))

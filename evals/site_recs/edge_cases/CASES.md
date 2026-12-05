@@ -15,7 +15,7 @@ Each case has:
 
 **Case:** Garfield (smallest county): pregnant, child care and parenting help
 
-**Profile:** Age 27; pregnant, due 2027-04-10; 1 child (age 3); Garfield County (ZIP 99347); speaks English; works part time, 20 h/week; earns $1600/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 27; pregnant, due 2027-04-10; 1 child (age 3); Garfield County (ZIP 99347); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** child care, pregnancy and parenting support
 
@@ -37,7 +37,7 @@ Each case has:
 
 **Case:** Columbia: postpartum, diapers and low mood
 
-**Profile:** Age 22; postpartum, birth 2026-10-20; 1 child (age 0); Columbia County (ZIP 99328); speaks English; not working; earns $0/month plus $400 other; Apple Health (Medicaid); stable housing; has a car; perinatal depression or anxiety.
+**Profile:** Age 22; postpartum, birth 2026-10-20; 1 child (age 0); Columbia County (ZIP 99328); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; perinatal depression or anxiety.
 
 **Needs asked:** baby supplies, emotional support
 
@@ -64,7 +64,7 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Case:** Asotin (community action agency is across the state line): food and utilities
 
-**Profile:** Age 31; pregnant, due 2027-02-01; 2 children (ages 4, 7); Asotin County (ZIP 99403); speaks English; works full time, 40 h/week; earns $2600/month; Apple Health (Medicaid); stable housing; has a car; food insecure.
+**Profile:** Age 31; pregnant, due 2027-02-01; 2 children (ages 4, 7); Asotin County (ZIP 99403); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car; food insecure.
 
 **Needs asked:** food, utility bills
 
@@ -88,7 +88,7 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Case:** Ferry: no car, no transit; food and coverage
 
-**Profile:** Age 24; pregnant, due 2027-05-15; Ferry County (ZIP 99166); speaks English; not working; earns $0/month; no insurance; stable housing; no car or transit.
+**Profile:** Age 24; pregnant, due 2027-05-15; Ferry County (ZIP 99166); speaks English; not working; no insurance; stable housing; no car or transit.
 
 **Needs asked:** food, health coverage. **Also screened:** transportation
 
@@ -115,7 +115,7 @@ Notes: warning: health_coverage met only by a hotline or navigator
 
 **Case:** Pend Oreille: partner violence, needs safety and housing
 
-**Profile:** Age 29; pregnant, due 2027-03-01; 1 child (age 5); Pend Oreille County (ZIP 99156); speaks English; not working; earns $0/month; Apple Health (Medicaid); at risk of losing housing; has a car; partner violence.
+**Profile:** Age 29; pregnant, due 2027-03-01; 1 child (age 5); Pend Oreille County (ZIP 99156); speaks English; not working; Apple Health (Medicaid); at risk of losing housing; has a car; partner violence.
 
 **Needs asked:** safety, housing. **Also screened:** legal_help
 
@@ -141,7 +141,7 @@ Notes: warning: same organization twice: Family Crisis Network
 
 **Case:** San Juan (island): postpartum emotional support
 
-**Profile:** Age 34; postpartum, birth 2026-11-01; 1 child (age 0); San Juan County (ZIP 98250); speaks English; works full time, 40 h/week; private insurance; stable housing; has a car.
+**Profile:** Age 34; postpartum, birth 2026-11-01; 1 child (age 0); San Juan County (ZIP 98250); speaks English; works full time; private insurance; stable housing; has a car.
 
 **Needs asked:** emotional support
 
@@ -167,7 +167,7 @@ Notes: warning: same organization twice: Family Crisis Network
 
 **Case:** Okanogan farmworker family, Spanish: child care; never Migrant Head Start
 
-**Profile:** Age 26; pregnant, due 2027-01-20; 2 children (ages 1, 3); Okanogan County (ZIP 98841); speaks Spanish; works full time, 40 h/week; earns $2200/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 26; pregnant, due 2027-01-20; 2 children (ages 1, 3); Okanogan County (ZIP 98841); speaks Spanish; works full time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** child care
 
@@ -215,7 +215,7 @@ Notes: warning: same organization twice: Family Crisis Network
 
 **Case:** Klickitat: rides to appointments
 
-**Profile:** Age 20; pregnant, due 2027-04-02; Klickitat County (ZIP 98620); speaks English; not working; earns $0/month; Apple Health (Medicaid); stable housing; no car or transit.
+**Profile:** Age 20; pregnant, due 2027-04-02; Klickitat County (ZIP 98620); speaks English; not working; Apple Health (Medicaid); stable housing; no car or transit.
 
 **Needs asked:** transportation
 
@@ -240,7 +240,7 @@ Notes: warning: same organization twice: Family Crisis Network
 
 **Case:** Wahkiakum: diapers
 
-**Profile:** Age 25; postpartum, birth 2026-11-15; 2 children (ages 0, 2); Wahkiakum County (ZIP 98612); speaks English; not working; earns $900/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 25; postpartum, birth 2026-11-15; 2 children (ages 0, 2); Wahkiakum County (ZIP 98612); speaks English; not working; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** baby supplies
 
@@ -265,9 +265,9 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Case:** Seattle, unsheltered, walking only: food and housing
 
-**Profile:** Age 23; pregnant, due 2027-02-14; King County (ZIP 98118); speaks English; not working; earns $0/month; Apple Health (Medicaid); no steady place to stay; no car or transit; community preference: american indian alaska native; food insecure.
+**Profile:** Age 23; pregnant, due 2027-02-14; King County (ZIP 98118); speaks English; not working; Apple Health (Medicaid); no steady place to stay; no car or transit; community preference: american indian alaska native; food insecure.
 
-**Needs asked:** food, housing
+**Needs asked:** food, housing. **Also screened:** transportation
 
 > I'm pregnant, due in February. I don't have a steady place to stay. I don't have a car. I need food and a place to live.
 
@@ -280,14 +280,15 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 2. Rainier Community Services Office (food, money, 0.9 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. PHSKC-Odessa Brown-Othello (baby supplies, food, 0.5 km)
-   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+3. Hopelink (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
 
 ## EDGE-12: Ashley (Snohomish County)
 
 **Case:** Everett, housed, diapers: no homelessness-only services
 
-**Profile:** Age 28; postpartum, birth 2026-10-01; 1 child (age 0); Snohomish County (ZIP 98204); speaks English; works part time, 24 h/week; earns $1500/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 28; postpartum, birth 2026-10-01; 1 child (age 0); Snohomish County (ZIP 98204); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** baby supplies
 
@@ -311,7 +312,7 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Case:** Spokane, 16 and living with parents: parenting support
 
-**Profile:** Age 16; pregnant, due 2027-03-20; minor, lives with parents; Spokane County (ZIP 99207); speaks English; student; earns $0/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 16; pregnant, due 2027-03-20; minor, lives with parents; Spokane County (ZIP 99207); speaks English; student; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** pregnancy and parenting support
 
@@ -337,7 +338,7 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Case:** Lakewood veteran, pregnant: housing (veteran-only sites allowed)
 
-**Profile:** Age 33; pregnant, due 2027-05-01; Pierce County (ZIP 98499); speaks English; not working; earns $1100/month; other insurance; at risk of losing housing; has a car; veteran.
+**Profile:** Age 33; pregnant, due 2027-05-01; Pierce County (ZIP 98499); speaks English; not working; other insurance; at risk of losing housing; has a car; veteran.
 
 **Needs asked:** housing. **Also screened:** legal_help
 
@@ -361,7 +362,7 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Case:** Bellevue, pregnancy loss, older children: no infant-only programs
 
-**Profile:** Age 35; pregnancy ended without a birth; 2 children (ages 9, 12); King County (ZIP 98007); speaks English; works full time, 40 h/week; earns $5200/month; private insurance; stable housing; has a car.
+**Profile:** Age 35; pregnancy ended without a birth; 2 children (ages 9, 12); King County (ZIP 98007); speaks English; works full time; private insurance; stable housing; has a car.
 
 **Needs asked:** emotional support
 
@@ -385,7 +386,7 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Case:** Everett, private insurance: pregnancy support without First Steps
 
-**Profile:** Age 30; pregnant, due 2027-06-01; Snohomish County (ZIP 98201); speaks English; works full time, 40 h/week; earns $4800/month; private insurance; stable housing; has a car.
+**Profile:** Age 30; pregnant, due 2027-06-01; Snohomish County (ZIP 98201); speaks English; works full time; private insurance; stable housing; has a car.
 
 **Needs asked:** pregnancy and parenting support
 
@@ -408,11 +409,11 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Case:** Sunnyside, Apple Health, Spanish: pregnancy support (First Steps allowed)
 
-**Profile:** Age 21; pregnant, due 2027-03-10; Yakima County (ZIP 98944); speaks Spanish; works part time, 25 h/week; earns $1400/month; Apple Health (Medicaid); stable housing; uses rideshare.
+**Profile:** Age 21; pregnant, due 2027-03-10; Yakima County (ZIP 98944); speaks Spanish; works part time; Apple Health (Medicaid); stable housing; no car or transit.
 
-**Needs asked:** pregnancy and parenting support
+**Needs asked:** pregnancy and parenting support. **Also screened:** transportation
 
-> I'm pregnant, due in March. I need help with the pregnancy and parenting. (said in Spanish)
+> I'm pregnant, due in March. I don't have a car. I need help with the pregnancy and parenting. (said in Spanish)
 
 **Checks:** must meet pregnancy and parenting support
 
@@ -422,19 +423,18 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
    - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
    - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
    - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
-2. Lifeline Support Center (phone and internet discount) (phone or internet)
+2. People for People (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
-3. Help Me Grow Washington Hotline (baby supplies, child health, food, health coverage, money)
-   - Source quote (eligibility requirements): "Help Me Grow services are free and available to anyone in Washington state" ([page](https://helpmegrowwa.org/hotline))
-   - Source quote (languages): "We have bilingual and bicultural staff who speak Spanish. Other languages are served using interpreters via the AT&T Language Line." ([page](https://helpmegrowwa.org/hotline))
-   - Record source: [Hand-checked entry from https://helpmegrowwa.org/hotline](https://helpmegrowwa.org/hotline)
 
 ## EDGE-18: Kendra (Clark County)
 
 **Case:** Vancouver, toddler with a disability: emotional support for the parent
 
-**Profile:** Age 32; not pregnant; 1 child (age 2); Clark County (ZIP 98661); speaks English; works part time, 20 h/week; earns $2000/month; Apple Health (Medicaid); stable housing; uses public transit; child with special health needs.
+**Profile:** Age 32; not pregnant; 1 child (age 2); Clark County (ZIP 98661); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit; child with special health needs.
 
 **Needs asked:** emotional support, child health. **Also screened:** disability_support
 
@@ -458,7 +458,7 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Case:** Olympia, needs LGBTQ+ affirming emotional support
 
-**Profile:** Age 28; pregnant, due 2027-04-25; Thurston County (ZIP 98501); speaks English; works full time, 36 h/week; earns $3600/month; private insurance; stable housing; uses public transit; LGBTQIA+ affirming: required.
+**Profile:** Age 28; pregnant, due 2027-04-25; Thurston County (ZIP 98501); speaks English; works full time; private insurance; stable housing; uses public transit; LGBTQIA+ affirming: required.
 
 **Needs asked:** emotional support
 
@@ -483,7 +483,7 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Case:** Kent, Dari speaker, newly arrived: food and coverage
 
-**Profile:** Age 27; pregnant, due 2027-02-28; 2 children (ages 2, 4); King County (ZIP 98032); speaks Dari; not working; earns $0/month; no insurance; stable housing; uses public transit; refugee or asylee; community preference: afghan; food insecure.
+**Profile:** Age 27; pregnant, due 2027-02-28; 2 children (ages 2, 4); King County (ZIP 98032); speaks Dari; not working; no insurance; stable housing; uses public transit; refugee or asylee; community preference: afghan; food insecure.
 
 **Needs asked:** food, health coverage
 
@@ -509,7 +509,7 @@ Notes: no pick lists Dari (known data gap)
 
 **Case:** Spokane, substance use in recovery: emotional support (treatment allowed)
 
-**Profile:** Age 29; pregnant, due 2027-03-05; Spokane County (ZIP 99202); speaks English; not working; earns $0/month; Apple Health (Medicaid); stable housing; uses public transit; substance use.
+**Profile:** Age 29; pregnant, due 2027-03-05; Spokane County (ZIP 99202); speaks English; not working; Apple Health (Medicaid); stable housing; uses public transit; substance use.
 
 **Needs asked:** emotional support
 
@@ -534,7 +534,7 @@ Notes: no pick lists Dari (known data gap)
 
 **Case:** Kennewick, asked for nothing, but screens positive for food and transport
 
-**Profile:** Age 25; pregnant, due 2027-04-15; Benton County (ZIP 99336); speaks English; works part time, 20 h/week; earns $1500/month; Apple Health (Medicaid); stable housing; no car or transit; food insecure.
+**Profile:** Age 25; pregnant, due 2027-04-15; Benton County (ZIP 99336); speaks English; works part time; Apple Health (Medicaid); stable housing; no car or transit; food insecure.
 
 **Needs asked:** none. **Also screened:** food, transportation
 
@@ -558,7 +558,7 @@ Notes: no pick lists Dari (known data gap)
 
 **Case:** Moses Lake, already on Basic Food: food (no benefits office for food)
 
-**Profile:** Age 30; postpartum, birth 2026-10-12; 2 children (ages 0, 6); Grant County (ZIP 98837); speaks English; not working; earns $0/month; Apple Health (Medicaid); gets snap; stable housing; has a car.
+**Profile:** Age 30; postpartum, birth 2026-10-12; 2 children (ages 0, 6); Grant County (ZIP 98837); speaks English; not working; Apple Health (Medicaid); gets snap; stable housing; has a car.
 
 **Needs asked:** food
 
@@ -582,7 +582,7 @@ Notes: no pick lists Dari (known data gap)
 
 **Case:** Bremerton, twins due, worker: diapers and time off work
 
-**Profile:** Age 31; pregnant, due 2027-01-30; twins; Kitsap County (ZIP 98312); speaks English; works full time, 40 h/week; earns $3900/month; private insurance; stable housing; has a car.
+**Profile:** Age 31; pregnant, due 2027-01-30; twins; Kitsap County (ZIP 98312); speaks English; works full time; private insurance; stable housing; has a car.
 
 **Needs asked:** baby supplies, time off work
 
@@ -596,7 +596,7 @@ Notes: no pick lists Dari (known data gap)
    - Source quote (eligibility requirements): "No proof of income or residency is required." ([page](https://www.bremertonfoodline.org/))
    - Source quote (service tags): "Blossom Project Offering diapers (adult/children). wipes, formula, and menstruation products." ([page](https://www.bremertonfoodline.org/))
    - Record source: [Hand-checked entry from https://www.bremertonfoodline.org/](https://www.bremertonfoodline.org/)
-2. Paid Family and Medical Leave customer care (money, time off work)
+2. Paid Family and Medical Leave customer care (time off work)
    - Source note (our summary, not a quote): Apply for paid leave to bond with a new child or recover from birth, or ask how self-employed people can opt in.
    - Source: Hand-checked entry from https://paidleave.wa.gov/get-help/ ([link](https://paidleave.wa.gov/get-help/))
 3. Peninsula Community Health Services - Kitsap Way Dental Clinic (health coverage, 0.6 km)
@@ -607,7 +607,7 @@ Notes: no pick lists Dari (known data gap)
 
 **Case:** Lincoln (Davenport): parenting support, long drives
 
-**Profile:** Age 36; postpartum, birth 2026-09-20; 2 children (ages 0, 10); Lincoln County (ZIP 99122); speaks English; self-employed; earns $2500/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 36; postpartum, birth 2026-09-20; 2 children (ages 0, 10); Lincoln County (ZIP 99122); speaks English; self-employed; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** pregnancy and parenting support
 
@@ -630,7 +630,7 @@ Notes: no pick lists Dari (known data gap)
 
 **Case:** Othello (Adams), Spanish, farmworker family: food and child care
 
-**Profile:** Age 25; pregnant, due 2027-03-18; 2 children (ages 2, 5); Adams County (ZIP 99344); speaks Spanish; works full time, 45 h/week; earns $2600/month; Apple Health (Medicaid); stable housing; has a car; community preference: latino; food insecure.
+**Profile:** Age 25; pregnant, due 2027-03-18; 2 children (ages 2, 5); Adams County (ZIP 99344); speaks Spanish; works full time; Apple Health (Medicaid); stable housing; has a car; community preference: latino; food insecure.
 
 **Needs asked:** food, child care
 
@@ -652,7 +652,7 @@ Notes: no pick lists Dari (known data gap)
 
 **Case:** Wenatchee (Chelan): heating bill and phone
 
-**Profile:** Age 29; pregnant, due 2027-02-22; 1 child (age 6); Chelan County (ZIP 98801); speaks English; works part time, 25 h/week; earns $1800/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 29; pregnant, due 2027-02-22; 1 child (age 6); Chelan County (ZIP 98801); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** utility bills, phone or internet
 
@@ -668,9 +668,9 @@ Notes: no pick lists Dari (known data gap)
 2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
-3. Wenatchee Community Services Office (food, money, 2.1 km)
-   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
-   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. PCs for People Washington (low-cost computers and internet) (phone or internet)
+   - Source quote (service tags): "equipping families and individuals in underserved communities with low-cost computers, reliable internet and ongoing tech support" ([page](https://www.pcsforpeople.org/locations/seattle-wa/))
+   - Record source: [Hand-checked entry from https://www.pcsforpeople.org/locations/seattle-wa/](https://www.pcsforpeople.org/locations/seattle-wa/)
 
 Notes: warning: phone_internet met only by a hotline or navigator
 
@@ -678,7 +678,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Port Angeles (Clallam), living in a car: food and housing
 
-**Profile:** Age 30; pregnant, due 2027-01-25; Clallam County (ZIP 98362); speaks English; not working; earns $0/month; Apple Health (Medicaid); no steady place to stay; has a car; food insecure.
+**Profile:** Age 30; pregnant, due 2027-01-25; Clallam County (ZIP 98362); speaks English; not working; Apple Health (Medicaid); no steady place to stay; has a car; food insecure.
 
 **Needs asked:** food, housing
 
@@ -700,7 +700,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Longview (Cowlitz), baby with special health needs (county CYSHCN not providing)
 
-**Profile:** Age 27; postpartum, birth 2026-08-30; 1 child (age 0); Cowlitz County (ZIP 98632); speaks English; not working; earns $1200/month; Apple Health (Medicaid); stable housing; has a car; child with special health needs.
+**Profile:** Age 27; postpartum, birth 2026-08-30; 1 child (age 0); Cowlitz County (ZIP 98632); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; child with special health needs.
 
 **Needs asked:** child health. **Also screened:** disability_support
 
@@ -724,7 +724,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** East Wenatchee (Douglas): diapers
 
-**Profile:** Age 23; postpartum, birth 2026-10-28; 1 child (age 0); Douglas County (ZIP 98802); speaks English; not working; earns $700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 23; postpartum, birth 2026-10-28; 1 child (age 0); Douglas County (ZIP 98802); speaks English; not working; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** baby supplies
 
@@ -749,7 +749,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Pasco (Franklin), Spanish: coverage and cash help
 
-**Profile:** Age 22; pregnant, due 2027-04-08; 1 child (age 1); Franklin County (ZIP 99301); speaks Spanish; not working; earns $0/month; no insurance; stable housing; uses public transit.
+**Profile:** Age 22; pregnant, due 2027-04-08; 1 child (age 1); Franklin County (ZIP 99301); speaks Spanish; not working; no insurance; stable housing; uses public transit.
 
 **Needs asked:** health coverage, money
 
@@ -773,7 +773,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Aberdeen (Grays Harbor), no car: rides to prenatal visits
 
-**Profile:** Age 19; pregnant, due 2027-03-02; Grays Harbor County (ZIP 98520); speaks English; not working; earns $0/month; Apple Health (Medicaid); stable housing; no car or transit.
+**Profile:** Age 19; pregnant, due 2027-03-02; Grays Harbor County (ZIP 98520); speaks English; not working; Apple Health (Medicaid); stable housing; no car or transit.
 
 **Needs asked:** transportation
 
@@ -797,7 +797,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Oak Harbor (Island), postpartum, low mood, private insurance
 
-**Profile:** Age 26; postpartum, birth 2026-10-05; 1 child (age 0); Island County (ZIP 98277); speaks English; not working; earns $3800/month; private insurance; stable housing; has a car; perinatal depression or anxiety.
+**Profile:** Age 26; postpartum, birth 2026-10-05; 1 child (age 0); Island County (ZIP 98277); speaks English; not working; private insurance; stable housing; has a car; perinatal depression or anxiety.
 
 **Needs asked:** emotional support
 
@@ -823,7 +823,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Port Townsend (Jefferson): diapers
 
-**Profile:** Age 31; postpartum, birth 2026-11-02; 2 children (ages 0, 3); Jefferson County (ZIP 98368); speaks English; works part time, 16 h/week; earns $1300/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 31; postpartum, birth 2026-11-02; 2 children (ages 0, 3); Jefferson County (ZIP 98368); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** baby supplies
 
@@ -847,7 +847,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Ellensburg (Kittitas) student, no car: food and getting around
 
-**Profile:** Age 20; pregnant, due 2027-05-20; Kittitas County (ZIP 98926); speaks English; student; earns $600/month; Apple Health (Medicaid); stable housing; uses public transit; food insecure.
+**Profile:** Age 20; pregnant, due 2027-05-20; Kittitas County (ZIP 98926); speaks English; student; Apple Health (Medicaid); stable housing; uses public transit; food insecure.
 
 **Needs asked:** food, transportation
 
@@ -870,7 +870,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Centralia (Lewis), first pregnancy: parenting support
 
-**Profile:** Age 24; pregnant, due 2027-04-30; Lewis County (ZIP 98531); speaks English; works full time, 40 h/week; earns $2900/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 24; pregnant, due 2027-04-30; Lewis County (ZIP 98531); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** pregnancy and parenting support
 
@@ -894,7 +894,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Shelton (Mason), no car: transit (Mason Transit is fare free)
 
-**Profile:** Age 28; pregnant, due 2027-02-10; 1 child (age 4); Mason County (ZIP 98584); speaks English; works part time, 20 h/week; earns $1400/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 28; pregnant, due 2027-02-10; 1 child (age 4); Mason County (ZIP 98584); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** transportation
 
@@ -918,7 +918,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Raymond (Pacific), partner violence: safety
 
-**Profile:** Age 32; pregnant, due 2027-03-28; 2 children (ages 3, 6); Pacific County (ZIP 98577); speaks English; not working; earns $0/month; Apple Health (Medicaid); stable housing; has a car; partner violence.
+**Profile:** Age 32; pregnant, due 2027-03-28; 2 children (ages 3, 6); Pacific County (ZIP 98577); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; partner violence.
 
 **Needs asked:** safety
 
@@ -942,7 +942,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Mount Vernon (Skagit), renting and behind on rent: housing
 
-**Profile:** Age 33; pregnant, due 2027-02-05; 1 child (age 7); Skagit County (ZIP 98273); speaks English; works part time, 30 h/week; earns $2100/month; Apple Health (Medicaid); at risk of losing housing; has a car.
+**Profile:** Age 33; pregnant, due 2027-02-05; 1 child (age 7); Skagit County (ZIP 98273); speaks English; works part time; Apple Health (Medicaid); at risk of losing housing; has a car.
 
 **Needs asked:** housing. **Also screened:** legal_help
 
@@ -966,7 +966,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Stevenson (Skamania), undocumented: health coverage
 
-**Profile:** Age 26; pregnant, due 2027-04-18; Skamania County (ZIP 98648); speaks English; works part time, 25 h/week; earns $1500/month; no insurance; stable housing; has a car; undocumented.
+**Profile:** Age 26; pregnant, due 2027-04-18; Skamania County (ZIP 98648); speaks English; works part time; no insurance; stable housing; has a car; undocumented.
 
 **Needs asked:** health coverage
 
@@ -989,7 +989,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Colville (Stevens): child care for a toddler
 
-**Profile:** Age 27; pregnant, due 2027-05-02; 1 child (age 1); Stevens County (ZIP 99114); speaks English; works full time, 40 h/week; earns $2700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 27; pregnant, due 2027-05-02; 1 child (age 1); Stevens County (ZIP 99114); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** child care
 
@@ -1012,7 +1012,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Walla Walla, in recovery, postpartum: emotional support
 
-**Profile:** Age 29; postpartum, birth 2026-10-15; 1 child (age 0); Walla Walla County (ZIP 99362); speaks English; not working; earns $0/month; Apple Health (Medicaid); stable housing; has a car; substance use.
+**Profile:** Age 29; postpartum, birth 2026-10-15; 1 child (age 0); Walla Walla County (ZIP 99362); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; substance use.
 
 **Needs asked:** emotional support
 
@@ -1037,7 +1037,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Bellingham (Whatcom), bus only: diapers
 
-**Profile:** Age 21; postpartum, birth 2026-11-08; 1 child (age 0); Whatcom County (ZIP 98225); speaks English; not working; earns $500/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 21; postpartum, birth 2026-11-08; 1 child (age 0); Whatcom County (ZIP 98225); speaks English; not working; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** baby supplies
 
@@ -1062,7 +1062,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Seattle, in a family shelter: housing (rent help alone does not count)
 
-**Profile:** Age 26; pregnant, due 2027-01-15; 1 child (age 3); King County (ZIP 98104); speaks English; not working; earns $0/month; Apple Health (Medicaid); staying in a shelter; uses public transit; community preference: black.
+**Profile:** Age 26; pregnant, due 2027-01-15; 1 child (age 3); King County (ZIP 98104); speaks English; not working; Apple Health (Medicaid); staying in a shelter; uses public transit; community preference: black.
 
 **Needs asked:** housing
 
@@ -1085,7 +1085,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Tacoma, Vietnamese speaker: food
 
-**Profile:** Age 34; pregnant, due 2027-03-12; 2 children (ages 5, 8); Pierce County (ZIP 98404); speaks Vietnamese; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; food insecure.
+**Profile:** Age 34; pregnant, due 2027-03-12; 2 children (ages 5, 8); Pierce County (ZIP 98404); speaks Vietnamese; works part time; Apple Health (Medicaid); stable housing; has a car; food insecure.
 
 **Needs asked:** food
 
@@ -1108,9 +1108,9 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Yakima, 17, not living with parents, unsheltered: food and housing
 
-**Profile:** Age 17; pregnant, due 2027-03-25; minor, does not live with parents; Yakima County (ZIP 98901); speaks English; not working; earns $0/month; Apple Health (Medicaid); no steady place to stay; no car or transit; food insecure.
+**Profile:** Age 17; pregnant, due 2027-03-25; minor, does not live with parents; Yakima County (ZIP 98901); speaks English; not working; Apple Health (Medicaid); no steady place to stay; no car or transit; food insecure.
 
-**Needs asked:** food, housing
+**Needs asked:** food, housing. **Also screened:** transportation
 
 > I'm pregnant, due in March. I don't have a steady place to stay. I don't have a car. I need food and a place to live.
 
@@ -1122,18 +1122,19 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Source quote (eligibility requirements): "This shelter allows a 90-day stay for youth , ages 13-17 and a 120-day stay for young adults , ages 18-24." ([page](https://rodshouse.org/2-all-locations/))
    - Source quote (cost): "A place where youth and young adults can visit for free services, including meals, clothing, case management, and more." ([page](https://rodshouse.org/2-all-locations/))
    - Record source: [Hand-checked entry from https://rodshouse.org/2-all-locations/](https://rodshouse.org/2-all-locations/)
-2. Highland Food Bank (food, 0.0 km)
+2. People for People (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Highland Food Bank (food, 0.0 km)
    - Source quote (eligibility requirements): "No requirements Open Saturday 8-10am" ([page](https://yakimacounty.us/3101/Food-Banks))
    - Source quote (hours): "Open Saturday 8-10am" ([page](https://yakimacounty.us/3101/Food-Banks))
    - Record source: [Hand-checked entry from https://yakimacounty.us/3101/Food-Banks](https://yakimacounty.us/3101/Food-Banks)
-3. Yakima NHS-Yakima (baby supplies, food, 0.8 km)
-   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
 
 ## EDGE-47: Priya (King County)
 
 **Case:** Redmond, private insurance, high income: food bank still offered (open to anyone)
 
-**Profile:** Age 36; pregnant, due 2027-05-10; 1 child (age 4); King County (ZIP 98052); speaks English; works full time, 40 h/week; earns $9500/month; private insurance; stable housing; has a car; food insecure.
+**Profile:** Age 36; pregnant, due 2027-05-10; 1 child (age 4); King County (ZIP 98052); speaks English; works full time; private insurance; stable housing; has a car; food insecure.
 
 **Needs asked:** food
 
@@ -1158,7 +1159,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Federal Way, asks for six things at once (3 picks cannot cover all six; checks food is kept)
 
-**Profile:** Age 24; pregnant, due 2027-02-18; 2 children (ages 1, 3); King County (ZIP 98003); speaks English; not working; earns $0/month; Apple Health (Medicaid); at risk of losing housing; uses public transit; food insecure.
+**Profile:** Age 24; pregnant, due 2027-02-18; 2 children (ages 1, 3); King County (ZIP 98003); speaks English; not working; Apple Health (Medicaid); at risk of losing housing; uses public transit; food insecure.
 
 **Needs asked:** food, housing, utility bills, baby supplies, child care, transportation. **Also screened:** legal_help
 
@@ -1183,7 +1184,7 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 
 **Case:** Lakewood (Pierce): phone and internet only
 
-**Profile:** Age 27; pregnant, due 2027-04-04; Pierce County (ZIP 98499); speaks English; not working; earns $0/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 27; pregnant, due 2027-04-04; Pierce County (ZIP 98499); speaks English; not working; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** phone or internet
 
@@ -1199,17 +1200,17 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 2. Lakewood Community Services Office (food, money, 1.6 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. Lakewood Clinic (child health, health coverage, 1.8 km)
-   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
-   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. PCs for People Washington (low-cost computers and internet) (phone or internet)
+   - Source quote (service tags): "equipping families and individuals in underserved communities with low-cost computers, reliable internet and ongoing tech support" ([page](https://www.pcsforpeople.org/locations/seattle-wa/))
+   - Record source: [Hand-checked entry from https://www.pcsforpeople.org/locations/seattle-wa/](https://www.pcsforpeople.org/locations/seattle-wa/)
 
 Notes: warning: phone_internet met only by a hotline or navigator
 
 ## EDGE-50: Natalie (Benton County)
 
-**Case:** Richland (Benton) employee with enough hours: time off after the birth
+**Case:** Richland (Benton) full-time employee: time off after the birth
 
-**Profile:** Age 30; pregnant, due 2027-03-08; Benton County (ZIP 99352); speaks English; works full time, 40 h/week; earns $4500/month; private insurance; stable housing; has a car.
+**Profile:** Age 30; pregnant, due 2027-03-08; Benton County (ZIP 99352); speaks English; works full time; private insurance; stable housing; has a car.
 
 **Needs asked:** time off work
 
@@ -1219,7 +1220,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Paid Family and Medical Leave customer care (money, time off work)
+1. Paid Family and Medical Leave customer care (time off work)
    - Source note (our summary, not a quote): Apply for paid leave to bond with a new child or recover from birth, or ask how self-employed people can opt in.
    - Source: Hand-checked entry from https://paidleave.wa.gov/get-help/ ([link](https://paidleave.wa.gov/get-help/))
 2. TCCH Richland - Endocrinology & Diabetes Center (child health, health coverage, 0.3 km)
@@ -1232,7 +1233,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Rainier Valley (King), Somali, postpartum, doubled up: food and baby supplies
 
-**Profile:** Age 29; postpartum, birth 2026-10-30; 3 children (ages 0, 2, 5); King County (ZIP 98118); speaks Somali; not working; earns $0/month; Apple Health (Medicaid); doubled up with others; uses public transit; refugee or asylee; religion: muslim; diet: halal; community preference: somali.
+**Profile:** Age 29; postpartum, birth 2026-10-30; 3 children (ages 0, 2, 5); King County (ZIP 98118); speaks Somali; not working; Apple Health (Medicaid); doubled up with others; uses public transit; refugee or asylee; religion: muslim; diet: halal; community preference: somali.
 
 **Needs asked:** food, baby supplies. **Also screened:** housing
 
@@ -1255,7 +1256,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Tukwila (King), Tigrinya, pregnant, uninsured, new arrival: coverage and money
 
-**Profile:** Age 24; pregnant, due 2027-03-14; King County (ZIP 98168); speaks Tigrinya; not working; earns $0/month; no insurance; stable housing; uses public transit; refugee or asylee.
+**Profile:** Age 24; pregnant, due 2027-03-14; King County (ZIP 98168); speaks Tigrinya; not working; no insurance; stable housing; uses public transit; refugee or asylee.
 
 **Needs asked:** health coverage, money
 
@@ -1279,7 +1280,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Auburn (King), Marshallese, postpartum with twins: baby supplies and child health
 
-**Profile:** Age 27; postpartum, birth 2026-11-12; twins; 3 children (ages 0, 0, 4); King County (ZIP 98002); speaks Marshallese; not working; earns $1800/month; Apple Health (Medicaid); stable housing; has a car; community preference: marshallese.
+**Profile:** Age 27; postpartum, birth 2026-11-12; twins; 3 children (ages 0, 0, 4); King County (ZIP 98002); speaks Marshallese; not working; Apple Health (Medicaid); stable housing; has a car; community preference: marshallese.
 
 **Needs asked:** baby supplies, child health
 
@@ -1306,7 +1307,7 @@ Notes: no pick lists Marshallese (known data gap); warning: Afghan Health Initia
 
 **Case:** Kent (King), undocumented, pregnant, multiple jobs: coverage and time off work
 
-**Profile:** Age 31; pregnant, due 2027-04-22; 1 child (age 6); King County (ZIP 98031); speaks Spanish; works several jobs, 50 h/week; earns $3100/month; no insurance; stable housing; has a car; undocumented.
+**Profile:** Age 31; pregnant, due 2027-04-22; 1 child (age 6); King County (ZIP 98031); speaks Spanish; works several jobs; no insurance; stable housing; has a car; undocumented.
 
 **Needs asked:** health coverage, time off work
 
@@ -1329,7 +1330,7 @@ Notes: no pick lists Marshallese (known data gap); warning: Afghan Health Initia
 
 **Case:** Renton (King), Amharic, postpartum, low mood: emotional support
 
-**Profile:** Age 33; postpartum, birth 2026-09-25; 2 children (ages 0, 3); King County (ZIP 98055); speaks Amharic; not working; earns $2400/month; Apple Health (Medicaid); stable housing; uses public transit; green card under 5 years; perinatal depression or anxiety; community preference: ethiopian.
+**Profile:** Age 33; postpartum, birth 2026-09-25; 2 children (ages 0, 3); King County (ZIP 98055); speaks Amharic; not working; Apple Health (Medicaid); stable housing; uses public transit; green card under 5 years; perinatal depression or anxiety; community preference: ethiopian.
 
 **Needs asked:** emotional support
 
@@ -1355,7 +1356,7 @@ Notes: no pick lists Marshallese (known data gap); warning: Afghan Health Initia
 
 **Case:** Bellevue (King), Chinese, private insurance, infant on Apple Health: child care
 
-**Profile:** Age 35; postpartum, birth 2026-08-14; 1 child (age 0); King County (ZIP 98007); speaks Chinese; works full time, 40 h/week; earns $5200/month; private insurance; stable housing; has a car; green card under 5 years; community preference: chinese.
+**Profile:** Age 35; postpartum, birth 2026-08-14; 1 child (age 0); King County (ZIP 98007); speaks Chinese; works full time; private insurance; stable housing; has a car; green card under 5 years; community preference: chinese.
 
 **Needs asked:** child care
 
@@ -1378,7 +1379,7 @@ Notes: no pick lists Marshallese (known data gap); warning: Afghan Health Initia
 
 **Case:** Kirkland (King), 42, high-risk pregnancy with diabetes: pregnancy support and emotional support
 
-**Profile:** Age 42; pregnant, due 2027-02-27; 2 children (ages 8, 11); King County (ZIP 98034); speaks English; works full time, 40 h/week; earns $6800/month; private insurance; stable housing; has a car; high-risk pregnancy; diabetes.
+**Profile:** Age 42; pregnant, due 2027-02-27; 2 children (ages 8, 11); King County (ZIP 98034); speaks English; works full time; private insurance; stable housing; has a car; high-risk pregnancy; diabetes.
 
 **Needs asked:** pregnancy and parenting support, emotional support
 
@@ -1403,7 +1404,7 @@ Notes: no pick lists Marshallese (known data gap); warning: Afghan Health Initia
 
 **Case:** Lake City (King), Korean, postpartum, breastfeeding: parenting support
 
-**Profile:** Age 30; postpartum, birth 2026-11-03; 1 child (age 0); King County (ZIP 98125); speaks Korean; works part time, 20 h/week; earns $2200/month; Apple Health (Medicaid); stable housing; uses public transit; community preference: korean.
+**Profile:** Age 30; postpartum, birth 2026-11-03; 1 child (age 0); King County (ZIP 98125); speaks Korean; works part time; Apple Health (Medicaid); stable housing; uses public transit; community preference: korean.
 
 **Needs asked:** pregnancy and parenting support
 
@@ -1431,7 +1432,7 @@ Notes: warning: same organization twice: International Community Health Services
 
 **Case:** Shoreline (King), unsure if pregnant, no insurance: health coverage
 
-**Profile:** Age 22; not sure if pregnant; King County (ZIP 98133); speaks English; works part time, 25 h/week; earns $1600/month; no insurance; stable housing; uses public transit.
+**Profile:** Age 22; not sure if pregnant; King County (ZIP 98133); speaks English; works part time; no insurance; stable housing; uses public transit.
 
 **Needs asked:** health coverage
 
@@ -1455,7 +1456,7 @@ Notes: warning: same organization twice: International Community Health Services
 
 **Case:** Enumclaw (rural King), pregnant, car: food and utilities
 
-**Profile:** Age 28; pregnant, due 2027-05-06; 1 child (age 3); King County (ZIP 98022); speaks English; works part time, 30 h/week; earns $2000/month; Apple Health (Medicaid); stable housing; has a car; food insecure.
+**Profile:** Age 28; pregnant, due 2027-05-06; 1 child (age 3); King County (ZIP 98022); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; food insecure.
 
 **Needs asked:** food, utility bills
 
@@ -1479,7 +1480,7 @@ Notes: warning: same organization twice: International Community Health Services
 
 **Case:** Vashon (island King), postpartum, no car: transportation
 
-**Profile:** Age 34; postpartum, birth 2026-10-19; 1 child (age 0); King County (ZIP 98070); speaks English; self-employed; earns $2600/month; private insurance; stable housing; no car or transit.
+**Profile:** Age 34; postpartum, birth 2026-10-19; 1 child (age 0); King County (ZIP 98070); speaks English; self-employed; private insurance; stable housing; no car or transit.
 
 **Needs asked:** transportation
 
@@ -1502,7 +1503,7 @@ Notes: warning: same organization twice: International Community Health Services
 
 **Case:** Des Moines (King), hotel or motel, pregnant: housing and food
 
-**Profile:** Age 25; pregnant, due 2027-01-28; 1 child (age 2); King County (ZIP 98198); speaks English; not working; earns $0/month; Apple Health (Medicaid); staying in a motel; uses public transit; food insecure.
+**Profile:** Age 25; pregnant, due 2027-01-28; 1 child (age 2); King County (ZIP 98198); speaks English; not working; Apple Health (Medicaid); staying in a motel; uses public transit; food insecure.
 
 **Needs asked:** housing, food
 
@@ -1525,7 +1526,7 @@ Notes: warning: same organization twice: International Community Health Services
 
 **Case:** White Center (King), Mam speaker, postpartum: food (Spanish not the right language)
 
-**Profile:** Age 20; postpartum, birth 2026-10-07; 1 child (age 0); King County (ZIP 98146); speaks Mam; not working; earns $900/month; Apple Health (Medicaid); doubled up with others; uses public transit; undocumented.
+**Profile:** Age 20; postpartum, birth 2026-10-07; 1 child (age 0); King County (ZIP 98146); speaks Mam; not working; Apple Health (Medicaid); doubled up with others; uses public transit; undocumented.
 
 **Needs asked:** food. **Also screened:** housing
 
@@ -1550,20 +1551,20 @@ Notes: no pick lists Mam (known data gap)
 
 **Case:** Central District (King), ASL user, postpartum: emotional support
 
-**Profile:** Age 29; postpartum, birth 2026-09-18; 1 child (age 0); King County (ZIP 98144); speaks Sign language; not working; earns $1300/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 29; postpartum, birth 2026-09-18; 1 child (age 0); King County (ZIP 98144); speaks Sign language; not working; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** emotional support
 
 > I had my baby in September. I need someone to talk to. (said in Sign language)
 
-**Checks:** must meet emotional support; one pick lists language Sign language; known data gap: language: Sign language
+**Checks:** must meet emotional support; one pick lists language Sign language
 
-**Our top 3 today (known gap):**
+**Our top 3 today (pass):**
 
-1. PEPS parent peer-support groups (emotional support, 2.4 km)
-   - Source quote (service tags): "PEPS brings parents together through peer-support groups, gatherings, and workshops." ([page](https://www.peps.org/))
-   - Source quote (cost): "Flexible pricing so cost isn't a barrier." ([page](https://www.peps.org/))
-   - Record source: [Hand-checked entry from https://www.peps.org/](https://www.peps.org/)
+1. SOUND Deaf Services Program (counseling in ASL, Tukwila) (emotional support, 15.7 km)
+   - Source quote (service tags): "Our team includes experienced clinicians who specialize in working with Deaf, Hard of Hearing, Deafblind, and late-deafened adults and children." ([page](https://www.sound.health/tertiary-services/deaf-services-program))
+   - Source quote (languages): "provides care in American Sign Language, other forms of signed language and/or technology" ([page](https://www.sound.health/tertiary-services/deaf-services-program))
+   - Record source: [Hand-checked entry from https://www.sound.health/tertiary-services/deaf-services-program](https://www.sound.health/tertiary-services/deaf-services-program)
 2. Harborview Primary Care at Hobson Place Clinic (child health, health coverage, 0.4 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
@@ -1571,13 +1572,11 @@ Notes: no pick lists Mam (known data gap)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
 
-Notes: no pick lists Sign language (known data gap)
-
 ## EDGE-65: Rowan (King County)
 
 **Case:** Capitol Hill (King), nonbinary, LGBTQ+ affirming preferred: pregnancy support
 
-**Profile:** Age 27; pregnant, due 2027-04-01; King County (ZIP 98122); speaks English; works full time, 40 h/week; earns $4100/month; private insurance; stable housing; uses public transit; LGBTQIA+ affirming: preferred.
+**Profile:** Age 27; pregnant, due 2027-04-01; King County (ZIP 98122); speaks English; works full time; private insurance; stable housing; uses public transit; LGBTQIA+ affirming: preferred.
 
 **Needs asked:** pregnancy and parenting support
 
@@ -1600,7 +1599,7 @@ Notes: no pick lists Sign language (known data gap)
 
 **Case:** Tacoma (Pierce), Tagalog, postpartum, parent on leave now: money
 
-**Profile:** Age 32; postpartum, birth 2026-11-20; 2 children (ages 0, 7); Pierce County (ZIP 98405); speaks Tagalog; works full time, 40 h/week; earns $3600/month; private insurance; stable housing; has a car.
+**Profile:** Age 32; postpartum, birth 2026-11-20; 2 children (ages 0, 7); Pierce County (ZIP 98405); speaks Tagalog; works full time; private insurance; stable housing; has a car.
 
 **Needs asked:** money, time off work
 
@@ -1626,7 +1625,7 @@ Notes: no pick lists Tagalog (known data gap)
 
 **Case:** Parkland (Pierce), partner violence, wants help outside the abuser’s county: safety and housing
 
-**Profile:** Age 26; pregnant, due 2027-02-12; 1 child (age 4); Pierce County (ZIP 98444); speaks English; not working; earns $0/month; Apple Health (Medicaid); at risk of losing housing; has a car; partner violence; safety preference: women only staff.
+**Profile:** Age 26; pregnant, due 2027-02-12; 1 child (age 4); Pierce County (ZIP 98444); speaks English; not working; Apple Health (Medicaid); at risk of losing housing; has a car; partner violence; safety preference: women only staff.
 
 **Needs asked:** safety, housing. **Also screened:** legal_help
 
@@ -1650,7 +1649,7 @@ Notes: no pick lists Tagalog (known data gap)
 
 **Case:** Puyallup (Pierce), military family on TRICARE: child care
 
-**Profile:** Age 28; postpartum, birth 2026-07-30; 2 children (ages 0, 3); Pierce County (ZIP 98375); speaks English; works part time, 20 h/week; earns $3400/month; other insurance; stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-07-30; 2 children (ages 0, 3); Pierce County (ZIP 98375); speaks English; works part time; other insurance; stable housing; has a car.
 
 **Needs asked:** child care
 
@@ -1673,7 +1672,7 @@ Notes: no pick lists Tagalog (known data gap)
 
 **Case:** Spanaway (Pierce), Russian, pregnant: food and coverage questions
 
-**Profile:** Age 30; pregnant, due 2027-03-30; 2 children (ages 5, 9); Pierce County (ZIP 98387); speaks Russian; not working; earns $2100/month; not sure of insurance; stable housing; has a car; green card under 5 years.
+**Profile:** Age 30; pregnant, due 2027-03-30; 2 children (ages 5, 9); Pierce County (ZIP 98387); speaks Russian; not working; not sure of insurance; stable housing; has a car; green card under 5 years.
 
 **Needs asked:** food, health coverage
 
@@ -1724,7 +1723,7 @@ Notes: no pick lists Tagalog (known data gap)
 
 **Case:** Eatonville (rural Pierce), postpartum, no car: baby supplies and transportation
 
-**Profile:** Age 23; postpartum, birth 2026-10-11; 1 child (age 0); Pierce County (ZIP 98328); speaks English; not working; earns $600/month; Apple Health (Medicaid); stable housing; no car or transit.
+**Profile:** Age 23; postpartum, birth 2026-10-11; 1 child (age 0); Pierce County (ZIP 98328); speaks English; not working; Apple Health (Medicaid); stable housing; no car or transit.
 
 **Needs asked:** baby supplies, transportation
 
@@ -1749,7 +1748,7 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 
 **Case:** Everett (Snohomish), Ukrainian, postpartum, humanitarian parole: food and coverage
 
-**Profile:** Age 31; postpartum, birth 2026-09-02; 2 children (ages 0, 6); Snohomish County (ZIP 98204); speaks Ukrainian; not working; earns $0/month; Apple Health (Medicaid); stable housing; uses public transit; other lawful status.
+**Profile:** Age 31; postpartum, birth 2026-09-02; 2 children (ages 0, 6); Snohomish County (ZIP 98204); speaks Ukrainian; not working; Apple Health (Medicaid); stable housing; uses public transit; other lawful status.
 
 **Needs asked:** food, health coverage
 
@@ -1772,7 +1771,7 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 
 **Case:** Lynnwood (Snohomish), DACA, student: child care and phone
 
-**Profile:** Age 21; postpartum, birth 2026-06-21; 1 child (age 0); Snohomish County (ZIP 98036); speaks English; student; earns $800/month; Apple Health (Medicaid); stable housing; uses public transit; DACA.
+**Profile:** Age 21; postpartum, birth 2026-06-21; 1 child (age 0); Snohomish County (ZIP 98036); speaks English; student; Apple Health (Medicaid); stable housing; uses public transit; DACA.
 
 **Needs asked:** child care, phone or internet
 
@@ -1787,9 +1786,9 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
-3. Sea Mar CHC - Lynnwood Alderwood Mall Blvd. (child health, health coverage, 1.1 km)
-   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
-   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. PCs for People Washington (low-cost computers and internet) (phone or internet)
+   - Source quote (service tags): "equipping families and individuals in underserved communities with low-cost computers, reliable internet and ongoing tech support" ([page](https://www.pcsforpeople.org/locations/seattle-wa/))
+   - Record source: [Hand-checked entry from https://www.pcsforpeople.org/locations/seattle-wa/](https://www.pcsforpeople.org/locations/seattle-wa/)
 
 Notes: warning: phone_internet met only by a hotline or navigator
 
@@ -1797,7 +1796,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Arlington (Snohomish), triplets due, high risk: time off work and baby supplies
 
-**Profile:** Age 34; pregnant, due 2027-01-18; triplets; 1 child (age 5); Snohomish County (ZIP 98223); speaks English; works full time, 40 h/week; earns $4700/month; private insurance; stable housing; has a car; high-risk pregnancy.
+**Profile:** Age 34; pregnant, due 2027-01-18; triplets; 1 child (age 5); Snohomish County (ZIP 98223); speaks English; works full time; private insurance; stable housing; has a car; high-risk pregnancy.
 
 **Needs asked:** time off work, baby supplies
 
@@ -1807,7 +1806,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Paid Family and Medical Leave customer care (money, time off work)
+1. Paid Family and Medical Leave customer care (time off work)
    - Source note (our summary, not a quote): Apply for paid leave to bond with a new child or recover from birth, or ask how self-employed people can opt in.
    - Source: Hand-checked entry from https://paidleave.wa.gov/get-help/ ([link](https://paidleave.wa.gov/get-help/))
 2. Babies of Homelessness diaper delivery (baby supplies)
@@ -1822,7 +1821,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Snohomish (town), pregnancy loss: emotional support, no infant programs
 
-**Profile:** Age 29; pregnancy ended without a birth; Snohomish County (ZIP 98290); speaks English; works full time, 40 h/week; earns $4300/month; private insurance; stable housing; has a car.
+**Profile:** Age 29; pregnancy ended without a birth; Snohomish County (ZIP 98290); speaks English; works full time; private insurance; stable housing; has a car.
 
 **Needs asked:** none. **Also screened:** emotional support
 
@@ -1849,7 +1848,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Marysville (Snohomish), in recovery, postpartum: parenting support (treatment allowed)
 
-**Profile:** Age 27; postpartum, birth 2026-08-08; 1 child (age 0); Snohomish County (ZIP 98270); speaks English; not working; earns $0/month; Apple Health (Medicaid); at risk of losing housing; has a car; substance use.
+**Profile:** Age 27; postpartum, birth 2026-08-08; 1 child (age 0); Snohomish County (ZIP 98270); speaks English; not working; Apple Health (Medicaid); at risk of losing housing; has a car; substance use.
 
 **Needs asked:** pregnancy and parenting support. **Also screened:** housing, legal_help
 
@@ -1873,7 +1872,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Spokane (north), Marshallese, pregnant: food
 
-**Profile:** Age 25; pregnant, due 2027-02-20; 2 children (ages 1, 4); Spokane County (ZIP 99207); speaks Marshallese; works part time, 24 h/week; earns $1500/month; Apple Health (Medicaid); stable housing; uses public transit; food insecure.
+**Profile:** Age 25; pregnant, due 2027-02-20; 2 children (ages 1, 4); Spokane County (ZIP 99207); speaks Marshallese; works part time; Apple Health (Medicaid); stable housing; uses public transit; food insecure.
 
 **Needs asked:** food
 
@@ -1897,7 +1896,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Spokane Valley, in a shelter, postpartum: housing, money and phone
 
-**Profile:** Age 24; postpartum, birth 2026-11-01; 2 children (ages 0, 3); Spokane County (ZIP 99216); speaks English; not working; earns $0/month; Apple Health (Medicaid); staying in a shelter; uses public transit.
+**Profile:** Age 24; postpartum, birth 2026-11-01; 2 children (ages 0, 3); Spokane County (ZIP 99216); speaks English; not working; Apple Health (Medicaid); staying in a shelter; uses public transit.
 
 **Needs asked:** housing, money, phone or internet
 
@@ -1922,7 +1921,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Deer Park (rural Spokane), 41, postpartum: utilities
 
-**Profile:** Age 41; postpartum, birth 2026-10-01; 3 children (ages 0, 13, 16); Spokane County (ZIP 99006); speaks English; self-employed; earns $2300/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 41; postpartum, birth 2026-10-01; 3 children (ages 0, 13, 16); Spokane County (ZIP 99006); speaks English; self-employed; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** utility bills
 
@@ -1946,7 +1945,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Vancouver (Clark), Russian, postpartum: diapers
 
-**Profile:** Age 26; postpartum, birth 2026-11-09; 2 children (ages 0, 2); Clark County (ZIP 98682); speaks Russian; not working; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 26; postpartum, birth 2026-11-09; 2 children (ages 0, 2); Clark County (ZIP 98682); speaks Russian; not working; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** baby supplies
 
@@ -1970,7 +1969,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Vancouver (Clark), 17, not living with parents: housing and coverage
 
-**Profile:** Age 17; pregnant, due 2027-04-12; minor, does not live with parents; Clark County (ZIP 98660); speaks English; student; earns $0/month; not sure of insurance; doubled up with others; uses public transit.
+**Profile:** Age 17; pregnant, due 2027-04-12; minor, does not live with parents; Clark County (ZIP 98660); speaks English; student; not sure of insurance; doubled up with others; uses public transit.
 
 **Needs asked:** housing, health coverage
 
@@ -1993,7 +1992,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Battle Ground (Clark), kosher diet, religion preference: food
 
-**Profile:** Age 36; pregnant, due 2027-03-03; 3 children (ages 2, 5, 8); Clark County (ZIP 98604); speaks English; works part time, 20 h/week; earns $2900/month; Apple Health (Medicaid); stable housing; has a car; religion: jewish; diet: kosher; food insecure.
+**Profile:** Age 36; pregnant, due 2027-03-03; 3 children (ages 2, 5, 8); Clark County (ZIP 98604); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; religion: jewish; diet: kosher; food insecure.
 
 **Needs asked:** food
 
@@ -2016,7 +2015,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Lacey (Thurston), LGBTQ+ affirming required, postpartum: emotional support
 
-**Profile:** Age 31; postpartum, birth 2026-10-25; 1 child (age 0); Thurston County (ZIP 98503); speaks English; works full time, 40 h/week; earns $4600/month; private insurance; stable housing; has a car; LGBTQIA+ affirming: required.
+**Profile:** Age 31; postpartum, birth 2026-10-25; 1 child (age 0); Thurston County (ZIP 98503); speaks English; works full time; private insurance; stable housing; has a car; LGBTQIA+ affirming: required.
 
 **Needs asked:** emotional support
 
@@ -2041,7 +2040,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Tumwater (Thurston), Arabic, pregnant: coverage and food
 
-**Profile:** Age 28; pregnant, due 2027-03-22; 1 child (age 3); Thurston County (ZIP 98512); speaks Arabic; not working; earns $0/month; no insurance; stable housing; uses public transit; refugee or asylee; diet: halal.
+**Profile:** Age 28; pregnant, due 2027-03-22; 1 child (age 3); Thurston County (ZIP 98512); speaks Arabic; not working; no insurance; stable housing; uses public transit; refugee or asylee; diet: halal.
 
 **Needs asked:** health coverage, food
 
@@ -2066,7 +2065,7 @@ Notes: no pick lists Arabic (known data gap)
 
 **Case:** Port Orchard (Kitsap), Navy family, postpartum: emotional support
 
-**Profile:** Age 25; postpartum, birth 2026-09-12; 1 child (age 0); Kitsap County (ZIP 98366); speaks English; not working; earns $3900/month; other insurance; stable housing; has a car; perinatal depression or anxiety.
+**Profile:** Age 25; postpartum, birth 2026-09-12; 1 child (age 0); Kitsap County (ZIP 98366); speaks English; not working; other insurance; stable housing; has a car; perinatal depression or anxiety.
 
 **Needs asked:** emotional support
 
@@ -2092,7 +2091,7 @@ Notes: no pick lists Arabic (known data gap)
 
 **Case:** Poulsbo (Kitsap), postpartum, asks for five things
 
-**Profile:** Age 30; postpartum, birth 2026-10-14; 2 children (ages 0, 2); Kitsap County (ZIP 98370); speaks English; not working; earns $1200/month; Apple Health (Medicaid); at risk of losing housing; has a car; food insecure.
+**Profile:** Age 30; postpartum, birth 2026-10-14; 2 children (ages 0, 2); Kitsap County (ZIP 98370); speaks English; not working; Apple Health (Medicaid); at risk of losing housing; has a car; food insecure.
 
 **Needs asked:** food, housing, baby supplies, child care, money. **Also screened:** legal_help
 
@@ -2114,11 +2113,11 @@ Notes: no pick lists Arabic (known data gap)
 
 **Case:** Yakima, Mixteco speaker, farmworker, pregnant: food and child care
 
-**Profile:** Age 23; pregnant, due 2027-02-08; 1 child (age 2); Yakima County (ZIP 98902); speaks Mixteco; works full time, 48 h/week; earns $2400/month; Apple Health (Medicaid); stable housing; uses rideshare; undocumented.
+**Profile:** Age 23; pregnant, due 2027-02-08; 1 child (age 2); Yakima County (ZIP 98902); speaks Mixteco; works full time; Apple Health (Medicaid); stable housing; no car or transit; undocumented.
 
-**Needs asked:** food, child care
+**Needs asked:** food, child care. **Also screened:** transportation
 
-> I'm pregnant, due in February. I need food and child care. (said in Mixteco)
+> I'm pregnant, due in February. I don't have a car. I need food and child care. (said in Mixteco)
 
 **Checks:** must meet food, child care; one pick lists language Mixteco; known data gap: language: Mixteco
 
@@ -2128,9 +2127,9 @@ Notes: no pick lists Arabic (known data gap)
    - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
 2. Yakima Valley FWC-Lincoln Ave Yakima (baby supplies, food, 0.7 km)
    - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
-3. Central Washington Family Medicine (child health, health coverage, 0.3 km)
-   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
-   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. People for People (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
 
 Notes: no pick lists Mixteco (known data gap)
 
@@ -2138,7 +2137,7 @@ Notes: no pick lists Mixteco (known data gap)
 
 **Case:** Toppenish (Yakima), postpartum, child with special needs: child health
 
-**Profile:** Age 29; postpartum, birth 2026-07-19; 2 children (ages 0, 6); Yakima County (ZIP 98948); speaks Spanish; not working; earns $1500/month; Apple Health (Medicaid); stable housing; has a car; child with special health needs.
+**Profile:** Age 29; postpartum, birth 2026-07-19; 2 children (ages 0, 6); Yakima County (ZIP 98948); speaks Spanish; not working; Apple Health (Medicaid); stable housing; has a car; child with special health needs.
 
 **Needs asked:** child health. **Also screened:** disability_support
 
@@ -2162,7 +2161,7 @@ Notes: no pick lists Mixteco (known data gap)
 
 **Case:** Kennewick (Benton), Punjabi, postpartum: parenting support
 
-**Profile:** Age 27; postpartum, birth 2026-11-15; 1 child (age 0); Benton County (ZIP 99336); speaks Punjabi; not working; earns $3000/month; Apple Health (Medicaid); stable housing; has a car; green card under 5 years.
+**Profile:** Age 27; postpartum, birth 2026-11-15; 1 child (age 0); Benton County (ZIP 99336); speaks Punjabi; not working; Apple Health (Medicaid); stable housing; has a car; green card under 5 years.
 
 **Needs asked:** pregnancy and parenting support
 
@@ -2188,7 +2187,7 @@ Notes: no pick lists Punjabi (known data gap)
 
 **Case:** Pasco (Franklin), pregnant, rides: transportation and money
 
-**Profile:** Age 19; pregnant, due 2027-04-26; Franklin County (ZIP 99301); speaks Spanish; works part time, 15 h/week; earns $700/month; Apple Health (Medicaid); stable housing; no car or transit.
+**Profile:** Age 19; pregnant, due 2027-04-26; Franklin County (ZIP 99301); speaks Spanish; works part time; Apple Health (Medicaid); stable housing; no car or transit.
 
 **Needs asked:** transportation, money
 
@@ -2212,7 +2211,7 @@ Notes: no pick lists Punjabi (known data gap)
 
 **Case:** Bellingham (Whatcom), student, postpartum: child care
 
-**Profile:** Age 22; postpartum, birth 2026-09-30; 1 child (age 0); Whatcom County (ZIP 98226); speaks English; student; earns $500/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 22; postpartum, birth 2026-09-30; 1 child (age 0); Whatcom County (ZIP 98226); speaks English; student; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** child care
 
@@ -2235,7 +2234,7 @@ Notes: no pick lists Punjabi (known data gap)
 
 **Case:** Lynden (Whatcom), Punjabi, pregnant: time off work
 
-**Profile:** Age 30; pregnant, due 2027-03-16; 1 child (age 4); Whatcom County (ZIP 98264); speaks Punjabi; works full time, 40 h/week; earns $3800/month; private insurance; stable housing; has a car.
+**Profile:** Age 30; pregnant, due 2027-03-16; 1 child (age 4); Whatcom County (ZIP 98264); speaks Punjabi; works full time; private insurance; stable housing; has a car.
 
 **Needs asked:** time off work
 
@@ -2245,7 +2244,7 @@ Notes: no pick lists Punjabi (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Paid Family and Medical Leave customer care (money, time off work)
+1. Paid Family and Medical Leave customer care (time off work)
    - Source note (our summary, not a quote): Apply for paid leave to bond with a new child or recover from birth, or ask how self-employed people can opt in.
    - Source: Hand-checked entry from https://paidleave.wa.gov/get-help/ ([link](https://paidleave.wa.gov/get-help/))
 2. Sea Mar CHC - Everson Hannegan Rd. (child health, health coverage, 7.1 km)
@@ -2258,7 +2257,7 @@ Notes: no pick lists Punjabi (known data gap)
 
 **Case:** Burlington (Skagit), postpartum, unsure about insurance: coverage for the baby
 
-**Profile:** Age 24; postpartum, birth 2026-11-24; 1 child (age 0); Skagit County (ZIP 98233); speaks English; not working; earns $1100/month; not sure of insurance; stable housing; has a car.
+**Profile:** Age 24; postpartum, birth 2026-11-24; 1 child (age 0); Skagit County (ZIP 98233); speaks English; not working; not sure of insurance; stable housing; has a car.
 
 **Needs asked:** health coverage
 
@@ -2282,7 +2281,7 @@ Notes: no pick lists Punjabi (known data gap)
 
 **Case:** Ephrata (Grant), Spanish, postpartum: diapers and food
 
-**Profile:** Age 26; postpartum, birth 2026-10-03; 2 children (ages 0, 3); Grant County (ZIP 98823); speaks Spanish; not working; earns $1400/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 26; postpartum, birth 2026-10-03; 2 children (ages 0, 3); Grant County (ZIP 98823); speaks Spanish; not working; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** baby supplies, food
 
@@ -2306,7 +2305,7 @@ Notes: no pick lists Punjabi (known data gap)
 
 **Case:** Cashmere (Chelan), Pashto, pregnant: food and coverage
 
-**Profile:** Age 27; pregnant, due 2027-04-14; 2 children (ages 2, 5); Chelan County (ZIP 98815); speaks Pashto; not working; earns $0/month; no insurance; stable housing; has a car; refugee or asylee.
+**Profile:** Age 27; pregnant, due 2027-04-14; 2 children (ages 2, 5); Chelan County (ZIP 98815); speaks Pashto; not working; no insurance; stable housing; has a car; refugee or asylee.
 
 **Needs asked:** food, health coverage
 
@@ -2331,7 +2330,7 @@ Notes: no pick lists Pashto (known data gap)
 
 **Case:** Kelso (Cowlitz), postpartum, doubled up: housing and baby supplies
 
-**Profile:** Age 21; postpartum, birth 2026-10-21; 1 child (age 0); Cowlitz County (ZIP 98626); speaks English; not working; earns $0/month; Apple Health (Medicaid); doubled up with others; uses public transit.
+**Profile:** Age 21; postpartum, birth 2026-10-21; 1 child (age 0); Cowlitz County (ZIP 98626); speaks English; not working; Apple Health (Medicaid); doubled up with others; uses public transit.
 
 **Needs asked:** housing, baby supplies
 
@@ -2357,7 +2356,7 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 
 **Case:** Chehalis (Lewis), not sure if pregnant, food insecure: nothing asked, screens positive
 
-**Profile:** Age 25; not sure if pregnant; 1 child (age 3); Lewis County (ZIP 98532); speaks English; works part time, 20 h/week; earns $1200/month; Apple Health (Medicaid); stable housing; has a car; food insecure.
+**Profile:** Age 25; not sure if pregnant; 1 child (age 3); Lewis County (ZIP 98532); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; food insecure.
 
 **Needs asked:** none. **Also screened:** food
 
@@ -2380,7 +2379,7 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 
 **Case:** Walla Walla, partner violence, postpartum: safety (women-only staff preferred)
 
-**Profile:** Age 30; postpartum, birth 2026-08-27; 2 children (ages 0, 5); Walla Walla County (ZIP 99362); speaks English; works part time, 20 h/week; earns $1600/month; Apple Health (Medicaid); stable housing; has a car; partner violence; safety preference: women only staff.
+**Profile:** Age 30; postpartum, birth 2026-08-27; 2 children (ages 0, 5); Walla Walla County (ZIP 99362); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; partner violence; safety preference: women only staff.
 
 **Needs asked:** safety
 
@@ -2404,7 +2403,7 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 
 **Case:** Okanogan, 44, pregnant, private insurance: pregnancy support
 
-**Profile:** Age 44; pregnant, due 2027-05-14; 2 children (ages 15, 18); Okanogan County (ZIP 98840); speaks English; self-employed; earns $4200/month; private insurance; stable housing; has a car; high-risk pregnancy.
+**Profile:** Age 44; pregnant, due 2027-05-14; 2 children (ages 15, 18); Okanogan County (ZIP 98840); speaks English; self-employed; private insurance; stable housing; has a car; high-risk pregnancy.
 
 **Needs asked:** pregnancy and parenting support
 
@@ -2428,7 +2427,7 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 
 **Case:** Sequim (Clallam), not sure if pregnant, declined income: phone and utilities
 
-**Profile:** Age 33; not sure if pregnant; 1 child (age not_sure); Clallam County (ZIP 98382); speaks English; work not answered; earns $declined/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 33; not sure if pregnant; 1 child (age not_sure); Clallam County (ZIP 98382); speaks English; work not answered; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** phone or internet, utility bills
 
@@ -2444,9 +2443,9 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 2. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
-3. Paratransit Services (transportation)
-   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
-   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. PCs for People Washington (low-cost computers and internet) (phone or internet)
+   - Source quote (service tags): "equipping families and individuals in underserved communities with low-cost computers, reliable internet and ongoing tech support" ([page](https://www.pcsforpeople.org/locations/seattle-wa/))
+   - Record source: [Hand-checked entry from https://www.pcsforpeople.org/locations/seattle-wa/](https://www.pcsforpeople.org/locations/seattle-wa/)
 
 Notes: warning: phone_internet met only by a hotline or navigator
 
@@ -2454,7 +2453,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Rainier Valley (King), Amharic, chose Ethiopian community: food and parenting
 
-**Profile:** Age 29; pregnant, due 2027-03-20; 1 child (age 4); King County (ZIP 98118); speaks Amharic; works part time, 24 h/week; earns $1900/month; Apple Health (Medicaid); stable housing; uses public transit; green card under 5 years; community preference: ethiopian.
+**Profile:** Age 29; pregnant, due 2027-03-20; 1 child (age 4); King County (ZIP 98118); speaks Amharic; works part time; Apple Health (Medicaid); stable housing; uses public transit; green card under 5 years; community preference: ethiopian.
 
 **Needs asked:** food, pregnancy and parenting support
 
@@ -2479,7 +2478,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Beacon Hill (King), chose Black community, postpartum: emotional and parenting support
 
-**Profile:** Age 27; postpartum, birth 2026-10-28; 1 child (age 0); King County (ZIP 98144); speaks English; works full time, 40 h/week; earns $3600/month; Apple Health (Medicaid); stable housing; has a car; community preference: black.
+**Profile:** Age 27; postpartum, birth 2026-10-28; 1 child (age 0); King County (ZIP 98144); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car; community preference: black.
 
 **Needs asked:** emotional support, pregnancy and parenting support
 
@@ -2505,7 +2504,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Lynnwood (Snohomish), Korean, chose Korean community: food and parenting
 
-**Profile:** Age 33; pregnant, due 2027-05-02; 1 child (age 6); Snohomish County (ZIP 98036); speaks Korean; not working; earns $2400/month; Apple Health (Medicaid); stable housing; has a car; community preference: korean.
+**Profile:** Age 33; pregnant, due 2027-05-02; 1 child (age 6); Snohomish County (ZIP 98036); speaks Korean; not working; Apple Health (Medicaid); stable housing; has a car; community preference: korean.
 
 **Needs asked:** food, pregnancy and parenting support
 
@@ -2530,7 +2529,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Spokane, chose Black community, postpartum: diapers
 
-**Profile:** Age 22; postpartum, birth 2026-11-12; 1 child (age 0); Spokane County (ZIP 99207); speaks English; not working; earns $0/month plus $600 other; Apple Health (Medicaid); stable housing; uses public transit; community preference: black.
+**Profile:** Age 22; postpartum, birth 2026-11-12; 1 child (age 0); Spokane County (ZIP 99207); speaks English; not working; Apple Health (Medicaid); stable housing; uses public transit; community preference: black.
 
 **Needs asked:** baby supplies
 
@@ -2555,7 +2554,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Kent (King), Spanish, chose Latino community, partner violence: safety
 
-**Profile:** Age 26; pregnant, due 2027-02-25; 1 child (age 3); King County (ZIP 98032); speaks Spanish; works part time, 25 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; uses public transit; partner violence; community preference: latino.
+**Profile:** Age 26; pregnant, due 2027-02-25; 1 child (age 3); King County (ZIP 98032); speaks Spanish; works part time; Apple Health (Medicaid); stable housing; uses public transit; partner violence; community preference: latino.
 
 **Needs asked:** safety
 
@@ -2581,7 +2580,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Central District (King), ASL user, chose Deaf community, postpartum: emotional support
 
-**Profile:** Age 31; postpartum, birth 2026-10-15; 1 child (age 0); King County (ZIP 98122); speaks Sign language; works part time, 20 h/week; earns $2100/month; Apple Health (Medicaid); stable housing; uses public transit; community preference: deaf.
+**Profile:** Age 31; postpartum, birth 2026-10-15; 1 child (age 0); King County (ZIP 98122); speaks Sign language; works part time; Apple Health (Medicaid); stable housing; uses public transit; community preference: deaf.
 
 **Needs asked:** emotional support. **Also screened:** disability_support
 
@@ -2599,16 +2598,16 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Source quote (service tags): "We offer services for people who are Deaf, hard of hearing or have speech/language differences as well as their families and friends." ([page](https://www.hsdc.org/))
    - Source quote (culturally specific for): "We offer services for people who are Deaf, hard of hearing or have speech/language differences" ([page](https://www.hsdc.org/))
    - Record source: [Hand-checked entry from https://www.hsdc.org/](https://www.hsdc.org/)
-3. DSHS Office of the Deaf and Hard of Hearing case management, King/Kitsap office (disability_support, 1.5 km)
-   - Source quote (service tags): "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing))
-   - Source quote (hours): "1700 E. Cherry Street Seattle, WA, 2nd floor Walk in Hours: Tuesdays, 10 a.m. to 3 p.m." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services))
-   - Record source: [Hand-checked entry from https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services)
+3. SOUND Deaf Services Program (counseling in ASL, Tukwila) (emotional support, 18.0 km)
+   - Source quote (service tags): "Our team includes experienced clinicians who specialize in working with Deaf, Hard of Hearing, Deafblind, and late-deafened adults and children." ([page](https://www.sound.health/tertiary-services/deaf-services-program))
+   - Source quote (languages): "provides care in American Sign Language, other forms of signed language and/or technology" ([page](https://www.sound.health/tertiary-services/deaf-services-program))
+   - Record source: [Hand-checked entry from https://www.sound.health/tertiary-services/deaf-services-program](https://www.sound.health/tertiary-services/deaf-services-program)
 
 ## EDGE-107: Iryna (Spokane County)
 
 **Case:** Spokane, Ukrainian, chose immigrant or refugee community: parenting support
 
-**Profile:** Age 30; postpartum, birth 2026-09-30; 2 children (ages 0, 7); Spokane County (ZIP 99205); speaks Ukrainian; works part time, 20 h/week; earns $1500/month; Apple Health (Medicaid); stable housing; uses public transit; other lawful status; community preference: immigrant refugee.
+**Profile:** Age 30; postpartum, birth 2026-09-30; 2 children (ages 0, 7); Spokane County (ZIP 99205); speaks Ukrainian; works part time; Apple Health (Medicaid); stable housing; uses public transit; other lawful status; community preference: immigrant refugee.
 
 **Needs asked:** pregnancy and parenting support
 
@@ -2633,7 +2632,7 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Case:** Capitol Hill (King), autistic, prefers text, postpartum: emotional support
 
-**Profile:** Age 29; postpartum, birth 2026-10-20; 1 child (age 0); King County (ZIP 98102); speaks English; works part time, 20 h/week; earns $2000/month; Apple Health (Medicaid); stable housing; uses public transit; disability: autistic; prefers contact by: text or online.
+**Profile:** Age 29; postpartum, birth 2026-10-20; 1 child (age 0); King County (ZIP 98102); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit; disability: autistic; prefers contact by: text or online.
 
 **Needs asked:** emotional support. **Also screened:** disability_support
 
@@ -2661,7 +2660,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Spokane, autistic, prefers text, pregnant: pregnancy support
 
-**Profile:** Age 26; pregnant, due 2027-04-11; Spokane County (ZIP 99205); speaks English; not working; earns $0/month plus $900 other; Apple Health (Medicaid); stable housing; uses public transit; disability: autistic; prefers contact by: text or online.
+**Profile:** Age 26; pregnant, due 2027-04-11; Spokane County (ZIP 99205); speaks English; not working; Apple Health (Medicaid); stable housing; uses public transit; disability: autistic; prefers contact by: text or online.
 
 **Needs asked:** pregnancy and parenting support. **Also screened:** disability_support
 
@@ -2686,7 +2685,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Yakima, Deaf (ASL), postpartum: diapers
 
-**Profile:** Age 30; postpartum, birth 2026-11-02; 2 children (ages 0, 5); Yakima County (ZIP 98902); speaks Sign language; not working; earns $1400/month; Apple Health (Medicaid); stable housing; has a car; disability: deaf.
+**Profile:** Age 30; postpartum, birth 2026-11-02; 2 children (ages 0, 5); Yakima County (ZIP 98902); speaks Sign language; not working; Apple Health (Medicaid); stable housing; has a car; disability: deaf.
 
 **Needs asked:** baby supplies. **Also screened:** disability_support
 
@@ -2712,7 +2711,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Tacoma (Pierce), Deaf, chose Deaf community, pregnant: emotional support
 
-**Profile:** Age 34; pregnant, due 2027-03-03; Pierce County (ZIP 98405); speaks Sign language; works full time, 40 h/week; earns $3900/month; private insurance; stable housing; has a car; community preference: deaf; disability: deaf.
+**Profile:** Age 34; pregnant, due 2027-03-03; Pierce County (ZIP 98405); speaks Sign language; works full time; private insurance; stable housing; has a car; community preference: deaf; disability: deaf.
 
 **Needs asked:** emotional support. **Also screened:** disability_support
 
@@ -2722,24 +2721,24 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Our top 3 today (pass):**
 
-1. DSHS Office of the Deaf and Hard of Hearing case management, West Central office (disability_support, 3.1 km)
-   - Source quote (service tags): "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing))
-   - Source quote (hours): "1949 South State Str. 2nd floor Tacoma, WA Walk in Hours: Wednesdays, 10 a.m. to 3:30 p.m." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services))
-   - Record source: [Hand-checked entry from https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services)
+1. Hearing, Speech & Deaf Center (disability_support, 41.7 km)
+   - Source quote (service tags): "We offer services for people who are Deaf, hard of hearing or have speech/language differences as well as their families and friends." ([page](https://www.hsdc.org/))
+   - Source quote (culturally specific for): "We offer services for people who are Deaf, hard of hearing or have speech/language differences" ([page](https://www.hsdc.org/))
+   - Record source: [Hand-checked entry from https://www.hsdc.org/](https://www.hsdc.org/)
 2. Perinatal Support Washington Warm Line (emotional support)
    - Source quote (populations served): "providing peer support to parents in need" ([page](https://perinatalsupport.org/about-us/))
    - Source quote (languages): "Call or text our toll free peer support line (se habla español)." ([page](https://perinatalsupport.org/))
    - Record source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
-3. Hearing, Speech & Deaf Center (disability_support, 41.7 km)
-   - Source quote (service tags): "We offer services for people who are Deaf, hard of hearing or have speech/language differences as well as their families and friends." ([page](https://www.hsdc.org/))
-   - Source quote (culturally specific for): "We offer services for people who are Deaf, hard of hearing or have speech/language differences" ([page](https://www.hsdc.org/))
-   - Record source: [Hand-checked entry from https://www.hsdc.org/](https://www.hsdc.org/)
+3. DSHS Office of the Deaf and Hard of Hearing case management, West Central office (disability_support, 3.1 km)
+   - Source quote (service tags): "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing))
+   - Source quote (hours): "1949 South State Str. 2nd floor Tacoma, WA Walk in Hours: Wednesdays, 10 a.m. to 3:30 p.m." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services))
+   - Record source: [Hand-checked entry from https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services)
 
 ## EDGE-112: Elena (Snohomish County)
 
 **Case:** Everett (Snohomish), blind, postpartum: rides
 
-**Profile:** Age 32; postpartum, birth 2026-09-25; 1 child (age 0); Snohomish County (ZIP 98201); speaks English; not working; earns $1100/month; Apple Health (Medicaid); stable housing; uses public transit; disability: blind low vision.
+**Profile:** Age 32; postpartum, birth 2026-09-25; 1 child (age 0); Snohomish County (ZIP 98201); speaks English; not working; Apple Health (Medicaid); stable housing; uses public transit; disability: blind low vision.
 
 **Needs asked:** transportation. **Also screened:** disability_support
 
@@ -2765,7 +2764,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Bellingham (Whatcom), wheelchair user, pregnant: housing at risk
 
-**Profile:** Age 28; pregnant, due 2027-02-14; 1 child (age 3); Whatcom County (ZIP 98225); speaks English; not working; earns $0/month plus $1000 other; Apple Health (Medicaid); at risk of losing housing; uses public transit; disability: physical.
+**Profile:** Age 28; pregnant, due 2027-02-14; 1 child (age 3); Whatcom County (ZIP 98225); speaks English; not working; Apple Health (Medicaid); at risk of losing housing; uses public transit; disability: physical.
 
 **Needs asked:** housing. **Also screened:** disability_support, legal_help
 
@@ -2788,7 +2787,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Kennewick (Benton), intellectual disability, 24, pregnant: pregnancy support
 
-**Profile:** Age 24; pregnant, due 2027-05-20; Benton County (ZIP 99336); speaks English; works part time, 15 h/week; earns $900/month; Apple Health (Medicaid); stable housing; uses public transit; disability: intellectual developmental.
+**Profile:** Age 24; pregnant, due 2027-05-20; Benton County (ZIP 99336); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit; disability: intellectual developmental.
 
 **Needs asked:** pregnancy and parenting support. **Also screened:** disability_support
 
@@ -2813,7 +2812,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Olympia (Thurston), mental health condition, depressed, postpartum: emotional support
 
-**Profile:** Age 31; postpartum, birth 2026-10-08; 2 children (ages 0, 4); Thurston County (ZIP 98501); speaks English; works full time, 40 h/week; earns $3300/month; Apple Health (Medicaid); stable housing; has a car; perinatal depression or anxiety; disability: mental health.
+**Profile:** Age 31; postpartum, birth 2026-10-08; 2 children (ages 0, 4); Thurston County (ZIP 98501); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car; perinatal depression or anxiety; disability: mental health.
 
 **Needs asked:** emotional support. **Also screened:** disability_support
 
@@ -2837,7 +2836,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Fremont (King), mental health condition, pregnant: emotional support
 
-**Profile:** Age 35; pregnant, due 2027-04-28; King County (ZIP 98103); speaks English; works full time, 40 h/week; earns $5200/month; private insurance; stable housing; uses public transit; disability: mental health.
+**Profile:** Age 35; pregnant, due 2027-04-28; King County (ZIP 98103); speaks English; works full time; private insurance; stable housing; uses public transit; disability: mental health.
 
 **Needs asked:** emotional support. **Also screened:** disability_support
 
@@ -2864,7 +2863,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Bremerton (Kitsap), brain injury, postpartum: child care
 
-**Profile:** Age 33; postpartum, birth 2026-08-30; 2 children (ages 0, 2); Kitsap County (ZIP 98312); speaks English; works part time, 20 h/week; earns $1800/month; Apple Health (Medicaid); stable housing; has a car; disability: brain injury.
+**Profile:** Age 33; postpartum, birth 2026-08-30; 2 children (ages 0, 2); Kitsap County (ZIP 98312); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; disability: brain injury.
 
 **Needs asked:** child care. **Also screened:** disability_support
 
@@ -2888,7 +2887,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Moses Lake (Grant), Spanish, chronic illness, pregnant: food
 
-**Profile:** Age 30; pregnant, due 2027-03-29; 2 children (ages 6, 9); Grant County (ZIP 98837); speaks Spanish; works part time, 20 h/week; earns $1600/month; Apple Health (Medicaid); stable housing; has a car; disability: chronic illness.
+**Profile:** Age 30; pregnant, due 2027-03-29; 2 children (ages 6, 9); Grant County (ZIP 98837); speaks Spanish; works part time; Apple Health (Medicaid); stable housing; has a car; disability: chronic illness.
 
 **Needs asked:** food. **Also screened:** disability_support
 
@@ -2912,7 +2911,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Vancouver (Clark), baby with Down syndrome: child health
 
-**Profile:** Age 29; postpartum, birth 2026-09-12; 1 child (age 0); Clark County (ZIP 98661); speaks English; not working; earns $2600/month; Apple Health (Medicaid); stable housing; has a car; child with special health needs.
+**Profile:** Age 29; postpartum, birth 2026-09-12; 1 child (age 0); Clark County (ZIP 98661); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; child with special health needs.
 
 **Needs asked:** child health. **Also screened:** disability_support
 
@@ -2937,7 +2936,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Omak (Okanogan), child with special needs, pregnant: parenting support
 
-**Profile:** Age 34; pregnant, due 2027-06-01; 1 child (age 7); Okanogan County (ZIP 98841); speaks English; works full time, 36 h/week; earns $3000/month; Apple Health (Medicaid); stable housing; has a car; child with special health needs.
+**Profile:** Age 34; pregnant, due 2027-06-01; 1 child (age 7); Okanogan County (ZIP 98841); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car; child with special health needs.
 
 **Needs asked:** pregnancy and parenting support. **Also screened:** child health, disability_support
 
@@ -2961,7 +2960,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Walla Walla, autistic child, postpartum: emotional support
 
-**Profile:** Age 36; postpartum, birth 2026-11-01; 2 children (ages 0, 6); Walla Walla County (ZIP 99362); speaks English; works part time, 24 h/week; earns $2200/month; Apple Health (Medicaid); stable housing; has a car; child with special health needs.
+**Profile:** Age 36; postpartum, birth 2026-11-01; 2 children (ages 0, 6); Walla Walla County (ZIP 99362); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; child with special health needs.
 
 **Needs asked:** emotional support. **Also screened:** child health, disability_support
 
@@ -2985,7 +2984,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Kent (King), Somali, child with a disability: child health
 
-**Profile:** Age 31; postpartum, birth 2026-10-03; 3 children (ages 0, 4, 8); King County (ZIP 98032); speaks Somali; not working; earns $2400/month; Apple Health (Medicaid); stable housing; uses public transit; child with special health needs.
+**Profile:** Age 31; postpartum, birth 2026-10-03; 3 children (ages 0, 4, 8); King County (ZIP 98032); speaks Somali; not working; Apple Health (Medicaid); stable housing; uses public transit; child with special health needs.
 
 **Needs asked:** child health. **Also screened:** disability_support
 
@@ -3010,7 +3009,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Spokane, low vision, pregnant: food
 
-**Profile:** Age 27; pregnant, due 2027-01-30; 1 child (age 2); Spokane County (ZIP 99207); speaks English; not working; earns $0/month plus $800 other; Apple Health (Medicaid); stable housing; uses public transit; disability: blind low vision; food insecure.
+**Profile:** Age 27; pregnant, due 2027-01-30; 1 child (age 2); Spokane County (ZIP 99207); speaks English; not working; Apple Health (Medicaid); stable housing; uses public transit; disability: blind low vision; food insecure.
 
 **Needs asked:** food. **Also screened:** disability_support
 
@@ -3034,7 +3033,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Centralia (Lewis), mobility disability, no car, postpartum: rides
 
-**Profile:** Age 38; postpartum, birth 2026-10-17; 2 children (ages 0, 10); Lewis County (ZIP 98531); speaks English; not working; earns $900/month; Apple Health (Medicaid); stable housing; no car or transit; disability: physical.
+**Profile:** Age 38; postpartum, birth 2026-10-17; 2 children (ages 0, 10); Lewis County (ZIP 98531); speaks English; not working; Apple Health (Medicaid); stable housing; no car or transit; disability: physical.
 
 **Needs asked:** transportation. **Also screened:** disability_support
 
@@ -3058,7 +3057,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Friday Harbor (San Juan), hard of hearing, prefers text, pregnant: emotional support
 
-**Profile:** Age 37; pregnant, due 2027-05-05; San Juan County (ZIP 98250); speaks English; self-employed; earns $3100/month; private insurance; stable housing; has a car; disability: deaf; prefers contact by: text or online.
+**Profile:** Age 37; pregnant, due 2027-05-05; San Juan County (ZIP 98250); speaks English; self-employed; private insurance; stable housing; has a car; disability: deaf; prefers contact by: text or online.
 
 **Needs asked:** emotional support. **Also screened:** disability_support
 
@@ -3085,7 +3084,7 @@ Notes: warning: same organization twice: Community Transit
 
 **Case:** Wenatchee (Chelan), autistic and ADHD, postpartum: parenting support
 
-**Profile:** Age 25; postpartum, birth 2026-09-03; 1 child (age 0); Chelan County (ZIP 98801); speaks English; not working; earns $1500/month; Apple Health (Medicaid); stable housing; has a car; disability: autistic; prefers contact by: text or online.
+**Profile:** Age 25; postpartum, birth 2026-09-03; 1 child (age 0); Chelan County (ZIP 98801); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; disability: autistic; prefers contact by: text or online.
 
 **Needs asked:** pregnancy and parenting support. **Also screened:** disability_support
 
@@ -3112,7 +3111,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Parkland (Pierce), developmental disability, 20, postpartum: diapers
 
-**Profile:** Age 20; postpartum, birth 2026-11-20; 1 child (age 0); Pierce County (ZIP 98444); speaks English; not working; earns $0/month plus $950 other; Apple Health (Medicaid); doubled up with others; uses public transit; disability: intellectual developmental.
+**Profile:** Age 20; postpartum, birth 2026-11-20; 1 child (age 0); Pierce County (ZIP 98444); speaks English; not working; Apple Health (Medicaid); doubled up with others; uses public transit; disability: intellectual developmental.
 
 **Needs asked:** baby supplies. **Also screened:** disability_support, housing
 
@@ -3136,7 +3135,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Clarkston (Asotin), mental health and chronic illness, pregnant: money for bills
 
-**Profile:** Age 32; pregnant, due 2027-03-15; 1 child (age 5); Asotin County (ZIP 99403); speaks English; not working; earns $0/month plus $1100 other; Apple Health (Medicaid); stable housing; has a car; disability: mental health, chronic illness.
+**Profile:** Age 32; pregnant, due 2027-03-15; 1 child (age 5); Asotin County (ZIP 99403); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; disability: mental health, chronic illness.
 
 **Needs asked:** money. **Also screened:** disability_support
 
@@ -3160,32 +3159,33 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Aberdeen (Grays Harbor), DeafBlind, postpartum: emotional support
 
-**Profile:** Age 30; postpartum, birth 2026-10-11; 1 child (age 0); Grays Harbor County (ZIP 98520); speaks Sign language; not working; earns $1200/month; Apple Health (Medicaid); stable housing; uses rideshare; disability: deaf, blind low vision.
+**Profile:** Age 30; postpartum, birth 2026-10-11; 1 child (age 0); Grays Harbor County (ZIP 98520); speaks Sign language; not working; Apple Health (Medicaid); stable housing; no car or transit; disability: deaf, blind low vision.
 
-**Needs asked:** emotional support. **Also screened:** disability_support
+**Needs asked:** emotional support. **Also screened:** disability_support, transportation
 
-> I had my baby in October. I need someone to talk to. (said in Sign language)
+> I had my baby in October. I don't have a car. I need someone to talk to. (said in Sign language)
 
 **Checks:** must meet emotional support; dis match deaf
 
 **Our top 3 today (pass):**
 
-1. Grays Harbor Public Health - perinatal mental health program (emotional support, 5.3 km)
-   - Source note (our summary, not a quote): State-funded perinatal mental health program (prenatal to two years postpartum): emotional well-being, screening pathways and links to community support (DCYF). Contact the organization for what it offers. Serves Grays Harbor county.
-   - Source: Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health) ([link](https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf))
+1. Perinatal Support Washington Warm Line (emotional support)
+   - Source quote (populations served): "providing peer support to parents in need" ([page](https://perinatalsupport.org/about-us/))
+   - Source quote (languages): "Call or text our toll free peer support line (se habla español)." ([page](https://perinatalsupport.org/))
+   - Record source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
 2. Hearing, Speech & Deaf Center (disability_support, 134.5 km)
    - Source quote (service tags): "We offer services for people who are Deaf, hard of hearing or have speech/language differences as well as their families and friends." ([page](https://www.hsdc.org/))
    - Source quote (culturally specific for): "We offer services for people who are Deaf, hard of hearing or have speech/language differences" ([page](https://www.hsdc.org/))
    - Record source: [Hand-checked entry from https://www.hsdc.org/](https://www.hsdc.org/)
-3. Aberdeen Community Services Office (food, money, 0.3 km)
-   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
-   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Paratransit Services (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
 
 ## EDGE-130: Wren (Whitman County)
 
 **Case:** Pullman (Whitman), autistic student, prefers text, postpartum: emotional support
 
-**Profile:** Age 22; postpartum, birth 2026-08-21; 1 child (age 0); Whitman County (ZIP 99163); speaks English; student; earns $700/month; Apple Health (Medicaid); stable housing; uses public transit; disability: autistic; prefers contact by: text or online.
+**Profile:** Age 22; postpartum, birth 2026-08-21; 1 child (age 0); Whitman County (ZIP 99163); speaks English; student; Apple Health (Medicaid); stable housing; uses public transit; disability: autistic; prefers contact by: text or online.
 
 **Needs asked:** emotional support. **Also screened:** disability_support
 
@@ -3212,7 +3212,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Everett (Snohomish), declined the disability question: food only
 
-**Profile:** Age 29; pregnant, due 2027-04-04; 1 child (age 3); Snohomish County (ZIP 98208); speaks English; works full time, 40 h/week; earns $2900/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 29; pregnant, due 2027-04-04; 1 child (age 3); Snohomish County (ZIP 98208); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** food
 
@@ -3235,7 +3235,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Mount Vernon (Skagit), physical disability, asked for nothing: disability services screened in
 
-**Profile:** Age 34; postpartum, birth 2026-10-29; 2 children (ages 0, 3); Skagit County (ZIP 98273); speaks English; not working; earns $1800/month; Apple Health (Medicaid); stable housing; has a car; disability: physical.
+**Profile:** Age 34; postpartum, birth 2026-10-29; 2 children (ages 0, 3); Skagit County (ZIP 98273); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; disability: physical.
 
 **Needs asked:** none. **Also screened:** disability_support
 
@@ -3259,7 +3259,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Oak Harbor (Island), postpartum: diapers
 
-**Profile:** Age 27; postpartum, birth 2026-10-20; 2 children (ages 0, 2); Island County (ZIP 98277); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 27; postpartum, birth 2026-10-20; 2 children (ages 0, 2); Island County (ZIP 98277); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** baby supplies
 
@@ -3284,7 +3284,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Ellensburg (Kittitas), student, postpartum: diapers
 
-**Profile:** Age 21; postpartum, birth 2026-09-30; 1 child (age 0); Kittitas County (ZIP 98926); speaks English; student; earns $600/month; Apple Health (Medicaid); stable housing; walk.
+**Profile:** Age 21; postpartum, birth 2026-09-30; 1 child (age 0); Kittitas County (ZIP 98926); speaks English; student; Apple Health (Medicaid); stable housing; walk.
 
 **Needs asked:** baby supplies
 
@@ -3309,7 +3309,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Shelton (Mason), postpartum: diapers and food
 
-**Profile:** Age 33; postpartum, birth 2026-11-05; 2 children (ages 0, 6); Mason County (ZIP 98584); speaks English; not working; earns $900/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 33; postpartum, birth 2026-11-05; 2 children (ages 0, 6); Mason County (ZIP 98584); speaks English; not working; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** baby supplies, food
 
@@ -3332,7 +3332,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Kennewick (Benton), Deaf, pregnant: help finding benefits
 
-**Profile:** Age 29; pregnant, due 2027-04-10; Benton County (ZIP 99336); speaks Sign language; works full time, 40 h/week; earns $2800/month; Apple Health (Medicaid); stable housing; has a car; disability: deaf; prefers contact by: text or online.
+**Profile:** Age 29; pregnant, due 2027-04-10; Benton County (ZIP 99336); speaks Sign language; works full time; Apple Health (Medicaid); stable housing; has a car; disability: deaf; prefers contact by: text or online.
 
 **Needs asked:** money. **Also screened:** disability_support
 
@@ -3357,7 +3357,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Spokane, hard of hearing, postpartum: food
 
-**Profile:** Age 38; postpartum, birth 2026-10-01; 3 children (ages 0, 7, 10); Spokane County (ZIP 99201); speaks English; works part time, 25 h/week; earns $2000/month; Apple Health (Medicaid); stable housing; uses public transit; disability: deaf.
+**Profile:** Age 38; postpartum, birth 2026-10-01; 3 children (ages 0, 7, 10); Spokane County (ZIP 99201); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit; disability: deaf.
 
 **Needs asked:** food. **Also screened:** disability_support
 
@@ -3383,7 +3383,7 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Yakima, mental health condition, pregnant: emotional support
 
-**Profile:** Age 26; pregnant, due 2027-03-15; 1 child (age 4); Yakima County (ZIP 98902); speaks English; works full time, 40 h/week; earns $2600/month; Apple Health (Medicaid); stable housing; has a car; disability: mental health.
+**Profile:** Age 26; pregnant, due 2027-03-15; 1 child (age 4); Yakima County (ZIP 98902); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car; disability: mental health.
 
 **Needs asked:** emotional support. **Also screened:** disability_support
 
@@ -3407,35 +3407,32 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Case:** Mount Vernon (Skagit), Mixteco speaker, farmworker, postpartum: baby supplies
 
-**Profile:** Age 24; postpartum, birth 2026-10-25; 2 children (ages 0, 3); Skagit County (ZIP 98273); speaks Mixteco; works full time, 45 h/week; earns $2300/month; Apple Health (Medicaid); stable housing; uses rideshare; undocumented.
+**Profile:** Age 24; postpartum, birth 2026-10-25; 2 children (ages 0, 3); Skagit County (ZIP 98273); speaks Mixteco; works full time; Apple Health (Medicaid); stable housing; no car or transit; undocumented.
 
-**Needs asked:** baby supplies
+**Needs asked:** baby supplies. **Also screened:** transportation
 
-> I had my baby in October. I need diapers and baby things. (said in Mixteco)
+> I had my baby in October. I don't have a car. I need diapers and baby things. (said in Mixteco)
 
 **Checks:** must meet directly baby supplies; one pick lists language Mixteco
 
-**Our top 3 today (pass, warning):**
+**Our top 3 today (pass):**
 
 1. CCS Farmworker Center (Mount Vernon) (baby supplies, 0.0 km)
    - Source quote (service tags): "Baby baskets and baby showers for new parents" ([page](https://ccsww.org/services/farmworker-center/))
    - Source quote (service tags): "Diapers for babies at Immaculate Conception Church (Mount Vernon) distribution. Please call Farmworker Center for more information." ([page](https://ccsww.org/services/farmworker-center/))
    - Record source: [Hand-checked entry from https://ccsww.org/services/farmworker-center/](https://ccsww.org/services/farmworker-center/)
-2. Sea Mar CHC - Mt. Vernon N. LaVenture Rd. (child health, health coverage, 0.6 km)
+2. Northwest Regional Council/Area Agency on Aging (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Sea Mar CHC - Mt. Vernon N. LaVenture Rd. (child health, health coverage, 0.6 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Sea Mar Community Health Centers – Skagit Valley OB Clinic (pregnancy and parenting support, 0.0 km)
-   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
-   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
-   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
-
-Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 ## EDGE-140: Gemma (Clark County)
 
 **Case:** Vancouver (Clark), autistic, prefers text, postpartum: emotional support
 
-**Profile:** Age 30; postpartum, birth 2026-09-12; 1 child (age 0); Clark County (ZIP 98661); speaks English; works part time, 20 h/week; earns $1900/month; Apple Health (Medicaid); stable housing; has a car; disability: autistic; prefers contact by: text or online.
+**Profile:** Age 30; postpartum, birth 2026-09-12; 1 child (age 0); Clark County (ZIP 98661); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; disability: autistic; prefers contact by: text or online.
 
 **Needs asked:** emotional support. **Also screened:** disability_support
 
@@ -3460,7 +3457,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Wenatchee (Chelan), Spanish, pregnant: parenting support and diapers
 
-**Profile:** Age 22; pregnant, due 2027-02-20; 1 child (age 1); Chelan County (ZIP 98801); speaks Spanish; works part time, 24 h/week; earns $1500/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 22; pregnant, due 2027-02-20; 1 child (age 1); Chelan County (ZIP 98801); speaks Spanish; works part time; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** pregnancy and parenting support, baby supplies
 
@@ -3486,7 +3483,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Walla Walla, mental health condition, postpartum: emotional support
 
-**Profile:** Age 35; postpartum, birth 2026-10-14; 2 children (ages 0, 5); Walla Walla County (ZIP 99362); speaks English; not working; earns $1400/month; Apple Health (Medicaid); stable housing; has a car; disability: mental health.
+**Profile:** Age 35; postpartum, birth 2026-10-14; 2 children (ages 0, 5); Walla Walla County (ZIP 99362); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; disability: mental health.
 
 **Needs asked:** emotional support. **Also screened:** disability_support
 
@@ -3510,7 +3507,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Olympia (Thurston), postpartum, lonely: meet other parents
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Thurston County (ZIP 98501); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Thurston County (ZIP 98501); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** social connection
 
@@ -3535,7 +3532,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Burien (King), Spanish, postpartum, isolated: playgroup
 
-**Profile:** Age 28; postpartum, birth 2026-09-15; 1 child (age 0); King County (ZIP 98166); speaks Spanish; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 28; postpartum, birth 2026-09-15; 1 child (age 0); King County (ZIP 98166); speaks Spanish; works part time; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** social connection
 
@@ -3561,7 +3558,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Port Angeles (Clallam), pregnant, new in town: meet other parents
 
-**Profile:** Age 27; pregnant, due 2027-03-01; 1 child (age 2); Clallam County (ZIP 98362); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 27; pregnant, due 2027-03-01; 1 child (age 2); Clallam County (ZIP 98362); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** social connection
 
@@ -3586,7 +3583,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Pasco (Franklin), postpartum, lonely: social connection
 
-**Profile:** Age 28; postpartum, birth 2026-11-01; 1 child (age 0); Franklin County (ZIP 99301); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-11-01; 1 child (age 0); Franklin County (ZIP 99301); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** social connection
 
@@ -3610,7 +3607,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Ilwaco (Pacific), postpartum, lonely, rural: social connection (warm line only)
 
-**Profile:** Age 28; postpartum, birth 2026-10-01; 1 child (age 0); Pacific County (ZIP 98624); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-10-01; 1 child (age 0); Pacific County (ZIP 98624); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** social connection
 
@@ -3634,7 +3631,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Moses Lake (Grant), pregnant, caring for her mother: caregiver support
 
-**Profile:** Age 27; pregnant, due 2027-02-14; 1 child (age 2); Grant County (ZIP 98837); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 27; pregnant, due 2027-02-14; 1 child (age 2); Grant County (ZIP 98837); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** caregiver support
 
@@ -3658,7 +3655,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Colville (Stevens), postpartum, caring for a disabled partner: caregiver support
 
-**Profile:** Age 28; postpartum, birth 2026-09-20; 1 child (age 0); Stevens County (ZIP 99114); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-09-20; 1 child (age 0); Stevens County (ZIP 99114); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** caregiver support
 
@@ -3682,7 +3679,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Friday Harbor (San Juan), pregnant, caring for her father: caregiver support
 
-**Profile:** Age 27; pregnant, due 2027-01-30; 1 child (age 2); San Juan County (ZIP 98250); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 27; pregnant, due 2027-01-30; 1 child (age 2); San Juan County (ZIP 98250); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** caregiver support
 
@@ -3705,7 +3702,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Spokane, postpartum, caregiver for an older parent: caregiver support
 
-**Profile:** Age 28; postpartum, birth 2026-10-22; 1 child (age 0); Spokane County (ZIP 99205); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 28; postpartum, birth 2026-10-22; 1 child (age 0); Spokane County (ZIP 99205); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** caregiver support
 
@@ -3729,7 +3726,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Tacoma (Pierce), postpartum: pet food
 
-**Profile:** Age 28; postpartum, birth 2026-10-05; 1 child (age 0); Pierce County (ZIP 98405); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-10-05; 1 child (age 0); Pierce County (ZIP 98405); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** pet care
 
@@ -3754,7 +3751,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Spokane, pregnant: pet food and food
 
-**Profile:** Age 27; pregnant, due 2027-03-20; 1 child (age 2); Spokane County (ZIP 99205); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 27; pregnant, due 2027-03-20; 1 child (age 2); Spokane County (ZIP 99205); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** pet care, food
 
@@ -3777,7 +3774,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Bellingham (Whatcom), postpartum: pet food
 
-**Profile:** Age 28; postpartum, birth 2026-11-10; 1 child (age 0); Whatcom County (ZIP 98225); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-11-10; 1 child (age 0); Whatcom County (ZIP 98225); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** pet care
 
@@ -3801,7 +3798,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Kelso (Cowlitz), postpartum, not on Basic Food: a job (WorkSource, not BFET)
 
-**Profile:** Age 28; postpartum, birth 2026-08-30; 1 child (age 0); Cowlitz County (ZIP 98626); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-08-30; 1 child (age 0); Cowlitz County (ZIP 98626); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** employment
 
@@ -3825,7 +3822,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Omak (Okanogan), pregnant, unemployed: job training
 
-**Profile:** Age 27; pregnant, due 2027-04-01; 1 child (age 2); Okanogan County (ZIP 98841); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 27; pregnant, due 2027-04-01; 1 child (age 2); Okanogan County (ZIP 98841); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** employment
 
@@ -3849,7 +3846,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Seattle (King), on Basic Food, postpartum: job training (BFET ok)
 
-**Profile:** Age 28; postpartum, birth 2026-09-01; 1 child (age 0); King County (ZIP 98144); speaks English; not working; earns $0/month; Apple Health (Medicaid); gets snap; stable housing; uses public transit.
+**Profile:** Age 28; postpartum, birth 2026-09-01; 1 child (age 0); King County (ZIP 98144); speaks English; not working; Apple Health (Medicaid); gets snap; stable housing; uses public transit.
 
 **Needs asked:** employment
 
@@ -3873,7 +3870,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Aberdeen (Grays Harbor), 19, pregnant: GED
 
-**Profile:** Age 27; pregnant, due 2027-02-01; 1 child (age 2); Grays Harbor County (ZIP 98520); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 27; pregnant, due 2027-02-01; 1 child (age 2); Grays Harbor County (ZIP 98520); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** education
 
@@ -3897,7 +3894,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Yakima, pregnant: trouble paying bills, free tax help
 
-**Profile:** Age 27; pregnant, due 2027-03-10; 1 child (age 2); Yakima County (ZIP 98902); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 27; pregnant, due 2027-03-10; 1 child (age 2); Yakima County (ZIP 98902); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** financial strain
 
@@ -3921,7 +3918,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Port Angeles (Clallam), postpartum: Working Families Tax Credit help
 
-**Profile:** Age 28; postpartum, birth 2026-10-30; 1 child (age 0); Clallam County (ZIP 98362); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-10-30; 1 child (age 0); Clallam County (ZIP 98362); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** financial strain
 
@@ -3945,7 +3942,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Vancouver (Clark), renter at risk of eviction, pregnant: housing
 
-**Profile:** Age 27; pregnant, due 2027-01-15; 1 child (age 2); Clark County (ZIP 98661); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); at risk of losing housing; uses public transit.
+**Profile:** Age 27; pregnant, due 2027-01-15; 1 child (age 2); Clark County (ZIP 98661); speaks English; works part time; Apple Health (Medicaid); at risk of losing housing; uses public transit.
 
 **Needs asked:** housing. **Also screened:** legal_help
 
@@ -3969,7 +3966,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Colville (Stevens), homeowner, no heat, postpartum: home problems
 
-**Profile:** Age 28; postpartum, birth 2026-11-12; 1 child (age 0); Stevens County (ZIP 99114); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: no heat.
+**Profile:** Age 28; postpartum, birth 2026-11-12; 1 child (age 0); Stevens County (ZIP 99114); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; home problems: no heat.
 
 **Needs asked:** none. **Also screened:** home_repair_safety, utility bills
 
@@ -3994,7 +3991,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Aberdeen (Grays Harbor), mold, pregnant: home problems
 
-**Profile:** Age 27; pregnant, due 2027-02-25; 1 child (age 2); Grays Harbor County (ZIP 98520); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: mold.
+**Profile:** Age 27; pregnant, due 2027-02-25; 1 child (age 2); Grays Harbor County (ZIP 98520); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; home problems: mold.
 
 **Needs asked:** none. **Also screened:** home_repair_safety
 
@@ -4019,7 +4016,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Rainier Valley (King), lead worry for toddler, pregnant: lead
 
-**Profile:** Age 27; pregnant, due 2027-03-05; 1 child (age 2); King County (ZIP 98118); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; uses public transit; home problems: lead.
+**Profile:** Age 27; pregnant, due 2027-03-05; 1 child (age 2); King County (ZIP 98118); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit; home problems: lead.
 
 **Needs asked:** none. **Also screened:** home_repair_safety
 
@@ -4044,7 +4041,7 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 **Case:** Kent (King), no smoke alarm, postpartum: smoke alarm (no source yet)
 
-**Profile:** Age 28; postpartum, birth 2026-10-18; 1 child (age 0); King County (ZIP 98032); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
+**Profile:** Age 28; postpartum, birth 2026-10-18; 1 child (age 0); King County (ZIP 98032); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
 
 **Needs asked:** none. **Also screened:** home_repair_safety
 
@@ -4069,7 +4066,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Aberdeen (Grays Harbor), no car, postpartum: rides to work and shopping
 
-**Profile:** Age 28; postpartum, birth 2026-09-28; 1 child (age 0); Grays Harbor County (ZIP 98520); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; walk.
+**Profile:** Age 28; postpartum, birth 2026-09-28; 1 child (age 0); Grays Harbor County (ZIP 98520); speaks English; works part time; Apple Health (Medicaid); stable housing; walk.
 
 **Needs asked:** transportation
 
@@ -4093,7 +4090,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Walla Walla, no car, pregnant: rides (zero-fare buses)
 
-**Profile:** Age 27; pregnant, due 2027-03-28; 1 child (age 2); Walla Walla County (ZIP 99362); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; walk.
+**Profile:** Age 27; pregnant, due 2027-03-28; 1 child (age 2); Walla Walla County (ZIP 99362); speaks English; works part time; Apple Health (Medicaid); stable housing; walk.
 
 **Needs asked:** transportation
 
@@ -4117,11 +4114,11 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Colville (Stevens), rural, postpartum: rides to groceries
 
-**Profile:** Age 28; postpartum, birth 2026-10-25; 1 child (age 0); Stevens County (ZIP 99114); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; uses rideshare.
+**Profile:** Age 28; postpartum, birth 2026-10-25; 1 child (age 0); Stevens County (ZIP 99114); speaks English; works part time; Apple Health (Medicaid); stable housing; no car or transit.
 
 **Needs asked:** transportation
 
-> I had my baby in October. I need rides to appointments.
+> I had my baby in October. I don't have a car. I need rides to appointments.
 
 **Checks:** must meet directly transportation; one pick tagged rides general
 
@@ -4130,18 +4127,18 @@ Notes: no pick tagged smoke_alarm (known data gap)
 1. Rural Resources transportation (shuttles and Dial-A-Ride) (transportation, 33.0 km)
    - Source quote (service tags): "Local shuttle services for access to groceries, medical care, and other essentials" ([page](https://www.ruralresources.org/transportation))
    - Record source: [Hand-checked entry from https://www.ruralresources.org/transportation](https://www.ruralresources.org/transportation)
-2. Tri County-Colville Community Service Office (food, money, 0.8 km)
-   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
-   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. NEW Health Colville Dental (health coverage, 0.5 km)
+2. NEW Health Colville Dental (health coverage, 0.5 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Tri County-Colville Community Service Office (food, money, 0.8 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
 
 ## EDGE-169: Lorena (Spokane County)
 
 **Case:** Spokane, autistic adult, postpartum: disability support (Northwest Autism Center)
 
-**Profile:** Age 28; postpartum, birth 2026-09-09; 1 child (age 0); Spokane County (ZIP 99201); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; uses public transit; disability: autistic.
+**Profile:** Age 28; postpartum, birth 2026-09-09; 1 child (age 0); Spokane County (ZIP 99201); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit; disability: autistic.
 
 **Needs asked:** none. **Also screened:** disability_support
 
@@ -4165,7 +4162,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Leavenworth area (Chelan), intellectual disability, pregnant: meet people
 
-**Profile:** Age 27; pregnant, due 2027-02-18; 1 child (age 2); Chelan County (ZIP 98826); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; disability: intellectual developmental.
+**Profile:** Age 27; pregnant, due 2027-02-18; 1 child (age 2); Chelan County (ZIP 98826); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; disability: intellectual developmental.
 
 **Needs asked:** social connection. **Also screened:** disability_support
 
@@ -4189,7 +4186,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Tacoma (Pierce), pregnant: paying for prescriptions (ArrayRx)
 
-**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Pierce County (ZIP 98405); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Pierce County (ZIP 98405); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** medications
 
@@ -4213,7 +4210,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Pasco (Franklin), Spanish, pregnant smoker: quit tobacco (Quitline)
 
-**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Franklin County (ZIP 99301); speaks Spanish; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Franklin County (ZIP 99301); speaks Spanish; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** quit tobacco
 
@@ -4238,7 +4235,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Olympia (Thurston), postpartum: birth control
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Thurston County (ZIP 98501); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Thurston County (ZIP 98501); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** family planning
 
@@ -4262,7 +4259,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Ellensburg (Kittitas), postpartum: birth control in a rural county
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Kittitas County (ZIP 98926); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Kittitas County (ZIP 98926); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** family planning
 
@@ -4286,7 +4283,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Seattle (King), toddler needs a dentist: ABCD
 
-**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); King County (ZIP 98108); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); King County (ZIP 98108); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** dental
 
@@ -4311,7 +4308,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Wenatchee (Chelan), postpartum: dental (ABCD Chelan-Douglas)
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Chelan County (ZIP 98801); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Chelan County (ZIP 98801); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** dental
 
@@ -4335,7 +4332,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Spokane, postpartum: baby vaccines
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Spokane County (ZIP 99205); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; uses public transit.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Spokane County (ZIP 99205); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit.
 
 **Needs asked:** immunizations
 
@@ -4359,7 +4356,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Vancouver (Clark), postpartum, single parent: child support
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Clark County (ZIP 98661); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Clark County (ZIP 98661); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** child support
 
@@ -4383,7 +4380,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Everett (Snohomish), unsheltered, pregnant: getting an ID
 
-**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Snohomish County (ZIP 98201); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); no steady place to stay; walk.
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Snohomish County (ZIP 98201); speaks English; works part time; Apple Health (Medicaid); no steady place to stay; walk.
 
 **Needs asked:** id documents. **Also screened:** housing
 
@@ -4395,9 +4392,9 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 1. Centralized Intake (housing, 6.3 km)
    - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
-2. Free or $5 state ID for people experiencing homelessness (DOL) (id_documents)
-   - Source quote (service tags): "If you are experiencing homelessness, you're eligible for a no-cost ID (one per lifetime) or a reduced-fee ID for $5." ([page](https://dol.wa.gov/node/2162))
-   - Record source: [Hand-checked entry from https://dol.wa.gov/node/2162](https://dol.wa.gov/node/2162)
+2. Free Washington birth certificate for people experiencing homelessness (DOH, through an agency) (id_documents)
+   - Source quote (service tags): "A birth certificate for homeless persons living in Washington state (only available from the Department of Health)." ([page](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances))
+   - Record source: [Hand-checked entry from https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances)
 3. Everett Community Services Office (food, money, 1.3 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
@@ -4406,7 +4403,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Bellingham (Whatcom), pregnant: car seat check
 
-**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Whatcom County (ZIP 98225); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Whatcom County (ZIP 98225); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** car seat
 
@@ -4430,7 +4427,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Puyallup (Pierce), pregnancy loss: emotional support (TEARS group)
 
-**Profile:** Age 28; pregnancy ended without a birth; 1 child (age 3); Pierce County (ZIP 98371); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; pregnancy ended without a birth; 1 child (age 3); Pierce County (ZIP 98371); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** emotional support
 
@@ -4455,7 +4452,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Lakewood (Pierce), no smoke alarm, postpartum: West Pierce alarms
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Pierce County (ZIP 98499); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Pierce County (ZIP 98499); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
 
 **Needs asked:** none. **Also screened:** home_repair_safety
 
@@ -4479,7 +4476,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Yakima, no smoke alarm, pregnant: Yakima Fire alarms
 
-**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Yakima County (ZIP 98902); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Yakima County (ZIP 98902); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
 
 **Needs asked:** none. **Also screened:** home_repair_safety
 
@@ -4503,7 +4500,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Eatonville (Pierce), no smoke alarm: no city alarm program reaches here
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Pierce County (ZIP 98328); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Pierce County (ZIP 98328); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; home problems: smoke alarm.
 
 **Needs asked:** none. **Also screened:** home_repair_safety
 
@@ -4525,7 +4522,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Lake Stevens (Snohomish), lead worry, postpartum: county lead case management
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Snohomish County (ZIP 98258); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: lead.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Snohomish County (ZIP 98258); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; home problems: lead.
 
 **Needs asked:** none. **Also screened:** home_repair_safety
 
@@ -4549,7 +4546,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Vancouver (Clark), postpartum: pet food (CHOW)
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Clark County (ZIP 98684); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Clark County (ZIP 98684); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** pet care
 
@@ -4573,7 +4570,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Bremerton (Kitsap), pregnant: pet food
 
-**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Kitsap County (ZIP 98312); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Kitsap County (ZIP 98312); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** pet care
 
@@ -4598,7 +4595,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Kent (King), homeowner, leaking roof, pregnant: home repair
 
-**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); King County (ZIP 98032); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: water leaks.
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); King County (ZIP 98032); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; home problems: water leaks.
 
 **Needs asked:** none. **Also screened:** home_repair_safety
 
@@ -4622,7 +4619,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Tacoma (Pierce), homeowner, broken stove, postpartum: home repair
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Pierce County (ZIP 98405); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; home problems: stove.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Pierce County (ZIP 98405); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; home problems: stove.
 
 **Needs asked:** none. **Also screened:** home_repair_safety
 
@@ -4646,7 +4643,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Omak (Okanogan), no car, pregnant: rides (TranGO)
 
-**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Okanogan County (ZIP 98841); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; walk.
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Okanogan County (ZIP 98841); speaks English; works part time; Apple Health (Medicaid); stable housing; walk.
 
 **Needs asked:** transportation
 
@@ -4671,7 +4668,7 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Case:** Davenport (Lincoln), no car, postpartum: rides (community shuttle)
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Lincoln County (ZIP 99122); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; walk.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Lincoln County (ZIP 99122); speaks English; works part time; Apple Health (Medicaid); stable housing; walk.
 
 **Needs asked:** transportation
 
@@ -4697,7 +4694,7 @@ Notes: warning: same organization twice: Special Mobility Services
 
 **Case:** Friday Harbor (San Juan), postpartum: parenting support
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); San Juan County (ZIP 98250); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); San Juan County (ZIP 98250); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
 
 **Needs asked:** pregnancy and parenting support
 
@@ -4722,7 +4719,7 @@ Notes: warning: same organization twice: Special Mobility Services
 
 **Case:** Clarkston (Asotin), postpartum, disabled, out of work: jobs (DVR)
 
-**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Asotin County (ZIP 99403); speaks English; works part time, 20 h/week; earns $1700/month; Apple Health (Medicaid); stable housing; has a car; disability: physical.
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Asotin County (ZIP 99403); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; disability: physical.
 
 **Needs asked:** employment. **Also screened:** disability_support
 
@@ -4741,3 +4738,324 @@ Notes: warning: same organization twice: Special Mobility Services
 3. WorkSource Clarkston employment services (Clarkston) (employment, 0.0 km)
    - Source quote (service tags): "BFET providers can help eligible federal Basic Food recipients with school, training, finding a job and support services." ([page](https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers?page=4))
    - Record source: [Hand-checked entry from https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers?page=4](https://www.dshs.wa.gov/esa/community-partnership-program/basic-food-employment-training-bfet/find-providers?page=4)
+
+## EDGE-194: Marlee (King County)
+
+**Case:** Tukwila (King), ASL user, Deaf, postpartum: counseling in ASL (SOUND)
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); King County (ZIP 98188); speaks Sign language; works part time; Apple Health (Medicaid); stable housing; uses public transit; disability: deaf.
+
+**Needs asked:** emotional support. **Also screened:** disability_support
+
+> I had my baby in October. I need someone to talk to. (said in Sign language)
+
+**Checks:** must meet emotional support; one pick lists language Sign language; one pick tagged deaf mental health
+
+**Our top 3 today (pass):**
+
+1. SOUND Deaf Services Program (counseling in ASL, Tukwila) (emotional support, 0.0 km)
+   - Source quote (service tags): "Our team includes experienced clinicians who specialize in working with Deaf, Hard of Hearing, Deafblind, and late-deafened adults and children." ([page](https://www.sound.health/tertiary-services/deaf-services-program))
+   - Source quote (languages): "provides care in American Sign Language, other forms of signed language and/or technology" ([page](https://www.sound.health/tertiary-services/deaf-services-program))
+   - Record source: [Hand-checked entry from https://www.sound.health/tertiary-services/deaf-services-program](https://www.sound.health/tertiary-services/deaf-services-program)
+2. Hearing, Speech & Deaf Center (disability_support, 18.0 km)
+   - Source quote (service tags): "We offer services for people who are Deaf, hard of hearing or have speech/language differences as well as their families and friends." ([page](https://www.hsdc.org/))
+   - Source quote (culturally specific for): "We offer services for people who are Deaf, hard of hearing or have speech/language differences" ([page](https://www.hsdc.org/))
+   - Record source: [Hand-checked entry from https://www.hsdc.org/](https://www.hsdc.org/)
+3. Perinatal Support Washington Warm Line (emotional support)
+   - Source quote (populations served): "providing peer support to parents in need" ([page](https://perinatalsupport.org/about-us/))
+   - Source quote (languages): "Call or text our toll free peer support line (se habla español)." ([page](https://perinatalsupport.org/))
+   - Record source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
+
+## EDGE-195: Noelle (King County)
+
+**Case:** Downtown Seattle (King), no steady place, pregnant: showers and laundry
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); King County (ZIP 98121); speaks English; works part time; Apple Health (Medicaid); no steady place to stay; no car or transit.
+
+**Needs asked:** hygiene. **Also screened:** housing, transportation
+
+> I'm pregnant, due in March. I don't have a steady place to stay. I don't have a car. I need hygiene.
+
+**Checks:** must meet directly hygiene; one pick tagged hygiene center
+
+**Our top 3 today (pass):**
+
+1. Urban Rest Stop Ballard (free showers and laundry, Seattle) (hygiene, 1.6 km)
+   - Source quote (service tags): "The Urban Rest Stop is a clean, safe and welcoming hygiene facility where unsheltered individuals and families can access running water and utilize restroom, shower and laundry services." ([page](https://www.lihihousing.org/urbanreststops))
+   - Source quote (cost): "All services are provided at no cost to patrons." ([page](https://www.lihihousing.org/urbanreststops))
+   - Record source: [Hand-checked entry from https://www.lihihousing.org/urbanreststops](https://www.lihihousing.org/urbanreststops)
+2. North King County: Solid Ground - North Seattle (housing, 1.6 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+3. Hopelink (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+
+## EDGE-196: Ofelia (King County)
+
+**Case:** Seattle (King), housed, pregnant: showers asked but homeless-only sites must not appear
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); King County (ZIP 98107); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** hygiene
+
+> I'm pregnant, due in March. I need hygiene.
+
+**Checks:** must not offer hygiene center
+
+**Our top 3 today (pass):**
+
+1. Neighborcare Health Ballard Homeless Clinic at Nyer Urness House (child health, health coverage, 1.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+2. Belltown Community Services Office (food, money, 5.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Inicio Playschool (child care, 0.0 km)
+   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+
+## EDGE-197: Penny (Yakima County)
+
+**Case:** Yakima, Spanish, pregnant with diabetes: diabetes classes
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Yakima County (ZIP 98902); speaks Spanish; works part time; Apple Health (Medicaid); stable housing; has a car; diabetes.
+
+**Needs asked:** diabetes
+
+> I'm pregnant, due in March. I need diabetes. (said in Spanish)
+
+**Checks:** must meet directly diabetes; one pick tagged diabetes education; one pick lists language Spanish
+
+**Our top 3 today (pass):**
+
+1. Yakima Neighborhood Health diabetes classes and Diabetes Prevention Program (diabetes, 0.3 km)
+   - Source quote (service tags): "Yakima Neighborhood Health offers comprehensive care to our patients living with Diabetes." ([page](https://www.ynhs.org/programs/education))
+   - Source quote (languages): "Groups are offered in English and Spanish, and are free to our YNHS patients." ([page](https://www.ynhs.org/programs/education))
+   - Record source: [Hand-checked entry from https://www.ynhs.org/programs/education](https://www.ynhs.org/programs/education)
+2. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+3. Help Me Grow Washington Hotline (baby supplies, child health, food, health coverage, money)
+   - Source quote (eligibility requirements): "Help Me Grow services are free and available to anyone in Washington state" ([page](https://helpmegrowwa.org/hotline))
+   - Source quote (languages): "We have bilingual and bicultural staff who speak Spanish. Other languages are served using interpreters via the AT&T Language Line." ([page](https://helpmegrowwa.org/hotline))
+   - Record source: [Hand-checked entry from https://helpmegrowwa.org/hotline](https://helpmegrowwa.org/hotline)
+
+## EDGE-198: Renata (Thurston County)
+
+**Case:** Tumwater (Thurston), pregnant, uses drugs: PCAP
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Thurston County (ZIP 98512); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; substance use.
+
+**Needs asked:** pregnancy and parenting support
+
+> I'm pregnant, due in March. I need help with the pregnancy and parenting.
+
+**Checks:** must meet pregnancy and parenting support; one pick tagged pcap
+
+**Our top 3 today (pass):**
+
+1. Parent-Child Assistance Program (PCAP) at Family Education and Support Services (Tumwater) (pregnancy and parenting support, 1.9 km)
+   - Source quote (service tags): "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy" ([page](https://pcap.psychiatry.uw.edu/))
+   - Record source: [Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/](https://pcap.psychiatry.uw.edu/how-to-make-a-referral/)
+2. Sea Mar Community Health Center – Olympia MSS / WIC (pregnancy and parenting support, 3.6 km)
+   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
+3. Olympia Community Services Office (food, money, 3.1 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-199: Sunny (Spokane County)
+
+**Case:** Spokane, postpartum, uses alcohol: PCAP
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Spokane County (ZIP 99201); speaks English; works part time; Apple Health (Medicaid); stable housing; uses public transit; substance use.
+
+**Needs asked:** pregnancy and parenting support
+
+> I had my baby in October. I need help with the pregnancy and parenting.
+
+**Checks:** must meet pregnancy and parenting support; one pick tagged pcap
+
+**Our top 3 today (pass):**
+
+1. Parent-Child Assistance Program (PCAP) at New Horizon Care Centers (Spokane) (pregnancy and parenting support, 2.6 km)
+   - Source quote (service tags): "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy" ([page](https://pcap.psychiatry.uw.edu/))
+   - Record source: [Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/](https://pcap.psychiatry.uw.edu/how-to-make-a-referral/)
+2. Community Health Association of Spokane - Denny Murphy Clinic (pregnancy and parenting support, 0.0 km)
+   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
+3. Spokane Maple Community Services Office (food, money, 1.0 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-200: Tamsin (Spokane County)
+
+**Case:** Spokane, postpartum, no substance use: parenting support must not include PCAP
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Spokane County (ZIP 99201); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** pregnancy and parenting support
+
+> I had my baby in October. I need help with the pregnancy and parenting.
+
+**Checks:** must meet pregnancy and parenting support; must not offer pcap
+
+**Our top 3 today (pass):**
+
+1. Community Health Association of Spokane - Denny Murphy Clinic (pregnancy and parenting support, 0.0 km)
+   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
+2. Spokane Maple Community Services Office (food, money, 1.0 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. PREPARES (Catholic Charities Eastern Washington) (baby supplies, emotional support, pregnancy and parenting support, 2.6 km)
+   - Source quote (populations served): "PREPARES walks beside families as they nurture their children from pregnancy to the child’s 5th birthday." ([page](https://www.cceasternwa.org/capa))
+   - Source quote (cost): "PREPARES offers free supportive services for parents and caregivers to build loving bonds with their children preparing them for healthy futures." ([page](https://www.cceasternwa.org/capa))
+   - Record source: [Hand-checked entry from https://www.cceasternwa.org/capa](https://www.cceasternwa.org/capa)
+
+## EDGE-201: Valeria (King County)
+
+**Case:** Burien (King), Spanish, undocumented, pregnant: immigration legal help
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); King County (ZIP 98166); speaks Spanish; works part time; Apple Health (Medicaid); stable housing; uses public transit; undocumented.
+
+**Needs asked:** legal help
+
+> I'm pregnant, due in March. I need legal help with my housing. (said in Spanish)
+
+**Checks:** must meet directly legal help; one pick tagged immigration legal
+
+**Our top 3 today (pass):**
+
+1. Colectiva Legal del Pueblo (immigration legal help, Burien) (legal_help, 4.0 km)
+   - Source quote (service tags): "If you or someone you know needs legal support or community resources, please reach out to Colectiva Legal del Pueblo" ([page](https://colectivalegal.org/get-help/))
+   - Record source: [Hand-checked entry from https://colectivalegal.org/get-help/](https://colectivalegal.org/get-help/)
+2. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+3. Help Me Grow Washington Hotline (baby supplies, child health, food, health coverage)
+   - Source quote (eligibility requirements): "Help Me Grow services are free and available to anyone in Washington state" ([page](https://helpmegrowwa.org/hotline))
+   - Source quote (languages): "We have bilingual and bicultural staff who speak Spanish. Other languages are served using interpreters via the AT&T Language Line." ([page](https://helpmegrowwa.org/hotline))
+   - Record source: [Hand-checked entry from https://helpmegrowwa.org/hotline](https://helpmegrowwa.org/hotline)
+
+## EDGE-202: Wanda (Walla Walla County)
+
+**Case:** Walla Walla, postpartum, green card under 5 years: immigration legal help
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Walla Walla County (ZIP 99362); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car; green card under 5 years.
+
+**Needs asked:** legal help
+
+> I had my baby in October. I need legal help with my housing.
+
+**Checks:** must meet directly legal help; one pick tagged immigration legal
+
+**Our top 3 today (pass):**
+
+1. Central Washington Justice for Our Neighbors (immigration legal services) (legal_help, 0.0 km)
+   - Source quote (service tags): "Our mission is to provide high quality, accessible legal services and build power with immigrant communities to advance immigrant justice in central and eastern Washington." ([page](https://www.cwjfon.org/))
+   - Record source: [Hand-checked entry from https://www.cwjfon.org/](https://www.cwjfon.org/)
+2. Family Medical Center (child health, health coverage, 1.2 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. The Kids' Place At Walla Walla Community College (child care, 0.0 km)
+   - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
+
+## EDGE-203: Xochitl (Kittitas County)
+
+**Case:** Ellensburg (Kittitas), postpartum: needs a computer and internet
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); Kittitas County (ZIP 98926); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** phone or internet
+
+> I had my baby in October. I need a working phone or internet.
+
+**Checks:** must meet phone or internet; one pick tagged internet device
+
+**Our top 3 today (pass, warning):**
+
+1. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+2. Ellensburg Branch Community Services Office (food, money, 1.7 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. PCs for People Washington (low-cost computers and internet) (phone or internet)
+   - Source quote (service tags): "equipping families and individuals in underserved communities with low-cost computers, reliable internet and ongoing tech support" ([page](https://www.pcsforpeople.org/locations/seattle-wa/))
+   - Record source: [Hand-checked entry from https://www.pcsforpeople.org/locations/seattle-wa/](https://www.pcsforpeople.org/locations/seattle-wa/)
+
+Notes: warning: phone_internet met only by a hotline or navigator
+
+## EDGE-204: Yasmin (Thurston County)
+
+**Case:** Olympia (Thurston), pregnant: pet food
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Thurston County (ZIP 98506); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** pet care
+
+> I'm pregnant, due in March. I need help with my pet.
+
+**Checks:** must meet directly pet care; one pick tagged pet care
+
+**Our top 3 today (pass):**
+
+1. Concern for Animals Pet Food Bank (Olympia, Elma, McCleary) (pet_care, 0.0 km)
+   - Source quote (service tags): "Concern for Animals offers a free weekly pet food bank for qualified pet owners." ([page](https://www.concernforanimals.org/pet-food-bank))
+   - Record source: [Hand-checked entry from https://www.concernforanimals.org/pet-food-bank](https://www.concernforanimals.org/pet-food-bank)
+2. Sea Mar CHC - Olympia Ensign Rd NE (child health, health coverage, 1.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Olympia Community Services Office (food, money, 9.7 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-205: Zelda (Snohomish County)
+
+**Case:** Everett (Snohomish), job insurance, pregnant, type 1 diabetes: insulin costs
+
+**Profile:** Age 28; pregnant, due 2027-03-15; 1 child (age 2); Snohomish County (ZIP 98201); speaks English; works part time; private insurance; stable housing; has a car; diabetes.
+
+**Needs asked:** medications
+
+> I'm pregnant, due in March. I need medications.
+
+**Checks:** must meet directly medications; one pick tagged medication help
+
+**Our top 3 today (pass):**
+
+1. ArrayRx prescription discount card (WA Prescription Drug Program) (medications)
+   - Source quote (service tags): "The Washington Prescription Drug Program (WPDP) offers a state-sponsored prescription drug discount card to provide savings to Washingtonians." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions))
+   - Record source: [Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions](https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions)
+2. Everett Community Services Office (food, money, 1.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Everett-North Clinic (child health, health coverage, 1.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-206: Araceli (King County)
+
+**Case:** Downtown Seattle (King), no steady place, postpartum: birth certificate for an ID
+
+**Profile:** Age 28; postpartum, birth 2026-10-10; 1 child (age 0); King County (ZIP 98104); speaks English; works part time; Apple Health (Medicaid); no steady place to stay; no car or transit.
+
+**Needs asked:** id documents. **Also screened:** housing, transportation
+
+> I had my baby in October. I don't have a steady place to stay. I don't have a car. I need id documents.
+
+**Checks:** must meet directly id documents
+
+**Our top 3 today (pass):**
+
+1. North King County: Solid Ground - North Seattle (housing, 0.6 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+2. Free Washington birth certificate for people experiencing homelessness (DOH, through an agency) (id_documents)
+   - Source quote (service tags): "A birth certificate for homeless persons living in Washington state (only available from the Department of Health)." ([page](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances))
+   - Record source: [Hand-checked entry from https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances)
+3. Hopelink (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))

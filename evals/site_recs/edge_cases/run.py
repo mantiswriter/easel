@@ -82,7 +82,8 @@ def general_problems(p, rec, by_id):
             out.append(f"{name}: for families facing homelessness")
         sdis = rc.site_disabilities(s.get("attributes"))
         if sdis and "any" not in sdis and not sdis & (rc.person_disabilities(p) | ({"mental_health"} if "perinatal_mental_health" in risks else set())) \
-                and not ((s.get("attributes") or {}).get("serves_families") and p.get("child_special_health_needs") == "yes"):
+                and not ((s.get("attributes") or {}).get("serves_families") and p.get("child_special_health_needs") == "yes") \
+                and not set(s.get("languages") or []) & rc.LANG_ALIASES.get(p.get("language") or "", set()):  # signing staff
             out.append(f"{name}: for people with a disability the person did not name")
         if "any" in sdis and (s.get("attributes") or {}).get("disability_only") and not rc.person_disabilities(p):
             out.append(f"{name}: run for disabled people, but the person named no disability")
@@ -122,7 +123,7 @@ def check(c, p, rec, by_id):
         if not any(f in (s.get("fit_tags") or []) for s in sites):
             miss(f"any_fit:{f}", f"no pick marked {f.replace('_', ' ')}")
     for lang in x.get("speaks", []):
-        if not any(lang in (s.get("languages") or []) for s in sites):
+        if not any(set(s.get("languages") or []) & rc.LANG_ALIASES.get(lang, {lang}) for s in sites):
             miss(f"speaks:{lang}", f"no pick lists {lang}")
     want = rc.person_communities(p)
     for k in x.get("community", []):

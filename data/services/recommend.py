@@ -67,6 +67,8 @@ NEED_PROGRAMS = {
     # Round 7: health and paperwork needs, met by service sites only
     "medications": [], "dental": [], "family_planning": [], "quit_tobacco": [], "immunizations": [],
     "child_support": [], "id_documents": [], "car_seat": [], "breast_pump": [],
+    # Round 8
+    "hygiene": [], "diabetes": [],
 }
 # Optional `home_problems` answers (Kaiser social health screener): each screens in home_repair_safety and is met
 # by these tags. Heat is also met by heating-bill help and weatherization.
@@ -77,7 +79,7 @@ HOME_PROBLEM_TAGS = {"pests": {"home_repair"}, "mold": {"home_repair"}, "water_l
 NEED_TAGS = {
     "food": {"food_bank", "community_fridge", "meal_program"},
     "baby_supplies": {"diaper_bank", "baby_supplies"},
-    "emotional_support": {"perinatal_mental_health", "peer_support", "pregnancy_loss_support"},
+    "emotional_support": {"perinatal_mental_health", "peer_support", "pregnancy_loss_support", "deaf_mental_health"},
     "pregnancy_and_parenting_support": {"parenting_support", "prenatal_care", "midwife", "doula", "lactation",
                                         "birth_center", "pregnant_postpartum_program"},
     "health_coverage": {"resource_navigation", "health_center"},
@@ -95,7 +97,7 @@ NEED_TAGS = {
     "employment": {"employment_services", "bfet"},
     "education": {"adult_education", "bfet"},
     "financial_strain": {"financial_counseling", "tax_prep"},
-    "legal_help": {"legal_aid", "tenant_rights"},
+    "legal_help": {"legal_aid", "tenant_rights", "immigration_legal"},
     "home_repair_safety": {"home_repair", "weatherization", "lead_hazard", "smoke_alarm"},
     "clothing_household": {"free_store"},
     "medications": {"medication_help"},
@@ -107,12 +109,16 @@ NEED_TAGS = {
     "id_documents": {"id_documents"},
     "car_seat": {"car_seat"},
     "breast_pump": {"breast_pump"},
+    "phone_internet": {"internet_device"},
+    "hygiene": {"hygiene_center"},
+    "diabetes": {"diabetes_education"},
 }
 # Sites that deliver a program the engine links to several needs still serve only these needs (a LIHEAP agency
 # pays heating bills, it does not solve housing; Lifeline is a phone/internet discount, not utility help).
 TAG_NEEDS = {"energy_assistance": {"utilities"}, "bfet": {"employment", "education"}, "tenant_rights": {"legal_help"}, "phone_internet_help": {"phone_internet"},
              "paid_leave": {"time_off_work", "money"}, "benefits_office": {"money", "food"},
-             "pregnancy_loss_support": {"emotional_support"}}
+             "pregnancy_loss_support": {"emotional_support"}, "deaf_mental_health": {"emotional_support"},
+             "internet_device": {"phone_internet"}, "hygiene_center": {"hygiene"}, "diabetes_education": {"diabetes"}}
 # A benefits office is where you apply; skip programs the person already receives (current_benefits values).
 RECEIVING = {"snap": "basic_food", "tanf": "tanf"}
 # Survivor services are suggested only when the person's own answers raise safety (never as a generic match).
@@ -120,10 +126,13 @@ SENSITIVE_TAGS = {"domestic_violence", "sexual_assault"}
 # A site that only helps people apply or points them elsewhere meets a need indirectly.
 INDIRECT_RELATIONS = {"enrollment_help", "refers"}
 INDIRECT_TAGS = {"resource_navigation"}
+# Sells low-cost computers and internet (not free): counted like a navigator, so a free discount the person qualifies
+# for (Lifeline) comes first and the store is a second option.
+PURCHASE_TAGS = {"internet_device"}
 # A mutual aid group's rent or utility help is small and depends on donations: count it as indirect.
 MUTUAL_AID_INDIRECT_TAGS = {"rent_utility_help"}
 # Treatment programs are suggested only when the person's answers mention substance use.
-SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program"}
+SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program", "pcap"}  # PCAP: for parents who used substances in pregnancy
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
 NO_RENTAL = {"shelter", "no_steady_place"}  # no lease or rent to help with
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
@@ -142,6 +151,7 @@ NOT_SCREENED_TAGS = {"aian_head_start": "Tribal Head Start: eligibility set by t
                      "migrant_seasonal_head_start": "Migrant and Seasonal Head Start: needs farmworker family status, which we don't ask"}
 STATUS_POINTS = {"eligible_now": 30, "likely_fit": 15, "eligible_later": 10, "needs_review": 5, "missing_info": 5}
 GOOD = {"eligible_now", "likely_fit", "eligible_later"}
+NONCITIZEN = {"lpr_5yr_plus", "lpr_under_5yr", "refugee_asylee", "other_lawfully_present", "daca", "undocumented"}
 TRAVEL_KM = {"none": 5, "public_transit": 15, "rideshare": 20, "car": 40, "": 15}
 LANG_ALIASES = {"Chinese": {"Chinese", "Mandarin", "Cantonese"}, "Sign language": {"Sign language", "ASL"}}
 
@@ -416,7 +426,7 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     relation = {pid: rel for pid, rel in linked}
     direct = []
     for n in met:
-        via_tag = NEED_TAGS.get(n, set()) & (tags - INDIRECT_TAGS - (MUTUAL_AID_INDIRECT_TAGS if "mutual_aid" in tags else set()))
+        via_tag = NEED_TAGS.get(n, set()) & (tags - INDIRECT_TAGS - PURCHASE_TAGS - (MUTUAL_AID_INDIRECT_TAGS if "mutual_aid" in tags else set()))
         via_prog = any(pid in NEED_PROGRAMS[n] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
                        and relation.get(pid, "delivers") not in INDIRECT_RELATIONS
                        and (pid, n) not in INDIRECT_PROGRAM_NEEDS for pid in statuses)
@@ -530,6 +540,16 @@ def recommend(p, services, places, top_n=3):
         if want_dis and sdis & want_dis:  # a preference, like community: ranks only
             score += 25
             why.append("serves people with your disability (" + "; ".join(DISABILITIES[d].lower() for d in sorted(sdis & want_dis)) + ")")
+        if lang == "Sign language" and langs & LANG_ALIASES[lang]:
+            score += 25  # without an interpreter a spoken-language service is hard to use: signing staff rank like a
+            pref += 1  # chosen community or disability, and are worth a second option
+        tags_s = set(s["service_tags"])
+        if "pcap" in tags_s and "substance_use" in lst(p.get("risk_factors")):
+            score += 15  # PCAP is built for parents who used alcohol or drugs in pregnancy: before a general program
+            why.append("for parents who used alcohol or drugs during pregnancy")
+        if "immigration_legal" in tags_s and "legal_help" in asked and p.get("immigration_status") in NONCITIZEN:
+            score += 15  # an immigration lawyer before a general legal line for someone who is not a citizen
+            why.append("immigration legal help")
         if "perinatal_mental_health" in s["service_tags"] and "emotional_support" in (asked | screened) and p.get("pregnancy_status") in ("pregnant", "postpartum"):
             score += 10  # a perinatal mood service before a general mental health group
         how = {CONTACT_MODALITY[x] for x in lst(p.get("contact_preference")) if x in CONTACT_MODALITY}
@@ -579,6 +599,8 @@ def recommend(p, services, places, top_n=3):
             if not gain and d & asked:
                 gain = 30  # a second direct option for something they asked for beats an unasked need,
                 # but not a first (even indirect) option for another asked need (40)
+            if not gain and set(c["met"]) & asked and set(c["s"]["service_tags"]) & PURCHASE_TAGS:
+                gain = 45  # a low-cost store as the next option after the free discount
             if not gain and c["pref"] and set(c["direct"]) & (asked | screened):
                 gain = 30 * c["pref"]  # run for the person's chosen community or disability: worth a second option
             if not gain and (set(c["met"]) - cov_any) & implied:
