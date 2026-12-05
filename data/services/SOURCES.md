@@ -163,3 +163,5 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [WorkSource office list (PDF) and Parent Support newsletter (PDF)]() | PDF only, which our quote checker cannot read. |
 | [Seattle Fire smoke alarm program]() | Limited to low-income homeowners 65 and older; still left out as in earlier rounds. |
 | [Pregnant and Parenting Women Case Management (PCAP) site list]() | No current HTML page listing sites to check; not added. |
+| [Washington $35 insulin copay cap (OIC and HCA)](https://www.insurance.wa.gov/) | Only described in PDFs (mandated benefits reports, work group slides), which our quote checker cannot read; OIC and HCA insulin pages not found (404). Medicines are covered by ArrayRx for now. |
+| [DOH Diabetes Prevention and Management page](https://doh.wa.gov/public-health-provider-resources/healthcare-professions-and-facilities/patient-care-resources/diabetes-prevention-and-management) | A provider page that sends people to 2-1-1 to find a program; no program sites of its own. 211-derived listings (ccwa) are not used. |

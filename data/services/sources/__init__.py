@@ -375,4 +375,8 @@ REJECTED = [
      "reason": "Limited to low-income homeowners 65 and older; still left out as in earlier rounds."},
     {"name": "Pregnant and Parenting Women Case Management (PCAP) site list", "url": "",
      "reason": "No current HTML page listing sites to check; not added."},
+    {"name": "Washington $35 insulin copay cap (OIC and HCA)", "url": "https://www.insurance.wa.gov/",
+     "reason": "Only described in PDFs (mandated benefits reports, work group slides), which our quote checker cannot read; OIC and HCA insulin pages not found (404). Medicines are covered by ArrayRx for now."},
+    {"name": "DOH Diabetes Prevention and Management page", "url": "https://doh.wa.gov/public-health-provider-resources/healthcare-professions-and-facilities/patient-care-resources/diabetes-prevention-and-management",
+     "reason": "A provider page that sends people to 2-1-1 to find a program; no program sites of its own. 211-derived listings (ccwa) are not used."},
 ]
