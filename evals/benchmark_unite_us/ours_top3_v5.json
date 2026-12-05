@@ -432,54 +432,51 @@
     "score": 131.4
    },
    {
-    "service_id": "hca_first_steps_mss:c1d2286612cb",
-    "name": "Yakima Valley Farm Workers Clinic - Unify Community Health, Northeast Community Center",
-    "org": "Yakima Valley Farm Workers Clinic",
-    "sector": null,
-    "why": "you asked for help with health coverage",
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; free",
     "needs_met": [
-     "health_coverage",
-     "pregnancy_and_parenting_support"
+     "phone_internet"
     ],
-    "needs_met_directly": [
-     "health_coverage",
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
     "programs": [
-     "first_steps: eligible_later"
+     "lifeline: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person",
-     "home_visit"
+     "phone",
+     "virtual"
     ],
-    "address": "4001 N Cook St., Spokane",
-    "phone": "(509) 483-3427",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "hours": null,
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 150.0
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 89.3
    }
   ],
   "excluded": [],
-  "n_candidates": 258,
+  "n_candidates": 257,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1096,58 +1093,52 @@
     "score": 155.4
    },
    {
-    "service_id": "hca_first_steps_mss:b1ac6061e85b",
-    "name": "De Novo Services",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with health coverage",
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you asked for help with phone internet; free",
     "needs_met": [
-     "health_coverage",
-     "pregnancy_and_parenting_support"
+     "phone_internet"
     ],
-    "needs_met_directly": [
-     "health_coverage",
-     "pregnancy_and_parenting_support"
-    ],
+    "needs_met_directly": [],
     "eligibility": "eligible_now",
     "programs": [
-     "first_steps: eligible_now"
+     "lifeline: eligible_now"
     ],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "home_visit",
+     "phone",
      "virtual"
     ],
     "address": null,
-    "phone": "(360) 519-7466",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "hours": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 151.4
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 159.3
    }
   ],
   "excluded": [],
   "n_candidates": 613,
-  "unmet_needs": [
-   "phone_internet"
-  ],
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -1328,54 +1319,6 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "hca_first_steps_mss:546ee1534b93",
-    "name": "Sea Mar Community Health Centers – Bellingham Clinic",
-    "org": "Sea Mar Community Health Centers",
-    "sector": null,
-    "why": "you asked for help with health coverage, pregnancy and parenting support",
-    "needs_met": [
-     "health_coverage",
-     "pregnancy_and_parenting_support"
-    ],
-    "needs_met_directly": [
-     "health_coverage",
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "first_steps: eligible_later"
-    ],
-    "distance_km": 4.2,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person",
-     "home_visit",
-     "virtual"
-    ],
-    "address": "4455 Cordata Pkwy., Bellingham",
-    "phone": "(360) 788-7149",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 148.2
-   },
-   {
     "service_id": "hrsa_health_centers:BPS-H80-012801",
     "name": "UCNW 218 Unity",
     "org": "Unity Care Northwest",
@@ -1463,6 +1406,47 @@
     "source_url": "https://brigidcollins.org/parenting-academy/",
     "source_name": "Hand-checked entry from https://brigidcollins.org/parenting-academy/",
     "score": 156.4
+   },
+   {
+    "service_id": "nppes_perinatal:1417091638",
+    "name": "Bellingham Birth Center, Inc, Ps",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "2430 Cornwall Ave, Bellingham",
+    "phone": "(360) 752-2229",
+    "url": null,
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1417091638",
+    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
+    "score": 150.0
    }
   ],
   "excluded": [
@@ -2181,46 +2165,46 @@
     "score": 154.0
    },
    {
-    "service_id": "curated:419fef207dfc",
-    "name": "PREPARES (Catholic Charities Eastern Washington)",
-    "org": "Catholic Charities Eastern Washington",
+    "service_id": "curated:a249b229df7b",
+    "name": "The Arc of Spokane Parent to Parent",
+    "org": "The Arc of Spokane",
     "sector": "nonprofit",
     "why": "you asked for help with emotional support; free",
     "needs_met": [
-     "baby_supplies",
      "emotional_support"
     ],
     "needs_met_directly": [
-     "baby_supplies",
      "emotional_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 13.3,
-    "distance_precision": "city",
+    "distance_km": 12.6,
+    "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Spokane",
-    "phone": "(509) 455-4986",
-    "url": "https://www.cceasternwa.org/capa",
-    "hours": "Essentials walk-in Mon-Thu 10 am-2 pm",
-    "access_mode": "walk_in",
+    "modality": [
+     "in_person"
+    ],
+    "address": "320 E. Second Avenue, Spokane",
+    "phone": "(509) 328-6326",
+    "url": "https://www.arc-spokane.org/p2p",
+    "hours": null,
+    "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Walk-in, no appointment",
      "Free or sliding fee"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
+     "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.cceasternwa.org/capa",
-    "source_name": "Hand-checked entry from https://www.cceasternwa.org/capa",
-    "score": 147.9
+    "source_url": "https://www.arc-spokane.org/p2p",
+    "source_name": "Hand-checked entry from https://www.arc-spokane.org/p2p",
+    "score": 147.0
    },
    {
     "service_id": "commerce_coordinated_entry:e0004eb3c22e",
@@ -2285,7 +2269,7 @@
     ]
    }
   ],
-  "n_candidates": 201,
+  "n_candidates": 199,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2951,46 +2935,6 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "wsda_efap_leads:816238812f03",
-    "name": "Community Services of Moses Lake",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with food, health coverage",
-    "needs_met": [
-     "food",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "food"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [],
-    "address": "Moses Lake",
-    "phone": "(509) 765-8101",
-    "url": "https://www.mlfood.org/welcome",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
-    "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
-    "score": 150.0
-   },
-   {
     "service_id": "hrsa_health_centers:BPS-H80-001599",
     "name": "Moses Lake Community Health Center",
     "org": "Moses Lake Community Health Center",
@@ -3036,6 +2980,45 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 155.3
+   },
+   {
+    "service_id": "wsda_efap_leads:816238812f03",
+    "name": "Community Services of Moses Lake",
+    "org": null,
+    "sector": null,
+    "why": "you asked for help with food",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [],
+    "address": "Moses Lake",
+    "phone": "(509) 765-8101",
+    "url": "https://www.mlfood.org/welcome",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
+    "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
+    "score": 150.0
    },
    {
     "service_id": "dcyf_child_care:2948190",
@@ -3532,6 +3515,49 @@
     "score": 159.3
    },
    {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you asked for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 159.3
+   },
+   {
     "service_id": "dshs_cso:cf5c07f12233",
     "name": "Port Angeles Community Services Office",
     "org": "WA DSHS",
@@ -3578,55 +3604,11 @@
     "source_url": "https://www.dshs.wa.gov/office-locations",
     "source_name": "DSHS Community Services Office locations",
     "score": 156.9
-   },
-   {
-    "service_id": "wsda_efap_leads:4e447209bfce",
-    "name": "Port Angeles Food Bank",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with food",
-    "needs_met": [
-     "food",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "food"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "632 N Oakridge Dr, Port Angeles",
-    "phone": "(360) 452-8568",
-    "url": "https://www.portangelesfoodbank.org/home",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
-    "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
-    "score": 150.0
    }
   ],
   "excluded": [],
   "n_candidates": 52,
-  "unmet_needs": [
-   "phone_internet"
-  ],
+  "unmet_needs": [],
   "no_eligible_site": []
  },
  {
@@ -3733,46 +3715,51 @@
     "score": 151.4
    },
    {
-    "service_id": "curated:29dfc1e57c68",
-    "name": "Seattle Community Fridge - Burien",
-    "org": "Seattle Community Fridge",
-    "sector": "mutual_aid",
-    "why": "you asked for help with food; free",
+    "service_id": "hrsa_health_centers:BPS-H80-035751",
+    "name": "HealthPoint Specialty Services Clinic",
+    "org": "Healthpoint",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
     "needs_met": [
-     "food"
+     "child_health",
+     "health_coverage"
     ],
     "needs_met_directly": [
-     "food"
+     "child_health",
+     "health_coverage"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 6.0,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.9,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "11860 12th Ave S, Burien",
-    "phone": null,
-    "url": "https://www.seattlecommunityfridge.org/",
-    "hours": null,
-    "access_mode": "walk_in",
-    "cost": "free",
+    "address": "947 Powell Ave SW, Renton",
+    "phone": "(425) 277-1311",
+    "url": null,
+    "hours": "42.5 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
     "access_badges": [
-     "Walk-in, no appointment",
-     "No ID needed",
      "Free or sliding fee"
     ],
-    "burden_score": 43,
+    "burden_score": 14,
     "access_unknown": [
+     "walk_in",
+     "no_id",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.seattlecommunityfridge.org/locations",
-    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 147.3
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 94.6
    }
   ],
   "excluded": [],
@@ -4105,48 +4092,6 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "wsda_efap_leads:1a6ac514ae97",
-    "name": "South King County Food Coalition",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with food, health coverage",
-    "needs_met": [
-     "food",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "food"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 10.8,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "22225 9th Ave S, Des Moines",
-    "phone": "(206) 878-2660",
-    "url": "https://www.skcfc.org",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://agr.wa.gov/Services/Food-Access/Hunger-Relief-Agency-Hub/EFAP/EFAP-Contacts",
-    "source_name": "EFAP lead agency contacts (county food assistance lead agencies)",
-    "score": 128.4
-   },
-   {
     "service_id": "hrsa_health_centers:BPS-H80-004041",
     "name": "HealthPoint Auburn",
     "org": "Healthpoint",
@@ -4192,6 +4137,52 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 165.0
+   },
+   {
+    "service_id": "doh_wic_clinics:93",
+    "name": "PHSKC-Auburn PHC-Auburn",
+    "org": "Public Health Seattle King County",
+    "sector": null,
+    "why": "you asked for help with food",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "baby_supplies",
+     "food"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "wic: eligible_now"
+    ],
+    "distance_km": 0.8,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "901 Auburn Way N Ste A, Auburn",
+    "phone": "(206) 477-0600",
+    "url": "https://doh.wa.gov/you-and-your-family/wic",
+    "hours": "Monday - Friday: 7:30 am to 6 pm",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Evening or weekend hours"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
+    "source_name": "WIC Clinics (WA DOH GIS)",
+    "score": 159.8
    },
    {
     "service_id": "hca_nemt_brokers:481902ec14ea",

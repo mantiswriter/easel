@@ -19,7 +19,7 @@ AMB-02,uniteus_nav,2,Preschool,2,2,2,0,2,1,1,8,10,childcare,ages 2 to 4.9
 AMB-02,uniteus_nav,3,Benefit Navigation: Apple Health/Medicaid Renewal/Enrollment,2,2,2,2,1,1,1,9,11,health_coverage,
 AMB-03,ours,1,"Unify Community Health, Northeast",2,2,2,2,2,2,2,10,14,health_coverage,health centre with enrollment help; uninsured and pregnant
 AMB-03,ours,2,Special Mobility Services,2,1,2,2,1,2,2,8,12,transportation,Apple Health ride broker: usable only once she is enrolled
-AMB-03,ours,3,"Yakima Valley Farm Workers Clinic - Unify Community Health, Northeast Community Center",1,1,2,2,1,1,2,7,10,,same clinic as slot 1 (its First Steps listing); MSS needs Apple Health first; not asked
+AMB-03,ours,3,Lifeline Support Center (phone and internet discount),1,2,2,2,2,2,2,9,13,,"$1,600/month for 1 is under 135% FPL; not asked for"
 AMB-03,uniteus_raw,1,Health Care Coverage Assistance,2,2,2,2,2,1,1,10,12,health_coverage,
 AMB-03,uniteus_raw,2,K through 6th Grade,0,0,2,2,2,1,1,6,8,,ages 5 to 11
 AMB-03,uniteus_raw,3,Medicare Assistance,0,0,2,2,2,1,1,6,8,,Medicare; ZIP 99201 only
@@ -53,7 +53,7 @@ AMB-06,uniteus_raw,3,Victim Assistance Restitution Offered By King County Prosec
 AMB-06,uniteus_nav,1,Shared Bread,2,1,2,0,2,1,1,7,9,money,emergency financial help; requirements not shown
 AMB-07,ours,1,Everett-North Clinic,2,2,2,1,2,2,2,9,13,health_coverage,health centre; can check and enroll the baby's Apple Health
 AMB-07,ours,2,Sea MAR CHC-Everett,1,2,2,1,1,2,2,7,11,,"WIC clinic: formula and food, not diapers"
-AMB-07,ours,3,De Novo Services,1,2,1,1,1,2,2,6,10,,"First Steps MSS/ICM provider; on Apple Health with a baby under 1; not coverage help, not asked"
+AMB-07,ours,3,Lifeline Support Center (phone and internet discount),2,2,1,0,2,2,2,7,11,phone_internet,"on Apple Health, so Lifeline-eligible; she has no cell plan"
 AMB-07,uniteus_raw,1,Pathway of Hope,1,1,2,0,2,1,1,6,8,,Salvation Army case management
 AMB-07,uniteus_raw,2,Free or low-cost internet access,2,2,2,0,0,0,1,6,7,phone_internet,
 AMB-07,uniteus_raw,3,Black Crime Victim Services,0,0,2,0,2,1,1,4,6,,crime victims
@@ -69,9 +69,9 @@ AMB-08,uniteus_raw,3,Home Health Care,0,0,1,2,1,1,1,4,6,,home health agency
 AMB-08,uniteus_nav,1,Boys And Girls Club Benton/Franklin Counties - Food Pantry,2,2,2,0,2,0,1,8,9,food,
 AMB-08,uniteus_nav,2,Child Care Aware of Eastern Washington/Early Achievers,2,2,2,0,1,1,1,7,9,childcare,child care referral
 AMB-08,uniteus_nav,3,Fixed Bus Route,1,2,2,0,2,0,1,7,8,transportation,fixed route bus; she needs rides
-AMB-09,ours,1,Sea Mar Community Health Centers – Bellingham Clinic,2,1,2,2,1,1,2,8,11,health_coverage;pregnancy_and_parenting_support,"health centre with enrollment help and First Steps MSS; MSS needs Apple Health, which she likely qualifies for"
-AMB-09,ours,2,UCNW 218 Unity,2,2,2,2,2,2,2,10,14,health_coverage,health center with enrollment help
-AMB-09,ours,3,Brigid Collins Parenting Academy,2,1,2,2,1,1,2,8,11,pregnancy_and_parenting_support,parenting programs; free baby groups start after birth
+AMB-09,ours,1,UCNW 218 Unity,2,2,2,2,2,2,2,10,14,health_coverage,health center with enrollment help
+AMB-09,ours,2,Brigid Collins Parenting Academy,2,1,2,2,1,1,2,8,11,pregnancy_and_parenting_support,parenting programs; free baby groups start after birth
+AMB-09,ours,3,"Bellingham Birth Center, Inc, Ps",1,2,2,2,1,1,2,8,11,,birth center; not home visiting
 AMB-09,uniteus_raw,1,Early Head Start,2,1,2,2,2,1,1,9,11,pregnancy_and_parenting_support,EHS income test unclear (mother's income counts?)
 AMB-09,uniteus_raw,2,Refugee Medical Assistance,0,0,2,2,2,1,1,6,8,,refugees
 AMB-09,uniteus_raw,3,Nurse-Family Partnership,2,1,2,2,1,1,1,8,10,pregnancy_and_parenting_support,first-time parent; income test unclear
@@ -113,7 +113,7 @@ AMB-13,uniteus_raw,2,Learning Avenues Child Care Centers,1,0,2,2,1,1,1,6,8,,ages
 AMB-13,uniteus_raw,3,Y's Care Preschool Program,1,0,2,2,1,1,1,6,8,,ages 2.5 to 5
 AMB-13,uniteus_nav,1,Early Care And Education,2,1,2,2,1,1,1,8,10,childcare,ESD 112; may be income-tested
 AMB-14,ours,1,Spokane Trent Community Services Office,2,1,2,2,2,1,2,9,12,money,"cash help likely over TANF income for 4 on $3,100; Basic Food may apply"
-AMB-14,ours,2,PREPARES (Catholic Charities Eastern Washington),1,0,2,2,2,1,2,7,10,,serves pregnancy to the child's 5th birthday; her pregnancy ended and her children are 8 to 15
+AMB-14,ours,2,The Arc of Spokane Parent to Parent,1,0,2,2,1,1,2,6,9,,for parents of a child with a disability; she asked for a pregnancy loss group and none of her children has a disability on record
 AMB-14,ours,3,Catholic Charities of Eastern Washington (CCEW) - Adult Families w/ Children,2,1,2,2,1,2,2,8,12,housing,
 AMB-14,uniteus_raw,1,Coaching for Suicide Bereavement,1,0,1,2,1,1,1,5,7,,suicide loss
 AMB-14,uniteus_raw,2,"Food, Rent, and Utility Assistance",2,1,2,2,2,1,1,9,11,housing;money,parish boundary rule
@@ -156,8 +156,8 @@ AMB-18,uniteus_raw,3,Counseling and Therapy Offered at Seattle Institute for Sex
 AMB-18,uniteus_nav,1,Perinatal Support,2,2,1,0,1,1,1,6,8,emotional_support,Perinatal Support Washington
 AMB-18,uniteus_nav,2,Education And Training Offered At University Of Washington Medical Center,2,2,2,0,1,1,1,7,9,pregnancy_and_parenting_support,childbirth and parenting classes
 AMB-18,uniteus_nav,3,Behavioral Health Services Offered At Samaritan Center Of Puget Sound,2,2,2,0,1,1,1,7,9,emotional_support,
-AMB-19,ours,1,Community Services of Moses Lake,2,2,2,2,1,1,2,9,12,food,food bank; no health coverage help
-AMB-19,ours,2,Moses Lake Community Health Center,2,2,2,2,2,1,2,10,13,health_coverage,
+AMB-19,ours,1,Moses Lake Community Health Center,2,2,2,2,2,1,2,10,13,health_coverage,
+AMB-19,ours,2,Community Services of Moses Lake,2,2,2,2,1,1,2,9,12,food,food bank; no health coverage help
 AMB-19,ours,3,Kids R Number 1 LLC #2,0,2,2,2,0,1,2,6,9,,child care not asked
 AMB-19,uniteus_raw,1,Maternity Support Services (MSS) - Health insurance application assistance,2,2,2,2,1,0,1,9,10,health_coverage,
 AMB-19,uniteus_raw,2,Food Bank,2,1,2,2,2,1,1,9,11,food,income guideline; 5300/mo for 3 may be over
@@ -182,8 +182,8 @@ AMB-21,uniteus_raw,3,Diversion Cash Assistance (DCA),2,2,2,2,2,1,1,10,12,money,T
 AMB-21,uniteus_nav,1,Utility payment assistance - Salvation Army - Pasco Corps,2,1,2,2,0,0,1,7,8,utilities,
 AMB-21,uniteus_nav,2,Diversion Cash Assistance (DCA),2,2,2,2,2,1,1,10,12,money,TANF-type household
 AMB-22,ours,1,Clallam CDHHS-Port Angeles,2,2,2,1,1,2,2,8,12,food,WIC clinic; baby 9 months
-AMB-22,ours,2,Port Angeles Community Services Office,2,2,2,1,2,1,2,9,12,food,"Basic Food; on SSI, $1,350/month for 4"
-AMB-22,ours,3,Port Angeles Food Bank,2,2,2,1,1,1,2,8,11,food,
+AMB-22,ours,2,Lifeline Support Center (phone and internet discount),2,2,1,0,2,2,2,7,11,phone_internet,"SSI qualifies; voice line, so she needs relay"
+AMB-22,ours,3,Port Angeles Community Services Office,2,2,2,1,2,1,2,9,12,food,"Basic Food; on SSI, $1,350/month for 4"
 AMB-22,uniteus_raw,1,Food And Clothing Bank Offered At The Answer For Youth,2,1,2,0,1,1,1,6,8,food,youth organisation
 AMB-22,uniteus_raw,2,Free or low-cost internet access,1,2,1,0,1,0,1,5,6,,library on San Juan Island
 AMB-22,uniteus_raw,3,Food Pantry And Commodities Offered At Salvation Army - Clallam,2,2,2,0,1,1,1,7,9,food,
@@ -192,7 +192,7 @@ AMB-22,uniteus_nav,2,Free or low-cost internet access,1,2,1,0,1,0,1,5,6,,library
 AMB-22,uniteus_nav,3,Food Pantry And Commodities Offered At Salvation Army - Clallam,2,2,2,0,1,1,1,7,9,food,
 AMB-23,ours,1,PHSKC-Healthpoint-Skyway West Hill,2,2,2,1,1,2,2,8,12,food,WIC clinic
 AMB-23,ours,2,Hopelink,2,2,2,1,1,2,2,8,12,transportation,Apple Health ride broker
-AMB-23,ours,3,Seattle Community Fridge - Burien,2,2,2,1,0,1,2,7,10,food,"free community fridge, no requirements; halal unknown"
+AMB-23,ours,3,HealthPoint Specialty Services Clinic,1,2,2,1,2,2,2,8,12,,health centre; not asked for
 AMB-23,uniteus_raw,1,Food Pantry Offered At Tukwila Pantry,2,1,2,0,1,1,1,6,8,food,Tukwila/SeaTac residency
 AMB-23,uniteus_raw,2,Home Health Care,0,0,1,0,1,1,1,2,4,,
 AMB-23,uniteus_raw,3,Services,2,1,2,0,2,0,1,7,8,food,Tukwila Pantry Food Bank
@@ -214,8 +214,8 @@ AMB-25,uniteus_raw,3,Community Health Plan of Washington (benefits navigation),2
 AMB-25,uniteus_nav,1,Severe Weather Shelter Offered By Urban League Of Metropolitan Seattle,1,2,2,2,1,1,1,8,10,housing,only open in severe weather
 AMB-25,uniteus_nav,2,Food Bank,2,2,2,2,2,1,1,10,12,food,
 AMB-25,uniteus_nav,3,Community Health Plan of Washington (benefits navigation),2,2,2,2,2,0,1,10,11,health_coverage,
-AMB-26,ours,1,South King County Food Coalition,2,1,2,1,1,1,2,7,10,food,"coalition of South King food banks, 10.8 km; refers to member pantries"
-AMB-26,ours,2,HealthPoint Auburn,2,2,2,1,2,2,2,9,13,health_coverage,
+AMB-26,ours,1,HealthPoint Auburn,2,2,2,1,2,2,2,9,13,health_coverage,
+AMB-26,ours,2,PHSKC-Auburn PHC-Auburn,2,2,2,1,2,2,2,9,13,food,"WIC; 6 people on $4,000/month is under 185% FPL"
 AMB-26,ours,3,Hopelink,2,1,2,1,1,2,2,7,11,transportation,needs coverage sorted first
 AMB-26,uniteus_raw,1,Medication Assisted Treatment Offered By Healthpoint,0,0,2,0,1,1,1,3,5,,substance use
 AMB-26,uniteus_raw,2,Food Bags Offered At Messiah Lutheran Church,2,2,2,0,1,1,1,7,9,food,

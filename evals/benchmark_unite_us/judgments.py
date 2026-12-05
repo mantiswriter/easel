@@ -331,3 +331,9 @@ J.update({
  ("AMB-22", "Port Angeles Food Bank"): (2, 2, "food", ""),
  ("AMB-26", "South King County Food Coalition"): (2, 1, "food", "coalition of South King food banks, 10.8 km; refers to member pantries"),
 })
+
+# v5 re-run on PR 20 head 798e2f2.
+J.update({
+ ("AMB-14", "The Arc of Spokane Parent to Parent"): (1, 0, "", "for parents of a child with a disability; she asked for a pregnancy loss group and none of her children has a disability on record"),
+ ("AMB-23", "HealthPoint Specialty Services Clinic"): (1, 2, "", "health centre; not asked for"),
+})
