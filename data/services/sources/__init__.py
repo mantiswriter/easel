@@ -246,4 +246,19 @@ REJECTED = [
                "Beginnings Closet, St. Francis House): county page gives no address or hours for Just Threads, the "
                "Shelton closet is for foster, kinship and adoptive children only, and New Beginnings lists only a "
                "personal contact; not added without each program's own page."},
+    {"name": "Immigrant, language, legal and breastfeeding leads, round 4 (2026-12-05)", "url": "",
+     "reason": "La Leche League of Washington group pages (lllwa.org/groups): most group pages still say in-person "
+               "meetings are suspended for COVID-19 or the group is on hold, the contacts are individual volunteers' "
+               "personal phones and emails (we do not record personal names or emails), and the groups index carries an "
+               "unrelated spam link, so the site is not treated as current. Filipino Community of Seattle: the food "
+               "pantry on its own page is for seniors (weekly senior lunch and pantry items); no Tagalog service "
+               "statement found. Legal Voice: policy advocacy, a resource library and know-your-rights events; no direct "
+               "legal service for individuals on its own pages. Somali Family Safety Task Force (sfstf.org): TLS "
+               "certificate error, not fetched. Chardi Kala Project and CANA (Arab-American community) sites did not "
+               "resolve. Refugee and Immigrant Services Northwest: says it serves 40 languages but lists none, and its "
+               "Olympia page returned 404. Manit (Marshallese American Network): found only on a government events "
+               "listing, no own page with services. No own-page Marshallese (King), Tagalog (Pierce), Arabic (Thurston), "
+               "Punjabi (Benton/Whatcom), Pashto (Chelan) or Mixteco/Mam service was found, so those stay known gaps. "
+               "KCSC (Korean Community Service Center): added, but its pages do not say services are given in Korean, "
+               "so no language is recorded; it is marked culturally specific instead."},
 ]
