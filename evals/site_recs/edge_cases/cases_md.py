@@ -24,7 +24,11 @@ NEED = {"food": "food", "baby_supplies": "diapers and baby things", "emotional_s
         "housing": "a place to live", "childcare": "child care", "transportation": "rides to appointments",
         "time_off_work": "time off work when the baby comes", "utilities": "help with the power and heating bills",
         "child_health": "care for my child's health needs", "phone_internet": "a working phone or internet",
-        "money": "help with money", "safety": "to be safe at home"}
+        "money": "help with money", "safety": "to be safe at home", "disability_support": "help with my disability",
+        "social_connection": "to meet other parents, I feel alone", "caregiver_support": "help as a caregiver",
+        "pet_care": "help with my pet", "employment": "help finding work", "education": "to finish school or a GED",
+        "financial_strain": "help with money stress and budgeting", "legal_help": "legal help with my housing",
+        "home_repair_safety": "help fixing problems in my home", "rides": "rides for work and errands"}
 NEED_PLAIN = {"food": "food", "baby_supplies": "baby supplies", "emotional_support": "emotional support",
               "health_coverage": "health coverage", "pregnancy_and_parenting_support": "pregnancy and parenting support",
               "housing": "housing", "childcare": "child care", "transportation": "transportation",
@@ -50,7 +54,7 @@ RISK = {"perinatal_mental_health": "perinatal depression or anxiety", "intimate_
 
 # Display names only: fictional, never sent to the engine or recommender. Non-English speakers get a name
 # common among speakers of that language; nothing else about the person is inferred from it.
-NAMES = {f"EDGE-{i:02d}": n for i, n in enumerate(['Hannah', 'Kayla', 'Brooke', 'Tessa', 'Megan', 'Willa', 'Guadalupe', 'Erin', 'Destiny', 'Molly', 'Jasmine', 'Ashley', 'Lily', 'Danielle', 'Rachel', 'Lauren', 'Marisol', 'Kendra', 'Jordan', 'Farzana', 'Crystal', 'Shayla', 'Amber', 'Nicole', 'Ruth', 'Rosa', 'Heather', 'Sierra', 'Monique', 'Kelsey', 'Yesenia', 'Taylor', 'Caitlin', 'Hazel', 'Abby', 'Cassidy', 'Paige', 'Shawna', 'Tiana', 'Aaliyah', 'Courtney', 'Kristen', 'Riley', 'Keisha', 'Linh', 'Mackenzie', 'Priya', 'Brianna', 'Alexis', 'Natalie', 'Hodan', 'Selam', 'Mercy', 'Alejandra', 'Meron', 'Mei', 'Susan', 'Ji-woo', 'Kiara', 'Emily', 'Fiona', 'Tamara', 'Juana', 'Dana', 'Rowan', 'Maricel', 'Vanessa', 'Chelsea', 'Anastasia', 'Sarah', 'Jessica', 'Oksana', 'Daniela', 'Amanda', 'Laura', 'Brittany', 'Grace', 'Samantha', 'Lisa', 'Svetlana', 'Haley', 'Miriam', 'Morgan', 'Noor', 'Kimberly', 'Olivia', 'Felicitas', 'Maribel', 'Harpreet', 'Jazmin', 'Sophie', 'Simran', 'Allison', 'Leticia', 'Gulalai', 'Kaylee', 'Melissa', 'Andrea', 'Diane', 'Carol', 'Tsion', 'Nia', 'Soo-ah', 'Imani', 'Paola', 'Avery', 'Iryna'], 1)}
+NAMES = {f"EDGE-{i:02d}": n for i, n in enumerate(['Hannah', 'Kayla', 'Brooke', 'Tessa', 'Megan', 'Willa', 'Guadalupe', 'Erin', 'Destiny', 'Molly', 'Jasmine', 'Ashley', 'Lily', 'Danielle', 'Rachel', 'Lauren', 'Marisol', 'Kendra', 'Jordan', 'Farzana', 'Crystal', 'Shayla', 'Amber', 'Nicole', 'Ruth', 'Rosa', 'Heather', 'Sierra', 'Monique', 'Kelsey', 'Yesenia', 'Taylor', 'Caitlin', 'Hazel', 'Abby', 'Cassidy', 'Paige', 'Shawna', 'Tiana', 'Aaliyah', 'Courtney', 'Kristen', 'Riley', 'Keisha', 'Linh', 'Mackenzie', 'Priya', 'Brianna', 'Alexis', 'Natalie', 'Hodan', 'Selam', 'Mercy', 'Alejandra', 'Meron', 'Mei', 'Susan', 'Ji-woo', 'Kiara', 'Emily', 'Fiona', 'Tamara', 'Juana', 'Dana', 'Rowan', 'Maricel', 'Vanessa', 'Chelsea', 'Anastasia', 'Sarah', 'Jessica', 'Oksana', 'Daniela', 'Amanda', 'Laura', 'Brittany', 'Grace', 'Samantha', 'Lisa', 'Svetlana', 'Haley', 'Miriam', 'Morgan', 'Noor', 'Kimberly', 'Olivia', 'Felicitas', 'Maribel', 'Harpreet', 'Jazmin', 'Sophie', 'Simran', 'Allison', 'Leticia', 'Gulalai', 'Kaylee', 'Melissa', 'Andrea', 'Diane', 'Carol', 'Tsion', 'Nia', 'Soo-ah', 'Imani', 'Paola', 'Avery', 'Iryna', 'Abigail', 'Bianca', 'Camila', 'Delia', 'Elena', 'Faith', 'Gabriela', 'Hope', 'Ingrid', 'Joy', 'Kara', 'Leah', 'Mara', 'Nadia', 'Opal', 'Petra', 'Quinn', 'Rosalind', 'Sadie', 'Talia', 'Uma', 'Vera', 'Wren', 'Ximena', 'Yara', 'Zoe', 'Adele', 'Beth', 'Celeste', 'Daphne', 'Esme', 'Freya', 'Gemma', 'Holly', 'Iris', 'June', 'Kendall', 'Luz', 'Maeve', 'Nora', 'Odette', 'Pilar', 'Raina', 'Selena', 'Thea', 'Ursula', 'Viola', 'Whitney', 'Yolanda', 'Zara', 'Alma', 'Bonnie', 'Clara', 'Dolores', 'Eliza', 'Flora', 'Greta', 'Hollis', 'Isla', 'Jada', 'Kenzie', 'Lorena', 'Marisa'], 1)}
 
 
 def lst(v):
@@ -100,6 +104,10 @@ def describe(r):
         if r[k] and r[k] != v:
             bits.append({"religion": "religion", "diet": "diet", "safety": "safety preference",
                          "lgbtq_affirming": "LGBTQIA+ affirming"}[k] + f": {r[k].replace('_', ' ')}")
+    for k, lab in (("community", "community preference"), ("disability", "disability"),
+                   ("contact_preference", "prefers contact by"), ("home_problems", "home problems")):
+        if r.get(k) and r[k] != "declined":
+            bits.append(f"{lab}: {r[k].replace(';', ', ').replace('_', ' ')}")
     if r["veteran"] == "yes":
         bits.append("veteran")
     if r["hvs_worried_food"] in ("often", "sometimes") or r["hvs_food_ran_out"] in ("often", "sometimes"):
@@ -139,7 +147,7 @@ def quote(r):
         parts.append("I don't have a car")
     needs = lst(r["help_wanted"])
     if needs:
-        want = [NEED[n] for n in needs]
+        want = [NEED.get(n, NEED_PLAIN.get(n, n.replace('_', ' '))) for n in needs]
         parts.append("I need " + (want[0] if len(want) == 1 else ", ".join(want[:-1]) + " and " + want[-1]))
     else:
         parts.append("I'm not sure what I need")
@@ -153,11 +161,15 @@ def checks(x):
     out = []
     lab = {"cover": "must meet", "direct": "must meet directly", "forbid_tags": "must not offer",
            "forbid_prog": "must not deliver", "any_tag": "one pick tagged", "any_fit": "one pick marked",
-           "speaks": "one pick lists language"}
+           "speaks": "one pick lists language", "community": "one pick run for the community",
+           "community_site": "one pick run for their chosen community"}
     for k, v in x.items():
         if k == "known_gap":
             continue
-        out.append(f"{lab[k]} {', '.join(NEED_PLAIN.get(i, i.replace('_', ' ')) for i in v)}")
+        if not isinstance(v, (list, tuple)):
+            out.append(lab.get(k, k.replace("_", " ")))
+            continue
+        out.append(f"{lab.get(k, k.replace('_', ' '))} {', '.join(NEED_PLAIN.get(i, i.replace('_', ' ')) for i in v)}")
     if x.get("known_gap"):
         out.append("known data gap: " + ", ".join(gap(g) for g in x["known_gap"]))
     return "; ".join(out) or "general rules only"
@@ -218,8 +230,8 @@ def main():
     svcs = {s["id"]: s for s in json.loads(SERVICES.read_text())}
     rows = {r["persona_id"]: r for r in csv.DictReader((HERE / "intake.csv").open())}
     recs = {r["persona_id"]: r for r in json.loads((HERE / "recs.json").read_text())}
-    md = ["# The 100 edge-case profiles", "",
-          "All 100 people are **SYNTHETIC** (fictional), and so are their names, which are for display only and never reach the engine. Generated by `cases_md.py` from `personas_src.py`, "
+    md = ["# The edge-case profiles", "",
+          "All the people are **SYNTHETIC** (fictional), and so are their names, which are for display only and never reach the engine. Generated by `cases_md.py` from `personas_src.py`, "
           "`intake.csv` and `recs.json` (run `run.py` first).", "",
           "Each case has:", "",
           "- **Case:** what the profile is built to test.",
@@ -241,7 +253,7 @@ def main():
         md += [f"## {c['id']}: {NAMES[c['id']]} ({r['county']} County)", "",
                f"**Case:** {c['why']}", "",
                f"**Profile:** {describe(r)}", "",
-               f"**Needs asked:** {', '.join(NEED_PLAIN[n] for n in lst(r['help_wanted'])) or 'none'}"
+               f"**Needs asked:** {', '.join(NEED_PLAIN.get(n, n.replace('_', ' ')) for n in lst(r['help_wanted'])) or 'none'}"
                + (f". **Also screened:** {', '.join(NEED_PLAIN.get(n, n) for n in rec['needs_screened'])}"
                   if rec["needs_screened"] else ""), "",
                f"> {quote(r)}", "",
@@ -262,7 +274,7 @@ def main():
                "age": r["age"], "language": r["language"], "insurance": INSURANCE.get(r["insurance"], r["insurance"]),
                "housing": HOUSING.get(r["housing_status"], r["housing_status"]),
                "transport": TRANSPORT.get(r["transport"], r["transport"]), "profile": describe(r),
-               "needs_asked": ", ".join(NEED_PLAIN[n] for n in lst(r["help_wanted"])),
+               "needs_asked": ", ".join(NEED_PLAIN.get(n, n.replace('_', ' ')) for n in lst(r["help_wanted"])),
                "needs_screened": ", ".join(NEED_PLAIN.get(n, n) for n in rec["needs_screened"]),
                "sample_quote_synthetic": quote(r), "checks": checks(c["expect"]), "result": status,
                "notes": "; ".join(probs)}
