@@ -48,6 +48,29 @@ SERVICE_TAGS = {
     # housing / transport
     "coordinated_entry": "Housing coordinated entry access point",
     "nemt_broker": "Apple Health ride broker",
+    # reproductive health
+    "family_planning": "Birth control and reproductive health care",
+    "pregnancy_testing": "Pregnancy testing",
+    # food and basic needs (nonprofit / mutual aid)
+    "food_bank": "Food bank or food pantry",
+    "community_fridge": "Free community fridge, take what you need",
+    "meal_program": "Free hot meals",
+    "diaper_bank": "Diaper bank (diapers, wipes, baby basics)",
+    "mutual_aid": "Volunteer mutual aid group",
+    "free_store": "Free store (clothing, household goods)",
+    "rent_utility_help": "Emergency rent or utility help",
+    # family support / navigation
+    "parenting_support": "Parenting help line or classes",
+    "resource_navigation": "Helps people find and apply for programs",
     # misc
     "statewide": "Serves the whole state (phone/online)",
+}
+
+# Who operates a service. Rows from government directories leave this null because those lists mix
+# public agencies, nonprofits and private businesses.
+SECTORS = {
+    "nonprofit": "Nonprofit organization (501(c)(3) or similar)",
+    "mutual_aid": "Volunteer mutual aid group (may be informal or a 501(c)(4))",
+    "government": "Public agency",
+    "tribal": "Tribal government or tribal organization (link-level only)",
 }

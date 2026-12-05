@@ -21,7 +21,8 @@ SOURCE = {
     "terms_note": "Only names, phones, addresses and URLs (facts) are copied; each row links to its source.",
     "refresh": "Manual. Re-check rows older than 180 days.",
     "checked_on": "2026-12-04",
-    "check_notes": "Perinatal Support Washington warm line (perinatalsupport.org, checked 2026-12-04).",
+    "check_notes": "Statewide lines and nonprofit / mutual aid sites without an open dataset. Each row was read on "
+                   "the organization's own page on its checked_on date; see SOURCES.md for the per-row checks.",
     "status": "PASS",
 }
 CSV = ROOT / "curated" / "services.csv"
@@ -46,6 +47,7 @@ def normalize(raw_dir):
                 id=stable_id(SOURCE["id"], r.get("name"), r.get("phone")),
                 name=clean(r["name"]),
                 org=clean(r.get("org")),
+                sector=clean(r.get("sector")),
                 service_tags=split(r.get("service_tags")),
                 programs=programs,
                 address=clean(r.get("address")), city=clean(r.get("city")),
@@ -56,6 +58,7 @@ def normalize(raw_dir):
                 hours=clean(r.get("hours")),
                 eligibility_notes=clean(r.get("eligibility_notes")),
                 attributes=json.loads(r["attributes"]) if clean(r.get("attributes")) else {},
+                community_feedback=clean(r.get("community_feedback")),
                 source_id=SOURCE["id"],
                 source_name="Hand-checked entry from " + clean(r["source_url"]),
                 source_publisher=clean(r.get("publisher")) or clean(r.get("org")),

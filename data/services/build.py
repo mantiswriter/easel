@@ -30,7 +30,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-from lib.common import OUT_DIR, RAW_DIR, WA_COUNTIES, now_iso  # noqa: E402
+from lib.common import OUT_DIR, RAW_DIR, WA_COUNTIES, now_iso, review_links  # noqa: E402
 from lib.schema import FIELDS  # noqa: E402
 from lib.taxonomy import PROGRAM_IDS, PROGRAM_RELATIONS, SERVICE_TAGS  # noqa: E402
 from lib.validate import find_possible_duplicates, infer_counties, validate  # noqa: E402
@@ -122,7 +122,8 @@ def write_csv(path, records):
             for k in LIST_FIELDS:
                 row[k] = ";".join(r[k])
             row["programs"] = ";".join(f"{p['program_id']}:{p['relation']}" for p in r["programs"])
-            row["attributes"] = json.dumps(r["attributes"], ensure_ascii=False, sort_keys=True)
+            for k in ("attributes", "review_links"):
+                row[k] = json.dumps(r[k], ensure_ascii=False, sort_keys=True)
             w.writerow(row)
 
 
@@ -190,6 +191,8 @@ def main(argv=None):
         for r in recs:  # say where every row came from, in words
             r["source_name"] = r.get("source_name") or meta["name"]
             r["source_publisher"] = r.get("source_publisher") or meta["publisher"]
+            r["sector"] = r.get("sector") or meta.get("sector")
+            r["review_links"] = r.get("review_links") or review_links(r.get("name"), r.get("city"))
         meta["normalized"] = len(recs)
         records += recs
         src_rows.append(meta)

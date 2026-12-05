@@ -6,6 +6,8 @@ FIELDS = {
     "id": ("str", True, "Stable ID: '<source_id>:<source record id or hash>'"),
     "name": ("str", True, "Site or service name as the public would recognize it"),
     "org": ("str", False, "Operating organization, if different from name"),
+    "sector": ("str", False, "Who runs it, from lib/taxonomy.py SECTORS. Null when the source is a "
+                             "government directory that mixes public, nonprofit and private operators"),
     "service_tags": ("list[str]", True, "Tags from lib/taxonomy.py SERVICE_TAGS"),
     "programs": ("list[dict]", False, "[{program_id, relation}] linking to engine program IDs"),
     "address": ("str", False, "Street address (null for phone-only / county-wide services)"),
@@ -23,6 +25,10 @@ FIELDS = {
     "hours": ("str", False, "Free text, only if the source gives it"),
     "eligibility_notes": ("str", False, "Short plain-language note from the source"),
     "attributes": ("dict", False, "Source-specific extras (slots, payment types, ...)"),
+    "review_links": ("dict", False, "Search links to public reviews {google_maps, yelp, reddit}. Links only: "
+                                    "Google, Yelp and Reddit terms do not allow copying or storing review text or ratings"),
+    "community_feedback": ("str", False, "Short feedback note we may reuse (e.g. from our own navigators), with who "
+                                         "and when. Never copied from Google, Yelp or Reddit"),
     "source_id": ("str", True, "Key in sources registry"),
     "source_name": ("str", True, "Human-readable dataset name the row came from"),
     "source_publisher": ("str", True, "Agency or organization that publishes that dataset"),
@@ -45,6 +51,7 @@ def make_record(**kw) -> dict:
     for k in ("service_tags", "programs", "service_area", "languages"):
         rec[k] = rec[k] or []
     rec["attributes"] = rec["attributes"] or {}
+    rec["review_links"] = rec["review_links"] or {}
     rec["state"] = rec["state"] or "WA"
     rec["county_inferred"] = bool(rec["county_inferred"])
     return rec

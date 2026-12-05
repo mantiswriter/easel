@@ -77,6 +77,11 @@ class TestValidate(unittest.TestCase):
         a, b = rec(id="a:1", source_id="a", address="1 Main Street"), rec(id="b:1", source_id="b", address="1 MAIN ST, Suite 4")
         self.assertEqual(len(find_possible_duplicates([a, b])), 1)
 
+    def test_unknown_sector(self):
+        kept, issues = validate([rec(sector="business")], today=TODAY)
+        self.assertEqual(kept, [])
+        self.assertIn("unknown_sector", {i["code"] for i in issues})
+
     def test_stale(self):
         _, issues = validate([rec(retrieved_at="2026-01-01", source_updated_at="2024-07-04")], today=TODAY)
         codes = {i["code"] for i in issues}
@@ -113,6 +118,22 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertEqual(len(self.ids("dcyf_child_care")), 2)           # school-age program dropped
         self.assertEqual(len(self.ids("nppes_perinatal")), 1)           # individual (NPI-1) dropped
         self.assertEqual(len(self.ids("hca_nemt_brokers")), 3)          # Mason N/S merged
+        self.assertEqual(len(self.ids("planned_parenthood_wa")), 1)     # no-street entry dropped
+        self.assertEqual(len(self.ids("seattle_food_committee")), 1)    # "coming soon" dropped
+
+    def test_sector(self):
+        pp = self.ids("planned_parenthood_wa")[0]
+        self.assertEqual(pp["sector"], "nonprofit")
+        self.assertEqual(set(pp["service_tags"]), {"family_planning", "pregnancy_testing"})
+        sfc = self.ids("seattle_food_committee")[0]
+        self.assertEqual((sfc["address"], sfc["zip"], sfc["phone"]), ("1522 14th Ave", "98122", "(206) 324-3664"))
+        self.assertEqual(sfc["source_updated_at"], "2026-10-01")
+        sectors = {r["sector"] for r in self.ids("curated")}
+        self.assertEqual(sectors, {"nonprofit", "mutual_aid"})
+        self.assertTrue(all(r["sector"] is None for r in self.ids("hrsa_health_centers")))
+        fridges = [r for r in self.ids("curated") if "community_fridge" in r["service_tags"]]
+        self.assertEqual(len(fridges), 5)
+        self.assertIn("Peoples Breakfast (U District)", {r["name"] for r in self.ids("curated")})
 
     def test_headstart_types_merged(self):
         omak = [r for r in self.ids("headstart_locator") if r["name"] == "Omak"]
@@ -129,7 +150,7 @@ class TestFixtureBuild(unittest.TestCase):
 
     def test_program_links(self):
         progs = {p["program_id"] for r in self.records for p in r["programs"]}
-        for pid in ("wic", "early_head_start", "apple_health_rides", "housing_coordinated_entry",
+        for pid in ("basic_food", "wic", "early_head_start", "apple_health_rides", "housing_coordinated_entry",
                     "perinatal_support_wa", "working_connections_child_care", "apple_health_pregnancy"):
             self.assertIn(pid, progs)
 
@@ -137,6 +158,12 @@ class TestFixtureBuild(unittest.TestCase):
         blob = json.dumps(self.records).lower()
         for needle in ("primarycontact", "licensor", "@", "authorized_official"):
             self.assertNotIn(needle, blob)
+
+    def test_review_links_only(self):
+        for r in self.records:
+            self.assertEqual(set(r["review_links"]), {"google_maps", "yelp", "reddit"})
+            self.assertTrue(all(u.startswith("https://") for u in r["review_links"].values()))
+            self.assertIsNone(r["community_feedback"])
 
     def test_county_view_includes_statewide(self):
         names = {n for (n,) in self.db.execute(
