@@ -95,6 +95,9 @@ HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
 GATED_TAGS = {"wic_clinic": "wic", "paid_leave": "paid_family_leave", "phone_internet_help": "lifeline", "nemt_broker": "apple_health_rides", "coordinated_entry": "housing_coordinated_entry",
               "early_head_start": "early_head_start"}
+# Programs whose sites exist only to deliver them (First Steps MSS/ICM providers, Nurse-Family Partnership teams):
+# a site linked to one with relation "delivers" is excluded when the person is not eligible for it.
+DELIVERY_ONLY_PROGRAMS = {"first_steps", "nurse_family_partnership"}
 # Needs a status we don't screen for. Tribal programs stay link-level (data sovereignty).
 NOT_SCREENED_TAGS = {"aian_head_start": "Tribal Head Start: eligibility set by the tribe; link only",
                      "migrant_seasonal_head_start": "Migrant and Seasonal Head Start: needs farmworker family status, which we don't ask"}
@@ -253,6 +256,9 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     open_tags = tags - set(GATED_TAGS) - {"head_start", "statewide"}
     if gated and not open_tags and all(statuses[g]["status"] == "not_eligible" for g in gated):
         return "excluded", [statuses[g] for g in gated]
+    only = [pid for pid, rel in linked if pid in DELIVERY_ONLY_PROGRAMS and rel == "delivers"]
+    if only and all(res[pid]["status"] == "not_eligible" for pid in only):
+        return "excluded", [res[pid] for pid in only]
     if "benefits_office" in tags:
         have = {RECEIVING[b] for b in lst(p.get("current_benefits")) if b in RECEIVING}
         statuses = {pid: v for pid, v in statuses.items() if pid not in have}
@@ -296,6 +302,8 @@ def recommend(p, services, places, top_n=3):
     cands, excluded = [], defaultdict(lambda: {"sites": 0})
     for s in services:
         if not serves_area(s, p.get("county")):
+            if remote(s):  # a phone or online service limited to other counties does not serve this person
+                continue
             loc, _ = places.of_site(s)
             if not (home and loc and km(home, loc) <= 40):
                 continue

@@ -125,6 +125,18 @@ Hand-recorded tables from official pages that have no download live in [`manual/
 Community Services Offices with hours) and `statewide_lines.csv` (paid leave and Lifeline lines). Each row says
 where its phone came from; re-check them each October when the heating season opens.
 
+Statewide and county lists added 2026-12-05:
+`hca_first_steps_mss` (HCA First Steps MSS/ICM provider directory, 132 providers in 27 counties; modality from
+each provider's service settings, Apple Health from the program rule), `dcyf_strengthening_families`
+(DCYF home visiting and community-based prevention programs, transcribed from DCYF's PDF into
+[`curated/dcyf_strengthening_families.csv`](curated/dcyf_strengthening_families.csv); tribal rows left out),
+`wsda_efap_leads` (WSDA's county lead agencies for state food assistance, 38 counties) and `wscap_caa`
+(community action agencies by county from WSCAP, all 39 counties). Transit fare help (ORCA LIFT, zero-fare systems,
+free youth fares) uses the tag `transit_fare_help`, which meets the `transportation` need.
+
+Sites that exist only to deliver one program (First Steps MSS/ICM providers, Nurse-Family Partnership teams) are left out when the
+person is not eligible for it, and a phone or online service limited to other counties is not offered.
+
 In `recommend.py`, `TAG_NEEDS` limits these sites to the need they really serve (a LIHEAP agency meets
 `utilities`, not `housing`; Lifeline meets `phone_internet`, not `utilities`), and a benefits office is not offered
 for a program the person already receives (`current_benefits`).

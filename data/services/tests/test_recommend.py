@@ -157,6 +157,21 @@ class TestRecommend(unittest.TestCase):
         self.assertIn("line", ids)
         self.assertIn("childcare", r["no_eligible_site"])
 
+    def test_delivery_only_program_and_out_of_area_remote(self):
+        mss = site("mss", ["pregnant_postpartum_program", "parenting_support"], programs=[prog("first_steps", "delivers")])
+        group = make_record(id="thurston_group", name="g", service_tags=["peer_support", "parenting_support"],
+                            county="Thurston", service_area=["Thurston"], modality=["virtual"], source_id="t",
+                            source_name="t", source_publisher="t", source_url="https://example.org",
+                            retrieved_at="2026-12-04", license="x")
+        svc = self.services + [mss, group]
+        p = persona(help_wanted="pregnancy_and_parenting_support", pregnancy_status="pregnant")
+        r = rc.recommend(p, svc, rc.Places(svc))
+        ids = [t["service_id"] for t in r["top"]]
+        self.assertNotIn("mss", ids)  # First Steps not eligible
+        self.assertNotIn("thurston_group", ids)  # online group for another county
+        r2 = rc.recommend(dict(p, FS_status="eligible_now"), svc, rc.Places(svc))
+        self.assertIn("mss", [t["service_id"] for t in r2["top"]])
+
     def test_survivor_services_only_with_safety_need(self):
         dv = site("dv", ["domestic_violence", "emergency_shelter"], cost="free")
         services = self.services + [dv]

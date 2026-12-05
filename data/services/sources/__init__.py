@@ -140,4 +140,24 @@ REJECTED = [
                "move; add from ODHH's current page once found."},
     {"name": "DSHS Community Services Office outstations at tribal facilities (11 of 62 offices)", "url": "https://www.dshs.wa.gov/office-locations",
      "reason": "Left out to follow our link-only rule for tribal services; DSHS's own locator lists them."},
+    {"name": "More-resources pass 2026-12-05: 211-derived listings", "url": "https://ccwa.doh.wa.gov/",
+     "reason": "ccwa.doh.wa.gov, pprs.doh.wa.gov and search.wa211.org listings share WA 211 record ids (211-derived); "
+               "used for none of the new rows, not even as discovery."},
+    {"name": "More-resources pass 2026-12-05: stale or wrong pages", "url": "",
+     "reason": "occda.org is a Michigan dispatch agency, not the WA org searched for. Jefferson County Public Health's NFP page "
+               "is a 2017 notice (stale). WSDOT public transportation phone directory PDF is dated Feb 2024 (older than ~2 "
+               "years). Perinatal Support Washington's for-parents page (online therapy, PERC) carries a 2021 footer and "
+               "COVID-era notes, so those programs were not added (the Warm Line row stays). pwfc.org is a fan club, not a "
+               "parenting org. OCLA's foreclosure line number is cut off on the page, so it was not added."},
+    {"name": "More-resources pass 2026-12-05: not added by our rules", "url": "",
+     "reason": "Tribal: Spokane Tribal Network, Port Gamble S'Klallam diaper program, and the Cowlitz, Lummi, Suquamish, "
+               "Tulalip and Nisqually rows of the DCYF home visiting list (link-only rule). Individual practitioners: "
+               "I Hear You Sis (one doula's paid service, no service area stated). Thurston 'Together We Parent' "
+               "(postponed on the county page). Seattle Conservation Corps (job training) left out of the WSCAP list. Oasis Youth Center (LGBTQ+ youth center) not added: its page states no age range, so recommend.py could not keep it from adults."},
+    {"name": "More-resources pass 2026-12-05: could not be read", "url": "",
+     "reason": "qlawfoundation.org returned 403; spokanetransit.com and intercitytransit.com returned 403; C-TRAN, Kitsap "
+               "Transit and Pierce Transit fare URLs tried returned 404; Latinos en Spokane comadres page 404; South Sound "
+               "Parent to Parent, Community Minded Enterprises, Living Well Kent and First Legal Clinic domains tried did not "
+               "resolve; Odyssey Youth Movement domain tried did not resolve; Timberland and several other legal aid pages "
+               "were not read. None added; re-try with correct URLs."},
 ]

@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T05:17:49+00:00",
- "total_records": 4289,
+ "built_at": "2026-12-05T05:22:50+00:00",
+ "total_records": 4288,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -168,22 +168,22 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 135,
-   "kept": 135,
+   "normalized": 134,
+   "kept": 134,
    "errors": 0,
-   "warnings": 94
+   "warnings": 93
   }
  ],
  "issue_counts": {
   "error:coords_outside_wa": 6,
   "error:duplicate_id": 3,
   "error:duplicate_row": 2,
-  "warning:no_coords": 1163,
+  "warning:no_coords": 1162,
   "warning:no_county": 10,
   "warning:stale_source": 469
  },
  "fetch_errors": {},
- "possible_duplicates": 844,
+ "possible_duplicates": 843,
  "per_program": {
   "working_connections_child_care": 1886,
   "apple_health_pregnancy": 446,
@@ -231,9 +231,9 @@
   "legal_aid": 26,
   "diaper_bank": 21,
   "perinatal_mental_health": 12,
-  "peer_support": 12,
   "baby_supplies": 12,
   "mental_health": 12,
+  "peer_support": 11,
   "mutual_aid": 10,
   "statewide": 9,
   "domestic_violence": 8,
@@ -252,10 +252,10 @@
  },
  "field_coverage": {
   "lat": 2922,
-  "languages": 121,
+  "languages": 135,
   "hours": 606,
-  "modality": 4211,
-  "fit_tags": 40,
+  "modality": 4210,
+  "fit_tags": 39,
   "access_mode": 42,
   "cost": 856,
   "id_required": 26,
@@ -265,19 +265,10 @@
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 739,
+  "accepted": 752,
   "pending_review": 3,
-  "rejected": [
-   {
-    "line": 674,
-    "service_id": "curated:bc2d0936ddf0",
-    "field": "cost",
-    "why": [
-     "value 'Reduced fare $1.00 on all buses and Zip service; no card fee' not allowed for cost"
-    ]
-   }
-  ],
-  "rejected_count": 1,
+  "rejected": [],
+  "rejected_count": 0,
   "coverage_before": {
    "cost": 844,
    "access_mode": 34,
@@ -286,18 +277,18 @@
    "populations_served": 0,
    "eligibility_requirements": 0,
    "hours": 560,
-   "fit_tags": 12,
+   "fit_tags": 11,
    "waitlist_status": 4
   },
   "coverage_after": {
    "cost": 856,
    "access_mode": 42,
    "id_required": 26,
-   "languages": 121,
-   "populations_served": 63,
+   "languages": 135,
+   "populations_served": 62,
    "eligibility_requirements": 206,
    "hours": 606,
-   "fit_tags": 40,
+   "fit_tags": 39,
    "waitlist_status": 4
   }
  },
