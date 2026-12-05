@@ -233,6 +233,38 @@ family, First Steps for a privately insured parent); both are fixed. Still open:
 
 Direct need match (76% vs 88%) is the one figure where a navigator using Unite Us is still clearly ahead.
 
+## v6: after PR 21 (2026-12-05)
+
+PR 21 (other data thread, head 355c1ad) fills county gaps: DSHS domestic violence and sexual assault programs in
+all 39 counties, diaper banks, perinatal support groups, community action agency rent and shelter help, CMS rural
+health clinics and Whitman County food. New recommender guards: no fathers' groups for pregnant women, a group held
+in another language needs that language, and community-specific DV programs are left for a navigator. Files: `*_v6.*`.
+
+Judging change: Babies of Homelessness was judged "not usable" for AMB-07 (housed) in v5 from its homepage
+wording ("families ... facing homelessness"). Its Need Diapers page lists only King/Snohomish residence, household
+income at or below 30% of area median income and a child in diapers, with no housing criterion (checked on the page
+2026-12-05). It is now judged usable for AMB-07; the v5 files keep the score made at the time.
+
+| Ours | v5 (PR 20) | v6 (PR 21) | Unite Us as-is | Unite Us navigator-picked |
+|---|---|---|---|---|
+| Core fit per slot (/10) | 8.18 | 8.18 | 6.40 | 6.87 |
+| Asked needs covered | 95% | **97%** | 52% | 83% |
+| Cases with every asked need covered | 23 | **24** | 6 | 16 |
+| Items that directly match an asked need | 76% | 76% | 42% | 88% |
+| Items the person clearly can't use | 1% | 1% | 41% | 3% |
+| Contact details shown (/2) | 1.26 | 1.24 | 1.37 | 1.45 |
+| Case wins / ties / losses vs navigator-picked | 16 / 3 / 7 | 16 / 3 / 7 | | |
+| Case wins / ties / losses vs Unite Us as-is | 22 / 2 / 2 | 22 / 2 / 2 | | |
+
+Only three cases changed. AMB-07 now gets a usable diaper source, so every asked need is covered. AMB-13 gets a
+Clark County perinatal peer group instead of the statewide warm line (neither was asked for). AMB-21's top 3 now
+leads with one general community action agency row ("call to ask what is offered") in place of the specific LIHEAP
+office and county housing office, and its second slot is a health centre she didn't ask about: same score, but a
+less specific list.
+
+Still open: AMB-06 (self-employed, no paid leave) and AMB-25 (food slot is a mutual-aid group 23.5 km away). Direct
+need match (76% vs 88%) is still the one figure where a navigator using Unite Us is ahead.
+
 ## Caveats (read before quoting the numbers)
 
 - **One rater, not blind.** Need match and eligibility were judged by Claude, the same session that ran the
