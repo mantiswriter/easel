@@ -24,6 +24,10 @@ database can be traced to the exact words on the org's own page.
      `low` when it is a judgment call. Low claims are stored as evidence but **not applied** until a person
      reviews them. Set `needs_human_review: true` for anything sensitive (eligibility rules, fees).
    - Never infer identity fit from a name, a photo, or a host building. Only the org's own words count.
+   - **Org-wide facts**: use `"org": "<org name exactly as in the data>"` instead of `service_id` for
+     `languages`, `populations_served`, `culturally_specific_for`, `fit_tags` or `cost` when the org's page
+     states it for all its sites. It applies to every row of that org whose `url` is on the claim's host.
+     Hours and access rules must be claimed per site.
 2. **Check (deterministic).** `python3 data/services/evidence/check.py` downloads each page (honoring
    robots.txt, 1 s between requests) and records whether the quote appears verbatim. Pages are not stored,
    only their hash.

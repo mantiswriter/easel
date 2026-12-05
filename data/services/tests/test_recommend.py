@@ -94,6 +94,20 @@ class TestEvidence(unittest.TestCase):
         r2 = evidence.strip_applied(r)
         self.assertEqual(r2["languages"], [])
 
+    def test_org_wide_claims(self):
+        from lib import evidence
+        a = site("a", ["health_center"], org="Clinic Co", url="https://clinic.example/a")
+        b = site("b", ["health_center"], org="Clinic Co", url="https://www.clinic.example/b")
+        c = site("c", ["health_center"], org="Clinic Co", url=None)
+        base = self.claim(field="languages", value=["Spanish"], quote="Se habla español", url="https://clinic.example/lang")
+        base.pop("service_id")
+        rep = evidence.apply([a, b, c], [{**base, "org": "Clinic Co"}])
+        self.assertEqual((a["languages"], b["languages"], c["languages"]), (["Spanish"], ["Spanish"], []))
+        self.assertEqual(rep["accepted"], 2)
+        rep = evidence.apply([a], [{**base, "org": "Clinic Co", "field": "hours", "value": "9-5"}])
+        self.assertEqual(rep["accepted"], 0)
+        self.assertIn("per site", rep["rejected"][0]["why"][0])
+
     def test_quote_normalizer(self):
         sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "evidence"))
         import check

@@ -51,8 +51,10 @@ def load(path: Path) -> list[dict]:
 
 def problems(c: dict, rec: dict | None) -> list[str]:
     p = []
+    if c.get("_org_field_not_allowed"):
+        p.append(f"field {c.get('field')!r} must be claimed per site, not per org")
     if rec is None:
-        p.append("unknown service_id")
+        p.append("unknown service_id (or no row of that org on the claim's host)")
     f = c.get("field")
     if f not in FIELDS:
         p.append(f"field {f!r} not allowed")
@@ -72,11 +74,33 @@ def problems(c: dict, rec: dict | None) -> list[str]:
     return p
 
 
+ORG_WIDE = {"languages", "populations_served", "culturally_specific_for", "fit_tags", "cost"}
+
+
+def expand_org_claims(records: list[dict], claims: list[dict]) -> list[dict]:
+    """A claim with "org" instead of "service_id" states an organization-wide fact (e.g. "interpreters in 70
+    languages at all clinics"). It applies to every row of that org whose own url is on the claim's host.
+    Only ORG_WIDE fields may be stated this way; hours or access rules must be claimed per site."""
+    out = []
+    for c in claims:
+        if c.get("service_id") or not c.get("org"):
+            out.append(c)
+            continue
+        if c.get("field") not in ORG_WIDE:
+            out.append({**c, "service_id": f"org:{c['org']}", "_org_field_not_allowed": True})
+            continue
+        targets = [r for r in records if (r.get("org") or r.get("name")) == c["org"] and host(r.get("url")) == host(c.get("url"))]
+        if not targets:
+            out.append({**c, "service_id": f"org:{c['org']}"})  # rejected below as unknown service_id
+        out += [{**c, "service_id": r["id"]} for r in targets]
+    return out
+
+
 def apply(records: list[dict], claims: list[dict]) -> dict:
     """Apply accepted claims in place. Returns a report {accepted, pending, rejected}."""
     by_id = {r["id"]: r for r in records}
     rep = {"accepted": 0, "pending_review": 0, "rejected": []}
-    for c in claims:
+    for c in expand_org_claims(records, claims):
         rec = by_id.get(c.get("service_id"))
         bad = problems(c, rec)
         if bad:
