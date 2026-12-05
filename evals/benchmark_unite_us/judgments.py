@@ -353,3 +353,13 @@ J.update({
 J.update({
  ("AMB-17", "Open Arms Perinatal Services - Outreach doula home visiting"): (2, 1, "pregnancy_and_parenting_support", "DCYF home visiting serving King; eligibility not stated"),
 })
+
+# v6: after PR 21 (head 355c1ad). Babies of Homelessness re-judged: its Need Diapers page lists King/Snohomish,
+# household income at or below 30% AMI and a child in diapers, with no housing criterion (checked 2026-12-05).
+# This replaces the v5 judgment, which went by the homepage's "facing homelessness" wording.
+J.update({
+ ("AMB-07", "Babies of Homelessness diaper delivery"): (2, 2, "baby_supplies", "Snohomish, $2,900/month for 4 is under 30% AMI, baby in diapers; no housing criterion"),
+ ("AMB-13", "Baby Blues Connection peer support (Clark County)"): (1, 2, "", "free perinatal peer support; not asked for"),
+ ("AMB-21", "Benton-Franklin Community Action Connections (BFCAC)"): (2, 2, "housing;utilities", "community action agency: energy and housing help; $2,100/month for 6, at risk of losing housing"),
+ ("AMB-21", "TCCH Kennewick - Medical & Dental"): (1, 2, "", "health centre; uninsured and pregnant, but coverage not asked"),
+})
