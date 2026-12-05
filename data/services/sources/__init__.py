@@ -64,6 +64,10 @@ REJECTED = [
                "outreach page 404; Salvation Army Greenwood loads hours by script; First AME and Cultivate South Park pages give "
                "no pantry details; SODO Community Market sits on northwestharvest.org, whose terms forbid automated collection "
                "(pages fetched by mistake were discarded unused). Rows kept; hidden characteristics left unknown."},
+    {"name": "Emerald City Resource Guide (Real Change)", "url": "https://www.emeraldcityresourceguide.org/",
+     "reason": "Current (8th ed., June 2026) and useful, but no reuse terms or export, and Real Change has said King "
+               "County 2-1-1 helped identify its listings, so bulk import could carry 211 data. Link out; use it only to "
+               "discover orgs, then add each from its own site. To import, ask Real Change for permission."},
     {"name": "PantryMap (UW research map of community fridges and micro-pantries)", "url": "https://www.pantrymap.org/map",
      "reason": "Official and current (UW researchers, KUOW May 2026), but no export, API or reuse terms, and many "
                "micro-pantries sit at private homes; it also lists a site on the Port Madison Reservation (tribal, link-only). "
