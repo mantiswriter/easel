@@ -85,7 +85,8 @@ YYYY-MM-DD; compute due_date from gestational weeks and the visit date if needed
 - adults_in_household counts the client. children_ages excludes a baby not yet born.
 - help_wanted lists only what the client asked for; needs you only infer go in the screening fields instead.
 - community: fill only if the client says they want services for a specific community, in their own words. Never \
-infer it from language, name, country, religion or immigration status.
+infer it from language, name, country, religion or immigration status. The same holds for a disability: only \
+what the client says about themselves.
 - Set confirm true for anything estimated, inferred, computed or sensitive (income, immigration, mental health, safety)."""
 
 

@@ -29,7 +29,7 @@ HEADER = ("persona_id,synthetic,pregnancy_status,due_date,birth_date,pregnancy_e
           "pfml_self_employed_opt_in,income_earned_monthly,income_other_monthly,income_confidence,insurance,"
           "infant_insurance,current_benefits,breastfeeding,risk_factors,housing_status,hvs_worried_food,"
           "hvs_food_ran_out,transport_barrier,child_special_health_needs,help_wanted,language,transport,religion,"
-          "lgbtq_affirming,diet,safety,veteran,community").split(",")
+          "lgbtq_affirming,diet,safety,veteran,community,access_needs").split(",")
 DEFAULTS = dict(synthetic="TRUE", state="WA", religion="no_preference", lgbtq_affirming="no_preference", diet="none",
                 safety="no_preference", income_confidence="estimate", immigration_status="us_citizen",
                 language="English", adults_in_household="1", hvs_worried_food="never", hvs_food_ran_out="never",

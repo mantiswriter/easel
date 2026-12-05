@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "data" / "services"))
-from lib.taxonomy import COMMUNITIES  # noqa: E402  (one list of community choices for the form and the recommender)
+from lib.taxonomy import ACCESS_NEEDS, COMMUNITIES  # noqa: E402  (one list of community choices for the form and the recommender)
 SURVEY = ROOT / "evals" / "persona_experiment" / "v3" / "survey_v3.json"
 
 YN = [("yes", "Yes"), ("no", "No"), ("not_sure", "Not sure"), ("declined", "Prefer not to answer")]
@@ -29,7 +29,7 @@ FIELDS = {
         ("phone_internet", "Phone or internet"), ("emotional_support", "Feeling stressed, sad or worried"),
         ("time_off_work", "Time off work for the baby"),
         ("pregnancy_and_parenting_support", "Support during pregnancy or with a new baby"),
-        ("child_health", "My child's health needs")]),
+        ("child_health", "My child's health needs"), ("disability_support", "Help related to a disability")]),
     "pregnancy_status": ("Pregnancy", "one", [("pregnant", "Pregnant now"), ("postpartum", "Had a baby in the last year"),
                                               ("pregnancy_ended_no_birth", "Pregnancy ended, no birth"),
                                               ("not_pregnant", "Not pregnant"), ("not_sure", "Not sure")]),
@@ -82,6 +82,8 @@ FIELDS = {
                                                           ("no_preference", "No preference")]),
     "community": ("Services for a specific community (optional)", "many",
                   [(k, lab) for k, (lab, _) in COMMUNITIES.items()] + [("declined", "Prefer not to answer")]),
+    "access_needs": ("Makes appointments easier (optional)", "many",
+                     [(k, lab) for k, (lab, _) in ACCESS_NEEDS.items()] + [("declined", "Prefer not to answer")]),
     "safety": ("Safety needs", "many", [("confidential_address", "Confidential address"), ("women_only_staff", "Women staff")]),
 }
 SENSITIVE = {"community", "immigration_status", "risk_factors", "income_earned_monthly", "income_other_monthly", "housing_status"}

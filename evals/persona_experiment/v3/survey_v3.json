@@ -57,6 +57,7 @@
             "Time off work for the baby",
             "Support during pregnancy or with a new baby",
             "My child's health needs",
+            "Help related to a disability",
             "Prefer not to answer"
           ],
           "why": "So we show you the help you asked for first.",
@@ -472,11 +473,20 @@
         {
           "id": "community",
           "text": "Would you like services for a specific community? You can pick more than one, or skip.",
-          "answers": "pick any: Black or African American | African immigrant or refugee | Ethiopian | Eritrean | Somali | Latino/a/x or Hispanic | Indigenous from Mexico or Central America (e.g. Mam, Mixteco) | American Indian or Alaska Native | Asian or Asian American | Chinese | Filipino/a/x | Korean | Vietnamese | South Asian (e.g. Punjabi) | Native Hawaiian or Pacific Islander | Marshallese | Middle Eastern or North African | Afghan | Immigrant or refugee (any country) | Deaf or hard of hearing | skip",
+          "answers": "pick any: Black or African American | African immigrant or refugee | Ethiopian | Eritrean | Somali | Latino/a/x or Hispanic | Indigenous from Mexico or Central America (e.g. Mam, Mixteco) | American Indian or Alaska Native | Asian or Asian American | Chinese | Filipino/a/x | Korean | Vietnamese | South Asian (e.g. Punjabi) | Native Hawaiian or Pacific Islander | Marshallese | Middle Eastern or North African | Afghan | Immigrant or refugee (any country) | Person with a disability | Deaf or hard of hearing | Blind or low vision | Autistic or neurodivergent (e.g. ADHD) | Intellectual or developmental disability | Physical or mobility disability | Chronic illness or chronic pain | skip",
           "why": "Some programs are run for a particular community. This only moves those programs up your list. It never changes what you qualify for, and we never guess it.",
           "affects": "ranking only",
           "ask_if": "optional",
           "field": "community"
+        },
+        {
+          "id": "access_needs",
+          "field": "access_needs",
+          "text": "Is there anything that makes appointments easier for you? You can pick more than one, or skip.",
+          "answers": "pick any: Text, email or online instead of phone calls | Someone comes to my home | A quiet or sensory-friendly space | Extra time and plain-language explanations | Step-free or wheelchair access | Bringing a support person | skip",
+          "why": "So we can put places that already offer this first. It asks what helps, not about any diagnosis, and never changes what you qualify for.",
+          "affects": "ranking only",
+          "ask_if": "optional"
         }
       ]
     }
