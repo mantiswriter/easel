@@ -236,6 +236,9 @@ def coverage(args) -> None:
     rows = read_matches()
     sites = load_services(args.zips)
     by_zip = {z: Counter() for z in args.zips}
+    total = sum(1 for s in sites if (rows.get(s["id"]) or {}).get("status") in COUNTED)
+    print(f"Checking review counts for {total} matched sites (about {max(1, total // 60)} min)...", flush=True)
+    done = 0
     for s in sites:
         z = by_zip[s["zip"]]
         z["sites"] += 1
@@ -247,6 +250,9 @@ def coverage(args) -> None:
         n = details(key, r["place_id"], "userRatingCount").get("userRatingCount") or 0
         z["with_reviews"] += 1 if n else 0
         z["five_plus"] += 1 if n >= 5 else 0
+        done += 1
+        if done % 10 == 0:
+            print(f"  {done} done", flush=True)
         time.sleep(0.1)
     print(f"{'ZIP':<7}{'sites':>6}{'matched':>9}{'pending':>9}{'reviews':>9}{'5+':>5}")
     tot = Counter()

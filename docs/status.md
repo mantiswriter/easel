@@ -6,7 +6,7 @@ As of **2026-12-05 ~07:00 UTC**, main at PR 25. Update this page when something 
 
 | What | Where | State |
 |---|---|---|
-| Google place IDs and live ratings (`data/services/places/`, `web/demo/google_places.py`) | this PR | Matcher, review step, live fetch and the demo's reviews panel built and tested offline. Not yet run against Google: Isaac runs `match` and `review` with his key, and the matches go in as a follow-up PR |
+| Google place IDs and live ratings (`data/services/places/`, `web/demo/google_places.py`) | this PR | Matcher, review step, live fetch and the demo's reviews panel built and tested offline. Run 2026-12-05 for the focus ZIPs (Meagan's key): 115 of 135 sites matched (30 auto, 85 confirmed by hand, 18 rejected, 1 pending, 1 no listing); 96 have a Google review, 84 have five or more |
 | Verified WA program source manifest (`data/SOURCES.md`, `VERIFICATION.md`, `fetch_sources.sh`, income limits JSON) | PR 5 | Merged. The engine's source ids point at it |
 | Live Claude extraction check (`web/demo/live_check.py`) | PR 17 | Merged. Live mode is **untested**: needs an Anthropic API key (`ant auth login` or `ANTHROPIC_API_KEY`) |
 | Resources round 4 (KCSC food bank and parenting, ECS social services, WSHRC pregnancy job complaints; EDGE-51 to 100) | PR 25 | **Merged** after benchmark v7; benchmark not yet re-scored (v8). Further resource rounds may run on `claude/resources-round*` branches: check before editing `data/services/` |
