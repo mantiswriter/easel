@@ -21,6 +21,7 @@ Run the `data-check` skill on every source. Only PASS (or PASS with caveat) goes
    - Leave unknown fields blank (hours, cost, languages, fit_tags...). Never guess.
    - Never add a private child care center or preschool. Child care rows are only free or public programs (Head Start,
      Early Head Start, ECEAP, subsidy help, referral lines).
+   - No free theatre, dance, arts or recreation rows (Isaac, 2026-12-05; tag `free_recreation` is retired).
    - Phone/online services limited to some counties: fill `service_area`.
 2. For hidden facts (fees, languages, ID rules, populations served) add quote-backed claims to
    `data/services/evidence/characteristics.jsonl` (format in `evidence/README.md`), then run

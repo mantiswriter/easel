@@ -105,7 +105,6 @@ SERVICE_TAGS = {
     "immigration_legal": "Immigration legal help (consultations, applications, court representation)",
     "diabetes_education": "Diabetes education, support groups or diabetes prevention classes",
     "recovery_support": "Recovery mutual aid helplines and meeting finders (AA, NA, SMART Recovery), offered only when substance use is mentioned",
-    "free_recreation": "Free or sliding-fee movement, dance, arts and theatre run by a public agency or nonprofit (meets social connection, after support groups)",
     "tenant_rights": "Free legal help and eviction prevention for renters (eviction defense, repairs, deposits, back-rent help)",
     "rides_general": "Rides for work, shopping and daily needs (not only medical): dial-a-ride, volunteer drivers, community vans",
     # misc
@@ -250,4 +249,5 @@ RETIRED_TAGS = {
                          "child care rows are only free or public programs (Head Start, Early Head Start, ECEAP, "
                          "subsidy help, referral lines)",
     "infant_care": "went with licensed child care centers (team decision 2026-12-05)",
+    "free_recreation": "free theatre, dance, arts and recreation are not listed (Isaac, 2026-12-05)",
 }
