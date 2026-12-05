@@ -175,6 +175,9 @@ COMMUNITY_OF_SOURCE_TEXT = {
     "people who are Deaf, DeafBlind or hard of hearing": {"deaf"},
     "Indigenous and Latinx farmworker families": {"indigenous_latin_american", "latino"},
     "Latinx survivors": {"latino"},
+    "East African Refugees and Immigrants": {"african", "immigrant_refugee"},
+    "Ethiopian and East African community": {"ethiopian", "african"},
+    "Pacific Islanders": {"pacific_islander"},
 }
 
 

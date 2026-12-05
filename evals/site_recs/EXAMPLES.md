@@ -47,7 +47,7 @@ Asked for: baby supplies, housing. Screening suggests: emotional support, transp
 2. **Perinatal Support Washington Warm Line** (by phone). Why: your answers suggest emotional support. Contact: (888) 404-7763. Source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
 3. **People for People** (by phone). Why: your answers suggest transportation. Contact: (509) 248-6793. Source: [Transportation broker directory (Apple Health nonemergency transportation)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency)
 
-Not covered by these 3: housing (no site they qualify for in our data: housing).
+Not covered by these 3: housing.
 
 Clearly not eligible (sites hidden):
 

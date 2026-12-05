@@ -529865,5 +529865,2953 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from occac.com"
+ },
+ {
+  "id": "curated:6b081e312189",
+  "name": "Sunrise Outreach Center Wapato Food Pantry",
+  "org": "Sunrise Outreach Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "118 Ivy Street",
+  "city": "Wapato",
+  "state": "WA",
+  "zip": "98951",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 225-9310",
+  "url": "https://www.socyakima.com/programs/food-pantries/",
+  "languages": [],
+  "hours": "Tuesday and Friday 9:30-11:30 am",
+  "eligibility_notes": "Free groceries at the old Wapato train depot. From Sunrise Outreach Center (SOC) food pantry list; call to confirm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "food_bank",
+     "quote": "Wapato Food Pantry",
+     "url": "https://www.socyakima.com/programs/food-pantries/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:20+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tuesday and Friday 9:30-11:30 am",
+     "quote": "Tuesdays and Fridays – 9:30 am–11:30 am",
+     "url": "https://www.socyakima.com/programs/food-pantries/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:22+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Sunrise+Outreach+Center+Wapato+Food+Pantry+Wapato+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Sunrise+Outreach+Center+Wapato+Food+Pantry&find_loc=Wapato%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Sunrise+Outreach+Center+Wapato+Food+Pantry%22+Wapato"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.socyakima.com/programs/food-pantries/",
+  "source_publisher": "Sunrise Outreach Center",
+  "source_record_id": null,
+  "source_url": "https://www.socyakima.com/programs/food-pantries/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from socyakima.com"
+ },
+ {
+  "id": "curated:7f43aca68f78",
+  "name": "Zillah Food Bank",
+  "org": "Zillah Food Bank",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "302 2nd Avenue",
+  "city": "Zillah",
+  "state": "WA",
+  "zip": "98953",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.cityofzillah.us/community_/food_bank.php",
+  "languages": [],
+  "hours": "Tuesday 8-11 am",
+  "eligibility_notes": "Free groceries for all who ask, without unnecessary documents or intrusive questions; asks only household size and ages.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "no",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "food_bank",
+     "quote": "We distribute food to those requesting our assistance on Tuesday mornings from 8:00-11:00 a.m.",
+     "url": "https://www.cityofzillah.us/community_/food_bank.php",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:22+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tuesday 8-11 am",
+     "quote": "Tuesday 8:00 a.m. to 11:00 a.m",
+     "url": "https://www.cityofzillah.us/community_/food_bank.php",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:31+00:00"
+    }
+   ],
+   "id_required": [
+    {
+     "value": "no",
+     "quote": "We serve all who request our assistance without requesting unnecessary documentation or asking intrusive questions.",
+     "url": "https://www.cityofzillah.us/community_/food_bank.php",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:31+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "No ID needed",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "yes",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Zillah+Food+Bank+Zillah+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Zillah+Food+Bank&find_loc=Zillah%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Zillah+Food+Bank%22+Zillah"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.cityofzillah.us/community_/food_bank.php",
+  "source_publisher": "Zillah Food Bank",
+  "source_record_id": null,
+  "source_url": "https://www.cityofzillah.us/community_/food_bank.php",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from cityofzillah.us"
+ },
+ {
+  "id": "curated:46ab15ff9ae1",
+  "name": "Toppenish Community Chest Food Bank",
+  "org": "Toppenish Community Chest",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "4 N B St",
+  "city": "Toppenish",
+  "state": "WA",
+  "zip": "98948",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 865-5311",
+  "url": "https://yakimacounty.us/3101/Food-Banks",
+  "languages": [],
+  "hours": "Monday and Thursday 9:30-11:30 am; Tuesday 5-6:30 pm",
+  "eligibility_notes": "Free groceries, mainly for Toppenish, Buena and Zillah. Bring photo ID and proof of where you live. Listed on the Yakima County resource list (county government); call to confirm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "food_bank",
+     "quote": "Toppenish Community Chest",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:31+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday and Thursday 9:30-11:30 am; Tuesday 5-6:30 pm",
+     "quote": "Monday & Thursday: 9:30-11:30am Tuesday: 5:00-6:30pm",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:32+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Toppenish+Community+Chest+Food+Bank+Toppenish+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Toppenish+Community+Chest+Food+Bank&find_loc=Toppenish%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Toppenish+Community+Chest+Food+Bank%22+Toppenish"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3101/Food-Banks",
+  "source_publisher": "Toppenish Community Chest",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3101/Food-Banks",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from yakimacounty.us"
+ },
+ {
+  "id": "curated:f5b4e2eabbc6",
+  "name": "McKinley Indian Mission food pantry",
+  "org": "McKinley Indian Mission",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "1101 S McKinley Rd",
+  "city": "Toppenish",
+  "state": "WA",
+  "zip": "98948",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 865-4158",
+  "url": "https://yakimacounty.us/3101/Food-Banks",
+  "languages": [],
+  "hours": "Last Sunday of the month 1-2 pm",
+  "eligibility_notes": "Free groceries once a month, no requirements. Listed on the Yakima County resource list (county government); call to confirm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "food_bank",
+     "quote": "Mckinley Indian Mission",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:32+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Last Sunday of the month 1-2 pm",
+     "quote": "Last Sunday of the month: 1:00-2:00pm",
+     "url": "https://yakimacounty.us/3101/Food-Banks",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:32+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=McKinley+Indian+Mission+food+pantry+Toppenish+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=McKinley+Indian+Mission+food+pantry&find_loc=Toppenish%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22McKinley+Indian+Mission+food+pantry%22+Toppenish"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3101/Food-Banks",
+  "source_publisher": "McKinley Indian Mission",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3101/Food-Banks",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from yakimacounty.us"
+ },
+ {
+  "id": "curated:653495e065c2",
+  "name": "Noah's Ark day services (Generating Hope, Wapato): meals, showers, laundry",
+  "org": "Generating Hope",
+  "sector": "nonprofit",
+  "service_tags": [
+   "meal_program",
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Wapato",
+  "state": "WA",
+  "zip": null,
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 584-0055",
+  "url": "https://generatinghope.org/services/",
+  "languages": [],
+  "hours": "Meals daily: breakfast 8-9 am, lunch 12-1 pm, dinner 5 pm",
+  "eligibility_notes": "Three free meals every day, open to drop-in guests, not only shelter guests: breakfast 8-9 am, lunch 12-1 pm, dinner 5 pm. Showers, hygiene supplies, laundry and clothing every day, and case management. Shelter address not listed here; call.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "Meals –Breakfast is served from 8am-9am, lunch is served from 12pm-1pm and dinner is served at 5pm every day.",
+     "url": "https://generatinghope.org/services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:32+00:00"
+    },
+    {
+     "value": "hygiene_center",
+     "quote": "Meals, showers, hygiene supplies, laundry service, and clothing are available everyday.",
+     "url": "https://generatinghope.org/services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:35+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Meals daily: breakfast 8-9 am, lunch 12-1 pm, dinner 5 pm",
+     "quote": "Breakfast is served from 8am-9am, lunch is served from 12pm-1pm and dinner is served at 5pm every day",
+     "url": "https://generatinghope.org/services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:35+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Noah%27s+Ark+day+services+%28Generating+Hope%2C+Wapato%29%3A+meals%2C+showers%2C+laundry+Wapato+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Noah%27s+Ark+day+services+%28Generating+Hope%2C+Wapato%29%3A+meals%2C+showers%2C+laundry&find_loc=Wapato%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Noah%27s+Ark+day+services+%28Generating+Hope%2C+Wapato%29%3A+meals%2C+showers%2C+laundry%22+Wapato"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://generatinghope.org/services/",
+  "source_publisher": "Generating Hope",
+  "source_record_id": null,
+  "source_url": "https://generatinghope.org/services/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from generatinghope.org"
+ },
+ {
+  "id": "curated:e140afec5dc4",
+  "name": "People For People Community Connector Route 200 (fare-free bus, Yakima to Prosser)",
+  "org": "People For People",
+  "sector": "nonprofit",
+  "service_tags": [
+   "rides_general"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Toppenish",
+  "state": "WA",
+  "zip": null,
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 271-1344",
+  "url": "https://www.mypfp.org/services/transportation/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free fixed-route bus open to everyone, stopping in Yakima, Wapato, Toppenish, Zillah, Granger, Sunnyside, Grandview and Prosser. Call the Resource Connection line for help with routes.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rides_general",
+     "quote": "People For People’s Community Connector deviated, fixed-route services are available to the general public and are fare free.",
+     "url": "https://www.mypfp.org/services/transportation/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:35+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=People+For+People+Community+Connector+Route+200+%28fare-free+bus%2C+Yakima+to+Prosser%29+Toppenish+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=People+For+People+Community+Connector+Route+200+%28fare-free+bus%2C+Yakima+to+Prosser%29&find_loc=Toppenish%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22People+For+People+Community+Connector+Route+200+%28fare-free+bus%2C+Yakima+to+Prosser%29%22+Toppenish"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.mypfp.org/services/transportation/",
+  "source_publisher": "People For People",
+  "source_record_id": null,
+  "source_url": "https://www.mypfp.org/services/transportation/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from mypfp.org"
+ },
+ {
+  "id": "curated:0509864c5355",
+  "name": "People For People employment and training (Toppenish)",
+  "org": "People For People",
+  "sector": "nonprofit",
+  "service_tags": [
+   "employment_services"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Toppenish",
+  "state": "WA",
+  "zip": null,
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 865-3250",
+  "url": "https://www.mypfp.org/services/employment-training/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Job training and job search help (WIOA) for low-income adults 18-72 who need job skills; priority to veterans, TANF recipients and people without a GED or diploma.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "employment_services",
+     "quote": "Age 18-72 Low income In need of job skills",
+     "url": "https://www.mypfp.org/services/employment-training/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:37+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=People+For+People+employment+and+training+%28Toppenish%29+Toppenish+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=People+For+People+employment+and+training+%28Toppenish%29&find_loc=Toppenish%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22People+For+People+employment+and+training+%28Toppenish%29%22+Toppenish"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.mypfp.org/services/employment-training/",
+  "source_publisher": "People For People",
+  "source_record_id": null,
+  "source_url": "https://www.mypfp.org/services/employment-training/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from mypfp.org"
+ },
+ {
+  "id": "curated:463b9df8211d",
+  "name": "Heritage University High School Equivalency Program (HEP, GED in English or Spanish)",
+  "org": "Heritage University",
+  "sector": "nonprofit",
+  "service_tags": [
+   "adult_education"
+  ],
+  "programs": [],
+  "address": "3240 Fort Road",
+  "city": "Toppenish",
+  "state": "WA",
+  "zip": "98948",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 865-0736",
+  "url": "https://heritage.edu/student-resources/high-school-equivalency-program/",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": "Monday-Thursday 8:30 am-12:30 pm and 5:30-8:30 pm",
+  "eligibility_notes": "Free GED preparation for migrant and seasonal farm workers and their families, age 16 and up, taught in English or Spanish. Classes Monday-Thursday 8:30 am-12:30 pm and 5:30-8:30 pm at the Toppenish campus.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "adult_education",
+     "quote": "migrant and seasonal farm workers with a High School Equivalency (HSE) preparation and support services.",
+     "url": "https://heritage.edu/student-resources/high-school-equivalency-program/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:38+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "Every student enrolled in the program will receive 80 hours of direct instruction (English or Spanish)",
+     "url": "https://heritage.edu/student-resources/high-school-equivalency-program/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:39+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Thursday 8:30 am-12:30 pm and 5:30-8:30 pm",
+     "quote": "Monday – Thursday 8:30 a.m. – 12:30 p.m. 5:30 p.m. – 8:30 p.m.",
+     "url": "https://heritage.edu/student-resources/high-school-equivalency-program/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:39+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Heritage+University+High+School+Equivalency+Program+%28HEP%2C+GED+in+English+or+Spanish%29+Toppenish+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Heritage+University+High+School+Equivalency+Program+%28HEP%2C+GED+in+English+or+Spanish%29&find_loc=Toppenish%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Heritage+University+High+School+Equivalency+Program+%28HEP%2C+GED+in+English+or+Spanish%29%22+Toppenish"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://heritage.edu/student-resources/high-school-equivalency-program/",
+  "source_publisher": "Heritage University",
+  "source_record_id": null,
+  "source_url": "https://heritage.edu/student-resources/high-school-equivalency-program/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from heritage.edu"
+ },
+ {
+  "id": "curated:63edb533f56a",
+  "name": "Northwest Community Action Center housing help (hotel vouchers, rapid rehousing)",
+  "org": "Northwest Community Action Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "emergency_shelter",
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": "706 Rentschler Ln",
+  "city": "Toppenish",
+  "state": "WA",
+  "zip": "98948",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 865-7630",
+  "url": "https://yakimacounty.us/3082/Housing-Resources",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Short-term emergency hotel or motel vouchers and rapid rehousing (Yakima Valley Farm Workers Clinic). Listed on the Yakima County resource list (county government); call to confirm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "emergency_shelter",
+     "quote": "Short term Emergency Hotel/Motel vouchers Rapid rehousing services",
+     "url": "https://yakimacounty.us/3082/Housing-Resources",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:39+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Northwest+Community+Action+Center+housing+help+%28hotel+vouchers%2C+rapid+rehousing%29+Toppenish+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Northwest+Community+Action+Center+housing+help+%28hotel+vouchers%2C+rapid+rehousing%29&find_loc=Toppenish%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Northwest+Community+Action+Center+housing+help+%28hotel+vouchers%2C+rapid+rehousing%29%22+Toppenish"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3082/Housing-Resources",
+  "source_publisher": "Northwest Community Action Center",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3082/Housing-Resources",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from yakimacounty.us"
+ },
+ {
+  "id": "curated:bcb774c1de1f",
+  "name": "Northwest Community Action Center English and citizenship classes",
+  "org": "Northwest Community Action Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "adult_education"
+  ],
+  "programs": [],
+  "address": "706 Rentschler Ln",
+  "city": "Toppenish",
+  "state": "WA",
+  "zip": "98948",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 865-7630",
+  "url": "https://yakimacounty.us/3149/Education",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "English classes and citizenship classes with tutors. Listed on the Yakima County resource list (county government); call to confirm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "adult_education",
+     "quote": "Citizenship classes and tutors available",
+     "url": "https://yakimacounty.us/3149/Education",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:41+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Northwest+Community+Action+Center+English+and+citizenship+classes+Toppenish+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Northwest+Community+Action+Center+English+and+citizenship+classes&find_loc=Toppenish%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Northwest+Community+Action+Center+English+and+citizenship+classes%22+Toppenish"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3149/Education",
+  "source_publisher": "Northwest Community Action Center",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3149/Education",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from yakimacounty.us"
+ },
+ {
+  "id": "curated:c89a687bb90b",
+  "name": "Division of Vocational Rehabilitation Toppenish office",
+  "org": "DSHS Division of Vocational Rehabilitation",
+  "sector": "government",
+  "service_tags": [
+   "employment_services",
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "4 E 3rd Ave",
+  "city": "Toppenish",
+  "state": "WA",
+  "zip": "98948",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 865-7602",
+  "url": "https://yakimacounty.us/3100/Employment",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Job placement and job retention help for people with disabilities (state DVR office). Listed on the Yakima County resource list (county government); call to confirm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "employment_services",
+     "quote": "Division of Vocational Rehabilitation Toppenish",
+     "url": "https://yakimacounty.us/3100/Employment",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:42+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Division+of+Vocational+Rehabilitation+Toppenish+office+Toppenish+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Division+of+Vocational+Rehabilitation+Toppenish+office&find_loc=Toppenish%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Division+of+Vocational+Rehabilitation+Toppenish+office%22+Toppenish"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://yakimacounty.us/3100/Employment",
+  "source_publisher": "DSHS Division of Vocational Rehabilitation",
+  "source_record_id": null,
+  "source_url": "https://yakimacounty.us/3100/Employment",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from yakimacounty.us"
+ },
+ {
+  "id": "curated:3ff6728d1394",
+  "name": "Market at Redondo Heights Food Bank (Multi-Service Center)",
+  "org": "Multi-Service Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "27614 Pacific Hwy S.",
+  "city": "Federal Way",
+  "state": "WA",
+  "zip": "98003",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 387-1717",
+  "url": "https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
+  "languages": [],
+  "hours": "Tuesday-Thursday 10 am-4 pm (by appointment)",
+  "eligibility_notes": "Market-style food bank by appointment, with fresh and shelf-stable foods that are culturally relevant. Phone takes messages only.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "food_bank",
+     "quote": "MSC’s Redondo Heights Food Bank Market is by appointment and serves clients in a market-style food pantry with a variety of fresh and shelf stable foods that are culturally relevant.",
+     "url": "https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:44+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tuesday-Thursday 10 am-4 pm (by appointment)",
+     "quote": "Tuesday-Thursday: 10am-4pm",
+     "url": "https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:45+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Market+at+Redondo+Heights+Food+Bank+%28Multi-Service+Center%29+Federal+Way+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Market+at+Redondo+Heights+Food+Bank+%28Multi-Service+Center%29&find_loc=Federal+Way%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Market+at+Redondo+Heights+Food+Bank+%28Multi-Service+Center%29%22+Federal+Way"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
+  "source_publisher": "Multi-Service Center",
+  "source_record_id": null,
+  "source_url": "https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from mschelps.org"
+ },
+ {
+  "id": "curated:50e686a46898",
+  "name": "Multi-Service Center rent and emergency assistance",
+  "org": "Multi-Service Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": "1200 S. 336th St.",
+  "city": "Federal Way",
+  "state": "WA",
+  "zip": "98003",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 838-6810",
+  "url": "https://mschelps.org/resource_categories/housing/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "One-time rent help and limited help with emergencies such as utility bills, for people living in Burien, Federal Way, Kent, Renton or SeaTac city limits.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rent_utility_help",
+     "quote": "MSC provides one-time rent assistance and limited resources for temporary emergencies such as utility bill assistance to individuals and families living within the city limits of Burien, Federal Way, Kent, Renton, and SeaTac.",
+     "url": "https://mschelps.org/resource_categories/housing/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:45+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Multi-Service+Center+rent+and+emergency+assistance+Federal+Way+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Multi-Service+Center+rent+and+emergency+assistance&find_loc=Federal+Way%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Multi-Service+Center+rent+and+emergency+assistance%22+Federal+Way"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://mschelps.org/resource_categories/housing/",
+  "source_publisher": "Multi-Service Center",
+  "source_record_id": null,
+  "source_url": "https://mschelps.org/resource_categories/housing/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from mschelps.org"
+ },
+ {
+  "id": "curated:03d02ee65327",
+  "name": "Multi-Service Center refugee and immigrant services (PRIME)",
+  "org": "Multi-Service Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "1200 S. 336th St.",
+  "city": "Federal Way",
+  "state": "WA",
+  "zip": "98003",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 838-6810",
+  "url": "https://mschelps.org/ill_resources/immigrant-and-refugee-services/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Case management, resource navigation and cultural orientation in many languages for newly arrived refugees and humanitarian immigrants age 16+ (refugees, asylees, Afghan and Ukrainian humanitarian parolees and others).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [
+   "refugees"
+  ],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "We provide culturally and linguistically appropriate support to connect you to community services and resources.",
+     "url": "https://mschelps.org/ill_resources/immigrant-and-refugee-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:46+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": "refugees",
+     "quote": "Do you identify as a newly arrived refugee or humanitarian immigrant in Washington State?",
+     "url": "https://mschelps.org/ill_resources/immigrant-and-refugee-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:47+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Multi-Service+Center+refugee+and+immigrant+services+%28PRIME%29+Federal+Way+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Multi-Service+Center+refugee+and+immigrant+services+%28PRIME%29&find_loc=Federal+Way%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Multi-Service+Center+refugee+and+immigrant+services+%28PRIME%29%22+Federal+Way"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://mschelps.org/ill_resources/immigrant-and-refugee-services/",
+  "source_publisher": "Multi-Service Center",
+  "source_record_id": null,
+  "source_url": "https://mschelps.org/ill_resources/immigrant-and-refugee-services/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from mschelps.org"
+ },
+ {
+  "id": "curated:ceca204d2876",
+  "name": "Federal Way Day Center (Catholic Community Services): showers and laundry",
+  "org": "Catholic Community Services of Western Washington",
+  "sector": "nonprofit",
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "33505 13th Place S #D",
+  "city": "Federal Way",
+  "state": "WA",
+  "zip": "98003",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 893-7885",
+  "url": "https://ccsww.org/services/federal-way-day-center/",
+  "languages": [],
+  "hours": "Case management Monday-Friday 9 am-4 pm",
+  "eligibility_notes": "For people experiencing homelessness and vulnerably housed adults: showers, laundry, computers, phones, mail, a place to make meals, a nurse (HealthPoint) and case management Monday-Friday 9 am-4 pm. Hygiene items and snacks usually available.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "The Day Center offers showers, laundry, computers, phones, mail reception services, space for meal preparation, access to health care, and social services.",
+     "url": "https://ccsww.org/services/federal-way-day-center/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:47+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Case management Monday-Friday 9 am-4 pm",
+     "quote": "Case management services are available Monday – Friday from 9 a.m. to 4 p.m.",
+     "url": "https://ccsww.org/services/federal-way-day-center/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Federal+Way+Day+Center+%28Catholic+Community+Services%29%3A+showers+and+laundry+Federal+Way+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Federal+Way+Day+Center+%28Catholic+Community+Services%29%3A+showers+and+laundry&find_loc=Federal+Way%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Federal+Way+Day+Center+%28Catholic+Community+Services%29%3A+showers+and+laundry%22+Federal+Way"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ccsww.org/services/federal-way-day-center/",
+  "source_publisher": "Catholic Community Services of Western Washington",
+  "source_record_id": null,
+  "source_url": "https://ccsww.org/services/federal-way-day-center/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ccsww.org"
+ },
+ {
+  "id": "curated:3b5bb0641898",
+  "name": "FWCCN community supper at Christian Faith Center (Mondays)",
+  "org": "Federal Way Community Caregiving Network",
+  "sector": "nonprofit",
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": "33645 20th Ave. S.",
+  "city": "Federal Way",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.fwccn.org/services.html",
+  "languages": [],
+  "hours": "Monday 5-6 pm",
+  "eligibility_notes": "Federal Way Community Caregiving Network free community supper; no restrictions on attending.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "FWCCN provides 2 free meals weekly to those in need in our community.",
+     "url": "https://www.fwccn.org/services.html",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:49+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday 5-6 pm",
+     "quote": "Mondays, 5:00-6:00 pm",
+     "url": "https://www.fwccn.org/services.html",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=FWCCN+community+supper+at+Christian+Faith+Center+%28Mondays%29+Federal+Way+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=FWCCN+community+supper+at+Christian+Faith+Center+%28Mondays%29&find_loc=Federal+Way%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22FWCCN+community+supper+at+Christian+Faith+Center+%28Mondays%29%22+Federal+Way"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.fwccn.org/services.html",
+  "source_publisher": "Federal Way Community Caregiving Network",
+  "source_record_id": null,
+  "source_url": "https://www.fwccn.org/services.html",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from fwccn.org"
+ },
+ {
+  "id": "curated:04b46faad0b4",
+  "name": "FWCCN community supper at Church of the Good Shepherd (Saturdays)",
+  "org": "Federal Way Community Caregiving Network",
+  "sector": "nonprofit",
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": "345 S 312th",
+  "city": "Federal Way",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.fwccn.org/services.html",
+  "languages": [],
+  "hours": "Saturday 1-2 pm",
+  "eligibility_notes": "Federal Way Community Caregiving Network free community supper; no restrictions on attending.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "FWCCN provides 2 free meals weekly to those in need in our community.",
+     "url": "https://www.fwccn.org/services.html",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:50+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Saturday 1-2 pm",
+     "quote": "Saturdays, 1:00-2:00 pm",
+     "url": "https://www.fwccn.org/services.html",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=FWCCN+community+supper+at+Church+of+the+Good+Shepherd+%28Saturdays%29+Federal+Way+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=FWCCN+community+supper+at+Church+of+the+Good+Shepherd+%28Saturdays%29&find_loc=Federal+Way%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22FWCCN+community+supper+at+Church+of+the+Good+Shepherd+%28Saturdays%29%22+Federal+Way"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.fwccn.org/services.html",
+  "source_publisher": "Federal Way Community Caregiving Network",
+  "source_record_id": null,
+  "source_url": "https://www.fwccn.org/services.html",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from fwccn.org"
+ },
+ {
+  "id": "curated:9b1c711c67e9",
+  "name": "FWCCN emergency services (partial rent help, gas voucher or bus tickets)",
+  "org": "Federal Way Community Caregiving Network",
+  "sector": "nonprofit",
+  "service_tags": [
+   "rent_utility_help",
+   "transit_fare_help"
+  ],
+  "programs": [],
+  "address": "345 S. 312th",
+  "city": "Federal Way",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.fwccn.org/services.html",
+  "languages": [],
+  "hours": "Tuesday 10 am-12 pm (walk-in)",
+  "eligibility_notes": "Walk-in only, Tuesdays 10 am-noon, first come first served: partial emergency rent help, a gas voucher or bus tickets (one of the three). For ZIP 98003 or 98023 (and parts of 98001 and 98422), income at or below 50% of King County median, once in 24 months.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rent_utility_help",
+     "quote": "This program provides partial emergency rent assistance, gasoline vouchers or bus tickets on a walk-in basis only on Tuesday mornings from 10:00 a.m. -12:00 noon.",
+     "url": "https://www.fwccn.org/services.html",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:50+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tuesday 10 am-12 pm (walk-in)",
+     "quote": "on a walk-in basis only on Tuesday mornings from 10:00 a.m. -12:00 noon",
+     "url": "https://www.fwccn.org/services.html",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=FWCCN+emergency+services+%28partial+rent+help%2C+gas+voucher+or+bus+tickets%29+Federal+Way+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=FWCCN+emergency+services+%28partial+rent+help%2C+gas+voucher+or+bus+tickets%29&find_loc=Federal+Way%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22FWCCN+emergency+services+%28partial+rent+help%2C+gas+voucher+or+bus+tickets%29%22+Federal+Way"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.fwccn.org/services.html",
+  "source_publisher": "Federal Way Community Caregiving Network",
+  "source_record_id": null,
+  "source_url": "https://www.fwccn.org/services.html",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from fwccn.org"
+ },
+ {
+  "id": "curated:608bbcf7be5d",
+  "name": "HealthPoint Federal Way dental, immunizations and diabetes education",
+  "org": "HealthPoint",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care",
+   "immunization",
+   "diabetes_education"
+  ],
+  "programs": [],
+  "address": "33431 13th Place South",
+  "city": "Federal Way",
+  "state": "WA",
+  "zip": "98003",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 874-7646",
+  "url": "https://www.healthpointchc.org/find-clinics/federal-way",
+  "languages": [],
+  "hours": "Dental Monday-Friday 8 am-4 pm",
+  "eligibility_notes": "Community health center dental clinic (whole family) with same-day emergency appointments; the clinic also offers immunizations, diabetes education, and WIC/MSS with Public Health. Interpretation available.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "For Dental Call (253) 874-7646",
+     "url": "https://www.healthpointchc.org/find-clinics/federal-way",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:26:50+00:00"
+    },
+    {
+     "value": "immunization",
+     "quote": "Immunizations",
+     "url": "https://www.healthpointchc.org/find-clinics/federal-way",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:04+00:00"
+    },
+    {
+     "value": "diabetes_education",
+     "quote": "Diabetes Education",
+     "url": "https://www.healthpointchc.org/find-clinics/federal-way",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:04+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Dental Monday-Friday 8 am-4 pm",
+     "quote": "Dental Hours Monday - Friday, 8am to 4pm",
+     "url": "https://www.healthpointchc.org/find-clinics/federal-way",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:04+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=HealthPoint+Federal+Way+dental%2C+immunizations+and+diabetes+education+Federal+Way+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=HealthPoint+Federal+Way+dental%2C+immunizations+and+diabetes+education&find_loc=Federal+Way%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22HealthPoint+Federal+Way+dental%2C+immunizations+and+diabetes+education%22+Federal+Way"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.healthpointchc.org/find-clinics/federal-way",
+  "source_publisher": "HealthPoint",
+  "source_record_id": null,
+  "source_url": "https://www.healthpointchc.org/find-clinics/federal-way",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from healthpointchc.org"
+ },
+ {
+  "id": "curated:be062cffd179",
+  "name": "KWA Center for Citizenship and Immigration Services",
+  "org": "Korean Women's Association",
+  "sector": "nonprofit",
+  "service_tags": [
+   "immigration_legal",
+   "legal_aid"
+  ],
+  "programs": [],
+  "address": "123 E 96th St",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98445",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "King",
+   "Pierce",
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 535-4202",
+  "url": "https://www.kwacares.org/immigration-legal-services",
+  "languages": [
+   "Korean",
+   "Ukrainian",
+   "Russian",
+   "Vietnamese",
+   "Khmer",
+   "Korean;Ukrainian;Russian;Vietnamese;Khmer"
+  ],
+  "hours": null,
+  "eligibility_notes": "Help with citizenship (N-400), green card renewal, family petitions, DACA, work permits, and re-parole and TPS for Ukrainians, from DOJ-accredited representatives. Citizenship English classes in English, Korean, Ukrainian, Russian, Cambodian and Vietnamese. No accredited representative at the Federal Way office: call the main office.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immigration_legal",
+     "quote": "We provide support with the naturalization application process, including eligibility screening, completing Form N-400, document preparation, and translation services.",
+     "url": "https://www.kwacares.org/immigration-legal-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:04+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Korean;Ukrainian;Russian;Vietnamese;Khmer",
+     "quote": "We offer beginner to advanced citizenship-focused English classes in six languages: English, Korean, Ukrainian, Russian, Cambodian, and Vietnamese.",
+     "url": "https://www.kwacares.org/immigration-legal-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:06+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=KWA+Center+for+Citizenship+and+Immigration+Services+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=KWA+Center+for+Citizenship+and+Immigration+Services&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22KWA+Center+for+Citizenship+and+Immigration+Services%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.kwacares.org/immigration-legal-services",
+  "source_publisher": "Korean Women's Association",
+  "source_record_id": null,
+  "source_url": "https://www.kwacares.org/immigration-legal-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from kwacares.org"
+ },
+ {
+  "id": "curated:c27e06b55d27",
+  "name": "Pacific Islander Community Association of WA (PICA) Federal Way office",
+  "org": "Pacific Islander Community Association of WA",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "social_connection"
+  ],
+  "programs": [],
+  "address": "33710 9th Ave S. Suite 1",
+  "city": "Federal Way",
+  "state": "WA",
+  "zip": "98003",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 686-5221",
+  "url": "https://www.picawa.org/our-locations",
+  "languages": [],
+  "hours": "Monday-Friday 9 am-5 pm",
+  "eligibility_notes": "Support by and for Pacific Islanders: family wellness navigation, the Pasifika Food Network food distribution, and Cultural Weavers for elders. Family wellness and youth referrals are closed for the rest of the year.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [
+   "Pacific Islanders"
+  ],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": "closed",
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "Direct support for individuals & families in navigating systems and accessing services to address social determinants of health.",
+     "url": "https://www.picawa.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:06+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": "Pacific Islanders",
+     "quote": "PICA is a statewide community-based nonprofit by Pacific Islanders, for Pacific Islanders.",
+     "url": "https://www.picawa.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:08+00:00"
+    }
+   ],
+   "waitlist_status": [
+    {
+     "value": "closed",
+     "quote": "Our Family Wellness and Youth Services referrals are CLOSED for the remainder of the year",
+     "url": "https://www.picawa.org/our-locations",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:08+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 9 am-5 pm",
+     "quote": "Monday 9AM - 5PM",
+     "url": "https://www.picawa.org/our-locations",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:14+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "no",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Pacific+Islander+Community+Association+of+WA+%28PICA%29+Federal+Way+office+Federal+Way+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Pacific+Islander+Community+Association+of+WA+%28PICA%29+Federal+Way+office&find_loc=Federal+Way%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Pacific+Islander+Community+Association+of+WA+%28PICA%29+Federal+Way+office%22+Federal+Way"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.picawa.org/our-locations",
+  "source_publisher": "Pacific Islander Community Association of WA",
+  "source_record_id": null,
+  "source_url": "https://www.picawa.org/our-locations",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from picawa.org"
+ },
+ {
+  "id": "curated:0088159c0e6a",
+  "name": "Babies of Homelessness (free diapers, wipes and formula)",
+  "org": "Babies of Homelessness",
+  "sector": "nonprofit",
+  "service_tags": [
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King",
+   "Pierce",
+   "Snohomish",
+   "Kitsap",
+   "Thurston",
+   "Mason",
+   "Lewis",
+   "Grays Harbor",
+   "Pacific",
+   "Wahkiakum",
+   "Cowlitz",
+   "Clark",
+   "Skamania",
+   "Island",
+   "San Juan",
+   "Skagit",
+   "Whatcom",
+   "Jefferson",
+   "Clallam"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(866) 442-6443",
+  "url": "https://www.babiesofhomelessness.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free diapers, wipes and formula for families facing homelessness in Western Washington, delivered without waitlists. Text or call.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "diaper_bank",
+     "quote": "We are a 501(3)(c) that provides diapers, wipes and formula – free of charge – to families in Western Washington facing homelessness.",
+     "url": "https://www.babiesofhomelessness.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:14+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Babies+of+Homelessness+%28free+diapers%2C+wipes+and+formula%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Babies+of+Homelessness+%28free+diapers%2C+wipes+and+formula%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Babies+of+Homelessness+%28free+diapers%2C+wipes+and+formula%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.babiesofhomelessness.org/",
+  "source_publisher": "Babies of Homelessness",
+  "source_record_id": null,
+  "source_url": "https://www.babiesofhomelessness.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from babiesofhomelessness.org"
+ },
+ {
+  "id": "curated:51273b1d0ee3",
+  "name": "Columbia City Center for Health dental clinic (Public Health)",
+  "org": "Public Health – Seattle & King County",
+  "sector": "government",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "4400 37th Ave S",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98118",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 263-1505",
+  "url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city",
+  "languages": [],
+  "hours": "Monday-Friday 8 am-5 pm",
+  "eligibility_notes": "Dental care for children 1-18, pregnant women, and adults on Medicaid or ineligible only because of citizenship status. Interpretation available.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Call the dental clinic at 206-263-1505 to make an appointment.",
+     "url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:15+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 8 am-5 pm",
+     "quote": "Specific hours: Monday - Friday, 8 am to 5 pm",
+     "url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Columbia+City+Center+for+Health+dental+clinic+%28Public+Health%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Columbia+City+Center+for+Health+dental+clinic+%28Public+Health%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Columbia+City+Center+for+Health+dental+clinic+%28Public+Health%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city",
+  "source_publisher": "Public Health – Seattle & King County",
+  "source_record_id": null,
+  "source_url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from kingcounty.gov"
+ },
+ {
+  "id": "curated:ed0376614fa3",
+  "name": "ORCA LIFT reduced-fare transit cards at Columbia City Center for Health",
+  "org": "Public Health – Seattle & King County",
+  "sector": "government",
+  "service_tags": [
+   "transit_fare_help"
+  ],
+  "programs": [],
+  "address": "4400 37th Ave S",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98118",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 756-5437",
+  "url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Get an ORCA LIFT card (reduced bus and train fares) here if you qualify: income up to 200% of poverty, or on Apple Health, WIC or Basic Food.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "transit_fare_help",
+     "quote": "ORCA-LIFT cards Available at this location to those who qualify.",
+     "url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=ORCA+LIFT+reduced-fare+transit+cards+at+Columbia+City+Center+for+Health+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=ORCA+LIFT+reduced-fare+transit+cards+at+Columbia+City+Center+for+Health&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22ORCA+LIFT+reduced-fare+transit+cards+at+Columbia+City+Center+for+Health%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city",
+  "source_publisher": "Public Health – Seattle & King County",
+  "source_record_id": null,
+  "source_url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/public-health-centers/columbia-city",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from kingcounty.gov"
+ },
+ {
+  "id": "curated:d2fa98a59b3b",
+  "name": "Horn of Africa Services (East African refugees and immigrants)",
+  "org": "Horn of Africa Services",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "adult_education"
+  ],
+  "programs": [],
+  "address": "5303 Rainier Ave S, Unit D",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98118",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 760-0550",
+  "url": "https://www.hoas.org/",
+  "languages": [],
+  "hours": "Monday-Friday 9 am-5:30 pm",
+  "eligibility_notes": "Social services for East African immigrants and refugees: immigration help and connection to medical, economic and legal support; basic computer classes where graduates may get a laptop or hotspot; low-cost internet help. Monday-Friday 9 am-5:30 pm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [
+   "East African Refugees and Immigrants"
+  ],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "Connects individuals and families with immigration assistance, essential resources, and social, medical, economic, and legal support",
+     "url": "https://www.hoas.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:18+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": "East African Refugees and Immigrants",
+     "quote": "Proudly Serving East African Refugees and Immigrants",
+     "url": "https://www.hoas.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:19+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 9 am-5:30 pm",
+     "quote": "Mon - Fri: 9am - 5:30pm",
+     "url": "https://www.hoas.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:19+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Horn+of+Africa+Services+%28East+African+refugees+and+immigrants%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Horn+of+Africa+Services+%28East+African+refugees+and+immigrants%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Horn+of+Africa+Services+%28East+African+refugees+and+immigrants%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.hoas.org/",
+  "source_publisher": "Horn of Africa Services",
+  "source_record_id": null,
+  "source_url": "https://www.hoas.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from hoas.org"
+ },
+ {
+  "id": "curated:c0767618e114",
+  "name": "Ethiopian Community in Seattle (ECS)",
+  "org": "Ethiopian Community in Seattle",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation"
+  ],
+  "programs": [],
+  "address": "8323 Rainier Ave S, Suite A",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98118",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 325-0304",
+  "url": "https://www.ecseattle.org/",
+  "languages": [],
+  "hours": "Monday-Friday 10 am-5 pm",
+  "eligibility_notes": "Helps Ethiopian and East African community members navigate social services, with a focus on education, health and housing. Monday-Friday 10 am-5 pm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [
+   "Ethiopian and East African community"
+  ],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "Focusing on education, health, and housing, the organization helps community members navigate the complexities of social services.",
+     "url": "https://www.ecseattle.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:19+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": "Ethiopian and East African community",
+     "quote": "build a healthy, thriving Ethiopian and East African community",
+     "url": "https://www.ecseattle.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:22+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 10 am-5 pm",
+     "quote": "Monday – Friday 10:00AM – 5:00PM",
+     "url": "https://www.ecseattle.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:22+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Ethiopian+Community+in+Seattle+%28ECS%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Ethiopian+Community+in+Seattle+%28ECS%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Ethiopian+Community+in+Seattle+%28ECS%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ecseattle.org/",
+  "source_publisher": "Ethiopian Community in Seattle",
+  "source_record_id": null,
+  "source_url": "https://www.ecseattle.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ecseattle.org"
  }
 ]
