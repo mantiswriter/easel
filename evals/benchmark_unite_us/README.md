@@ -129,6 +129,36 @@ What did not change, honestly:
 - Unite Us with a navigator still matches the asked need far more often (88% vs 60%). Our remaining misses
   are mostly generic fills (the Help Me Grow hotline in many cases) and unasked needs filling the third slot.
 
+## v3: after PR 15 (2026-12-05)
+
+PR 15 (other data thread) changed the recommender: picks now aim at the needs not yet covered, and a site's own
+stated limits (age bands, non-parenting only, HEN-only) are read from its name or notes. Commit f631438 fixed the
+one regression the first v3 run found: the young-adult coordinated entry row (non-parenting, 17.5 to 24) was being
+picked for AMB-01 and AMB-25. They now get the King County Emergency Family Shelter Intake line instead, which
+serves families with children and people who are pregnant. Same Unite Us lists, rubric and judging; the new items
+are judged at the end of `judgments.py`. Files: `ours_top3_v3.json`, `items_v3.json`, `scores_v3.csv`,
+`results_v3.json` (`python3 rerun_ours.py ours_top3_v3.json`, then `assemble.py` and `score.py` with
+`ours_top3_v3.json _v3`).
+
+| Ours | v2 (gap-fill) | v3 (PR 15 + f631438) | Unite Us as-is | Unite Us navigator-picked |
+|---|---|---|---|---|
+| Core fit per slot (/10) | 7.74 | **7.87** | 6.40 | 6.87 |
+| Asked needs covered | 75% | **81%** | 52% | 83% |
+| Cases with every asked need covered | 12 | **15** | 6 | 16 |
+| Items that directly match an asked need | 60% | **63%** | 42% | 88% |
+| Items the person clearly can't use | 4% | **3%** | 41% | 3% |
+| Location fit (/2) | 1.50 | **1.56** | 1.23 | 1.22 |
+| Contact details shown (/2) | 1.15 | 1.17 | 1.37 | 1.45 |
+| Case wins / ties / losses vs navigator-picked | 17 / 0 / 9 | 15 / 1 / 10 | | |
+| Case wins / ties / losses vs Unite Us as-is | 22 / 2 / 2 | **24 / 1 / 1** | | |
+
+Coverage is now almost level with a navigator using Unite Us (81% vs 83% of asked needs, 15 vs 16 cases fully
+covered), and every average is up. Wins against the navigator-picked lists fell from 17 to 15 even so, because two
+close cases flipped: AMB-07 (the generic Help Me Grow hotline replaced a school-based clinic, 7.00 to 6.33 vs 6.67)
+and AMB-09 (a second midwifery practice replaced the hotline, 9.00 to 8.67, now a tie). Both are within one point
+per slot. The main remaining gap is still direct need match (63% vs 88%), and the Help Me Grow hotline as a
+generic third pick is the largest single cause.
+
 ## Caveats (read before quoting the numbers)
 
 - **One rater, not blind.** Need match and eligibility were judged by Claude, the same session that ran the

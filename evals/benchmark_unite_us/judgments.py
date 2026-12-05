@@ -283,3 +283,11 @@ J.update({
  ("AMB-26", "PHSKC-Auburn PHC-Auburn"): (2, 2, "food", "WIC; 6 people on $4,000/month is under 185% FPL"),
 })
 
+# ---- v3 after PR 15 f631438 (site-stated limits parsed): the family shelter line replaces the young-adult row.
+FS = ("King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations "
+      "across King County for families with children as well as people who are pregnant. King county does not currently "
+      "use CE for access to shelter")
+J.update({
+ ("AMB-01", FS): (2, 2, "housing", "pregnant, doubled up with 4 children: family shelter intake applies"),
+ ("AMB-25", FS): (2, 2, "housing", "pregnant and unsheltered: shelter for pregnant people applies"),
+})

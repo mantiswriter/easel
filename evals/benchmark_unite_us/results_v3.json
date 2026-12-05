@@ -3,24 +3,24 @@
   "ours": {
    "items": 78,
    "empty_slots": 0,
-   "core_per_item": 7.77,
-   "core_per_slot": 7.77,
-   "total_per_item": 11.41,
-   "total_no_source_per_item": 9.41,
-   "mean_N": 1.51,
-   "mean_E": 1.68,
+   "core_per_item": 7.87,
+   "core_per_slot": 7.87,
+   "total_per_item": 11.51,
+   "total_no_source_per_item": 9.51,
+   "mean_N": 1.54,
+   "mean_E": 1.73,
    "mean_A": 1.87,
    "mean_L": 1.56,
-   "mean_C": 1.14,
+   "mean_C": 1.17,
    "mean_X": 1.64,
    "mean_S": 2,
-   "pct_items_likely_eligible": 0.731,
-   "pct_items_eligible_or_unclear": 0.949,
-   "pct_items_clearly_ineligible": 0.051,
-   "pct_items_direct_need_match": 0.603,
-   "pct_items_good_fit": 0.423,
-   "pct_asked_needs_covered": 0.778,
-   "cases_all_needs_covered": 13
+   "pct_items_likely_eligible": 0.756,
+   "pct_items_eligible_or_unclear": 0.974,
+   "pct_items_clearly_ineligible": 0.026,
+   "pct_items_direct_need_match": 0.628,
+   "pct_items_good_fit": 0.449,
+   "pct_asked_needs_covered": 0.81,
+   "cases_all_needs_covered": 15
   },
   "uniteus_raw": {
    "items": 78,
@@ -67,9 +67,9 @@
    "cases_all_needs_covered": 16
   },
   "ours_vs_uniteus_raw_core_per_slot": {
-   "ours_wins": 23,
+   "ours_wins": 24,
    "ties": 1,
-   "ours_loses": 2,
+   "ours_loses": 1,
    "tie_band": "within 0.3 points per slot"
   },
   "ours_vs_uniteus_nav_core_per_slot": {
@@ -99,16 +99,17 @@
    "ours": {
     "items": [
      "PHSKC-Odessa Brown-Othello",
-     "Additional Access Points for Young Adults (Non-Parenting): For those between 17.5 and 24 years old and experiencing homeless in King County or are at imminent risk of being homeless",
+     "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
      "Ichs - Holly Park Medical & Dental Clinic"
     ],
-    "core_per_slot": 7.0,
-    "total_per_slot": 11.0,
+    "core_per_slot": 8.33,
+    "total_per_slot": 12.33,
     "needs_covered": [
      "baby_supplies",
-     "food"
+     "food",
+     "housing"
     ],
-    "pct_needs": 0.667
+    "pct_needs": 1.0
    },
    "uniteus_raw": {
     "items": [
@@ -1348,16 +1349,17 @@
    "ours": {
     "items": [
      "Help Me Grow Washington Hotline",
-     "Additional Access Points for Young Adults (Non-Parenting): For those between 17.5 and 24 years old and experiencing homeless in King County or are at imminent risk of being homeless",
+     "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
      "Sea Mar CHC-Seattle"
     ],
-    "core_per_slot": 7.67,
-    "total_per_slot": 11.67,
+    "core_per_slot": 9.0,
+    "total_per_slot": 13.0,
     "needs_covered": [
      "food",
-     "health_coverage"
+     "health_coverage",
+     "housing"
     ],
-    "pct_needs": 0.667
+    "pct_needs": 1.0
    },
    "uniteus_raw": {
     "items": [
