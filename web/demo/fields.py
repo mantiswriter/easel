@@ -1,0 +1,94 @@
+"""Intake fields the demo extracts and the navigator confirms.
+
+Field names and value codes are the survey v3 ones (evals/persona_experiment/v3/survey_v3.json, PR 6), plus the
+location and fit fields the site recommender reads (zip, county, transport, safety ...). The question text shown
+to the navigator is taken from survey_v3.json, so the two can't drift.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+SURVEY = ROOT / "evals" / "persona_experiment" / "v3" / "survey_v3.json"
+
+YN = [("yes", "Yes"), ("no", "No"), ("not_sure", "Not sure"), ("declined", "Prefer not to answer")]
+OFTEN = [("often", "Often true"), ("sometimes", "Sometimes true"), ("never", "Never true"), ("declined", "Prefer not to answer")]
+
+# field -> (label, kind, options). kind: one | many | date | number | ages | text
+FIELDS = {
+    "language": ("Language", "one", [(x, x) for x in ["English", "Spanish", "Vietnamese", "Russian", "Ukrainian", "Somali",
+                                                       "Chinese", "Tagalog", "Marshallese", "Other"]]),
+    "help_wanted": ("Asked for help with", "many", [
+        ("food", "Food"), ("housing", "A safe place to live"), ("health_coverage", "Health insurance"),
+        ("money", "Money for bills"), ("childcare", "Child care"), ("transportation", "Rides to appointments"),
+        ("baby_supplies", "Diapers and baby supplies"), ("utilities", "Heat or electric bills"),
+        ("phone_internet", "Phone or internet"), ("emotional_support", "Feeling stressed, sad or worried"),
+        ("time_off_work", "Time off work for the baby"),
+        ("pregnancy_and_parenting_support", "Support during pregnancy or with a new baby"),
+        ("child_health", "My child's health needs")]),
+    "pregnancy_status": ("Pregnancy", "one", [("pregnant", "Pregnant now"), ("postpartum", "Had a baby in the last year"),
+                                              ("pregnancy_ended_no_birth", "Pregnancy ended, no birth"),
+                                              ("not_pregnant", "Not pregnant"), ("not_sure", "Not sure")]),
+    "due_date": ("Due date", "date", None),
+    "birth_date": ("Baby's birth date", "date", None),
+    "pregnancy_end_date": ("Pregnancy end date", "date", None),
+    "expected_babies": ("Babies expected", "one", [("1", "One"), ("2", "Twins or more"), ("not_sure", "Not sure")]),
+    "adults_in_household": ("Adults sharing money or food (incl. client)", "number", None),
+    "children_ages": ("Children's ages (not the baby on the way)", "ages", None),
+    "income_earned_monthly": ("Household earnings, $/month before tax", "number", None),
+    "income_other_monthly": ("Other money, $/month", "number", None),
+    "hvs_worried_food": ("Worried food would run out (12 mo)", "one", OFTEN),
+    "hvs_food_ran_out": ("Food ran out, no money for more (12 mo)", "one", OFTEN),
+    "housing_status": ("Where staying now", "one", [("stable", "Own place, stable"), ("at_risk", "Own place, may lose it"),
+                                                    ("doubled_up", "Staying with others"), ("shelter", "Shelter"),
+                                                    ("hotel_motel", "Hotel or motel"), ("no_steady_place", "No steady place"),
+                                                    ("declined", "Prefer not to answer")]),
+    "transport_barrier": ("Missed a visit for lack of a ride (12 mo)", "one", YN[:2] + YN[3:]),
+    "current_benefits": ("Gets now", "many", [("medicaid", "Apple Health"), ("snap", "Basic Food (EBT)"), ("wic", "WIC"),
+                                              ("tanf", "TANF cash"), ("ssi", "SSI"), ("housing_assistance", "Public housing / Section 8")]),
+    "insurance": ("Health insurance", "one", [("medicaid", "Apple Health"), ("private", "Job or self-bought"), ("other", "Other"),
+                                              ("none", "None"), ("not_sure", "Not sure")]),
+    "infant_insurance": ("Baby's insurance", "one", [("medicaid", "Apple Health"), ("private", "Other"), ("none", "None"),
+                                                     ("not_sure", "Not sure")]),
+    "employment": ("Work or school", "one", [("full_time", "Full time"), ("part_time", "Part time"),
+                                             ("multiple_jobs", "More than one job"), ("self_employed", "Self-employed"),
+                                             ("student", "In school"), ("not_working", "Not working")]),
+    "hours_worked_last_12mo": ("Hours worked, last 12 months", "number", None),
+    "pfml_self_employed_opt_in": ("Self-employed, opted in to Paid Leave", "one", YN[:3]),
+    "child_special_health_needs": ("Child with extra health needs", "one", YN),
+    "breastfeeding": ("Breastfeeding", "one", YN),
+    "first_pregnancy": ("First baby", "one", [("TRUE", "Yes"), ("FALSE", "No")]),
+    "risk_factors": ("Health flags", "many", [("hypertension", "High blood pressure"), ("diabetes", "Diabetes"),
+                                              ("gestational_diabetes", "Gestational diabetes"),
+                                              ("high_risk_pregnancy", "High-risk pregnancy"),
+                                              ("perinatal_mental_health", "Depressed or anxious"),
+                                              ("substance_use", "Alcohol or drugs"),
+                                              ("intimate_partner_violence", "Not safe at home")]),
+    "age": ("Age", "number", None),
+    "minor_lives_with_parents": ("Lives with a parent (if under 18)", "one", YN),
+    "immigration_status": ("Immigration status (optional)", "one", [
+        ("us_citizen", "U.S. citizen"), ("lpr_5yr_plus", "Green card 5+ years"), ("lpr_under_5yr", "Green card under 5 years"),
+        ("refugee_asylee", "Refugee or asylee"), ("other_lawfully_present", "Other lawful status"), ("daca", "DACA"),
+        ("undocumented", "Undocumented"), ("declined", "Prefer not to answer")]),
+    "zip": ("ZIP code", "text", None),
+    "county": ("County", "text", None),
+    "transport": ("Usually gets around by", "one", [("car", "Car"), ("public_transit", "Bus or train"),
+                                                    ("rideshare", "Rides from others / rideshare"), ("none", "Walks only")]),
+    "lgbtq_affirming": ("LGBTQ+ affirming place", "one", [("required", "Must have"), ("preferred", "Would like"),
+                                                          ("no_preference", "No preference")]),
+    "safety": ("Safety needs", "many", [("confidential_address", "Confidential address"), ("women_only_staff", "Women staff")]),
+}
+SENSITIVE = {"immigration_status", "risk_factors", "income_earned_monthly", "income_other_monthly", "housing_status"}
+
+
+def catalog():
+    """Field list for the UI, with the survey v3 question text."""
+    texts = {}
+    survey = json.loads(SURVEY.read_text())
+    for s in survey["sections"]:
+        for q in s.get("questions", []):
+            if q.get("field"):
+                texts[q["field"]] = q.get("text", "")
+    return [{"field": f, "label": lab, "kind": kind, "options": [{"value": v, "label": l} for v, l in (opts or [])],
+             "question": texts.get(f, ""), "sensitive": f in SENSITIVE} for f, (lab, kind, opts) in FIELDS.items()]
