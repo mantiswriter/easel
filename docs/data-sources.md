@@ -29,7 +29,7 @@ step-by-step recipe is `.claude/skills/data-check/SKILL.md`.
 
 Federal: HRSA health center sites, SAMHSA FindTreatment.gov (pregnant/postpartum programs), Head Start locator,
 NPPES (birth centers, midwife/doula/lactation **organizations**), CMS rural health clinics.
-State: DOH WIC clinics (stale, flagged), DCYF child care and ECEAP (data.wa.gov), Commerce coordinated entry and
+State: DOH WIC clinics (stale, flagged), DCYF ECEAP (data.wa.gov; licensed child care centers removed 2026-12-05, see DECISIONS), Commerce coordinated entry and
 LIHEAP, HCA ride brokers and First Steps MSS/ICM providers, DCYF Strengthening Families, DOH CYSHCN coordinators,
 WSDA food lead agencies, DSHS Community Services Offices, DSHS domestic violence programs, Washington Courts sexual
 assault programs list, statewide lines (paid leave, Lifeline).

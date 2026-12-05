@@ -116,7 +116,6 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertEqual(len(self.ids("hrsa_health_centers")), 2)       # NY row dropped
         self.assertEqual(len(self.ids("samhsa_findtreatment")), 2)      # non-PW row dropped
         self.assertEqual(len(self.ids("headstart_locator")), 3)         # Closed dropped, Omak HS+EHS merged
-        self.assertEqual(len(self.ids("dcyf_child_care")), 2)           # school-age program dropped
         self.assertEqual(len(self.ids("nppes_perinatal")), 1)           # individual (NPI-1) dropped
         self.assertEqual(len(self.ids("hca_nemt_brokers")), 3)          # Mason N/S merged
         self.assertEqual(len(self.ids("planned_parenthood_wa")), 1)     # no-street entry dropped
@@ -145,15 +144,16 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertEqual([p["program_id"] for p in r["programs"]], ["early_head_start"])
         self.assertEqual(r["attributes"]["slots"], 46)
 
-    def test_zero_coords_are_missing(self):
-        r = next(r for r in self.ids("dcyf_child_care") if r["source_record_id"] == "2088220")
-        self.assertIsNone(r["lat"])
-        self.assertIsNone(r["lon"])
+    def test_no_private_child_care(self):
+        """Team decision 2026-12-05: private licensed child care centers are not listed."""
+        self.assertEqual(self.ids("dcyf_child_care"), [])
+        tags = {t for r in self.records for t in r["service_tags"]}
+        self.assertFalse(tags & {"child_care_center", "infant_care"})
 
     def test_program_links(self):
         progs = {p["program_id"] for r in self.records for p in r["programs"]}
         for pid in ("basic_food", "wic", "early_head_start", "apple_health_rides", "housing_coordinated_entry",
-                    "perinatal_support_wa", "working_connections_child_care", "apple_health_pregnancy"):
+                    "perinatal_support_wa", "apple_health_pregnancy"):
             self.assertIn(pid, progs)
 
     def test_no_personal_fields(self):

@@ -84,6 +84,8 @@ def _pages(raw_dir, tag):
         try:
             data, meta = read_raw(raw_dir, SOURCE["id"], f"{tag}_{page}.html")
         except FileNotFoundError:
+            if page == 0 and tag == "all":
+                raise  # no download at all: let build.py --reuse-out keep the previous rows
             break
         out += [(r, meta) for r in _parse(data.decode("utf-8", errors="replace"))]
     return out

@@ -156,7 +156,7 @@ def check(c, p, rec, by_id):
 def main():
     services = json.loads((ROOT / "data" / "services" / "out" / "services.json").read_text())
     by_id = {s["id"]: s for s in services}
-    places = rc.Places(services)
+    places = rc.Places(services, frozen=True)
     rows = build_rows()
     cols = list(dict.fromkeys(k for r in rows for k in r))
     with (HERE / "intake.csv").open("w", newline="") as f:
