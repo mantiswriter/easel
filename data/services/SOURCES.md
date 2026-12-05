@@ -28,7 +28,7 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [`commerce_liheap`](https://www.commerce.wa.gov/community-opportunities/liheap/) LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page) | WA Department of Commerce; each local agency | **PASS** | 30  | 2026-12-05 | Public state web page and agency pages (facts: agency names, phones, addresses, hours). Attribute WA Commerce. | Commerce page last updated 2026-11-18; agency pages read 2026-12-05. Re-check each heating season (October). |
 | [`dshs_cso`](https://www.dshs.wa.gov/office-locations) DSHS Community Services Office locations | WA Department of Social and Health Services | **PASS** | 51  | 2026-12-05 | Public state web page (facts: office names, addresses, phone, hours, coordinates). Attribute WA DSHS. | Read 2026-12-05 from the locator (Service = Community Services Office) and each office's own page. |
 | [`statewide_lines`](manual/statewide_lines.csv) Statewide program lines (see data/services/manual/statewide_lines.csv) | Each row cites its own official page | **PASS** | 2  | 2026-12-05 | Facts from each row's official page | Manual. Re-check rows older than 180 days. |
-| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 621  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
+| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 713  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
 
 ## What each check found
 
@@ -134,3 +134,34 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [Autism Society of Washington]() | Says it is rebuilding; no current service to refer to. |
 | [Square Pegs and Across the Spectrum (autistic adult groups)]() | Found only on Meetup or a third-party listing; no page of their own. |
 | [Joyce L Sobel Family Resource Center and WAGAP (diapers)](https://jlsfrc.org/; https://sjifrc.org/; https://www.wagap.org/what-we-do) | Their pages do not mention diapers; not added as diaper sources. |
+| [American Red Cross Northwest Region Home Fire Campaign (free smoke alarms)](https://www.redcross.org/local/washington/about-us/our-work/home-fire-campaign.html) | Page says new individual installation requests are paused; not added until it reopens. No other checked free smoke alarm source yet. |
+| [Seattle Fire Department free smoke/CO alarms](https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms) | Only for Seattle homeowners 65 and older on a low income; renters are excluded, so it does not fit our users. |
+| [WorkSource office locator](https://seeker.worksourcewa.com/) | Returns 404 to automated requests; WorkSource offices come from the DSHS BFET provider list instead. |
+| [BrightSpark Kaleidoscope facilitator contacts](https://www.brightspark.org/kaleidoscope/) | Each group page lists a facilitator's own name, phone and email; we keep the group, place and time only. |
+| [SBCTC Basic Education for Adults provider phones](https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/providers) | Phones in the table are named deans' and directors' lines; rows keep the address only. |
+| [Commerce Home Rehabilitation Grant agency contacts](https://www.commerce.wa.gov/weatherization/hrgp/) | Contacts are named staff lines and emails; the program is added to the same agencies' weatherization rows, which use the agency line. |
+| [Tribal weatherization and home repair programs (Spokane Indian, Yakama Nation, Lummi, Skokomish housing)](https://www.commerce.wa.gov/weatherization/) | Tribal programs are link-only. |
+| [DDA office serving the Colville Reservation; Northwest Indian College and Inchelium BFET sites](https://washingtoncommunitylivingconnections.org/consumersite/connect/) | Tribal programs are link-only. |
+| [Disability Action Center - NW (Moscow and Lewiston, Idaho)](https://washingtoncommunitylivingconnections.org/consumersite/connect/) | Offices are in Idaho; left out. |
+| [WSDOT statewide public transportation directory (PDF)](https://wsdot.wa.gov/business-wsdot/grants/public-transportation-grants/public-transportation-contacts) | PDF only, which our quote checker cannot read; transit rows cite each agency's own page. WSDOT staff contacts are personal. |
+| [Spokane Transit, Whatcom Transportation Authority, Yakima Transit, Asotin, Pullman, Skamania, Klickitat and Wahkiakum transit pages]() | Blocked (403), not found, or no text to quote at fetch time; Spokane and Whatcom keep the transit rows from earlier rounds. |
+| [wa.gov public transportation guide](https://wa.gov/how-to-guides/use-public-transportation) | robots.txt disallows automated access. |
+| [Commerce eviction rent assistance county list](https://www.commerce.wa.gov/) | Lists found are from the COVID-era program that ended; current page sends people to 2-1-1, which we do not use. |
+| [LifeStance and Psychology Today autism groups (Spokane)]() | Therapist-run groups found only on commercial directories; no page of the group's own to check. |
+| [Washington Autism Alliance provider directory](https://washingtonautismalliance.org/resources/business-providers/) | Third-party directory of private providers; not used as a source. |
+| [Kittitas County Fire District 7 free smoke alarms](https://www.kcfd7.org/free-smoke-alarms-available) | Page only points to Red Cross smoke alarm requests, which are paused; no program of its own to check. |
+| [Kennewick Fire smoke alarm battery help]() | Battery replacement for existing alarms only, through the paused Red Cross program; not a free-alarm program. |
+| [Winfield Foley Fire Protection District smoke detectors]() | In Missouri, not Washington. |
+| [Everett Fire, South County Fire, Clark-Cowlitz Fire Rescue (ccfd6) and Red Cross Northwest smoke alarm pages]() | Blocked (403), not found (404) or timed out at fetch time; nothing to quote. |
+| [Puget Sound Fire (Kent) smoke alarms](https://www.pugetsoundfire.org/) | No smoke alarm program page found; Kent stays a known gap. |
+| [Grays Harbor diaper network news story]() | A 2024 news article naming staff, not a current program page. |
+| [Rural Resources Community Action employment and training]() | Page does not say which counties it serves; not added. |
+| [Palouse Resource Guide and Washington Autism Alliance (autistic adults near Pullman and Wenatchee)]() | Directories, not service pages; no autistic adult service with its own checkable page found near Pullman or Wenatchee. |
+| [ADWAS (Deaf survivors)](https://www.adwas.org/) | Already covered by the DSHS domestic violence program list; it is survivor services only, not general emotional support in ASL. |
+| [DOH lead program pages, DOH diabetes pages, DOH birth certificates, DCS office list node, BFHD car seats, Digital Navigator program]() | Not found (404) or blocked at fetch time; nothing to quote. |
+| [USDA, People for People, Mt Adams Transportation, Skamania County, Orcas Island pages]() | Blocked by robots.txt, DNS failure or not found at fetch time. |
+| [WorkSource office list (PDF) and Parent Support newsletter (PDF)]() | PDF only, which our quote checker cannot read. |
+| [Seattle Fire smoke alarm program]() | Limited to low-income homeowners 65 and older; still left out as in earlier rounds. |
+| [Pregnant and Parenting Women Case Management (PCAP) site list]() | No current HTML page listing sites to check; not added. |
+| [Washington $35 insulin copay cap (OIC and HCA)](https://www.insurance.wa.gov/) | Only described in PDFs (mandated benefits reports, work group slides), which our quote checker cannot read; OIC and HCA insulin pages not found (404). Medicines are covered by ArrayRx for now. |
+| [DOH Diabetes Prevention and Management page](https://doh.wa.gov/public-health-provider-resources/healthcare-professions-and-facilities/patient-care-resources/diabetes-prevention-and-management) | A provider page that sends people to 2-1-1 to find a program; no program sites of its own. 211-derived listings (ccwa) are not used. |

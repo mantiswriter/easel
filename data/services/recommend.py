@@ -64,6 +64,9 @@ NEED_PROGRAMS = {
     # Round 6: met by service sites only (no engine program)
     "social_connection": [], "caregiver_support": [], "pet_care": [], "employment": [], "education": [],
     "financial_strain": [], "legal_help": [], "clothing_household": [], "home_repair_safety": [],
+    # Round 7: health and paperwork needs, met by service sites only
+    "medications": [], "dental": [], "family_planning": [], "quit_tobacco": [], "immunizations": [],
+    "child_support": [], "id_documents": [], "car_seat": [], "breast_pump": [],
 }
 # Optional `home_problems` answers (Kaiser social health screener): each screens in home_repair_safety and is met
 # by these tags. Heat is also met by heating-bill help and weatherization.
@@ -74,7 +77,7 @@ HOME_PROBLEM_TAGS = {"pests": {"home_repair"}, "mold": {"home_repair"}, "water_l
 NEED_TAGS = {
     "food": {"food_bank", "community_fridge", "meal_program"},
     "baby_supplies": {"diaper_bank", "baby_supplies"},
-    "emotional_support": {"perinatal_mental_health", "peer_support"},
+    "emotional_support": {"perinatal_mental_health", "peer_support", "pregnancy_loss_support"},
     "pregnancy_and_parenting_support": {"parenting_support", "prenatal_care", "midwife", "doula", "lactation",
                                         "birth_center", "pregnant_postpartum_program"},
     "health_coverage": {"resource_navigation", "health_center"},
@@ -95,11 +98,21 @@ NEED_TAGS = {
     "legal_help": {"legal_aid", "tenant_rights"},
     "home_repair_safety": {"home_repair", "weatherization", "lead_hazard", "smoke_alarm"},
     "clothing_household": {"free_store"},
+    "medications": {"medication_help"},
+    "dental": {"dental_care"},
+    "family_planning": {"family_planning"},
+    "quit_tobacco": {"tobacco_quitline"},
+    "immunizations": {"immunization"},
+    "child_support": {"child_support"},
+    "id_documents": {"id_documents"},
+    "car_seat": {"car_seat"},
+    "breast_pump": {"breast_pump"},
 }
 # Sites that deliver a program the engine links to several needs still serve only these needs (a LIHEAP agency
 # pays heating bills, it does not solve housing; Lifeline is a phone/internet discount, not utility help).
 TAG_NEEDS = {"energy_assistance": {"utilities"}, "bfet": {"employment", "education"}, "tenant_rights": {"legal_help"}, "phone_internet_help": {"phone_internet"},
-             "paid_leave": {"time_off_work", "money"}, "benefits_office": {"money", "food"}}
+             "paid_leave": {"time_off_work", "money"}, "benefits_office": {"money", "food"},
+             "pregnancy_loss_support": {"emotional_support"}}
 # A benefits office is where you apply; skip programs the person already receives (current_benefits values).
 RECEIVING = {"snap": "basic_food", "tanf": "tanf"}
 # Survivor services are suggested only when the person's own answers raise safety (never as a generic match).
@@ -470,6 +483,11 @@ def recommend(p, services, places, top_n=3):
                 continue
             loc, _ = places.of_site(s)
             if not (home and loc and km(home, loc) <= 40):
+                continue
+        lok = (s.get("attributes") or {}).get("local_only_km")
+        if lok:  # a city or fire district program for its own residents: only near the site, and only when we
+            loc, _ = places.of_site(s)  # know the person's zip (a county midpoint says nothing about the district)
+            if not (home and home_prec == "zip" and loc and km(home, loc) <= lok):
                 continue
         kind, info = evaluate_site(s, p, res, asked, screened, implied)
         if kind == "excluded":
