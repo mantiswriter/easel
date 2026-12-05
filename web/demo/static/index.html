@@ -575,6 +575,23 @@ const STATUS_TXT = {eligible_now: "Qualifies now", likely_fit: "Likely fit: cont
   missing_info: "Need more info", needs_review: "Needs review", not_eligible: "Doesn't qualify", declined: "Chose not to answer"};
 const KIND_TXT = {referral: "referral check", ask: "ask at follow-up", program: "program"};
 function fmtStarts(s) { return s ? (/^\d{4}-/.test(s) ? `from ${s}` : s) : ""; }
+function stars(n) { return n == null ? "" : "★".repeat(Math.round(n)) + "☆".repeat(5 - Math.round(n)); }
+// Live Google rating and reviews, fetched through our server (the key stays there). For reading only:
+// they never change the ranking. Nothing shows when there is no checked match, no key or no network.
+async function loadGoogleReviews() {
+  for (const el of document.querySelectorAll(".greviews")) {
+    let g = {};
+    try { g = await (await fetch("/api/place?service_id=" + encodeURIComponent(el.dataset.sid))).json(); } catch (e) { g = {}; }
+    if (!g.listing_url) continue;
+    el.innerHTML = `<div class="small" style="margin-top:8px"><b>${g.rating != null ? esc(g.rating.toFixed(1)) + " " + stars(g.rating) : "No rating"}</b>
+      · ${esc(g.rating_count)} Google reviews · <a href="${esc(g.listing_url)}" target="_blank" rel="noopener">See listing on Google Maps</a></div>
+      ${g.reviews.length ? `<details class="small"><summary>Read recent reviews</summary>${g.reviews.map(r => `<div style="margin-top:6px">
+        <b>${stars(r.rating)}</b> <a href="${esc(r.author_url || "#")}" target="_blank" rel="noopener">${esc(r.author || "Google user")}</a>
+        <span class="mute">${esc(r.when || "")}</span>
+        <div>${esc(r.text)}</div>${r.review_url ? `<a href="${esc(r.review_url)}" target="_blank" rel="noopener" class="mute">View on Google Maps</a>` : ""}</div>`).join("")}</details>` : ""}
+      <div class="small mute">${esc(g.attribution)}. ${esc(g.note)}</div>`;
+  }
+}
 function renderPlan() {
   const P = PLAN;
   $("#needsLine").textContent = `Asked for: ${P.needs_asked.map(NEED).join(", ") || "nothing"}. Screening also suggests: ${P.needs_screened.map(NEED).join(", ") || "nothing more"}.`;
@@ -611,8 +628,10 @@ function renderPlan() {
         <div class="bar"><i style="width:${t.burden_score || 0}%"></i></div>
         ${t.access_badges.filter(b => b.startsWith("staff speak")).map(b => `<span class="badge">${esc(b)}</span>`).join("")}
         ${BADGES.map(b => `<span class="badge ${have.has(b) ? "" : "u"}">${esc(b)}</span>`).join("")}</div>
-      <div class="kv small" style="margin-top:6px">${t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">Website</a> · ` : ""}Source: <a href="${esc(t.source_url)}" target="_blank" rel="noopener">${esc(t.source_name || "source")}</a></div></div>`;
+      <div class="kv small" style="margin-top:6px">${t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">Website</a> · ` : ""}Source: <a href="${esc(t.source_url)}" target="_blank" rel="noopener">${esc(t.source_name || "source")}</a></div>
+      <div class="greviews" data-sid="${esc(t.service_id)}"></div></div>`;
   }).join("");
+  loadGoogleReviews();
   $("#unmet").innerHTML = S.unmet_needs.length ? `<b>Not covered by these 3 places:</b> ${S.unmet_needs.map(NEED).join(", ")}. See the program list for these.` : "";
   $("#excl").innerHTML = S.excluded.map(e => `<li>${esc(NEED(e.program))}: ${esc(e.reason)}${e.sites ? ` (${e.sites} nearby places hidden)` : ""}</li>`).join("");
   $("#exclWrap").style.display = S.excluded.length ? "" : "none";
