@@ -476,7 +476,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 257,
+  "n_candidates": 256,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2165,11 +2165,11 @@
     "score": 154.0
    },
    {
-    "service_id": "curated:a249b229df7b",
-    "name": "The Arc of Spokane Parent to Parent",
-    "org": "The Arc of Spokane",
+    "service_id": "curated:c63cafe14367",
+    "name": "Perinatal Support Washington Warm Line",
+    "org": "Perinatal Support Washington",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support; free",
+    "why": "you asked for help with emotional support",
     "needs_met": [
      "emotional_support"
     ],
@@ -2177,34 +2177,36 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 12.6,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
+    "programs": [
+     "perinatal_support_wa: likely_fit"
     ],
-    "address": "320 E. Second Avenue, Spokane",
-    "phone": "(509) 328-6326",
-    "url": "https://www.arc-spokane.org/p2p",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(888) 404-7763",
+    "url": "https://perinatalsupport.org/",
     "hours": null,
     "access_mode": null,
-    "cost": "free",
+    "cost": null,
     "access_badges": [
-     "Free or sliding fee"
+     "Can start by phone"
     ],
     "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.arc-spokane.org/p2p",
-    "source_name": "Hand-checked entry from https://www.arc-spokane.org/p2p",
-    "score": 147.0
+    "source_url": "https://perinatalsupport.org/",
+    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
+    "score": 141.4
    },
    {
     "service_id": "commerce_coordinated_entry:e0004eb3c22e",
@@ -2269,7 +2271,7 @@
     ]
    }
   ],
-  "n_candidates": 199,
+  "n_candidates": 198,
   "unmet_needs": [],
   "no_eligible_site": []
  },

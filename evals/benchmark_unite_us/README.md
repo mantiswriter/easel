@@ -193,40 +193,39 @@ Still open:
 
 ## v5: after PR 20 (2026-12-05)
 
-PR 20 (other data thread, head 798e2f2, includes PR 18) adds 303 records led by pregnancy and parenting support
+PR 20 (other data thread, head 31ec118, includes PR 18) adds 303 records led by pregnancy and parenting support
 (First Steps MSS/ICM providers, DCYF home visiting, community action agencies, county food lead agencies, diaper
 banks, perinatal mental health, legal aid, transit fare help) and changes the recommender: Migrant & Seasonal Head
 Start is never recommended, First Steps/NFP only when eligible, out-of-area remote services dropped, the same place
 from two sources shown once, a second site for a met need never beats a first site for another asked need, and
-"to the child's Nth birthday" limits honored. 15 new items are judged at the end of `judgments.py`, using each
+"to the child's Nth birthday" and disability-only limits honored. 14 new items are judged at the end of `judgments.py`, using each
 record's own eligibility notes. Files: `*_v5.*`.
 
 | Ours | v4 (PR 18) | v5 (PR 20) | Unite Us as-is | Unite Us navigator-picked |
 |---|---|---|---|---|
-| Core fit per slot (/10) | 8.13 | **8.15** | 6.40 | 6.87 |
-| Asked needs covered | 86% | **89%** | 52% | 83% |
-| Cases with every asked need covered | 17 | **19** | 6 | 16 |
-| Items that directly match an asked need | 71% | **72%** | 42% | 88% |
-| Items the person clearly can't use | 3% | 3% | 41% | 3% |
+| Core fit per slot (/10) | 8.13 | **8.19** | 6.40 | 6.87 |
+| Asked needs covered | 86% | **91%** | 52% | 83% |
+| Cases with every asked need covered | 17 | **20** | 6 | 16 |
+| Items that directly match an asked need | 71% | **73%** | 42% | 88% |
+| Items the person clearly can't use | 3% | **1%** | 41% | 3% |
 | Location fit (/2) | 1.60 | 1.60 | 1.23 | 1.22 |
 | Contact details shown (/2) | 1.27 | 1.28 | 1.37 | 1.45 |
-| Case wins / ties / losses vs navigator-picked | 16 / 2 / 8 | **17 / 1 / 8** | | |
+| Case wins / ties / losses vs navigator-picked | 16 / 2 / 8 | **17 / 2 / 7** | | |
 | Case wins / ties / losses vs Unite Us as-is | 23 / 1 / 2 | 23 / 1 / 2 | | |
 
 Gains: AMB-09, AMB-16 and AMB-18 now get a real parenting-support pick (Brigid Collins, Parent Trust's help line,
 FamilyWorks), and AMB-20 gets a nurse-led postpartum group. An earlier PR 20 head had three wrong picks (food
-banks counted as health coverage, a clinic listed twice, PREPARES after a pregnancy loss); all are fixed.
+banks counted as health coverage, a clinic listed twice, PREPARES and then a disability parent group after a
+pregnancy loss); all are fixed, and AMB-14 has the Perinatal Support warm line again.
 
 Still open (reported to the recommender's owner):
 
-- **AMB-14** asked for "a group for, you know, loss". She now gets The Arc of Spokane Parent to Parent, which is
-  for parents of a child with a disability, in place of the Perinatal Support warm line that v4 gave her.
 - **AMB-15** (Olympia) still misses baby supplies while two Sea Mar clinics fill two slots; the Dry Tikes & Wet
   Wipes diaper bank in Olympia is in the data.
 - AMB-05 and AMB-17 still have no parenting-support pick judged a fit; AMB-25's food slot is a mutual-aid group
   23.5 km away.
 
-Direct need match (72% vs 88%) is the one figure where a navigator using Unite Us is still clearly ahead.
+Direct need match (73% vs 88%) is the one figure where a navigator using Unite Us is still clearly ahead.
 
 ## Caveats (read before quoting the numbers)
 

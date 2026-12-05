@@ -3,24 +3,24 @@
   "ours": {
    "items": 78,
    "empty_slots": 0,
-   "core_per_item": 8.15,
-   "core_per_slot": 8.15,
-   "total_per_item": 11.74,
-   "total_no_source_per_item": 9.74,
-   "mean_N": 1.64,
-   "mean_E": 1.73,
+   "core_per_item": 8.19,
+   "core_per_slot": 8.19,
+   "total_per_item": 11.78,
+   "total_no_source_per_item": 9.78,
+   "mean_N": 1.65,
+   "mean_E": 1.76,
    "mean_A": 1.9,
    "mean_L": 1.6,
    "mean_C": 1.28,
    "mean_X": 1.59,
    "mean_S": 2,
-   "pct_items_likely_eligible": 0.756,
-   "pct_items_eligible_or_unclear": 0.974,
-   "pct_items_clearly_ineligible": 0.026,
-   "pct_items_direct_need_match": 0.718,
-   "pct_items_good_fit": 0.526,
-   "pct_asked_needs_covered": 0.889,
-   "cases_all_needs_covered": 19
+   "pct_items_likely_eligible": 0.769,
+   "pct_items_eligible_or_unclear": 0.987,
+   "pct_items_clearly_ineligible": 0.013,
+   "pct_items_direct_need_match": 0.731,
+   "pct_items_good_fit": 0.538,
+   "pct_asked_needs_covered": 0.905,
+   "cases_all_needs_covered": 20
   },
   "uniteus_raw": {
    "items": 78,
@@ -74,8 +74,8 @@
   },
   "ours_vs_uniteus_nav_core_per_slot": {
    "ours_wins": 17,
-   "ties": 1,
-   "ours_loses": 8,
+   "ties": 2,
+   "ours_loses": 7,
    "tie_band": "within 0.3 points per slot"
   },
   "overlap": {
@@ -786,16 +786,17 @@
    "ours": {
     "items": [
      "Spokane Trent Community Services Office",
-     "The Arc of Spokane Parent to Parent",
+     "Perinatal Support Washington Warm Line",
      "Catholic Charities of Eastern Washington (CCEW) - Adult Families w/ Children"
     ],
-    "core_per_slot": 7.67,
-    "total_per_slot": 11.0,
+    "core_per_slot": 8.67,
+    "total_per_slot": 12.0,
     "needs_covered": [
+     "emotional_support",
      "housing",
      "money"
     ],
-    "pct_needs": 0.667
+    "pct_needs": 1.0
    },
    "uniteus_raw": {
     "items": [
