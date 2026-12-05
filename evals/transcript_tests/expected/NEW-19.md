@@ -7,7 +7,7 @@
 - Tests: English, no needs, every screening answer is no or none, looks online
 - Reviewer note: Tests the 'no' and 'none' answers: no help wanted is a real answer, not 'not stated'.
 
-17 of 38 fields have an answer; the rest should be "not stated".
+15 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **pregnant** |  | "You're 9 weeks today." |  |
 | due_date | **2027-07-10** |  | "You're 9 weeks today." |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "Just my husband and me." |  |
 | children_ages | **none** | not stated | "This is our first." |  |
-| income_earned_monthly | not stated |  |  |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | **not_hard** |  | "Not hard at all." |  |
 | housing_status | not stated | stable |  |  |
 | rent_late_12mo | **no** |  | "In the last year, was there a time you couldn't pay rent" |  |
 | home_problems | **none** |  | "No, none of that." |  |
-| transport_barrier | **no** |  | "No. We have two cars." |  |
-| transport_barrier_daily | **no** |  | "No. We have two cars." |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **private** |  | "Yes, through the district." |  |
-| infant_insurance | not stated |  |  |  |
 | employment | **full_time** |  | "I teach third grade here in Republic, full time." |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **yes** |  | "This is our first." |  |

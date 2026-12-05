@@ -7,7 +7,7 @@
 - Tests: Spanish, large family, food runs out, age 41
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-12 of 38 fields have an answer; the rest should be "not stated".
+12 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **pregnant** |  | "You're 22 weeks" |  |
 | due_date | **2027-04-09** |  | "You're 22 weeks" |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** | not stated | "Her husband works at the potato plant" |  |
 | children_ages | **3, 6, 9, 12, 16** |  | "The kids are 3, 6, 9, 12 and 16." |  |
-| income_earned_monthly | **3100** |  | "3,100 a month" |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **3100** |  | "3,100 a month" |  |
 | hvs_worried_food | not stated | often |  |  |
 | hvs_food_ran_out | **often** |  | "She says it often runs out in the third week." |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated | yes |  | 'Sometimes she has no ride' but no missed visit is mentioned. |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **snap** |  | "They get Basic Food." |  |
 | insurance | not stated |  |  |  |
-| infant_insurance | not stated |  |  |  |
 | employment | **not_working** |  | "She stays home with the little ones." |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **no** |  | "this is her sixth baby" |  |
@@ -45,7 +38,7 @@
 | immigration_status | not stated |  |  |  |
 | zip | not stated |  |  |  |
 | county | not stated |  |  |  |
-| transport | not stated | rideshare |  |  |
+| transport | not stated | none |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
 | followup_preference | not stated |  |  |  |

@@ -59,6 +59,8 @@ def main():
             g = fk_grade(q["text"])
             rows.append((q["id"], q["text"]))
             out.append(f"**{n}. {q['text']}**  \n")
+            if q.get("group"):
+                out.append(f"Group: {q['group']}  \n")
             out.append(f"Answers: {fmt_answers(q.get('answers',''))}  \n")
             out.append(f"Why we ask: {q.get('why','')}  \n")
             out.append(f"Used for: {q.get('affects','')} · Ask if: {q.get('ask_if','always')} · Reading grade ≈ {g:.1f}  \n")

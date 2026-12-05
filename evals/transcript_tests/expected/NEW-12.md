@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Othello (Adams)
 - Tests: English, multiple jobs, multigenerational, US citizen, formula feeding
 
-15 of 38 fields have an answer; the rest should be "not stated".
+13 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **postpartum** |  | "Ten weeks already!" |  |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-09-26** |  | "Ten weeks already!" |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **3** |  | "I live with my parents here in Othello." |  |
 | children_ages | **0** |  | "How is Sofía?" |  |
-| income_earned_monthly | **5700** | 5300 | "Me, about 2,300 a month from both." | 2,300 + 3,000 + 400 (mom's cash child care is work). |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **5700** | 5300 | "Me, about 2,300 a month from both." | 2,300 + 3,000 + 400 (mom's cash child care is work). |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** | not stated | "Apple Health for both." |  |
 | insurance | **medicaid** |  | "Apple Health for both." |  |
-| infant_insurance | **medicaid** |  | "Apple Health for both." |  |
 | employment | **multiple_jobs** |  | "I have two jobs." |  |
-| hours_worked_last_12mo | **1700** |  | "Cashier at the grocery, 20 hours, and I clean offices at night, 15 hours." | 35 hours a week less some weeks of leave; 1,610 to 1,820 is right. |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | **no** |  | "She's on formula now" |  |
 | first_pregnancy | not stated | yes |  |  |

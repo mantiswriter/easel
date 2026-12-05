@@ -63,11 +63,15 @@ node compare.js expected/expected.json NEW-03 reply.txt       # one case, with e
 - County is filled when a Washington town or neighborhood in one county is named (Longview means Cowlitz).
 - Where a careful person could read the transcript two ways, both are counted right ("Also right" in `expected/<ID>.md`).
   List fields can have optional extras that are fine to include. Due dates count within 14 days, birth dates within 7,
-  money within 5%, yearly hours within 12%.
+  money within 5%.
 
 The fields include the screening questions added in PR 33 (`financial_strain`, `rent_late_12mo`, `home_problems`,
-`transport_barrier_daily`, `followup_preference`, and new help_wanted codes such as `caregiver_support` and
-`legal_help`). `transport_barrier` now means a missed doctor visit or medicine only.
+`followup_preference`, and new help_wanted codes such as `caregiver_support` and `legal_help`).
+
+On 2026-12-05 the form was simplified (see `DECISIONS.md`): pregnancy end date, baby's insurance, hours worked, the
+self-employed Paid Leave question and both ride-barrier questions were removed; pay from work and other money became
+one `household_income_monthly` (the cases' expected value is their sum); and `transport` is now car, transit or none
+(rides from others count as none).
 
 The form still has **no disability or accessibility field** (NEW-02, NEW-10, AMB-22).
 

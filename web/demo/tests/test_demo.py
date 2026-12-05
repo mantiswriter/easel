@@ -38,7 +38,7 @@ class Demo(unittest.TestCase):
         r = P.run({k: v["value"] for k, v in X.extract(s["transcript"], s["visit_date"])["fields"].items()}, s["visit_date"])
         st = {p["program"]: p["status"] for p in r["programs"]}
         self.assertEqual(st["apple_health_pregnancy"], "eligible_now")
-        self.assertEqual(st["paid_family_leave"], "eligible_later")
+        self.assertEqual(st["paid_family_leave"], "needs_review")  # hours worked is no longer asked (2026-12-05)
         self.assertEqual(len(r["sites"]["top"]), 3)
 
     def test_edited_transcript_needs_live_mode(self):

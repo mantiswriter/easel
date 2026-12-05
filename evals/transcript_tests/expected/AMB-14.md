@@ -7,7 +7,7 @@
 - Tests: English, pregnancy ended, eviction notice, other income
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-11 of 38 fields have an answer; the rest should be "not stated".
+9 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **pregnancy_ended_no_birth** |  | "I'm so sorry about the miscarriage." |  |
 | due_date | not stated |  |  |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | **2026-10-01** |  | "It was at 11 weeks, October 1st." |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **1** |  | "My three, they're 8, 10 and 15." |  |
 | children_ages | **8, 10, 15** |  | "they're 8, 10 and 15" |  |
-| income_earned_monthly | **2600** |  | "I work at a call center, 2,600." |  |
-| income_other_monthly | **500** |  | "Their dad pays some support, 500." |  |
+| household_income_monthly | **3100** |  | "I work at a call center, 2,600." | Pay from work 2600 + other money 500. |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | **at_risk** |  | "I'm behind on rent, they gave me a notice." |  |
 | rent_late_12mo | **yes** |  | "I'm behind on rent, they gave me a notice." |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | not stated |  |  |  |
-| infant_insurance | not stated |  |  |  |
 | employment | not stated | full_time; part_time |  |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | not stated | no |  | Not a current pregnancy; field may be left blank. |

@@ -7,7 +7,7 @@
 - Tests: English, twins, student, food insecure
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-13 of 38 fields have an answer; the rest should be "not stated".
+13 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **pregnant** |  | "You're 12 weeks." |  |
 | due_date | **2027-06-18** |  | "You're 12 weeks." |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | **2** |  | "Twins!" |  |
 | adults_in_household | **2** |  | "I live with my partner" |  |
 | children_ages | not stated |  |  |  |
-| income_earned_monthly | **1900** |  | "like 1,900 a month" |  |
-| income_other_monthly | not stated | 0 |  | Financial aid goes to tuition. |
+| household_income_monthly | **1900** |  | "like 1,900 a month" | Financial aid goes to tuition. |
 | hvs_worried_food | **sometimes** |  | "Sometimes we worry about it." |  |
 | hvs_food_ran_out | **sometimes** | not stated | "We skip meals sometimes at the end of the month." |  |
 | financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **none** |  | "Are you on any benefits?" |  |
 | insurance | **other** | private | "I have the student health plan." |  |
-| infant_insurance | not stated |  |  |  |
 | employment | **student** |  | "I'm a full-time student at Evergreen." |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | not stated |  |  |  |

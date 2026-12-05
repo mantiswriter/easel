@@ -58,13 +58,9 @@
     "not stated"
    ]
   },
-  "income_earned_monthly": {
+  "household_income_monthly": {
    "value": 1600,
    "quote": "I make maybe 1,600 a month."
-  },
-  "transport_barrier": {
-   "value": "yes",
-   "quote": "I missed my last appointment because the bus didn't come."
   },
   "insurance": {
    "value": "none",
@@ -73,13 +69,6 @@
   "employment": {
    "value": "part_time",
    "quote": "like 25 hours a week"
-  },
-  "hours_worked_last_12mo": {
-   "value": "not stated",
-   "accept": [
-    1300
-   ],
-   "note": "Weekly hours given, but not how long she's worked there."
   },
   "first_pregnancy": {
    "value": "yes",
@@ -93,7 +82,7 @@
    "value": "public_transit",
    "quote": "the bus didn't come",
    "accept": [
-    "rideshare"
+    "none"
    ]
   }
  }

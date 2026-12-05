@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Davenport (Lincoln)
 - Tests: English, caregiving, social isolation, financial strain, no rent, follow-up by call
 
-16 of 38 fields have an answer; the rest should be "not stated".
+15 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **pregnant** |  | "You're 22 weeks today." |  |
 | due_date | **2027-04-10** |  | "You're 22 weeks today." |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "It's the three of us on that." |  |
 | children_ages | **13** |  | "He's 13." |  |
-| income_earned_monthly | **0** | not stated | "That's all we have right now." |  |
-| income_other_monthly | **1100** |  | "Mom's Social Security, about 1,100." |  |
+| household_income_monthly | **1100** |  | "Mom's Social Security, about 1,100." | Pay from work 0 + other money 1100. |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | **somewhat_hard** |  | "Somewhat hard, I'd say." |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | **not_applicable** | not stated | "so at least there's no rent" |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  | She missed a visit because she couldn't leave her mother, not for lack of a ride. |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** | not stated | "Yes, I signed up when I quit." |  |
 | insurance | **medicaid** |  | "Yes, I signed up when I quit." |  |
-| infant_insurance | not stated |  |  |  |
 | employment | **not_working** |  | "I quit driving the school bus in August" |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **no** |  | "Just my son." |  |

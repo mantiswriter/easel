@@ -117,7 +117,7 @@ def main():
     allneeds = list(E.NEED_PROGRAMS)
     for p in people:
         q = {**p, "help_wanted": ";".join(rng.sample(allneeds, 3)), "hvs_worried_food": rng.choice(["often", "never"]),
-             "hvs_food_ran_out": rng.choice(["often", "never"]), "transport_barrier": rng.choice(["yes", "no"])}
+             "hvs_food_ran_out": rng.choice(["often", "never"])}
         for f in E.FIT_PREFS + ["transport"]:
             q[f] = rng.choice(["x", "", "required"])
         nv += E.statuses(p) != E.statuses(q)

@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Oak Harbor (Island)
 - Tests: English, self-employed, Paid Leave opt-in, seasonal income, hours computed
 
-13 of 38 fields have an answer; the rest should be "not stated".
+10 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **postpartum** |  | "He's four weeks today?" |  |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-11-07** |  | "He's four weeks today?" |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "Just me, Jordan, and the baby." |  |
 | children_ages | **0** |  | "Just me, Jordan, and the baby." |  |
-| income_earned_monthly | not stated | 0; 2800; not_sure |  | Seasonal and on leave: this month nothing, her usual 2,800. Any of these is defensible; the navigator must confirm. |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | not stated | 0; 2800; not_sure |  | Seasonal and on leave: this month nothing, her usual 2,800. Any of these is defensible; the navigator must confirm. |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **private** |  | "He's on my plan from the exchange." |  |
-| infant_insurance | **private** |  | "He's on my plan from the exchange." |  |
 | employment | **self_employed** |  | "so I'm self-employed" |  |
-| hours_worked_last_12mo | **1500** |  | "About 32 hours a week, all year, until 38 weeks." | About 32 x 46 weeks; 32 x 52 = 1,664 is also close enough. |
-| pfml_self_employed_opt_in | **yes** |  | "I signed up for the state paid leave program two years ago" |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | **yes** |  | "Nursing is going well finally." |  |
 | first_pregnancy | not stated | yes |  |  |

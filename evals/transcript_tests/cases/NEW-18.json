@@ -68,15 +68,9 @@
    ],
    "quote": "Just me and Theo."
   },
-  "income_earned_monthly": {
+  "household_income_monthly": {
    "value": 0,
-   "quote": "they let me go"
-  },
-  "income_other_monthly": {
-   "value": "not stated",
-   "accept": [
-    0
-   ],
+   "quote": "they let me go",
    "note": "Unemployment applied for, nothing received."
   },
   "financial_strain": {
@@ -87,21 +81,7 @@
    "value": "not stated",
    "note": "Rent is due next week; she hasn't been late yet."
   },
-  "transport_barrier": {
-   "value": "not stated",
-   "accept": [
-    "no"
-   ]
-  },
-  "transport_barrier_daily": {
-   "value": "yes",
-   "quote": "I missed three shifts at the restaurant because I couldn't get a ride in"
-  },
   "insurance": {
-   "value": "medicaid",
-   "quote": "Yes, both of us."
-  },
-  "infant_insurance": {
    "value": "medicaid",
    "quote": "Yes, both of us."
   },
@@ -125,8 +105,7 @@
   "transport": {
    "value": "not stated",
    "accept": [
-    "none",
-    "rideshare"
+    "none"
    ]
   },
   "county": {

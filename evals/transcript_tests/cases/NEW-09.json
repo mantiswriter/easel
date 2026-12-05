@@ -64,7 +64,7 @@
    ],
    "quote": "Only her husband. This is their first baby."
   },
-  "income_earned_monthly": {
+  "household_income_monthly": {
    "value": 2100,
    "quote": "He gets about 2,100 a month from the university.",
    "accept": [
@@ -72,19 +72,9 @@
    ],
    "note": "A graduate stipend; also fine under other income."
   },
-  "income_other_monthly": {
-   "value": "not stated",
-   "accept": [
-    2100
-   ]
-  },
   "insurance": {
    "value": "medicaid",
    "quote": "She has Apple Health."
-  },
-  "infant_insurance": {
-   "value": "not_sure",
-   "quote": "she is not sure"
   },
   "employment": {
    "value": "not_working",

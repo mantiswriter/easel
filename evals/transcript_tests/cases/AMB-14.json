@@ -43,10 +43,6 @@
    "value": "pregnancy_ended_no_birth",
    "quote": "I'm so sorry about the miscarriage."
   },
-  "pregnancy_end_date": {
-   "value": "2026-10-01",
-   "quote": "It was at 11 weeks, October 1st."
-  },
   "adults_in_household": {
    "value": 1,
    "quote": "My three, they're 8, 10 and 15."
@@ -59,13 +55,10 @@
    ],
    "quote": "they're 8, 10 and 15"
   },
-  "income_earned_monthly": {
-   "value": 2600,
-   "quote": "I work at a call center, 2,600."
-  },
-  "income_other_monthly": {
-   "value": 500,
-   "quote": "Their dad pays some support, 500."
+  "household_income_monthly": {
+   "value": 3100,
+   "quote": "I work at a call center, 2,600.",
+   "note": "Pay from work 2600 + other money 500."
   },
   "housing_status": {
    "value": "at_risk",

@@ -150,14 +150,16 @@ class Ctx:
     def __init__(self, p):
         self.p = p
         self.st = p.get("pregnancy_status") or "not_sure"
-        self.due, self.birth, self.ended = d(p.get("due_date")), d(p.get("birth_date")), d(p.get("pregnancy_end_date"))
+        # pregnancy_end_date was dropped from intake (2026-12-05): the status question already says "in the last year".
+        self.due, self.birth = d(p.get("due_date")), d(p.get("birth_date"))
         self.kids = None if p.get("children_ages") == "not_sure" else [int(k) for k in lst(p.get("children_ages"))]
         self.adults = i(p.get("adults_in_household"))
         eb = p.get("expected_babies")
         self.babies = 1 if eb in UNKNOWN else int(eb)
         self.babies_flag = "expected_babies_assumed_1" if self.st == "pregnant" and eb in UNKNOWN else ""
-        self.earned, self.other = i(p.get("income_earned_monthly")), i(p.get("income_other_monthly"))
-        self.income = None if self.earned is None else self.earned + (self.other or 0)
+        # One income field (2026-12-05): total household income before tax, USD/month. Earned and other income are
+        # no longer asked apart, so cash programs' earned-income test uses the total (see cash_assistance).
+        self.income = i(p.get("household_income_monthly"))
         self.ben = set(lst(p.get("current_benefits")))
         self.on_medicaid = p.get("insurance") == "medicaid" or "medicaid" in self.ben
         self.imm = p.get("immigration_status") or ""
@@ -186,7 +188,7 @@ class Ctx:
         return any(k < years for k in self.kids)
 
     def pregnancy_end(self):
-        return self.birth if self.st == "postpartum" else self.ended if self.st == "pregnancy_ended_no_birth" else None
+        return self.birth if self.st == "postpartum" else None
 
 
 def income_missing(c, hh):
@@ -202,10 +204,16 @@ def apple_health_pregnancy(c):
         return R(k, "missing_info", rules, missing=["pregnancy_status"])
     if c.st == "not_pregnant":
         return R(k, "not_eligible", rules, "No current or recent pregnancy.")
-    if c.st in ("postpartum", "pregnancy_ended_no_birth"):
+    if c.st == "pregnancy_ended_no_birth":
+        # No end date is asked; the status question covers the last year, inside the 12-month window.
+        fl.append("pregnancy_end_within_year_assumed")
+        if c.on_medicaid:
+            return R(k, "eligible_now", rules, "Already enrolled; covered for 12 months after the pregnancy ended.",
+                     flags=fl + ["already_enrolled"])
+    elif c.st == "postpartum":
         end = c.pregnancy_end()
         if end is None:
-            return R(k, "missing_info", rules, missing=["birth_date" if c.st == "postpartum" else "pregnancy_end_date"])
+            return R(k, "missing_info", rules, missing=["birth_date"])
         wend = eom_after(end, 12)
         if REF_DATE > wend:
             return R(k, "not_eligible", rules, f"12-month after-pregnancy period ended {wend}.")
@@ -243,8 +251,6 @@ def apple_health_kids(c):
         if c.kids is None:
             return R(k, "missing_info", rules, missing=["children_ages"])
         return R(k, "not_eligible", rules, "No children under 19 recorded.")
-    if c.st == "postpartum" and c.p.get("infant_insurance") == "medicaid":
-        return R(k, "eligible_now", rules, "Baby already on Apple Health.", flags=["already_enrolled"])
     hh = c.hh_born() if c.st != "pregnant" else c.hh_with_unborn()
     miss = income_missing(c, hh)
     if miss:
@@ -269,10 +275,14 @@ def wic(c, ah):
     who = None
     if c.st == "pregnant":
         who = "pregnant applicant"
-    elif c.st in ("postpartum", "pregnancy_ended_no_birth"):
+    elif c.st == "pregnancy_ended_no_birth":
+        # WIC covers 6 months after a pregnancy ends; no end date is asked, so a person checks the date.
+        who = "parent (pregnancy ended; WIC covers 6 months after, check the date)"
+        fl.append("pregnancy_end_date_not_asked")
+    elif c.st == "postpartum":
         end = c.pregnancy_end()
         if end is None:
-            return R(k, "missing_info", rules, missing=["birth_date" if c.st == "postpartum" else "pregnancy_end_date"])
+            return R(k, "missing_info", rules, missing=["birth_date"])
         months = (REF_DATE - end).days / 30.44
         bf = c.p.get("breastfeeding")
         if months < 6:
@@ -359,31 +369,23 @@ def paid_leave(c):
             return R(k, "missing_info", rules, missing=["birth_date"], flags=fl)
         if REF_DATE > add_years(c.birth, 1):
             return R(k, "not_eligible", rules, f"Bonding window closed {add_years(c.birth, 1)}.", flags=fl)
+    # Hours worked and the self-employed opt-in were dropped from intake (2026-12-05), so the 820-hour test
+    # can't be run here: working clients are sent to check it, never ruled in or out on a guess.
     emp = c.p.get("employment")
-    if emp == "self_employed":
-        opt = c.p.get("pfml_self_employed_opt_in")
-        if opt in UNKNOWN:
-            return R(k, "missing_info", rules, "Self-employed: covered only if opted in.", missing=["pfml_self_employed_opt_in"], flags=fl)
-        if opt == "no":
-            return R(k, "not_eligible", rules, "Self-employed and not opted in.", flags=fl + ["opt_in_rule_not_verified"])
-        fl.append("opt_in_rule_not_verified")
-    hrs = i(c.p.get("hours_worked_last_12mo"))
-    if hrs is None:
-        return R(k, "missing_info", rules, missing=["hours_worked_last_12mo"], flags=fl)
     rules.append(("pfml-wa-hours-faq-001", "pfml-faq-eligibility"))
-    if hrs >= PFML_HOURS:
-        if c.st == "pregnant":
-            return R(k, "eligible_later", rules, f"{hrs} h >= 820. Bonding leave from birth; medical leave may start sooner.",
-                     starts=c.due.isoformat() if c.due else "at birth", flags=fl)
-        return R(k, "eligible_now", rules, f"{hrs} h >= 820. Bonding leave until {add_years(c.birth, 1)}.", flags=fl)
-    hw = i(c.p.get("hours_per_week")) or 0
-    if c.st == "pregnant" and hw and emp != "not_working" and c.due:
-        need = -(-(PFML_HOURS - hrs) // hw)
-        reach = REF_DATE + dt.timedelta(weeks=need)
-        if (i(c.p.get("weeks_worked_last_12mo")) or 0) + need <= 52 and reach <= add_years(c.due, 1):
-            return R(k, "eligible_later", rules, f"{hrs} h now; reaches 820 around {reach} at {hw} h/wk.",
-                     starts=max(reach, c.due).isoformat(), flags=fl + ["projected_hours"])
-    return R(k, "not_eligible", rules, f"{hrs} h < 820.", flags=fl)
+    fl.append("hours_not_asked")
+    if emp in UNKNOWN or emp is None:
+        return R(k, "missing_info", rules, missing=["employment"], flags=fl)
+    if emp in ("not_working", "in_school", "student"):
+        return R(k, "not_eligible", rules, "Not working now; Paid Leave needs 820 hours of work in Washington in the past year. "
+                 "Recheck if they worked earlier in the year.", flags=fl)
+    when = "from the birth" if c.st == "pregnant" else f"until {add_years(c.birth, 1)}"
+    note = (f"Bonding leave {when} if they worked 820+ hours in Washington in the past year "
+            "(full time for about 5 months). Check hours at paidleave.wa.gov.")
+    if emp == "self_employed":
+        note = "Self-employed: covered only if they opted in to Paid Leave. " + note
+        fl.append("opt_in_rule_not_verified")
+    return R(k, "needs_review", rules, note, flags=fl)
 
 
 def first_steps(c, ah, ahk):
@@ -446,16 +448,21 @@ def cash_assistance(c, k):
         fl = ["tanf_category_rule_not_verified", "resources_and_unearned_income_not_tested"]
         if "tanf" in c.ben:
             return R(k, "eligible_now", rules, "Already receiving TANF.", flags=fl + ["already_enrolled"])
-    if c.earned is None or au is None:
+    if c.income is None or au is None:
         return R(k, "missing_info", rules, missing=income_missing(c, au), flags=fl)
     lim, lf = (TANF_MAX_EARNED.get(au, TANF_MAX_EARNED[10]), [])
-    ok = c.earned <= lim
-    note = f"Earned ${c.earned} {'<=' if ok else '>'} max earned ${lim} for {au}."
-    fl += lf + [border(c.earned, lim)]
+    # Intake asks one total income, which is at least the earned income: under the limit passes the earned-income
+    # screen; over it may be unearned income the limit doesn't count, so DSHS decides.
+    ok = c.income <= lim
+    note = f"Total income ${c.income} {'<=' if ok else '>'} max earned ${lim} for {au}."
+    fl += lf + [border(c.income, lim), "total_income_used_as_earned"]
     g = immigration_gate(c, k, rules, ok, note, fl, bool(c.kids) or c.st == "postpartum")
     if g:
         return g
     if not ok:
+        if c.p.get("employment") in ("not_working", "in_school", "student"):
+            return R(k, "needs_review", rules, note + " Not working, so this may be unearned income, which this limit "
+                     "doesn't count. DSHS decides.", flags=fl)
         return R(k, "not_eligible", rules, note, flags=fl)
     if k == "tanf":
         return R(k, "likely_fit", rules, note + " Earned-income screen passes; DSHS decides (category rules unverified).", flags=fl)
@@ -658,7 +665,7 @@ def cyshcn(c):
 
 
 # ------------------------------------------------------------------ evaluate (+ declined handling)
-FIELD_MAP = {"income": ["income_earned_monthly"], "household (adults / children_ages)": ["adults_in_household", "children_ages"]}
+FIELD_MAP = {"income": ["household_income_monthly"], "household (adults / children_ages)": ["adults_in_household", "children_ages"]}
 
 
 def _apply_declines(p, r):
@@ -677,7 +684,22 @@ def _apply_declines(p, r):
     return r
 
 
+def normalize(p):
+    """Read older test data written before the 2026-12-05 field cut: wages + other income become the one
+    household_income_monthly field. Dropped fields (pregnancy_end_date, infant_insurance, hours_worked_last_12mo,
+    pfml_self_employed_opt_in, transport_barrier*) are simply not read."""
+    if p.get("household_income_monthly") not in (None, "") or p.get("income_earned_monthly") in (None, ""):
+        return p
+    e, o = p.get("income_earned_monthly"), p.get("income_other_monthly")
+    if i(e) is None:
+        total = e  # declined / not_sure carry over
+    else:
+        total = str(i(e) + (i(o) or 0))
+    return {**p, "household_income_monthly": total}
+
+
 def evaluate(p):
+    p = normalize(p)
     c = Ctx(p)
     ah = apple_health_pregnancy(c)
     ahk = apple_health_kids(c)
@@ -736,7 +758,7 @@ def needs(p):
         screened.add("food")  # Hunger Vital Sign: either item often/sometimes true = positive
     if p.get("housing_status") in HOMELESS or p.get("housing_status") == "at_risk":
         screened.add("housing")
-    if p.get("transport_barrier") == "yes" or p.get("transport_barrier_daily") == "yes":
+    if p.get("transport") == "none":  # "Transportation (car, transit, none)"
         screened.add("transportation")
     if p.get("financial_strain") in ("very_hard", "somewhat_hard"):
         screened.add("financial_strain")  # AHC HRSN financial strain item
@@ -815,7 +837,7 @@ def _d(day):
 def follow_ups(p, results, top=None):
     """Navigator task list with dates. Soft 'did they reach you?' checks only for the top steps
     (too many contacts caused drop-off in interviews); dated events for everything that has one."""
-    c = Ctx(p)
+    c = Ctx(normalize(p))
     by = {r["program"]: r for r in results}
     top_progs = {t["program"] for t in (top if top is not None else plan_v3(p, results)[0])}
     out = []
@@ -859,7 +881,7 @@ def follow_ups(p, results, top=None):
 FIELD_PLAIN = {
     "income": "household income", "pregnancy_status": "pregnancy status",
     "household (adults / children_ages)": "who lives in the household", "children_ages": "children's ages",
-    "child_special_health_needs": "children's health needs", "hours_worked_last_12mo": "hours worked in the last year",
+    "child_special_health_needs": "children's health needs",
     "due_date": "due date", "birth_date": "baby's birth date", "immigration_status": "immigration status",
     "age": "age", "employment": "work or school", "first_pregnancy": "whether this is a first pregnancy",
 }
@@ -897,19 +919,17 @@ def client_text(p, top):
 
 
 # ------------------------------------------------------------------ survey flow (v3)
-NEEDS_QUESTIONS = ["help_wanted", "hvs_worried_food", "hvs_food_ran_out", "transport_barrier", "transport_barrier_daily",
+NEEDS_QUESTIONS = ["help_wanted", "hvs_worried_food", "hvs_food_ran_out", "transport",
                    "financial_strain", "rent_late_12mo", "home_problems"]
 QUESTION_ORDER = [  # (field, ask_if, candidates for skip test; None = always ask)
     ("help_wanted", None, None),
     ("pregnancy_status", None, None),
     ("due_date", lambda p: p.get("pregnancy_status") == "pregnant", None),
     ("birth_date", lambda p: p.get("pregnancy_status") == "postpartum", None),
-    ("pregnancy_end_date", lambda p: p.get("pregnancy_status") == "pregnancy_ended_no_birth", None),
     ("adults_in_household", None, None),
     ("children_ages", None, None),
     ("expected_babies", lambda p: p.get("pregnancy_status") == "pregnant", ["1", "2"]),
-    ("income_earned_monthly", None, None),
-    ("income_other_monthly", None, None),
+    ("household_income_monthly", None, None),
     ("financial_strain", lambda p: "money" not in lst(p.get("help_wanted")), None),
     ("hvs_worried_food", lambda p: "food" not in lst(p.get("help_wanted")), None),
     # Item 2 is skipped once item 1 is positive: the screen is already positive (either item counts).
@@ -918,14 +938,10 @@ QUESTION_ORDER = [  # (field, ask_if, candidates for skip test; None = always as
     ("housing_status", None, None),
     ("rent_late_12mo", lambda p: p.get("housing_status") in ("stable", "at_risk") and "housing" not in lst(p.get("help_wanted")), None),
     ("home_problems", lambda p: p.get("housing_status") not in ("shelter", "no_steady_place"), None),
-    ("transport_barrier", lambda p: "transportation" not in lst(p.get("help_wanted")), None),
-    ("transport_barrier_daily", lambda p: "transportation" not in lst(p.get("help_wanted")), None),
+    ("transport", None, None),
     ("current_benefits", None, ["", "medicaid;snap;wic;tanf;ssi"]),
     ("insurance", None, ["none", "medicaid", "private"]),
-    ("infant_insurance", lambda p: p.get("pregnancy_status") == "postpartum", ["none", "medicaid"]),
     ("employment", None, None),
-    ("hours_worked_last_12mo", None, ["0", "2080"]),
-    ("pfml_self_employed_opt_in", lambda p: p.get("employment") == "self_employed", ["yes", "no"]),
     ("child_special_health_needs", lambda p: p.get("pregnancy_status") == "postpartum" or lst(p.get("children_ages")) not in ([], ["not_sure"]), None),
     ("breastfeeding", lambda p: p.get("pregnancy_status") == "postpartum", ["yes", "no"]),
     ("first_pregnancy", None, ["TRUE", "FALSE"]),
@@ -935,7 +951,7 @@ QUESTION_ORDER = [  # (field, ask_if, candidates for skip test; None = always as
     ("immigration_status", None, ["us_citizen", "lpr_under_5yr", "undocumented"]),
     ("followup_preference", lambda p: lst(p.get("help_wanted")) != ["none_right_now"], None),
 ]
-FIT_PREFS = ["language", "religion", "lgbtq_affirming", "diet", "safety"]  # transport moved to needs
+FIT_PREFS = ["language", "religion", "lgbtq_affirming", "diet", "safety"]  # transport is asked as a needs question
 
 
 def plan_questions(p, oracle=False):

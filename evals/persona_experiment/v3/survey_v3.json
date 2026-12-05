@@ -117,15 +117,6 @@
           "ask_if": "pregnancy_status = postpartum"
         },
         {
-          "id": "pregnancy_end_date",
-          "field": "pregnancy_end_date",
-          "text": "About when did your pregnancy end? A month is fine.",
-          "answers": "date | declined",
-          "why": "Health coverage can continue for a year after.",
-          "affects": "eligibility",
-          "ask_if": "pregnancy_status = pregnancy_ended_no_birth"
-        },
-        {
           "id": "expected_babies",
           "field": "expected_babies",
           "text": "Are you expecting one baby, or twins or more?",
@@ -169,24 +160,60 @@
       "title": "Money",
       "questions": [
         {
-          "id": "income_earned_monthly",
-          "field": "income_earned_monthly",
-          "text": "About how much does your household earn from work each month, before taxes?",
+          "id": "household_income_monthly",
+          "field": "household_income_monthly",
+          "text": "About how much money does your household get each month, before taxes? Count pay from work and any other money, like child support or disability pay.",
           "answers": "dollars | not_sure | declined",
           "why": "Most programs have income limits. A close guess is OK.",
           "affects": "eligibility",
           "ask_if": "always",
-          "note_for_navigator": "If the answer is close to a limit (the tool shows this), double-check it with the client."
+          "note_for_navigator": "One number for everyone in the home: pay from work plus other money (child support, unemployment, SSI or disability, Social Security, cash help). Food benefits don't count. If the answer is close to a limit (the tool shows this), double-check it with the client."
+        }
+      ]
+    },
+    {
+      "id": "housing_transport",
+      "title": "Home and getting around",
+      "questions": [
+        {
+          "id": "housing_status",
+          "field": "housing_status",
+          "text": "Which best describes where you're staying now?",
+          "answers": {
+            "stable": "My own place (I rent or own)",
+            "at_risk": "My own place, but I'm worried about losing it",
+            "doubled_up": "With family or friends because I can't afford my own place",
+            "shelter": "A shelter",
+            "hotel_motel": "A hotel or motel",
+            "no_steady_place": "No steady place (car, outside, moving around)",
+            "declined": "Prefer not to answer"
+          },
+          "why": "Some programs give priority to families without a stable home, including families staying with others.",
+          "affects": "eligibility (Early Head Start priority, free child care) and order of results",
+          "ask_if": "always",
+          "wording_source": "Our own wording. The answer categories follow the McKinney-Vento definition used by Head Start ('sharing the housing of other persons due to loss of housing, economic hardship, or a similar reason'). We did not copy PRAPARE's housing item: its use requires notifying NACHC first."
         },
         {
-          "id": "income_other_monthly",
-          "field": "income_other_monthly",
-          "text": "Does anyone get other money each month? This can be child support, help when out of work, or disability pay. About how much?",
-          "answers": "dollars | none | not_sure | declined",
-          "why": "Some programs count it.",
-          "affects": "eligibility",
-          "ask_if": "always"
-        },
+          "id": "transport",
+          "field": "transport",
+          "text": "How do you usually get around? By car, by bus or train, or neither?",
+          "answers": {
+            "car": "Car",
+            "public_transit": "Transit (bus or train)",
+            "none": "None (I walk or get rides)"
+          },
+          "why": "So we show places you can get to. If you have no car or bus, we also show help with rides.",
+          "affects": "order of results only (how far a place can be; none adds help with rides)",
+          "ask_if": "always",
+          "wording_source": "Our own wording. Replaces the two ride-barrier questions (2026-12-05)."
+        }
+      ]
+    },
+    {
+      "id": "social_needs",
+      "title": "Social needs",
+      "intro": "These questions help us put the right help first. They never change what you qualify for.",
+      "questions": [
         {
           "id": "financial_strain",
           "field": "financial_strain",
@@ -231,30 +258,6 @@
           "affects": "order of results only",
           "ask_if": "'Food' not already picked, and the first food question was 'never' or skipped (either item makes the screen positive)",
           "wording_source": "Hunger Vital Sign item 2 (Hager et al., 2010), adapted. Original: 'Within the past 12 months the food we bought just didn't last and we didn't have money to get more.'"
-        }
-      ]
-    },
-    {
-      "id": "housing_transport",
-      "title": "Home and getting around",
-      "questions": [
-        {
-          "id": "housing_status",
-          "field": "housing_status",
-          "text": "Which best describes where you're staying now?",
-          "answers": {
-            "stable": "My own place (I rent or own)",
-            "at_risk": "My own place, but I'm worried about losing it",
-            "doubled_up": "With family or friends because I can't afford my own place",
-            "shelter": "A shelter",
-            "hotel_motel": "A hotel or motel",
-            "no_steady_place": "No steady place (car, outside, moving around)",
-            "declined": "Prefer not to answer"
-          },
-          "why": "Some programs give priority to families without a stable home, including families staying with others.",
-          "affects": "eligibility (Early Head Start priority, free child care) and order of results",
-          "ask_if": "always",
-          "wording_source": "Our own wording. The answer categories follow the McKinney-Vento definition used by Head Start ('sharing the housing of other persons due to loss of housing, economic hardship, or a similar reason'). We did not copy PRAPARE's housing item: its use requires notifying NACHC first."
         },
         {
           "id": "rent_late_12mo",
@@ -292,34 +295,6 @@
           "ask_if": "housing_status is not shelter or no_steady_place",
           "wording_source": "AHC HRSN living situation item 2, used as published (Nuruzzaman et al., 'Making the Social Determinants of Health a Routine Part of Medical Care', J Health Care Poor Underserved 2015). Any answer other than none/declined adds screened need home_repair_safety. AHC HRSN Screening Tool citation table, CMS (cms.gov/priorities/innovation/media/document/ahcm-screening-tool-citation): use outside the AHC Model is allowed 'as long as they cite the item appropriately'; no notification required.",
           "note_for_navigator": "If lead is picked and there is a child under 6 or a pregnancy, mention that a doctor can order a blood lead test."
-        },
-        {
-          "id": "transport_barrier",
-          "field": "transport_barrier",
-          "text": "In the last 12 months, did you miss a doctor visit or get your medicine late because you had no ride?",
-          "answers": [
-            "yes",
-            "no",
-            "declined"
-          ],
-          "why": "Apple Health can cover rides to medical visits. Many people don't know this.",
-          "affects": "order of results only",
-          "ask_if": "'Rides' not already picked",
-          "wording_source": "Our own wording. PRAPARE's transportation item needs NACHC notification before use, so we did not copy it."
-        },
-        {
-          "id": "transport_barrier_daily",
-          "field": "transport_barrier_daily",
-          "text": "In the last 12 months, did you miss work, school, or a trip for things you need, like groceries, because you had no ride?",
-          "answers": [
-            "yes",
-            "no",
-            "declined"
-          ],
-          "why": "Some places give free or low-cost bus passes and rides.",
-          "affects": "order of results only",
-          "ask_if": "'Rides' not already picked",
-          "wording_source": "Our own wording. PRAPARE's transportation item needs NACHC notification before use, so we did not copy it."
         }
       ]
     },
@@ -363,21 +338,6 @@
           "ask_if": "only if the answer could change a result"
         },
         {
-          "id": "infant_insurance",
-          "field": "infant_insurance",
-          "text": "Does your baby have health insurance? Which kind?",
-          "answers": [
-            "Apple Health",
-            "Other",
-            "None",
-            "Not sure",
-            "Prefer not to answer"
-          ],
-          "why": "Your baby may qualify even if you don't.",
-          "affects": "eligibility",
-          "ask_if": "postpartum, and only if it could change a result"
-        },
-        {
           "id": "employment",
           "field": "employment",
           "text": "Are you working or in school right now?",
@@ -393,28 +353,6 @@
           "why": "For paid leave and child care help.",
           "affects": "eligibility",
           "ask_if": "always"
-        },
-        {
-          "id": "hours_worked_last_12mo",
-          "field": "hours_worked_last_12mo",
-          "text": "About how many hours a week have you worked over the last year? Count all jobs.",
-          "answers": "hours per week x weeks (the tool converts) | not_sure | declined",
-          "why": "Paid leave needs about 16 hours a week over a year.",
-          "affects": "eligibility",
-          "ask_if": "only if the answer could change a result"
-        },
-        {
-          "id": "pfml_self_employed_opt_in",
-          "field": "pfml_self_employed_opt_in",
-          "text": "Did you sign up for Washington Paid Leave as a self-employed person?",
-          "answers": [
-            "yes",
-            "no",
-            "not_sure"
-          ],
-          "why": "Self-employed people are covered only if they signed up.",
-          "affects": "eligibility",
-          "ask_if": "employment = self-employed"
         }
       ]
     },
@@ -560,13 +498,26 @@
           "id": "fit_prefs",
           "fields": [
             "religion",
-            "lgbtq_affirming",
             "diet",
             "safety"
           ],
-          "text": "Is there anything that would make a place feel safe or right for you? For example: faith-based or not, LGBTQ-friendly staff, food needs, or keeping your address private.",
+          "text": "Is there anything that would make a place feel safe or right for you? For example: faith-based or not, food needs, or keeping your address private.",
           "answers": "free choice | skip",
           "why": "To sort programs. It never changes what you qualify for.",
+          "affects": "ranking only",
+          "ask_if": "optional"
+        },
+        {
+          "id": "lgbtq_affirming",
+          "field": "lgbtq_affirming",
+          "group": "Identity-matched care preferences",
+          "text": "Would you like a place with LGBTQ-friendly staff? Is that a must, nice to have, or no preference?",
+          "answers": {
+            "required": "Must have",
+            "preferred": "Would like",
+            "no_preference": "No preference"
+          },
+          "why": "Some places say they welcome LGBTQ+ families. This only moves them up your list.",
           "affects": "ranking only",
           "ask_if": "optional"
         },
@@ -577,7 +528,8 @@
           "why": "Some programs are run for a particular community. This only moves those programs up your list. It never changes what you qualify for, and we never guess it.",
           "affects": "ranking only",
           "ask_if": "optional",
-          "field": "community"
+          "field": "community",
+          "group": "Identity-matched care preferences"
         },
         {
           "id": "disability",
@@ -597,7 +549,8 @@
           "ask_if": "optional",
           "field": "contact_preference"
         }
-      ]
+      ],
+      "intro": "The LGBTQ+ and community questions are asked together as identity-matched care preferences."
     }
   ],
   "closing": {

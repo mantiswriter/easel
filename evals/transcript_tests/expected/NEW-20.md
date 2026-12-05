@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Pomeroy (Garfield)
 - Tests: English, caregiving, lead, declined answers, formula water
 
-15 of 38 fields have an answer; the rest should be "not stated".
+14 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **postpartum** |  | "Three months now." |  |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-09-05** |  | "Three months now." |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "My husband had a stroke in August." |  |
 | children_ages | **0, 10** |  | "He's 10." |  |
-| income_earned_monthly | not stated | declined |  | She declined money questions in general. |
-| income_other_monthly | not stated | declined |  |  |
+| household_income_monthly | not stated | declined |  | She declined money questions in general. |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | **declined** |  | "I'd rather not get into money today." |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | **declined** |  | "I'd rather not say." |  |
 | home_problems | **lead** |  | "The water test the county did came back with lead." |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** | not stated | "We're all on Apple Health now." |  |
 | insurance | **medicaid** |  | "We're all on Apple Health now." |  |
-| infant_insurance | **medicaid** |  | "We're all on Apple Health now." |  |
 | employment | **part_time** |  | "about 20 hours a week" |  |
-| hours_worked_last_12mo | not stated | 1040 |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | **no** |  | "She's on formula." |  |
 | first_pregnancy | not stated |  |  |  |

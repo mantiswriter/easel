@@ -7,7 +7,7 @@
 - Tests: English, disability (wheelchair), SSDI, Medicare + Apple Health, missed visit
 - Reviewer note: The intake has no disability field: accessibility needs are lost. Flag for the field discussion.
 
-16 of 38 fields have an answer; the rest should be "not stated".
+14 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **pregnant** |  | "You're 20 weeks today" |  |
 | due_date | **2027-04-24** |  | "You're 20 weeks today" |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "My husband Marcus." |  |
 | children_ages | **none** | not stated | "This is our first." |  |
-| income_earned_monthly | **1200** |  | "around 1,200" |  |
-| income_other_monthly | **1450** |  | "I get SSDI, 1,450 a month." |  |
+| household_income_monthly | **2650** |  | "around 1,200" | Pay from work 1200 + other money 1450. |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | **stable** | not stated | "Our apartment in Clarkston is accessible" |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | **yes** |  | "Last month they never showed and I had to cancel" |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** | not stated | "Medicare from my disability, and Apple Health too." |  |
 | insurance | **medicaid** | other | "Medicare from my disability, and Apple Health too." |  |
-| infant_insurance | not stated |  |  |  |
 | employment | not stated | not_working |  |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **yes** |  | "This is our first." |  |
@@ -45,7 +38,7 @@
 | immigration_status | not stated |  |  |  |
 | zip | not stated |  |  |  |
 | county | **Asotin** |  | "Our apartment in Clarkston" |  |
-| transport | **public_transit** | rideshare; car | "Did the paratransit get you here on time?" |  |
+| transport | **public_transit** | none; car | "Did the paratransit get you here on time?" |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
 | followup_preference | not stated |  |  |  |

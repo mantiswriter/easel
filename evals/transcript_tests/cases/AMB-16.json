@@ -57,16 +57,13 @@
    ],
    "quote": "4, 8 and 11"
   },
-  "income_earned_monthly": {
+  "household_income_monthly": {
    "value": 2300,
-   "quote": "like 2,300 a month"
-  },
-  "income_other_monthly": {
-   "value": "not stated",
+   "quote": "like 2,300 a month",
+   "note": "Mom's SSI amount isn't said.",
    "accept": [
     "not_sure"
-   ],
-   "note": "Mom's SSI amount isn't said."
+   ]
   },
   "hvs_food_ran_out": {
    "value": "sometimes",
@@ -78,12 +75,6 @@
     "sometimes"
    ]
   },
-  "transport_barrier": {
-   "value": "not stated",
-   "accept": [
-    "yes"
-   ]
-  },
   "current_benefits": {
    "value": [
     "ssi"
@@ -93,12 +84,6 @@
   "employment": {
    "value": "part_time",
    "quote": "I work at the casino, 30 hours"
-  },
-  "hours_worked_last_12mo": {
-   "value": "not stated",
-   "accept": [
-    1560
-   ]
   },
   "first_pregnancy": {
    "value": "no",
@@ -114,7 +99,7 @@
    ]
   },
   "transport": {
-   "value": "rideshare",
+   "value": "none",
    "quote": "My cousin drives me when she can.",
    "accept": [
     "car"

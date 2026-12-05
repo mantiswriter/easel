@@ -7,7 +7,7 @@
 - Tests: English, unemployment income, eviction, utility shutoff, benefits pending
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-15 of 38 fields have an answer; the rest should be "not stated".
+14 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -16,26 +16,19 @@
 | pregnancy_status | **pregnant** |  | "You're 30 weeks." |  |
 | due_date | **2027-02-12** |  | "You're 30 weeks." |  |
 | birth_date | not stated |  |  |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "My husband got laid off" |  |
 | children_ages | **5, 7, 12, 14** |  | "5, 7, 12 and 14" |  |
-| income_earned_monthly | **0** |  | "I don't work" |  |
-| income_other_monthly | **2100** |  | "He's on unemployment, like 2,100." |  |
+| household_income_monthly | **2100** |  | "He's on unemployment, like 2,100." | Pay from work 0 + other money 2100. |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | **at_risk** |  | "Landlord gave us 14 days." |  |
 | rent_late_12mo | **yes** |  | "I'm already behind on rent and the power bill." |  |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **none** | not stated | "We just applied." | Applied, not getting them yet. |
 | insurance | **none** | not stated; not_sure | "We just applied." |  |
-| infant_insurance | not stated |  |  |  |
 | employment | **not_working** |  | "I don't work" |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | not stated |  |  |  |
 | first_pregnancy | **no** |  | "I have four kids" |  |

@@ -65,16 +65,7 @@ Why we ask: Some help lasts for the baby's first year.
 Used for: eligibility, follow-up dates · Ask if: pregnancy_status = postpartum · Reading grade ≈ 0.5  
 
 
-**6. About when did your pregnancy end? A month is fine.**  
-
-Answers: date | Prefer not to answer  
-
-Why we ask: Health coverage can continue for a year after.  
-
-Used for: eligibility · Ask if: pregnancy_status = pregnancy_ended_no_birth · Reading grade ≈ 1.7  
-
-
-**7. Are you expecting one baby, or twins or more?**  
+**6. Are you expecting one baby, or twins or more?**  
 
 Answers: One / Twins or more / Not sure  
 
@@ -85,7 +76,7 @@ Used for: eligibility (rarely) · Ask if: pregnant, and only if the answer could
 
 ## Your household
 
-**8. How many adults live with you and share money or food, counting you?**  
+**7. How many adults live with you and share money or food, counting you?**  
 
 Answers: number | Prefer not to answer  
 
@@ -94,7 +85,7 @@ Why we ask: Programs count your household in different ways. We do the math for 
 Used for: eligibility · Ask if: always · Reading grade ≈ 4.9  
 
 
-**9. How old are the children who live with you? Don't count a baby you're expecting.**  
+**8. How old are the children who live with you? Don't count a baby you're expecting.**  
 
 Answers: list of ages | none | Not sure | Prefer not to answer  
 
@@ -105,25 +96,44 @@ Used for: eligibility · Ask if: always · Reading grade ≈ 2.3
 
 ## Money
 
-**10. About how much does your household earn from work each month, before taxes?**  
+**9. About how much money does your household get each month, before taxes? Count pay from work and any other money, like child support or disability pay.**  
 
 Answers: dollars | Not sure | Prefer not to answer  
 
 Why we ask: Most programs have income limits. A close guess is OK.  
 
-Used for: eligibility · Ask if: always · Reading grade ≈ 5.8  
+Used for: eligibility · Ask if: always · Reading grade ≈ 7.6  
 
-_Navigator:_ If the answer is close to a limit (the tool shows this), double-check it with the client.  
+_Navigator:_ One number for everyone in the home: pay from work plus other money (child support, unemployment, SSI or disability, Social Security, cash help). Food benefits don't count. If the answer is close to a limit (the tool shows this), double-check it with the client.  
 
 
-**11. Does anyone get other money each month? This can be child support, help when out of work, or disability pay. About how much?**  
+## Home and getting around
 
-Answers: dollars | none | Not sure | Prefer not to answer  
+**10. Which best describes where you're staying now?**  
 
-Why we ask: Some programs count it.  
+Answers: "My own place (I rent or own)" / "My own place, but I'm worried about losing it" / "With family or friends because I can't afford my own place" / "A shelter" / "A hotel or motel" / "No steady place (car, outside, moving around)" / "Prefer not to answer"  
 
-Used for: eligibility · Ask if: always · Reading grade ≈ 3.8  
+Why we ask: Some programs give priority to families without a stable home, including families staying with others.  
 
+Used for: eligibility (Early Head Start priority, free child care) and order of results · Ask if: always · Reading grade ≈ 2.3  
+
+_Wording source:_ Our own wording. The answer categories follow the McKinney-Vento definition used by Head Start ('sharing the housing of other persons due to loss of housing, economic hardship, or a similar reason'). We did not copy PRAPARE's housing item: its use requires notifying NACHC first.  
+
+
+**11. How do you usually get around? By car, by bus or train, or neither?**  
+
+Answers: "Car" / "Transit (bus or train)" / "None (I walk or get rides)"  
+
+Why we ask: So we show places you can get to. If you have no car or bus, we also show help with rides.  
+
+Used for: order of results only (how far a place can be; none adds help with rides) · Ask if: always · Reading grade ≈ 2.3  
+
+_Wording source:_ Our own wording. Replaces the two ride-barrier questions (2026-12-05).  
+
+
+## Social needs
+
+These questions help us put the right help first. They never change what you qualify for.
 
 **12. How hard is it for you to pay for the very basics like food, housing, medical care, and heating? Would you say it is very hard, somewhat hard, or not hard at all?**  
 
@@ -158,20 +168,7 @@ Used for: order of results only · Ask if: 'Food' not already picked, and the fi
 _Wording source:_ Hunger Vital Sign item 2 (Hager et al., 2010), adapted. Original: 'Within the past 12 months the food we bought just didn't last and we didn't have money to get more.'  
 
 
-## Home and getting around
-
-**15. Which best describes where you're staying now?**  
-
-Answers: "My own place (I rent or own)" / "My own place, but I'm worried about losing it" / "With family or friends because I can't afford my own place" / "A shelter" / "A hotel or motel" / "No steady place (car, outside, moving around)" / "Prefer not to answer"  
-
-Why we ask: Some programs give priority to families without a stable home, including families staying with others.  
-
-Used for: eligibility (Early Head Start priority, free child care) and order of results · Ask if: always · Reading grade ≈ 2.3  
-
-_Wording source:_ Our own wording. The answer categories follow the McKinney-Vento definition used by Head Start ('sharing the housing of other persons due to loss of housing, economic hardship, or a similar reason'). We did not copy PRAPARE's housing item: its use requires notifying NACHC first.  
-
-
-**16. In the last 12 months, was there a time you could not pay your rent or mortgage on time?**  
+**15. In the last 12 months, was there a time you could not pay your rent or mortgage on time?**  
 
 Answers: "Yes" / "No" / "I don't pay rent or a mortgage" / "Prefer not to answer"  
 
@@ -182,7 +179,7 @@ Used for: order of results only · Ask if: housing_status is stable or at_risk, 
 _Wording source:_ Our own wording, written for this survey.  
 
 
-**17. Think about the place you live. Do you have problems with any of the following? Pick all that apply.**  
+**16. Think about the place you live. Do you have problems with any of the following? Pick all that apply.**  
 
 Answers: "Pests such as bugs, ants, or mice" / "Mold" / "Lead paint or pipes" / "Lack of heat" / "Oven or stove not working" / "Smoke detectors missing or not working" / "Water leaks" / "None of the above" / "Prefer not to answer"  
 
@@ -195,31 +192,9 @@ _Navigator:_ If lead is picked and there is a child under 6 or a pregnancy, ment
 _Wording source:_ AHC HRSN living situation item 2, used as published (Nuruzzaman et al., 'Making the Social Determinants of Health a Routine Part of Medical Care', J Health Care Poor Underserved 2015). Any answer other than none/declined adds screened need home_repair_safety. AHC HRSN Screening Tool citation table, CMS (cms.gov/priorities/innovation/media/document/ahcm-screening-tool-citation): use outside the AHC Model is allowed 'as long as they cite the item appropriately'; no notification required.  
 
 
-**18. In the last 12 months, did you miss a doctor visit or get your medicine late because you had no ride?**  
-
-Answers: yes / no / Prefer not to answer  
-
-Why we ask: Apple Health can cover rides to medical visits. Many people don't know this.  
-
-Used for: order of results only · Ask if: 'Rides' not already picked · Reading grade ≈ 7.0  
-
-_Wording source:_ Our own wording. PRAPARE's transportation item needs NACHC notification before use, so we did not copy it.  
-
-
-**19. In the last 12 months, did you miss work, school, or a trip for things you need, like groceries, because you had no ride?**  
-
-Answers: yes / no / Prefer not to answer  
-
-Why we ask: Some places give free or low-cost bus passes and rides.  
-
-Used for: order of results only · Ask if: 'Rides' not already picked · Reading grade ≈ 6.7  
-
-_Wording source:_ Our own wording. PRAPARE's transportation item needs NACHC notification before use, so we did not copy it.  
-
-
 ## Health coverage, benefits and work
 
-**20. Do you or anyone in your home get any of these now?**  
+**17. Do you or anyone in your home get any of these now?**  
 
 Answers: Apple Health (Medicaid) / Basic Food (EBT) / WIC / TANF cash / SSI / Public housing or Section 8 / None / Prefer not to answer  
 
@@ -228,7 +203,7 @@ Why we ask: If you already get one, you may qualify for others faster.
 Used for: eligibility · Ask if: only if the answer could change a result · Reading grade ≈ 2.9  
 
 
-**21. What health insurance do you have now?**  
+**18. What health insurance do you have now?**  
 
 Answers: Apple Health (Medicaid) / Through a job or bought myself / Other / None / Not sure / Prefer not to answer  
 
@@ -237,16 +212,7 @@ Why we ask: To see if you can get coverage or extra services.
 Used for: eligibility · Ask if: only if the answer could change a result · Reading grade ≈ 2.3  
 
 
-**22. Does your baby have health insurance? Which kind?**  
-
-Answers: Apple Health / Other / None / Not sure / Prefer not to answer  
-
-Why we ask: Your baby may qualify even if you don't.  
-
-Used for: eligibility · Ask if: postpartum, and only if it could change a result · Reading grade ≈ 2.2  
-
-
-**23. Are you working or in school right now?**  
+**19. Are you working or in school right now?**  
 
 Answers: Full time / Part time / More than one job / Self-employed / In school / Not working right now / Prefer not to answer  
 
@@ -255,27 +221,9 @@ Why we ask: For paid leave and child care help.
 Used for: eligibility · Ask if: always · Reading grade ≈ 0.8  
 
 
-**24. About how many hours a week have you worked over the last year? Count all jobs.**  
-
-Answers: hours per week x weeks (the tool converts) | Not sure | Prefer not to answer  
-
-Why we ask: Paid leave needs about 16 hours a week over a year.  
-
-Used for: eligibility · Ask if: only if the answer could change a result · Reading grade ≈ 2.3  
-
-
-**25. Did you sign up for Washington Paid Leave as a self-employed person?**  
-
-Answers: yes / no / Not sure  
-
-Why we ask: Self-employed people are covered only if they signed up.  
-
-Used for: eligibility · Ask if: employment = self-employed · Reading grade ≈ 4.9  
-
-
 ## Health
 
-**26. Do any of your kids have a health problem or disability that needs extra care?**  
+**20. Do any of your kids have a health problem or disability that needs extra care?**  
 
 Answers: yes / no / Not sure / Prefer not to answer  
 
@@ -284,7 +232,7 @@ Why we ask: There are local coordinators who help families with this, at no cost
 Used for: eligibility (CYSHCN referral) and order · Ask if: has children or a baby · Reading grade ≈ 7.6  
 
 
-**27. Are you breastfeeding or giving breast milk?**  
+**21. Are you breastfeeding or giving breast milk?**  
 
 Answers: yes / no / Not sure / Prefer not to answer  
 
@@ -293,7 +241,7 @@ Why we ask: WIC can support you longer if you are.
 Used for: eligibility (rarely) · Ask if: postpartum, and only if it could change a result · Reading grade ≈ 4.0  
 
 
-**28. Is this your first baby?**  
+**22. Is this your first baby?**  
 
 Answers: yes / no / Prefer not to answer  
 
@@ -302,7 +250,7 @@ Why we ask: Some home-visit programs are for first-time parents.
 Used for: eligibility · Ask if: only if the answer could change a result · Reading grade ≈ 0.5  
 
 
-**29. Do any of these apply to you? You can skip this.**  
+**23. Do any of these apply to you? You can skip this.**  
 
 Answers: High blood pressure / Diabetes / A high-risk pregnancy / Feeling depressed or anxious / Help with alcohol or drugs / Prefer not to answer  
 
@@ -315,7 +263,7 @@ _Navigator:_ Don't ask about violence at home in front of others. If the client 
 
 ## About you
 
-**30. How old are you?**  
+**24. How old are you?**  
 
 Answers: number | Prefer not to answer  
 
@@ -324,7 +272,7 @@ Why we ask: Rules can be different for people under 18.
 Used for: flags only · Ask if: only if the answer could change a result · Reading grade ≈ -2.2  
 
 
-**31. Do you live with a parent or guardian?**  
+**25. Do you live with a parent or guardian?**  
 
 Answers: yes / no / Prefer not to answer  
 
@@ -333,7 +281,7 @@ Why we ask: It changes whose income counts.
 Used for: eligibility (flag) · Ask if: age under 18 · Reading grade ≈ 2.3  
 
 
-**32. This last one is optional. Some programs ask about immigration status. Apple Health for pregnancy, WIC and many others do not. Would you like to tell us your status?**  
+**26. This last one is optional. Some programs ask about immigration status. Apple Health for pregnancy, WIC and many others do not. Would you like to tell us your status?**  
 
 Answers: U.S. citizen / Green card 5+ years / Green card under 5 years / Refugee or asylee / Other lawful status / DACA / Undocumented / Prefer not to answer  
 
@@ -344,7 +292,7 @@ Used for: eligibility (Basic Food, PWA, TANF only) · Ask if: only if the answer
 
 ## How you want help
 
-**33. How would you like to get help with this?**  
+**27. How would you like to get help with this?**  
 
 Answers: "I'd like someone to call me" / "Text me the next steps" / "I'll call the places myself" / "I'll look online myself" / "Prefer not to answer"  
 
@@ -359,16 +307,31 @@ _Wording source:_ Our own wording.
 
 ## Optional: what makes a program a good fit
 
-**34. Is there anything that would make a place feel safe or right for you? For example: faith-based or not, LGBTQ-friendly staff, food needs, or keeping your address private.**  
+The LGBTQ+ and community questions are asked together as identity-matched care preferences.
+
+**28. Is there anything that would make a place feel safe or right for you? For example: faith-based or not, food needs, or keeping your address private.**  
 
 Answers: free choice | skip  
 
 Why we ask: To sort programs. It never changes what you qualify for.  
 
-Used for: ranking only · Ask if: optional · Reading grade ≈ 5.6  
+Used for: ranking only · Ask if: optional · Reading grade ≈ 5.0  
 
 
-**35. Would you like services for a specific community? You can pick more than one, or skip.**  
+**29. Would you like a place with LGBTQ-friendly staff? Is that a must, nice to have, or no preference?**  
+
+Group: Identity-matched care preferences  
+
+Answers: "Must have" / "Would like" / "No preference"  
+
+Why we ask: Some places say they welcome LGBTQ+ families. This only moves them up your list.  
+
+Used for: ranking only · Ask if: optional · Reading grade ≈ 1.8  
+
+
+**30. Would you like services for a specific community? You can pick more than one, or skip.**  
+
+Group: Identity-matched care preferences  
 
 Answers: pick any: Black or African American | African immigrant or refugee | Ethiopian | Eritrean | Somali | Latino/a/x or Hispanic | Indigenous from Mexico or Central America (e.g. Mam, Mixteco) | American Indian or Alaska Native | Asian or Asian American | Chinese | Filipino/a/x | Korean | Vietnamese | South Asian (e.g. Punjabi) | Native Hawaiian or Pacific Islander | Marshallese | Middle Eastern or North African | Afghan | Immigrant or refugee (any country) | Deaf or hard of hearing | skip  
 
@@ -377,7 +340,7 @@ Why we ask: Some programs are run for a particular community. This only moves th
 Used for: ranking only · Ask if: optional · Reading grade ≈ 4.5  
 
 
-**36. Do you have a disability, or are you neurodivergent? This is optional. You can pick more than one, or skip.**  
+**31. Do you have a disability, or are you neurodivergent? This is optional. You can pick more than one, or skip.**  
 
 Answers: pick any: Autistic or neurodivergent (e.g. ADHD) | Deaf, hard of hearing or DeafBlind | Blind or low vision | Physical or mobility disability | Intellectual or developmental disability | Mental health condition | Brain injury | Chronic illness or chronic pain | Another disability | No | skip  
 
@@ -386,7 +349,7 @@ Why we ask: Some programs are run by and for disabled people, and some are for o
 Used for: ranking only · Ask if: optional · Reading grade ≈ 4.7  
 
 
-**37. What is the easiest way for you to reach a service: a phone call, text or online, or in person?**  
+**32. What is the easiest way for you to reach a service: a phone call, text or online, or in person?**  
 
 Answers: pick any: Phone call | Text, email or online | In person | skip  
 
@@ -401,7 +364,7 @@ Say: "Thank you. Here are the top next steps for you. I can text them to you wit
 
 ## Reading level check
 
-Flesch-Kincaid grade of all client-facing text combined: **3.2** (target about 6). Median per question: 3.1. Scores are approximate (simple syllable counter, short texts).
+Flesch-Kincaid grade of all client-facing text combined: **3.2** (target about 6). Median per question: 2.9. Scores are approximate (simple syllable counter, short texts).
 
 ## Design notes
 

@@ -65,13 +65,6 @@
   "question": "What is your baby's birth date?"
  },
  {
-  "field": "pregnancy_end_date",
-  "label": "Pregnancy end date",
-  "kind": "date",
-  "tolerance_days": 7,
-  "question": "About when did your pregnancy end? A month is fine."
- },
- {
   "field": "expected_babies",
   "label": "Babies expected",
   "kind": "one",
@@ -97,20 +90,11 @@
   "question": "How old are the children who live with you? Don't count a baby you're expecting."
  },
  {
-  "field": "income_earned_monthly",
-  "label": "Household earnings, $/month before tax",
+  "field": "household_income_monthly",
+  "label": "Household income, $/month before tax",
   "kind": "number",
-  "hint": "All household earnings from work, per month, before tax. 0 if nobody works.",
-  "question": "About how much does your household earn from work each month, before taxes?",
-  "sensitive": true,
-  "tolerance": 0.05
- },
- {
-  "field": "income_other_monthly",
-  "label": "Other money, $/month",
-  "kind": "number",
-  "hint": "Child support, unemployment, SSI/SSDI, cash help, per month. Food benefits don't count.",
-  "question": "Does anyone get other money each month? This can be child support, help when out of work, or disability pay. About how much?",
+  "hint": "All money the household gets each month before tax: pay from work plus child support, unemployment, SSI/SSDI, Social Security or cash help. Food benefits don't count. 0 if there is none.",
+  "question": "About how much money does your household get each month before taxes? Count pay from work and any other money, like child support or disability pay.",
   "sensitive": true,
   "tolerance": 0.05
  },
@@ -198,30 +182,6 @@
   "question": "Think about the place you live. Do you have problems with any of the following? Pick all that apply."
  },
  {
-  "field": "transport_barrier",
-  "label": "Missed a doctor visit or medicine for lack of a ride (12 mo)",
-  "kind": "one",
-  "hint": "yes only if a doctor visit was missed or medicine was late because there was no ride.",
-  "codes": {
-   "yes": "Yes",
-   "no": "No",
-   "declined": "Prefer not to answer"
-  },
-  "question": "In the last 12 months, did you miss a doctor visit or get your medicine late because you had no ride?"
- },
- {
-  "field": "transport_barrier_daily",
-  "label": "Missed work, school or errands for lack of a ride (12 mo)",
-  "kind": "one",
-  "hint": "yes only if work, school or a trip for things like groceries was missed because there was no ride.",
-  "codes": {
-   "yes": "Yes",
-   "no": "No",
-   "declined": "Prefer not to answer"
-  },
-  "question": "In the last 12 months, did you miss work, school, or a trip for things you need, like groceries, because you had no ride?"
- },
- {
   "field": "current_benefits",
   "label": "Gets now",
   "kind": "many",
@@ -250,18 +210,6 @@
   "question": "What health insurance do you have now?"
  },
  {
-  "field": "infant_insurance",
-  "label": "Baby's insurance",
-  "kind": "one",
-  "codes": {
-   "medicaid": "Apple Health",
-   "private": "Other",
-   "none": "None",
-   "not_sure": "Not sure"
-  },
-  "question": "Does your baby have health insurance? Which kind?"
- },
- {
   "field": "employment",
   "label": "Work or school",
   "kind": "one",
@@ -274,25 +222,6 @@
    "not_working": "Not working"
   },
   "question": "Are you working or in school right now?"
- },
- {
-  "field": "hours_worked_last_12mo",
-  "label": "Hours worked, last 12 months",
-  "kind": "number",
-  "hint": "Total hours the client worked in the last 12 months. Weekly hours x 52 only if they worked that way all year.",
-  "question": "About how many hours a week have you worked over the last year? Count all jobs.",
-  "tolerance": 0.12
- },
- {
-  "field": "pfml_self_employed_opt_in",
-  "label": "Self-employed, opted in to Paid Leave",
-  "kind": "one",
-  "codes": {
-   "yes": "Yes",
-   "no": "No",
-   "not_sure": "Not sure"
-  },
-  "question": "Did you sign up for Washington Paid Leave as a self-employed person?"
  },
  {
   "field": "child_special_health_needs",
@@ -394,14 +323,14 @@
  },
  {
   "field": "transport",
-  "label": "Usually gets around by",
+  "label": "Transportation",
   "kind": "one",
   "codes": {
    "car": "Car",
-   "public_transit": "Bus or train",
-   "rideshare": "Rides from others / rideshare",
-   "none": "Walks only"
-  }
+   "public_transit": "Transit (bus or train)",
+   "none": "None (walks, or gets rides from others)"
+  },
+  "hint": "How the client usually gets around. none if they have no car and don't use transit (walking, or rides from friends, family or a neighbor)."
  },
  {
   "field": "lgbtq_affirming",

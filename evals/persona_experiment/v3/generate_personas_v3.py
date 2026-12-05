@@ -16,6 +16,11 @@ Intake v2 changes from run 1 (see README):
 - new: `breastfeeding`, `pfml_self_employed_opt_in`, `infant_insurance`, `minor_lives_with_parents`,
   `housing_status`; benefits list adds `ssi`, `public_housing`
 - "not sure" answers are kept as `not_sure` (the engine treats them as missing)
+
+Intake simplified 2026-12-05 (DECISIONS.md): the people are still drawn exactly as before (same seed, same random
+stream), then `to_intake()` writes only the current form fields: one `household_income_monthly` (earned + other),
+`transport` car / public_transit / none (rideshare -> none), and no pregnancy end date, baby's insurance, hours worked,
+self-employed opt-in or ride-barrier answers.
 """
 import csv
 import datetime as dt
@@ -278,6 +283,28 @@ def add_kaiser_gap_fields(people):
             w(rng, [("navigator_call", 35), ("text", 35), ("client_calls", 15), ("self_serve_online", 10), ("declined", 5)])
 
 
+REMOVED = ("pregnancy_end_date", "hours_per_week", "weeks_worked_last_12mo", "hours_worked_last_12mo",
+           "pfml_self_employed_opt_in", "infant_insurance", "transport_barrier", "transport_barrier_daily")
+
+
+def to_intake(p):
+    """Draw-time fields -> the simplified intake (2026-12-05). The draw itself is unchanged."""
+    out = {}
+    for k, v in p.items():
+        if k in REMOVED or k == "income_other_monthly":
+            continue
+        if k == "income_earned_monthly":
+            e, o = v, p["income_other_monthly"]
+            out["household_income_monthly"] = e + int(o or 0) if isinstance(e, int) else e
+            continue
+        if k == "transport" and v == "rideshare":
+            v = "none"
+        if k == "_missing":
+            v = ";".join(m for m in v.split(";") if m != "hours_worked_last_12mo") if isinstance(v, str) else v
+        out[k] = v
+    return out
+
+
 def main():
     rng = random.Random(SEED)
     people = [persona(rng, i + 1, profile=(i >= 75)) for i in range(N)]  # last 25 = interview-profile stratum
@@ -300,6 +327,7 @@ def main():
             hh = int(p["adults_in_household"]) + len(kids) + (1 if p["pregnancy_status"] == "pregnant" else 0)
             p["_income_pct_fpl"] = round((p["income_earned_monthly"] + int(p["income_other_monthly"])) / fpl_m(hh) * 100)
     add_kaiser_gap_fields(people)
+    people = [to_intake(p) for p in people]
     cols = list(people[0].keys())
     cols = [c for c in cols if not c.startswith("_")] + [c for c in cols if c.startswith("_")]
     OUT.parent.mkdir(parents=True, exist_ok=True)

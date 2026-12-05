@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Friday Harbor (San Juan)
 - Tests: English, no ride to work, job loss, financial strain, pet care, calls places herself
 
-16 of 38 fields have an answer; the rest should be "not stated".
+14 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **postpartum** |  | "Four months already." |  |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-08-05** |  | "Four months already." |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **1** |  | "Just me and Theo." |  |
 | children_ages | **0** |  | "Just me and Theo." |  |
-| income_earned_monthly | **0** |  | "they let me go" |  |
-| income_other_monthly | not stated | 0 |  | Unemployment applied for, nothing received. |
+| household_income_monthly | **0** |  | "they let me go" | Unemployment applied for, nothing received. |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | **very_hard** |  | "Very hard." |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  | Rent is due next week; she hasn't been late yet. |
 | home_problems | not stated |  |  |  |
-| transport_barrier | not stated | no |  |  |
-| transport_barrier_daily | **yes** |  | "I missed three shifts at the restaurant because I couldn't get a ride in" |  |
 | current_benefits | **medicaid** | not stated | "Yes, both of us." |  |
 | insurance | **medicaid** |  | "Yes, both of us." |  |
-| infant_insurance | **medicaid** |  | "Yes, both of us." |  |
 | employment | **not_working** |  | "they let me go" |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | **no** |  | "Formula." |  |
 | first_pregnancy | not stated |  |  |  |
@@ -44,7 +37,7 @@
 | immigration_status | not stated |  |  |  |
 | zip | not stated |  |  |  |
 | county | **San Juan** |  | "on San Juan Island" |  |
-| transport | not stated | none; rideshare |  |  |
+| transport | not stated | none |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
 | followup_preference | **client_calls** |  | "I'd rather call them myself." |  |

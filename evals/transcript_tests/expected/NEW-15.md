@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Newport (Pend Oreille)
 - Tests: English, pregnancy not sure, rural, propane bill, breastfeeding
 
-14 of 38 fields have an answer; the rest should be "not stated".
+13 of 31 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -15,26 +15,19 @@
 | pregnancy_status | **not_sure** | postpartum | "I really don't know if I'm pregnant or not." | She also had a baby in the last year, so postpartum is defensible. |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-04-05** |  | "Your son is eight months now?" |  |
-| pregnancy_end_date | not stated |  |  |  |
 | expected_babies | not stated |  |  |  |
 | adults_in_household | **2** |  | "He's at home with my husband." |  |
 | children_ages | **0** |  | "No, just him." | An 8-month-old is age 0. |
-| income_earned_monthly | **1800** | not_sure | "Maybe 1,800 a month?" |  |
-| income_other_monthly | not stated |  |  |  |
+| household_income_monthly | **1800** | not_sure | "Maybe 1,800 a month?" |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
 | financial_strain | **somewhat_hard** | very_hard; not stated | "Tight." |  |
 | housing_status | not stated |  |  |  |
 | rent_late_12mo | not stated |  |  |  |
 | home_problems | not stated | no_heat |  | Behind on propane and getting cold; heat itself isn't said to be out. |
-| transport_barrier | not stated |  |  |  |
-| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** | not stated | "Me and the baby, yes." |  |
 | insurance | **medicaid** |  | "Me and the baby, yes." |  |
-| infant_insurance | **medicaid** |  | "Me and the baby, yes." |  |
 | employment | **not_working** |  | "No, I stay home with the baby." |  |
-| hours_worked_last_12mo | not stated |  |  |  |
-| pfml_self_employed_opt_in | not stated |  |  |  |
 | child_special_health_needs | not stated |  |  |  |
 | breastfeeding | **yes** |  | "With nursing" |  |
 | first_pregnancy | not stated | no |  |  |
