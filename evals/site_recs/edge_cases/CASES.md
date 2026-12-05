@@ -348,8 +348,10 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Our top 3 today (pass):**
 
-1. Korean Women’s Association (housing, 1.3 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+1. Pierce County Eviction Prevention Program (past-due rent, monthly lottery) (housing, money)
+   - Source quote (service tags): "The Pierce County Eviction Prevention program supports eligible low-income households facing eviction with their past-due rent." ([page](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention))
+   - Source quote (hours): "The Lottery is held on the 10th of each month." ([page](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention))
+   - Record source: [Hand-checked entry from https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention)
 2. KWA Center for Citizenship and Immigration Services (legal_help, 7.2 km)
    - Source quote (service tags): "We provide support with the naturalization application process, including eligibility screening, completing Form N-400, document preparation, and translation services." ([page](https://www.kwacares.org/immigration-legal-services))
    - Source quote (languages): "We offer beginner to advanced citizenship-focused English classes in six languages: English, Korean, Ukrainian, Russian, Cambodian, and Vietnamese." ([page](https://www.kwacares.org/immigration-legal-services))
@@ -1643,11 +1645,13 @@ Notes: no pick lists Tagalog (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Tacoma Community House (safety, 3.2 km)
+1. Pierce County Eviction Prevention Program (past-due rent, monthly lottery) (housing, money)
+   - Source quote (service tags): "The Pierce County Eviction Prevention program supports eligible low-income households facing eviction with their past-due rent." ([page](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention))
+   - Source quote (hours): "The Lottery is held on the 10th of each month." ([page](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention))
+   - Record source: [Hand-checked entry from https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention)
+2. Tacoma Community House (safety, 3.2 km)
    - Source note (our summary, not a quote): Community sexual assault program: advocacy and support for survivors and their families. Office: (253) 383-3951.
    - Source: Washington Community Sexual Assault Programs by County (Sexual Violence Bench Guide, Appendix A) ([link](https://www.courts.wa.gov/content/manuals/SexualOffense/CHAPTER_1_Appendix_A_CSAP_Information_2024.pdf))
-2. Associated Ministries (housing, 3.2 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
 3. KWA Center for Citizenship and Immigration Services (legal_help, 1.9 km)
    - Source quote (service tags): "We provide support with the naturalization application process, including eligibility screening, completing Form N-400, document preparation, and translation services." ([page](https://www.kwacares.org/immigration-legal-services))
    - Source quote (languages): "We offer beginner to advanced citizenship-focused English classes in six languages: English, Korean, Ukrainian, Russian, Cambodian, and Vietnamese." ([page](https://www.kwacares.org/immigration-legal-services))
@@ -1987,8 +1991,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. Council for the Homeless Housing Hotline (housing, 6.7 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+1. Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County) (housing, money, utility bills)
+   - Source quote (service tags): "If you need emergency shelter or housing assistance, call the Housing Hotline." ([page](https://hsc-swwa.org/find-help/))
+   - Source quote (hours): "Monday - Friday: 9 AM - 8 PM" ([page](https://hsc-swwa.org/find-help/))
+   - Record source: [Hand-checked entry from https://hsc-swwa.org/find-help/](https://hsc-swwa.org/find-help/)
 2. Sea Mar CHC - Vancouver 317 E 39th St (child health, health coverage, 1.5 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
@@ -2109,11 +2115,13 @@ Notes: no pick lists Arabic (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Bremerton Community Services Office (food, money, 20.5 km)
-   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
-   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-2. Housing Solutions Center – North Kitsap (housing, 0.0 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+1. Kitsap Housing Solutions Center (Kitsap Community Resources) (housing, money, utility bills, 18.7 km)
+   - Source quote (service tags): "HSC can connect individuals to housing resources throughout the county, including emergency shelter, rental & deposit assistance, and/or landlord referral." ([page](https://www.kcr.org/housing/))
+   - Record source: [Hand-checked entry from https://www.kcr.org/housing/](https://www.kcr.org/housing/)
+2. Bremerton Foodline (baby supplies, food, 18.7 km)
+   - Source quote (eligibility requirements): "No proof of income or residency is required." ([page](https://www.bremertonfoodline.org/))
+   - Source quote (service tags): "Blossom Project Offering diapers (adult/children). wipes, formula, and menstruation products." ([page](https://www.bremertonfoodline.org/))
+   - Record source: [Hand-checked entry from https://www.bremertonfoodline.org/](https://www.bremertonfoodline.org/)
 3. Little Ducklings Childcare & Preschool (child care, 0.0 km)
    - Source: DCYF Licensed Childcare Center and School Age Program Providers ([link](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000))
 
@@ -2782,8 +2790,10 @@ Notes: warning: same organization twice: Community Transit
 
 **Our top 3 today (pass):**
 
-1. Opportunity Council Community Resource Center (housing, 1.6 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+1. Opportunity Council Homeless Prevention line (rent help screening) (housing, money, utility bills)
+   - Source quote (service tags): "Our Homeless Prevention Specialist can screen for available rental assistance programs" ([page](https://www.oppco.org/basic-needs/housing/help-with-rent/))
+   - Source quote (hours): "Monday - Thursday from 8:00am-12:00pm" ([page](https://www.oppco.org/basic-needs/housing/help-with-rent/))
+   - Record source: [Hand-checked entry from https://www.oppco.org/basic-needs/housing/help-with-rent/](https://www.oppco.org/basic-needs/housing/help-with-rent/)
 2. Disability Rights Washington (legal advocacy) (disability_support, legal_help)
    - Source note (our summary, not a quote): Washington's protection and advocacy agency for people with disabilities: information, referrals and, for some cases, legal representation. Language interpreters available. Office by appointment only.
    - Source: Hand-checked entry from https://www.disabilityrightswa.org/ ([link](https://www.disabilityrightswa.org/))
@@ -3132,8 +3142,10 @@ Notes: no pick for people who are autistic (known data gap)
 1. Franklin Pierce Family Resource Center diaper bank (baby supplies, 0.0 km)
    - Source note (our summary, not a quote): Free 3-day supply of diapers and wipes; one supply at one location per month. Call to schedule a pickup appointment (Pierce County diaper bank network, TPCHD flyer rev. May 2026).
    - Source: Hand-checked entry from https://tpchd.org/get-free-diapers-and-wipes-english/ ([link](https://tpchd.org/get-free-diapers-and-wipes-english/))
-2. Associated Ministries (housing, 3.2 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+2. Pierce County Eviction Prevention Program (past-due rent, monthly lottery) (housing, money)
+   - Source quote (service tags): "The Pierce County Eviction Prevention program supports eligible low-income households facing eviction with their past-due rent." ([page](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention))
+   - Source quote (hours): "The Lottery is held on the 10th of each month." ([page](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention))
+   - Record source: [Hand-checked entry from https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention)
 3. Informing Families (guides for families and self-advocates) (disability_support)
    - Source quote (service tags): "Explore free digital guides and toolkits that help people with developmental disabilities and their families plan, find support and reach their" ([page](https://informingfamilies.org/))
    - Source quote (cost): "Explore free digital guides and toolkits" ([page](https://informingfamilies.org/))
@@ -3962,8 +3974,10 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Council for the Homeless Housing Hotline (housing, 2.6 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+1. Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County) (housing, money, utility bills)
+   - Source quote (service tags): "If you need emergency shelter or housing assistance, call the Housing Hotline." ([page](https://hsc-swwa.org/find-help/))
+   - Source quote (hours): "Monday - Friday: 9 AM - 8 PM" ([page](https://hsc-swwa.org/find-help/))
+   - Record source: [Hand-checked entry from https://hsc-swwa.org/find-help/](https://hsc-swwa.org/find-help/)
 2. Eviction Defense Screening Line (free lawyer for renters facing eviction) (legal_help)
    - Source quote (eligibility requirements): "the tenant earns less than 200% of the Federal poverty level" ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
    - Source quote (service tags): "Renters who have a low income in Washington State may be appointed a free lawyer before a court can proceed with an eviction lawsuit." ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
@@ -5731,3 +5745,203 @@ Notes: warning: phone_internet met only by a hotline or navigator
 3. Yvfwc - Toppenish (child health, health coverage, 1.1 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-234: Renee (Spokane County)
+
+**Case:** Spokane 99202, pregnant: dental care (CHAS dental clinics)
+
+**Profile:** Age 25; pregnant, due 2027-04-20; Spokane County (ZIP 99202); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** dental
+
+> I'm pregnant, due in April. I need dental.
+
+**Checks:** must meet dental; must meet directly dental; one pick tagged dental care
+
+**Our top 3 today (pass):**
+
+1. CHAS Health dental - East Central Dental (dental, 0.0 km)
+   - Source quote (service tags): "Dental services are offered at the following locations:" ([page](https://chas.org/get-care/dental/))
+   - Source quote (cost): "For uninsured patients, a sliding fee scale is offered for those who qualify." ([page](https://chas.org/get-care/dental/))
+   - Record source: [Hand-checked entry from https://chas.org/get-care/dental/](https://chas.org/get-care/dental/)
+2. Spokane Pediatrics, a CHAS Health Clinic (child health, health coverage, 2.5 km)
+   - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+3. Spokane Maple Community Services Office (food, money, 4.0 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-235: Tamika (Pierce County)
+
+**Case:** Tacoma 98404, postpartum with a 14-day pay-or-vacate notice: rent help
+
+**Profile:** Age 27; postpartum; 1 child (age 0); Pierce County (ZIP 98404); speaks English; works part time; Apple Health (Medicaid); at risk of losing housing; bus.
+
+**Needs asked:** money, housing. **Also screened:** legal_help
+
+> I had my baby. I might lose our place soon. I need help with money and a place to live.
+
+**Checks:** must meet money, housing; must meet directly money
+
+**Our top 3 today (pass):**
+
+1. Pierce County Eviction Prevention Program (past-due rent, monthly lottery) (housing, money)
+   - Source quote (service tags): "The Pierce County Eviction Prevention program supports eligible low-income households facing eviction with their past-due rent." ([page](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention))
+   - Source quote (hours): "The Lottery is held on the 10th of each month." ([page](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention))
+   - Record source: [Hand-checked entry from https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention](https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention)
+2. Eviction Defense Screening Line (free lawyer for renters facing eviction) (legal_help)
+   - Source quote (eligibility requirements): "the tenant earns less than 200% of the Federal poverty level" ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
+   - Source quote (service tags): "Renters who have a low income in Washington State may be appointed a free lawyer before a court can proceed with an eviction lawsuit." ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
+   - Record source: [Hand-checked entry from https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state)
+3. Pierce Central Community Services Office (food, money, 2.1 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-236: Ximena R (Clark County)
+
+**Case:** Vancouver 98661, pregnant and about to lose housing: shelter and housing help
+
+**Profile:** Age 30; pregnant, due 2027-02-10; 1 child (age 3); Clark County (ZIP 98661); speaks English; works part time; Apple Health (Medicaid); at risk of losing housing; bus.
+
+**Needs asked:** housing. **Also screened:** legal_help
+
+> I'm pregnant, due in February. I might lose our place soon. I need a place to live.
+
+**Checks:** must meet housing; must meet directly housing
+
+**Our top 3 today (pass):**
+
+1. Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County) (housing, money, utility bills)
+   - Source quote (service tags): "If you need emergency shelter or housing assistance, call the Housing Hotline." ([page](https://hsc-swwa.org/find-help/))
+   - Source quote (hours): "Monday - Friday: 9 AM - 8 PM" ([page](https://hsc-swwa.org/find-help/))
+   - Record source: [Hand-checked entry from https://hsc-swwa.org/find-help/](https://hsc-swwa.org/find-help/)
+2. Eviction Defense Screening Line (free lawyer for renters facing eviction) (legal_help)
+   - Source quote (eligibility requirements): "the tenant earns less than 200% of the Federal poverty level" ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
+   - Source quote (service tags): "Renters who have a low income in Washington State may be appointed a free lawyer before a court can proceed with an eviction lawsuit." ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
+   - Record source: [Hand-checked entry from https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state)
+3. Sea Mar CHC - 2502 E. Fourth Plain Blvd. (child health, health coverage, 1.4 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-237: Coral (Thurston County)
+
+**Case:** Olympia 98501, postpartum: bus rides and a past-due city utility bill
+
+**Profile:** Age 24; postpartum; 2 children (ages 0, 4); Thurston County (ZIP 98501); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** transportation, utility bills
+
+> I had my baby. I need rides to appointments and help with the power and heating bills.
+
+**Checks:** must meet transportation, utility bills; must meet directly transportation, utility bills
+
+**Our top 3 today (pass):**
+
+1. Intercity Transit zero-fare buses (transportation, 4.1 km)
+   - Source quote (service tags): "Welcome / Intercity Transit" ([page](https://www.intercitytransit.com/))
+   - Source quote (cost): "Zero Fare" ([page](https://www.intercitytransit.com/))
+   - Record source: [Hand-checked entry from https://www.intercitytransit.com/](https://www.intercitytransit.com/)
+2. City of Olympia Helping Neighbors utility voucher (Community Action Council) (housing, money, utility bills)
+   - Source quote (service tags): "Eligible customers can now receive a $150 voucher once per calendar year, to be used to pay for City of Olympia utility services." ([page](https://caclmt.org/utility-assistance/))
+   - Record source: [Hand-checked entry from https://caclmt.org/utility-assistance/](https://caclmt.org/utility-assistance/)
+3. Olympia Community Services Office (food, money, 2.5 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-238: Bree (Kitsap County)
+
+**Case:** Bremerton 98337, pregnant, couch surfing: housing help
+
+**Profile:** Age 21; pregnant, due 2027-05-01; Kitsap County (ZIP 98337); speaks English; works part time; Apple Health (Medicaid); doubled up with others; bus.
+
+**Needs asked:** housing
+
+> I'm pregnant, due in May. We're staying with family. I need a place to live.
+
+**Checks:** must meet housing; must meet directly housing
+
+**Our top 3 today (pass):**
+
+1. Kitsap Housing Solutions Center (Kitsap Community Resources) (housing, money, utility bills, 0.0 km)
+   - Source quote (service tags): "HSC can connect individuals to housing resources throughout the county, including emergency shelter, rental & deposit assistance, and/or landlord referral." ([page](https://www.kcr.org/housing/))
+   - Record source: [Hand-checked entry from https://www.kcr.org/housing/](https://www.kcr.org/housing/)
+2. PCHS-Bremerton Clinic (child health, health coverage, 0.2 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Bremerton Community Services Office (food, money, 3.7 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-239: Lan (Snohomish County)
+
+**Case:** Everett 98201, postpartum: dental pain
+
+**Profile:** Age 33; postpartum; 1 child (age 0); Snohomish County (ZIP 98201); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** dental
+
+> I had my baby. I need dental.
+
+**Checks:** must meet dental; must meet directly dental; one pick tagged dental care
+
+**Our top 3 today (pass):**
+
+1. Community Health Center of Snohomish County dental clinics (walk-in for dental emergencies) (dental, 6.3 km)
+   - Source quote (service tags): "CHC pediatric and adult dental services include, but are not limited to:" ([page](https://www.chcsno.org/services/dental-care/))
+   - Source quote (hours): "Our dental clinics accept walk-ins between 7am and 2pm, Monday-Saturday." ([page](https://www.chcsno.org/services/dental-care/))
+   - Record source: [Hand-checked entry from https://www.chcsno.org/services/dental-care/](https://www.chcsno.org/services/dental-care/)
+2. Everett Community Services Office (food, money, 1.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Everett-North Clinic (child health, health coverage, 1.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-240: Deja (Pierce County)
+
+**Case:** Puyallup 98371, pregnant: heating bill only (eviction rent help must not be the answer)
+
+**Profile:** Age 29; pregnant, due 2027-03-01; 1 child (age 2); Pierce County (ZIP 98371); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** utility bills
+
+> I'm pregnant, due in March. I need help with the power and heating bills.
+
+**Checks:** must meet utility bills; must meet directly utility bills; one pick tagged energy assistance
+
+**Our top 3 today (pass):**
+
+1. Energy assistance (LIHEAP) - Metropolitan Development Council (utility bills)
+   - Source note (our summary, not a quote): Income-qualified residents inside Tacoma city limits (LIHEAP at 150% of the federal poverty level). Service area: Tacoma city limits.
+   - Source: LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page) ([link](https://mdc-hope.org/energy-assistance/))
+2. New Puyallup Clinic (child health, health coverage, 0.9 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Kiosk at South Hill Mall Community Services Office Outstation (food, money, 3.7 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-241: Sigrid (Whatcom County)
+
+**Case:** Bellingham 98225, postpartum: behind on rent
+
+**Profile:** Age 26; postpartum; 1 child (age 0); Whatcom County (ZIP 98225); speaks English; works part time; Apple Health (Medicaid); at risk of losing housing; bus.
+
+**Needs asked:** money. **Also screened:** housing, legal_help
+
+> I had my baby. I might lose our place soon. I need help with money.
+
+**Checks:** must meet money; must meet directly money
+
+**Our top 3 today (pass):**
+
+1. Opportunity Council Homeless Prevention line (rent help screening) (housing, money, utility bills)
+   - Source quote (service tags): "Our Homeless Prevention Specialist can screen for available rental assistance programs" ([page](https://www.oppco.org/basic-needs/housing/help-with-rent/))
+   - Source quote (hours): "Monday - Thursday from 8:00am-12:00pm" ([page](https://www.oppco.org/basic-needs/housing/help-with-rent/))
+   - Record source: [Hand-checked entry from https://www.oppco.org/basic-needs/housing/help-with-rent/](https://www.oppco.org/basic-needs/housing/help-with-rent/)
+2. LAW Advocates (legal_help, 0.0 km)
+   - Source note (our summary, not a quote): Free civil legal help for low-income people in Whatcom County, including help for low-income debtors.
+   - Source: Hand-checked entry from https://lawadvocates.org/ ([link](https://lawadvocates.org/))
+3. Bellingham Community Services Office (food, money, 4.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))

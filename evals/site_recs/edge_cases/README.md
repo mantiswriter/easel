@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-233 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+241 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -100,3 +100,5 @@ and `SCORES.md`. Access, language, contact, eligibility-shown and source are com
 eligibility were rater judgments in the benchmark; here they are rule-based proxies (an upper bound). There is no
 Unite Us column: its terms of service forbid collecting its listings without written consent, so the run stopped
 before any search.
+
+EDGE-234 to 241 (round 11) check the gap-table fills: CHAS dental in Spokane, Community Health Center dental in Everett, Pierce County eviction prevention in Tacoma, the Clark and Kitsap housing lines, Intercity Transit and the Olympia utility voucher, the Opportunity Council rent line in Bellingham, and a Puyallup heating-bill case where eviction rent help must not be the answer.

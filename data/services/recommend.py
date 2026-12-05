@@ -262,6 +262,8 @@ _LGBTQ_NAME = re.compile(r"\b(?:queer|trans|LGBTQ\w*|gender center)\b", re.I)
 _LGBTQ_POP = re.compile(_LGBTQ_TERM + r"|\ballies\b", re.I)
 _HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
 _LANG_ONLY = re.compile(r"\b(Spanish|Russian|Vietnamese|Somali|Chinese|Korean|Ukrainian)-language\b")
+# Rent help that says it cannot pay utilities alone ("program cannot serve utilities only", "Not for utilities only").
+_NO_UTILITIES = re.compile(r"\b(?:cannot serve|not for) utilities only\b", re.I)
 # A service area the provider states as ZIP codes ("For ZIP 98003 or 98023 (and parts of 98001 and 98422)").
 # Partly served ZIPs count as served; a person with no ZIP is never excluded.
 _ZIP_ONLY = re.compile(r"\bfor ZIPs? (\d{5}(?:[^.;]{0,40}?\b\d{5})*)", re.I)
@@ -300,6 +302,8 @@ def stated_restrictions(s):
         r["pregnancy_ok"] = bool(re.search(r"pregnan", t, re.I))
     if _HEN_ONLY.search(t):
         r["hen_only"] = True  # Housing and Essential Needs referral required (DSHS incapacity criteria)
+    if _NO_UTILITIES.search(t):
+        r["no_utilities"] = True
     m = _ZIP_ONLY.search(t)
     if m:
         r["zips"] = set(re.findall(r"\d{5}", m.group(1)))
@@ -425,6 +429,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         if not any(pid in NEED_PROGRAMS["health_coverage"] and pid not in COVERAGE_SUPPORT_ONLY
                    and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"} for pid in statuses):
             met.remove("health_coverage")
+    if stated_restrictions(s).get("no_utilities") and "utilities" in met:
+        met.remove("utilities")  # rent help that cannot pay a utility bill on its own
     if stated_restrictions(s).get("dental_only") and "child_health" in met:
         met.remove("child_health")  # dental care only (HRSA lists dental sites with medical tags)
     if not met:
