@@ -34,7 +34,9 @@
    ],
    "quote": "Talking to someone.",
    "optional": [
-    "money"
+    "legal_help",
+    "money",
+    "social_connection"
    ]
   },
   "pregnancy_status": {
@@ -91,6 +93,17 @@
    "optional": [
     "perinatal_mental_health"
    ]
+  },
+  "financial_strain": {
+   "value": "not stated",
+   "accept": [
+    "very_hard",
+    "somewhat_hard"
+   ]
+  },
+  "rent_late_12mo": {
+   "value": "yes",
+   "quote": "I'm behind on rent, they gave me a notice."
   }
  }
 }

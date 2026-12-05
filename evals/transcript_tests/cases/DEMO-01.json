@@ -126,6 +126,18 @@
   "transport": {
    "value": "public_transit",
    "quote": "She takes the bus."
+  },
+  "financial_strain": {
+   "value": "not stated",
+   "accept": [
+    "very_hard",
+    "somewhat_hard"
+   ],
+   "note": "Strain is clear (rent behind, worries about money) but she isn't asked how hard."
+  },
+  "rent_late_12mo": {
+   "value": "yes",
+   "quote": "they are one month behind"
   }
  }
 }

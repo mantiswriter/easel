@@ -7,7 +7,7 @@
 - Tests: Spanish, pregnant, housing at risk, due date from weeks
 - Transcript from: web/demo/samples/DEMO-01.json (PR 14)
 
-17 of 33 fields have an answer; the rest should be "not stated".
+18 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -24,8 +24,12 @@
 | income_other_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated | sometimes |  | Only running out is said; worry is not asked. |
 | hvs_food_ran_out | **sometimes** |  | "sometimes the food runs out before payday" |  |
+| financial_strain | not stated | very_hard; somewhat_hard |  | Strain is clear (rent behind, worries about money) but she isn't asked how hard. |
 | housing_status | **at_risk** |  | "they are one month behind. The landlord sent a letter." |  |
+| rent_late_12mo | **yes** |  | "they are one month behind" |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | **yes** |  | "She missed the appointment last month because the bus didn't come" |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **none** |  | "She has no insurance right now." |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +48,7 @@
 | transport | **public_transit** |  | "She takes the bus." |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

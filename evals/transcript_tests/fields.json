@@ -10,21 +10,28 @@
   "field": "help_wanted",
   "label": "Asked for help with",
   "kind": "many",
-  "hint": "Only what the client (or their support person) asks for. Needs you only infer go in the screening fields.",
+  "hint": "Only what the client (or their support person) asks for. Needs you only infer go in the screening fields. none_right_now only if the client says they want nothing, and never with other codes.",
   "codes": {
    "food": "Food",
    "housing": "A safe place to live",
    "health_coverage": "Health insurance",
    "money": "Money for bills",
    "childcare": "Child care",
-   "transportation": "Rides to appointments",
+   "transportation": "Rides (to appointments, work or errands)",
    "baby_supplies": "Diapers and baby supplies",
    "utilities": "Heat or electric bills",
    "phone_internet": "Phone or internet",
    "emotional_support": "Feeling stressed, sad or worried",
    "time_off_work": "Time off work for the baby",
    "pregnancy_and_parenting_support": "Support during pregnancy or with a new baby",
-   "child_health": "My child's health needs"
+   "child_health": "My child's health needs",
+   "home_repair_safety": "Repairs or safety problems at home",
+   "legal_help": "Legal help, like renting or eviction",
+   "employment": "Finding a job or better work",
+   "social_connection": "Feeling lonely or cut off from people",
+   "caregiver_support": "Help caring for a parent, partner or other relative",
+   "pet_care": "Care or food for a pet",
+   "none_right_now": "Nothing right now"
   },
   "question": "What would you like help with today? Pick as many as you want."
  },
@@ -132,6 +139,20 @@
   "question": "In the last 12 months, did the food you bought run out, and you didn't have money to get more? Was that often true, sometimes true, or never true?"
  },
  {
+  "field": "financial_strain",
+  "label": "How hard to pay for basics",
+  "kind": "one",
+  "hint": "How hard it is to pay for basics like food, housing, medical care and heat. Fill only if the client says how hard it is (or that money is fine).",
+  "codes": {
+   "very_hard": "Very hard",
+   "somewhat_hard": "Somewhat hard",
+   "not_hard": "Not hard at all",
+   "declined": "Prefer not to answer"
+  },
+  "question": "How hard is it for you to pay for the very basics like food, housing, medical care, and heating? Would you say it is very hard, somewhat hard, or not hard at all?",
+  "sensitive": true
+ },
+ {
   "field": "housing_status",
   "label": "Where staying now",
   "kind": "one",
@@ -148,16 +169,57 @@
   "sensitive": true
  },
  {
-  "field": "transport_barrier",
-  "label": "Missed a visit for lack of a ride (12 mo)",
+  "field": "rent_late_12mo",
+  "label": "Couldn't pay rent or mortgage on time (12 mo)",
   "kind": "one",
-  "hint": "yes only if a visit or needed trip was missed for lack of a ride.",
+  "codes": {
+   "yes": "Yes",
+   "no": "No",
+   "not_applicable": "Doesn't pay rent or a mortgage",
+   "declined": "Prefer not to answer"
+  },
+  "question": "In the last 12 months, was there a time you could not pay your rent or mortgage on time?"
+ },
+ {
+  "field": "home_problems",
+  "label": "Problems with the home",
+  "kind": "many",
+  "hint": "Problems the client names with the place they live. \"none\" only if they say there are none.",
+  "codes": {
+   "pests": "Pests such as bugs, ants, or mice",
+   "mold": "Mold",
+   "lead": "Lead paint or pipes",
+   "no_heat": "Lack of heat",
+   "stove": "Oven or stove not working",
+   "smoke_alarm": "Smoke detectors missing or not working",
+   "water_leaks": "Water leaks",
+   "none": "None of the above"
+  },
+  "question": "Think about the place you live. Do you have problems with any of the following? Pick all that apply."
+ },
+ {
+  "field": "transport_barrier",
+  "label": "Missed a doctor visit or medicine for lack of a ride (12 mo)",
+  "kind": "one",
+  "hint": "yes only if a doctor visit was missed or medicine was late because there was no ride.",
   "codes": {
    "yes": "Yes",
    "no": "No",
    "declined": "Prefer not to answer"
   },
-  "question": "In the last 12 months, did you miss a doctor visit or other trip you needed because you had no ride?"
+  "question": "In the last 12 months, did you miss a doctor visit or get your medicine late because you had no ride?"
+ },
+ {
+  "field": "transport_barrier_daily",
+  "label": "Missed work, school or errands for lack of a ride (12 mo)",
+  "kind": "one",
+  "hint": "yes only if work, school or a trip for things like groceries was missed because there was no ride.",
+  "codes": {
+   "yes": "Yes",
+   "no": "No",
+   "declined": "Prefer not to answer"
+  },
+  "question": "In the last 12 months, did you miss work, school, or a trip for things you need, like groceries, because you had no ride?"
  },
  {
   "field": "current_benefits",
@@ -359,5 +421,19 @@
    "confidential_address": "Confidential address",
    "women_only_staff": "Women staff"
   }
+ },
+ {
+  "field": "followup_preference",
+  "label": "How the client wants help",
+  "kind": "one",
+  "hint": "How the client wants to get help: someone calls them, a text with next steps, they call places themselves, or they look online.",
+  "codes": {
+   "navigator_call": "Someone calls me",
+   "text": "Text me the next steps",
+   "client_calls": "I'll call the places myself",
+   "self_serve_online": "I'll look online myself",
+   "declined": "Prefer not to answer"
+  },
+  "question": "How would you like to get help with this?"
  }
 ]

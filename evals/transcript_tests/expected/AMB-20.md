@@ -7,12 +7,12 @@
 - Tests: English, military family, postpartum, mood
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-10 of 33 fields have an answer; the rest should be "not stated".
+11 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
 | language | **English** |  |  |  |
-| help_wanted | **childcare, emotional_support** |  | "Child care for a couple of mornings so I can sleep." |  |
+| help_wanted | **childcare, emotional_support** | may also include: social_connection | "Child care for a couple of mornings so I can sleep." |  |
 | pregnancy_status | **postpartum** |  | "She's two months." |  |
 | due_date | not stated |  |  |  |
 | birth_date | **2026-10-04** |  | "She's two months." |  |
@@ -24,8 +24,12 @@
 | income_other_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | **not_hard** | not stated | "Money's fine" |  |
 | housing_status | not stated |  |  |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **other** |  | "Tricare." |  |
 | infant_insurance | not stated | private |  | Baby's coverage isn't discussed; Tricare would be 'private' (Other) on this field. |
@@ -44,6 +48,7 @@
 | transport | not stated |  |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

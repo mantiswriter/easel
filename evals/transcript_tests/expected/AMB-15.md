@@ -7,7 +7,7 @@
 - Tests: English, twins, student, food insecure
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-13 of 33 fields have an answer; the rest should be "not stated".
+13 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -24,8 +24,12 @@
 | income_other_monthly | not stated | 0 |  | Financial aid goes to tuition. |
 | hvs_worried_food | **sometimes** |  | "Sometimes we worry about it." |  |
 | hvs_food_ran_out | **sometimes** | not stated | "We skip meals sometimes at the end of the month." |  |
+| financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **none** |  | "Are you on any benefits?" |  |
 | insurance | **other** | private | "I have the student health plan." |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +48,7 @@
 | transport | not stated |  |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

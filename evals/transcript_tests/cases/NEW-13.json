@@ -6,7 +6,7 @@
   "DV / safety",
   "shelter",
   "TANF",
-  "legal help (no field)"
+  "legal help"
  ],
  "place": "Goldendale (Klickitat)",
  "visit_date": "2026-12-05",
@@ -34,7 +34,8 @@
   "help_wanted": {
    "value": [
     "phone_internet",
-    "housing"
+    "housing",
+    "legal_help"
    ],
    "quote": "A phone he doesn't have the number to."
   },
@@ -116,6 +117,5 @@
    "value": "Klickitat",
    "quote": "the shelter in Goldendale"
   }
- },
- "reviewer_note": "Legal help (protection order) has no help_wanted code."
+ }
 }

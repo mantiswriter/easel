@@ -32,7 +32,10 @@
     "childcare",
     "emotional_support"
    ],
-   "quote": "Child care for a couple of mornings so I can sleep."
+   "quote": "Child care for a couple of mornings so I can sleep.",
+   "optional": [
+    "social_connection"
+   ]
   },
   "pregnancy_status": {
    "value": "postpartum",
@@ -81,6 +84,13 @@
     "perinatal_mental_health"
    ],
    "quote": "Some days I don't get out of bed."
+  },
+  "financial_strain": {
+   "value": "not_hard",
+   "quote": "Money's fine",
+   "accept": [
+    "not stated"
+   ]
   }
  }
 }

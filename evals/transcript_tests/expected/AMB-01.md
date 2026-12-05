@@ -7,7 +7,7 @@
 - Tests: Somali, interpreter, doubled up, large family, women staff
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-16 of 33 fields have an answer; the rest should be "not stated".
+16 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -24,8 +24,12 @@
 | income_other_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated | often |  |  |
 | hvs_food_ran_out | **often** |  | "often the food runs out before the end of the month" |  |
+| financial_strain | not stated |  |  |  |
 | housing_status | **doubled_up** |  | "She lives with her sister's family right now" |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | **no** | not stated | "With the children it is hard but she comes." |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid, snap** |  | "The EBT is not enough with the children." |  |
 | insurance | **medicaid** |  | "You have Apple Health, right?" |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +48,7 @@
 | transport | **public_transit** |  | "She takes the bus." |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | **women_only_staff** |  | "and a woman" |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

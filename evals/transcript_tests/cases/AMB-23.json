@@ -40,7 +40,8 @@
    ],
    "quote": "Food. Rides to the doctor.",
    "optional": [
-    "pregnancy_and_parenting_support"
+    "pregnancy_and_parenting_support",
+    "social_connection"
    ]
   },
   "pregnancy_status": {
@@ -107,6 +108,13 @@
   "transport": {
    "value": "public_transit",
    "quote": "The bus, with two transfers."
+  },
+  "financial_strain": {
+   "value": "not stated",
+   "accept": [
+    "very_hard",
+    "somewhat_hard"
+   ]
   }
  }
 }

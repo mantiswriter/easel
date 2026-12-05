@@ -103,6 +103,17 @@
    "optional": [
     "high_risk_pregnancy"
    ]
+  },
+  "financial_strain": {
+   "value": "not stated",
+   "accept": [
+    "very_hard",
+    "somewhat_hard"
+   ]
+  },
+  "rent_late_12mo": {
+   "value": "yes",
+   "quote": "I'm already behind on rent and the power bill."
   }
  }
 }

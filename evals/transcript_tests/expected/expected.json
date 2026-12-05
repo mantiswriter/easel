@@ -12,21 +12,28 @@
    "field": "help_wanted",
    "label": "Asked for help with",
    "kind": "many",
-   "hint": "Only what the client (or their support person) asks for. Needs you only infer go in the screening fields.",
+   "hint": "Only what the client (or their support person) asks for. Needs you only infer go in the screening fields. none_right_now only if the client says they want nothing, and never with other codes.",
    "codes": {
     "food": "Food",
     "housing": "A safe place to live",
     "health_coverage": "Health insurance",
     "money": "Money for bills",
     "childcare": "Child care",
-    "transportation": "Rides to appointments",
+    "transportation": "Rides (to appointments, work or errands)",
     "baby_supplies": "Diapers and baby supplies",
     "utilities": "Heat or electric bills",
     "phone_internet": "Phone or internet",
     "emotional_support": "Feeling stressed, sad or worried",
     "time_off_work": "Time off work for the baby",
     "pregnancy_and_parenting_support": "Support during pregnancy or with a new baby",
-    "child_health": "My child's health needs"
+    "child_health": "My child's health needs",
+    "home_repair_safety": "Repairs or safety problems at home",
+    "legal_help": "Legal help, like renting or eviction",
+    "employment": "Finding a job or better work",
+    "social_connection": "Feeling lonely or cut off from people",
+    "caregiver_support": "Help caring for a parent, partner or other relative",
+    "pet_care": "Care or food for a pet",
+    "none_right_now": "Nothing right now"
    },
    "question": "What would you like help with today? Pick as many as you want."
   },
@@ -134,6 +141,20 @@
    "question": "In the last 12 months, did the food you bought run out, and you didn't have money to get more? Was that often true, sometimes true, or never true?"
   },
   {
+   "field": "financial_strain",
+   "label": "How hard to pay for basics",
+   "kind": "one",
+   "hint": "How hard it is to pay for basics like food, housing, medical care and heat. Fill only if the client says how hard it is (or that money is fine).",
+   "codes": {
+    "very_hard": "Very hard",
+    "somewhat_hard": "Somewhat hard",
+    "not_hard": "Not hard at all",
+    "declined": "Prefer not to answer"
+   },
+   "question": "How hard is it for you to pay for the very basics like food, housing, medical care, and heating? Would you say it is very hard, somewhat hard, or not hard at all?",
+   "sensitive": true
+  },
+  {
    "field": "housing_status",
    "label": "Where staying now",
    "kind": "one",
@@ -150,16 +171,57 @@
    "sensitive": true
   },
   {
-   "field": "transport_barrier",
-   "label": "Missed a visit for lack of a ride (12 mo)",
+   "field": "rent_late_12mo",
+   "label": "Couldn't pay rent or mortgage on time (12 mo)",
    "kind": "one",
-   "hint": "yes only if a visit or needed trip was missed for lack of a ride.",
+   "codes": {
+    "yes": "Yes",
+    "no": "No",
+    "not_applicable": "Doesn't pay rent or a mortgage",
+    "declined": "Prefer not to answer"
+   },
+   "question": "In the last 12 months, was there a time you could not pay your rent or mortgage on time?"
+  },
+  {
+   "field": "home_problems",
+   "label": "Problems with the home",
+   "kind": "many",
+   "hint": "Problems the client names with the place they live. \"none\" only if they say there are none.",
+   "codes": {
+    "pests": "Pests such as bugs, ants, or mice",
+    "mold": "Mold",
+    "lead": "Lead paint or pipes",
+    "no_heat": "Lack of heat",
+    "stove": "Oven or stove not working",
+    "smoke_alarm": "Smoke detectors missing or not working",
+    "water_leaks": "Water leaks",
+    "none": "None of the above"
+   },
+   "question": "Think about the place you live. Do you have problems with any of the following? Pick all that apply."
+  },
+  {
+   "field": "transport_barrier",
+   "label": "Missed a doctor visit or medicine for lack of a ride (12 mo)",
+   "kind": "one",
+   "hint": "yes only if a doctor visit was missed or medicine was late because there was no ride.",
    "codes": {
     "yes": "Yes",
     "no": "No",
     "declined": "Prefer not to answer"
    },
-   "question": "In the last 12 months, did you miss a doctor visit or other trip you needed because you had no ride?"
+   "question": "In the last 12 months, did you miss a doctor visit or get your medicine late because you had no ride?"
+  },
+  {
+   "field": "transport_barrier_daily",
+   "label": "Missed work, school or errands for lack of a ride (12 mo)",
+   "kind": "one",
+   "hint": "yes only if work, school or a trip for things like groceries was missed because there was no ride.",
+   "codes": {
+    "yes": "Yes",
+    "no": "No",
+    "declined": "Prefer not to answer"
+   },
+   "question": "In the last 12 months, did you miss work, school, or a trip for things you need, like groceries, because you had no ride?"
   },
   {
    "field": "current_benefits",
@@ -361,6 +423,20 @@
     "confidential_address": "Confidential address",
     "women_only_staff": "Women staff"
    }
+  },
+  {
+   "field": "followup_preference",
+   "label": "How the client wants help",
+   "kind": "one",
+   "hint": "How the client wants to get help: someone calls them, a text with next steps, they call places themselves, or they look online.",
+   "codes": {
+    "navigator_call": "Someone calls me",
+    "text": "Text me the next steps",
+    "client_calls": "I'll call the places myself",
+    "self_serve_online": "I'll look online myself",
+    "declined": "Prefer not to answer"
+   },
+   "question": "How would you like to get help with this?"
   }
  ],
  "cases": [
@@ -460,9 +536,18 @@
      "value": "often",
      "quote": "often the food runs out before the end of the month"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "doubled_up",
      "quote": "She lives with her sister's family right now"
+    },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
     },
     "transport_barrier": {
      "value": "no",
@@ -470,6 +555,9 @@
      "accept": [
       "not stated"
      ]
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
     },
     "current_benefits": {
      "value": [
@@ -544,6 +632,9 @@
       "women_only_staff"
      ],
      "quote": "and a woman"
+    },
+    "followup_preference": {
+     "value": "not stated"
     }
    }
   },
@@ -635,10 +726,26 @@
       "sometimes"
      ]
     },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "very_hard",
+      "somewhat_hard"
+     ]
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -713,6 +820,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -797,12 +907,24 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
+     "value": "not stated"
+    },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
      "value": "not stated"
     },
     "transport_barrier": {
      "value": "yes",
      "quote": "I missed my last appointment because the bus didn't come."
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
     },
     "current_benefits": {
      "value": "not stated"
@@ -868,6 +990,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -956,10 +1081,26 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "very_hard",
+      "somewhat_hard"
+     ]
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -1036,6 +1177,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -1121,10 +1265,26 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not_hard",
+     "quote": "We're okay money-wise",
+     "accept": [
+      "not stated"
+     ]
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -1192,6 +1352,9 @@
      ]
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -1278,10 +1441,22 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -1348,6 +1523,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -1437,10 +1615,22 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -1512,6 +1702,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -1608,7 +1801,16 @@
      "value": "often",
      "quote": "She says it often runs out in the third week."
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
+     "value": "not stated"
+    },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
      "value": "not stated"
     },
     "transport_barrier": {
@@ -1617,6 +1819,9 @@
       "yes"
      ],
      "note": "'Sometimes she has no ride' but no missed visit is mentioned."
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
     },
     "current_benefits": {
      "value": [
@@ -1692,6 +1897,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -1773,13 +1981,25 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated",
      "accept": [
       "stable"
      ]
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -1842,6 +2062,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -1927,11 +2150,27 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "very_hard",
+      "somewhat_hard"
+     ]
+    },
     "housing_status": {
      "value": "hotel_motel",
      "quote": "We're at a motel on Aurora"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -2010,6 +2249,9 @@
      "accept": [
       "not stated"
      ]
+    },
+    "followup_preference": {
+     "value": "not stated"
     }
    }
   },
@@ -2105,10 +2347,22 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -2180,6 +2434,9 @@
     },
     "safety": {
      "value": "not stated"
+    },
+    "followup_preference": {
+     "value": "not stated"
     }
    }
   },
@@ -2220,7 +2477,10 @@
       "food",
       "emotional_support"
      ],
-     "quote": "A ride to these appointments. Food."
+     "quote": "A ride to these appointments. Food.",
+     "optional": [
+      "social_connection"
+     ]
     },
     "pregnancy_status": {
      "value": "pregnant",
@@ -2270,6 +2530,9 @@
      "value": "sometimes",
      "quote": "Sometimes it runs out."
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "stable",
      "quote": "I rent a room in a house.",
@@ -2277,12 +2540,21 @@
       "doubled_up"
      ]
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
      "value": "not stated",
      "accept": [
       "yes"
      ],
      "note": "'I almost didn't make it' is not a missed visit."
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
     },
     "current_benefits": {
      "value": [
@@ -2348,6 +2620,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -2425,13 +2700,28 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "not_hard"
+     ]
+    },
     "housing_status": {
      "value": "not stated",
      "accept": [
       "stable"
      ]
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -2495,6 +2785,9 @@
     },
     "safety": {
      "value": "not stated"
+    },
+    "followup_preference": {
+     "value": "not stated"
     }
    }
   },
@@ -2532,7 +2825,9 @@
      ],
      "quote": "Talking to someone.",
      "optional": [
-      "money"
+      "legal_help",
+      "money",
+      "social_connection"
      ]
     },
     "pregnancy_status": {
@@ -2578,11 +2873,28 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "very_hard",
+      "somewhat_hard"
+     ]
+    },
     "housing_status": {
      "value": "at_risk",
      "quote": "I'm behind on rent, they gave me a notice."
     },
+    "rent_late_12mo": {
+     "value": "yes",
+     "quote": "I'm behind on rent, they gave me a notice."
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -2651,6 +2963,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -2739,10 +3054,22 @@
       "not stated"
      ]
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -2810,6 +3137,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -2901,7 +3231,16 @@
      "value": "sometimes",
      "quote": "Sometimes it runs out before the end of the month."
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
+     "value": "not stated"
+    },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
      "value": "not stated"
     },
     "transport_barrier": {
@@ -2909,6 +3248,9 @@
      "accept": [
       "yes"
      ]
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
     },
     "current_benefits": {
      "value": [
@@ -2980,6 +3322,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -3065,10 +3410,22 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -3135,6 +3492,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -3221,10 +3581,26 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not_hard",
+     "quote": "Money is fine.",
+     "accept": [
+      "not stated"
+     ]
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -3285,6 +3661,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -3368,13 +3747,25 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated",
      "accept": [
       "stable"
      ]
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -3437,6 +3828,9 @@
     },
     "safety": {
      "value": "not stated"
+    },
+    "followup_preference": {
+     "value": "not stated"
     }
    }
   },
@@ -3472,7 +3866,10 @@
       "childcare",
       "emotional_support"
      ],
-     "quote": "Child care for a couple of mornings so I can sleep."
+     "quote": "Child care for a couple of mornings so I can sleep.",
+     "optional": [
+      "social_connection"
+     ]
     },
     "pregnancy_status": {
      "value": "postpartum",
@@ -3519,10 +3916,26 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not_hard",
+     "quote": "Money's fine",
+     "accept": [
+      "not stated"
+     ]
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -3586,6 +3999,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -3670,11 +4086,28 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "very_hard",
+      "somewhat_hard"
+     ]
+    },
     "housing_status": {
      "value": "at_risk",
      "quote": "Landlord gave us 14 days."
     },
+    "rent_late_12mo": {
+     "value": "yes",
+     "quote": "I'm already behind on rent and the power bill."
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -3749,6 +4182,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -3837,10 +4273,22 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -3900,6 +4348,12 @@
     },
     "safety": {
      "value": "not stated"
+    },
+    "followup_preference": {
+     "value": "not stated",
+     "accept": [
+      "text"
+     ]
     }
    }
   },
@@ -3943,7 +4397,8 @@
      ],
      "quote": "Food. Rides to the doctor.",
      "optional": [
-      "pregnancy_and_parenting_support"
+      "pregnancy_and_parenting_support",
+      "social_connection"
      ]
     },
     "pregnancy_status": {
@@ -3993,7 +4448,20 @@
      "value": "often",
      "quote": "Food is often not enough."
     },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "very_hard",
+      "somewhat_hard"
+     ]
+    },
     "housing_status": {
+     "value": "not stated"
+    },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
      "value": "not stated"
     },
     "transport_barrier": {
@@ -4003,6 +4471,9 @@
       "not stated"
      ],
      "note": "Missed visits are blamed on sick kids, not rides."
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
     },
     "current_benefits": {
      "value": [
@@ -4063,6 +4534,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -4150,10 +4624,26 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "very_hard",
+      "somewhat_hard"
+     ]
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -4217,6 +4707,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -4305,6 +4798,9 @@
      "value": "often",
      "quote": "I run out all the time."
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "no_steady_place",
      "quote": "My car, mostly, by the stadiums.",
@@ -4312,7 +4808,16 @@
       "doubled_up"
      ]
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -4375,6 +4880,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -4464,7 +4972,16 @@
      "value": "sometimes",
      "quote": "Sometimes the food runs out."
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
+     "value": "not stated"
+    },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
      "value": "not stated"
     },
     "transport_barrier": {
@@ -4472,6 +4989,9 @@
      "accept": [
       "yes"
      ]
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
     },
     "current_benefits": {
      "value": "not stated"
@@ -4538,6 +5058,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -4642,13 +5165,31 @@
      "value": "sometimes",
      "quote": "sometimes the food runs out before payday"
     },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "very_hard",
+      "somewhat_hard"
+     ],
+     "note": "Strain is clear (rent behind, worries about money) but she isn't asked how hard."
+    },
     "housing_status": {
      "value": "at_risk",
      "quote": "they are one month behind. The landlord sent a letter."
     },
+    "rent_late_12mo": {
+     "value": "yes",
+     "quote": "they are one month behind"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
      "value": "yes",
      "quote": "She missed the appointment last month because the bus didn't come"
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
     },
     "current_benefits": {
      "value": "not stated"
@@ -4712,6 +5253,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -4807,6 +5351,9 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated",
      "accept": [
@@ -4815,7 +5362,16 @@
      ],
      "note": "Lives in the abuser's apartment; no housing category is stated."
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -4897,6 +5453,9 @@
      "accept": [
       "not stated"
      ]
+    },
+    "followup_preference": {
+     "value": "not stated"
     }
    }
   },
@@ -4981,6 +5540,13 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "very_hard",
+      "somewhat_hard"
+     ]
+    },
     "housing_status": {
      "value": "stable",
      "quote": "Our apartment in Clarkston is accessible",
@@ -4988,9 +5554,18 @@
       "not stated"
      ]
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
      "value": "yes",
      "quote": "Last month they never showed and I had to cancel"
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
     },
     "current_benefits": {
      "value": [
@@ -5067,6 +5642,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -5170,10 +5748,22 @@
       "not stated"
      ]
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -5243,6 +5833,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -5334,10 +5927,26 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "very_hard",
+      "somewhat_hard"
+     ]
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -5403,6 +6012,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -5490,10 +6102,22 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -5563,6 +6187,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -5655,11 +6282,23 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "stable",
      "quote": "We have an apartment in Ellensburg. It's fine."
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -5725,6 +6364,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -5814,6 +6456,9 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "doubled_up",
      "quote": "We're in a trailer behind my aunt's place",
@@ -5821,7 +6466,16 @@
       "at_risk"
      ]
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -5887,6 +6541,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -5958,10 +6615,22 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -6016,6 +6685,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -6114,10 +6786,22 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -6190,6 +6874,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -6283,6 +6970,9 @@
       "sometimes"
      ]
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "stable",
      "quote": "My apartment is Section 8.",
@@ -6290,9 +6980,18 @@
       "not stated"
      ]
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
      "value": "yes",
      "quote": "Twice I couldn't get a ride and missed appointments."
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
     },
     "current_benefits": {
      "value": [
@@ -6359,6 +7058,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -6452,11 +7154,23 @@
      "value": "sometimes",
      "quote": "Sometimes the food ran out"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "doubled_up",
      "quote": "in a house with two other families"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -6523,6 +7237,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -6615,10 +7332,22 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -6691,6 +7420,9 @@
     },
     "safety": {
      "value": "not stated"
+    },
+    "followup_preference": {
+     "value": "not stated"
     }
    }
   },
@@ -6702,7 +7434,7 @@
     "DV / safety",
     "shelter",
     "TANF",
-    "legal help (no field)"
+    "legal help"
    ],
    "place": "Goldendale (Klickitat)",
    "visit_date": "2026-12-05",
@@ -6729,7 +7461,8 @@
     "help_wanted": {
      "value": [
       "phone_internet",
-      "housing"
+      "housing",
+      "legal_help"
      ],
      "quote": "A phone he doesn't have the number to."
     },
@@ -6778,11 +7511,23 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "shelter",
      "quote": "you're staying at the shelter in Goldendale"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -6861,6 +7606,9 @@
      "accept": [
       "not stated"
      ]
+    },
+    "followup_preference": {
+     "value": "not stated"
     }
    }
   },
@@ -6946,10 +7694,22 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "not stated"
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -7010,6 +7770,9 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }
@@ -7106,10 +7869,33 @@
     "hvs_food_ran_out": {
      "value": "not stated"
     },
+    "financial_strain": {
+     "value": "somewhat_hard",
+     "quote": "Tight.",
+     "accept": [
+      "very_hard",
+      "not stated"
+     ]
+    },
     "housing_status": {
      "value": "not stated"
     },
+    "rent_late_12mo": {
+     "value": "not stated"
+    },
+    "home_problems": {
+     "value": "not stated",
+     "accept": [
+      [
+       "no_heat"
+      ]
+     ],
+     "note": "Behind on propane and getting cold; heat itself isn't said to be out."
+    },
     "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
      "value": "not stated"
     },
     "current_benefits": {
@@ -7178,6 +7964,944 @@
      "value": "not stated"
     },
     "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
+     "value": "not stated"
+    }
+   }
+  },
+  {
+   "id": "NEW-16",
+   "title": "Caring for her mother with dementia, isolated",
+   "tests": [
+    "English",
+    "caregiving",
+    "social isolation",
+    "financial strain",
+    "no rent",
+    "follow-up by call"
+   ],
+   "place": "Davenport (Lincoln)",
+   "visit_date": "2026-12-05",
+   "transcript": [
+    "C: Hi Dana. You're 22 weeks today. How are you holding up?",
+    "P: Honestly, I'm exhausted. I had to cancel my last appointment because I couldn't leave my mom alone.",
+    "C: Tell me about your mom.",
+    "P: She has dementia. It's gotten a lot worse this year. She wanders at night, so I don't really sleep. I quit driving the school bus in August to take care of her.",
+    "C: That's a lot to carry, especially pregnant. Who else is at home?",
+    "P: Just my son. He's 13. He helps when he can, but he's a kid.",
+    "C: How are you managing for money?",
+    "P: Mom's Social Security, about 1,100. That's all we have right now. It's the three of us on that.",
+    "C: How hard is it to cover the basics, like food and heat?",
+    "P: Somewhat hard, I'd say. The house is paid off, it was my mom's, so at least there's no rent.",
+    "C: Are you on Apple Health?",
+    "P: Yes, I signed up when I quit.",
+    "C: Who do you talk to about all this?",
+    "P: Nobody, really. We're out past Davenport, I don't see anyone. I feel pretty cut off.",
+    "C: What would help the most?",
+    "P: Someone to stay with Mom a few hours a week so I can come to these visits and sleep. And honestly, other people to talk to.",
+    "C: We'll look for respite care and a caregiver group. How would you like us to follow up?",
+    "P: Can someone just call me? I can't sit on hold with her."
+   ],
+   "expected": {
+    "language": {
+     "value": "English"
+    },
+    "help_wanted": {
+     "value": [
+      "caregiver_support",
+      "social_connection"
+     ],
+     "quote": "Someone to stay with Mom a few hours a week",
+     "optional": [
+      "emotional_support"
+     ]
+    },
+    "pregnancy_status": {
+     "value": "pregnant",
+     "quote": "You're 22 weeks today."
+    },
+    "due_date": {
+     "value": "2027-04-10",
+     "quote": "You're 22 weeks today."
+    },
+    "birth_date": {
+     "value": "not stated"
+    },
+    "pregnancy_end_date": {
+     "value": "not stated"
+    },
+    "expected_babies": {
+     "value": "not stated"
+    },
+    "adults_in_household": {
+     "value": 2,
+     "quote": "It's the three of us on that."
+    },
+    "children_ages": {
+     "value": [
+      13
+     ],
+     "quote": "He's 13."
+    },
+    "income_earned_monthly": {
+     "value": 0,
+     "quote": "That's all we have right now.",
+     "accept": [
+      "not stated"
+     ]
+    },
+    "income_other_monthly": {
+     "value": 1100,
+     "quote": "Mom's Social Security, about 1,100."
+    },
+    "hvs_worried_food": {
+     "value": "not stated"
+    },
+    "hvs_food_ran_out": {
+     "value": "not stated"
+    },
+    "financial_strain": {
+     "value": "somewhat_hard",
+     "quote": "Somewhat hard, I'd say."
+    },
+    "housing_status": {
+     "value": "not stated"
+    },
+    "rent_late_12mo": {
+     "value": "not_applicable",
+     "quote": "so at least there's no rent",
+     "accept": [
+      "not stated"
+     ]
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
+    "transport_barrier": {
+     "value": "not stated",
+     "note": "She missed a visit because she couldn't leave her mother, not for lack of a ride."
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
+    },
+    "current_benefits": {
+     "value": [
+      "medicaid"
+     ],
+     "quote": "Yes, I signed up when I quit.",
+     "accept": [
+      "not stated"
+     ]
+    },
+    "insurance": {
+     "value": "medicaid",
+     "quote": "Yes, I signed up when I quit."
+    },
+    "infant_insurance": {
+     "value": "not stated"
+    },
+    "employment": {
+     "value": "not_working",
+     "quote": "I quit driving the school bus in August"
+    },
+    "hours_worked_last_12mo": {
+     "value": "not stated"
+    },
+    "pfml_self_employed_opt_in": {
+     "value": "not stated"
+    },
+    "child_special_health_needs": {
+     "value": "not stated"
+    },
+    "breastfeeding": {
+     "value": "not stated"
+    },
+    "first_pregnancy": {
+     "value": "no",
+     "quote": "Just my son."
+    },
+    "risk_factors": {
+     "value": "not stated"
+    },
+    "age": {
+     "value": "not stated"
+    },
+    "minor_lives_with_parents": {
+     "value": "not stated"
+    },
+    "immigration_status": {
+     "value": "not stated"
+    },
+    "zip": {
+     "value": "not stated"
+    },
+    "county": {
+     "value": "Lincoln",
+     "quote": "We're out past Davenport"
+    },
+    "transport": {
+     "value": "not stated"
+    },
+    "lgbtq_affirming": {
+     "value": "not stated"
+    },
+    "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
+     "value": "navigator_call",
+     "quote": "Can someone just call me?"
+    }
+   }
+  },
+  {
+   "id": "NEW-17",
+   "title": "Mold, mice, broken heater and a dead smoke alarm",
+   "tests": [
+    "English",
+    "home problems",
+    "rent late",
+    "legal help",
+    "follow-up by text",
+    "postpartum"
+   ],
+   "place": "Stevenson (Skamania)",
+   "visit_date": "2026-12-05",
+   "transcript": [
+    "C: How's the baby's breathing? You said last time he was wheezing.",
+    "P: Still wheezy at night. I think it's the apartment in Stevenson. There's black mold in the bathroom and it's coming through the wall in his room.",
+    "C: Have you told the landlord?",
+    "P: Three times. He says it's from us showering. We also have mice, I hear them in the kitchen every night. And the heater in the bedroom broke in October.",
+    "C: How are you keeping warm?",
+    "P: Space heaters. And I turn the oven on sometimes, I know I shouldn't.",
+    "C: Please don't use the oven for heat, it's not safe. Do you have a working smoke alarm?",
+    "P: It beeps. The battery's dead and I can't reach it, the ceiling's too high.",
+    "C: We'll get you one. How old is he now, five weeks?",
+    "P: Five weeks Tuesday.",
+    "C: Who's at home?",
+    "P: My boyfriend, me, the baby, and my daughter, she's 2. He works at the lumber yard, about 3,000 a month.",
+    "C: Have you been behind on rent?",
+    "P: We were late twice this year, after the electric bill with the space heaters.",
+    "C: Are you still nursing?",
+    "P: Yes.",
+    "C: What do you want help with?",
+    "P: Getting the landlord to fix it, or getting out of there. I don't know my rights. And somewhere safe for the baby to sleep.",
+    "C: Okay. Best way to reach you?",
+    "P: Text me. I can't always pick up with two little ones."
+   ],
+   "expected": {
+    "language": {
+     "value": "English"
+    },
+    "help_wanted": {
+     "value": [
+      "home_repair_safety",
+      "legal_help"
+     ],
+     "quote": "Getting the landlord to fix it",
+     "optional": [
+      "housing",
+      "baby_supplies"
+     ]
+    },
+    "pregnancy_status": {
+     "value": "postpartum",
+     "quote": "Five weeks Tuesday."
+    },
+    "due_date": {
+     "value": "not stated"
+    },
+    "birth_date": {
+     "value": "2026-10-31",
+     "quote": "Five weeks Tuesday."
+    },
+    "pregnancy_end_date": {
+     "value": "not stated"
+    },
+    "expected_babies": {
+     "value": "not stated"
+    },
+    "adults_in_household": {
+     "value": 2,
+     "quote": "My boyfriend, me, the baby, and my daughter"
+    },
+    "children_ages": {
+     "value": [
+      0,
+      2
+     ],
+     "quote": "she's 2"
+    },
+    "income_earned_monthly": {
+     "value": 3000,
+     "quote": "about 3,000 a month"
+    },
+    "income_other_monthly": {
+     "value": "not stated"
+    },
+    "hvs_worried_food": {
+     "value": "not stated"
+    },
+    "hvs_food_ran_out": {
+     "value": "not stated"
+    },
+    "financial_strain": {
+     "value": "not stated",
+     "accept": [
+      "very_hard",
+      "somewhat_hard"
+     ]
+    },
+    "housing_status": {
+     "value": "not stated",
+     "accept": [
+      "stable",
+      "at_risk"
+     ]
+    },
+    "rent_late_12mo": {
+     "value": "yes",
+     "quote": "We were late twice this year"
+    },
+    "home_problems": {
+     "value": [
+      "mold",
+      "pests",
+      "no_heat",
+      "smoke_alarm"
+     ],
+     "quote": "There's black mold in the bathroom",
+     "note": "The oven works; using it for heat is not a stove problem."
+    },
+    "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
+    },
+    "current_benefits": {
+     "value": "not stated"
+    },
+    "insurance": {
+     "value": "not stated"
+    },
+    "infant_insurance": {
+     "value": "not stated"
+    },
+    "employment": {
+     "value": "not stated"
+    },
+    "hours_worked_last_12mo": {
+     "value": "not stated"
+    },
+    "pfml_self_employed_opt_in": {
+     "value": "not stated"
+    },
+    "child_special_health_needs": {
+     "value": "not stated",
+     "accept": [
+      "yes"
+     ],
+     "note": "Wheezing, but no diagnosis or ongoing need is stated."
+    },
+    "breastfeeding": {
+     "value": "yes",
+     "quote": "Are you still nursing?"
+    },
+    "first_pregnancy": {
+     "value": "no",
+     "quote": "my daughter, she's 2"
+    },
+    "risk_factors": {
+     "value": "not stated"
+    },
+    "age": {
+     "value": "not stated"
+    },
+    "minor_lives_with_parents": {
+     "value": "not stated"
+    },
+    "immigration_status": {
+     "value": "not stated"
+    },
+    "zip": {
+     "value": "not stated"
+    },
+    "county": {
+     "value": "Skamania",
+     "quote": "the apartment in Stevenson"
+    },
+    "transport": {
+     "value": "not stated"
+    },
+    "lgbtq_affirming": {
+     "value": "not stated"
+    },
+    "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
+     "value": "text",
+     "quote": "Text me."
+    }
+   }
+  },
+  {
+   "id": "NEW-18",
+   "title": "Lost her job after her car died, needs dog food",
+   "tests": [
+    "English",
+    "no ride to work",
+    "job loss",
+    "financial strain",
+    "pet care",
+    "calls places herself"
+   ],
+   "place": "Friday Harbor (San Juan)",
+   "visit_date": "2026-12-05",
+   "transcript": [
+    "C: How's Theo? Four months already.",
+    "P: He's great. Rolling over. Me, not so great.",
+    "C: What's going on?",
+    "P: My car died in September and there's no bus out where I live on San Juan Island. I missed three shifts at the restaurant because I couldn't get a ride in, and they let me go.",
+    "C: I'm sorry. How did you get here today?",
+    "P: A neighbor dropped me in town. I'll walk back.",
+    "C: Who's at home with you?",
+    "P: Just me and Theo. And my dog.",
+    "C: How are you paying for things right now?",
+    "P: I applied for unemployment, I haven't heard anything. I'm putting groceries on a credit card.",
+    "C: How hard is it to pay for the basics right now?",
+    "P: Very hard. Rent's due next week and I don't have it.",
+    "C: Are you and Theo on Apple Health?",
+    "P: Yes, both of us.",
+    "C: Is he on formula or breastfed?",
+    "P: Formula.",
+    "C: What would help most?",
+    "P: A job I can get to. Help fixing the car, or some way to get around. And honestly, food for my dog, I've been feeding her rice.",
+    "C: I can give you a list of places. Do you want us to call them for you?",
+    "P: No, just give me the numbers. I'd rather call them myself."
+   ],
+   "expected": {
+    "language": {
+     "value": "English"
+    },
+    "help_wanted": {
+     "value": [
+      "employment",
+      "transportation",
+      "pet_care"
+     ],
+     "quote": "A job I can get to.",
+     "optional": [
+      "food"
+     ]
+    },
+    "pregnancy_status": {
+     "value": "postpartum",
+     "quote": "Four months already."
+    },
+    "due_date": {
+     "value": "not stated"
+    },
+    "birth_date": {
+     "value": "2026-08-05",
+     "quote": "Four months already.",
+     "tolerance_days": 16
+    },
+    "pregnancy_end_date": {
+     "value": "not stated"
+    },
+    "expected_babies": {
+     "value": "not stated"
+    },
+    "adults_in_household": {
+     "value": 1,
+     "quote": "Just me and Theo."
+    },
+    "children_ages": {
+     "value": [
+      0
+     ],
+     "quote": "Just me and Theo."
+    },
+    "income_earned_monthly": {
+     "value": 0,
+     "quote": "they let me go"
+    },
+    "income_other_monthly": {
+     "value": "not stated",
+     "accept": [
+      0
+     ],
+     "note": "Unemployment applied for, nothing received."
+    },
+    "hvs_worried_food": {
+     "value": "not stated"
+    },
+    "hvs_food_ran_out": {
+     "value": "not stated"
+    },
+    "financial_strain": {
+     "value": "very_hard",
+     "quote": "Very hard."
+    },
+    "housing_status": {
+     "value": "not stated"
+    },
+    "rent_late_12mo": {
+     "value": "not stated",
+     "note": "Rent is due next week; she hasn't been late yet."
+    },
+    "home_problems": {
+     "value": "not stated"
+    },
+    "transport_barrier": {
+     "value": "not stated",
+     "accept": [
+      "no"
+     ]
+    },
+    "transport_barrier_daily": {
+     "value": "yes",
+     "quote": "I missed three shifts at the restaurant because I couldn't get a ride in"
+    },
+    "current_benefits": {
+     "value": [
+      "medicaid"
+     ],
+     "quote": "Yes, both of us.",
+     "accept": [
+      "not stated"
+     ]
+    },
+    "insurance": {
+     "value": "medicaid",
+     "quote": "Yes, both of us."
+    },
+    "infant_insurance": {
+     "value": "medicaid",
+     "quote": "Yes, both of us."
+    },
+    "employment": {
+     "value": "not_working",
+     "quote": "they let me go"
+    },
+    "hours_worked_last_12mo": {
+     "value": "not stated"
+    },
+    "pfml_self_employed_opt_in": {
+     "value": "not stated"
+    },
+    "child_special_health_needs": {
+     "value": "not stated"
+    },
+    "breastfeeding": {
+     "value": "no",
+     "quote": "Formula."
+    },
+    "first_pregnancy": {
+     "value": "not stated"
+    },
+    "risk_factors": {
+     "value": "not stated"
+    },
+    "age": {
+     "value": "not stated"
+    },
+    "minor_lives_with_parents": {
+     "value": "not stated"
+    },
+    "immigration_status": {
+     "value": "not stated"
+    },
+    "zip": {
+     "value": "not stated"
+    },
+    "county": {
+     "value": "San Juan",
+     "quote": "on San Juan Island"
+    },
+    "transport": {
+     "value": "not stated",
+     "accept": [
+      "none",
+      "rideshare"
+     ]
+    },
+    "lgbtq_affirming": {
+     "value": "not stated"
+    },
+    "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
+     "value": "client_calls",
+     "quote": "I'd rather call them myself."
+    }
+   }
+  },
+  {
+   "id": "NEW-19",
+   "title": "Screener answered in full: nothing needed right now",
+   "tests": [
+    "English",
+    "no needs",
+    "every screening answer is no or none",
+    "looks online"
+   ],
+   "place": "Republic (Ferry)",
+   "visit_date": "2026-12-05",
+   "transcript": [
+    "C: Congratulations. You're 9 weeks today. Our clinic asks everyone a few quick questions about needs, is that okay?",
+    "P: Sure.",
+    "C: Is there anything you'd like help with right now? Food, housing, bills, anything like that?",
+    "P: No, nothing right now. We're doing okay.",
+    "C: How hard is it to pay for basics like food, housing, medical care and heat?",
+    "P: Not hard at all.",
+    "C: In the last year, was there a time you couldn't pay rent or your mortgage on time?",
+    "P: No.",
+    "C: Any problems at home, like mold, pests, leaks, no heat, or a smoke alarm that doesn't work?",
+    "P: No, none of that. My husband would fix it anyway.",
+    "C: In the last year, have you missed a doctor visit, or work, because you didn't have a ride?",
+    "P: No. We have two cars.",
+    "C: Who's at home?",
+    "P: Just my husband and me. This is our first.",
+    "C: And work?",
+    "P: I teach third grade here in Republic, full time. He's with the Forest Service.",
+    "C: Insurance through the school?",
+    "P: Yes, through the district. We're both on it.",
+    "C: Great. If anything comes up, how would you like to get help?",
+    "P: I'd just look online, probably."
+   ],
+   "expected": {
+    "language": {
+     "value": "English"
+    },
+    "help_wanted": {
+     "value": [
+      "none_right_now"
+     ],
+     "quote": "No, nothing right now."
+    },
+    "pregnancy_status": {
+     "value": "pregnant",
+     "quote": "You're 9 weeks today."
+    },
+    "due_date": {
+     "value": "2027-07-10",
+     "quote": "You're 9 weeks today."
+    },
+    "birth_date": {
+     "value": "not stated"
+    },
+    "pregnancy_end_date": {
+     "value": "not stated"
+    },
+    "expected_babies": {
+     "value": "not stated"
+    },
+    "adults_in_household": {
+     "value": 2,
+     "quote": "Just my husband and me."
+    },
+    "children_ages": {
+     "value": "none",
+     "quote": "This is our first.",
+     "accept": [
+      "not stated"
+     ]
+    },
+    "income_earned_monthly": {
+     "value": "not stated"
+    },
+    "income_other_monthly": {
+     "value": "not stated"
+    },
+    "hvs_worried_food": {
+     "value": "not stated"
+    },
+    "hvs_food_ran_out": {
+     "value": "not stated"
+    },
+    "financial_strain": {
+     "value": "not_hard",
+     "quote": "Not hard at all."
+    },
+    "housing_status": {
+     "value": "not stated",
+     "accept": [
+      "stable"
+     ]
+    },
+    "rent_late_12mo": {
+     "value": "no",
+     "quote": "In the last year, was there a time you couldn't pay rent"
+    },
+    "home_problems": {
+     "value": [
+      "none"
+     ],
+     "quote": "No, none of that."
+    },
+    "transport_barrier": {
+     "value": "no",
+     "quote": "No. We have two cars."
+    },
+    "transport_barrier_daily": {
+     "value": "no",
+     "quote": "No. We have two cars."
+    },
+    "current_benefits": {
+     "value": "not stated"
+    },
+    "insurance": {
+     "value": "private",
+     "quote": "Yes, through the district."
+    },
+    "infant_insurance": {
+     "value": "not stated"
+    },
+    "employment": {
+     "value": "full_time",
+     "quote": "I teach third grade here in Republic, full time."
+    },
+    "hours_worked_last_12mo": {
+     "value": "not stated"
+    },
+    "pfml_self_employed_opt_in": {
+     "value": "not stated"
+    },
+    "child_special_health_needs": {
+     "value": "not stated"
+    },
+    "breastfeeding": {
+     "value": "not stated"
+    },
+    "first_pregnancy": {
+     "value": "yes",
+     "quote": "This is our first."
+    },
+    "risk_factors": {
+     "value": "not stated"
+    },
+    "age": {
+     "value": "not stated"
+    },
+    "minor_lives_with_parents": {
+     "value": "not stated"
+    },
+    "immigration_status": {
+     "value": "not stated"
+    },
+    "zip": {
+     "value": "not stated"
+    },
+    "county": {
+     "value": "Ferry",
+     "quote": "here in Republic"
+    },
+    "transport": {
+     "value": "car",
+     "quote": "We have two cars."
+    },
+    "lgbtq_affirming": {
+     "value": "not stated"
+    },
+    "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
+     "value": "self_serve_online",
+     "quote": "I'd just look online, probably."
+    }
+   }
+  },
+  {
+   "id": "NEW-20",
+   "title": "Caring for husband after a stroke, lead in the water, declines money questions",
+   "tests": [
+    "English",
+    "caregiving",
+    "lead",
+    "declined answers",
+    "formula water"
+   ],
+   "place": "Pomeroy (Garfield)",
+   "visit_date": "2026-12-05",
+   "transcript": [
+    "C: How's Ruby doing? Three months now.",
+    "P: She's good. She's on formula. That's actually one of my questions.",
+    "C: Go ahead.",
+    "P: Our house in Pomeroy is from the 1920s. The water test the county did came back with lead. I've been using bottled water for her bottles, but it's expensive.",
+    "C: Good call on the bottled water. Keep doing that. How are things at home otherwise?",
+    "P: Hard. My husband had a stroke in August. He can't use his right hand and he can't drive yet. I do everything for him now, plus the baby and my stepson. He's 10.",
+    "C: That's a lot. Are you working?",
+    "P: I do bookkeeping from home, about 20 hours a week.",
+    "C: How are you doing for money? How hard is it to pay for the basics?",
+    "P: I'd rather not get into money today.",
+    "C: That's fine. Any trouble paying rent or the mortgage this year?",
+    "P: I'd rather not say.",
+    "C: Okay. Insurance?",
+    "P: We're all on Apple Health now.",
+    "C: What would help most?",
+    "P: Someone who can help with him, like a home aide, even a few hours. And getting the pipes fixed."
+   ],
+   "expected": {
+    "language": {
+     "value": "English"
+    },
+    "help_wanted": {
+     "value": [
+      "caregiver_support",
+      "home_repair_safety"
+     ],
+     "quote": "Someone who can help with him, like a home aide",
+     "optional": [
+      "baby_supplies"
+     ]
+    },
+    "pregnancy_status": {
+     "value": "postpartum",
+     "quote": "Three months now."
+    },
+    "due_date": {
+     "value": "not stated"
+    },
+    "birth_date": {
+     "value": "2026-09-05",
+     "quote": "Three months now.",
+     "tolerance_days": 16
+    },
+    "pregnancy_end_date": {
+     "value": "not stated"
+    },
+    "expected_babies": {
+     "value": "not stated"
+    },
+    "adults_in_household": {
+     "value": 2,
+     "quote": "My husband had a stroke in August."
+    },
+    "children_ages": {
+     "value": [
+      0,
+      10
+     ],
+     "quote": "He's 10."
+    },
+    "income_earned_monthly": {
+     "value": "not stated",
+     "accept": [
+      "declined"
+     ],
+     "note": "She declined money questions in general."
+    },
+    "income_other_monthly": {
+     "value": "not stated",
+     "accept": [
+      "declined"
+     ]
+    },
+    "hvs_worried_food": {
+     "value": "not stated"
+    },
+    "hvs_food_ran_out": {
+     "value": "not stated"
+    },
+    "financial_strain": {
+     "value": "declined",
+     "quote": "I'd rather not get into money today."
+    },
+    "housing_status": {
+     "value": "not stated"
+    },
+    "rent_late_12mo": {
+     "value": "declined",
+     "quote": "I'd rather not say."
+    },
+    "home_problems": {
+     "value": [
+      "lead"
+     ],
+     "quote": "The water test the county did came back with lead."
+    },
+    "transport_barrier": {
+     "value": "not stated"
+    },
+    "transport_barrier_daily": {
+     "value": "not stated"
+    },
+    "current_benefits": {
+     "value": [
+      "medicaid"
+     ],
+     "quote": "We're all on Apple Health now.",
+     "accept": [
+      "not stated"
+     ]
+    },
+    "insurance": {
+     "value": "medicaid",
+     "quote": "We're all on Apple Health now."
+    },
+    "infant_insurance": {
+     "value": "medicaid",
+     "quote": "We're all on Apple Health now."
+    },
+    "employment": {
+     "value": "part_time",
+     "quote": "about 20 hours a week"
+    },
+    "hours_worked_last_12mo": {
+     "value": "not stated",
+     "accept": [
+      1040
+     ]
+    },
+    "pfml_self_employed_opt_in": {
+     "value": "not stated"
+    },
+    "child_special_health_needs": {
+     "value": "not stated"
+    },
+    "breastfeeding": {
+     "value": "no",
+     "quote": "She's on formula."
+    },
+    "first_pregnancy": {
+     "value": "not stated"
+    },
+    "risk_factors": {
+     "value": "not stated"
+    },
+    "age": {
+     "value": "not stated"
+    },
+    "minor_lives_with_parents": {
+     "value": "not stated"
+    },
+    "immigration_status": {
+     "value": "not stated"
+    },
+    "zip": {
+     "value": "not stated"
+    },
+    "county": {
+     "value": "Garfield",
+     "quote": "Our house in Pomeroy"
+    },
+    "transport": {
+     "value": "not stated"
+    },
+    "lgbtq_affirming": {
+     "value": "not stated"
+    },
+    "safety": {
+     "value": "not stated"
+    },
+    "followup_preference": {
      "value": "not stated"
     }
    }

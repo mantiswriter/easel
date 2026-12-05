@@ -7,7 +7,7 @@
 - Tests: English, no steady place, substance use, first pregnancy
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-10 of 33 fields have an answer; the rest should be "not stated".
+10 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -24,8 +24,12 @@
 | income_other_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated | often |  |  |
 | hvs_food_ran_out | **often** |  | "I run out all the time." |  |
+| financial_strain | not stated |  |  |  |
 | housing_status | **no_steady_place** | doubled_up | "My car, mostly, by the stadiums." |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **not_sure** |  | "I think it lapsed. I'm not sure." |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +48,7 @@
 | transport | not stated | car |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

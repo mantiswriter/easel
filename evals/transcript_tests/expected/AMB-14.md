@@ -7,12 +7,12 @@
 - Tests: English, pregnancy ended, eviction notice, other income
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-10 of 33 fields have an answer; the rest should be "not stated".
+11 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
 | language | **English** |  |  |  |
-| help_wanted | **emotional_support, housing** | may also include: money | "Talking to someone." |  |
+| help_wanted | **emotional_support, housing** | may also include: legal_help, money, social_connection | "Talking to someone." |  |
 | pregnancy_status | **pregnancy_ended_no_birth** |  | "I'm so sorry about the miscarriage." |  |
 | due_date | not stated |  |  |  |
 | birth_date | not stated |  |  |  |
@@ -24,8 +24,12 @@
 | income_other_monthly | **500** |  | "Their dad pays some support, 500." |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | **at_risk** |  | "I'm behind on rent, they gave me a notice." |  |
+| rent_late_12mo | **yes** |  | "I'm behind on rent, they gave me a notice." |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | not stated |  |  |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +48,7 @@
 | transport | not stated |  |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

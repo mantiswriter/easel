@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Oak Harbor (Island)
 - Tests: English, self-employed, Paid Leave opt-in, seasonal income, hours computed
 
-13 of 33 fields have an answer; the rest should be "not stated".
+13 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -23,8 +23,12 @@
 | income_other_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | not stated |  |  |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **private** |  | "He's on my plan from the exchange." |  |
 | infant_insurance | **private** |  | "He's on my plan from the exchange." |  |
@@ -43,6 +47,7 @@
 | transport | not stated |  |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

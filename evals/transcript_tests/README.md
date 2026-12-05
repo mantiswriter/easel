@@ -1,6 +1,6 @@
 # Transcript extraction tests
 
-42 **synthetic** appointment transcripts, each paired with the intake-form answers Claude should pull out of it. Use them
+47 **synthetic** appointment transcripts, each paired with the intake-form answers Claude should pull out of it. Use them
 to check extraction on any computer, in a fresh Claude chat, with nothing installed.
 
 Every transcript is fictional, written for testing. No real patients, clinicians or recordings. Never paste real
@@ -47,11 +47,11 @@ node compare.js expected/expected.json NEW-03 reply.txt       # one case, with e
 
 - 27 transcripts reused from the demo (`DEMO-01`, PR 14) and the Unite Us benchmark (`AMB-01` to `AMB-26`, PR 12), with
   expected answers rewritten to the transcript-only rules below.
-- 15 new ones (`NEW-01` to `NEW-15`): a partner who answers for the client and then a private abuse disclosure, a DV
+- 20 new ones (`NEW-01` to `NEW-20`): a partner who answers for the client and then a private abuse disclosure, a DV
   shelter, wheelchair and blind clients, a 16-year-old living with a guardian, a self-employed stylist who opted in to
   Paid Leave, Ukrainian (U4U parole), Amharic (green card under 5 years), Mixteco, declined answers, a self-corrected due
-  date, biweekly pay, a client not sure she's pregnant, and a clinical-only visit where almost everything is "not stated".
-- Settings in 32 of Washington's 39 counties (county is only expected where the transcript names a place), 12 languages
+  date, biweekly pay, a client not sure she's pregnant, a clinical-only visit where almost everything is "not stated", two clients caring for a relative, a home with mold, mice, no heat and a dead smoke alarm, lead in the water, a job lost for lack of a ride, and a client who wants nothing right now.
+- Settings in 37 of Washington's 39 counties (county is only expected where the transcript names a place), 12 languages
   including ASL, pregnant / postpartum / pregnancy ended / not sure, and 7 of the 8 immigration status answers
   (no case yet for a green card held 5+ years).
 
@@ -65,8 +65,11 @@ node compare.js expected/expected.json NEW-03 reply.txt       # one case, with e
   List fields can have optional extras that are fine to include. Due dates count within 14 days, birth dates within 7,
   money within 5%, yearly hours within 12%.
 
-Cases flag two gaps in the current form: there is **no disability or accessibility field** (NEW-02, NEW-10, AMB-22),
-and **legal help** has no help_wanted code (NEW-13).
+The fields include the screening questions added in PR 33 (`financial_strain`, `rent_late_12mo`, `home_problems`,
+`transport_barrier_daily`, `followup_preference`, and new help_wanted codes such as `caregiver_support` and
+`legal_help`). `transport_barrier` now means a missed doctor visit or medicine only.
+
+The form still has **no disability or accessibility field** (NEW-02, NEW-10, AMB-22).
 
 ## When the form fields change
 

@@ -107,6 +107,23 @@
   "county": {
    "value": "Pend Oreille",
    "quote": "We live way out past Newport"
+  },
+  "financial_strain": {
+   "value": "somewhat_hard",
+   "quote": "Tight.",
+   "accept": [
+    "very_hard",
+    "not stated"
+   ]
+  },
+  "home_problems": {
+   "value": "not stated",
+   "accept": [
+    [
+     "no_heat"
+    ]
+   ],
+   "note": "Behind on propane and getting cold; heat itself isn't said to be out."
   }
  }
 }

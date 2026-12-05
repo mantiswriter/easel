@@ -4,15 +4,14 @@
 
 - Visit date: 2026-12-05
 - Setting (not given to Claude): Goldendale (Klickitat)
-- Tests: English, DV / safety, shelter, TANF, legal help (no field)
-- Reviewer note: Legal help (protection order) has no help_wanted code.
+- Tests: English, DV / safety, shelter, TANF, legal help
 
-16 of 33 fields have an answer; the rest should be "not stated".
+16 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
 | language | **English** |  |  |  |
-| help_wanted | **phone_internet, housing** |  | "A phone he doesn't have the number to." |  |
+| help_wanted | **phone_internet, housing, legal_help** |  | "A phone he doesn't have the number to." |  |
 | pregnancy_status | **pregnant** |  | "You're 16 weeks." |  |
 | due_date | **2027-05-22** |  | "You're 16 weeks." |  |
 | birth_date | not stated |  |  |  |
@@ -24,8 +23,12 @@
 | income_other_monthly | **570** |  | "I just started TANF, 570 a month." |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | not stated |  |  |  |
 | housing_status | **shelter** |  | "you're staying at the shelter in Goldendale" |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **tanf, snap** | may also include: medicaid | "I just started TANF, 570 a month." |  |
 | insurance | **medicaid** |  | "Apple Health." |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +47,7 @@
 | transport | not stated |  |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | **confidential_address** | not stated | "He doesn't know where it is." |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

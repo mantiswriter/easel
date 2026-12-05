@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Newport (Pend Oreille)
 - Tests: English, pregnancy not sure, rural, propane bill, breastfeeding
 
-13 of 33 fields have an answer; the rest should be "not stated".
+14 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -23,8 +23,12 @@
 | income_other_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | **somewhat_hard** | very_hard; not stated | "Tight." |  |
 | housing_status | not stated |  |  |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated | no_heat |  | Behind on propane and getting cold; heat itself isn't said to be out. |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** | not stated | "Me and the baby, yes." |  |
 | insurance | **medicaid** |  | "Me and the baby, yes." |  |
 | infant_insurance | **medicaid** |  | "Me and the baby, yes." |  |
@@ -43,6 +47,7 @@
 | transport | not stated |  |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

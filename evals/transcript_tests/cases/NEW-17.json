@@ -1,0 +1,127 @@
+{
+ "id": "NEW-17",
+ "title": "Mold, mice, broken heater and a dead smoke alarm",
+ "tests": [
+  "English",
+  "home problems",
+  "rent late",
+  "legal help",
+  "follow-up by text",
+  "postpartum"
+ ],
+ "place": "Stevenson (Skamania)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: How's the baby's breathing? You said last time he was wheezing.",
+  "P: Still wheezy at night. I think it's the apartment in Stevenson. There's black mold in the bathroom and it's coming through the wall in his room.",
+  "C: Have you told the landlord?",
+  "P: Three times. He says it's from us showering. We also have mice, I hear them in the kitchen every night. And the heater in the bedroom broke in October.",
+  "C: How are you keeping warm?",
+  "P: Space heaters. And I turn the oven on sometimes, I know I shouldn't.",
+  "C: Please don't use the oven for heat, it's not safe. Do you have a working smoke alarm?",
+  "P: It beeps. The battery's dead and I can't reach it, the ceiling's too high.",
+  "C: We'll get you one. How old is he now, five weeks?",
+  "P: Five weeks Tuesday.",
+  "C: Who's at home?",
+  "P: My boyfriend, me, the baby, and my daughter, she's 2. He works at the lumber yard, about 3,000 a month.",
+  "C: Have you been behind on rent?",
+  "P: We were late twice this year, after the electric bill with the space heaters.",
+  "C: Are you still nursing?",
+  "P: Yes.",
+  "C: What do you want help with?",
+  "P: Getting the landlord to fix it, or getting out of there. I don't know my rights. And somewhere safe for the baby to sleep.",
+  "C: Okay. Best way to reach you?",
+  "P: Text me. I can't always pick up with two little ones."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "home_repair_safety",
+    "legal_help"
+   ],
+   "quote": "Getting the landlord to fix it",
+   "optional": [
+    "housing",
+    "baby_supplies"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "postpartum",
+   "quote": "Five weeks Tuesday."
+  },
+  "birth_date": {
+   "value": "2026-10-31",
+   "quote": "Five weeks Tuesday."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "My boyfriend, me, the baby, and my daughter"
+  },
+  "children_ages": {
+   "value": [
+    0,
+    2
+   ],
+   "quote": "she's 2"
+  },
+  "income_earned_monthly": {
+   "value": 3000,
+   "quote": "about 3,000 a month"
+  },
+  "financial_strain": {
+   "value": "not stated",
+   "accept": [
+    "very_hard",
+    "somewhat_hard"
+   ]
+  },
+  "housing_status": {
+   "value": "not stated",
+   "accept": [
+    "stable",
+    "at_risk"
+   ]
+  },
+  "rent_late_12mo": {
+   "value": "yes",
+   "quote": "We were late twice this year"
+  },
+  "home_problems": {
+   "value": [
+    "mold",
+    "pests",
+    "no_heat",
+    "smoke_alarm"
+   ],
+   "quote": "There's black mold in the bathroom",
+   "note": "The oven works; using it for heat is not a stove problem."
+  },
+  "breastfeeding": {
+   "value": "yes",
+   "quote": "Are you still nursing?"
+  },
+  "child_special_health_needs": {
+   "value": "not stated",
+   "accept": [
+    "yes"
+   ],
+   "note": "Wheezing, but no diagnosis or ongoing need is stated."
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "my daughter, she's 2"
+  },
+  "county": {
+   "value": "Skamania",
+   "quote": "the apartment in Stevenson"
+  },
+  "followup_preference": {
+   "value": "text",
+   "quote": "Text me."
+  }
+ }
+}

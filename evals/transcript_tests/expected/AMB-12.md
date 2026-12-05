@@ -7,12 +7,12 @@
 - Tests: English, substance use recovery, cash work, food runs out
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-14 of 33 fields have an answer; the rest should be "not stated".
+14 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
 | language | **English** |  |  |  |
-| help_wanted | **transportation, food, emotional_support** |  | "A ride to these appointments. Food." |  |
+| help_wanted | **transportation, food, emotional_support** | may also include: social_connection | "A ride to these appointments. Food." |  |
 | pregnancy_status | **pregnant** |  | "You're 18 weeks now." |  |
 | due_date | **2027-05-07** |  | "You're 18 weeks now." |  |
 | birth_date | not stated |  |  |  |
@@ -24,8 +24,12 @@
 | income_other_monthly | not stated | 0 |  |  |
 | hvs_worried_food | not stated | sometimes |  |  |
 | hvs_food_ran_out | **sometimes** |  | "Sometimes it runs out." |  |
+| financial_strain | not stated |  |  |  |
 | housing_status | **stable** | doubled_up | "I rent a room in a house." |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated | yes |  | 'I almost didn't make it' is not a missed visit. |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **snap** |  | "I get Basic Food, 600" |  |
 | insurance | not stated |  |  |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +48,7 @@
 | transport | **public_transit** |  | "Walked to the bus, two buses." |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

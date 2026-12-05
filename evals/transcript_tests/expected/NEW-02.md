@@ -7,7 +7,7 @@
 - Tests: English, disability (wheelchair), SSDI, Medicare + Apple Health, missed visit
 - Reviewer note: The intake has no disability field: accessibility needs are lost. Flag for the field discussion.
 
-16 of 33 fields have an answer; the rest should be "not stated".
+16 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -24,8 +24,12 @@
 | income_other_monthly | **1450** |  | "I get SSDI, 1,450 a month." |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | **stable** | not stated | "Our apartment in Clarkston is accessible" |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | **yes** |  | "Last month they never showed and I had to cancel" |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** | not stated | "Medicare from my disability, and Apple Health too." |  |
 | insurance | **medicaid** | other | "Medicare from my disability, and Apple Health too." |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +48,7 @@
 | transport | **public_transit** | rideshare; car | "Did the paratransit get you here on time?" |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

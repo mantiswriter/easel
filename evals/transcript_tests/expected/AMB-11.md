@@ -7,7 +7,7 @@
 - Tests: Spanish, child with special health needs, on leave from job, diabetes
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-14 of 33 fields have an answer; the rest should be "not stated".
+14 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -24,8 +24,12 @@
 | income_other_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** |  | "The baby and the kids yes." |  |
 | insurance | **private** |  | "She has insurance from her job" |  |
 | infant_insurance | **medicaid** |  | "The baby and the kids yes." |  |
@@ -44,6 +48,7 @@
 | transport | **car** |  | "Her husband drives" |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

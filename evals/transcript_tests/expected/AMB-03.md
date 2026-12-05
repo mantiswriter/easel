@@ -7,7 +7,7 @@
 - Tests: English, first pregnancy, due date from LMP, uninsured
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-13 of 33 fields have an answer; the rest should be "not stated".
+13 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -24,8 +24,12 @@
 | income_other_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | **yes** |  | "I missed my last appointment because the bus didn't come." |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **none** |  | "No. I work at a grocery store" |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +48,7 @@
 | transport | **public_transit** | rideshare | "the bus didn't come" |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

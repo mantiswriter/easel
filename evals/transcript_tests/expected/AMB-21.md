@@ -7,7 +7,7 @@
 - Tests: English, unemployment income, eviction, utility shutoff, benefits pending
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-14 of 33 fields have an answer; the rest should be "not stated".
+15 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -24,8 +24,12 @@
 | income_other_monthly | **2100** |  | "He's on unemployment, like 2,100." |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | **at_risk** |  | "Landlord gave us 14 days." |  |
+| rent_late_12mo | **yes** |  | "I'm already behind on rent and the power bill." |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **none** | not stated | "We just applied." | Applied, not getting them yet. |
 | insurance | **none** | not stated; not_sure | "We just applied." |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +48,7 @@
 | transport | not stated |  |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

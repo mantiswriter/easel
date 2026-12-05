@@ -7,7 +7,7 @@
 - Tests: English, support person speaks, self-employed, LGBTQ+ affirming
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-11 of 33 fields have an answer; the rest should be "not stated".
+12 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -24,8 +24,12 @@
 | income_other_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | **not_hard** | not stated | "We're okay money-wise" |  |
 | housing_status | not stated |  |  |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **private** |  | "I'm on Sam's plan through her job at the port." |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +48,7 @@
 | transport | not stated |  |  |  |
 | lgbtq_affirming | **required** | preferred | "where we don't have to explain ourselves" |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

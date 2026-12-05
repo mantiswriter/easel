@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Walla Walla
 - Tests: English, minor, guardian, student, food secure
 
-15 of 33 fields have an answer; the rest should be "not stated".
+15 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -23,8 +23,12 @@
 | income_other_monthly | **1300** |  | "She gets Social Security, like 1,300 I think." |  |
 | hvs_worried_food | **never** | not stated | "we're okay with food" |  |
 | hvs_food_ran_out | **never** | not stated | "we're okay with food" |  |
+| financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** | not stated | "Apple Health, since I was little." |  |
 | insurance | **medicaid** |  | "Apple Health, since I was little." |  |
 | infant_insurance | not stated |  |  |  |
@@ -43,6 +47,7 @@
 | transport | not stated |  |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

@@ -7,7 +7,7 @@
 - Tests: Marshallese, diabetes, insurance unclear, 3 adults
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-12 of 33 fields have an answer; the rest should be "not stated".
+12 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -24,8 +24,12 @@
 | income_other_monthly | not stated |  |  |  |
 | hvs_worried_food | not stated | sometimes |  |  |
 | hvs_food_ran_out | **sometimes** |  | "Sometimes the food runs out." |  |
+| financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated | yes |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **not_sure** | medicaid | "She was told she has Apple Health but the pharmacy said no." |  |
 | infant_insurance | not stated |  |  |  |
@@ -44,6 +48,7 @@
 | transport | **public_transit** |  | "The bus." |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

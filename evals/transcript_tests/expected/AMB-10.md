@@ -7,7 +7,7 @@
 - Tests: English, DV / safety, hotel or motel, confidential address
 - Transcript from: evals/benchmark_unite_us/cases_src.py (PR 12)
 
-15 of 33 fields have an answer; the rest should be "not stated".
+15 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -24,8 +24,12 @@
 | income_other_monthly | not stated | 0 |  |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | not stated | very_hard; somewhat_hard |  |  |
 | housing_status | **hotel_motel** |  | "We're at a motel on Aurora" |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | **medicaid** |  | "Yes, me and both kids." |  |
 | insurance | **medicaid** |  | "Yes, me and both kids." |  |
 | infant_insurance | **medicaid** |  | "Yes, me and both kids." |  |
@@ -44,6 +48,7 @@
 | transport | not stated |  |  |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | **confidential_address** | not stated | "Somewhere safe to stay that he can't find." |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 

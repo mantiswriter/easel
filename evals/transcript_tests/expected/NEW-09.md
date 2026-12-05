@@ -6,7 +6,7 @@
 - Setting (not given to Claude): Pullman (Whitman)
 - Tests: Amharic, green card < 5 years, NICU / heart condition, pumping, first baby
 
-17 of 33 fields have an answer; the rest should be "not stated".
+17 of 38 fields have an answer; the rest should be "not stated".
 
 | Field | Expected | Also right | Evidence in transcript | Note |
 |---|---|---|---|---|
@@ -23,8 +23,12 @@
 | income_other_monthly | not stated | 2100 |  |  |
 | hvs_worried_food | not stated |  |  |  |
 | hvs_food_ran_out | not stated |  |  |  |
+| financial_strain | not stated |  |  |  |
 | housing_status | not stated |  |  |  |
+| rent_late_12mo | not stated |  |  |  |
+| home_problems | not stated |  |  |  |
 | transport_barrier | not stated |  |  |  |
+| transport_barrier_daily | not stated |  |  |  |
 | current_benefits | not stated |  |  |  |
 | insurance | **medicaid** |  | "She has Apple Health." |  |
 | infant_insurance | **not_sure** |  | "she is not sure" |  |
@@ -43,6 +47,7 @@
 | transport | **car** | not stated | "her husband drives the milk to Spokane" |  |
 | lgbtq_affirming | not stated |  |  |  |
 | safety | not stated |  |  |  |
+| followup_preference | not stated |  |  |  |
 
 ## Transcript
 
