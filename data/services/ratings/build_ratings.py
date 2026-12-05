@@ -60,7 +60,7 @@ SOURCES = [
         "license": "data.wa.gov open data (free to use for most any purpose); same dataset already used by dcyf_child_care",
         "as_of": "Rows updated 2026-11-06 (posted monthly)",
         "checked_on": "2026-12-05",
-        "applies_to": "dcyf_child_care rows, matched by famlinkid (the record's source_record_id)",
+        "applies_to": "dcyf_child_care rows, matched by famlinkid (the record's source_record_id). UNUSED since PR 52 removed those rows; kept in case they return.",
         "caveat": "Early Achievers is Washington's child care quality rating system. Levels 3 to 5 are earned "
                   "through an on-site assessment; Level 2 means the provider is in quality improvement. "
                   "'3+' is DCYF's own label in the file. Not being enrolled says nothing about quality.",

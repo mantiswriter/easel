@@ -5,6 +5,8 @@ showing it in a free, non-commercial prototype, and that it says what we use it 
 
 ## Used (PASS)
 
+Note: since PR 52 (2026-12-05) removed DCYF licensed child care centers from the services database, the Early Achievers source matches no rows and produces no ratings. It still passed the data check and is kept for if those rows return.
+
 | Source | Publisher | Terms | Currency | Snapshot |
 |---|---|---|---|---|
 | [CHQR badges](https://data.hrsa.gov/topics/health-centers/chqr), file `CHQR_Badge_Data.xlsx`, sheet "2026 CHQR Data", WA rows | HRSA Bureau of Primary Health Care | U.S. federal government work, public domain; free public download, no key | Dashboard says "Data as of 12/31/2025"; 2026 badge sheet is the newest | `snapshots/hrsa_wa_uds2025_chqr2026.tsv` (column `badges`) |

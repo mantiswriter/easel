@@ -3,13 +3,13 @@
 A separate, additive table of **official** quality ratings for rows in the WA services database,
 keyed by `services.id`. It does not change `services.sqlite` or any source module.
 
-What is in it (2,427 rows, see [SOURCES.md](SOURCES.md) for every check):
+What is in it (880 rows, see [SOURCES.md](SOURCES.md) for every check):
 
 | rating_type | Applies to | Rows | What it says |
 |---|---|---|---|
 | `hrsa_quality_badges` | HRSA health center sites | 441 | HRSA's 2026 Community Health Quality Recognition badges for the health center organization (e.g. Quality Leader Silver, Advancing HIT), or "none earned" |
 | `hrsa_prenatal_early_entry` | HRSA health center sites | 439 | From UDS 2025 Table 6B: prenatal patients that year and the share who started care in the first trimester, or "prenatal care by referral only" |
-| `early_achievers` | DCYF licensed child care centers | 1,547 | DCYF Early Achievers level (2, 3, 3+, 4, 5) or "enrolled, no rating in file" |
+| `early_achievers` | DCYF licensed child care centers | 0 | **Unused since PR 52** removed the `dcyf_child_care` rows from the services database. The snapshot and code stay, so the ratings come back if those rows return. |
 
 **Not here, on purpose:** review text from Google, Yelp, Reddit, Facebook, GreatNonprofits or BBB, and
 Charity Navigator or Candid ratings. Their terms forbid storing it, or need a paid key (see SOURCES.md).
