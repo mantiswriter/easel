@@ -22,6 +22,25 @@ Intake asks for a **status plus one date**. It does not ask for gestational week
 - **No EHR fields yet.** Nothing in the repo reads gestational age, LMP or EDD from an EHR. If the EHR stores EDD or gestational age, either converts to `due_date` (EDD is the due date; gestational age plus today's date gives it). An EHR delivery date maps to `birth_date`.
 - Unknown or declined answers are treated as missing information, never as "no".
 
+## Merged form fields (Isaac's edits, 2026-12-05)
+
+The team's 34 fields are the base. Isaac's edits to our extra fields:
+
+| Our field | Decision |
+| --- | --- |
+| `pregnancy_end_date` | Removed |
+| `infant_insurance` | Removed |
+| `hours_worked_last_12mo` | Removed |
+| `pfml_self_employed_opt_in` | Removed |
+| `lgbtq_affirming` | Grouped under the team's "Identity-matched care preferences" |
+| `transport_barrier`, `transport_barrier_daily` | Removed; use the team's "Transportation (car, transit, none)" |
+| `financial_strain`, `rent_late_12mo`, `home_problems`, Hunger Vital Sign items | Listed as parts of the team's "Social needs" |
+| `income_earned_monthly`, `income_other_monthly` | One field, the team's "Income" |
+| `breastfeeding`, `child_special_health_needs`, `minor_lives_with_parents`, `expected_babies`, `safety` | Not yet decided; not on the team's form |
+| `adults_in_household`, `children_ages` | Not yet decided; the team has household size and children under 5 |
+
+Effect on eligibility if the removed fields are also dropped from the engine (100 synthetic test profiles): 81 profiles change. Paid leave can no longer be decided for 73 of them, because it needs hours worked. A few Apple Health, WIC, First Steps and ride results become "missing info" without the baby's insurance or a pregnancy end date. One TANF result changes when income is a single field, because TANF counts wages and other income differently.
+
 ## Crosswalk with the team's intake form
 
 Of the 34 fields on Meagan and Jess's form, 16 match ours, 5 match at a different level of detail, 5 match in part and 8 are not in our intake. All 5 of their "priority ask at minimum" fields are covered at least in part. This is a comparison only; nothing in our intake has been changed.
