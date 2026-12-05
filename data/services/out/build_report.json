@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T23:09:26+00:00",
- "total_records": 3650,
+ "built_at": "2026-12-05T23:16:49+00:00",
+ "total_records": 3658,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -195,19 +195,19 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 1128,
-   "kept": 1128,
+   "normalized": 1136,
+   "kept": 1136,
    "errors": 0,
-   "warnings": 849
+   "warnings": 856
   }
  ],
  "issue_counts": {
-  "warning:no_coords": 1571,
+  "warning:no_coords": 1578,
   "warning:no_county": 24,
   "warning:stale_source": 466
  },
  "fetch_errors": {},
- "possible_duplicates": 702,
+ "possible_duplicates": 708,
  "per_program": {
   "apple_health_pregnancy": 446,
   "apple_health_kids": 446,
@@ -232,7 +232,7 @@
   "primary_care": 557,
   "eceap": 469,
   "health_center": 443,
-  "resource_navigation": 319,
+  "resource_navigation": 326,
   "parenting_support": 310,
   "pregnant_postpartum_program": 249,
   "food_bank": 212,
@@ -244,7 +244,7 @@
   "early_head_start": 106,
   "disability_services": 103,
   "coordinated_entry": 96,
-  "social_connection": 95,
+  "social_connection": 96,
   "peer_support": 94,
   "substance_use_treatment": 87,
   "lactation": 74,
@@ -254,11 +254,11 @@
   "benefits_office": 63,
   "statewide": 55,
   "adult_education": 55,
+  "diaper_bank": 51,
   "family_planning": 51,
   "pregnancy_testing": 51,
   "id_documents": 47,
   "sexual_assault": 45,
-  "diaper_bank": 44,
   "nemt_broker": 39,
   "meal_program": 39,
   "caregiver_support": 37,
@@ -311,7 +311,7 @@
   "lat": 1525,
   "languages": 179,
   "hours": 964,
-  "modality": 3538,
+  "modality": 3546,
   "fit_tags": 70,
   "access_mode": 179,
   "cost": 1272,
@@ -322,7 +322,7 @@
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 2346,
+  "accepted": 2362,
   "pending_review": 3,
   "rejected": [
    {
@@ -1126,7 +1126,7 @@
     ]
    }
   ],
-  "rejected_count": 2007,
+  "rejected_count": 2044,
   "coverage_before": {
    "cost": 1254,
    "access_mode": 171,
@@ -1144,13 +1144,13 @@
    "id_required": 44,
    "languages": 179,
    "populations_served": 68,
-   "eligibility_requirements": 260,
+   "eligibility_requirements": 261,
    "hours": 964,
    "fit_tags": 70,
    "waitlist_status": 6
   }
  },
- "burden_score_mean": 8.8,
+ "burden_score_mean": 8.7,
  "badges": {
   "Free or sliding fee": 1272,
   "Can start by phone": 717,

@@ -7178,3 +7178,53 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
    - Source quote (id required): "No ID or mail required" ([page](https://www.bellinghamfoodbank.org/get-food/))
    - Source quote (hours): "Monday, Wednesday, Friday / 10:00 – 6:00 / 1824 Ellis St" ([page](https://www.bellinghamfoodbank.org/))
    - Record source: [Hand-checked entry from https://www.bellinghamfoodbank.org/get-food/](https://www.bellinghamfoodbank.org/get-food/)
+
+## EDGE-290: Marisol (Walla Walla County)
+
+**Case:** Walla Walla 99362, newborn, out of diapers, wants a family center that can also point to other help
+
+**Profile:** Age 26; postpartum, birth 2026-11-10; 1 child (age 0); Walla Walla County (ZIP 99362); speaks English; not working; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** baby supplies
+
+> I had my baby in November. I need diapers and baby things.
+
+**Checks:** must meet baby supplies
+
+**Our top 3 today (pass):**
+
+1. Akin Walla Walla Family Resource Center (Walla Walla) (baby supplies, 0.0 km)
+   - Source quote (service tags): "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available." ([page](https://akinfamily.org/family-resource-centers/))
+   - Source quote (service tags): "Diapers, wipes, food, personal hygiene products, cleaning supplies" ([page](https://akinfamily.org/family-resource-centers/))
+   - Record source: [Hand-checked entry from https://akinfamily.org/family-resource-centers/](https://akinfamily.org/family-resource-centers/)
+2. Walla Walla Community Services Office (food, money, 2.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Family Medical Center (child health, health coverage, 1.2 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-291: Hazel (Clark County)
+
+**Case:** Washougal 98671, pregnant, needs diapers for a toddler, no car
+
+**Profile:** Age 31; pregnant, due 2027-04-01; 1 child (age 2); Clark County (ZIP 98671); speaks English; works part time; Apple Health (Medicaid); stable housing; no car or transit.
+
+**Needs asked:** baby supplies. **Also screened:** transportation
+
+> I'm pregnant, due in April. I don't have a car. I need diapers and baby things.
+
+**Checks:** must meet baby supplies
+
+**Our top 3 today (pass):**
+
+1. Akin East County Family Resource Center (Washougal) (baby supplies, 0.0 km)
+   - Source quote (service tags): "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available." ([page](https://akinfamily.org/family-resource-centers/))
+   - Source quote (service tags): "Diapers, wipes, food, personal hygiene products, cleaning supplies" ([page](https://akinfamily.org/family-resource-centers/))
+   - Record source: [Hand-checked entry from https://akinfamily.org/family-resource-centers/](https://akinfamily.org/family-resource-centers/)
+2. Community in Motion (formerly Human Services Council) (transportation)
+   - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
+   - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
+3. Sea Mar Community Health Centers – Washougal MSS (pregnancy and parenting support, 0.0 km)
+   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)

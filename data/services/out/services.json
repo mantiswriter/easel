@@ -373144,5 +373144,871 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from seattleymca.org"
+ },
+ {
+  "id": "curated:26ef5fbd78d2",
+  "name": "YMCA of Pierce and Kitsap Counties financial assistance (memberships and programs)",
+  "org": "YMCA of Pierce and Kitsap Counties",
+  "sector": null,
+  "service_tags": [
+   "social_connection"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce",
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.ymcapkc.org/node/1206181",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Income-based help paying for a YMCA membership or programs (youth sports, camps, before and after school care, early learning) at Ys in Pierce and Kitsap counties. Assistance may cover up to half of membership dues and select programs, usually for up to one year, and you can reapply. Ask membership staff at any Y; you give household size and gross monthly income.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "household size and income",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "social_connection",
+     "quote": "Through scholarships, the Y helps make memberships and programs available to more people across the community.",
+     "url": "https://www.ymcapkc.org/node/1206181",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:12:29+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "household size and income",
+     "quote": "Applicants provide basic information, including household size and gross monthly income.",
+     "url": "https://www.ymcapkc.org/node/1206181",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T23:12:30+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=YMCA+of+Pierce+and+Kitsap+Counties+financial+assistance+%28memberships+and+programs%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=YMCA+of+Pierce+and+Kitsap+Counties+financial+assistance+%28memberships+and+programs%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22YMCA+of+Pierce+and+Kitsap+Counties+financial+assistance+%28memberships+and+programs%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ymcapkc.org/node/1206181",
+  "source_publisher": "YMCA of Pierce and Kitsap Counties",
+  "source_record_id": null,
+  "source_url": "https://www.ymcapkc.org/node/1206181",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ymcapkc.org"
+ },
+ {
+  "id": "curated:ce85eb6eb4d6",
+  "name": "Akin South King Family Resource Center (Kent)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "212 5th Avenue South",
+  "city": "Kent",
+  "state": "WA",
+  "zip": "98032",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 854-0700",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:50+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+South+King+Family+Resource+Center+%28Kent%29+Kent+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+South+King+Family+Resource+Center+%28Kent%29&find_loc=Kent%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+South+King+Family+Resource+Center+%28Kent%29%22+Kent"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:61c4775abb4d",
+  "name": "Akin North Seattle Family Resource Center (Seattle)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "12360 Lake City Way N.E.",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98125",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 364-7930",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+North+Seattle+Family+Resource+Center+%28Seattle%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+North+Seattle+Family+Resource+Center+%28Seattle%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+North+Seattle+Family+Resource+Center+%28Seattle%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:0d5f30a4c7e4",
+  "name": "Akin Galland-Ashlock Family Resource Center (Spokane Valley)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "2323 North Discovery Place",
+  "city": "Spokane Valley",
+  "state": "WA",
+  "zip": "99216",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 747-4174",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+Galland-Ashlock+Family+Resource+Center+%28Spokane+Valley%29+Spokane+Valley+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+Galland-Ashlock+Family+Resource+Center+%28Spokane+Valley%29&find_loc=Spokane+Valley%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+Galland-Ashlock+Family+Resource+Center+%28Spokane+Valley%29%22+Spokane+Valley"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:e15dd2f5dab4",
+  "name": "Akin Vancouver Family Resource Center (Vancouver)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "4421 NE St John’s Rd",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": "98661",
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 695-1325",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+Vancouver+Family+Resource+Center+%28Vancouver%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+Vancouver+Family+Resource+Center+%28Vancouver%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+Vancouver+Family+Resource+Center+%28Vancouver%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:7f34f46c8310",
+  "name": "Akin Walla Walla Family Resource Center (Walla Walla)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "1612 Penny Lane",
+  "city": "Walla Walla",
+  "state": "WA",
+  "zip": "99362",
+  "county": "Walla Walla",
+  "county_inferred": false,
+  "service_area": [
+   "Walla Walla"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 529-2130",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+Walla+Walla+Family+Resource+Center+%28Walla+Walla%29+Walla+Walla+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+Walla+Walla+Family+Resource+Center+%28Walla+Walla%29&find_loc=Walla+Walla%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+Walla+Walla+Family+Resource+Center+%28Walla+Walla%29%22+Walla+Walla"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:7cfe58b2bb3d",
+  "name": "Akin East County Family Resource Center (Washougal)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "1702 C Street",
+  "city": "Washougal",
+  "state": "WA",
+  "zip": "98671",
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 835-7802",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+East+County+Family+Resource+Center+%28Washougal%29+Washougal+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+East+County+Family+Resource+Center+%28Washougal%29&find_loc=Washougal%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+East+County+Family+Resource+Center+%28Washougal%29%22+Washougal"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
+ },
+ {
+  "id": "curated:ab6128796064",
+  "name": "Akin Wenatchee Family Resource Center (Wenatchee)",
+  "org": "Akin",
+  "sector": "nonprofit",
+  "service_tags": [
+   "resource_navigation",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "1014 Walla Walla Avenue",
+  "city": "Wenatchee",
+  "state": "WA",
+  "zip": "98801",
+  "county": "Chelan",
+  "county_inferred": false,
+  "service_area": [
+   "Chelan"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 663-0034",
+  "url": "https://akinfamily.org/family-resource-centers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Akin Family Resource Center: Family Navigators help you find programs that fit your family, with free basic goods (diapers, wipes, food, hygiene and cleaning supplies), parenting classes, help with job training, rent and transportation, and referrals. Services differ by location, so call this center first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "When you visit a Family Resource Center, our Family Navigators will help you figure out which programs are right for your family and which services are available.",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    },
+    {
+     "value": "diaper_bank",
+     "quote": "Diapers, wipes, food, personal hygiene products, cleaning supplies",
+     "url": "https://akinfamily.org/family-resource-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T23:13:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Akin+Wenatchee+Family+Resource+Center+%28Wenatchee%29+Wenatchee+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Akin+Wenatchee+Family+Resource+Center+%28Wenatchee%29&find_loc=Wenatchee%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Akin+Wenatchee+Family+Resource+Center+%28Wenatchee%29%22+Wenatchee"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://akinfamily.org/family-resource-centers/",
+  "source_publisher": "Akin",
+  "source_record_id": null,
+  "source_url": "https://akinfamily.org/family-resource-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from akinfamily.org"
  }
 ]

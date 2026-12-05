@@ -1029,4 +1029,10 @@ P = [
     dict(id="EDGE-289", why="Bellingham 98225, postpartum, food runs out before payday, walks everywhere",
          row=dict(pregnancy_status="postpartum", birth_date="2026-10-05", children_ages="0", age="23", employment="not_working", household_income_monthly="900", insurance="medicaid", housing_status="stable", county="Whatcom", zip="98225", help_wanted="food", transport="none"),
          expect=dict(cover=["food"])),
+    dict(id="EDGE-290", why="Walla Walla 99362, newborn, out of diapers, wants a family center that can also point to other help",
+         row=dict(pregnancy_status="postpartum", birth_date="2026-11-10", children_ages="0", age="26", employment="not_working", household_income_monthly="1400", insurance="medicaid", housing_status="stable", county="Walla Walla", zip="99362", help_wanted="baby_supplies", transport="car"),
+         expect=dict(cover=["baby_supplies"])),
+    dict(id="EDGE-291", why="Washougal 98671, pregnant, needs diapers for a toddler, no car",
+         row=dict(pregnancy_status="pregnant", due_date="2027-04-01", children_ages="2", age="31", employment="part_time", household_income_monthly="2100", insurance="medicaid", housing_status="stable", county="Clark", zip="98671", help_wanted="baby_supplies", transport="none"),
+         expect=dict(cover=["baby_supplies"])),
 ]
