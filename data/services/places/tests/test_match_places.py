@@ -46,6 +46,61 @@ class MatchPlacesTest(unittest.TestCase):
         self.assertEqual(rows["c"]["status"], "auto")
         self.assertEqual(list(rows["c"]), M.FIELDS)   # no Google names, addresses, ratings or reviews
 
+    def _with_tmp_out(self, fn):
+        with tempfile.TemporaryDirectory() as d:
+            old = M.OUT
+            M.OUT = Path(d) / "place_matches.csv"
+            try:
+                return fn()
+            finally:
+                M.OUT = old
+
+    def test_google_error_midway_keeps_lookups_already_made(self):
+        sites = [{"id": f"s{i}", "name": f"Clinic {i}", "org": "", "address": "1 Main St", "city": "Seattle",
+                  "zip": "98118", "lat": 47.5, "lon": -122.3} for i in range(3)]
+        calls = []
+
+        def fake_search(key, query, lat=None, lon=None):
+            calls.append(query)
+            if len(calls) == 3:
+                raise SystemExit("Google refused the request (HTTP 500)")
+            return {"id": f"P{len(calls)}", "displayName": {"text": query.split(",")[0]},
+                    "location": {"latitude": 47.5, "longitude": -122.3}}
+
+        def run():
+            saved = (M.search, M.load_services, M.api_key, M.time.sleep)
+            M.search, M.load_services, M.api_key = fake_search, lambda z: sites, lambda: "k"
+            M.time.sleep = lambda s: None
+            try:
+                with self.assertRaises(SystemExit):
+                    M.main(["match"])
+                return M.read_matches()
+            finally:
+                M.search, M.load_services, M.api_key, M.time.sleep = saved
+        rows = self._with_tmp_out(run)
+        self.assertEqual(sorted(rows), ["s0", "s1"])
+        self.assertEqual({r["status"] for r in rows.values()}, {"auto"})
+
+    def test_refresh_keeps_a_persons_answers(self):
+        sites = [{"id": k} for k in ("a", "b", "c", "d")]
+        rows = {"a": {"status": "confirmed"}, "b": {"status": "rejected"}, "c": {"status": "needs_review"}}
+        self.assertEqual([s["id"] for s in M.todo_for(sites, rows, refresh=True)], ["c", "d"])
+        self.assertEqual([s["id"] for s in M.todo_for(sites, rows, refresh=False)], ["d"])
+
+    def test_google_distance_kept_only_while_review_needs_it(self):
+        base = {"zip": "98118", "name_score": "0.3", "distance_m": "40", "matched_on": "2026-12-05",
+                "reviewed_by": "", "review_note": ""}
+
+        def run():
+            M.write_matches({"a": dict(base, service_id="a", place_id="P1", status="needs_review"),
+                             "b": dict(base, service_id="b", place_id="P2", status="confirmed", reviewed_by="MB"),
+                             "c": dict(base, service_id="c", place_id="P3", status="auto")})
+            return M.read_matches()
+        rows = self._with_tmp_out(run)
+        self.assertEqual(rows["a"]["distance_m"], "40")
+        self.assertEqual(rows["b"]["distance_m"], "")
+        self.assertEqual(rows["c"]["distance_m"], "")
+
     def test_focus_zips_have_sites(self):
         sites = M.load_services(M.FOCUS_ZIPS)
         self.assertEqual({s["zip"] for s in sites}, set(M.FOCUS_ZIPS))

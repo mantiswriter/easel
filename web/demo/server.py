@@ -17,10 +17,12 @@ import sys
 import traceback
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import extract as X  # noqa: E402
+import google_places as G  # noqa: E402
 import fields as F  # noqa: E402
 import nudges as N  # noqa: E402
 import pipeline as P  # noqa: E402
@@ -32,6 +34,13 @@ STATIC = HERE / "static"
 def live_available() -> bool:
     return importlib.util.find_spec("anthropic") is not None and (
         bool(os.environ.get("ANTHROPIC_API_KEY")) or (Path.home() / ".config" / "anthropic").exists())
+
+
+def place_payload(path: str) -> dict:
+    """Live Google rating and reviews for one recommended site, fetched here so the key never reaches the
+    browser. {} when there is no counted match, no key or no network (the page then shows nothing)."""
+    sid = (parse_qs(urlsplit(path).query).get("service_id") or [""])[0]
+    return (G.place_summary(sid) or {}) if sid else {}
 
 
 class H(BaseHTTPRequestHandler):
@@ -50,6 +59,8 @@ class H(BaseHTTPRequestHandler):
             return self._send(200, [{k: s[k] for k in ("id", "place", "transcript", "visit_date")} for s in X.SAMPLES])
         if self.path == "/api/fields":
             return self._send(200, F.catalog())
+        if self.path.startswith("/api/place?"):
+            return self._send(200, place_payload(self.path))
         if self.path == "/api/status":
             return self._send(200, {"live": live_available(), "model": X.MODEL})
         self._send(404, {"error": "not found"})

@@ -15,13 +15,15 @@ You need a Google Places API (New) key in an environment variable. Never put the
 
 ```bash
 export GOOGLE_PLACES_API_KEY=...                                 # or: export GOOGLE_PLACES_API_KEY=$(cat /path/outside/repo/key.txt)
-python3 data/services/places/match_places.py match               # focus ZIPs 98118, 98003, 98948 (136 sites)
+python3 data/services/places/match_places.py match               # focus ZIPs 98118, 98003, 98948 (135 sites)
 python3 data/services/places/match_places.py review --by <initials>   # a person checks every weak match
 python3 data/services/places/match_places.py coverage            # live review counts, printed only
 python3 -m unittest discover -s data/services/places/tests       # no network
 ```
 
-`match` skips rows already in the table; add `--refresh` to redo them, or `--zips 98118,98003` for others.
+`match` skips rows already in the table; add `--refresh` to redo them (a person's `confirmed` and `rejected` answers
+are always kept), or `--zips 98118,98003` for others. It saves every 10 lookups and again if Google or the network
+fails partway, so paid lookups are never lost; `review` saves after each answer.
 It makes one Text Search call per site; `coverage` makes one Place Details call per counted match.
 The cloud sandbox can't reach Google, so run these on a laptop.
 
@@ -33,7 +35,7 @@ The cloud sandbox can't reach Google, so run these on a laptop.
 | `zip` | The site's ZIP, from our record |
 | `place_id` | Google place ID (blank for `no_match` and `rejected`) |
 | `name_score` | Our token overlap between our name or org and Google's name, 0 to 1 |
-| `distance_m` | Metres between our pin and Google's, blank when we have no coordinates |
+| `distance_m` | Metres between our pin and Google's. Kept only while the row is `needs_review`, since it comes from Google's coordinates, which may be kept 30 days at most; `review` refuses matches older than 30 days |
 | `shared_count` | How many of our rows matched the same place |
 | `status` | `auto`, `needs_review`, `confirmed`, `rejected` or `no_match` |
 | `matched_on`, `reviewed_by`, `review_note` | When it was matched, who checked it, and why |
@@ -52,4 +54,5 @@ reviewer decides whether the listing really is the site.
   reaches the browser.
 - Wherever a rating or review appears, show "Ratings and reviews from Google Maps", each review's author
   name and link, and a link to the listing (`listing_url`). Google requires these attributions.
+- The demo page asks `/api/place?service_id=...` for each of the top 3 and draws a reviews panel under the card.
 - No match, no key or no network shows nothing. Nothing is never a low score.

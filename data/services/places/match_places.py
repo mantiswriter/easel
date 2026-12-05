@@ -140,6 +140,10 @@ def write_matches(rows: dict) -> None:
         r["shared_count"] = str(counts[r["place_id"]]) if r["place_id"] else "0"
         if r["status"] == "auto" and counts[r["place_id"]] > 1:
             r["status"] = "needs_review"   # two of our rows on one Google place: a person decides
+        if r["status"] != "needs_review":
+            # distance_m comes from Google's coordinates, which may be kept 30 days at most. Keep it only
+            # while a person still needs it to review the match (matched_on dates it).
+            r["distance_m"] = ""
     with OUT.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
@@ -147,28 +151,42 @@ def write_matches(rows: dict) -> None:
             w.writerow({c: rows[k].get(c, "") for c in FIELDS})
 
 
+REVIEWED = ("confirmed", "rejected")
+SAVE_EVERY = 10
+
+
+def todo_for(sites: list, rows: dict, refresh: bool) -> list:
+    """Sites to look up. --refresh redoes earlier lookups but never a person's confirmed/rejected answer."""
+    return [s for s in sites
+            if s["id"] not in rows or (refresh and rows[s["id"]]["status"] not in REVIEWED)]
+
+
 def match(args) -> None:
     key = api_key()
     rows = read_matches()
-    todo = [s for s in load_services(args.zips) if args.refresh or s["id"] not in rows]
+    todo = todo_for(load_services(args.zips), rows, args.refresh)
     today = date.today().isoformat()
-    for i, s in enumerate(todo, 1):
-        query = f"{s['name']}, {s['address']}, {s.get('city') or ''} WA {s['zip']}"
-        p = search(key, query, s.get("lat"), s.get("lon"))
-        row = {"service_id": s["id"], "zip": s["zip"], "matched_on": today, "reviewed_by": "", "review_note": ""}
-        if not p:
-            row.update(place_id="", name_score="", distance_m="", status="no_match")
-        else:
-            ns = name_score([s.get("name"), s.get("org")], (p.get("displayName") or {}).get("text", ""))
-            loc = p.get("location") or {}
-            dist = (round(meters(s["lat"], s["lon"], loc["latitude"], loc["longitude"]))
-                    if s.get("lat") is not None and loc else None)
-            row.update(place_id=p["id"], name_score=str(ns), distance_m="" if dist is None else str(dist),
-                       status=classify(ns, dist, 1))
-        rows[s["id"]] = row
-        print(f"[{i}/{len(todo)}] {row['status']:<12} {s['name'][:60]}")
-        time.sleep(0.1)
-    write_matches(rows)
+    try:
+        for i, s in enumerate(todo, 1):
+            query = f"{s['name']}, {s['address']}, {s.get('city') or ''} WA {s['zip']}"
+            p = search(key, query, s.get("lat"), s.get("lon"))
+            row = {"service_id": s["id"], "zip": s["zip"], "matched_on": today, "reviewed_by": "", "review_note": ""}
+            if not p:
+                row.update(place_id="", name_score="", distance_m="", status="no_match")
+            else:
+                ns = name_score([s.get("name"), s.get("org")], (p.get("displayName") or {}).get("text", ""))
+                loc = p.get("location") or {}
+                dist = (round(meters(s["lat"], s["lon"], loc["latitude"], loc["longitude"]))
+                        if s.get("lat") is not None and loc else None)
+                row.update(place_id=p["id"], name_score=str(ns), distance_m="" if dist is None else str(dist),
+                           status=classify(ns, dist, 1))
+            rows[s["id"]] = row
+            print(f"[{i}/{len(todo)}] {row['status']:<12} {s['name'][:60]}")
+            if i % SAVE_EVERY == 0:
+                write_matches(rows)
+            time.sleep(0.1)
+    finally:  # a Google error or a dropped connection keeps every lookup already paid for
+        write_matches(rows)
     summary(rows, args.zips)
 
 
@@ -180,6 +198,10 @@ def review(args) -> None:
     svc = {s["id"]: s for s in json.loads(SERVICES_JSON.read_text(encoding="utf-8"))}
     todo = [r for r in rows.values() if r["status"] == "needs_review" and r["zip"] in args.zips]
     print(f"{len(todo)} weak matches to check. Answer y (same site), n (not this site), s (skip), q (quit).\n")
+    stale = [r["service_id"] for r in todo if (date.today() - date.fromisoformat(r["matched_on"])).days > 30]
+    if stale:
+        sys.exit(f"{len(stale)} weak matches are over 30 days old (their distances may not be kept that long). "
+                 "Run `match --refresh` first; reviewed answers are kept.")
     for r in todo:
         s = svc.get(r["service_id"], {})
         g = details(key, r["place_id"], "displayName,formattedAddress,googleMapsUri")
@@ -196,6 +218,7 @@ def review(args) -> None:
                 r["place_id"] = ""
             r["reviewed_by"] = args.by
             r["review_note"] = input("Note (optional): ").strip()
+            write_matches(rows)   # save each answer as it is given
         print()
     write_matches(rows)
     summary(rows, args.zips)

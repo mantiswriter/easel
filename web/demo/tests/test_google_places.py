@@ -47,6 +47,17 @@ class GooglePlacesTest(unittest.TestCase):
         s = G.place_summary("a", key="SECRET-KEY", fetch=lambda pid, k: RAW, matches={"a": "P1"})
         self.assertNotIn("SECRET-KEY", repr(s))
 
+    def test_server_endpoint_shows_nothing_without_a_key(self):
+        import os
+        import server as S
+        saved = os.environ.pop("GOOGLE_PLACES_API_KEY", None)
+        try:
+            self.assertEqual(S.place_payload("/api/place?service_id=hrsa_health_centers:BPS-H80-005436"), {})
+            self.assertEqual(S.place_payload("/api/place?"), {})
+        finally:
+            if saved is not None:
+                os.environ["GOOGLE_PLACES_API_KEY"] = saved
+
 
 if __name__ == "__main__":
     unittest.main()
