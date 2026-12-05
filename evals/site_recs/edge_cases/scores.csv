@@ -60,8 +60,8 @@ EDGE-20,King,1,Sea Mar CHC - Kent 233 2nd Ave. S.,2,2,2,1,2,2,2,9,13
 EDGE-20,King,2,King South Community Services Office,2,2,2,1,2,1,2,9,12
 EDGE-20,King,3,PHSKC-HealthPoint-Kent,2,2,2,1,2,2,2,9,13
 EDGE-21,Spokane,1,Refugee & Immigrant Connections Spokane (RICS) - perinatal mental health program,2,2,2,2,0,1,2,8,11
-EDGE-21,Spokane,2,Perry Street Clinic,0,2,2,2,2,2,2,8,12
-EDGE-21,Spokane,3,PREPARES (Catholic Charities Eastern Washington),2,2,2,2,2,1,2,10,13
+EDGE-21,Spokane,2,Parent-Child Assistance Program (PCAP) at New Horizon Care Centers (Spokane),1,2,2,2,1,1,2,8,11
+EDGE-21,Spokane,3,Perry Street Clinic,0,2,2,2,2,2,2,8,12
 EDGE-22,Benton,1,People for People,1,2,2,2,1,2,2,8,12
 EDGE-22,Benton,2,Kennewick Community Services Office,1,2,2,2,2,2,2,9,13
 EDGE-22,Benton,3,TCCH Kennewick - Medical & Dental,0,2,2,2,2,2,2,8,12
@@ -123,8 +123,8 @@ EDGE-41,Stevens,1,Child Care Aware of Washington Family Center (child care refer
 EDGE-41,Stevens,2,Tri County-Colville Community Service Office,0,2,2,2,2,2,2,8,12
 EDGE-41,Stevens,3,NEW Health Colville Dental,0,2,2,2,2,2,2,8,12
 EDGE-42,Walla Walla,1,Perinatal Support Washington Warm Line,2,2,2,2,1,1,2,9,12
-EDGE-42,Walla Walla,2,Walla Walla Community Services Office,0,2,2,2,2,2,2,8,12
-EDGE-42,Walla Walla,3,Family Medical Center,0,2,2,2,2,2,2,8,12
+EDGE-42,Walla Walla,2,Comprehensive Healthcare (Walla Walla),1,2,2,2,1,1,2,8,11
+EDGE-42,Walla Walla,3,Walla Walla Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-43,Whatcom,1,Bellingham Food Bank Drive Thru (diapers and formula),2,2,2,2,2,1,2,10,13
 EDGE-43,Whatcom,2,UCNW 218 Unity,0,2,2,2,2,2,2,8,12
 EDGE-43,Whatcom,3,Bellingham Community Services Office,0,2,2,2,2,2,2,8,12
@@ -224,9 +224,9 @@ EDGE-74,Snohomish,3,Arlington Clinic,0,2,2,2,2,2,2,8,12
 EDGE-75,Snohomish,1,"WA Warm Line (peer support line, Crisis Connections)",1,2,2,2,2,1,2,9,12
 EDGE-75,Snohomish,2,Perinatal Support Washington Warm Line,1,2,2,2,1,1,2,8,11
 EDGE-75,Snohomish,3,PSI online support group: Single Perinatal Parent Support,1,2,2,2,0,1,2,7,10
-EDGE-76,Snohomish,1,First Legal Clinic - Legal and Parent Ally Support,2,2,1,2,0,1,2,7,10
+EDGE-76,Snohomish,1,Parent-Child Assistance Program (PCAP) at Sound Pathways (Everett),2,2,2,2,1,1,2,9,12
 EDGE-76,Snohomish,2,Centralized Intake,1,2,2,2,1,2,2,8,12
-EDGE-76,Snohomish,3,Sea Mar Community Centers – Marysville Clinic,2,2,2,2,1,2,2,9,13
+EDGE-76,Snohomish,3,Eviction Defense Screening Line (free lawyer for renters facing eviction),1,2,2,2,1,1,2,8,11
 EDGE-77,Spokane,1,Spokane Maple Community Services Office,2,2,2,1,2,2,2,9,13
 EDGE-77,Spokane,2,CHAS Behavioral Health Center,0,2,2,2,2,2,2,8,12
 EDGE-77,Spokane,3,Spokane RHD-Northeast Comm Center,2,2,2,1,2,2,2,9,13
@@ -301,7 +301,7 @@ EDGE-100,Clallam,2,Lifeline Support Center (phone and internet discount),1,2,2,2
 EDGE-100,Clallam,3,PCs for People Washington (low-cost computers and internet),1,2,2,2,1,1,2,8,11
 EDGE-101,King,1,International Community Health Services - Holly Park Medical and Dental Clinic,2,2,2,2,1,2,2,9,13
 EDGE-101,King,2,PHSKC-Odessa Brown-Othello,2,2,2,1,1,2,2,8,12
-EDGE-101,King,3,Ethiopian Community in Seattle (ECS),0,2,2,1,2,1,2,7,10
+EDGE-101,King,3,Ethiopian Community in Seattle (social services),0,2,2,1,2,1,2,7,10
 EDGE-102,King,1,Families of Color Seattle (FOCS) parent groups,2,2,2,2,0,1,2,8,11
 EDGE-102,King,2,PSI online support group: Black Moms Connect,2,2,2,2,0,1,2,8,11
 EDGE-102,King,3,Atlantic Street Center,2,2,2,2,1,1,2,9,12
@@ -554,7 +554,7 @@ EDGE-184,Pierce,3,Child Care Aware of Washington Family Center (child care refer
 EDGE-185,Snohomish,1,Snohomish County Health Department childhood lead case management,1,2,2,2,1,1,2,8,11
 EDGE-185,Snohomish,2,Everett Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-185,Snohomish,3,Everett-College Clinic,0,2,2,2,2,2,2,8,12
-EDGE-186,Clark,1,Humane Society for Southwest Washington CHOW free pet food (Vancouver),2,2,2,2,0,1,2,8,11
+EDGE-186,Clark,1,"Humane Society for Southwest Washington CHOW free pet food (ReTails, Vancouver)",2,2,2,2,1,1,2,9,12
 EDGE-186,Clark,2,Columbia River Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-186,Clark,3,Sea Mar CHC - Vancouver NE 87th Ave.,0,2,2,2,2,2,2,8,12
 EDGE-187,Kitsap,1,Kitsap Humane Society Pet Food Pantry (Silverdale),2,2,2,2,1,1,2,9,12
@@ -654,7 +654,7 @@ EDGE-218,Pend Oreille,1,Newport Branch Community Services Office,2,2,2,2,2,2,2,1
 EDGE-218,Pend Oreille,2,Special Mobility Services,1,2,2,2,1,2,2,8,12
 EDGE-218,Pend Oreille,3,Newport Food Bank,2,2,2,2,2,1,2,10,13
 EDGE-219,King,1,Ichs - Holly Park Medical & Dental Clinic,2,2,2,2,2,2,2,10,14
-EDGE-219,King,2,Ethiopian Community in Seattle (ECS),1,2,2,1,2,1,2,8,11
+EDGE-219,King,2,Ethiopian Community in Seattle (social services),1,2,2,1,2,1,2,8,11
 EDGE-219,King,3,Public Health Seattle King County - Columbia Center for Health,0,2,2,1,1,2,2,6,10
 EDGE-220,King,1,Columbia City Center for Health dental clinic (Public Health),2,2,2,2,2,1,2,10,13
 EDGE-220,King,2,Rainier Community Services Office,0,2,2,2,2,2,2,8,12
@@ -839,3 +839,21 @@ EDGE-279,Clark,3,Columbia River Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-280,Pierce,1,Goodwill VITA Tax Center free tax filing (Tacoma),2,2,2,2,1,1,2,9,12
 EDGE-280,Pierce,2,Sea Mar CHC - Tacoma S. Cedar St.,0,2,2,2,2,2,2,8,12
 EDGE-280,Pierce,3,Pierce North Community Services Office,0,2,2,2,2,2,2,8,12
+EDGE-281,Thurston,1,"The Olympia Free Clinic - medical care (adults, uninsured or underinsured)",2,2,2,2,2,1,2,10,13
+EDGE-281,Thurston,2,Sea Mar CHC - Olympia Ensign Rd NE,0,2,2,2,2,2,2,8,12
+EDGE-281,Thurston,3,Olympia Community Services Office,0,2,2,2,2,2,2,8,12
+EDGE-282,Thurston,1,Thurston County Public Health free car seat inspections (Olympia),2,2,2,2,1,1,2,9,12
+EDGE-282,Thurston,2,Sea Mar CHC - Lacey Woodland Square Loop,0,2,2,2,2,2,2,8,12
+EDGE-282,Thurston,3,Lifeline Support Center (phone and internet discount),0,2,2,2,2,2,2,8,12
+EDGE-283,Spokane,1,Spokane Maple Community Services Office,2,2,2,2,2,2,2,10,14
+EDGE-283,Spokane,2,Parent-Child Assistance Program (PCAP) at New Horizon Care Centers (Spokane),1,2,2,2,1,1,2,8,11
+EDGE-283,Spokane,3,Our Place Community Outreach food market,2,2,2,2,2,1,2,10,13
+EDGE-284,King,1,PEPS parent peer-support groups,2,2,2,2,0,1,2,8,11
+EDGE-284,King,2,Perinatal Support Washington Warm Line,2,2,2,2,1,1,2,9,12
+EDGE-284,King,3,Families of Color Seattle (FOCS) parent groups,2,2,2,2,0,1,2,8,11
+EDGE-285,Pierce,1,"WA Warm Line (peer support line, Crisis Connections)",2,2,2,2,2,1,2,10,13
+EDGE-285,Pierce,2,Hilltop Regional Health Center,0,2,2,2,2,2,2,8,12
+EDGE-285,Pierce,3,Pierce North Community Services Office,0,2,2,2,2,2,2,8,12
+EDGE-286,Pierce,1,Pierce North Community Services Office,2,2,2,2,2,2,2,10,14
+EDGE-286,Pierce,2,Sea Mar CHC-Tacoma,2,2,2,2,1,2,2,9,13
+EDGE-286,Pierce,3,Hilltop Regional Health Center,0,2,2,2,2,2,2,8,12

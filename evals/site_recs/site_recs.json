@@ -915,7 +915,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 619,
+  "n_candidates": 618,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1255,7 +1255,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 162,
+  "n_candidates": 163,
   "unmet_needs": [
    "transportation"
   ],
@@ -1418,7 +1418,7 @@
     ]
    }
   ],
-  "n_candidates": 538,
+  "n_candidates": 537,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1572,7 +1572,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 547,
+  "n_candidates": 546,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2054,7 +2054,7 @@
     ]
    }
   ],
-  "n_candidates": 570,
+  "n_candidates": 569,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2232,7 +2232,7 @@
     ]
    }
   ],
-  "n_candidates": 176,
+  "n_candidates": 175,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3639,7 +3639,8 @@
   "needs_asked": [],
   "needs_screened": [
    "home_repair_safety",
-   "housing"
+   "housing",
+   "substance_use_support"
   ],
   "top": [
    {
@@ -3686,6 +3687,51 @@
     "score": 104.5
    },
    {
+    "service_id": "curated:132af556d2af",
+    "name": "Parent-Child Assistance Program (PCAP) at Elijah Family Homes (Kennewick)",
+    "org": "Elijah Family Homes",
+    "sector": "nonprofit",
+    "why": "your answers suggest substance use support; for parents who used alcohol or drugs during pregnancy",
+    "needs_met": [
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.6,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person",
+     "phone"
+    ],
+    "address": "Kennewick",
+    "phone": "(509) 943-6610",
+    "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "score": 126.0
+   },
+   {
     "service_id": "curated:a6371873a564",
     "name": "Benton-Franklin CAC weatherization program",
     "org": "Benton-Franklin CAC",
@@ -3727,53 +3773,6 @@
     "source_url": "https://www.commerce.wa.gov/weatherization/",
     "source_name": "Hand-checked entry from https://www.commerce.wa.gov/weatherization/",
     "score": 111.0
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-013420",
-    "name": "TCCH Kennewick - Medical & Dental",
-    "org": "Tri-Cities Community Health",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 0.4,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "3180 W Clearwater Ave, Suite A, Kennewick",
-    "phone": "(509) 547-2204",
-    "url": "https://www.mytcch.org",
-    "hours": "54.5 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 96.1
    }
   ],
   "excluded": [
@@ -3786,7 +3785,7 @@
     ]
    }
   ],
-  "n_candidates": 83,
+  "n_candidates": 85,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3973,7 +3972,7 @@
     ]
    }
   ],
-  "n_candidates": 400,
+  "n_candidates": 399,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4329,7 +4328,7 @@
     ]
    }
   ],
-  "n_candidates": 500,
+  "n_candidates": 499,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -4528,7 +4527,8 @@
    "money"
   ],
   "needs_screened": [
-   "food"
+   "food",
+   "substance_use_support"
   ],
   "top": [
    {
@@ -4632,12 +4632,14 @@
     "name": "Parent-Child Assistance Program (PCAP) at Sound Pathways (Everett)",
     "org": "Sound Pathways",
     "sector": "nonprofit",
-    "why": "you qualify for help with pregnancy and parenting support; for parents who used alcohol or drugs during pregnancy",
+    "why": "your answers suggest substance use support; for parents who used alcohol or drugs during pregnancy",
     "needs_met": [
-     "pregnancy_and_parenting_support"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
     "needs_met_directly": [
-     "pregnancy_and_parenting_support"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -4668,7 +4670,7 @@
     ],
     "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
     "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
-    "score": 92.0
+    "score": 122.0
    }
   ],
   "excluded": [
@@ -4691,7 +4693,7 @@
     ]
    }
   ],
-  "n_candidates": 204,
+  "n_candidates": 205,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4854,7 +4856,7 @@
     ]
    }
   ],
-  "n_candidates": 191,
+  "n_candidates": 190,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -5007,7 +5009,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 358,
+  "n_candidates": 357,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5172,7 +5174,7 @@
     ]
    }
   ],
-  "n_candidates": 558,
+  "n_candidates": 557,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -5191,7 +5193,9 @@
    "health_coverage",
    "housing"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "substance_use_support"
+  ],
   "top": [
    {
     "service_id": "hrsa_health_centers:BPS-H80-000388",
@@ -5388,8 +5392,10 @@
     ]
    }
   ],
-  "n_candidates": 72,
-  "unmet_needs": [],
+  "n_candidates": 93,
+  "unmet_needs": [
+   "substance_use_support"
+  ],
   "no_eligible_site": []
  },
  {
@@ -5732,7 +5738,9 @@
    "health_coverage",
    "legal_help"
   ],
-  "needs_screened": [],
+  "needs_screened": [
+   "substance_use_support"
+  ],
   "top": [
    {
     "service_id": "hrsa_health_centers:BPS-H80-029717",
@@ -5825,58 +5833,53 @@
     "score": 147.9
    },
    {
-    "service_id": "dshs_cso:7e36164ec670",
-    "name": "Olympia Community Services Office",
-    "org": "WA DSHS",
-    "sector": "government",
-    "why": "you qualify for help with food, money; free",
+    "service_id": "curated:d8671d8c635f",
+    "name": "Parent-Child Assistance Program (PCAP) at Family Education and Support Services (Tumwater)",
+    "org": "Family Education and Support Services",
+    "sector": "nonprofit",
+    "why": "your answers suggest substance use support; for parents who used alcohol or drugs during pregnancy",
     "needs_met": [
-     "food",
-     "money"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
     "needs_met_directly": [
-     "food",
-     "money"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "tanf: likely_fit",
-     "pregnant_women_assistance: not_eligible",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": 2.5,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.3,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person",
-     "phone",
-     "virtual"
+     "phone"
     ],
-    "address": "6860 Capitol Blvd SE, Tumwater",
-    "phone": "(877) 501-2233",
-    "url": "https://www.washingtonconnection.org/home/",
-    "hours": "Mon-Fri 8:00am-5:00pm",
+    "address": "Tumwater",
+    "phone": "(360) 878-4267",
+    "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "hours": null,
     "access_mode": null,
-    "cost": "free",
+    "cost": null,
     "access_badges": [
-     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 29,
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://www.dshs.wa.gov/office-locations",
-    "source_name": "DSHS Community Services Office locations",
-    "score": 96.0
+    "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "score": 124.7
    }
   ],
   "excluded": [],
-  "n_candidates": 128,
+  "n_candidates": 130,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6058,9 +6061,53 @@
   "needs_asked": [],
   "needs_screened": [
    "food",
+   "substance_use_support",
    "transportation"
   ],
   "top": [
+   {
+    "service_id": "curated:91788e306887",
+    "name": "Parent-Child Assistance Program (PCAP) at Brigid Collins Family Support Center (Mount Vernon)",
+    "org": "Brigid Collins Family Support Center",
+    "sector": "nonprofit",
+    "why": "your answers suggest substance use support; for parents who used alcohol or drugs during pregnancy",
+    "needs_met": [
+     "substance_use_support"
+    ],
+    "needs_met_directly": [
+     "substance_use_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.2,
+    "distance_precision": "city",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person",
+     "phone"
+    ],
+    "address": "Mount Vernon",
+    "phone": "(360) 428-6622",
+    "url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "source_name": "Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/",
+    "score": 125.2
+   },
    {
     "service_id": "curated:7a2c16b18eee",
     "name": "Friendship House Cafe (daily lunch and dinner)",
@@ -6145,52 +6192,10 @@
     "source_url": "https://www.skagittransit.org/",
     "source_name": "Hand-checked entry from https://www.skagittransit.org/",
     "score": 94.0
-   },
-   {
-    "service_id": "curated:049f542af202",
-    "name": "WA Warm Line (peer support line, Crisis Connections)",
-    "org": "Crisis Connections",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support; free",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": "Seattle",
-    "phone": "(877) 500-9276",
-    "url": "https://crisisconnections.org/wa-warm-line",
-    "hours": "Every day 2pm-9pm",
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Evening or weekend hours",
-     "Can start by phone"
-    ],
-    "burden_score": 43,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "no_waitlist"
-    ],
-    "source_url": "https://crisisconnections.org/wa-warm-line",
-    "source_name": "Hand-checked entry from https://crisisconnections.org/wa-warm-line",
-    "score": 79.3
    }
   ],
   "excluded": [],
-  "n_candidates": 42,
+  "n_candidates": 52,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6352,7 +6357,7 @@
     ]
    }
   ],
-  "n_candidates": 561,
+  "n_candidates": 560,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6516,7 +6521,7 @@
     ]
    }
   ],
-  "n_candidates": 160,
+  "n_candidates": 159,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -6844,7 +6849,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 346,
+  "n_candidates": 345,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6995,7 +7000,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 508,
+  "n_candidates": 507,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7145,7 +7150,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 152,
+  "n_candidates": 151,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7310,7 +7315,7 @@
     ]
    }
   ],
-  "n_candidates": 721,
+  "n_candidates": 720,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -7834,7 +7839,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 554,
+  "n_candidates": 553,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7999,7 +8004,7 @@
     ]
    }
   ],
-  "n_candidates": 567,
+  "n_candidates": 566,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8302,7 +8307,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 538,
+  "n_candidates": 537,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8826,7 +8831,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 333,
+  "n_candidates": 335,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9336,7 +9341,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 604,
+  "n_candidates": 603,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9355,7 +9360,8 @@
    "time_off_work"
   ],
   "needs_screened": [
-   "emotional_support"
+   "emotional_support",
+   "substance_use_support"
   ],
   "top": [
    {
@@ -9366,11 +9372,13 @@
     "why": "you asked for help with pregnancy and parenting support; sliding fee",
     "needs_met": [
      "emotional_support",
-     "pregnancy_and_parenting_support"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
     "needs_met_directly": [
      "emotional_support",
-     "pregnancy_and_parenting_support"
+     "pregnancy_and_parenting_support",
+     "substance_use_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
@@ -9505,7 +9513,7 @@
     ]
    }
   ],
-  "n_candidates": 595,
+  "n_candidates": 597,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -11796,7 +11804,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 324,
+  "n_candidates": 323,
   "unmet_needs": [
    "disability_support"
   ],
@@ -11984,7 +11992,7 @@
     ]
    }
   ],
-  "n_candidates": 560,
+  "n_candidates": 561,
   "unmet_needs": [
    "home_repair_safety",
    "legal_help"
@@ -12323,7 +12331,7 @@
     ]
    }
   ],
-  "n_candidates": 569,
+  "n_candidates": 570,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12505,7 +12513,7 @@
     ]
    }
   ],
-  "n_candidates": 537,
+  "n_candidates": 536,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12842,7 +12850,7 @@
     ]
    }
   ],
-  "n_candidates": 410,
+  "n_candidates": 409,
   "unmet_needs": [
    "transportation"
   ],
@@ -13656,7 +13664,7 @@
     ]
    }
   ],
-  "n_candidates": 562,
+  "n_candidates": 561,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13840,7 +13848,7 @@
     ]
    }
   ],
-  "n_candidates": 613,
+  "n_candidates": 612,
   "unmet_needs": [
    "emotional_support",
    "home_repair_safety"
@@ -15194,7 +15202,8 @@
   "needs_screened": [
    "food",
    "home_repair_safety",
-   "legal_help"
+   "legal_help",
+   "substance_use_support"
   ],
   "top": [
    {
@@ -15326,9 +15335,10 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 561,
+  "n_candidates": 563,
   "unmet_needs": [
-   "home_repair_safety"
+   "home_repair_safety",
+   "substance_use_support"
   ],
   "no_eligible_site": []
  },
@@ -15486,7 +15496,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 556,
+  "n_candidates": 555,
   "unmet_needs": [
    "home_repair_safety",
    "phone_internet"
@@ -15649,7 +15659,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 552,
+  "n_candidates": 551,
   "unmet_needs": [
    "disability_support"
   ],
@@ -15822,7 +15832,7 @@
     ]
    }
   ],
-  "n_candidates": 598,
+  "n_candidates": 597,
   "unmet_needs": [
    "food",
    "home_repair_safety",
@@ -16146,7 +16156,7 @@
     ]
    }
   ],
-  "n_candidates": 748,
+  "n_candidates": 747,
   "unmet_needs": [
    "transportation"
   ],
@@ -16483,7 +16493,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 698,
+  "n_candidates": 697,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16655,7 +16665,7 @@
     ]
    }
   ],
-  "n_candidates": 576,
+  "n_candidates": 575,
   "unmet_needs": [
    "caregiver_support",
    "home_repair_safety"

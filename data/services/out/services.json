@@ -268989,8 +268989,8 @@
   "phone": "(206) 325-0304",
   "url": "https://ecseattle.org/",
   "languages": [],
-  "hours": "Mon-Fri 10:00 AM-5:00 PM",
-  "eligibility_notes": "Helps community members reach health, education, housing and employment services, especially people with limited English or digital access; referrals for housing, employment and health services.",
+  "hours": "Monday-Friday 10 am-5 pm",
+  "eligibility_notes": "Helps Ethiopian and East African community members reach health, education, housing and employment services, especially people with limited English or digital access; referrals for housing, employment and health services. Monday-Friday 10 am-5 pm.",
   "attributes": {},
   "modality": [
    "in_person"
@@ -268999,7 +268999,7 @@
    "culturally_specific"
   ],
   "culturally_specific_for": [
-   "Ethiopian community"
+   "Ethiopian and East African community"
   ],
   "access_mode": null,
   "cost": null,
@@ -269019,6 +269019,14 @@
      "confidence": "high",
      "needs_human_review": false,
      "checked_at": "2026-12-05T06:51:00+00:00"
+    },
+    {
+     "value": "resource_navigation",
+     "quote": "Focusing on education, health, and housing, the organization helps community members navigate the complexities of social services.",
+     "url": "https://www.ecseattle.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:19+00:00"
     }
    ],
    "fit_tags": [
@@ -269029,6 +269037,26 @@
      "confidence": "high",
      "needs_human_review": false,
      "checked_at": "2026-12-05T06:51:03+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": "Ethiopian and East African community",
+     "quote": "build a healthy, thriving Ethiopian and East African community",
+     "url": "https://www.ecseattle.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:22+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 10 am-5 pm",
+     "quote": "Monday – Friday 10:00AM – 5:00PM",
+     "url": "https://www.ecseattle.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:27:22+00:00"
     }
    ]
   },
@@ -346558,129 +346586,6 @@
   "license": "Facts from hoas.org"
  },
  {
-  "id": "curated:c0767618e114",
-  "name": "Ethiopian Community in Seattle (ECS)",
-  "org": "Ethiopian Community in Seattle",
-  "sector": "nonprofit",
-  "service_tags": [
-   "resource_navigation"
-  ],
-  "programs": [],
-  "address": "8323 Rainier Ave S, Suite A",
-  "city": "Seattle",
-  "state": "WA",
-  "zip": "98118",
-  "county": "King",
-  "county_inferred": false,
-  "service_area": [
-   "King"
-  ],
-  "lat": null,
-  "lon": null,
-  "phone": "(206) 325-0304",
-  "url": "https://www.ecseattle.org/",
-  "languages": [],
-  "hours": "Monday-Friday 10 am-5 pm",
-  "eligibility_notes": "Helps Ethiopian and East African community members navigate social services, with a focus on education, health and housing. Monday-Friday 10 am-5 pm.",
-  "attributes": {},
-  "modality": [
-   "in_person"
-  ],
-  "fit_tags": [],
-  "culturally_specific_for": [
-   "Ethiopian and East African community"
-  ],
-  "access_mode": null,
-  "cost": "free",
-  "id_required": null,
-  "transit_access": null,
-  "waitlist_status": null,
-  "accepts_apple_health": null,
-  "access_basis": "Read on the row's source_url page",
-  "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {
-   "service_tags": [
-    {
-     "value": "resource_navigation",
-     "quote": "Focusing on education, health, and housing, the organization helps community members navigate the complexities of social services.",
-     "url": "https://www.ecseattle.org/",
-     "confidence": "high",
-     "needs_human_review": false,
-     "checked_at": "2026-12-05T20:27:19+00:00"
-    }
-   ],
-   "culturally_specific_for": [
-    {
-     "value": "Ethiopian and East African community",
-     "quote": "build a healthy, thriving Ethiopian and East African community",
-     "url": "https://www.ecseattle.org/",
-     "confidence": "high",
-     "needs_human_review": false,
-     "checked_at": "2026-12-05T20:27:22+00:00"
-    }
-   ],
-   "hours": [
-    {
-     "value": "Monday-Friday 10 am-5 pm",
-     "quote": "Monday – Friday 10:00AM – 5:00PM",
-     "url": "https://www.ecseattle.org/",
-     "confidence": "high",
-     "needs_human_review": false,
-     "checked_at": "2026-12-05T20:27:22+00:00"
-    }
-   ]
-  },
-  "access_badges": [
-   "Free or sliding fee"
-  ],
-  "burden_score": 14,
-  "burden_inputs": {
-   "walk_in": {
-    "value": "unknown",
-    "based_on": "access_mode"
-   },
-   "no_id": {
-    "value": "unknown",
-    "based_on": "id_required"
-   },
-   "free_or_sliding": {
-    "value": "yes",
-    "based_on": "cost"
-   },
-   "near_transit": {
-    "value": "unknown",
-    "based_on": "transit_access"
-   },
-   "evening_weekend": {
-    "value": "unknown",
-    "based_on": "hours"
-   },
-   "no_waitlist": {
-    "value": "unknown",
-    "based_on": "waitlist_status"
-   },
-   "phone_option": {
-    "value": "unknown",
-    "based_on": "modality"
-   }
-  },
-  "review_links": {
-   "google_maps": "https://www.google.com/maps/search/?api=1&query=Ethiopian+Community+in+Seattle+%28ECS%29+Seattle+WA",
-   "yelp": "https://www.yelp.com/search?find_desc=Ethiopian+Community+in+Seattle+%28ECS%29&find_loc=Seattle%2C+WA",
-   "reddit": "https://www.reddit.com/search/?q=%22Ethiopian+Community+in+Seattle+%28ECS%29%22+Seattle"
-  },
-  "community_feedback": null,
-  "source_id": "curated",
-  "source_name": "Hand-checked entry from https://www.ecseattle.org/",
-  "source_publisher": "Ethiopian Community in Seattle",
-  "source_record_id": null,
-  "source_url": "https://www.ecseattle.org/",
-  "retrieved_at": "2026-12-05",
-  "source_updated_at": null,
-  "license": "Facts from ecseattle.org"
- },
- {
   "id": "curated:a8b811d1e9dc",
   "name": "Pierce County Eviction Prevention Program (past-due rent, monthly lottery)",
   "org": "Pierce County Human Services",
@@ -370610,5 +370515,2236 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from uwsc.org"
+ },
+ {
+  "id": "curated:37117c877754",
+  "name": "The Olympia Free Clinic - medical care (adults, uninsured or underinsured)",
+  "org": "The Olympia Free Clinic",
+  "sector": null,
+  "service_tags": [
+   "primary_care",
+   "medication_help"
+  ],
+  "programs": [],
+  "address": "520 Lilly Rd. NE, Building 3",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98506",
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 890-4074",
+  "url": "https://www.theolympiafreeclinic.org/clinic-hours",
+  "languages": [
+   "Spanish"
+  ],
+  "hours": "General medical clinic Fridays 11 am-1 pm (call or text to book)",
+  "eligibility_notes": "Free medical care for adults 18+ who are uninsured or underinsured (including Medicaid or Medicare patients who cannot get an appointment, or people who cannot afford their deductible). Treats immediate needs, gives initial care for conditions like diabetes and high blood pressure, and has a small in-house pharmacy of common medicines. Not a primary care provider; it helps you find one. Call or text, or come in during clinic hours. Spanish interpreters at most clinics.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in_or_appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "primary_care",
+     "quote": "We are happy to provide initial care for chronic medical conditions such as diabetes, high blood pressure, depression, and other conditions.",
+     "url": "https://www.theolympiafreeclinic.org/services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:17+00:00"
+    },
+    {
+     "value": "medication_help",
+     "quote": "We have an in-house pharmacy with a limited supply of common prescription medications to help meet your immediate needs.",
+     "url": "https://www.theolympiafreeclinic.org/services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:21+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Services within our clinic are provided at no cost to the patient.",
+     "url": "https://www.theolympiafreeclinic.org/services",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:55:21+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "Spanish",
+     "quote": "We have Spanish interpreters available during most of our clinics.",
+     "url": "https://www.theolympiafreeclinic.org/services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:23+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Fri 11-1",
+     "quote": "Fridays from 11 a.m. - 1 p.m.",
+     "url": "https://www.theolympiafreeclinic.org/clinic-hours",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:25+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "walk_in_or_appointment",
+     "quote": "We offer appointments and some walk-in visits for general medical care.",
+     "url": "https://www.theolympiafreeclinic.org/clinic-hours",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:25+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=The+Olympia+Free+Clinic+-+medical+care+%28adults%2C+uninsured+or+underinsured%29+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=The+Olympia+Free+Clinic+-+medical+care+%28adults%2C+uninsured+or+underinsured%29&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22The+Olympia+Free+Clinic+-+medical+care+%28adults%2C+uninsured+or+underinsured%29%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.theolympiafreeclinic.org/clinic-hours",
+  "source_publisher": "The Olympia Free Clinic",
+  "source_record_id": null,
+  "source_url": "https://www.theolympiafreeclinic.org/clinic-hours",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from theolympiafreeclinic.org"
+ },
+ {
+  "id": "curated:d2dad2f018ed",
+  "name": "Thurston County Public Health free car seat inspections (Olympia)",
+  "org": "Thurston County Public Health and Social Services",
+  "sector": "government",
+  "service_tags": [
+   "car_seat"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Olympia",
+  "state": "WA",
+  "zip": null,
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 867-2500",
+  "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free car seat inspections for families at the Public Health Lilly Road building in Olympia. Fill out the sign-up form on the page to request an appointment; call the Parent Child Health Program with questions.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "car_seat",
+     "quote": "We are now offering FREE car seat inspections for families at our Lilly Road building.",
+     "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:25+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Fill out this form to request an appointment to ensure your baby and/or child is riding correctly in the car!",
+     "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:27+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Thurston+County+Public+Health+free+car+seat+inspections+%28Olympia%29+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Thurston+County+Public+Health+free+car+seat+inspections+%28Olympia%29&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Thurston+County+Public+Health+free+car+seat+inspections+%28Olympia%29%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health",
+  "source_publisher": "Thurston County Public Health and Social Services",
+  "source_record_id": null,
+  "source_url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from thurstoncountywa.gov"
+ },
+ {
+  "id": "curated:66e043fc55a2",
+  "name": "Humane Society for Southwest Washington Community Veterinary Clinic (Hazel Dell)",
+  "org": "Humane Society for Southwest Washington",
+  "sector": null,
+  "service_tags": [
+   "pet_care"
+  ],
+  "programs": [],
+  "address": "10501 NE Highway 99, Suite 31",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": null,
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 984-6070",
+  "url": "https://www.southwesthumane.org/services/community-medicine",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Low-cost vet care for pets of income-qualified families: vaccine and wellness visits, spay and neuter, sick visits and dental consults (prices and income limits on the page). Appointments only; new slots open online on the 15th of each month. No emergency care.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pet_care",
+     "quote": "Services at the Community Veterinary Clinic are available only for income-qualified families.",
+     "url": "https://www.southwesthumane.org/services/community-medicine",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:27+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Pets must have an appointment to receive care - walk-ins are not available.",
+     "url": "https://www.southwesthumane.org/services/community-medicine",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:28+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Humane+Society+for+Southwest+Washington+Community+Veterinary+Clinic+%28Hazel+Dell%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Humane+Society+for+Southwest+Washington+Community+Veterinary+Clinic+%28Hazel+Dell%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Humane+Society+for+Southwest+Washington+Community+Veterinary+Clinic+%28Hazel+Dell%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.southwesthumane.org/services/community-medicine",
+  "source_publisher": "Humane Society for Southwest Washington",
+  "source_record_id": null,
+  "source_url": "https://www.southwesthumane.org/services/community-medicine",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from southwesthumane.org"
+ },
+ {
+  "id": "curated:896cdb70aea0",
+  "name": "Humane Society for Southwest Washington CHOW free pet food (ReTails, Vancouver)",
+  "org": "Humane Society for Southwest Washington",
+  "sector": null,
+  "service_tags": [
+   "pet_care"
+  ],
+  "programs": [],
+  "address": "5000 E Fourth Plain Blvd",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": null,
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 693-4746",
+  "url": "https://www.southwesthumane.org/services/pet-food-assistance",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free pet food through the CHOW program for any family or individual who needs it, picked up at the checkout counter of the ReTails thrift store during business hours.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pet_care",
+     "quote": "Our CHOW program is available to any family or individual in need of pet food assistance.",
+     "url": "https://www.southwesthumane.org/services/pet-food-assistance",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:28+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Humane+Society+for+Southwest+Washington+CHOW+free+pet+food+%28ReTails%2C+Vancouver%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Humane+Society+for+Southwest+Washington+CHOW+free+pet+food+%28ReTails%2C+Vancouver%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Humane+Society+for+Southwest+Washington+CHOW+free+pet+food+%28ReTails%2C+Vancouver%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.southwesthumane.org/services/pet-food-assistance",
+  "source_publisher": "Humane Society for Southwest Washington",
+  "source_record_id": null,
+  "source_url": "https://www.southwesthumane.org/services/pet-food-assistance",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from southwesthumane.org"
+ },
+ {
+  "id": "curated:a69871243366",
+  "name": "Greater Seattle Intergroup of Alcoholics Anonymous 24-hour hotline",
+  "org": "Greater Seattle Intergroup of Alcoholics Anonymous",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 587-2838",
+  "url": "https://www.seattleaa.org/",
+  "languages": [],
+  "hours": "24 hours",
+  "eligibility_notes": "Call any time to talk with a sober AA member and find in-person, online, and ASL or captioned AA meetings in the Seattle area. No dues or fees. Family members and friends of someone who drinks: Al-Anon and Alateen hold over 260 meetings a week in Washington, in person and online (wa-al-anon.org).",
+  "attributes": {},
+  "modality": [
+   "phone",
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "Call us 24 hours a day at (206) 587-2838 Find a Meeting Deaf Resources and ASL Meetings",
+     "url": "https://www.seattleaa.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:29+00:00"
+    },
+    {
+     "value": "peer_support",
+     "quote": "Call 206-587-2838 to speak to a sober alcoholic 24 hours a day.",
+     "url": "https://www.seattleaa.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:30+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "24 hours",
+     "quote": "Call us 24 hours a day at (206) 587-2838",
+     "url": "https://www.seattleaa.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:30+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Greater+Seattle+Intergroup+of+Alcoholics+Anonymous+24-hour+hotline+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Greater+Seattle+Intergroup+of+Alcoholics+Anonymous+24-hour+hotline&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Greater+Seattle+Intergroup+of+Alcoholics+Anonymous+24-hour+hotline%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.seattleaa.org/",
+  "source_publisher": "Greater Seattle Intergroup of Alcoholics Anonymous",
+  "source_record_id": null,
+  "source_url": "https://www.seattleaa.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from seattleaa.org"
+ },
+ {
+  "id": "curated:d8d722bfca71",
+  "name": "AA Spokane Central Office 24-hour answering service",
+  "org": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": "1700 W 7th, Suite 100",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99204",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 624-1442",
+  "url": "https://area92aa.org/contact-us/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "AA answering line for the Spokane area (24 hours): call to find local AA meeting times and places. No dues or fees. Family members and friends of someone who drinks: Al-Anon and Alateen hold over 260 meetings a week in Washington, in person and online (wa-al-anon.org).",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "509- 624-1442",
+     "url": "https://area92aa.org/contact-us/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:32+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=AA+Spokane+Central+Office+24-hour+answering+service+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=AA+Spokane+Central+Office+24-hour+answering+service&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22AA+Spokane+Central+Office+24-hour+answering+service%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://area92aa.org/contact-us/",
+  "source_publisher": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "source_record_id": null,
+  "source_url": "https://area92aa.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from area92aa.org"
+ },
+ {
+  "id": "curated:81d79da2ef43",
+  "name": "AA Central Washington Central Office (Yakima)",
+  "org": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": "1105 S 3rd Ave",
+  "city": "Yakima",
+  "state": "WA",
+  "zip": "98902",
+  "county": "Yakima",
+  "county_inferred": false,
+  "service_area": [
+   "Yakima"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 453-7680",
+  "url": "https://area92aa.org/contact-us/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "AA answering line for central Washington: call to find local AA meeting times and places. No dues or fees. Family members and friends of someone who drinks: Al-Anon and Alateen hold over 260 meetings a week in Washington, in person and online (wa-al-anon.org).",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "509 453-7680",
+     "url": "https://area92aa.org/contact-us/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=AA+Central+Washington+Central+Office+%28Yakima%29+Yakima+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=AA+Central+Washington+Central+Office+%28Yakima%29&find_loc=Yakima%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22AA+Central+Washington+Central+Office+%28Yakima%29%22+Yakima"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://area92aa.org/contact-us/",
+  "source_publisher": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "source_record_id": null,
+  "source_url": "https://area92aa.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from area92aa.org"
+ },
+ {
+  "id": "curated:e249eae2f6e1",
+  "name": "AA District 4 answering service (Tri-Cities)",
+  "org": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Kennewick",
+  "state": "WA",
+  "zip": null,
+  "county": "Benton",
+  "county_inferred": false,
+  "service_area": [
+   "Benton",
+   "Franklin"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 735-4086",
+  "url": "https://area92aa.org/contact-us/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "AA answering line for Kennewick, Pasco, Richland, Benton City, West Richland and Connell: call to find local AA meeting times and places. No dues or fees. Family members and friends of someone who drinks: Al-Anon and Alateen hold over 260 meetings a week in Washington, in person and online (wa-al-anon.org).",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "Answering Service: 509-735-4086",
+     "url": "https://area92aa.org/contact-us/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=AA+District+4+answering+service+%28Tri-Cities%29+Kennewick+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=AA+District+4+answering+service+%28Tri-Cities%29&find_loc=Kennewick%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22AA+District+4+answering+service+%28Tri-Cities%29%22+Kennewick"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://area92aa.org/contact-us/",
+  "source_publisher": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "source_record_id": null,
+  "source_url": "https://area92aa.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from area92aa.org"
+ },
+ {
+  "id": "curated:c48c7c2cee0f",
+  "name": "AA District 5 answering service (Wenatchee area)",
+  "org": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Wenatchee",
+  "state": "WA",
+  "zip": null,
+  "county": "Chelan",
+  "county_inferred": false,
+  "service_area": [
+   "Chelan",
+   "Douglas"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 664-6469",
+  "url": "https://area92aa.org/contact-us/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "AA answering line for Wenatchee, East Wenatchee, Cashmere, Leavenworth and nearby towns: call to find local AA meeting times and places. No dues or fees. Family members and friends of someone who drinks: Al-Anon and Alateen hold over 260 meetings a week in Washington, in person and online (wa-al-anon.org).",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "Answering Service: 509-664-6469",
+     "url": "https://area92aa.org/contact-us/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=AA+District+5+answering+service+%28Wenatchee+area%29+Wenatchee+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=AA+District+5+answering+service+%28Wenatchee+area%29&find_loc=Wenatchee%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22AA+District+5+answering+service+%28Wenatchee+area%29%22+Wenatchee"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://area92aa.org/contact-us/",
+  "source_publisher": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "source_record_id": null,
+  "source_url": "https://area92aa.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from area92aa.org"
+ },
+ {
+  "id": "curated:9db583b0e941",
+  "name": "AA District 9 answering service (Walla Walla)",
+  "org": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Walla Walla",
+  "state": "WA",
+  "zip": null,
+  "county": "Walla Walla",
+  "county_inferred": false,
+  "service_area": [
+   "Walla Walla"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 516-5277",
+  "url": "https://area92aa.org/contact-us/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "AA answering line for Walla Walla, Touchet, Lowden, Waitsburg and Prescott: call to find local AA meeting times and places. No dues or fees. Family members and friends of someone who drinks: Al-Anon and Alateen hold over 260 meetings a week in Washington, in person and online (wa-al-anon.org).",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "Answering Service: 509-516-5277",
+     "url": "https://area92aa.org/contact-us/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=AA+District+9+answering+service+%28Walla+Walla%29+Walla+Walla+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=AA+District+9+answering+service+%28Walla+Walla%29&find_loc=Walla+Walla%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22AA+District+9+answering+service+%28Walla+Walla%29%22+Walla+Walla"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://area92aa.org/contact-us/",
+  "source_publisher": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "source_record_id": null,
+  "source_url": "https://area92aa.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from area92aa.org"
+ },
+ {
+  "id": "curated:ed1ddb0e591e",
+  "name": "AA District 12 hotline (Okanogan County)",
+  "org": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Omak",
+  "state": "WA",
+  "zip": null,
+  "county": "Okanogan",
+  "county_inferred": false,
+  "service_area": [
+   "Okanogan"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 826-6299",
+  "url": "https://area92aa.org/contact-us/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "AA answering line for Omak, Okanogan, Twisp, Winthrop, Tonasket, Oroville, Brewster, Republic and nearby towns: call to find local AA meeting times and places. No dues or fees. Family members and friends of someone who drinks: Al-Anon and Alateen hold over 260 meetings a week in Washington, in person and online (wa-al-anon.org).",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "Hotline: 509-826-6299",
+     "url": "https://area92aa.org/contact-us/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=AA+District+12+hotline+%28Okanogan+County%29+Omak+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=AA+District+12+hotline+%28Okanogan+County%29&find_loc=Omak%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22AA+District+12+hotline+%28Okanogan+County%29%22+Omak"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://area92aa.org/contact-us/",
+  "source_publisher": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "source_record_id": null,
+  "source_url": "https://area92aa.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from area92aa.org"
+ },
+ {
+  "id": "curated:c426bcfaae9e",
+  "name": "AA District 19 answering service (Moses Lake and Othello)",
+  "org": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Moses Lake",
+  "state": "WA",
+  "zip": null,
+  "county": "Grant",
+  "county_inferred": false,
+  "service_area": [
+   "Grant",
+   "Adams"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(877) 740-2366",
+  "url": "https://area92aa.org/contact-us/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "AA answering line for Moses Lake, Ephrata, Quincy, Othello, Royal City, Soap Lake and Warden: call to find local AA meeting times and places. No dues or fees. Family members and friends of someone who drinks: Al-Anon and Alateen hold over 260 meetings a week in Washington, in person and online (wa-al-anon.org).",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "Answering Service: 877-740-2366",
+     "url": "https://area92aa.org/contact-us/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=AA+District+19+answering+service+%28Moses+Lake+and+Othello%29+Moses+Lake+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=AA+District+19+answering+service+%28Moses+Lake+and+Othello%29&find_loc=Moses+Lake%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22AA+District+19+answering+service+%28Moses+Lake+and+Othello%29%22+Moses+Lake"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://area92aa.org/contact-us/",
+  "source_publisher": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "source_record_id": null,
+  "source_url": "https://area92aa.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from area92aa.org"
+ },
+ {
+  "id": "curated:9e508c4acc3c",
+  "name": "AA District 22 answering service (Pullman and Colfax)",
+  "org": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Pullman",
+  "state": "WA",
+  "zip": null,
+  "county": "Whitman",
+  "county_inferred": false,
+  "service_area": [
+   "Whitman"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(208) 741-5483",
+  "url": "https://area92aa.org/contact-us/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "AA answering line for Pullman, Colfax and Oaksdale: call to find local AA meeting times and places. No dues or fees. Family members and friends of someone who drinks: Al-Anon and Alateen hold over 260 meetings a week in Washington, in person and online (wa-al-anon.org).",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "Answering Service: 208- 741-5483",
+     "url": "https://area92aa.org/contact-us/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=AA+District+22+answering+service+%28Pullman+and+Colfax%29+Pullman+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=AA+District+22+answering+service+%28Pullman+and+Colfax%29&find_loc=Pullman%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22AA+District+22+answering+service+%28Pullman+and+Colfax%29%22+Pullman"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://area92aa.org/contact-us/",
+  "source_publisher": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "source_record_id": null,
+  "source_url": "https://area92aa.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from area92aa.org"
+ },
+ {
+  "id": "curated:f37467066340",
+  "name": "AA Southeast Washington 24-hour answering service (Clarkston)",
+  "org": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Clarkston",
+  "state": "WA",
+  "zip": null,
+  "county": "Asotin",
+  "county_inferred": false,
+  "service_area": [
+   "Asotin",
+   "Garfield"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(888) 416-2016",
+  "url": "https://area92aa.org/contact-us/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "AA answering line for Clarkston, Asotin and Pomeroy (24 hours): call to find local AA meeting times and places. No dues or fees. Family members and friends of someone who drinks: Al-Anon and Alateen hold over 260 meetings a week in Washington, in person and online (wa-al-anon.org).",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "888-416-2016",
+     "url": "https://area92aa.org/contact-us/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=AA+Southeast+Washington+24-hour+answering+service+%28Clarkston%29+Clarkston+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=AA+Southeast+Washington+24-hour+answering+service+%28Clarkston%29&find_loc=Clarkston%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22AA+Southeast+Washington+24-hour+answering+service+%28Clarkston%29%22+Clarkston"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://area92aa.org/contact-us/",
+  "source_publisher": "Alcoholics Anonymous (Eastern Washington Area 92)",
+  "source_record_id": null,
+  "source_url": "https://area92aa.org/contact-us/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from area92aa.org"
+ },
+ {
+  "id": "curated:8bab1f0a3961",
+  "name": "Recovery Café (SODO and South Lake Union, Seattle)",
+  "org": "Recovery Café",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support",
+   "meal_program"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://recoverycafe.org/get-recovery/membership-requirements/",
+  "languages": [],
+  "hours": "SODO Monday-Friday 9 am-3 pm; South Lake Union Tuesday-Saturday noon-6 pm",
+  "eligibility_notes": "A free-membership recovery community for people recovering from addiction, homelessness, trauma or mental health challenges: meals, a weekly Recovery Circle, classes and referrals. Members stay drug and alcohol free while at the Café. Walk in any open day to learn more; new member introductions Tuesdays at 2 pm. SODO open Monday-Friday 9 am-3 pm; South Lake Union Tuesday-Saturday noon-6 pm. Family members and friends of someone who drinks: Al-Anon and Alateen hold over 260 meetings a week in Washington, in person and online (wa-al-anon.org).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "A supportive, healing community of individuals in recovery from homelessness, addiction, trauma, and other mental health challenges;",
+     "url": "https://recoverycafe.org/get-recovery/membership-requirements/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:33+00:00"
+    },
+    {
+     "value": "peer_support",
+     "quote": "A Recovery Circle in which you experience being known and loved;",
+     "url": "https://recoverycafe.org/get-recovery/membership-requirements/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:35+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Membership is free.",
+     "url": "https://recoverycafe.org/get-recovery/membership-requirements/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:55:35+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "walk_in",
+     "quote": "The best way is to walk in our doors any day!",
+     "url": "https://recoverycafe.org/get-recovery/membership-requirements/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:35+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "SODO Mon-Fri 9-3",
+     "quote": "Recovery Café SODO is open Monday-Friday from 9am to 3pm.",
+     "url": "https://recoverycafe.org/schedule/?location=sodo",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:35+00:00"
+    },
+    {
+     "value": "SLU Tue-Sat 12-6",
+     "quote": "Recovery Café South Lake Union is open Tuesday through Saturday from 12pm until 6pm.",
+     "url": "https://recoverycafe.org/schedule/?location=sodo",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:37+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Recovery+Caf%C3%A9+%28SODO+and+South+Lake+Union%2C+Seattle%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Recovery+Caf%C3%A9+%28SODO+and+South+Lake+Union%2C+Seattle%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Recovery+Caf%C3%A9+%28SODO+and+South+Lake+Union%2C+Seattle%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://recoverycafe.org/get-recovery/membership-requirements/",
+  "source_publisher": "Recovery Café",
+  "source_record_id": null,
+  "source_url": "https://recoverycafe.org/get-recovery/membership-requirements/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from recoverycafe.org"
+ },
+ {
+  "id": "curated:e9dd0d8b3092",
+  "name": "SMART Recovery meetings (online and in person)",
+  "org": "SMART Recovery",
+  "sector": null,
+  "service_tags": [
+   "recovery_support",
+   "peer_support",
+   "statewide"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": null,
+  "county_inferred": false,
+  "service_area": [
+   "statewide"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://smartrecovery.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free recovery meetings led by trained facilitators, online and in person across the US, plus Family & Friends groups for loved ones. Can be used alone or with other approaches, at any stage of change. Find a meeting on the website or app.",
+  "attributes": {},
+  "modality": [
+   "virtual",
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "recovery_support",
+     "quote": "Free recovery and Family & Friends support groups led by trained facilitators.",
+     "url": "https://smartrecovery.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:37+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Free recovery and Family & Friends support groups led by trained facilitators.",
+     "url": "https://smartrecovery.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:55:38+00:00"
+    }
+   ],
+   "modality": [
+    {
+     "value": "virtual",
+     "quote": "In-person a nd online nationwide.",
+     "url": "https://smartrecovery.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:38+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=SMART+Recovery+meetings+%28online+and+in+person%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=SMART+Recovery+meetings+%28online+and+in+person%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22SMART+Recovery+meetings+%28online+and+in+person%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://smartrecovery.org/",
+  "source_publisher": "SMART Recovery",
+  "source_record_id": null,
+  "source_url": "https://smartrecovery.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from smartrecovery.org"
+ },
+ {
+  "id": "curated:d88a6c81f95b",
+  "name": "GreenStage free Shakespeare in the Park (Seattle, summer)",
+  "org": "GreenStage",
+  "sector": null,
+  "service_tags": [
+   "free_recreation"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://greenstage.org/shakespeare-in-the-park/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free outdoor Shakespeare in Seattle parks every summer. Seasonal: the 2026 season has ended; the 2027 season is announced, with the Seattle Outdoor Theater Festival on July 10 and 11, 2027. Check the site in spring for park dates.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_recreation",
+     "quote": "GreenStage’s 38th Season of FREE Shakespeare in the Park!",
+     "url": "https://greenstage.org/shakespeare-in-the-park/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:38+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "GreenStage’s 38th Season of FREE Shakespeare in the Park!",
+     "url": "https://greenstage.org/shakespeare-in-the-park/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:55:39+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=GreenStage+free+Shakespeare+in+the+Park+%28Seattle%2C+summer%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=GreenStage+free+Shakespeare+in+the+Park+%28Seattle%2C+summer%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22GreenStage+free+Shakespeare+in+the+Park+%28Seattle%2C+summer%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://greenstage.org/shakespeare-in-the-park/",
+  "source_publisher": "GreenStage",
+  "source_record_id": null,
+  "source_url": "https://greenstage.org/shakespeare-in-the-park/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from greenstage.org"
+ },
+ {
+  "id": "curated:1502211b879b",
+  "name": "YMCA of Greater Seattle financial assistance (memberships and programs)",
+  "org": "YMCA of Greater Seattle",
+  "sector": null,
+  "service_tags": [
+   "free_recreation"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.seattleymca.org/membership/financial-assistance",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Income-based help paying for a YMCA membership or programs (fitness, classes, family programs) when the lowest price is still too much. Apply online; awards last up to 12 months, as funding allows.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_recreation",
+     "quote": "we offer income-based financial assistance for memberships and programs as funding allows.",
+     "url": "https://www.seattleymca.org/membership/financial-assistance",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:39+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=YMCA+of+Greater+Seattle+financial+assistance+%28memberships+and+programs%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=YMCA+of+Greater+Seattle+financial+assistance+%28memberships+and+programs%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22YMCA+of+Greater+Seattle+financial+assistance+%28memberships+and+programs%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.seattleymca.org/membership/financial-assistance",
+  "source_publisher": "YMCA of Greater Seattle",
+  "source_record_id": null,
+  "source_url": "https://www.seattleymca.org/membership/financial-assistance",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from seattleymca.org"
+ },
+ {
+  "id": "curated:f0cbf4f99ed9",
+  "name": "Tacoma Art Museum free Thursday nights",
+  "org": "Tacoma Art Museum",
+  "sector": null,
+  "service_tags": [
+   "free_recreation"
+  ],
+  "programs": [],
+  "address": "1701 Pacific Avenue",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98402",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 272-4258",
+  "url": "https://www.tacomaartmuseum.org/visit/",
+  "languages": [],
+  "hours": "Free Thursdays 5-8 pm",
+  "eligibility_notes": "Free museum admission every Thursday 5-8 pm, plus free community festival days during the year. Caregivers of people with disabilities get in free.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_recreation",
+     "quote": "Every Thursday Night (5 pm – 8 pm): FREE",
+     "url": "https://www.tacomaartmuseum.org/visit/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:40+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Thu 5-8 pm free",
+     "quote": "Thursday 10am – 8pm, free admission 5pm – 8pm",
+     "url": "https://www.tacomaartmuseum.org/visit/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:42+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Tacoma+Art+Museum+free+Thursday+nights+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Tacoma+Art+Museum+free+Thursday+nights&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Tacoma+Art+Museum+free+Thursday+nights%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.tacomaartmuseum.org/visit/",
+  "source_publisher": "Tacoma Art Museum",
+  "source_record_id": null,
+  "source_url": "https://www.tacomaartmuseum.org/visit/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from tacomaartmuseum.org"
+ },
+ {
+  "id": "curated:4d7032c38057",
+  "name": "Museum of Glass free Third Thursday evenings (Tacoma)",
+  "org": "Museum of Glass",
+  "sector": null,
+  "service_tags": [
+   "free_recreation"
+  ],
+  "programs": [],
+  "address": "1801 Dock Street",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98402",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 284-4750",
+  "url": "https://www.museumofglass.org/visit",
+  "languages": [],
+  "hours": "Free third Thursday of each month 5-8 pm",
+  "eligibility_notes": "Free admission 5-8 pm on the third Thursday of each month; children under 6 always free; ask at the desk about EBT discounts.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_recreation",
+     "quote": "Museum of Glass is open late the Third Thursday of each month — with free admission from 5–8pm.",
+     "url": "https://www.museumofglass.org/visit",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:55:42+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Museum+of+Glass+free+Third+Thursday+evenings+%28Tacoma%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Museum+of+Glass+free+Third+Thursday+evenings+%28Tacoma%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Museum+of+Glass+free+Third+Thursday+evenings+%28Tacoma%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.museumofglass.org/visit",
+  "source_publisher": "Museum of Glass",
+  "source_record_id": null,
+  "source_url": "https://www.museumofglass.org/visit",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from museumofglass.org"
  }
 ]

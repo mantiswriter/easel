@@ -69,6 +69,8 @@ NEED_PROGRAMS = {
     "child_support": [], "id_documents": [], "car_seat": [], "breast_pump": [],
     # Round 8
     "hygiene": [], "diabetes": [],
+    # Round 18: screened only (no help_wanted code), when risk_factors include substance_use
+    "substance_use_support": [],
 }
 # Optional `home_problems` answers (Kaiser social health screener): each screens in home_repair_safety and is met
 # by these tags. Heat is also met by heating-bill help and weatherization.
@@ -91,7 +93,7 @@ NEED_TAGS = {
     "safety": {"domestic_violence", "sexual_assault"},
     "transportation": {"transit_fare_help", "rides_general"},
     "disability_support": {"disability_services"},
-    "social_connection": {"social_connection"},
+    "social_connection": {"social_connection", "free_recreation"},
     "caregiver_support": {"caregiver_support"},
     "pet_care": {"pet_care"},
     "employment": {"employment_services", "bfet"},
@@ -112,13 +114,15 @@ NEED_TAGS = {
     "phone_internet": {"internet_device"},
     "hygiene": {"hygiene_center"},
     "diabetes": {"diabetes_education"},
+    "substance_use_support": {"substance_use_treatment", "opioid_treatment_program", "pcap", "recovery_support"},
 }
 # Sites that deliver a program the engine links to several needs still serve only these needs (a LIHEAP agency
 # pays heating bills, it does not solve housing; Lifeline is a phone/internet discount, not utility help).
 TAG_NEEDS = {"energy_assistance": {"utilities"}, "food_benefit": {"food"}, "bfet": {"employment", "education"}, "tenant_rights": {"legal_help"}, "phone_internet_help": {"phone_internet"},
              "paid_leave": {"time_off_work", "money"}, "benefits_office": {"money", "food"},
              "pregnancy_loss_support": {"emotional_support"}, "deaf_mental_health": {"emotional_support"},
-             "internet_device": {"phone_internet"}, "hygiene_center": {"hygiene"}, "diabetes_education": {"diabetes"}}
+             "internet_device": {"phone_internet"}, "hygiene_center": {"hygiene"}, "diabetes_education": {"diabetes"},
+             "free_recreation": {"social_connection"}, "recovery_support": {"substance_use_support"}}
 # A benefits office is where you apply; skip programs the person already receives (current_benefits values).
 RECEIVING = {"snap": "basic_food", "tanf": "tanf"}
 # Survivor services are suggested only when the person's own answers raise safety (never as a generic match).
@@ -132,7 +136,10 @@ PURCHASE_TAGS = {"internet_device"}
 # A mutual aid group's rent or utility help is small and depends on donations: count it as indirect.
 MUTUAL_AID_INDIRECT_TAGS = {"rent_utility_help"}
 # Treatment programs are suggested only when the person's answers mention substance use.
-SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program", "pcap"}  # PCAP: for parents who used substances in pregnancy
+SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program", "pcap", "recovery_support"}  # PCAP: for parents who used substances in pregnancy
+# Recovery helplines and meeting finders (AA, NA, SMART) and free recreation (community dance, free theatre) point
+# people to help or are a lighter option: they count like a navigator, so a direct site for the same need comes first.
+SECONDARY_TAGS = {"recovery_support", "free_recreation"}
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
 NO_RENTAL = {"shelter", "no_steady_place"}  # no lease or rent to help with
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
@@ -223,6 +230,8 @@ def needs(p):
         screened.add("transportation")
     if "intimate_partner_violence" in lst(p.get("risk_factors")):
         screened.add("safety")
+    if "substance_use" in lst(p.get("risk_factors")):  # treatment and recovery support, offered only on this answer
+        screened.add("substance_use_support")
     if p.get("child_special_health_needs") == "yes":
         screened.add("child_health")
     if "perinatal_mental_health" in lst(p.get("risk_factors")) or p.get("pregnancy_status") == "pregnancy_ended_no_birth":
@@ -415,7 +424,7 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     if tags & SENSITIVE_TAGS and "safety" not in asked | screened:
         return "skip", "survivor services are offered only when the person's answers point to a safety need"
     if tags & SUD_TAGS and "substance_use" not in lst(p.get("risk_factors")):
-        return "skip", "substance use treatment is offered only when the person's answers mention substance use"
+        return "skip", "substance use treatment and recovery support are offered only when the person's answers mention substance use"
     linked = [(x["program_id"], x["relation"]) for x in s["programs"] if x["program_id"] in PREFIX]
     gated = [GATED_TAGS[t] for t in tags if t in GATED_TAGS]
     statuses = {pid: res[pid] for pid, _ in linked}
@@ -468,7 +477,7 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     # a program reached only through an indirect tag's gate (SNAP Produce Match -> Basic Food) is not delivered here
     gate_only = {GATED_TAGS[t] for t in tags & INDIRECT_TAGS if t in GATED_TAGS} - set(relation)
     for n in met:
-        via_tag = NEED_TAGS.get(n, set()) & (tags - INDIRECT_TAGS - PURCHASE_TAGS - (MUTUAL_AID_INDIRECT_TAGS if "mutual_aid" in tags else set()))
+        via_tag = NEED_TAGS.get(n, set()) & (tags - INDIRECT_TAGS - PURCHASE_TAGS - SECONDARY_TAGS - (MUTUAL_AID_INDIRECT_TAGS if "mutual_aid" in tags else set()))
         via_prog = any(pid in NEED_PROGRAMS[n] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
                        and relation.get(pid, "delivers") not in INDIRECT_RELATIONS
                        and (pid, n) not in INDIRECT_PROGRAM_NEEDS for pid in statuses if pid not in gate_only)
@@ -658,8 +667,9 @@ def recommend(p, services, places, top_n=3):
                 # but not a first (even indirect) option for another asked need (40)
             if not gain and set(c["met"]) & asked and set(c["s"]["service_tags"]) & PURCHASE_TAGS:
                 gain = 45  # a low-cost store as the next option after the free discount
-            if not gain and c["pref"] and set(c["direct"]) & (asked | screened):
-                gain = 30 * c["pref"]  # run for the person's chosen community or disability: worth a second option
+            if not gain and c["pref"] and set(c["met"]) & (asked | screened):
+                gain = 30 * c["pref"]  # run for the person's chosen community or disability: worth a second option,
+                # even when it is a navigator (a community center that helps people apply)
             if not gain and (set(c["met"]) - cov_any) & implied:
                 gain = 20
             # The private-practice penalty only applies until a community option for that need is picked.
