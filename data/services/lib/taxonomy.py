@@ -178,6 +178,9 @@ COMMUNITY_OF_SOURCE_TEXT = {
     "East African Refugees and Immigrants": {"african", "immigrant_refugee"},
     "Ethiopian and East African community": {"ethiopian", "african"},
     "Pacific Islanders": {"pacific_islander"},
+    # Round 14 wording: Postpartum Support International online groups.
+    "Asian, South Asian, Pacific Islander, or Asian American": {"asian", "south_asian", "pacific_islander"},
+    "Black or African-American": {"black"}, "Latina, Latinx, or Latino": {"latino"},
 }
 
 
@@ -227,6 +230,8 @@ DISABILITY_OF_SOURCE_TEXT = {
     "autism spectrum disorder": {"autistic"}, "autistic individuals": {"autistic"},
     "intellectual and/or developmental disabilities": {"intellectual_developmental"},
     "intellectual and developmental disabilities (IDD)": {"intellectual_developmental"},
+    # Round 14 wording: Postpartum Support International online groups.
+    "Autistic Moms and Birthing People": {"autistic"},
 }
 
 

@@ -146,7 +146,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 19,
+  "n_candidates": 21,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -302,7 +302,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 22,
+  "n_candidates": 24,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -471,7 +471,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 30,
+  "n_candidates": 32,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -641,7 +641,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 32,
+  "n_candidates": 34,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -798,7 +798,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 41,
+  "n_candidates": 43,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -950,7 +950,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 4,
+  "n_candidates": 5,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1114,7 +1114,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 71,
+  "n_candidates": 73,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1274,7 +1274,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 31,
+  "n_candidates": 33,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1436,7 +1436,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 40,
+  "n_candidates": 42,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1594,7 +1594,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 37,
+  "n_candidates": 39,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1760,7 +1760,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 567,
+  "n_candidates": 574,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -1914,7 +1914,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 269,
+  "n_candidates": 273,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2073,7 +2073,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 129,
+  "n_candidates": 131,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2235,7 +2235,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 255,
+  "n_candidates": 262,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2393,7 +2393,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 160,
+  "n_candidates": 161,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2416,11 +2416,11 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "dcyf_strengthening_families:73a781ba3245",
-    "name": "ChildStrive - Nurse-Family Partnership home visiting",
-    "org": "ChildStrive",
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support; free",
+    "service_id": "curated:ba164b01d42e",
+    "name": "Sea Mar WIC breast pumps and breastfeeding help (Everett, 4005 Colby Ave)",
+    "org": "Sea Mar Community Health Centers",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support",
     "needs_met": [
      "pregnancy_and_parenting_support"
     ],
@@ -2428,36 +2428,33 @@
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "nurse_family_partnership: missing_info"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
-     "home_visit"
+     "in_person"
     ],
-    "address": null,
-    "phone": "(425) 245-8377",
-    "url": "https://childstrive.org/nurse-family-partnership/",
+    "address": "4005 Colby Ave, Everett",
+    "phone": "(425) 252-5303",
+    "url": "https://www.seamar.org/wic-nutrition.html",
     "hours": null,
     "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
-    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
-    "score": 146.4
+    "source_url": "https://www.seamar.org/wic-nutrition.html",
+    "source_name": "Hand-checked entry from https://www.seamar.org/wic-nutrition.html",
+    "score": 150.0
    },
    {
     "service_id": "nppes_perinatal:1073057089",
@@ -2561,7 +2558,7 @@
     ]
    }
   ],
-  "n_candidates": 129,
+  "n_candidates": 132,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2721,7 +2718,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 130,
+  "n_candidates": 132,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2893,7 +2890,7 @@
     ]
    }
   ],
-  "n_candidates": 69,
+  "n_candidates": 74,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3050,7 +3047,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 94,
+  "n_candidates": 100,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3214,7 +3211,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 752,
+  "n_candidates": 759,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3370,7 +3367,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 136,
+  "n_candidates": 138,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3536,7 +3533,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 76,
+  "n_candidates": 78,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3686,7 +3683,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 58,
+  "n_candidates": 60,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3854,7 +3851,7 @@
     ]
    }
   ],
-  "n_candidates": 266,
+  "n_candidates": 268,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4016,7 +4013,7 @@
     ]
    }
   ],
-  "n_candidates": 32,
+  "n_candidates": 34,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4175,7 +4172,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 33,
+  "n_candidates": 36,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4329,7 +4326,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 60,
+  "n_candidates": 62,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4493,7 +4490,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 51,
+  "n_candidates": 53,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4663,7 +4660,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 52,
+  "n_candidates": 54,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -4829,7 +4826,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 61,
+  "n_candidates": 63,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5012,7 +5009,7 @@
     ]
    }
   ],
-  "n_candidates": 64,
+  "n_candidates": 66,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5173,7 +5170,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 62,
+  "n_candidates": 66,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5331,7 +5328,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 66,
+  "n_candidates": 68,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5490,7 +5487,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 73,
+  "n_candidates": 75,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5647,7 +5644,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 34,
+  "n_candidates": 36,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5811,7 +5808,7 @@
     ]
    }
   ],
-  "n_candidates": 79,
+  "n_candidates": 81,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -5972,7 +5969,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 93,
+  "n_candidates": 95,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6135,7 +6132,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 54,
+  "n_candidates": 56,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6297,7 +6294,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 126,
+  "n_candidates": 128,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6455,7 +6452,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 31,
+  "n_candidates": 33,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6619,7 +6616,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 65,
+  "n_candidates": 67,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6784,7 +6781,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 32,
+  "n_candidates": 34,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6948,7 +6945,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 89,
+  "n_candidates": 94,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7014,6 +7011,48 @@
     "score": 143.8
    },
    {
+    "service_id": "curated:92bd1e24c77e",
+    "name": "PSI online support group: Black Moms Connect",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; run for your community (Black or African-American); free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 102.9
+   },
+   {
     "service_id": "curated:e73644646782",
     "name": "Atlantic Street Center",
     "org": "Atlantic Street Center",
@@ -7053,57 +7092,10 @@
     "source_url": "https://atlanticstreetcenter.org",
     "source_name": "Hand-checked entry from https://atlanticstreetcenter.org",
     "score": 101.0
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-000603",
-    "name": "Tb Control Program-Public Health",
-    "org": "King County",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 0.3,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "325 9th Ave, Seattle",
-    "phone": "(206) 744-4579",
-    "url": "http://www.kingcounty.gov/healthservices/health/communicable/tb.aspx",
-    "hours": "37.5 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.8
    }
   ],
   "excluded": [],
-  "n_candidates": 710,
+  "n_candidates": 718,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7269,7 +7261,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 321,
+  "n_candidates": 328,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7426,7 +7418,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 132,
+  "n_candidates": 134,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7596,7 +7588,7 @@
     ]
    }
   ],
-  "n_candidates": 65,
+  "n_candidates": 66,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7770,7 +7762,7 @@
     ]
    }
   ],
-  "n_candidates": 772,
+  "n_candidates": 779,
   "unmet_needs": [
    "legal_help"
   ],
@@ -7840,6 +7832,46 @@
     "score": 159.3
    },
    {
+    "service_id": "curated:4330b3993db3",
+    "name": "Tacoma Public Library mobile hotspot lending",
+    "org": "Tacoma Public Library",
+    "sector": "government",
+    "why": "you asked for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 6.6,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Tacoma",
+    "phone": null,
+    "url": "https://www.tacomalibrary.org/mobile-hotspot/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.tacomalibrary.org/mobile-hotspot/",
+    "source_name": "Hand-checked entry from https://www.tacomalibrary.org/mobile-hotspot/",
+    "score": 151.5
+   },
+   {
     "service_id": "dshs_cso:cc8ee6ba013f",
     "name": "Lakewood Community Services Office",
     "org": "WA DSHS",
@@ -7888,51 +7920,10 @@
     "source_url": "https://www.dshs.wa.gov/office-locations",
     "source_name": "DSHS Community Services Office locations",
     "score": 96.7
-   },
-   {
-    "service_id": "curated:38d79ec7ea26",
-    "name": "PCs for People Washington (low-cost computers and internet)",
-    "org": "PCs for People",
-    "sector": "nonprofit",
-    "why": "you asked for help with phone internet",
-    "needs_met": [
-     "phone_internet"
-    ],
-    "needs_met_directly": [],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "virtual",
-     "phone"
-    ],
-    "address": null,
-    "phone": "(877) 450-8585",
-    "url": "https://www.pcsforpeople.org/locations/seattle-wa/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.pcsforpeople.org/locations/seattle-wa/",
-    "source_name": "Hand-checked entry from https://www.pcsforpeople.org/locations/seattle-wa/",
-    "score": 141.4
    }
   ],
   "excluded": [],
-  "n_candidates": 249,
+  "n_candidates": 256,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8092,7 +8083,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 43,
+  "n_candidates": 44,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8255,7 +8246,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 611,
+  "n_candidates": 618,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8435,7 +8426,7 @@
     ]
    }
   ],
-  "n_candidates": 568,
+  "n_candidates": 575,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8609,7 +8600,7 @@
     ]
    }
   ],
-  "n_candidates": 714,
+  "n_candidates": 722,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8777,7 +8768,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 529,
+  "n_candidates": 536,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8935,7 +8926,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 735,
+  "n_candidates": 742,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9051,47 +9042,46 @@
     "score": 110.5
    },
    {
-    "service_id": "curated:5bf29258573f",
-    "name": "CISC Seattle Family Resource Center",
-    "org": "Chinese Information and Service Center",
+    "service_id": "curated:29f195e53cf0",
+    "name": "PSI online support group: Asian, Pacific Islander, and Desi Moms",
+    "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you qualify for help with pregnancy and parenting support; staff speak Chinese",
+    "why": "you qualify for help with emotional support; run for your community (Asian, South Asian, Pacific Islander, or Asian American); free",
     "needs_met": [
-     "pregnancy_and_parenting_support"
+     "emotional_support"
     ],
     "needs_met_directly": [
-     "pregnancy_and_parenting_support"
+     "emotional_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 13.6,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "611 S Lane St, Seattle",
-    "phone": "(206) 624-5633",
-    "url": "https://cisc-seattle.org/family-support/",
-    "hours": "Mon-Fri 8:30 AM-5:00 PM",
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
-     "staff speak Chinese"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
-    "burden_score": 0,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://cisc-seattle.org/family-support/",
-    "source_name": "Hand-checked entry from https://cisc-seattle.org/family-support/",
-    "score": 84.8
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 87.9
    }
   ],
   "excluded": [
@@ -9113,15 +9103,13 @@
     ]
    }
   ],
-  "n_candidates": 332,
+  "n_candidates": 338,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
    "known_gap": [],
-   "warn": [
-    "CISC Seattle Family Resource Center: run for another community (immigrants who speak Cantonese, Mandarin, Russian, Vietnamese, Ukrainian, Spanish)"
-   ]
+   "warn": []
   }
  },
  {
@@ -9290,7 +9278,7 @@
     ]
    }
   ],
-  "n_candidates": 345,
+  "n_candidates": 350,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9459,7 +9447,7 @@
     ]
    }
   ],
-  "n_candidates": 561,
+  "n_candidates": 569,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9623,7 +9611,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 291,
+  "n_candidates": 292,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9788,7 +9776,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 687,
+  "n_candidates": 694,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9948,7 +9936,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 506,
+  "n_candidates": 513,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10114,7 +10102,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 568,
+  "n_candidates": 575,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10275,7 +10263,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 579,
+  "n_candidates": 586,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10443,7 +10431,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 559,
+  "n_candidates": 566,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10609,7 +10597,7 @@
     ]
    }
   ],
-  "n_candidates": 341,
+  "n_candidates": 346,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10797,7 +10785,7 @@
     ]
    }
   ],
-  "n_candidates": 286,
+  "n_candidates": 293,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10951,7 +10939,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 409,
+  "n_candidates": 416,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11126,7 +11114,7 @@
     ]
    }
   ],
-  "n_candidates": 315,
+  "n_candidates": 322,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11284,7 +11272,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 239,
+  "n_candidates": 246,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11391,11 +11379,11 @@
     "score": 71.4
    },
    {
-    "service_id": "curated:2180f38d0455",
-    "name": "Postpartum Support International HelpLine",
+    "service_id": "curated:92d4c2d651db",
+    "name": "PSI online support group: Single Perinatal Parent Support",
     "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you qualify for help with emotional support",
+    "why": "you qualify for help with emotional support; free",
     "needs_met": [
      "emotional_support"
     ],
@@ -11408,34 +11396,33 @@
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone",
      "virtual"
     ],
     "address": null,
-    "phone": "(800) 944-4773",
-    "url": "https://postpartum.net/get-help/",
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://postpartum.net/get-help/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 71.4
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 77.9
    }
   ],
   "excluded": [],
-  "n_candidates": 4,
+  "n_candidates": 5,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11591,7 +11578,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 140,
+  "n_candidates": 147,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11752,7 +11739,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 268,
+  "n_candidates": 272,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11906,7 +11893,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 353,
+  "n_candidates": 357,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -12074,7 +12061,7 @@
     ]
    }
   ],
-  "n_candidates": 126,
+  "n_candidates": 130,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -12183,11 +12170,11 @@
     "score": 101.4
    },
    {
-    "service_id": "curated:2180f38d0455",
-    "name": "Postpartum Support International HelpLine",
+    "service_id": "curated:92d4c2d651db",
+    "name": "PSI online support group: Single Perinatal Parent Support",
     "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "your answers suggest emotional support",
+    "why": "your answers suggest emotional support; free",
     "needs_met": [
      "emotional_support"
     ],
@@ -12200,34 +12187,33 @@
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone",
      "virtual"
     ],
     "address": null,
-    "phone": "(800) 944-4773",
-    "url": "https://postpartum.net/get-help/",
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://postpartum.net/get-help/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 101.4
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 107.9
    }
   ],
   "excluded": [],
-  "n_candidates": 4,
+  "n_candidates": 5,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -12393,7 +12379,7 @@
     ]
    }
   ],
-  "n_candidates": 180,
+  "n_candidates": 184,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -12559,7 +12545,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 208,
+  "n_candidates": 210,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -12740,7 +12726,7 @@
     ]
    }
   ],
-  "n_candidates": 207,
+  "n_candidates": 209,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -12902,7 +12888,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 136,
+  "n_candidates": 138,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13063,7 +13049,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 69,
+  "n_candidates": 74,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13221,7 +13207,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 73,
+  "n_candidates": 78,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13386,7 +13372,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 86,
+  "n_candidates": 91,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13543,7 +13529,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 91,
+  "n_candidates": 96,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13707,7 +13693,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 148,
+  "n_candidates": 154,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13867,7 +13853,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 254,
+  "n_candidates": 255,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14060,7 +14046,7 @@
     ]
    }
   ],
-  "n_candidates": 303,
+  "n_candidates": 305,
   "unmet_needs": [
    "childcare",
    "legal_help"
@@ -14223,7 +14209,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 127,
+  "n_candidates": 129,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14384,7 +14370,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 134,
+  "n_candidates": 136,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14557,7 +14543,7 @@
     ]
    }
   ],
-  "n_candidates": 68,
+  "n_candidates": 70,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14726,7 +14712,7 @@
     ]
    }
   ],
-  "n_candidates": 65,
+  "n_candidates": 67,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -14892,7 +14878,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 70,
+  "n_candidates": 75,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15053,7 +15039,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 67,
+  "n_candidates": 72,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15217,7 +15203,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 117,
+  "n_candidates": 119,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15376,7 +15362,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 60,
+  "n_candidates": 62,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15532,7 +15518,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 60,
+  "n_candidates": 62,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15694,7 +15680,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 51,
+  "n_candidates": 53,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15858,7 +15844,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 58,
+  "n_candidates": 59,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16021,7 +16007,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 35,
+  "n_candidates": 37,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16191,7 +16177,7 @@
     ]
    }
   ],
-  "n_candidates": 60,
+  "n_candidates": 62,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16501,7 +16487,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 728,
+  "n_candidates": 735,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16566,6 +16552,48 @@
     "score": 158.2
    },
    {
+    "service_id": "curated:92bd1e24c77e",
+    "name": "PSI online support group: Black Moms Connect",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support; run for your community (Black or African-American); free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 182.9
+   },
+   {
     "service_id": "curated:e73644646782",
     "name": "Atlantic Street Center",
     "org": "Atlantic Street Center",
@@ -16605,49 +16633,6 @@
     "source_url": "https://atlanticstreetcenter.org",
     "source_name": "Hand-checked entry from https://atlanticstreetcenter.org",
     "score": 175.0
-   },
-   {
-    "service_id": "hca_first_steps_mss:83b3b4d68266",
-    "name": "International Community Health Services - International District Medical and Dental Clinic",
-    "org": "International Community Health Services",
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "needs_met_directly": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "first_steps: eligible_now"
-    ],
-    "distance_km": 2.0,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "720 8th Ave. S, Seattle",
-    "phone": "(206) 788-3754",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 158.5
    }
   ],
   "excluded": [
@@ -16668,7 +16653,7 @@
     ]
    }
   ],
-  "n_candidates": 531,
+  "n_candidates": 539,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16834,7 +16819,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 354,
+  "n_candidates": 359,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16899,6 +16884,48 @@
     "score": 181.4
    },
    {
+    "service_id": "curated:92bd1e24c77e",
+    "name": "PSI online support group: Black Moms Connect",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; run for your community (Black or African-American); free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 102.9
+   },
+   {
     "service_id": "hrsa_health_centers:BPS-H80-011122",
     "name": "Unify Community Health, Northeast",
     "org": "Yakima Valley Farm Workers Clinic",
@@ -16944,53 +16971,10 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 94.4
-   },
-   {
-    "service_id": "statewide_lines:e3d3a26ed7bf",
-    "name": "Lifeline Support Center (phone and internet discount)",
-    "org": "Universal Service Administrative Company (USAC)",
-    "sector": "government",
-    "why": "you qualify for help with phone internet; free",
-    "needs_met": [
-     "phone_internet"
-    ],
-    "needs_met_directly": [],
-    "eligibility": "eligible_now",
-    "programs": [
-     "lifeline: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone",
-     "virtual"
-    ],
-    "address": null,
-    "phone": "(800) 234-9473",
-    "url": "https://www.lifelinesupport.org/",
-    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Evening or weekend hours",
-     "Can start by phone"
-    ],
-    "burden_score": 43,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.lifelinesupport.org/get-help/",
-    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
-    "score": 89.3
    }
   ],
   "excluded": [],
-  "n_candidates": 128,
+  "n_candidates": 131,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17148,7 +17132,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 774,
+  "n_candidates": 782,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17310,7 +17294,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 554,
+  "n_candidates": 562,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17477,7 +17461,7 @@
     ]
    }
   ],
-  "n_candidates": 128,
+  "n_candidates": 130,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17548,6 +17532,48 @@
     "score": 224.1
    },
    {
+    "service_id": "curated:9c28dc577134",
+    "name": "PSI online support group: ADHD Support for Pregnant and Postpartum Moms",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support; serves people with your disability (autistic or neurodivergent (e.g. adhd)); can be reached the way you prefer (online); free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 192.9
+   },
+   {
     "service_id": "dshs_cso:8fd03afb2981",
     "name": "Capitol Hill Community Services Office",
     "org": "WA DSHS",
@@ -17596,60 +17622,15 @@
     "source_url": "https://www.dshs.wa.gov/office-locations",
     "source_name": "DSHS Community Services Office locations",
     "score": 104.1
-   },
-   {
-    "service_id": "curated:d3d59b5dc175",
-    "name": "PEPS parent peer-support groups",
-    "org": "PEPS (Program for Early Parent Support)",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support; can be reached the way you prefer (online); sliding fee",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 2.0,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person",
-     "virtual"
-    ],
-    "address": "Seattle",
-    "phone": null,
-    "url": "https://www.peps.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.peps.org/",
-    "source_name": "Hand-checked entry from https://www.peps.org/",
-    "score": 163.9
    }
   ],
   "excluded": [],
-  "n_candidates": 552,
+  "n_candidates": 561,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
-   "known_gap": [
-    "no pick for people who are autistic (known data gap)"
-   ],
+   "known_gap": [],
    "warn": []
   }
  },
@@ -17756,37 +17737,29 @@
     "score": 130.2
    },
    {
-    "service_id": "dshs_cso:2983bad310a3",
-    "name": "Spokane Maple Community Services Office",
-    "org": "WA DSHS",
-    "sector": "government",
-    "why": "you qualify for help with food, money; can be reached the way you prefer (online); free",
+    "service_id": "curated:9c28dc577134",
+    "name": "PSI online support group: ADHD Support for Pregnant and Postpartum Moms",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; serves people with your disability (autistic or neurodivergent (e.g. adhd)); can be reached the way you prefer (online); free",
     "needs_met": [
-     "food",
-     "money"
+     "emotional_support"
     ],
     "needs_met_directly": [
-     "food",
-     "money"
+     "emotional_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "tanf: not_eligible",
-     "pregnant_women_assistance: eligible_now",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": 2.2,
-    "distance_precision": "exact",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person",
-     "phone",
      "virtual"
     ],
-    "address": "1313 N Maple St, Spokane",
-    "phone": "(877) 501-2233",
-    "url": "https://www.washingtonconnection.org/home/",
-    "hours": "Mon-Fri 8:00am-5:00pm",
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
     "access_mode": null,
     "cost": "free",
     "access_badges": [
@@ -17801,13 +17774,13 @@
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://www.dshs.wa.gov/office-locations",
-    "source_name": "DSHS Community Services Office locations",
-    "score": 103.5
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 112.9
    }
   ],
   "excluded": [],
-  "n_candidates": 134,
+  "n_candidates": 138,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17921,58 +17894,50 @@
     "score": 106.4
    },
    {
-    "service_id": "dshs_cso:e7fb5a3ff75b",
-    "name": "Yakima Community Services Office",
-    "org": "WA DSHS",
-    "sector": "government",
-    "why": "you qualify for help with food, money; free",
+    "service_id": "curated:59ba3ce8d6da",
+    "name": "PSI online support group: Deaf Perinatal Parents (ASL)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; serves people with your disability (deaf, hard of hearing or deafblind); free",
     "needs_met": [
-     "food",
-     "money"
+     "emotional_support"
     ],
     "needs_met_directly": [
-     "food",
-     "money"
+     "emotional_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "tanf: likely_fit",
-     "pregnant_women_assistance: not_eligible",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": 1.6,
-    "distance_precision": "exact",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person",
-     "phone",
      "virtual"
     ],
-    "address": "1002 N 16th Ave, Yakima",
-    "phone": "(877) 501-2233",
-    "url": "https://www.washingtonconnection.org/home/",
-    "hours": "Mon-Fri 8:00am-5:00pm",
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": "1st Tuesday 7pm ET",
     "access_mode": null,
     "cost": "free",
     "access_badges": [
      "Free or sliding fee",
+     "Evening or weekend hours",
      "Can start by phone"
     ],
-    "burden_score": 29,
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
-     "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://www.dshs.wa.gov/office-locations",
-    "source_name": "DSHS Community Services Office locations",
-    "score": 96.7
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 104.3
    }
   ],
   "excluded": [],
-  "n_candidates": 135,
+  "n_candidates": 138,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17996,6 +17961,48 @@
    "disability_support"
   ],
   "top": [
+   {
+    "service_id": "curated:59ba3ce8d6da",
+    "name": "PSI online support group: Deaf Perinatal Parents (ASL)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support; serves people with your disability (deaf, hard of hearing or deafblind); free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": "1st Tuesday 7pm ET",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 184.3
+   },
    {
     "service_id": "curated:695bce9c1ca6",
     "name": "Hearing, Speech & Deaf Center",
@@ -18040,50 +18047,6 @@
     "source_url": "https://www.hsdc.org/",
     "source_name": "Hand-checked entry from https://www.hsdc.org/",
     "score": 171.4
-   },
-   {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 151.4
    },
    {
     "service_id": "curated:112dc98df148",
@@ -18131,7 +18094,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 122,
+  "n_candidates": 124,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18282,7 +18245,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 191,
+  "n_candidates": 195,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18449,7 +18412,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 127,
+  "n_candidates": 132,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18609,7 +18572,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 84,
+  "n_candidates": 86,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18778,7 +18741,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 170,
+  "n_candidates": 176,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18937,7 +18900,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 176,
+  "n_candidates": 177,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19104,7 +19067,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 305,
+  "n_candidates": 307,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19267,7 +19230,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 64,
+  "n_candidates": 66,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19437,7 +19400,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 66,
+  "n_candidates": 71,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19617,7 +19580,7 @@
     ]
    }
   ],
-  "n_candidates": 65,
+  "n_candidates": 67,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19787,7 +19750,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 38,
+  "n_candidates": 40,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19950,7 +19913,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 762,
+  "n_candidates": 769,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20113,7 +20076,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 135,
+  "n_candidates": 137,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20273,7 +20236,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 85,
+  "n_candidates": 87,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20298,11 +20261,11 @@
   ],
   "top": [
    {
-    "service_id": "curated:2180f38d0455",
-    "name": "Postpartum Support International HelpLine",
+    "service_id": "curated:59ba3ce8d6da",
+    "name": "PSI online support group: Deaf Perinatal Parents (ASL)",
     "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support; can be reached the way you prefer (online)",
+    "why": "you asked for help with emotional support; serves people with your disability (deaf, hard of hearing or deafblind); can be reached the way you prefer (online); free",
     "needs_met": [
      "emotional_support"
     ],
@@ -20315,30 +20278,29 @@
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone",
      "virtual"
     ],
     "address": null,
-    "phone": "(800) 944-4773",
-    "url": "https://postpartum.net/get-help/",
-    "hours": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": "1st Tuesday 7pm ET",
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://postpartum.net/get-help/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 161.4
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 194.3
    },
    {
     "service_id": "curated:b682bb392bc8",
@@ -20430,7 +20392,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 35,
+  "n_candidates": 38,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20544,37 +20506,29 @@
     "score": 111.4
    },
    {
-    "service_id": "dshs_cso:31cc8b900e5b",
-    "name": "Wenatchee Community Services Office",
-    "org": "WA DSHS",
-    "sector": "government",
-    "why": "you qualify for help with food, money; can be reached the way you prefer (online); free",
+    "service_id": "curated:9c28dc577134",
+    "name": "PSI online support group: ADHD Support for Pregnant and Postpartum Moms",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; serves people with your disability (autistic or neurodivergent (e.g. adhd)); can be reached the way you prefer (online); free",
     "needs_met": [
-     "food",
-     "money"
+     "emotional_support"
     ],
     "needs_met_directly": [
-     "food",
-     "money"
+     "emotional_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "tanf: likely_fit",
-     "pregnant_women_assistance: not_eligible",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": 2.1,
-    "distance_precision": "exact",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person",
-     "phone",
      "virtual"
     ],
-    "address": "805 S Mission St, Wenatchee",
-    "phone": "(877) 501-2233",
-    "url": "https://www.washingtonconnection.org/home/",
-    "hours": "Mon-Fri 8:00am-5:00pm",
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
     "access_mode": null,
     "cost": "free",
     "access_badges": [
@@ -20589,9 +20543,9 @@
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://www.dshs.wa.gov/office-locations",
-    "source_name": "DSHS Community Services Office locations",
-    "score": 106.3
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 112.9
    }
   ],
   "excluded": [
@@ -20604,14 +20558,12 @@
     ]
    }
   ],
-  "n_candidates": 63,
+  "n_candidates": 67,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
-   "known_gap": [
-    "no pick for people who are autistic (known data gap)"
-   ],
+   "known_gap": [],
    "warn": []
   }
  },
@@ -20760,7 +20712,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 257,
+  "n_candidates": 264,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20943,7 +20895,7 @@
     ]
    }
   ],
-  "n_candidates": 29,
+  "n_candidates": 31,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20969,11 +20921,11 @@
   ],
   "top": [
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:59ba3ce8d6da",
+    "name": "PSI online support group: Deaf Perinatal Parents (ASL)",
+    "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support",
+    "why": "you asked for help with emotional support; serves people with your disability (deaf, hard of hearing or deafblind); free",
     "needs_met": [
      "emotional_support"
     ],
@@ -20981,36 +20933,34 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "virtual"
     ],
     "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
-    "hours": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": "1st Tuesday 7pm ET",
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 151.4
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 184.3
    },
    {
     "service_id": "curated:695bce9c1ca6",
@@ -21103,7 +21053,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 69,
+  "n_candidates": 74,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -21128,11 +21078,11 @@
   ],
   "top": [
    {
-    "service_id": "curated:2180f38d0455",
-    "name": "Postpartum Support International HelpLine",
+    "service_id": "curated:9c28dc577134",
+    "name": "PSI online support group: ADHD Support for Pregnant and Postpartum Moms",
     "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support; can be reached the way you prefer (online)",
+    "why": "you asked for help with emotional support; serves people with your disability (autistic or neurodivergent (e.g. adhd)); can be reached the way you prefer (online); free",
     "needs_met": [
      "emotional_support"
     ],
@@ -21145,30 +21095,29 @@
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone",
      "virtual"
     ],
     "address": null,
-    "phone": "(800) 944-4773",
-    "url": "https://postpartum.net/get-help/",
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://postpartum.net/get-help/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/",
-    "score": 161.4
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 192.9
    },
    {
     "service_id": "curated:e156c49ffbb7",
@@ -21258,14 +21207,12 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 31,
+  "n_candidates": 35,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
-   "known_gap": [
-    "no pick for people who are autistic (known data gap)"
-   ],
+   "known_gap": [],
    "warn": []
   }
  },
@@ -21425,7 +21372,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 333,
+  "n_candidates": 337,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -21589,7 +21536,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 135,
+  "n_candidates": 137,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -21752,7 +21699,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 84,
+  "n_candidates": 86,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -21917,7 +21864,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 34,
+  "n_candidates": 36,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22080,7 +22027,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 75,
+  "n_candidates": 77,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22194,30 +22141,29 @@
     "score": 142.9
    },
    {
-    "service_id": "statewide_lines:e3d3a26ed7bf",
-    "name": "Lifeline Support Center (phone and internet discount)",
-    "org": "Universal Service Administrative Company (USAC)",
-    "sector": "government",
-    "why": "you qualify for help with phone internet; can be reached the way you prefer (online); free",
+    "service_id": "curated:59ba3ce8d6da",
+    "name": "PSI online support group: Deaf Perinatal Parents (ASL)",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; serves people with your disability (deaf, hard of hearing or deafblind); can be reached the way you prefer (online); free",
     "needs_met": [
-     "phone_internet"
+     "emotional_support"
     ],
-    "needs_met_directly": [],
-    "eligibility": "eligible_now",
-    "programs": [
-     "lifeline: eligible_now"
+    "needs_met_directly": [
+     "emotional_support"
     ],
+    "eligibility": "open to anyone",
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone",
      "virtual"
     ],
     "address": null,
-    "phone": "(800) 234-9473",
-    "url": "https://www.lifelinesupport.org/",
-    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": "1st Tuesday 7pm ET",
     "access_mode": null,
     "cost": "free",
     "access_badges": [
@@ -22232,9 +22178,9 @@
      "near_transit",
      "no_waitlist"
     ],
-    "source_url": "https://www.lifelinesupport.org/get-help/",
-    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
-    "score": 99.3
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 114.3
    }
   ],
   "excluded": [
@@ -22267,7 +22213,7 @@
     ]
    }
   ],
-  "n_candidates": 74,
+  "n_candidates": 77,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22386,50 +22332,50 @@
     "score": 131.2
    },
    {
-    "service_id": "curated:1322431fc9ea",
-    "name": "Our Place Community Outreach food market",
-    "org": "Our Place Community Outreach",
+    "service_id": "curated:59ba3ce8d6da",
+    "name": "PSI online support group: Deaf Perinatal Parents (ASL)",
+    "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you asked for help with food; free",
+    "why": "you qualify for help with emotional support; serves people with your disability (deaf, hard of hearing or deafblind); free",
     "needs_met": [
-     "food"
+     "emotional_support"
     ],
     "needs_met_directly": [
-     "food"
+     "emotional_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "1509 W College Ave, Spokane",
-    "phone": "(509) 326-7267",
-    "url": "https://www.ourplacespokane.org/services",
-    "hours": "Wed 3:30-6 PM; Thu 10 AM-12:30 PM; last Sat of month 10 AM-12:30 PM",
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": "1st Tuesday 7pm ET",
     "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "No ID needed",
      "Free or sliding fee",
-     "Evening or weekend hours"
+     "Evening or weekend hours",
+     "Can start by phone"
     ],
     "burden_score": 43,
     "access_unknown": [
      "walk_in",
+     "no_id",
      "near_transit",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.ourplacespokane.org/services",
-    "source_name": "Hand-checked entry from https://www.ourplacespokane.org/services",
-    "score": 159.3
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 104.3
    }
   ],
   "excluded": [],
-  "n_candidates": 135,
+  "n_candidates": 138,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22598,7 +22544,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 160,
+  "n_candidates": 162,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22759,7 +22705,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 131,
+  "n_candidates": 133,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22828,11 +22774,11 @@
     "score": 244.3
    },
    {
-    "service_id": "curated:4193422c2a0b",
-    "name": "Baby Blues Connection peer support (Clark County)",
-    "org": "Baby Blues Connection",
+    "service_id": "curated:9c28dc577134",
+    "name": "PSI online support group: ADHD Support for Pregnant and Postpartum Moms",
+    "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support; can be reached the way you prefer (online); free",
+    "why": "you asked for help with emotional support; serves people with your disability (autistic or neurodivergent (e.g. adhd)); can be reached the way you prefer (online); free",
     "needs_met": [
      "emotional_support"
     ],
@@ -22847,9 +22793,9 @@
     "modality": [
      "virtual"
     ],
-    "address": "Portland",
+    "address": null,
     "phone": null,
-    "url": "https://babybluesconnection.org/",
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
     "hours": null,
     "access_mode": null,
     "cost": "free",
@@ -22865,9 +22811,9 @@
      "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://babybluesconnection.org/support-groups",
-    "source_name": "Hand-checked entry from https://babybluesconnection.org/support-groups",
-    "score": 167.9
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 192.9
    },
    {
     "service_id": "dshs_cso:ea5e508482af",
@@ -22921,7 +22867,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 74,
+  "n_candidates": 81,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23086,7 +23032,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 60,
+  "n_candidates": 62,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23255,7 +23201,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 36,
+  "n_candidates": 38,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23420,7 +23366,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 103,
+  "n_candidates": 109,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23579,7 +23525,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 574,
+  "n_candidates": 581,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23744,7 +23690,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 48,
+  "n_candidates": 50,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23906,7 +23852,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 63,
+  "n_candidates": 65,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24067,7 +24013,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 36,
+  "n_candidates": 38,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24231,7 +24177,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 60,
+  "n_candidates": 62,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24393,7 +24339,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 66,
+  "n_candidates": 68,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24549,7 +24495,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 37,
+  "n_candidates": 39,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24713,7 +24659,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 131,
+  "n_candidates": 133,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24876,7 +24822,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 319,
+  "n_candidates": 326,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25037,7 +24983,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 131,
+  "n_candidates": 133,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25200,7 +25146,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 91,
+  "n_candidates": 96,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25362,7 +25308,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 50,
+  "n_candidates": 52,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25524,7 +25470,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 65,
+  "n_candidates": 67,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25677,7 +25623,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 603,
+  "n_candidates": 610,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25843,7 +25789,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 66,
+  "n_candidates": 70,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26007,7 +25953,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 131,
+  "n_candidates": 133,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26171,7 +26117,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 51,
+  "n_candidates": 53,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26330,7 +26276,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 81,
+  "n_candidates": 86,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26492,7 +26438,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 66,
+  "n_candidates": 68,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26656,7 +26602,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 64,
+  "n_candidates": 68,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26820,7 +26766,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 559,
+  "n_candidates": 566,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26984,7 +26930,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 553,
+  "n_candidates": 560,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -27154,7 +27100,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 63,
+  "n_candidates": 67,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -27317,7 +27263,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 32,
+  "n_candidates": 34,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -27479,7 +27425,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 65,
+  "n_candidates": 67,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -27545,6 +27491,48 @@
     "score": 131.2
    },
    {
+    "service_id": "curated:9c28dc577134",
+    "name": "PSI online support group: ADHD Support for Pregnant and Postpartum Moms",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; serves people with your disability (autistic or neurodivergent (e.g. adhd)); free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 102.9
+   },
+   {
     "service_id": "dshs_cso:2983bad310a3",
     "name": "Spokane Maple Community Services Office",
     "org": "WA DSHS",
@@ -27593,57 +27581,10 @@
     "source_url": "https://www.dshs.wa.gov/office-locations",
     "source_name": "DSHS Community Services Office locations",
     "score": 95.9
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-005567",
-    "name": "Denny Murphy Clinic",
-    "org": "Community Health Association Of Spokane",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 1.0,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "1001 W 2nd Ave, Spokane",
-    "phone": "(509) 444-8200",
-    "url": "https://www.chas.org/",
-    "hours": "61.5 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 94.4
    }
   ],
   "excluded": [],
-  "n_candidates": 135,
+  "n_candidates": 139,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -27799,7 +27740,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 71,
+  "n_candidates": 73,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -27963,7 +27904,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 321,
+  "n_candidates": 329,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28118,7 +28059,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 66,
+  "n_candidates": 68,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28280,7 +28221,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 104,
+  "n_candidates": 110,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28442,7 +28383,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 36,
+  "n_candidates": 38,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28605,7 +28546,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 566,
+  "n_candidates": 573,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28768,7 +28709,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 60,
+  "n_candidates": 62,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28931,7 +28872,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 130,
+  "n_candidates": 132,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29089,7 +29030,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 72,
+  "n_candidates": 77,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29250,7 +29191,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 196,
+  "n_candidates": 200,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29413,7 +29354,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 92,
+  "n_candidates": 98,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29576,7 +29517,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 317,
+  "n_candidates": 320,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29740,7 +29681,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 250,
+  "n_candidates": 257,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29904,7 +29845,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 128,
+  "n_candidates": 130,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30060,7 +30001,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 141,
+  "n_candidates": 148,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -30228,7 +30169,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 169,
+  "n_candidates": 173,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30390,7 +30331,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 71,
+  "n_candidates": 76,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30550,7 +30491,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 303,
+  "n_candidates": 305,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30714,7 +30655,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 556,
+  "n_candidates": 563,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30878,7 +30819,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 319,
+  "n_candidates": 326,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31038,7 +30979,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 63,
+  "n_candidates": 65,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31192,7 +31133,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 32,
+  "n_candidates": 34,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31356,7 +31297,7 @@
     ]
    }
   ],
-  "n_candidates": 36,
+  "n_candidates": 38,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31513,7 +31454,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 33,
+  "n_candidates": 35,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31628,11 +31569,11 @@
     "score": 146.4
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
+    "service_id": "curated:59ba3ce8d6da",
+    "name": "PSI online support group: Deaf Perinatal Parents (ASL)",
+    "org": "Postpartum Support International",
     "sector": "nonprofit",
-    "why": "you asked for help with emotional support",
+    "why": "you asked for help with emotional support; serves people with your disability (deaf, hard of hearing or deafblind); free",
     "needs_met": [
      "emotional_support"
     ],
@@ -31640,40 +31581,38 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "virtual"
     ],
     "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
-    "hours": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": "1st Tuesday 7pm ET",
     "access_mode": null,
-    "cost": null,
+    "cost": "free",
     "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 151.4
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 184.3
    }
   ],
   "excluded": [],
-  "n_candidates": 574,
+  "n_candidates": 582,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31829,7 +31768,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 563,
+  "n_candidates": 570,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31992,7 +31931,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 563,
+  "n_candidates": 570,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -32150,7 +32089,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 128,
+  "n_candidates": 130,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -32313,7 +32252,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 109,
+  "n_candidates": 115,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -32483,7 +32422,7 @@
     ]
    }
   ],
-  "n_candidates": 137,
+  "n_candidates": 139,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -32654,7 +32593,7 @@
     ]
    }
   ],
-  "n_candidates": 129,
+  "n_candidates": 131,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -32811,7 +32750,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 585,
+  "n_candidates": 592,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -32968,7 +32907,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 39,
+  "n_candidates": 41,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -33126,7 +33065,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 35,
+  "n_candidates": 37,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -33292,7 +33231,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 130,
+  "n_candidates": 136,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -33456,7 +33395,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 184,
+  "n_candidates": 189,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -33608,7 +33547,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 569,
+  "n_candidates": 576,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -33767,7 +33706,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 42,
+  "n_candidates": 44,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -33929,7 +33868,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 32,
+  "n_candidates": 34,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -34082,7 +34021,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 32,
+  "n_candidates": 34,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -34244,7 +34183,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 41,
+  "n_candidates": 43,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -34404,7 +34343,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 64,
+  "n_candidates": 66,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -34560,7 +34499,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 36,
+  "n_candidates": 38,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -34717,7 +34656,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 37,
+  "n_candidates": 39,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -34881,7 +34820,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 35,
+  "n_candidates": 37,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35043,7 +34982,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 116,
+  "n_candidates": 118,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35203,7 +35142,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 62,
+  "n_candidates": 64,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35362,7 +35301,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 63,
+  "n_candidates": 65,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35524,7 +35463,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 29,
+  "n_candidates": 31,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35680,7 +35619,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 557,
+  "n_candidates": 564,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35843,7 +35782,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 560,
+  "n_candidates": 567,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36001,7 +35940,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 556,
+  "n_candidates": 563,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36157,7 +36096,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 556,
+  "n_candidates": 563,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36325,7 +36264,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 558,
+  "n_candidates": 565,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36486,7 +36425,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 552,
+  "n_candidates": 559,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36645,7 +36584,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 563,
+  "n_candidates": 571,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36800,7 +36739,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 551,
+  "n_candidates": 558,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36921,52 +36860,50 @@
     "score": 105.0
    },
    {
-    "service_id": "doh_wic_clinics:94",
-    "name": "PHSKC-Federal Way PCH-Federal Way",
-    "org": "Public Health Seattle King County",
-    "sector": null,
-    "why": "you asked for help with food",
+    "service_id": "curated:29f195e53cf0",
+    "name": "PSI online support group: Asian, Pacific Islander, and Desi Moms",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support; run for your community (Asian, South Asian, Pacific Islander, or Asian American); free",
     "needs_met": [
-     "baby_supplies",
-     "food"
+     "emotional_support"
     ],
     "needs_met_directly": [
-     "food"
+     "emotional_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "wic: eligible_now"
-    ],
-    "distance_km": 0.6,
-    "distance_precision": "exact",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "33431 13th Pl S, Federal Way",
-    "phone": "(206) 477-6800",
-    "url": "https://doh.wa.gov/you-and-your-family/wic",
-    "hours": "Monday - Friday: 8 am to 5 pm",
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json",
-    "source_name": "WIC Clinics (WA DOH GIS)",
-    "score": 159.6
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 102.9
    }
   ],
   "excluded": [],
-  "n_candidates": 550,
+  "n_candidates": 558,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -37151,7 +37088,7 @@
     ]
    }
   ],
-  "n_candidates": 575,
+  "n_candidates": 582,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -37305,7 +37242,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 127,
+  "n_candidates": 129,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -37468,7 +37405,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 134,
+  "n_candidates": 136,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -37625,7 +37562,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 127,
+  "n_candidates": 129,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -37790,7 +37727,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 138,
+  "n_candidates": 140,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -37957,7 +37894,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 127,
+  "n_candidates": 129,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -38120,7 +38057,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 137,
+  "n_candidates": 139,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -38303,7 +38240,7 @@
     ]
    }
   ],
-  "n_candidates": 298,
+  "n_candidates": 305,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -38462,7 +38399,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 125,
+  "n_candidates": 130,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -38626,7 +38563,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 165,
+  "n_candidates": 171,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -38786,7 +38723,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 352,
+  "n_candidates": 354,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -38949,7 +38886,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 188,
+  "n_candidates": 192,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39115,7 +39052,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 255,
+  "n_candidates": 262,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39298,7 +39235,7 @@
     ]
    }
   ],
-  "n_candidates": 102,
+  "n_candidates": 107,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39483,7 +39420,7 @@
     ]
    }
   ],
-  "n_candidates": 568,
+  "n_candidates": 575,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39644,7 +39581,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 595,
+  "n_candidates": 602,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39805,7 +39742,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 577,
+  "n_candidates": 584,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39961,7 +39898,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 560,
+  "n_candidates": 567,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -40144,7 +40081,7 @@
     ]
    }
   ],
-  "n_candidates": 577,
+  "n_candidates": 584,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -40302,7 +40239,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 560,
+  "n_candidates": 567,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -40460,7 +40397,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 340,
+  "n_candidates": 347,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -40621,7 +40558,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 134,
+  "n_candidates": 136,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -40783,7 +40720,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 167,
+  "n_candidates": 173,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -40943,7 +40880,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 71,
+  "n_candidates": 76,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41106,7 +41043,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 73,
+  "n_candidates": 75,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41280,7 +41217,7 @@
     ]
    }
   ],
-  "n_candidates": 767,
+  "n_candidates": 774,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41438,7 +41375,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 558,
+  "n_candidates": 565,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41593,7 +41530,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 513,
+  "n_candidates": 521,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41754,7 +41691,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 334,
+  "n_candidates": 338,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41905,7 +41842,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 206,
+  "n_candidates": 208,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -42070,7 +42007,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 63,
+  "n_candidates": 66,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -42232,7 +42169,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 563,
+  "n_candidates": 570,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -42387,7 +42324,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 366,
+  "n_candidates": 373,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -42547,7 +42484,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 27,
+  "n_candidates": 29,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -42705,13 +42642,816 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 74,
+  "n_candidates": 79,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
    "fail": [],
    "known_gap": [],
    "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-263",
+  "county": "Pierce",
+  "zip": "98405",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "breast_pump"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:0e808152f7ab",
+    "name": "Sea Mar WIC breast pumps and breastfeeding help (Tacoma, 1516 S. 11th St.)",
+    "org": "Sea Mar Community Health Centers",
+    "sector": "nonprofit",
+    "why": "you asked for help with breast pump",
+    "needs_met": [
+     "breast_pump",
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "breast_pump",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1516 S. 11th St., Tacoma",
+    "phone": "(253) 280-9851",
+    "url": "https://www.seamar.org/wic-nutrition.html",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.seamar.org/wic-nutrition.html",
+    "source_name": "Hand-checked entry from https://www.seamar.org/wic-nutrition.html",
+    "score": 150.0
+   },
+   {
+    "service_id": "dshs_cso:0b14912ae31c",
+    "name": "Pierce North Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 0.8,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1949 S State St, Tacoma",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 96.3
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-000985",
+    "name": "Sea Mar CHC - Tacoma S. Cushman Ave.",
+    "org": "Sea Mar Community Health Centers",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: missing_info",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.4,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1112 S Cushman Ave, Tacoma",
+    "phone": "(253) 593-2144",
+    "url": "https://www.seamar.org",
+    "hours": "42 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.6
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 327,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": [
+    "same organization twice: Sea Mar Community Health Centers"
+   ]
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-264",
+  "county": "King",
+  "zip": "98122",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "phone_internet"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you asked for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 159.3
+   },
+   {
+    "service_id": "curated:31a53e309c80",
+    "name": "Seattle Public Library SPL HotSpot lending",
+    "org": "The Seattle Public Library",
+    "sector": "government",
+    "why": "you asked for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 1.5,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Seattle",
+    "phone": "(206) 386-4636",
+    "url": "https://www.spl.org/using-the-library/reservations-and-requests/reserve-a-computer/computers-and-equipment/spl-hotspot",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.spl.org/using-the-library/reservations-and-requests/reserve-a-computer/computers-and-equipment/spl-hotspot",
+    "source_name": "Hand-checked entry from https://www.spl.org/using-the-library/reservations-and-requests/reserve-a-computer/computers-and-equipment/spl-hotspot",
+    "score": 153.4
+   },
+   {
+    "service_id": "dshs_cso:8fd03afb2981",
+    "name": "Capitol Hill Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 0.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1700 E Cherry St, Seattle",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 97.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 548,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": [
+    "phone_internet met only by a hotline or navigator"
+   ]
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-265",
+  "county": "Snohomish",
+  "zip": "98201",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "diabetes"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:3cc16b836922",
+    "name": "Providence Everett Diabetes Basics and Beyond class",
+    "org": "Providence",
+    "sector": null,
+    "why": "you asked for help with diabetes",
+    "needs_met": [
+     "diabetes"
+    ],
+    "needs_met_directly": [
+     "diabetes"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 5.9,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Everett",
+    "phone": "(425) 316-5125",
+    "url": "https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+    "hours": null,
+    "access_mode": "appointment",
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+    "source_name": "Hand-checked entry from https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+    "score": 145.6
+   },
+   {
+    "service_id": "dshs_cso:b394a365536b",
+    "name": "Everett Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 1.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "840 N Broadway, Everett",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 96.9
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-003011",
+    "name": "Everett-North Clinic",
+    "org": "Community Health Center Of Snohomish County",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1424 Broadway, Everett",
+    "phone": "(425) 789-2000",
+    "url": "https://chcsno.org",
+    "hours": "63 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 226,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-266",
+  "county": "Spokane",
+  "zip": "99205",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "emotional_support"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:92bd1e24c77e",
+    "name": "PSI online support group: Black Moms Connect",
+    "org": "Postpartum Support International",
+    "sector": "nonprofit",
+    "why": "you asked for help with emotional support; run for your community (Black or African-American); can be reached the way you prefer (online); free",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
+    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
+    "score": 192.9
+   },
+   {
+    "service_id": "curated:d17711e812a7",
+    "name": "Shades of Motherhood Network - diaper access",
+    "org": "Shades of Motherhood Network",
+    "sector": "nonprofit",
+    "why": "you qualify for help with baby supplies; run for your community (Black mothers; mothers of color); free",
+    "needs_met": [
+     "baby_supplies"
+    ],
+    "needs_met_directly": [
+     "baby_supplies"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 3.6,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "4750 North Division, Spokane",
+    "phone": "(509) 824-6753",
+    "url": "https://www.theshadesofmotherhoodnetwork.org/",
+    "hours": "Tue-Thu 11 am-4 pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.theshadesofmotherhoodnetwork.org/",
+    "source_name": "Hand-checked entry from https://www.theshadesofmotherhoodnetwork.org/",
+    "score": 108.7
+   },
+   {
+    "service_id": "dshs_cso:2983bad310a3",
+    "name": "Spokane Maple Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; can be reached the way you prefer (online); free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 2.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1313 N Maple St, Spokane",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 106.2
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 132,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-267",
+  "county": "Clark",
+  "zip": "98604",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "breast_pump"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:7fcf31f6063f",
+    "name": "Sea Mar WIC breast pumps and breastfeeding help (Battle Ground, 118 S. Parkway)",
+    "org": "Sea Mar Community Health Centers",
+    "sector": "nonprofit",
+    "why": "you asked for help with breast pump",
+    "needs_met": [
+     "breast_pump",
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "breast_pump",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "118 S. Parkway, Battle Ground",
+    "phone": "(360) 687-7126",
+    "url": "https://www.seamar.org/wic-nutrition.html",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.seamar.org/wic-nutrition.html",
+    "source_name": "Hand-checked entry from https://www.seamar.org/wic-nutrition.html",
+    "score": 150.0
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-017451",
+    "name": "Sea Mar CHC - Battle Ground",
+    "org": "Sea Mar Community Health Centers",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: missing_info",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "118 S Parkway Ave, Battle Ground",
+    "phone": "(206) 763-5277",
+    "url": null,
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 96.0
+   },
+   {
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; free",
+    "needs_met": [
+     "phone_internet"
+    ],
+    "needs_met_directly": [],
+    "eligibility": "eligible_now",
+    "programs": [
+     "lifeline: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 89.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 77,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": [
+    "same organization twice: Sea Mar Community Health Centers"
+   ]
   }
  }
 ]

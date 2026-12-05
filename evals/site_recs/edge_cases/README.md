@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-262 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+267 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -108,3 +108,5 @@ EDGE-242 to 247 (Emerald City guide batch) check King County additions: Queen An
 EDGE-248 to 254 (round 12) check new coverage: YMCA free showers in Tacoma, Women's Hearth in Spokane, the Olympia Union Gospel Mission no-fee dental clinic, the Giving Closet in Vancouver, Providence diabetes education in Spokane, Salvation Army White Center rent help for a 98106 renter (its own ZIP list), and the Phinney Hot Meal Program for food.
 
 EDGE-255 to 262 (round 13) check new coverage: a Seattle Children's car seat check in Bellevue, the Lynnwood Hygiene Center, a library hotspot in Spokane Valley, WIC breast pumps in East Wenatchee, DOL offices for a state ID in Kent and Clarkston, the Tacoma child support office, and Friends of the Carpenter showers in Vancouver.
+
+EDGE-263 to 267 (round 14) check new coverage: Sea Mar WIC breast pumps in Tacoma and Battle Ground, a Seattle library hotspot, Sea Mar diabetes education in Everett, and the PSI Black Moms Connect group for a Black mother in Spokane who names her community. The autistic-parent profiles (EDGE-108, 126, 130) and the Garfield child care profile (EDGE-01) are no longer known gaps.

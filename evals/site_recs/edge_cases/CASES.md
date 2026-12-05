@@ -21,7 +21,7 @@ Each case has:
 
 > I'm pregnant, due in April. I need child care and help with the pregnancy and parenting.
 
-**Checks:** must meet pregnancy and parenting support; must meet directly child care; known data gap: met directly: child care
+**Checks:** must meet pregnancy and parenting support; must meet directly child care
 
 **Our top 3 today (pass):**
 
@@ -402,10 +402,9 @@ Notes: baby_supplies not met directly by any pick (known data gap); warning: bab
 
 **Our top 3 today (pass):**
 
-1. ChildStrive - Nurse-Family Partnership home visiting (pregnancy and parenting support)
-   - Source quote (eligibility requirements): "First-time pregnant individuals in Snohomish County" ([page](https://childstrive.org/nurse-family-partnership/))
-   - Source quote (eligibility requirements): "Must be eligible for Medicaid, Apple Health, or WIC" ([page](https://childstrive.org/nurse-family-partnership/))
-   - Record source: [Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)](https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf)
+1. Sea Mar WIC breast pumps and breastfeeding help (Everett, 4005 Colby Ave) (pregnancy and parenting support, 0.0 km)
+   - Source quote (service tags): "can give or loan them a manual or electric breast pump depending upon the situation" ([page](https://www.seamar.org/wic-nutrition.html))
+   - Record source: [Hand-checked entry from https://www.seamar.org/wic-nutrition.html](https://www.seamar.org/wic-nutrition.html)
 2. Bayside Birth (pregnancy and parenting support, 0.0 km)
    - Source: NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations) ([link](https://npiregistry.cms.hhs.gov/provider-view/1073057089))
 3. Cascade Midwives & Birth Center (pregnancy and parenting support, 0.0 km)
@@ -1087,13 +1086,14 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 1. North King County: Solid Ground - North Seattle (housing, 0.6 km)
    - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
-2. Atlantic Street Center (pregnancy and parenting support, 2.0 km)
+2. PSI online support group: Black Moms Connect (emotional support)
+   - Source quote (service tags): "This group is for anyone pregnant or postpartum (up to two years) and identifies as Black or African-American." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
+3. Atlantic Street Center (pregnancy and parenting support, 2.0 km)
    - Source quote (populations served): "We primarily serve no- and low-income African American families and other marginalized families" ([page](https://atlanticstreetcenter.org/about/mission/))
    - Source quote (culturally specific for): "We primarily serve no- and low-income African American families" ([page](https://atlanticstreetcenter.org/about/mission/))
    - Record source: [Hand-checked entry from https://atlanticstreetcenter.org](https://atlanticstreetcenter.org)
-3. Tb Control Program-Public Health (child health, health coverage, 0.3 km)
-   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
-   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
 
 ## EDGE-45: Linh (Pierce County)
 
@@ -1212,12 +1212,13 @@ Notes: warning: baby_supplies met only by a hotline or navigator
 1. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
-2. Lakewood Community Services Office (food, money, 1.6 km)
+2. Tacoma Public Library mobile hotspot lending (phone or internet, 6.6 km)
+   - Source quote (eligibility requirements): "TPL Mobile Hotspots are available for checkout to patrons 17 and older." ([page](https://www.tacomalibrary.org/mobile-hotspot/))
+   - Source quote (cost): "They are free with a Tacoma Public Library card." ([page](https://www.tacomalibrary.org/mobile-hotspot/))
+   - Record source: [Hand-checked entry from https://www.tacomalibrary.org/mobile-hotspot/](https://www.tacomalibrary.org/mobile-hotspot/)
+3. Lakewood Community Services Office (food, money, 1.6 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. PCs for People Washington (low-cost computers and internet) (phone or internet)
-   - Source quote (service tags): "equipping families and individuals in underserved communities with low-cost computers, reliable internet and ongoing tech support" ([page](https://www.pcsforpeople.org/locations/seattle-wa/))
-   - Record source: [Hand-checked entry from https://www.pcsforpeople.org/locations/seattle-wa/](https://www.pcsforpeople.org/locations/seattle-wa/)
 
 Notes: warning: phone_internet met only by a hotline or navigator
 
@@ -1384,7 +1385,7 @@ Notes: no pick lists Marshallese (known data gap); warning: Afghan Health Initia
 
 **Checks:** one pick lists language Chinese; must meet child care; must not deliver first steps
 
-**Our top 3 today (pass, warning):**
+**Our top 3 today (pass):**
 
 1. Child Care Aware of Washington Family Center (child care referral line) (child care)
    - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
@@ -1392,12 +1393,10 @@ Notes: no pick lists Marshallese (known data gap); warning: Afghan Health Initia
 2. ICHS Bellevue Medical and Dental Clinic (child health, health coverage, 1.2 km)
    - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
-3. CISC Seattle Family Resource Center (pregnancy and parenting support, 13.6 km)
-   - Source quote (populations served): "CISC is a nonprofit organization working to support immigrants and their families" ([page](https://cisc-seattle.org/about/))
-   - Source quote (languages): "CISC Seattle Family Resource Center Location: CISC Seattle Languages offered: Cantonese, Mandarin" ([page](https://cisc-seattle.org/family-support/))
-   - Record source: [Hand-checked entry from https://cisc-seattle.org/family-support/](https://cisc-seattle.org/family-support/)
-
-Notes: warning: CISC Seattle Family Resource Center: run for another community (immigrants who speak Cantonese, Mandarin, Russian, Vietnamese, Ukrainian, Spanish)
+3. PSI online support group: Asian, Pacific Islander, and Desi Moms (emotional support)
+   - Source quote (service tags): "This group is for anyone pregnant or postpartum (up to two years) and identifies as Asian, South Asian, Pacific Islander, or Asian American." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 ## EDGE-57: Susan (King County)
 
@@ -1744,10 +1743,10 @@ Notes: no pick lists Tagalog (known data gap)
    - Source quote (populations served): "providing peer support to parents in need" ([page](https://perinatalsupport.org/about-us/))
    - Source quote (languages): "Call or text our toll free peer support line (se habla español)." ([page](https://perinatalsupport.org/))
    - Record source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
-3. Postpartum Support International HelpLine (emotional support)
-   - Source quote (populations served): "Queer & Trans Parents" ([page](https://postpartum.net/get-help/))
-   - Source quote (languages): "Contact the PSI HelpLine (English & Spanish)" ([page](https://postpartum.net/get-help/))
-   - Record source: [Hand-checked entry from https://postpartum.net/get-help/](https://postpartum.net/get-help/)
+3. PSI online support group: Single Perinatal Parent Support (emotional support)
+   - Source quote (service tags): "This group is for perinatal single parents who are widowed, divorced, or never married or partnered with their co-parent, but they are caring for a baby (up to two years old) without a partner in their home." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 ## EDGE-71: Jessica (Pierce County)
 
@@ -1870,10 +1869,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Source quote (populations served): "providing peer support to parents in need" ([page](https://perinatalsupport.org/about-us/))
    - Source quote (languages): "Call or text our toll free peer support line (se habla español)." ([page](https://perinatalsupport.org/))
    - Record source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
-3. Postpartum Support International HelpLine (emotional support)
-   - Source quote (populations served): "Queer & Trans Parents" ([page](https://postpartum.net/get-help/))
-   - Source quote (languages): "Contact the PSI HelpLine (English & Spanish)" ([page](https://postpartum.net/get-help/))
-   - Record source: [Hand-checked entry from https://postpartum.net/get-help/](https://postpartum.net/get-help/)
+3. PSI online support group: Single Perinatal Parent Support (emotional support)
+   - Source quote (service tags): "This group is for perinatal single parents who are widowed, divorced, or never married or partnered with their co-parent, but they are caring for a baby (up to two years old) without a partner in their home." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 ## EDGE-76: Brittany (Snohomish County)
 
@@ -2527,14 +2526,14 @@ Notes: warning: phone_internet met only by a hotline or navigator
 1. Families of Color Seattle (FOCS) parent groups (emotional support, pregnancy and parenting support, 2.4 km)
    - Source quote (culturally specific for): "Connecting BIPOC families to build a loving community where they can be their full selves." ([page](https://www.focseattle.org/))
    - Record source: [Hand-checked entry from https://www.focseattle.org/](https://www.focseattle.org/)
-2. Atlantic Street Center (pregnancy and parenting support, 0.0 km)
+2. PSI online support group: Black Moms Connect (emotional support)
+   - Source quote (service tags): "This group is for anyone pregnant or postpartum (up to two years) and identifies as Black or African-American." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
+3. Atlantic Street Center (pregnancy and parenting support, 0.0 km)
    - Source quote (populations served): "We primarily serve no- and low-income African American families and other marginalized families" ([page](https://atlanticstreetcenter.org/about/mission/))
    - Source quote (culturally specific for): "We primarily serve no- and low-income African American families" ([page](https://atlanticstreetcenter.org/about/mission/))
    - Record source: [Hand-checked entry from https://atlanticstreetcenter.org](https://atlanticstreetcenter.org)
-3. International Community Health Services - International District Medical and Dental Clinic (pregnancy and parenting support, 2.0 km)
-   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
-   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
-   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
 
 ## EDGE-103: Soo-ah (Snohomish County)
 
@@ -2579,12 +2578,13 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Source quote (cost): "Do you or anyone you know need free diapers, wipes, or more?" ([page](https://www.theshadesofmotherhoodnetwork.org/))
    - Source quote (hours): "Access Diapers at our Health & Wellness District in the Northtown Mall Tuesday - Thursdays 11am-4pm" ([page](https://www.theshadesofmotherhoodnetwork.org/))
    - Record source: [Hand-checked entry from https://www.theshadesofmotherhoodnetwork.org/](https://www.theshadesofmotherhoodnetwork.org/)
-2. Unify Community Health, Northeast (child health, health coverage, 1.0 km)
+2. PSI online support group: Black Moms Connect (emotional support)
+   - Source quote (service tags): "This group is for anyone pregnant or postpartum (up to two years) and identifies as Black or African-American." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
+3. Unify Community Health, Northeast (child health, health coverage, 1.0 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Lifeline Support Center (phone and internet discount) (phone or internet)
-   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
-   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
 
 ## EDGE-105: Paola (King County)
 
@@ -2673,23 +2673,21 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 > I had my baby in October. I need someone to talk to.
 
-**Checks:** must meet emotional support, disability support; dis match autistic; known data gap: dis_match: autistic
+**Checks:** must meet emotional support, disability support; dis match autistic
 
-**Our top 3 today (known gap):**
+**Our top 3 today (pass):**
 
 1. Disability Empowerment Center (independent living center) (disability_support, emotional support, 1.9 km)
    - Source quote (service tags): "Every year we connect with hundreds of people with disabilities in King County." ([page](https://www.disabilityempowerment.org/))
    - Source quote (service tags): "Offered peer counseling to nearly 1,000 people since 2017." ([page](https://www.disabilityempowerment.org/))
    - Record source: [Hand-checked entry from https://www.disabilityempowerment.org/](https://www.disabilityempowerment.org/)
-2. Capitol Hill Community Services Office (food, money, 1.9 km)
+2. PSI online support group: ADHD Support for Pregnant and Postpartum Moms (emotional support)
+   - Source quote (service tags): "This free and virtual group is for pregnant and postpartum moms and birthing people with Attention Deficit Hyperactivity Disorder (ADHD)." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
+3. Capitol Hill Community Services Office (food, money, 1.9 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. PEPS parent peer-support groups (emotional support, 2.0 km)
-   - Source quote (service tags): "PEPS brings parents together through peer-support groups, gatherings, and workshops." ([page](https://www.peps.org/))
-   - Source quote (cost): "Flexible pricing so cost isn't a barrier." ([page](https://www.peps.org/))
-   - Record source: [Hand-checked entry from https://www.peps.org/](https://www.peps.org/)
-
-Notes: no pick for people who are autistic (known data gap)
 
 ## EDGE-109: Bianca (Spokane County)
 
@@ -2712,9 +2710,10 @@ Notes: no pick for people who are autistic (known data gap)
 2. Northwest Autism Center (Spokane) (disability_support, 3.1 km)
    - Source quote (service tags): "Based in Spokane, Washington, Northwest Autism Center supports individuals with autism and other developmental disabilities and their families" ([page](https://www.nwautism.org/))
    - Record source: [Hand-checked entry from https://www.nwautism.org/](https://www.nwautism.org/)
-3. Spokane Maple Community Services Office (food, money, 2.2 km)
-   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
-   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. PSI online support group: ADHD Support for Pregnant and Postpartum Moms (emotional support)
+   - Source quote (service tags): "This free and virtual group is for pregnant and postpartum moms and birthing people with Attention Deficit Hyperactivity Disorder (ADHD)." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 ## EDGE-110: Camila (Yakima County)
 
@@ -2738,9 +2737,10 @@ Notes: no pick for people who are autistic (known data gap)
    - Source quote (service tags): "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing))
    - Source quote (hours): "7113 W Okanogan Place Kennewick, WA Walk-in Hours: Tuesdays 10 a.m. to 2 p.m." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services))
    - Record source: [Hand-checked entry from https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services)
-3. Yakima Community Services Office (food, money, 1.6 km)
-   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
-   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. PSI online support group: Deaf Perinatal Parents (ASL) (emotional support)
+   - Source quote (service tags): "Please join us for a peer-led support group in American Sign Language" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 ## EDGE-111: Delia (Pierce County)
 
@@ -2756,14 +2756,14 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Hearing, Speech & Deaf Center (disability_support, 41.7 km)
+1. PSI online support group: Deaf Perinatal Parents (ASL) (emotional support)
+   - Source quote (service tags): "Please join us for a peer-led support group in American Sign Language" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
+2. Hearing, Speech & Deaf Center (disability_support, 41.7 km)
    - Source quote (service tags): "We offer services for people who are Deaf, hard of hearing or have speech/language differences as well as their families and friends." ([page](https://www.hsdc.org/))
    - Source quote (culturally specific for): "We offer services for people who are Deaf, hard of hearing or have speech/language differences" ([page](https://www.hsdc.org/))
    - Record source: [Hand-checked entry from https://www.hsdc.org/](https://www.hsdc.org/)
-2. Perinatal Support Washington Warm Line (emotional support)
-   - Source quote (populations served): "providing peer support to parents in need" ([page](https://perinatalsupport.org/about-us/))
-   - Source quote (languages): "Call or text our toll free peer support line (se habla español)." ([page](https://perinatalsupport.org/))
-   - Record source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
 3. DSHS Office of the Deaf and Hard of Hearing case management, West Central office (disability_support, 3.1 km)
    - Source quote (service tags): "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing))
    - Source quote (hours): "1949 South State Str. 2nd floor Tacoma, WA Walk in Hours: Wednesdays, 10 a.m. to 3:30 p.m." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services))
@@ -3105,10 +3105,10 @@ Notes: warning: same organization twice: Community Transit
 
 **Our top 3 today (pass):**
 
-1. Postpartum Support International HelpLine (emotional support)
-   - Source quote (populations served): "Queer & Trans Parents" ([page](https://postpartum.net/get-help/))
-   - Source quote (languages): "Contact the PSI HelpLine (English & Spanish)" ([page](https://postpartum.net/get-help/))
-   - Record source: [Hand-checked entry from https://postpartum.net/get-help/](https://postpartum.net/get-help/)
+1. PSI online support group: Deaf Perinatal Parents (ASL) (emotional support)
+   - Source quote (service tags): "Please join us for a peer-led support group in American Sign Language" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 2. DSHS Office of the Deaf and Hard of Hearing case management, North West office (disability_support, 46.5 km)
    - Source quote (service tags): "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing))
    - Source quote (hours): "4101 Meridian St., Bellingham, WA Walk in Hours: Tuesdays, 10 a.m. to 2 p.m." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services))
@@ -3128,9 +3128,9 @@ Notes: warning: same organization twice: Community Transit
 
 > I had my baby in September. I need help with the pregnancy and parenting.
 
-**Checks:** must meet pregnancy and parenting support, disability support; dis match autistic; known data gap: dis_match: autistic
+**Checks:** must meet pregnancy and parenting support, disability support; dis match autistic
 
-**Our top 3 today (known gap):**
+**Our top 3 today (pass):**
 
 1. Confluence Health (pregnancy and parenting support, 0.0 km)
    - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
@@ -3139,11 +3139,10 @@ Notes: warning: same organization twice: Community Transit
 2. Disability Rights Washington (legal advocacy) (disability_support)
    - Source note (our summary, not a quote): Washington's protection and advocacy agency for people with disabilities: information, referrals and, for some cases, legal representation. Language interpreters available. Office by appointment only.
    - Source: Hand-checked entry from https://www.disabilityrightswa.org/ ([link](https://www.disabilityrightswa.org/))
-3. Wenatchee Community Services Office (food, money, 2.1 km)
-   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
-   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-
-Notes: no pick for people who are autistic (known data gap)
+3. PSI online support group: ADHD Support for Pregnant and Postpartum Moms (emotional support)
+   - Source quote (service tags): "This free and virtual group is for pregnant and postpartum moms and birthing people with Attention Deficit Hyperactivity Disorder (ADHD)." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 ## EDGE-127: Talia (Pierce County)
 
@@ -3209,10 +3208,10 @@ Notes: no pick for people who are autistic (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Perinatal Support Washington Warm Line (emotional support)
-   - Source quote (populations served): "providing peer support to parents in need" ([page](https://perinatalsupport.org/about-us/))
-   - Source quote (languages): "Call or text our toll free peer support line (se habla español)." ([page](https://perinatalsupport.org/))
-   - Record source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
+1. PSI online support group: Deaf Perinatal Parents (ASL) (emotional support)
+   - Source quote (service tags): "Please join us for a peer-led support group in American Sign Language" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 2. Hearing, Speech & Deaf Center (disability_support, 134.5 km)
    - Source quote (service tags): "We offer services for people who are Deaf, hard of hearing or have speech/language differences as well as their families and friends." ([page](https://www.hsdc.org/))
    - Source quote (culturally specific for): "We offer services for people who are Deaf, hard of hearing or have speech/language differences" ([page](https://www.hsdc.org/))
@@ -3231,22 +3230,20 @@ Notes: no pick for people who are autistic (known data gap)
 
 > I had my baby in August. I need someone to talk to.
 
-**Checks:** must meet emotional support; one pick tagged disability services; dis match autistic; known data gap: dis_match: autistic
+**Checks:** must meet emotional support; one pick tagged disability services; dis match autistic
 
-**Our top 3 today (known gap):**
+**Our top 3 today (pass):**
 
-1. Postpartum Support International HelpLine (emotional support)
-   - Source quote (populations served): "Queer & Trans Parents" ([page](https://postpartum.net/get-help/))
-   - Source quote (languages): "Contact the PSI HelpLine (English & Spanish)" ([page](https://postpartum.net/get-help/))
-   - Record source: [Hand-checked entry from https://postpartum.net/get-help/](https://postpartum.net/get-help/)
+1. PSI online support group: ADHD Support for Pregnant and Postpartum Moms (emotional support)
+   - Source quote (service tags): "This free and virtual group is for pregnant and postpartum moms and birthing people with Attention Deficit Hyperactivity Disorder (ADHD)." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 2. Disability Rights Washington (legal advocacy) (disability_support)
    - Source note (our summary, not a quote): Washington's protection and advocacy agency for people with disabilities: information, referrals and, for some cases, legal representation. Language interpreters available. Office by appointment only.
    - Source: Hand-checked entry from https://www.disabilityrightswa.org/ ([link](https://www.disabilityrightswa.org/))
 3. Lifeline Support Center (phone and internet discount) (phone or internet)
    - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
    - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
-
-Notes: no pick for people who are autistic (known data gap)
 
 ## EDGE-131: Ximena (Snohomish County)
 
@@ -3389,9 +3386,10 @@ Notes: no pick for people who are autistic (known data gap)
 2. Paid Family and Medical Leave customer care (money)
    - Source note (our summary, not a quote): Apply for paid leave to bond with a new child or recover from birth, or ask how self-employed people can opt in.
    - Source: Hand-checked entry from https://paidleave.wa.gov/get-help/ ([link](https://paidleave.wa.gov/get-help/))
-3. Lifeline Support Center (phone and internet discount) (phone or internet)
-   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
-   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+3. PSI online support group: Deaf Perinatal Parents (ASL) (emotional support)
+   - Source quote (service tags): "Please join us for a peer-led support group in American Sign Language" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 ## EDGE-137: Daphne (Spokane County)
 
@@ -3414,10 +3412,10 @@ Notes: no pick for people who are autistic (known data gap)
    - Source quote (service tags): "We provide clear information and guidance to seniors and people with hearing loss or speech disabilities to find local programs for food, cash and medical help." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing))
    - Source quote (hours): "1330 N. Washington Street Ste. 3000 Spokane, WA Walk-in Hours: Thursdays 10 a.m. to 2 p.m." ([page](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services))
    - Record source: [Hand-checked entry from https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services](https://www.dshs.wa.gov/administrations-and-offices/office-deaf-and-hard-hearing/case-management-services)
-3. Our Place Community Outreach food market (food, 0.0 km)
-   - Source quote (cost): "All services are 100% free, no ID or documentation required, no judgement." ([page](https://www.ourplacespokane.org/services))
-   - Source quote (hours): "Wednesdays 3:30 - 6 PM" ([page](https://www.ourplacespokane.org/services))
-   - Record source: [Hand-checked entry from https://www.ourplacespokane.org/services](https://www.ourplacespokane.org/services)
+3. PSI online support group: Deaf Perinatal Parents (ASL) (emotional support)
+   - Source quote (service tags): "Please join us for a peer-led support group in American Sign Language" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 ## EDGE-138: Esme (Yakima County)
 
@@ -3485,10 +3483,10 @@ Notes: no pick for people who are autistic (known data gap)
 1. NAMI Southwest Washington Autism Support Group (Zoom) (disability_support, emotional support)
    - Source quote (service tags): "Autism Support Group 1st and 3rd Fridays / 6:30 – 8:00 PM Zoom" ([page](https://namiswwa.org/support-groups/))
    - Record source: [Hand-checked entry from https://namiswwa.org/support-groups/](https://namiswwa.org/support-groups/)
-2. Baby Blues Connection peer support (Clark County) (emotional support)
-   - Source quote (populations served): "Baby Blues Connection provides mental health support to pregnant and postpartum people living in Multnomah, Washington, Clackamas, Columbia, Tillamook, and Clatsop counties in Oregon; and Clark County, Washington." ([page](https://babybluesconnection.org/support-groups))
-   - Source quote (cost): "All of our groups are free of charge." ([page](https://babybluesconnection.org/support-groups))
-   - Record source: [Hand-checked entry from https://babybluesconnection.org/support-groups](https://babybluesconnection.org/support-groups)
+2. PSI online support group: ADHD Support for Pregnant and Postpartum Moms (emotional support)
+   - Source quote (service tags): "This free and virtual group is for pregnant and postpartum moms and birthing people with Attention Deficit Hyperactivity Disorder (ADHD)." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 3. Columbia River Community Services Office (food, money, 7.3 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
@@ -4195,12 +4193,13 @@ Notes: no pick tagged smoke_alarm (known data gap)
 1. Northwest Autism Center (Spokane) (disability_support, 2.6 km)
    - Source quote (service tags): "Based in Spokane, Washington, Northwest Autism Center supports individuals with autism and other developmental disabilities and their families" ([page](https://www.nwautism.org/))
    - Record source: [Hand-checked entry from https://www.nwautism.org/](https://www.nwautism.org/)
-2. Spokane Maple Community Services Office (food, money, 1.0 km)
+2. PSI online support group: ADHD Support for Pregnant and Postpartum Moms (emotional support)
+   - Source quote (service tags): "This free and virtual group is for pregnant and postpartum moms and birthing people with Attention Deficit Hyperactivity Disorder (ADHD)." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
+3. Spokane Maple Community Services Office (food, money, 1.0 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. Denny Murphy Clinic (child health, health coverage, 1.0 km)
-   - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
-   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
 
 ## EDGE-170: Marisa (Chelan County)
 
@@ -4813,10 +4812,10 @@ Notes: warning: same organization twice: Special Mobility Services
    - Source quote (service tags): "We offer services for people who are Deaf, hard of hearing or have speech/language differences as well as their families and friends." ([page](https://www.hsdc.org/))
    - Source quote (culturally specific for): "We offer services for people who are Deaf, hard of hearing or have speech/language differences" ([page](https://www.hsdc.org/))
    - Record source: [Hand-checked entry from https://www.hsdc.org/](https://www.hsdc.org/)
-3. Perinatal Support Washington Warm Line (emotional support)
-   - Source quote (populations served): "providing peer support to parents in need" ([page](https://perinatalsupport.org/about-us/))
-   - Source quote (languages): "Call or text our toll free peer support line (se habla español)." ([page](https://perinatalsupport.org/))
-   - Record source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
+3. PSI online support group: Deaf Perinatal Parents (ASL) (emotional support)
+   - Source quote (service tags): "Please join us for a peer-led support group in American Sign Language" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 ## EDGE-195: Noelle (King County)
 
@@ -5631,9 +5630,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. ICHS at Sound Auburn (child health, health coverage, 8.5 km)
    - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
-3. PHSKC-Federal Way PCH-Federal Way (baby supplies, food, 0.6 km)
-   - Source quote (hours): "Monday - Friday: 8 am to 5 pm" ([page](https://kingcounty.gov/depts/health/locations/wic-first-steps.aspx))
-   - Record source: [WIC Clinics (WA DOH GIS)](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json)
+3. PSI online support group: Asian, Pacific Islander, and Desi Moms (emotional support)
+   - Source quote (service tags): "This group is for anyone pregnant or postpartum (up to two years) and identifies as Asian, South Asian, Pacific Islander, or Asian American." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
 
 ## EDGE-228: Tanisha (King County)
 
@@ -6505,3 +6505,132 @@ Notes: warning: phone_internet met only by a hotline or navigator
 3. Sea Mar CHC - Vancouver 317 E 39th St (child health, health coverage, 1.5 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-263: Shayna (Pierce County)
+
+**Case:** Tacoma 98405, on WIC, back to work soon: a breast pump
+
+**Profile:** Age 24; postpartum; 2 children (ages 0, 2); Pierce County (ZIP 98405); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** breast pump
+
+> I had my baby. I need breast pump.
+
+**Checks:** must meet breast pump; must meet directly breast pump
+
+**Our top 3 today (pass, warning):**
+
+1. Sea Mar WIC breast pumps and breastfeeding help (Tacoma, 1516 S. 11th St.) (breast_pump, pregnancy and parenting support, 0.0 km)
+   - Source quote (service tags): "can give or loan them a manual or electric breast pump depending upon the situation" ([page](https://www.seamar.org/wic-nutrition.html))
+   - Record source: [Hand-checked entry from https://www.seamar.org/wic-nutrition.html](https://www.seamar.org/wic-nutrition.html)
+2. Pierce North Community Services Office (food, money, 0.8 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Sea Mar CHC - Tacoma S. Cushman Ave. (child health, health coverage, 0.4 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+Notes: warning: same organization twice: Sea Mar Community Health Centers
+
+## EDGE-264: Lenore (King County)
+
+**Case:** Capitol Hill 98122, postpartum, no home internet: a library hotspot in the top 3
+
+**Profile:** Age 27; postpartum; 1 child (age 0); King County (ZIP 98122); speaks English; not working; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** phone or internet
+
+> I had my baby. I need a working phone or internet.
+
+**Checks:** must meet phone or internet; one pick tagged internet device
+
+**Our top 3 today (pass, warning):**
+
+1. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+2. Seattle Public Library SPL HotSpot lending (phone or internet, 1.5 km)
+   - Source quote (service tags): "Anyone who has a Library card can borrow a free hotspot." ([page](https://www.spl.org/using-the-library/reservations-and-requests/reserve-a-computer/computers-and-equipment/spl-hotspot))
+   - Source quote (cost): "There is no charge to borrow and use an SPL HotSpot." ([page](https://www.spl.org/using-the-library/reservations-and-requests/reserve-a-computer/computers-and-equipment/spl-hotspot))
+   - Record source: [Hand-checked entry from https://www.spl.org/using-the-library/reservations-and-requests/reserve-a-computer/computers-and-equipment/spl-hotspot](https://www.spl.org/using-the-library/reservations-and-requests/reserve-a-computer/computers-and-equipment/spl-hotspot)
+3. Capitol Hill Community Services Office (food, money, 0.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+Notes: warning: phone_internet met only by a hotline or navigator
+
+## EDGE-265: Ilse (Snohomish County)
+
+**Case:** Everett 98201, pregnant with gestational diabetes: diabetes education
+
+**Profile:** Age 34; pregnant, due 2027-04-18; 1 child (age 3); Snohomish County (ZIP 98201); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** diabetes
+
+> I'm pregnant, due in April. I need diabetes.
+
+**Checks:** must meet diabetes; must meet directly diabetes
+
+**Our top 3 today (pass):**
+
+1. Providence Everett Diabetes Basics and Beyond class (diabetes, 5.9 km)
+   - Source quote (service tags): "This is a class designed to help people with Type 2 diabetes learn more about diabetes and proper self-care." ([page](https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events))
+   - Record source: [Hand-checked entry from https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events](https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events)
+2. Everett Community Services Office (food, money, 1.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Everett-North Clinic (child health, health coverage, 1.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-266: Kiana (Spokane County)
+
+**Case:** Spokane 99205, Black, postpartum and isolated: a peer group for Black moms
+
+**Profile:** Age 29; postpartum; 1 child (age 0); Spokane County (ZIP 99205); speaks English; not working; Apple Health (Medicaid); stable housing; has a car; community preference: black; prefers contact by: text or online.
+
+**Needs asked:** emotional support
+
+> I had my baby. I need someone to talk to.
+
+**Checks:** must meet emotional support; one pick run for the community black
+
+**Our top 3 today (pass):**
+
+1. PSI online support group: Black Moms Connect (emotional support)
+   - Source quote (service tags): "This group is for anyone pregnant or postpartum (up to two years) and identifies as Black or African-American." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
+2. Shades of Motherhood Network - diaper access (baby supplies, 3.6 km)
+   - Source quote (cost): "Do you or anyone you know need free diapers, wipes, or more?" ([page](https://www.theshadesofmotherhoodnetwork.org/))
+   - Source quote (hours): "Access Diapers at our Health & Wellness District in the Northtown Mall Tuesday - Thursdays 11am-4pm" ([page](https://www.theshadesofmotherhoodnetwork.org/))
+   - Record source: [Hand-checked entry from https://www.theshadesofmotherhoodnetwork.org/](https://www.theshadesofmotherhoodnetwork.org/)
+3. Spokane Maple Community Services Office (food, money, 2.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-267: Maritza (Clark County)
+
+**Case:** Battle Ground 98604, on WIC: a breast pump
+
+**Profile:** Age 22; postpartum; 1 child (age 0); Clark County (ZIP 98604); speaks English; unemployed; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** breast pump
+
+> I had my baby. I need breast pump.
+
+**Checks:** must meet breast pump; must meet directly breast pump
+
+**Our top 3 today (pass, warning):**
+
+1. Sea Mar WIC breast pumps and breastfeeding help (Battle Ground, 118 S. Parkway) (breast_pump, pregnancy and parenting support, 0.0 km)
+   - Source quote (service tags): "can give or loan them a manual or electric breast pump depending upon the situation" ([page](https://www.seamar.org/wic-nutrition.html))
+   - Record source: [Hand-checked entry from https://www.seamar.org/wic-nutrition.html](https://www.seamar.org/wic-nutrition.html)
+2. Sea Mar CHC - Battle Ground (child health, health coverage, 0.6 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+
+Notes: warning: same organization twice: Sea Mar Community Health Centers
