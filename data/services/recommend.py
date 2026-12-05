@@ -97,6 +97,8 @@ GATED_TAGS = {"wic_clinic": "wic", "paid_leave": "paid_family_leave", "phone_int
               "early_head_start": "early_head_start"}
 # Programs whose sites exist only to deliver them (First Steps MSS/ICM providers, Nurse-Family Partnership teams):
 # a site linked to one with relation "delivers" is excluded when the person is not eligible for it.
+# Programs that Apple Health pays for but that are not coverage themselves (support services for people already enrolled).
+COVERAGE_SUPPORT_ONLY = {"first_steps"}
 DELIVERY_ONLY_PROGRAMS = {"first_steps", "nurse_family_partnership"}
 # Needs a status we don't screen for. Tribal programs stay link-level (data sovereignty).
 NOT_SCREENED_TAGS = {"aian_head_start": "Tribal Head Start: eligibility set by the tribe; link only",
@@ -191,6 +193,8 @@ _TO_AGE = re.compile(r"\bto age (\d+)", re.I)
 _NO_KIDS = re.compile(r"non-parenting|(?<!with or )without children", re.I)
 # School-based health centers (named for a school or "SBHC") mainly serve that school's students.
 _SCHOOL_BASED = re.compile(r"\b(school[- ]based|SBHC|(elementary|middle|junior high|high|secondary) school|school district)\b", re.I)
+# "from pregnancy to the child's 5th birthday", "children up to their 4th birthday"
+_CHILD_LIMIT = re.compile(r"(?:to|until|up to)\s+(?:the|their|a)?\s*(?:child'?s?|children'?s?|baby'?s?)?\s*(\d+)(?:st|nd|rd|th) birthday", re.I)
 _HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
 
 
@@ -209,6 +213,10 @@ def stated_restrictions(s):
         r["veterans"] = True
     if _SCHOOL_BASED.search(s.get("name") or "") or (s.get("attributes") or {}).get("location_setting") == "Co-located with School":
         r["school_based"] = True
+    lims = [int(x) for x in _CHILD_LIMIT.findall(t)]
+    if lims:
+        r["child_under"] = max(lims)
+        r["pregnancy_ok"] = bool(re.search(r"pregnan", t, re.I))
     if _HEN_ONLY.search(t):
         r["hen_only"] = True  # Housing and Essential Needs referral required (DSHS incapacity criteria)
     return r
@@ -229,6 +237,12 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         return "skip", f"for ages {lim['age'][0]:g} to {lim['age'][1]:g}"
     if lim.get("no_children") and is_parent(p):
         return "skip", "for people without children"
+    if "child_under" in lim:
+        kids = [int(a) for a in lst(p.get("children_ages")) if a.isdigit()]
+        ok = (any(a < lim["child_under"] for a in kids) or p.get("pregnancy_status") == "postpartum"
+              or (lim["pregnancy_ok"] and p.get("pregnancy_status") == "pregnant"))
+        if not ok:
+            return "skip", f"for families with a child under {lim['child_under']}"
     if lim.get("school_based"):  # we don't know which school the children attend
         return "skip", "school-based clinic, mainly for its own students"
     if lim.get("hen_only") and p.get("hen_referral") not in ("yes", True):
@@ -271,6 +285,12 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     limits = [TAG_NEEDS[t] for t in tags if t in TAG_NEEDS]
     if limits:
         met = [n for n in met if n in set().union(*limits)]
+    # Help applying for health coverage: a health center or a navigator whose only job is that. A food bank or a
+    # First Steps support program that also points people to resources does not meet the coverage need.
+    if "health_coverage" in met and "health_center" not in tags and tags - {"resource_navigation", "statewide"}:
+        if not any(pid in NEED_PROGRAMS["health_coverage"] and pid not in COVERAGE_SUPPORT_ONLY
+                   and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"} for pid in statuses):
+            met.remove("health_coverage")
     if not met:
         return "skip", "meets none of this person's needs"
     # Direct = the site itself delivers the help (a food bank for food, a WIC clinic for WIC).
@@ -363,16 +383,18 @@ def recommend(p, services, places, top_n=3):
             gain = (100 * len(fd & asked) + 60 * len(fd & screened) + 70 * len(fu & asked) + 42 * len(fu & screened)
                     + 40 * len(fi & asked) + 24 * len(fi & screened))
             if not gain and d & asked:
-                gain = 50  # a second direct option for something they asked for beats an unasked need
+                gain = 30  # a second direct option for something they asked for beats an unasked need,
+                # but not a first (even indirect) option for another asked need (40)
             if not gain and (set(c["met"]) - cov_any) & implied:
-                gain = 30
+                gain = 20
             return gain + c["other"] - (50 if _kind(c["s"]) in kinds else 0)
         best = max(pool, key=lambda c: (eff(c), -pool.index(c)))
         top.append(best)
         cov_any |= set(best["met"])
         cov_direct |= set(best["direct"])
         kinds.add(_kind(best["s"]))
-        pool = [c for c in pool if c is not best]
+        # The same place listed by two sources (an HRSA clinic and its First Steps listing): show it once.
+        pool = [c for c in pool if c is not best and not _same_place(c["s"], best["s"])]
     # Programs this person is clearly ineligible for that would have met a need, even with no site nearby.
     for n in asked | screened:
         for prog in NEED_PROGRAMS[n]:
@@ -394,6 +416,18 @@ def recommend(p, services, places, top_n=3):
         "unmet_needs": sorted((asked | screened) - {n for c in top for n in c["met"]}),
         "no_eligible_site": sorted(n for n in asked | screened if not any(n in c["met"] for c in cands)),
     }
+
+
+def _addr_key(s):
+    a = re.sub(r"[^a-z0-9 ]", "", (s.get("address") or "").lower())
+    a = re.sub(r"\b(suite|ste|unit|apt|bldg|building|floor|fl|room|rm)\b.*$", "", a).strip()
+    return (a, (s.get("city") or "").lower()) if a else None
+
+
+def _same_place(a, b):
+    ka, kb = _addr_key(a), _addr_key(b)
+    pa, pb = re.sub(r"\D", "", a.get("phone") or ""), re.sub(r"\D", "", b.get("phone") or "")
+    return bool(ka and ka == kb) or bool(pa and pa == pb and "statewide" not in a["service_tags"] + b["service_tags"])
 
 
 def _kind(s):
