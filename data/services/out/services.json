@@ -388491,8 +388491,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(509) 460-4200",
+  "url": "https://bfhd.wa.gov/programs_services/nurse_family_partnership",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves Benton, Franklin counties.",
@@ -388513,8 +388513,43 @@
   "accepts_apple_health": null,
   "access_basis": null,
   "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
+  "eligibility_requirements": "First-time mothers who are Medicaid eligible, enrolled before the 28th week of pregnancy, living in Benton or Franklin County.",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "First-time mothers who are Medicaid eligible, enrolled before the 28th week of pregnancy, living in Benton or Franklin County.",
+     "quote": "First time mothers of any age",
+     "url": "https://bfhd.wa.gov/programs_services/nurse_family_partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:49+00:00"
+    },
+    {
+     "value": "First-time mothers who are Medicaid eligible, enrolled before the 28th week of pregnancy, living in Benton or Franklin County.",
+     "quote": "Must be enrolled before the 28 th week of pregnancy",
+     "url": "https://bfhd.wa.gov/programs_services/nurse_family_partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:52+00:00"
+    },
+    {
+     "value": "First-time mothers who are Medicaid eligible, enrolled before the 28th week of pregnancy, living in Benton or Franklin County.",
+     "quote": "Live in Benton or Franklin County at time of enrollment",
+     "url": "https://bfhd.wa.gov/programs_services/nurse_family_partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:52+00:00"
+    },
+    {
+     "value": "First-time mothers who are Medicaid eligible, enrolled before the 28th week of pregnancy, living in Benton or Franklin County.",
+     "quote": "Medicaid eligible",
+     "url": "https://bfhd.wa.gov/programs_services/nurse_family_partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:52+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -388864,8 +388899,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(509) 886-6400",
+  "url": "https://cdhd.wa.gov/nurse-family-partnership",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves Chelan, Douglas counties.",
@@ -388886,8 +388921,43 @@
   "accepts_apple_health": null,
   "access_basis": null,
   "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
+  "eligibility_requirements": "First-time mothers under 28 weeks pregnant, living in Chelan or Douglas County, who meet income requirements.",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "First-time mothers under 28 weeks pregnant, living in Chelan or Douglas County, who meet income requirements.",
+     "quote": "a first-time mother",
+     "url": "https://cdhd.wa.gov/nurse-family-partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:52+00:00"
+    },
+    {
+     "value": "First-time mothers under 28 weeks pregnant, living in Chelan or Douglas County, who meet income requirements.",
+     "quote": "less than 28 weeks* pregnant",
+     "url": "https://cdhd.wa.gov/nurse-family-partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:54+00:00"
+    },
+    {
+     "value": "First-time mothers under 28 weeks pregnant, living in Chelan or Douglas County, who meet income requirements.",
+     "quote": "live in Chelan or Douglas County",
+     "url": "https://cdhd.wa.gov/nurse-family-partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:54+00:00"
+    },
+    {
+     "value": "First-time mothers under 28 weeks pregnant, living in Chelan or Douglas County, who meet income requirements.",
+     "quote": "meet income requirements",
+     "url": "https://cdhd.wa.gov/nurse-family-partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -389153,8 +389223,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(564) 397-8440",
+  "url": "https://clark.wa.gov/public-health/nurse-family-partnership",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves Clark, Cowlitz counties.",
@@ -389174,9 +389244,24 @@
   "waitlist_status": null,
   "accepts_apple_health": null,
   "access_basis": null,
-  "populations_served": [],
+  "populations_served": [
+   "pregnant people"
+  ],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "pregnant people"
+     ],
+     "quote": "If you are pregnant, Nurse-Family Partnership can help you:",
+     "url": "https://clark.wa.gov/public-health/nurse-family-partnership",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T04:59:54+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -389244,8 +389329,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(360) 532-8631",
+  "url": "https://www.healthygh.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves Grays Harbor county.",
@@ -389615,8 +389700,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(206) 957-4634",
+  "url": "https://www.elcentrodelaraza.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves King county.",
@@ -389636,9 +389721,24 @@
   "waitlist_status": null,
   "accepts_apple_health": null,
   "access_basis": null,
-  "populations_served": [],
+  "populations_served": [
+   "infants to age 3 and their parents"
+  ],
   "eligibility_requirements": null,
-  "evidence": {},
+  "evidence": {
+   "populations_served": [
+    {
+     "value": [
+      "infants to age 3 and their parents"
+     ],
+     "quote": "home visiting programs for infants to age 3 including parents.",
+     "url": "https://www.elcentrodelaraza.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:00:04+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -389706,8 +389806,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(425) 869-6490",
+  "url": "https://www.friendsofyouth.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves King county.",
@@ -390171,7 +390271,7 @@
   "lat": null,
   "lon": null,
   "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "url": "https://www.openarmsps.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves King, Pierce, Snohomish counties.",
@@ -390185,17 +390285,44 @@
   "fit_tags": [],
   "culturally_specific_for": [],
   "access_mode": null,
-  "cost": null,
+  "cost": "free",
   "id_required": null,
   "transit_access": null,
   "waitlist_status": null,
   "accepts_apple_health": null,
   "access_basis": null,
-  "populations_served": [],
+  "populations_served": [
+   "families from pregnancy up to a child's second birthday"
+  ],
   "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [],
-  "burden_score": 0,
+  "evidence": {
+   "cost": [
+    {
+     "value": "free",
+     "quote": "100% of our services are free of charge.",
+     "url": "https://www.openarmsps.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:00:03+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": [
+      "families from pregnancy up to a child's second birthday"
+     ],
+     "quote": "we establish supportive networks from pregnancy up to a child’s second birthday",
+     "url": "https://www.openarmsps.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T05:00:04+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
   "burden_inputs": {
    "walk_in": {
     "value": "unknown",
@@ -390206,7 +390333,7 @@
     "based_on": "id_required"
    },
    "free_or_sliding": {
-    "value": "unknown",
+    "value": "yes",
     "based_on": "cost"
    },
    "near_transit": {
@@ -390267,8 +390394,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(206) 477-6262",
+  "url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/maternity-support-wic/nurse-family-partnership",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves King county.",
@@ -390282,17 +390409,40 @@
   "fit_tags": [],
   "culturally_specific_for": [],
   "access_mode": null,
-  "cost": null,
+  "cost": "free",
   "id_required": null,
   "transit_access": null,
   "waitlist_status": null,
   "accepts_apple_health": null,
   "access_basis": null,
   "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [],
-  "burden_score": 0,
+  "eligibility_requirements": "Pregnant with a first child and meeting income requirements.",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "Pregnant with a first child and meeting income requirements.",
+     "quote": "pregnant with their first child",
+     "url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/maternity-support-wic/nurse-family-partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:58+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Nurse-Family Partnership is a free program for young women who are:",
+     "url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/maternity-support-wic/nurse-family-partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:59+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
   "burden_inputs": {
    "walk_in": {
     "value": "unknown",
@@ -390303,7 +390453,7 @@
     "based_on": "id_required"
    },
    "free_or_sliding": {
-    "value": "unknown",
+    "value": "yes",
     "based_on": "cost"
    },
    "near_transit": {
@@ -390541,8 +390691,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(360) 943-0780",
+  "url": "https://www.communityyouthservices.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves Lewis, Thurston counties.",
@@ -390732,7 +390882,7 @@
   "lat": null,
   "lon": null,
   "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health/nurse-family-partnership",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves Lewis, Mason, Thurston counties.",
@@ -390746,17 +390896,48 @@
   "fit_tags": [],
   "culturally_specific_for": [],
   "access_mode": null,
-  "cost": null,
+  "cost": "free",
   "id_required": null,
   "transit_access": null,
   "waitlist_status": null,
   "accepts_apple_health": null,
   "access_basis": null,
   "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [],
-  "burden_score": 0,
+  "eligibility_requirements": "Pregnant at enrollment (must join during pregnancy), living in Thurston, Lewis or Mason County, and meeting eligibility requirements.",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "Pregnant at enrollment (must join during pregnancy), living in Thurston, Lewis or Mason County, and meeting eligibility requirements.",
+     "quote": "Pregnant at the time of enrollment with a child, single or married, living in Thurston, Lewis, or Mason County",
+     "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health/nurse-family-partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:57+00:00"
+    },
+    {
+     "value": "Pregnant at enrollment (must join during pregnancy), living in Thurston, Lewis or Mason County, and meeting eligibility requirements.",
+     "quote": "Individuals can join as early in pregnancy as desired, however, they must join during pregnancy",
+     "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health/nurse-family-partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:58+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "This program is FREE to all eligible individuals",
+     "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health/nurse-family-partnership",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:58+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
   "burden_inputs": {
    "walk_in": {
     "value": "unknown",
@@ -390767,7 +390948,7 @@
     "based_on": "id_required"
    },
    "free_or_sliding": {
-    "value": "unknown",
+    "value": "yes",
     "based_on": "cost"
    },
    "near_transit": {
@@ -391095,8 +391276,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(253) 927-1550",
+  "url": "https://www.institutefamily.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves Pierce county.",
@@ -391192,8 +391373,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(253) 649-1404",
+  "url": "https://tpchd.org/?p=2790",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves Pierce county.",
@@ -391214,8 +391395,19 @@
   "accepts_apple_health": null,
   "access_basis": null,
   "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
+  "eligibility_requirements": "First-time moms less than 28 weeks pregnant.",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "First-time moms less than 28 weeks pregnant.",
+     "quote": "If you’re a first-time mom and less than 28 weeks pregnant enroll for services here .",
+     "url": "https://tpchd.org/?p=2790",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:55+00:00"
+    }
+   ]
+  },
   "access_badges": [],
   "burden_score": 0,
   "burden_inputs": {
@@ -391386,8 +391578,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(425) 245-8377",
+  "url": "https://childstrive.org/nurse-family-partnership/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves Snohomish county.",
@@ -391401,17 +391593,56 @@
   "fit_tags": [],
   "culturally_specific_for": [],
   "access_mode": null,
-  "cost": null,
+  "cost": "free",
   "id_required": null,
   "transit_access": null,
   "waitlist_status": null,
   "accepts_apple_health": null,
   "access_basis": null,
   "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [],
-  "burden_score": 0,
+  "eligibility_requirements": "First-time pregnant people in Snohomish County eligible for Medicaid/Apple Health or WIC; enroll by week 28 (best by week 16).",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "First-time pregnant people in Snohomish County eligible for Medicaid/Apple Health or WIC; enroll by week 28 (best by week 16).",
+     "quote": "First-time pregnant individuals in Snohomish County",
+     "url": "https://childstrive.org/nurse-family-partnership/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T04:59:59+00:00"
+    },
+    {
+     "value": "First-time pregnant people in Snohomish County eligible for Medicaid/Apple Health or WIC; enroll by week 28 (best by week 16).",
+     "quote": "Must be eligible for Medicaid, Apple Health, or WIC",
+     "url": "https://childstrive.org/nurse-family-partnership/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:00:01+00:00"
+    },
+    {
+     "value": "First-time pregnant people in Snohomish County eligible for Medicaid/Apple Health or WIC; enroll by week 28 (best by week 16).",
+     "quote": "Enrollment is best by the 16th week of pregnancy , but possible up to the 28th week*",
+     "url": "https://childstrive.org/nurse-family-partnership/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:00:01+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost to families for participating in Nurse-Family Partnership.",
+     "url": "https://childstrive.org/nurse-family-partnership/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:00:01+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
   "burden_inputs": {
    "walk_in": {
     "value": "unknown",
@@ -391422,7 +391653,7 @@
     "based_on": "id_required"
    },
    "free_or_sliding": {
-    "value": "unknown",
+    "value": "yes",
     "based_on": "cost"
    },
    "near_transit": {
@@ -391477,8 +391708,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(425) 245-8377",
+  "url": "https://childstrive.org/parents-as-teacher/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves Snohomish county.",
@@ -391492,17 +391723,48 @@
   "fit_tags": [],
   "culturally_specific_for": [],
   "access_mode": null,
-  "cost": null,
+  "cost": "free",
   "id_required": null,
   "transit_access": null,
   "waitlist_status": null,
   "accepts_apple_health": null,
   "access_basis": null,
   "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [],
-  "burden_score": 0,
+  "eligibility_requirements": "Snohomish County families who are pregnant or parenting a child 0-5 and facing hardships; enroll before the child turns 4.",
+  "evidence": {
+   "eligibility_requirements": [
+    {
+     "value": "Snohomish County families who are pregnant or parenting a child 0-5 and facing hardships; enroll before the child turns 4.",
+     "quote": "Families in Snohomish County who are pregnant or parenting a child age 0–5 and facing hardships.",
+     "url": "https://childstrive.org/parents-as-teacher/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:00:01+00:00"
+    },
+    {
+     "value": "Snohomish County families who are pregnant or parenting a child 0-5 and facing hardships; enroll before the child turns 4.",
+     "quote": "Families must be enrolled before their child turns 4.",
+     "url": "https://childstrive.org/parents-as-teacher/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:00:03+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost to families for participating in Parents as Teachers.",
+     "url": "https://childstrive.org/parents-as-teacher/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T05:00:03+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
   "burden_inputs": {
    "walk_in": {
     "value": "unknown",
@@ -391513,7 +391775,7 @@
     "based_on": "id_required"
    },
    "free_or_sliding": {
-    "value": "unknown",
+    "value": "yes",
     "based_on": "cost"
    },
    "near_transit": {
@@ -391854,8 +392116,8 @@
   ],
   "lat": null,
   "lon": null,
-  "phone": null,
-  "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+  "phone": "(360) 671-7663",
+  "url": "https://www.lydiaplace.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "State-funded home visiting: education, resources and personalized guidance in the home to build parenting skills and child development and connect families to services (DCYF). Serves Whatcom county.",
