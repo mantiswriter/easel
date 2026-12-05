@@ -29,7 +29,7 @@ HEADER = ("persona_id,synthetic,pregnancy_status,due_date,birth_date,pregnancy_e
           "pfml_self_employed_opt_in,income_earned_monthly,income_other_monthly,income_confidence,insurance,"
           "infant_insurance,current_benefits,breastfeeding,risk_factors,housing_status,hvs_worried_food,"
           "hvs_food_ran_out,transport_barrier,child_special_health_needs,help_wanted,language,transport,religion,"
-          "lgbtq_affirming,diet,safety,veteran").split(",")
+          "lgbtq_affirming,diet,safety,veteran,community").split(",")
 DEFAULTS = dict(synthetic="TRUE", state="WA", religion="no_preference", lgbtq_affirming="no_preference", diet="none",
                 safety="no_preference", income_confidence="estimate", immigration_status="us_citizen",
                 language="English", adults_in_household="1", hvs_worried_food="never", hvs_food_ran_out="never",
@@ -74,6 +74,10 @@ def general_problems(p, rec, by_id):
         if tags & rc.SUD_TAGS and "substance_use" not in risks:
             out.append(f"{name}: treatment offered without substance use")
         lim = rc.stated_restrictions(s)
+        named = {x for x in rc.lst(p.get("community")) if x != "declined"}
+        sc = rc.site_communities(s)
+        if named and sc and not sc & rc.person_communities(p)[0]:
+            out.append(f"{name}: for a different community ({', '.join(s['culturally_specific_for'])})")
         if lim.get("school_based"):
             out.append(f"{name}: school-based clinic")
         if lim.get("veterans") and p.get("veteran") != "yes":
@@ -115,6 +119,8 @@ def check(c, p, rec, by_id):
     for f in x.get("any_fit", []):
         if not any(f in (s.get("fit_tags") or []) for s in sites):
             miss(f"any_fit:{f}", f"no pick marked {f.replace('_', ' ')}")
+    if x.get("community_site") and not any(rc.site_communities(s) & rc.person_communities(p)[0] for s in sites):
+        miss("community_site", "no pick is for their community")
     for lang in x.get("speaks", []):
         if not any(lang in (s.get("languages") or []) for s in sites):
             miss(f"speaks:{lang}", f"no pick lists {lang}")

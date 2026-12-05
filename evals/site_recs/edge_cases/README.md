@@ -34,3 +34,7 @@ kosher diets; and profiles with five needs, none asked but positive screens, or 
 - `known_gap` marks a check we expect to miss because the county has no such site yet. It is reported, not failed.
   When a data round fills the gap, remove it from `known_gap` so the check guards it.
 - Warnings (same organization twice, an asked need met only by a hotline) are listed but don't fail.
+
+Nine profiles name a community (optional intake field `community`): EDGE-11 aian, 20 afghan, 26 latino,
+44 black, 51 somali, 53 marshallese, 55 ethiopian, 56 chinese, 58 korean. `run.py` fails any pick run for a
+different community than the one named, and EDGE-56 must get a site for its community (`community_site`).

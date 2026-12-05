@@ -8549,11 +8549,11 @@
     "score": 165.9
    },
    {
-    "service_id": "curated:f3e31fb41bbf",
-    "name": "Afghan Health Initiative family programs",
-    "org": "Afghan Health Initiative",
+    "service_id": "curated:25c74c5084c4",
+    "name": "West Seattle Food Bank Clothesline (free clothing bank)",
+    "org": "West Seattle Food Bank",
     "sector": "nonprofit",
-    "why": "you asked for help with baby supplies",
+    "why": "you asked for help with baby supplies; free",
     "needs_met": [
      "baby_supplies"
     ],
@@ -8562,34 +8562,33 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 9.6,
+    "distance_km": 26.9,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
-     "in_person",
-     "home_visit"
+     "in_person"
     ],
-    "address": "16720 SE 271st St, Suite #204, Covington",
-    "phone": null,
-    "url": "https://www.afghanhealth.org/programs-and-services",
-    "hours": "Walk-in Mon & Fri 10am-2pm, Tue 11am-12pm; other times by appointment",
-    "access_mode": "walk_in_or_appointment",
-    "cost": null,
+    "address": "5444 Delridge Way SW Ste. 100, Seattle",
+    "phone": "(206) 932-9023",
+    "url": "https://westseattlefoodbank.org/clothesline/",
+    "hours": "Tuesdays, Thursdays and Saturdays 10 am-1 pm",
+    "access_mode": null,
+    "cost": "free",
     "access_badges": [
-     "Walk-in, no appointment"
+     "Free or sliding fee",
+     "Evening or weekend hours"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
+     "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.afghanhealth.org/programs-and-services",
-    "source_name": "Hand-checked entry from https://www.afghanhealth.org/programs-and-services",
-    "score": 144.2
+    "source_url": "https://westseattlefoodbank.org/clothesline/",
+    "source_name": "Hand-checked entry from https://westseattlefoodbank.org/clothesline/",
+    "score": 137.7
    },
    {
     "service_id": "dshs_cso:f6bc70f54f95",
@@ -9091,7 +9090,7 @@
     "name": "CISC Seattle Family Resource Center",
     "org": "Chinese Information and Service Center",
     "sector": "nonprofit",
-    "why": "you qualify for help with pregnancy and parenting support; staff speak Chinese",
+    "why": "you qualify for help with pregnancy and parenting support; staff speak Chinese; for your community",
     "needs_met": [
      "pregnancy_and_parenting_support"
     ],
@@ -9127,7 +9126,7 @@
     ],
     "source_url": "https://cisc-seattle.org/family-support/",
     "source_name": "Hand-checked entry from https://cisc-seattle.org/family-support/",
-    "score": 84.8
+    "score": 99.8
    }
   ],
   "excluded": [

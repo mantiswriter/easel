@@ -6644,6 +6644,47 @@
     "score": 96.1
    },
    {
+    "service_id": "curated:5bf29258573f",
+    "name": "CISC Seattle Family Resource Center",
+    "org": "Chinese Information and Service Center",
+    "sector": "nonprofit",
+    "why": "you qualify for help with pregnancy and parenting support; for your community",
+    "needs_met": [
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 1.3,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "611 S Lane St, Seattle",
+    "phone": "(206) 624-5633",
+    "url": "https://cisc-seattle.org/family-support/",
+    "hours": "Mon-Fri 8:30 AM-5:00 PM",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://cisc-seattle.org/family-support/",
+    "source_name": "Hand-checked entry from https://cisc-seattle.org/family-support/",
+    "score": 94.0
+   },
+   {
     "service_id": "dcyf_child_care:1120193",
     "name": "Pacific First Montessori",
     "org": "Pacific First Montessori",
@@ -6685,48 +6726,6 @@
     "source_url": "https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000",
     "source_name": "DCYF Licensed Childcare Center and School Age Program Providers",
     "score": 90.0
-   },
-   {
-    "service_id": "curated:e8cf29d250e4",
-    "name": "Mary's Place Allen Family Center",
-    "org": "Mary's Place",
-    "sector": "nonprofit",
-    "why": "you qualify for help with pregnancy and parenting support; free",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "needs_met_directly": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.9,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "3190 South Martin Luther King Jr. Way, Seattle",
-    "phone": "(206) 584-2832",
-    "url": "https://marysplaceseattle.org/get-help/family-resource-center",
-    "hours": "Monday-Friday 9 am-4:30 pm",
-    "access_mode": "walk_in",
-    "cost": "free",
-    "access_badges": [
-     "Walk-in, no appointment",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
-    "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
-    "score": 87.2
    }
   ],
   "excluded": [],
@@ -7560,11 +7559,11 @@
   ],
   "top": [
    {
-    "service_id": "hca_first_steps_mss:83b3b4d68266",
-    "name": "International Community Health Services - International District Medical and Dental Clinic",
-    "org": "International Community Health Services",
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support; staff speak Spanish",
+    "service_id": "curated:5bf29258573f",
+    "name": "CISC Seattle Family Resource Center",
+    "org": "Chinese Information and Service Center",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; for your community",
     "needs_met": [
      "pregnancy_and_parenting_support"
     ],
@@ -7572,24 +7571,20 @@
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "first_steps: eligible_later"
-    ],
+    "programs": [],
     "distance_km": 1.3,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "720 8th Ave. S, Seattle",
-    "phone": "(206) 788-3754",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "hours": null,
+    "address": "611 S Lane St, Seattle",
+    "phone": "(206) 624-5633",
+    "url": "https://cisc-seattle.org/family-support/",
+    "hours": "Mon-Fri 8:30 AM-5:00 PM",
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "staff speak Spanish"
-    ],
+    "access_badges": [],
     "burden_score": 0,
     "access_unknown": [
      "walk_in",
@@ -7600,8 +7595,8 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
+    "source_url": "https://cisc-seattle.org/family-support/",
+    "source_name": "Hand-checked entry from https://cisc-seattle.org/family-support/",
     "score": 164.0
    },
    {
@@ -7647,8 +7642,8 @@
     "score": 126.1
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-040253",
-    "name": "Teresita Batayola Health Clinic",
+    "service_id": "hrsa_health_centers:BPS-H80-004690",
+    "name": "ICHS - International District Medical & Dental Clinic",
     "org": "International Community Health Services",
     "sector": null,
     "why": "you qualify for help with child health, health coverage; staff speak Spanish; sliding fee",
@@ -7665,16 +7660,16 @@
      "apple_health_pregnancy: eligible_now",
      "apple_health_kids: eligible_later"
     ],
-    "distance_km": 2.4,
+    "distance_km": 1.9,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "939 Golf Dr S, Seattle",
-    "phone": "(206) 462-7162",
-    "url": null,
-    "hours": "42.5 hours/week",
+    "address": "720 8th Ave S, Seattle",
+    "phone": "(206) 788-3700",
+    "url": "https://www.ichs.com",
+    "hours": "60 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -7692,7 +7687,7 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 109.6
+    "score": 110.0
    }
   ],
   "excluded": [],
@@ -9624,28 +9619,30 @@
     "score": 137.9
    },
    {
-    "service_id": "nppes_perinatal:1871716324",
-    "name": "Spokane Midwives, Pllc",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
+    "service_id": "curated:c60461aa0860",
+    "name": "Refugee and Immigrant Connections Spokane - Growing Connections",
+    "org": "Refugee and Immigrant Connections Spokane",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; for your community",
     "needs_met": [
+     "emotional_support",
      "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
+     "emotional_support",
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 0.0,
+    "distance_km": 4.5,
     "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "127 E. Euclid Ave, Spokane",
-    "phone": "(509) 326-4366",
-    "url": null,
+    "address": "35 W. Main Ste. 205, Spokane",
+    "phone": "(509) 209-2384",
+    "url": "https://www.ricspokane.org/our-programs.html",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -9660,9 +9657,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1871716324",
-    "source_name": "NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations)",
-    "score": 125.0
+    "source_url": "https://www.ricspokane.org/our-programs.html",
+    "source_name": "Hand-checked entry from https://www.ricspokane.org/our-programs.html",
+    "score": 156.0
    }
   ],
   "excluded": [],
