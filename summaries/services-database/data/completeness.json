@@ -2,86 +2,86 @@
 "rows": [
 {
 "field": "Phone",
-"rows_non_childcare": 2138,
-"pct_non_childcare": 96,
-"rows_all": 2607,
-"pct_all": 57
+"rows_non_childcare": 2575,
+"pct_non_childcare": 92,
+"rows_all": 3044,
+"pct_all": 59
 },
 {
 "field": "Street address",
-"rows_non_childcare": 1893,
-"pct_non_childcare": 85,
-"rows_all": 4254,
-"pct_all": 93
+"rows_non_childcare": 2329,
+"pct_non_childcare": 83,
+"rows_all": 4690,
+"pct_all": 91
 },
 {
 "field": "Website",
-"rows_non_childcare": 1346,
-"pct_non_childcare": 61,
-"rows_all": 3707,
-"pct_all": 81
+"rows_non_childcare": 1913,
+"pct_non_childcare": 69,
+"rows_all": 4274,
+"pct_all": 83
 },
 {
 "field": "Map coordinates",
 "rows_non_childcare": 1059,
-"pct_non_childcare": 48,
+"pct_non_childcare": 38,
 "rows_all": 2922,
-"pct_all": 64
+"pct_all": 57
 },
 {
 "field": "Eligibility notes",
-"rows_non_childcare": 1234,
-"pct_non_childcare": 56,
-"rows_all": 1234,
-"pct_all": 27
+"rows_non_childcare": 1801,
+"pct_non_childcare": 65,
+"rows_all": 1801,
+"pct_all": 35
 },
 {
 "field": "Cost (free or sliding)",
-"rows_non_childcare": 876,
-"pct_non_childcare": 39,
-"rows_all": 876,
-"pct_all": 19
+"rows_non_childcare": 1014,
+"pct_non_childcare": 36,
+"rows_all": 1014,
+"pct_all": 20
 },
 {
 "field": "Eligibility rules, quoted",
-"rows_non_childcare": 219,
-"pct_non_childcare": 10,
-"rows_all": 219,
+"rows_non_childcare": 250,
+"pct_non_childcare": 9,
+"rows_all": 250,
 "pct_all": 5
 },
 {
 "field": "Takes Apple Health",
 "rows_non_childcare": 212,
-"pct_non_childcare": 10,
-"rows_all": 212,
-"pct_all": 5
-},
-{
-"field": "Real opening hours",
-"rows_non_childcare": 183,
 "pct_non_childcare": 8,
-"rows_all": 183,
+"rows_all": 212,
 "pct_all": 4
 },
 {
+"field": "Real opening hours",
+"rows_non_childcare": 281,
+"pct_non_childcare": 10,
+"rows_all": 281,
+"pct_all": 5
+},
+{
 "field": "Language listed",
-"rows_non_childcare": 140,
+"rows_non_childcare": 168,
 "pct_non_childcare": 6,
-"rows_all": 140,
+"rows_all": 168,
 "pct_all": 3
 },
 {
 "field": "Walk-in or appointment",
-"rows_non_childcare": 48,
+"rows_non_childcare": 51,
 "pct_non_childcare": 2,
-"rows_all": 48,
+"rows_all": 51,
 "pct_all": 1
 },
 {
 "field": "ID rules",
-"rows_non_childcare": 27,
+"rows_non_childcare": 30,
 "pct_non_childcare": 1,
-"rows_all": 27,
+"rows_all": 30,
 "pct_all": 1
 },
 {
@@ -94,14 +94,14 @@
 ],
 "meta": [
 {
-"label": "make_onesheet_data.py",
-"value": "\"\"\"Count the services database for the summary and its figures.\n\nUsage (from the repo root, with the PR 29 branch checked out in a worktree):\n  git worktree add /tmp/wt29 origin/claude/community-match-1796455439\n  python3 summaries/services-database/make_data.py data/services/out/services.json \\\n      /tmp/wt29/data/services/out/services.json . /tmp/wt29 summaries/services-database/data\nWrites headline, needs, counties, completeness, fit and sources JSON files ({rows, meta}).\n\"\"\"\nimport json, sys, collections as C, importlib.util\nMAIN, PR29, REPO, PR29REPO, OUT = sys.argv[1:6]\nsys.path.insert(0, REPO + '/data/services')\nfrom lib.common import WA_COUNTIES\nimport recommend as rec\nsrc_text = open(__file__).read()\ndef needs_of(s, R):\n    tags = set(s['service_tags']); pr = {p['program_id'] for p in s['programs']}\n    m = {n for n in R.NEED_PROGRAMS if set(R.NEED_PROGRAMS[n]) & pr or R.NEED_TAGS.get(n, set()) & tags}\n    lim = [R.TAG_NEEDS[t] for t in tags if t in R.TAG_NEEDS]\n    if lim: m &= set().union(*lim)\n    return m\nspec = importlib.util.spec_from_file_location('rec29', PR29REPO + '/data/services/recommend.py')\nsys.path.insert(0, PR29REPO + '/data/services')\nfor k in [k for k in sys.modules if k == 'lib' or k.startswith('lib.')]: del sys.modules[k]\nR29 = importlib.util.module_from_spec(spec); spec.loader.exec_module(R29)\nd = json.load(open(MAIN)); p = json.load(open(PR29))\nCC = ('dcyf_child_care', 'dcyf_eceap')\nLABEL = {'childcare': 'Child care', 'pregnancy_and_parenting_support': 'Pregnancy and parenting support',\n 'health_coverage': 'Health coverage help', 'child_health': 'Child health', 'food': 'Food', 'baby_supplies': 'Baby supplies',\n 'safety': 'Safety (DV, sexual assault)', 'housing': 'Housing', 'money': 'Money (cash help)', 'emotional_support': 'Emotional support',\n 'transportation': 'Transportation', 'disability_support': 'Disability support', 'utilities': 'Utilities',\n 'time_off_work': 'Time off work', 'phone_internet': 'Phone and internet'}\ndef save(name, rows, desc):\n    json.dump({'rows': rows, 'meta': [{'label': 'make_onesheet_data.py', 'value': src_text, 'type': 'code', 'lang': 'python'},\n               {'label': 'Input', 'value': 'data/services/out/services.json on main (build 2026-12-05) and on PR 29 branch'},\n               {'label': 'What', 'value': desc}]}, open(f'{OUT}/{name}.json', 'w'), indent=0)\nnm = C.Counter(n for s in d for n in needs_of(s, rec)); np_ = C.Counter(n for s in p for n in needs_of(s, R29))\ndef gaps(data, R, n):\n    return [c for c in WA_COUNTIES if not any((s['county'] == c or c in s['service_area']) and n in needs_of(s, R) for s in data)]\nrows = []\nfor n in R29.NEED_PROGRAMS:\n    g = gaps(p, R29, n); statewide_only = len(g) == 39\n    rows.append({'need': LABEL.get(n, n), 'main': nm.get(n, 0), 'with_pr29': np_.get(n, 0), 'added_by_pr29': np_.get(n, 0) - nm.get(n, 0),\n                 'gap_counties_pr29': 'statewide line only' if statewide_only else (', '.join(g) or 'none')})\nrows.sort(key=lambda r: -r['with_pr29'])\nsave('needs', rows, 'Services meeting each client need (recommend.py tag and program rules); counties with no county-level service')\nrows = []\nfor c in WA_COUNTIES:\n    inc = [s for s in d if s['county'] == c or c in s['service_area']]\n    cc = sum(1 for s in inc if s['source_id'] in CC)\n    rows.append({'county': c, 'services': len(inc), 'child_care_preschool': cc, 'other': len(inc) - cc})\nrows.sort(key=lambda r: -r['services'])\nsave('counties', rows, 'Services sited in or serving each county on main (statewide lines not counted)')\nsrc = C.Counter(s['source_id'] for s in d)\nsave('sources', [{'source': k, 'rows': v} for k, v in src.most_common()], 'Rows per source on main')\ndef has(v): return v not in (None, '', [], {})\nnc = [s for s in d if s['source_id'] not in CC]\ndef fieldcount(rows_, f):\n    if f == 'hours': return sum(1 for s in rows_ if has(s.get('hours')) and s['source_id'] != 'hrsa_health_centers')\n    return sum(1 for s in rows_ if has(s.get(f)))\nF = [('phone', 'Phone'), ('address', 'Street address'), ('url', 'Website'), ('lat', 'Map coordinates'), ('eligibility_notes', 'Eligibility notes'),\n     ('cost', 'Cost (free or sliding)'), ('eligibility_requirements', 'Eligibility rules, quoted'), ('accepts_apple_health', 'Takes Apple Health'),\n     ('hours', 'Real opening hours'), ('languages', 'Language listed'), ('access_mode', 'Walk-in or appointment'), ('id_required', 'ID rules'), ('transit_access', 'Near transit')]\nsave('completeness', [{'field': lab, 'rows_non_childcare': fieldcount(nc, f), 'pct_non_childcare': round(100 * fieldcount(nc, f) / len(nc)),\n      'rows_all': fieldcount(d, f), 'pct_all': round(100 * fieldcount(d, f) / len(d))} for f, lab in F],\n     'Rows with each field filled; hours exclude HRSA hours-per-week figures')\nlangs = C.Counter(l for s in d for l in s['languages'])\nfit = C.Counter(t for s in d for t in s['fit_tags'])\nfr = [{'group': 'Fit', 'label': 'LGBTQ+ affirming', 'rows': fit['lgbtq_affirming']},\n      {'group': 'Fit', 'label': 'Culturally specific', 'rows': sum(1 for s in d if s['culturally_specific_for'])},\n      {'group': 'Fit', 'label': 'Faith-based', 'rows': fit['faith_based']}]\nfor l, n in langs.most_common():\n    if l in ('English',) or l.startswith('Interpreters') or n < 16: continue\n    fr.append({'group': 'Language', 'label': l, 'rows': n})\nsave('fit', fr, 'Rows listing each language (16 or more rows) and each identity fit tag, main')\nev = [json.loads(l) for l in open(REPO + '/data/services/evidence/characteristics.jsonl')]\ncc_n = sum(1 for s in d if s['source_id'] in CC)\nhead = [{'total_main': len(d), 'total_pr29': len(p), 'added_by_pr29': len(p) - len(d), 'sources': len(src), 'counties_covered': sum(1 for c in WA_COUNTIES if any(s['county'] == c or c in s['service_area'] for s in d)),\n         'child_care_preschool': cc_n, 'child_care_pct': round(100 * cc_n / len(d)), 'non_childcare': len(nc),\n         'quoted_claims': len(ev), 'quotes_found': sum(1 for e in ev if e.get('check', {}).get('quote_found')),\n         'rows_with_quote': sum(1 for s in d if s.get('evidence')), 'with_language': sum(1 for s in d if s['languages']),\n         'real_hours': fieldcount(d, 'hours')}]\ncnt = {c['county']: c['services'] for c in json.load(open(f'{OUT}/counties.json'))['rows']}\nhead[0]['king'] = cnt['King']; head[0]['yakima'] = cnt['Yakima']; head[0]['smallest'] = min(cnt.values())\nhead[0]['king_pct'] = round(100 * cnt['King'] / len(d))\nsave('headline', head, 'Headline counts')\nprint(json.dumps(head), json.dumps(json.load(open(f'{OUT}/needs.json'))['rows'][:3]))\n",
+"label": "make_data.py",
+"value": "\"\"\"Count the services database for the summary, the one sheet and their figures.\n\nUsage (from the repo root, on main):\n  python3 summaries/services-database/make_data.py\nReads data/services/out/services.json, data/services/evidence/characteristics.jsonl,\ndata/services/ratings/out/org_ratings.json and data/services/recommend.py (the recommender's need rules).\nWrites headline, needs, counties, completeness, fit, sources and ratings JSON files ({rows, meta}) to data/.\n\"\"\"\nimport collections as C\nimport json\nimport os\nimport sys\n\nREPO = os.path.abspath(os.path.join(os.path.dirname(__file__), \"..\", \"..\"))\nOUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), \"data\")\nsys.path.insert(0, os.path.join(REPO, \"data\", \"services\"))\nfrom lib.common import WA_COUNTIES  # noqa: E402\nimport recommend as R  # noqa: E402\n\nSRC_TEXT = open(__file__).read()\nCC = (\"dcyf_child_care\", \"dcyf_eceap\")\nLABEL = {\"childcare\": \"Child care\", \"pregnancy_and_parenting_support\": \"Pregnancy and parenting support\",\n         \"health_coverage\": \"Health coverage help\", \"child_health\": \"Child health\", \"food\": \"Food\",\n         \"baby_supplies\": \"Baby supplies\", \"safety\": \"Safety (DV, sexual assault)\", \"housing\": \"Housing\",\n         \"money\": \"Money (cash help)\", \"emotional_support\": \"Emotional support\", \"transportation\": \"Transportation\",\n         \"disability_support\": \"Disability support\", \"utilities\": \"Utilities\", \"time_off_work\": \"Time off work\",\n         \"phone_internet\": \"Phone and internet\", \"social_connection\": \"Social connection\",\n         \"caregiver_support\": \"Caregiver support\", \"pet_care\": \"Pet care\", \"employment\": \"Jobs\",\n         \"education\": \"School and training\", \"financial_strain\": \"Money strain\", \"legal_help\": \"Legal help\",\n         \"clothing_household\": \"Clothing and household\", \"home_repair_safety\": \"Home repair and safety\",\n         \"medications\": \"Paying for prescriptions\", \"dental\": \"Dental care\", \"family_planning\": \"Family planning\",\n         \"quit_tobacco\": \"Quitting tobacco\", \"immunizations\": \"Vaccines\", \"child_support\": \"Child support\",\n         \"id_documents\": \"Getting an ID\", \"car_seat\": \"Car seat\", \"breast_pump\": \"Breast pump\",\n         \"hygiene\": \"Hygiene (showers, laundry)\", \"diabetes\": \"Diabetes\"}\n\n\ndef needs_of(s):\n    tags = set(s[\"service_tags\"])\n    pr = {p[\"program_id\"] for p in s[\"programs\"]}\n    m = {n for n in R.NEED_PROGRAMS if set(R.NEED_PROGRAMS[n]) & pr or R.NEED_TAGS.get(n, set()) & tags}\n    lim = [R.TAG_NEEDS[t] for t in tags if t in R.TAG_NEEDS]\n    if lim:\n        m &= set().union(*lim)\n    return m\n\n\ndef save(name, rows, desc):\n    meta = [{\"label\": \"make_data.py\", \"value\": SRC_TEXT, \"type\": \"code\", \"lang\": \"python\"},\n            {\"label\": \"Input\", \"value\": \"data/services/out/services.json on main (build \" + BUILT + \")\"},\n            {\"label\": \"What\", \"value\": desc}]\n    with open(os.path.join(OUT, name + \".json\"), \"w\") as f:\n        json.dump({\"rows\": rows, \"meta\": meta}, f, indent=0)\n\n\ndef has(v):\n    return v not in (None, \"\", [], {})\n\n\nd = json.load(open(os.path.join(REPO, \"data/services/out/services.json\")))\nBUILT = json.load(open(os.path.join(REPO, \"data/services/out/build_report.json\")))[\"built_at\"][:16].replace(\"T\", \" \") + \" UTC\"\nos.makedirs(OUT, exist_ok=True)\nserves = {c: [s for s in d if s[\"county\"] == c or c in s[\"service_area\"]] for c in WA_COUNTIES}\nstatewide = [s for s in d if set(WA_COUNTIES) <= set(s[\"service_area\"]) or s.get(\"county\") in (None, \"\", \"Statewide\")]\nneed_of = {s[\"id\"]: needs_of(s) for s in d}\n\n# needs\nnm = C.Counter(n for s in d for n in need_of[s[\"id\"]])\nrows = []\nfor n in R.NEED_PROGRAMS:\n    gap = [c for c in WA_COUNTIES if not any(n in need_of[s[\"id\"]] for s in serves[c] if s not in statewide)]\n    sw = sum(1 for s in statewide if n in need_of[s[\"id\"]])\n    gtxt = \"none\" if not gap else (\"statewide lines only\" if len(gap) == 39 else\n                                   (\", \".join(gap) if len(gap) <= 8 else f\"{len(gap)} counties\"))\n    rows.append({\"need\": LABEL.get(n, n), \"code\": n, \"services\": nm.get(n, 0), \"statewide\": sw,\n                 \"gap_n\": len(gap), \"gap_counties\": gtxt})\nrows.sort(key=lambda r: -r[\"services\"])\nsave(\"needs\", rows, \"Services meeting each client need (recommend.py rules); counties with no local service for it\")\n\n# counties\nrows = []\nfor c in WA_COUNTIES:\n    inc = serves[c]\n    cc = sum(1 for s in inc if s[\"source_id\"] in CC)\n    rows.append({\"county\": c, \"services\": len(inc), \"child_care_preschool\": cc, \"other\": len(inc) - cc})\nrows.sort(key=lambda r: -r[\"services\"])\nsave(\"counties\", rows, \"Services sited in or serving each county (statewide lines included where their area lists it)\")\n\n# sources\nsrc = C.Counter(s[\"source_id\"] for s in d)\nsave(\"sources\", [{\"source\": k, \"name\": next(s[\"source_name\"] for s in d if s[\"source_id\"] == k), \"rows\": v}\n                 for k, v in src.most_common()], \"Rows per source\")\n\n# completeness\nnc = [s for s in d if s[\"source_id\"] not in CC]\n\n\ndef fieldcount(rows_, f):\n    if f == \"hours\":\n        return sum(1 for s in rows_ if has(s.get(\"hours\")) and s[\"source_id\"] != \"hrsa_health_centers\")\n    return sum(1 for s in rows_ if has(s.get(f)))\n\n\nF = [(\"phone\", \"Phone\"), (\"address\", \"Street address\"), (\"url\", \"Website\"), (\"lat\", \"Map coordinates\"),\n     (\"eligibility_notes\", \"Eligibility notes\"), (\"cost\", \"Cost (free or sliding)\"),\n     (\"eligibility_requirements\", \"Eligibility rules, quoted\"), (\"accepts_apple_health\", \"Takes Apple Health\"),\n     (\"hours\", \"Real opening hours\"), (\"languages\", \"Language listed\"), (\"access_mode\", \"Walk-in or appointment\"),\n     (\"id_required\", \"ID rules\"), (\"transit_access\", \"Near transit\")]\nsave(\"completeness\", [{\"field\": lab, \"rows_non_childcare\": fieldcount(nc, f),\n                       \"pct_non_childcare\": round(100 * fieldcount(nc, f) / len(nc)),\n                       \"rows_all\": fieldcount(d, f), \"pct_all\": round(100 * fieldcount(d, f) / len(d))} for f, lab in F],\n     \"Rows with each field filled; hours exclude HRSA hours-per-week figures\")\n\n# fit\nlangs = C.Counter(l for s in d for l in s[\"languages\"])\nfit = C.Counter(t for s in d for t in s[\"fit_tags\"])\nfr = [{\"group\": \"Fit\", \"label\": \"LGBTQ+ affirming\", \"rows\": fit[\"lgbtq_affirming\"]},\n      {\"group\": \"Fit\", \"label\": \"Culturally specific\", \"rows\": sum(1 for s in d if s[\"culturally_specific_for\"])},\n      {\"group\": \"Fit\", \"label\": \"Faith-based\", \"rows\": fit[\"faith_based\"]},\n      {\"group\": \"Fit\", \"label\": \"Disability-specific\", \"rows\": sum(1 for s in d if has((s.get(\"attributes\") or {}).get(\"disabilities_served\")))}]\nfor l, n in langs.most_common():\n    if l == \"English\" or l.startswith(\"Interpreters\") or n < 16:\n        continue\n    fr.append({\"group\": \"Language\", \"label\": l, \"rows\": n})\nsave(\"fit\", fr, \"Rows listing each language (16 or more rows) and each identity or disability fit\")\n\n# ratings (separate official ratings table, PR 34)\nrt = json.load(open(os.path.join(REPO, \"data/services/ratings/out/org_ratings.json\")))\nrr = []\nea = C.Counter(r[\"value\"] or \"Enrolled, no level\" for r in rt if r[\"rating_type\"] == \"early_achievers\")\nfor lvl in [\"5\", \"4\", \"3+\", \"3\", \"2\", \"Enrolled, no level\"]:\n    rr.append({\"group\": \"Early Achievers (child care)\", \"label\": \"Level \" + lvl if lvl[0].isdigit() else lvl, \"rows\": ea.get(lvl, 0)})\nhb = C.Counter(r[\"value\"] for r in rt if r[\"rating_type\"] == \"hrsa_quality_badges\")\nfor lab, keys in [(\"3 or more badges\", [k for k in hb if k and k >= 3]), (\"1 or 2 badges\", [1, 2]), (\"No badge\", [0])]:\n    rr.append({\"group\": \"HRSA quality badges (health centers)\", \"label\": lab, \"rows\": sum(hb.get(k, 0) for k in keys)})\npe = [r[\"value\"] for r in rt if r[\"rating_type\"] == \"hrsa_prenatal_early_entry\"]\nrr.append({\"group\": \"First-trimester prenatal start (health centers)\", \"label\": \"80% or more\", \"rows\": sum(1 for v in pe if v is not None and v >= 80)})\nrr.append({\"group\": \"First-trimester prenatal start (health centers)\", \"label\": \"Under 80%\", \"rows\": sum(1 for v in pe if v is not None and v < 80)})\nrr.append({\"group\": \"First-trimester prenatal start (health centers)\", \"label\": \"Referral only\", \"rows\": sum(1 for v in pe if v is None)})\nsave(\"ratings\", rr, \"Official quality ratings joined to services (data/services/ratings), by type and level\")\n\n# headline\nev = [json.loads(l) for l in open(os.path.join(REPO, \"data/services/evidence/characteristics.jsonl\"))]\ncnt = {c: len(serves[c]) for c in WA_COUNTIES}\ncc_n = sum(1 for s in d if s[\"source_id\"] in CC)\nedge = list(open(os.path.join(REPO, \"evals/site_recs/edge_cases/intake.csv\")))\nhead = {\"total\": len(d), \"sources\": len(src), \"needs\": len(R.NEED_PROGRAMS),\n        \"counties_covered\": sum(1 for c in WA_COUNTIES if cnt[c]),\n        \"child_care_preschool\": cc_n, \"child_care_pct\": round(100 * cc_n / len(d)), \"non_childcare\": len(nc),\n        \"quoted_claims\": len(ev), \"quotes_found\": sum(1 for e in ev if (e.get(\"check\") or {}).get(\"quote_found\")),\n        \"rows_with_quote\": sum(1 for s in d if s.get(\"evidence\")),\n        \"with_language\": sum(1 for s in d if s[\"languages\"]), \"real_hours\": fieldcount(d, \"hours\"),\n        \"rated_services\": len({r[\"service_id\"] for r in rt}), \"rating_rows\": len(rt),\n        \"king\": cnt[\"King\"], \"yakima\": cnt[\"Yakima\"], \"smallest\": min(cnt.values()),\n        \"smallest_county\": min(cnt, key=cnt.get), \"king_pct\": round(100 * cnt[\"King\"] / len(d)),\n        \"edge_profiles\": len(edge) - 1, \"no_need_rows\": sum(1 for s in d if not need_of[s[\"id\"]]), \"built\": BUILT}\nsave(\"headline\", [head], \"Headline counts\")\nprint(json.dumps(head))\n",
 "type": "code",
 "lang": "python"
 },
 {
 "label": "Input",
-"value": "data/services/out/services.json on main (build 2026-12-05) and on PR 29 branch"
+"value": "data/services/out/services.json on main (build 2026-12-05 19:27 UTC)"
 },
 {
 "label": "What",
