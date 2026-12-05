@@ -7040,6 +7040,47 @@
     "score": 143.8
    },
    {
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
+    "sector": "nonprofit",
+    "why": "you qualify for help with emotional support, pregnancy and parenting support; run for your community (BIPOC families)",
+    "needs_met": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.6,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 103.8
+   },
+   {
     "service_id": "hrsa_health_centers:BPS-H80-000603",
     "name": "Tb Control Program-Public Health",
     "org": "King County",
@@ -7085,56 +7126,6 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 95.8
-   },
-   {
-    "service_id": "dshs_cso:8fd03afb2981",
-    "name": "Capitol Hill Community Services Office",
-    "org": "WA DSHS",
-    "sector": "government",
-    "why": "you qualify for help with food, money; free",
-    "needs_met": [
-     "food",
-     "money"
-    ],
-    "needs_met_directly": [
-     "food",
-     "money"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "tanf: likely_fit",
-     "pregnant_women_assistance: not_eligible",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": 1.4,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person",
-     "phone",
-     "virtual"
-    ],
-    "address": "1700 E Cherry St, Seattle",
-    "phone": "(877) 501-2233",
-    "url": "https://www.washingtonconnection.org/home/",
-    "hours": "Mon-Fri 8:00am-5:00pm",
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.dshs.wa.gov/office-locations",
-    "source_name": "DSHS Community Services Office locations",
-    "score": 95.1
    }
   ],
   "excluded": [],
@@ -8660,7 +8651,9 @@
    "known_gap": [
     "no pick lists Marshallese (known data gap)"
    ],
-   "warn": []
+   "warn": [
+    "Afghan Health Initiative family programs: run for another community (Afghan immigrants and refugees)"
+   ]
   }
  },
  {
@@ -9087,34 +9080,32 @@
     "score": 110.5
    },
    {
-    "service_id": "curated:5bf29258573f",
-    "name": "CISC Seattle Family Resource Center",
-    "org": "Chinese Information and Service Center",
+    "service_id": "curated:ae6be5b3e495",
+    "name": "Families of Color Seattle (FOCS) parent groups",
+    "org": "Families of Color Seattle",
     "sector": "nonprofit",
-    "why": "you qualify for help with pregnancy and parenting support; staff speak Chinese",
+    "why": "you qualify for help with emotional support, pregnancy and parenting support; run for your community (BIPOC families)",
     "needs_met": [
+     "emotional_support",
      "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
+     "emotional_support",
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
     "programs": [],
     "distance_km": 13.6,
-    "distance_precision": "zip",
+    "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "611 S Lane St, Seattle",
-    "phone": "(206) 624-5633",
-    "url": "https://cisc-seattle.org/family-support/",
-    "hours": "Mon-Fri 8:30 AM-5:00 PM",
+    "modality": [],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://www.focseattle.org/",
+    "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "staff speak Chinese"
-    ],
+    "access_badges": [],
     "burden_score": 0,
     "access_unknown": [
      "walk_in",
@@ -9125,9 +9116,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://cisc-seattle.org/family-support/",
-    "source_name": "Hand-checked entry from https://cisc-seattle.org/family-support/",
-    "score": 84.8
+    "source_url": "https://www.focseattle.org/",
+    "source_name": "Hand-checked entry from https://www.focseattle.org/",
+    "score": 94.8
    }
   ],
   "excluded": [
@@ -17283,7 +17274,9 @@
    "known_gap": [
     "no pick run for the deaf community (known data gap)"
    ],
-   "warn": []
+   "warn": [
+    "Families of Color Seattle (FOCS) parent groups: run for another community (BIPOC families)"
+   ]
   }
  },
  {

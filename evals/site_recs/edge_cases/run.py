@@ -118,14 +118,18 @@ def check(c, p, rec, by_id):
     for lang in x.get("speaks", []):
         if not any(lang in (s.get("languages") or []) for s in sites):
             miss(f"speaks:{lang}", f"no pick lists {lang}")
+    want = rc.person_communities(p)
     for k in x.get("community", []):
-        if not any(k in rc.site_communities(s) for s in sites):
+        if not any(rc.site_communities(s) & want for s in sites):
             miss(f"community:{k}", f"no pick run for the {k.replace('_', ' ')} community")
     if not rc.person_communities(p):  # no answer: the preference must not show up
         for t in rec["top"]:
             if "run for your community" in t["why"]:
                 fails.append(f"{t['name']}: community bonus without a community answer")
     # Warnings: worth a look, not failures.
+    for s in sites:
+        if want and rc.site_communities(s) and not rc.site_communities(s) & want:
+            warns.append(f"{s['name']}: run for another community ({'; '.join(s['culturally_specific_for'])})")
     names = [s["org"] or s["name"] for s in sites]
     for n in sorted({n for n in names if names.count(n) > 1}):
         warns.append(f"same organization twice: {n}")

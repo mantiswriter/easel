@@ -34,6 +34,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 from lib import referrals as referrals_lib  # noqa: E402
+from lib.taxonomy import COMMUNITIES, COMMUNITY_OF_SOURCE_TEXT, expand_communities  # noqa: E402
 
 # Engine program id -> column prefix in the persona results (PR 6, run 3).
 PREFIX = {
@@ -369,57 +370,23 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     return "candidate", {"met": sorted(met), "direct": sorted(direct), "elig": elig, "elig_label": elig_label, "statuses": statuses}
 
 
-# Optional intake question `community` ("Would you like services run for a specific community?"): ranking only,
-# never eligibility, never inferred from language, name or anything else. Each choice is matched against the
-# communities a service names on its own page (culturally_specific_for, checked verbatim by evidence/check.py).
-COMMUNITY_CHOICES = {
-    "black": "Black or African American",
-    "african": "African immigrant or refugee",
-    "latino": "Latino/a/x or Hispanic",
-    "indigenous_latin_american": "Indigenous from Mexico or Central America (e.g. Mam, Mixteco)",
-    "american_indian_alaska_native": "American Indian or Alaska Native",
-    "asian": "Asian or Asian American",
-    "pacific_islander": "Native Hawaiian or Pacific Islander (incl. Marshallese)",
-    "middle_eastern_north_african": "Middle Eastern or North African",
-    "immigrant_refugee": "Immigrant or refugee (any country)",
-    "deaf": "Deaf or hard of hearing",
-}
-_POC = {"black", "african", "latino", "indigenous_latin_american", "american_indian_alaska_native", "asian",
-        "pacific_islander", "middle_eastern_north_african"}
-_COMMUNITY_WORDS = [
-    (re.compile(r"\bblack\b|african[- ]american", re.I), {"black"}),
-    (re.compile(r"\bafrica\b|\bafrican (immigrant|refugee|communit|families)|ethiopian|eritrean|somali|east african|"
-                r"oromo|congolese", re.I), {"african"}),
-    (re.compile(r"latin[oaxe]|hispanic", re.I), {"latino"}),
-    (re.compile(r"mixtec|\bmam\b|\bmaya|indigenous (people |communities |families )?(from|of) "
-                r"(mexico|guatemala|central america|latin america)", re.I), {"indigenous_latin_american"}),
-    (re.compile(r"american indian|alaska native|native american|\bai/ ?an\b", re.I), {"american_indian_alaska_native"}),
-    (re.compile(r"\basian|korean|chinese|vietnamese|filipin|cambodian|khmer|\blao|japanese|punjabi|sikh|hmong|"
-                r"mien", re.I), {"asian"}),
-    (re.compile(r"pacific islander|native hawaiian|marshallese|micronesian|samoan|chuukese|tongan|palauan", re.I),
-     {"pacific_islander"}),
-    (re.compile(r"\barab|middle east|north african", re.I), {"middle_eastern_north_african"}),
-    (re.compile(r"immigra|refugee|asylum|asylee|newcomer|afghan", re.I), {"immigrant_refugee"}),
-    (re.compile(r"\bdeaf|hard of hearing", re.I), {"deaf"}),
-    (re.compile(r"(people|communities|families|mothers|women) of color|\bbipoc\b", re.I), _POC),
-]
+COMMUNITY_CHOICES = {k: v[0] for k, v in COMMUNITIES.items()}  # optional `community` answer (lib/taxonomy.py)
 
 
 def site_communities(s):
-    """Choices a service is run for, from the communities its own page names (blank = none known)."""
+    """Community codes a site is run for, from the exact wording its own page uses (blank = none known)."""
     out = set()
     for w in s.get("culturally_specific_for") or []:
-        for rx, keys in _COMMUNITY_WORDS:
-            if rx.search(w):
-                out |= keys
+        out |= COMMUNITY_OF_SOURCE_TEXT.get(w, set())
     return out
 
 
 def person_communities(p):
+    """What the person chose on the optional question, with parent groups. Skipped or declined = empty."""
     v = p.get("community") or []
     if isinstance(v, str):
-        v = [x for x in v.split(";") if x]
-    return {x for x in v if x in COMMUNITY_CHOICES}
+        v = [x.strip() for x in v.split(";") if x.strip()]
+    return expand_communities({x for x in v if x in COMMUNITIES})
 
 
 def recommend(p, services, places, top_n=3):

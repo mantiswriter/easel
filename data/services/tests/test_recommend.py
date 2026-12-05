@@ -1,6 +1,7 @@
 """Run: python3 -m unittest discover -s data/services/tests -v   (from the repo root)"""
 from __future__ import annotations
 
+import json
 import sys
 import unittest
 import zlib
@@ -320,7 +321,7 @@ class TestRecommend(unittest.TestCase):
 
     def test_community_preference(self):
         far_comm = site("comm_pantry", ["food_bank"], lat=47.66, lon=-122.33,
-                        culturally_specific_for=["Somali and East African families"])
+                        culturally_specific_for=["Ethiopian community"])
         dv_comm = site("dv_comm", ["domestic_violence"], attributes={"dshs_category": "Culturally and Community Specific"},
                        culturally_specific_for=["Latinx communities"])
         dv_open = site("dv_open", ["domestic_violence"], lat=47.70, lon=-122.33)
@@ -328,13 +329,25 @@ class TestRecommend(unittest.TestCase):
         places = rc.Places(services)
         ids = lambda p: [t["service_id"] for t in rc.recommend(p, services, places)["top"]]  # noqa: E731
         self.assertNotEqual(ids(persona())[0], "comm_pantry")  # no answer: nothing changes
-        self.assertEqual(ids(persona(community="african"))[0], "comm_pantry")  # chosen community moves it up
+        self.assertEqual(ids(persona(community="ethiopian"))[0], "comm_pantry")  # chosen community moves it up
+        self.assertNotEqual(ids(persona(community="african"))[0], "comm_pantry")  # broad group: no narrow match
+        self.assertEqual(ids(persona(immigration_status="refugee_asylee"))[0], ids(persona())[0])  # never inferred
         self.assertEqual(ids(persona(community="latino"))[0], ids(persona())[0])  # another community: unchanged
-        self.assertEqual(rc.person_communities({"community": "african;made_up;deaf"}), {"african", "deaf"})
+        self.assertEqual(rc.person_communities({"community": "somali;made_up;deaf"}), {"somali", "african", "poc", "deaf"})
+        self.assertEqual(rc.person_communities({"community": "declined"}), set())
         # Community-specific DV programs: only when the person chose that community.
         self.assertNotIn("dv_comm", ids(persona(help_wanted="safety")))
         self.assertIn("dv_comm", ids(persona(help_wanted="safety", community="latino")))
-        self.assertEqual(rc.site_communities({"culturally_specific_for": ["mothers of color"]}), rc._POC)
+        self.assertEqual(rc.site_communities({"culturally_specific_for": ["mothers of color"]}), {"poc"})
+        self.assertTrue(rc.site_communities({"culturally_specific_for": ["mothers of color"]})
+                        & rc.person_communities({"community": "korean"}))  # Korean is a community of color
+
+    def test_every_community_wording_is_mapped(self):
+        out = Path(__file__).resolve().parent.parent / "out" / "services.json"
+        if not out.exists():
+            self.skipTest("no build output")
+        words = {w for r in json.loads(out.read_text()) for w in r.get("culturally_specific_for") or []}
+        self.assertEqual(sorted(words - set(rc.COMMUNITY_OF_SOURCE_TEXT)), [])
 
     def test_urgent_housing_first(self):
         shelter = site("shelter2", ["emergency_shelter"], lat=47.70, lon=-122.33)

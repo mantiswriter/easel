@@ -93,3 +93,60 @@ FIT_TAGS = {"lgbtq_affirming": "The organization says it focuses on or affirms L
 ACCESS_MODES = {"walk_in": "No appointment needed", "appointment": "Appointment needed",
                 "walk_in_or_appointment": "Either", "referral_only": "Families are referred by a partner agency"}
 COSTS = {"free": "No cost to the client", "sliding_scale": "Fees based on income; nobody turned away for inability to pay"}
+
+# Optional intake question `community` ("Would you like services run by or for a specific community?"), any number
+# or skip. Ranking only: never eligibility, never inferred from language, name, immigration answer or anything else.
+# code: (label, parent). Naming a narrow group also matches sites for its parent group (and for communities of color
+# when it is one); naming only the broad group does not match a site for one narrow group.
+COMMUNITIES = {
+    "black": ("Black or African American", None),
+    "african": ("African immigrant or refugee", None),
+    "ethiopian": ("Ethiopian", "african"),
+    "eritrean": ("Eritrean", "african"),
+    "somali": ("Somali", "african"),
+    "latino": ("Latino/a/x or Hispanic", None),
+    "indigenous_latin_american": ("Indigenous from Mexico or Central America (e.g. Mam, Mixteco)", "latino"),
+    "american_indian_alaska_native": ("American Indian or Alaska Native", None),
+    "asian": ("Asian or Asian American", None),
+    "chinese": ("Chinese", "asian"),
+    "filipino": ("Filipino/a/x", "asian"),
+    "korean": ("Korean", "asian"),
+    "vietnamese": ("Vietnamese", "asian"),
+    "south_asian": ("South Asian (e.g. Punjabi)", "asian"),
+    "pacific_islander": ("Native Hawaiian or Pacific Islander", None),
+    "marshallese": ("Marshallese", "pacific_islander"),
+    "middle_eastern_north_african": ("Middle Eastern or North African", None),
+    "afghan": ("Afghan", None),
+    "immigrant_refugee": ("Immigrant or refugee (any country)", None),
+    "deaf": ("Deaf or hard of hearing", None),
+}
+# Groups a site "for communities of color" (code "poc") serves.
+POC_GROUPS = {"black", "african", "latino", "american_indian_alaska_native", "asian", "pacific_islander",
+              "middle_eastern_north_african", "afghan"}
+# Service records keep the community in the source's own words (culturally_specific_for, quote checked verbatim).
+# Each exact wording maps to codes here; tests fail if a wording in out/services.json is not mapped.
+COMMUNITY_OF_SOURCE_TEXT = {
+    "American Indian and Alaska Native": {"american_indian_alaska_native"},
+    "Latino/a community": {"latino"}, "Latinx communities": {"latino"},
+    "Asian": {"asian"}, "Native Hawaiian/Pacific Islander": {"pacific_islander"},
+    "BIPOC families": {"poc"}, "mothers of color": {"poc"},
+    "African American families": {"black"}, "Black mothers": {"black"}, "Black and trans communities": {"black"},
+    "immigrants who speak Cantonese, Mandarin, Russian, Vietnamese, Ukrainian, Spanish": {"immigrant_refugee"},
+    "refugees": {"immigrant_refugee"}, "immigrants": {"immigrant_refugee"},
+    "Afghan immigrants and refugees": {"afghan", "immigrant_refugee"}, "Afghan families": {"afghan"},
+    "Filipinx community": {"filipino"},
+    "Korean and Korean American families": {"korean"},
+    "Ethiopian community": {"ethiopian"},
+}
+
+
+def expand_communities(codes):
+    """The person's codes plus each parent group, plus "poc" when any of them is a community of color."""
+    out = set()
+    for c in codes:
+        while c in COMMUNITIES:
+            out.add(c)
+            c = COMMUNITIES[c][1]
+    if out & POC_GROUPS:
+        out.add("poc")
+    return out
