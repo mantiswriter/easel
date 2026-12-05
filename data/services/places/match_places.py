@@ -83,9 +83,53 @@ def meters(a_lat, a_lon, b_lat, b_lon) -> float:
     return 2 * r * math.asin(math.sqrt(h))
 
 
-def classify(name_s: float, dist_m, shared: int) -> str:
-    """Strong only when the pin is close, the names agree and no other row got the same place."""
-    if dist_m is not None and dist_m <= AUTO_MAX_M and name_s >= AUTO_MIN_NAME and shared <= 1:
+STREET_ABBR = {"street": "st", "avenue": "ave", "av": "ave", "road": "rd", "boulevard": "blvd", "drive": "dr",
+               "place": "pl", "court": "ct", "lane": "ln", "way": "way", "highway": "hwy", "parkway": "pkwy",
+               "circle": "cir", "terrace": "ter", "square": "sq", "loop": "loop", "trail": "trl"}
+STREET_TYPES = set(STREET_ABBR.values())
+DIRS = {"north": "n", "south": "s", "east": "e", "west": "w", "northeast": "ne", "northwest": "nw",
+        "southeast": "se", "southwest": "sw"}
+UNIT_WORDS = {"suite", "ste", "unit", "apt", "bldg", "building", "room", "rm", "floor", "fl"}
+
+
+def street_key(addr: str):
+    """(street number, street-name words, direction words) of a street line, or None.
+    '33710 9th Ave S. Suite 1' and '33710 9th Ave S #1' give the same key. Suite and unit are ignored."""
+    line = (addr or "").split(",")[0].lower().replace("#", " # ")
+    words = re.sub(r"[^a-z0-9/# ]", " ", line).split()
+    for i, w in enumerate(words):
+        if re.fullmatch(r"\d+[a-z]?", w) and i + 1 < len(words):
+            name, dirs = set(), set()
+            for t in words[i + 1:]:
+                if t in UNIT_WORDS or t == "#":
+                    break
+                t = DIRS.get(t, STREET_ABBR.get(t, t))
+                if t in DIRS.values():
+                    dirs.add(t)
+                elif t not in STREET_TYPES and t != "1/2":
+                    name.add(t)
+            return (w, frozenset(name), frozenset(dirs)) if name else None
+    return None
+
+
+def address_match(s: dict, formatted: str) -> bool:
+    """True when Google's address has our street number, street name and ZIP (or city, if we have no ZIP).
+    Directions must agree when both give one. Google's address is compared in memory and never stored."""
+    ours, theirs = street_key(s.get("address")), street_key(formatted)
+    if not ours or not theirs or ours[0] != theirs[0] or ours[1] != theirs[1]:
+        return False
+    if ours[2] and theirs[2] and ours[2] != theirs[2]:
+        return False
+    place = (s.get("zip") or "").strip() or (s.get("city") or "").strip()
+    return bool(place) and place.lower() in (formatted or "").lower()
+
+
+def classify(name_s: float, dist_m, shared: int, same_address: bool = False) -> str:
+    """Strong only when the names agree, no other row got the same place, and the place is shown to be ours:
+    Google's pin is close to our point, or, when we have no point, Google's street address equals ours."""
+    near = dist_m is not None and dist_m <= AUTO_MAX_M
+    located = near or (dist_m is None and same_address)
+    if located and name_s >= AUTO_MIN_NAME and shared <= 1:
         return "auto"
     return "needs_review"
 
@@ -113,7 +157,7 @@ def search(key: str, query: str, lat=None, lon=None) -> dict | None:
         body["locationBias"] = {"circle": {"center": {"latitude": lat, "longitude": lon}, "radius": 500.0}}
     req = urllib.request.Request(SEARCH_URL, data=json.dumps(body).encode(), method="POST", headers={
         "Content-Type": "application/json", "X-Goog-Api-Key": key,
-        "X-Goog-FieldMask": "places.id,places.displayName,places.location"})
+        "X-Goog-FieldMask": "places.id,places.displayName,places.location,places.formattedAddress"})
     places = _call(req).get("places") or []
     return places[0] if places else None
 
@@ -223,8 +267,11 @@ def match(args) -> None:
                 loc = p.get("location") or {}
                 dist = (round(meters(s["lat"], s["lon"], loc["latitude"], loc["longitude"]))
                         if s.get("lat") is not None and loc else None)
+                same = dist is None and address_match(s, p.get("formattedAddress", ""))
                 row.update(place_id=p["id"], name_score=str(ns), distance_m="" if dist is None else str(dist),
-                           status=classify(ns, dist, 1))
+                           status=classify(ns, dist, 1, same))
+                if same:
+                    row["review_note"] = "street address matches Google (our record has no map point)"
             rows[s["id"]] = row
             print(f"[{i}/{len(todo)}] {row['status']:<12} {s['name'][:60]}")
             if i % SAVE_EVERY == 0:

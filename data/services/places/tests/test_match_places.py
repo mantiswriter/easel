@@ -24,6 +24,26 @@ class MatchPlacesTest(unittest.TestCase):
         self.assertEqual(M.classify(0.9, None, 1), "needs_review")  # we have no coordinates
         self.assertEqual(M.classify(0.9, 40, 2), "needs_review")    # shared with another row
 
+    def test_same_address_counts_only_without_our_own_point(self):
+        self.assertEqual(M.classify(0.9, None, 1, True), "auto")
+        self.assertEqual(M.classify(0.3, None, 1, True), "needs_review")   # names still must agree
+        self.assertEqual(M.classify(0.9, None, 2, True), "needs_review")   # still not when shared
+        self.assertEqual(M.classify(0.9, 400, 1, True), "needs_review")    # our point wins over the address
+
+    def test_address_match(self):
+        s = {"address": "33710 9th Ave S. Suite 1", "zip": "98003", "city": "Federal Way"}
+        self.assertTrue(M.address_match(s, "33710 9th Ave S #1, Federal Way, WA 98003, USA"))
+        self.assertTrue(M.address_match(s, "33710 9th Avenue South, Federal Way, WA 98003, USA"))
+        self.assertFalse(M.address_match(s, "33711 9th Ave S, Federal Way, WA 98003, USA"))   # number
+        self.assertFalse(M.address_match(s, "33710 10th Ave S, Federal Way, WA 98003, USA"))  # street
+        self.assertFalse(M.address_match(s, "33710 9th Ave N, Federal Way, WA 98003, USA"))   # direction
+        self.assertFalse(M.address_match(s, "33710 9th Ave S, Tacoma, WA 98402, USA"))        # ZIP
+        self.assertFalse(M.address_match(s, ""))
+        no_zip = {"address": "507 North Nanum Street, Suite 102", "zip": None, "city": "Ellensburg"}
+        self.assertTrue(M.address_match(no_zip, "507 N Nanum St #102, Ellensburg, WA 98926, USA"))
+        lead = {"address": "East Jefferson County Campus 202 Eisenhower Ave", "zip": "98368"}
+        self.assertTrue(M.address_match(lead, "202 Eisenhower Ave, Port Townsend, WA 98368, USA"))
+
     def test_meters(self):
         self.assertAlmostEqual(M.meters(47.5, -122.3, 47.5, -122.3), 0)
         self.assertAlmostEqual(M.meters(47.5, -122.3, 47.501, -122.3), 111, delta=2)
