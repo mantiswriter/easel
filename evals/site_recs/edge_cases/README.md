@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-142 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+170 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -43,6 +43,13 @@ hearing people in Kennewick and Spokane (DSHS Office of the Deaf and Hard of Hea
 health groups in Yakima and Walla Walla; a Mixteco speaker in Mount Vernon (CCS Farmworker Center); an autistic parent
 in Vancouver (NAMI SW WA Autism Support Group); a Spanish speaker in Wenatchee (PREPARES). Counties still without a
 checked diaper source: Asotin, Columbia, Garfield, Grays Harbor, Pacific, San Juan, Wahkiakum.
+
+EDGE-143 to 170 (round 6) cover the new needs in several counties: meeting other parents (Olympia, Burien in Spanish,
+Port Angeles, Pasco, rural Ilwaco), caregiver support (Moses Lake, Colville, Friday Harbor, Spokane), pet food (Tacoma,
+Spokane, Bellingham), jobs (Kelso without Basic Food, Omak, Seattle on Basic Food), GED (Aberdeen), money strain and tax
+credit help (Yakima, Port Angeles), a renter facing eviction (Vancouver), Kaiser home problems (no heat in Colville, mold
+in Aberdeen, lead in Rainier Valley, no smoke alarm in Kent: a known gap), rides for daily needs (Aberdeen, Walla Walla,
+Colville), and autistic or IDD adults (Spokane, Leavenworth). EDGE-109 (autistic, Spokane) is no longer a gap.
 
 - Per-profile checks are in `personas_src.py` (`expect`): needs that must be met (or met directly), tags and
   programs that must not appear, and fit or language a pick must have.

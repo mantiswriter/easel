@@ -500,6 +500,40 @@ class TestRecommend(unittest.TestCase):
         r2 = rc.recommend(persona(help_wanted="housing", housing_status="renting"), services, places)
         self.assertIn("rent_only", [t["service_id"] for t in r2["top"]])
 
+    def test_home_problems_and_new_needs(self):
+        # Kaiser screener home problems: a site meets home_repair_safety only if it fixes the problem named.
+        wx = site("wx", ["weatherization"], lat=47.61, lon=-122.33)
+        lead = site("lead", ["lead_hazard"], lat=47.61, lon=-122.33)
+        bfet = site("bfet", ["bfet"], lat=47.61, lon=-122.33)
+        evict = make_record(id="evict", name="evict", service_tags=["tenant_rights", "legal_aid"], service_area=["statewide"],
+                            phone="(800) 555-0103", modality=["phone"], cost="free", source_id="t", source_name="t",
+                            source_publisher="t", source_url="https://example.org", retrieved_at="2026-12-04", license="x")
+        services = self.services + [wx, lead, bfet, evict]
+        places = rc.Places(services)
+        r = rc.recommend(persona(help_wanted="", home_problems="no_heat"), services, places)
+        self.assertIn("home_repair_safety", r["needs_screened"])
+        self.assertIn("utilities", r["needs_screened"])
+        top = {t["service_id"]: t["needs_met"] for t in r["top"]}
+        self.assertIn("home_repair_safety", top.get("wx", []))
+        self.assertNotIn("lead", top)
+        r = rc.recommend(persona(help_wanted="", home_problems="lead"), services, places)
+        top = {t["service_id"]: t["needs_met"] for t in r["top"]}
+        self.assertIn("home_repair_safety", top.get("lead", []))
+        self.assertNotIn("home_repair_safety", top.get("wx", []))
+        # A renter at risk of eviction is screened for legal help, met by tenant rights (never counted as housing).
+        r = rc.recommend(persona(help_wanted="housing", housing_status="at_risk"), services, places)
+        self.assertIn("legal_help", r["needs_screened"])
+        ev = next((t for t in r["top"] if t["service_id"] == "evict"), None)
+        self.assertIsNotNone(ev)
+        self.assertEqual(ev["needs_met"], ["legal_help"])
+        # BFET serves only people eligible for Basic Food, and only for jobs and school.
+        r = rc.recommend(persona(help_wanted="employment;food", BF_status="eligible_now"), services, places)
+        b = next((t for t in r["top"] if t["service_id"] == "bfet"), None)
+        self.assertIsNotNone(b)
+        self.assertEqual(b["needs_met"], ["employment"])
+        r = rc.recommend(persona(help_wanted="employment", BF_status="not_eligible"), services, places)
+        self.assertNotIn("bfet", [t["service_id"] for t in r["top"]])
+
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)
         b = rc.recommend(persona(), list(self.services), rc.Places(self.services))

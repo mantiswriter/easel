@@ -73,6 +73,21 @@ SERVICE_TAGS = {
     "parenting_support": "Parenting help line or classes",
     "resource_navigation": "Helps people find and apply for programs",
     "disability_services": "Disability services: independent living centers, Parent to Parent, Deaf and Blind services, DDA intake, disability advocacy",
+    # round 6: everyday needs beyond pregnancy programs
+    "social_connection": "Groups, meetups and friendly contact for people who feel lonely or isolated (parent groups, peer friendship)",
+    "caregiver_support": "Support for unpaid family caregivers: respite, training, counseling, kinship caregiver help",
+    "pet_care": "Free or low-cost pet food, vet care, or help keeping pets safe (pet food banks, DV pet foster)",
+    "employment_services": "Job search, job training and placement help (WorkSource, vocational rehabilitation)",
+    "bfet": "Basic Food Employment & Training provider: school, job training and job search for people on federal Basic Food",
+    "adult_education": "Adult basic education: GED or high school completion, English classes",
+    "tax_prep": "Free tax preparation and tax credit help (VITA, Working Families Tax Credit)",
+    "financial_counseling": "Free financial counseling, budgeting or credit help",
+    "home_repair": "Free or low-cost home repair or home health hazards: mold, pests, leaks, broken stove, critical repairs",
+    "weatherization": "Free weatherization: insulation, heating repair or replacement, energy upgrades",
+    "lead_hazard": "Lead: child blood lead testing, home lead inspection or abatement",
+    "smoke_alarm": "Free smoke or carbon monoxide alarms and installation",
+    "tenant_rights": "Free legal help and eviction prevention for renters (eviction defense, repairs, deposits, back-rent help)",
+    "rides_general": "Rides for work, shopping and daily needs (not only medical): dial-a-ride, volunteer drivers, community vans",
     # misc
     "statewide": "Serves the whole state (phone/online)",
 }
@@ -186,6 +201,10 @@ DISABILITY_OF_SOURCE_TEXT = {
     # Round 23 wording: NAMI affiliates, DSHS Office of the Deaf and Hard of Hearing, NAMI SW WA autism group.
     "mental health conditions": {"mental_health"}, "Autism": {"autistic"},
     "Deaf": {"deaf"}, "Late Deafened": {"deaf"}, "DeafDisabled": {"deaf"}, "speech disabilities": {"other"},
+    # Round 6 wording: autism centers, adult life programs for IDD.
+    "autism spectrum disorder": {"autistic"}, "autistic individuals": {"autistic"},
+    "intellectual and/or developmental disabilities": {"intellectual_developmental"},
+    "intellectual and developmental disabilities (IDD)": {"intellectual_developmental"},
 }
 
 

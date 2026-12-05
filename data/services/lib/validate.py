@@ -36,7 +36,8 @@ def infer_counties(records):
         if r["zip"] and r["county"] and not r["county_inferred"]:
             votes[r["zip"]][r["county"]] += 1
     for r in records:
-        if not r["county"] and r["zip"] and votes.get(r["zip"]):
+        # A source that left the county blank on purpose (cms_rhc: ZIP spans counties) says why in county_basis.
+        if not r["county"] and r["zip"] and votes.get(r["zip"]) and not (r.get("attributes") or {}).get("county_basis"):
             r["county"] = votes[r["zip"]].most_common(1)[0][0]
             r["county_inferred"] = True
 
