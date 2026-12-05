@@ -22,15 +22,18 @@ import json
 from pathlib import Path
 from urllib.parse import urlparse
 
-from lib.taxonomy import ACCESS_MODES, COSTS, FIT_TAGS, MODALITIES
+from lib.taxonomy import ACCESS_MODES, COSTS, FIT_TAGS, MODALITIES, SERVICE_TAGS
 
 FIELDS = {
     "cost": set(COSTS), "access_mode": set(ACCESS_MODES), "id_required": {"yes", "no"},
     "waitlist_status": {"open", "waitlist", "closed"}, "modality": set(MODALITIES), "fit_tags": set(FIT_TAGS),
     "languages": None, "populations_served": None, "culturally_specific_for": None,
     "eligibility_requirements": None, "hours": None,
+    # A service the organization says, on its own site, that it offers (one tag per claim). Used where the source
+    # list gives only a generic tag, e.g. a community action agency that states it gives rental assistance.
+    "service_tags": set(SERVICE_TAGS),
 }
-LIST = {"modality", "fit_tags", "languages", "populations_served", "culturally_specific_for"}
+LIST = {"service_tags", "modality", "fit_tags", "languages", "populations_served", "culturally_specific_for"}
 CONF = {"high", "medium", "low"}
 
 

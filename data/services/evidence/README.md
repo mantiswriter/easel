@@ -18,7 +18,9 @@ database can be traced to the exact words on the org's own page.
 
    - `field`: `cost` (free / sliding_scale), `access_mode`, `id_required`, `waitlist_status`, `modality`,
      `fit_tags`, `languages` (list), `populations_served` (list, the org's own words), `culturally_specific_for`
-     (list), `eligibility_requirements` (text), `hours` (text).
+     (list), `eligibility_requirements` (text), `hours` (text), `service_tags` (one taxonomy tag per claim:
+     a service the org states on its own site that the source list did not tag, e.g. a community action
+     agency's rental assistance; needs the agency's host in `org_sites.csv` when the row's url is the list page).
    - `quote`: copy it exactly from the page. Keep it short (one sentence) and only what supports the value.
    - `confidence`: `high` when the quote states the value directly; `medium` when it clearly implies it;
      `low` when it is a judgment call. Low claims are stored as evidence but **not applied** until a person

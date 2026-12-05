@@ -188,4 +188,11 @@ REJECTED = [
     {"name": "CMS Provider of Services file (QIES, 2026 releases)", "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-hospital-non-hospital-facilities",
      "reason": "Checked 2026-12-05: the Q3 2026 file holds only hospitals for WA (219 rows, category 01); rural health "
                "clinics are no longer in it. Used CMS Rural Health Clinic Enrollments instead (sources/cms_rhc.py)."},
+    {"name": "Gap-fill pass 2026-12-05: community action agency housing statements not used", "url": "",
+     "reason": "Opportunity Council rental assistance is at capacity until February 2027 (not tagged). BMAC's rent help "
+               "found is SSVF (veterans only). CAC of Lewis, Mason and Thurston: Thurston rental program suspended; no "
+               "current rent program stated for Lewis or Mason. SNAP rapid rehousing is for single adults. Kitsap's "
+               "Housing Solutions Center refers to rent help rather than giving it. Skagit's winter shelters are "
+               "volunteer-run (not the agency). Pages read for CDCAC, Coastal CAP, Lower Columbia CAP and MDC state no rent "
+               "or shelter program; ncac-wa.org did not resolve."},
 ]
