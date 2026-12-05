@@ -28,7 +28,7 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [`commerce_liheap`](https://www.commerce.wa.gov/community-opportunities/liheap/) LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page) | WA Department of Commerce; each local agency | **PASS** | 30  | 2026-12-05 | Public state web page and agency pages (facts: agency names, phones, addresses, hours). Attribute WA Commerce. | Commerce page last updated 2026-11-18; agency pages read 2026-12-05. Re-check each heating season (October). |
 | [`dshs_cso`](https://www.dshs.wa.gov/office-locations) DSHS Community Services Office locations | WA Department of Social and Health Services | **PASS** | 51  | 2026-12-05 | Public state web page (facts: office names, addresses, phone, hours, coordinates). Attribute WA DSHS. | Read 2026-12-05 from the locator (Service = Community Services Office) and each office's own page. |
 | [`statewide_lines`](manual/statewide_lines.csv) Statewide program lines (see data/services/manual/statewide_lines.csv) | Each row cites its own official page | **PASS** | 2  | 2026-12-05 | Facts from each row's official page | Manual. Re-check rows older than 180 days. |
-| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 890  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
+| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 908  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
 
 ## What each check found
 
@@ -205,3 +205,11 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [City of Federal Way 'Guide to Human Services' PDF]() | Undated older guide; the city's current Where to Find Help page and providers' own pages used instead. |
 | [East African Community Services, Vietnamese Friendship Association, Seattle utility discount program, SPL hotspot lending, NeighborCare Rainier Beach, ICHS Holly Park]() | Site unreachable (DNS failure, refused connection) or page not found (404) at fetch time; nothing to quote. |
 | [KWA staff direct lines]() | Personal staff numbers dropped; main office line used. |
+| [Tri-Cities Food Bank (Benton and Franklin pantries), retried round 11](https://www.tricitiesfoodbank.org/) | The site returned an empty page to our fetcher again (no text to quote); Benton and Franklin keep the food rows from earlier rounds. |
+| [Spokane Center for Independent Living (SCIL), retried round 11]() | No reachable official site: scilinc.org is an unrelated project and scilwa.org failed its security certificate; directory listings (211, ASKJAN, Cause IQ) are discovery only. |
+| [NWSIL (independent living, northwest WA), retried round 11](https://www.nwsil.org/) | The domain does not resolve and no official site was found; directory listings only. |
+| [Center for Independence (Lakewood), retried round 11](https://cfi-wa.org/) | The site is being rebuilt and shows only an 'updating our website' notice, with no service text to quote. |
+| [Spokane Transit reduced fares and Ben Franklin Transit, retried round 11](https://www.spokanetransit.com/fares/reduced-fares/) | spokanetransit.com returned 403 again; ben-franklin-transit.com did not resolve. |
+| [Thurston County rent assistance at Community Action Council](https://caclmt.org/eviction-rental-assistance-program-timeline/) | The page says Thurston rent assistance (ERAP and T-RAP) is closed and CAC no longer provides these services in Thurston County; the newer programs it names were not checked this round. |
+| [Snohomish County rental assistance]() | Only 2021-era county pages and news reports, with applications through 2-1-1; no current program page found. |
+| [Community Health Center of Snohomish County dental clinic addresses](https://www.chcsno.org/locations/) | The locations page lists clinic names without addresses we could quote, so the dental row is county-wide with the phone line. |

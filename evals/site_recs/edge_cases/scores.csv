@@ -38,7 +38,7 @@ EDGE-12,Snohomish,3,Kids Country Inc/Everett,0,2,2,2,0,2,2,6,10
 EDGE-13,Spokane,1,"Yakima Valley Farm Workers Clinic - Unify Community Health, Northeast Community Center",2,2,2,2,1,2,2,9,13
 EDGE-13,Spokane,2,PREPARES (Catholic Charities Eastern Washington),2,2,2,2,2,1,2,10,13
 EDGE-13,Spokane,3,CHAS Behavioral Health Center,0,2,2,2,2,2,2,8,12
-EDGE-14,Pierce,1,Korean Women’s Association,2,2,2,2,1,2,2,9,13
+EDGE-14,Pierce,1,"Pierce County Eviction Prevention Program (past-due rent, monthly lottery)",2,2,2,2,0,1,2,8,11
 EDGE-14,Pierce,2,KWA Center for Citizenship and Immigration Services,1,2,2,2,1,1,2,8,11
 EDGE-14,Pierce,3,Lakewood Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-15,King,1,"WA Warm Line (peer support line, Crisis Connections)",2,2,2,2,2,1,2,10,13
@@ -197,8 +197,8 @@ EDGE-65,King,3,El Shaddai Maternity Healthcare Support LLC,2,2,2,2,1,1,2,9,12
 EDGE-66,Pierce,1,Paid Family and Medical Leave customer care,2,1,2,1,2,1,2,8,11
 EDGE-66,Pierce,2,Pierce North Community Services Office,2,2,2,1,2,2,2,9,13
 EDGE-66,Pierce,3,Sea Mar CHC - Tacoma S. Cushman Ave.,0,2,2,1,2,2,2,7,11
-EDGE-67,Pierce,1,Tacoma Community House,2,2,2,2,0,1,2,8,11
-EDGE-67,Pierce,2,Associated Ministries,2,2,2,2,1,2,2,9,13
+EDGE-67,Pierce,1,"Pierce County Eviction Prevention Program (past-due rent, monthly lottery)",2,2,2,2,0,1,2,8,11
+EDGE-67,Pierce,2,Tacoma Community House,2,2,2,2,0,1,2,8,11
 EDGE-67,Pierce,3,KWA Center for Citizenship and Immigration Services,1,2,2,2,1,1,2,8,11
 EDGE-68,Pierce,1,Heritage Early Learning Academy,2,2,2,2,0,2,2,8,12
 EDGE-68,Pierce,2,Kiosk at South Hill Mall Community Services Office Outstation,0,2,2,2,2,2,2,8,12
@@ -239,7 +239,7 @@ EDGE-79,Spokane,3,Spokane RHD-Deer Park,0,2,2,2,2,2,2,8,12
 EDGE-80,Clark,1,Clark County Food Bank Diaper Bank,2,2,2,1,1,1,2,8,11
 EDGE-80,Clark,2,Sea Mar CHC - Vancouver NE 65th St.,0,2,2,1,2,2,2,7,11
 EDGE-80,Clark,3,Columbia River Community Services Office,0,2,2,1,2,2,2,7,11
-EDGE-81,Clark,1,Council for the Homeless Housing Hotline,2,2,2,2,1,2,2,9,13
+EDGE-81,Clark,1,"Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County)",2,2,2,2,2,1,2,10,13
 EDGE-81,Clark,2,Sea Mar CHC - Vancouver 317 E 39th St,2,2,2,2,2,2,2,10,14
 EDGE-81,Clark,3,Lifeline Support Center (phone and internet discount),0,2,2,2,2,2,2,8,12
 EDGE-82,Clark,1,Sea Mar CHC-Battle Ground,2,2,2,2,1,2,2,9,13
@@ -254,8 +254,8 @@ EDGE-84,Thurston,3,Olympia Community Services Office,2,2,2,1,2,1,2,9,12
 EDGE-85,Kitsap,1,Perinatal Support Washington Warm Line,2,2,2,2,1,1,2,9,12
 EDGE-85,Kitsap,2,Peninsula Community Health Services - Pacific Building,0,2,2,2,2,2,2,8,12
 EDGE-85,Kitsap,3,Postpartum Support International HelpLine,2,2,2,2,1,1,2,9,12
-EDGE-86,Kitsap,1,Bremerton Community Services Office,2,2,2,2,2,2,2,10,14
-EDGE-86,Kitsap,2,Housing Solutions Center – North Kitsap,2,2,2,2,1,2,2,9,13
+EDGE-86,Kitsap,1,Kitsap Housing Solutions Center (Kitsap Community Resources),2,2,2,2,1,1,2,9,12
+EDGE-86,Kitsap,2,Bremerton Foodline,2,2,2,2,2,1,2,10,13
 EDGE-86,Kitsap,3,Little Ducklings Childcare & Preschool,2,2,2,2,0,1,2,8,11
 EDGE-87,Yakima,1,Castevale Center,2,2,2,1,0,2,2,7,11
 EDGE-87,Yakima,2,Yakima Valley FWC-Lincoln Ave Yakima,2,2,2,1,1,2,2,8,12
@@ -335,7 +335,7 @@ EDGE-111,Pierce,3,"DSHS Office of the Deaf and Hard of Hearing case management, 
 EDGE-112,Snohomish,1,Community Transit Zip Shuttle on-demand rides,2,2,2,2,0,1,2,8,11
 EDGE-112,Snohomish,2,Community Transit ORCA LIFT reduced fare,2,2,2,2,0,1,2,8,11
 EDGE-112,Snohomish,3,Washington State Department of Services for the Blind,1,2,2,2,1,1,2,8,11
-EDGE-113,Whatcom,1,Opportunity Council Community Resource Center,2,2,2,2,1,2,2,9,13
+EDGE-113,Whatcom,1,Opportunity Council Homeless Prevention line (rent help screening),2,2,2,2,2,1,2,10,13
 EDGE-113,Whatcom,2,Disability Rights Washington (legal advocacy),1,2,2,2,1,1,2,8,11
 EDGE-113,Whatcom,3,UCNW 218 Unity,0,2,2,2,2,2,2,8,12
 EDGE-114,Benton,1,Yakima Valley Farm Workers Clinic - Miramar Kennewick Health Center,2,2,2,2,1,2,2,9,13
@@ -378,7 +378,7 @@ EDGE-126,Chelan,1,Confluence Health,2,2,2,2,1,2,2,9,13
 EDGE-126,Chelan,2,Disability Rights Washington (legal advocacy),1,2,2,2,1,1,2,8,11
 EDGE-126,Chelan,3,Wenatchee Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-127,Pierce,1,Franklin Pierce Family Resource Center diaper bank,2,2,2,2,1,1,2,9,12
-EDGE-127,Pierce,2,Associated Ministries,1,2,2,2,1,2,2,8,12
+EDGE-127,Pierce,2,"Pierce County Eviction Prevention Program (past-due rent, monthly lottery)",1,2,2,2,0,1,2,7,10
 EDGE-127,Pierce,3,Informing Families (guides for families and self-advocates),1,2,2,2,0,1,2,7,10
 EDGE-128,Asotin,1,Clarkston Community Services Office,2,2,2,2,2,2,2,10,14
 EDGE-128,Asotin,2,Disability Rights Washington (legal advocacy),1,2,2,2,1,1,2,8,11
@@ -479,7 +479,7 @@ EDGE-159,Yakima,3,Central Washington Family Medicine,0,2,2,2,2,2,2,8,12
 EDGE-160,Clallam,1,Northwest Access Fund free financial coaching (people with disabilities),2,2,2,2,1,1,2,9,12
 EDGE-160,Clallam,2,Port Angeles Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-160,Clallam,3,North Olympic Healthcare Network First Street,0,2,2,2,2,2,2,8,12
-EDGE-161,Clark,1,Council for the Homeless Housing Hotline,2,2,2,2,1,2,2,9,13
+EDGE-161,Clark,1,"Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County)",2,2,2,2,2,1,2,10,13
 EDGE-161,Clark,2,Eviction Defense Screening Line (free lawyer for renters facing eviction),1,2,2,2,1,1,2,8,11
 EDGE-161,Clark,3,Sea Mar CHC - 2502 E. Fourth Plain Blvd.,0,2,2,2,2,2,2,8,12
 EDGE-162,Stevens,1,Rural Resources weatherization program,1,2,2,2,1,1,2,8,11
@@ -698,3 +698,27 @@ EDGE-232,Yakima,3,Toppenish Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-233,Yakima,1,Wapato IDC,2,2,2,2,1,2,2,9,13
 EDGE-233,Yakima,2,Toppenish Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-233,Yakima,3,Yvfwc - Toppenish,0,2,2,2,2,2,2,8,12
+EDGE-234,Spokane,1,CHAS Health dental - East Central Dental,2,2,2,2,1,1,2,9,12
+EDGE-234,Spokane,2,"Spokane Pediatrics, a CHAS Health Clinic",0,2,2,2,2,2,2,8,12
+EDGE-234,Spokane,3,Spokane Maple Community Services Office,0,2,2,2,2,2,2,8,12
+EDGE-235,Pierce,1,"Pierce County Eviction Prevention Program (past-due rent, monthly lottery)",2,2,2,2,0,1,2,8,11
+EDGE-235,Pierce,2,Eviction Defense Screening Line (free lawyer for renters facing eviction),1,2,2,2,1,1,2,8,11
+EDGE-235,Pierce,3,Pierce Central Community Services Office,2,2,2,2,2,2,2,10,14
+EDGE-236,Clark,1,"Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County)",2,2,2,2,2,1,2,10,13
+EDGE-236,Clark,2,Eviction Defense Screening Line (free lawyer for renters facing eviction),1,2,2,2,1,1,2,8,11
+EDGE-236,Clark,3,Sea Mar CHC - 2502 E. Fourth Plain Blvd.,0,2,2,2,2,2,2,8,12
+EDGE-237,Thurston,1,Intercity Transit zero-fare buses,2,2,2,2,0,1,2,8,11
+EDGE-237,Thurston,2,City of Olympia Helping Neighbors utility voucher (Community Action Council),2,2,2,2,1,1,2,9,12
+EDGE-237,Thurston,3,Olympia Community Services Office,0,2,2,2,2,2,2,8,12
+EDGE-238,Kitsap,1,Kitsap Housing Solutions Center (Kitsap Community Resources),2,2,2,2,1,1,2,9,12
+EDGE-238,Kitsap,2,PCHS-Bremerton Clinic,0,2,2,2,2,2,2,8,12
+EDGE-238,Kitsap,3,Bremerton Community Services Office,0,2,2,2,2,2,2,8,12
+EDGE-239,Snohomish,1,Community Health Center of Snohomish County dental clinics (walk-in for dental emergencies),2,2,2,2,1,1,2,9,12
+EDGE-239,Snohomish,2,Everett Community Services Office,0,2,2,2,2,2,2,8,12
+EDGE-239,Snohomish,3,Everett-North Clinic,0,2,2,2,2,2,2,8,12
+EDGE-240,Pierce,1,Energy assistance (LIHEAP) - Metropolitan Development Council,2,2,2,2,1,1,2,9,12
+EDGE-240,Pierce,2,New Puyallup Clinic,0,2,2,2,2,2,2,8,12
+EDGE-240,Pierce,3,Kiosk at South Hill Mall Community Services Office Outstation,0,2,2,2,2,2,2,8,12
+EDGE-241,Whatcom,1,Opportunity Council Homeless Prevention line (rent help screening),2,2,2,2,2,1,2,10,13
+EDGE-241,Whatcom,2,LAW Advocates,1,2,2,2,1,1,2,8,11
+EDGE-241,Whatcom,3,Bellingham Community Services Office,2,2,2,2,2,2,2,10,14

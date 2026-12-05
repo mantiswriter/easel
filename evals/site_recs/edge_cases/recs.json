@@ -2093,47 +2093,48 @@
   ],
   "top": [
    {
-    "service_id": "commerce_coordinated_entry:22f26132e0eb",
-    "name": "Korean Women’s Association",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
+    "service_id": "curated:a8b811d1e9dc",
+    "name": "Pierce County Eviction Prevention Program (past-due rent, monthly lottery)",
+    "org": "Pierce County Human Services",
+    "sector": "government",
+    "why": "you asked for help with housing; free",
     "needs_met": [
-     "housing"
+     "housing",
+     "money"
     ],
     "needs_met_directly": [
-     "housing"
+     "housing",
+     "money"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 1.3,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "3625 Perkins Ln SW, Lakewood",
-    "phone": "(888) 508-2780",
-    "url": "https://www.kwacares.org/our-services/domestic-violence-assistance/coordinated-entry/",
-    "hours": null,
+    "address": null,
+    "phone": null,
+    "url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "hours": "Lottery on the 10th of each month",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 144.0
+    "source_url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "source_name": "Hand-checked entry from https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "score": 147.9
    },
    {
     "service_id": "curated:be062cffd179",
@@ -2229,7 +2230,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 658,
+  "n_candidates": 660,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -2886,7 +2887,7 @@
     ]
    }
   ],
-  "n_candidates": 157,
+  "n_candidates": 158,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3043,7 +3044,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 253,
+  "n_candidates": 255,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3847,7 +3848,7 @@
     ]
    }
   ],
-  "n_candidates": 894,
+  "n_candidates": 895,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -6936,7 +6937,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 167,
+  "n_candidates": 168,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7257,7 +7258,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 745,
+  "n_candidates": 747,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7922,7 +7923,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 652,
+  "n_candidates": 654,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10783,7 +10784,7 @@
     ]
    }
   ],
-  "n_candidates": 788,
+  "n_candidates": 790,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10810,6 +10811,50 @@
    "legal_help"
   ],
   "top": [
+   {
+    "service_id": "curated:a8b811d1e9dc",
+    "name": "Pierce County Eviction Prevention Program (past-due rent, monthly lottery)",
+    "org": "Pierce County Human Services",
+    "sector": "government",
+    "why": "you asked for help with housing; free",
+    "needs_met": [
+     "housing",
+     "money"
+    ],
+    "needs_met_directly": [
+     "housing",
+     "money"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "hours": "Lottery on the 10th of each month",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "source_name": "Hand-checked entry from https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "score": 147.9
+   },
    {
     "service_id": "aoc_csap:e2c35991dbc6",
     "name": "Tacoma Community House",
@@ -10848,49 +10893,6 @@
     "source_url": "https://www.courts.wa.gov/content/manuals/SexualOffense/CHAPTER_1_Appendix_A_CSAP_Information_2024.pdf",
     "source_name": "Washington Community Sexual Assault Programs by County (Sexual Violence Bench Guide, Appendix A)",
     "score": 147.6
-   },
-   {
-    "service_id": "commerce_coordinated_entry:42b4764cb537",
-    "name": "Associated Ministries",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 3.2,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "901 S 13th St Tacoma",
-    "phone": "(253) 383-3056",
-    "url": "https://associatedministries.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 142.6
    },
    {
     "service_id": "curated:be062cffd179",
@@ -10936,7 +10938,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 662,
+  "n_candidates": 664,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11109,7 +11111,7 @@
     ]
    }
   ],
-  "n_candidates": 525,
+  "n_candidates": 527,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11267,7 +11269,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 543,
+  "n_candidates": 545,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -11574,7 +11576,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 337,
+  "n_candidates": 339,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13044,7 +13046,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 157,
+  "n_candidates": 158,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13068,47 +13070,50 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "commerce_coordinated_entry:c5b53e110921",
-    "name": "Council for the Homeless Housing Hotline",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
+    "service_id": "curated:93632306b981",
+    "name": "Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County)",
+    "org": "Housing Solutions Center",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
     "needs_met": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
     "needs_met_directly": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 6.7,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "2306 NE Andresen RD, Vancouver",
+    "address": null,
     "phone": "(360) 695-9677",
-    "url": "https://www.councilforthehomeless.org/emergency-shelter/",
-    "hours": null,
+    "url": "https://hsc-swwa.org/find-help/",
+    "hours": "Monday-Friday 9 am-8 pm; weekends and holidays 11 am-5 pm",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 131.6
+    "source_url": "https://hsc-swwa.org/find-help/",
+    "source_name": "Hand-checked entry from https://hsc-swwa.org/find-help/",
+    "score": 149.3
    },
    {
     "service_id": "hrsa_health_centers:BPS-H80-027107",
@@ -13202,7 +13207,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 161,
+  "n_candidates": 162,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13367,7 +13372,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 159,
+  "n_candidates": 160,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13524,7 +13529,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 311,
+  "n_candidates": 312,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13688,7 +13693,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 237,
+  "n_candidates": 239,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -13877,97 +13882,94 @@
   ],
   "top": [
    {
-    "service_id": "dshs_cso:83902e87a989",
-    "name": "Bremerton Community Services Office",
-    "org": "WA DSHS",
-    "sector": "government",
-    "why": "you asked for help with food, money; free",
+    "service_id": "curated:07b49ada5477",
+    "name": "Kitsap Housing Solutions Center (Kitsap Community Resources)",
+    "org": "Kitsap Community Resources",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing, money; free",
     "needs_met": [
-     "food",
-     "money"
+     "housing",
+     "money",
+     "utilities"
     ],
     "needs_met_directly": [
-     "food",
-     "money"
+     "housing",
+     "money",
+     "utilities"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "tanf: likely_fit",
-     "pregnant_women_assistance: not_eligible",
-     "basic_food: eligible_now"
-    ],
-    "distance_km": 20.5,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 18.7,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "in_person",
-     "phone",
-     "virtual"
+     "in_person"
     ],
-    "address": "4710 Auto Center Blvd, Bremerton",
-    "phone": "(877) 501-2233",
-    "url": "https://www.washingtonconnection.org/home/",
-    "hours": "Mon-Fri 8:00am-5:00pm",
+    "address": "1201 Park Avenue, Bremerton",
+    "phone": "(360) 473-2056",
+    "url": "https://www.kcr.org/housing/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.kcr.org/housing/",
+    "source_name": "Hand-checked entry from https://www.kcr.org/housing/",
+    "score": 142.4
+   },
+   {
+    "service_id": "curated:7cde501ff79d",
+    "name": "Bremerton Foodline",
+    "org": "Bremerton Foodline",
+    "sector": "nonprofit",
+    "why": "you asked for help with baby supplies, food; free",
+    "needs_met": [
+     "baby_supplies",
+     "food"
+    ],
+    "needs_met_directly": [
+     "baby_supplies",
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 18.7,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1600 12th St, Bremerton",
+    "phone": "(360) 479-6188",
+    "url": "https://www.bremertonfoodline.org/",
+    "hours": "Client hours Sunday-Wednesday 11 am-6 pm",
     "access_mode": null,
     "cost": "free",
     "access_badges": [
      "Free or sliding fee",
-     "Can start by phone"
+     "Evening or weekend hours"
     ],
     "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.dshs.wa.gov/office-locations",
-    "source_name": "DSHS Community Services Office locations",
-    "score": 152.5
-   },
-   {
-    "service_id": "commerce_coordinated_entry:6f7e08bdc2c4",
-    "name": "Housing Solutions Center – North Kitsap",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
-    "needs_met": [
-     "housing"
-    ],
-    "needs_met_directly": [
-     "housing"
-    ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 0.0,
-    "distance_precision": "city",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "19705 Viking Ave NW, Poulsbo",
-    "phone": "(360) 932-9889",
-    "url": "https://www.kcr.org/housing/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 145.0
+    "source_url": "https://www.bremertonfoodline.org/",
+    "source_name": "Hand-checked entry from https://www.bremertonfoodline.org/",
+    "score": 143.9
    },
    {
     "service_id": "dcyf_child_care:1798185",
@@ -14042,9 +14044,8 @@
     ]
    }
   ],
-  "n_candidates": 977,
+  "n_candidates": 978,
   "unmet_needs": [
-   "baby_supplies",
    "legal_help"
   ],
   "no_eligible_site": [],
@@ -14870,7 +14871,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 134,
+  "n_candidates": 135,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -15029,7 +15030,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 102,
+  "n_candidates": 103,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18111,7 +18112,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 625,
+  "n_candidates": 626,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18290,47 +18291,50 @@
   ],
   "top": [
    {
-    "service_id": "commerce_coordinated_entry:a4c02d40f70d",
-    "name": "Opportunity Council Community Resource Center",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
+    "service_id": "curated:0c0100e1373a",
+    "name": "Opportunity Council Homeless Prevention line (rent help screening)",
+    "org": "Opportunity Council",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
     "needs_met": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
     "needs_met_directly": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 1.6,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "1111 Cornwall Ave, Bellingham",
-    "phone": "(360) 734-5121",
-    "url": "https://www.oppco.org/locations/whatcom/",
-    "hours": null,
+    "address": null,
+    "phone": "(360) 746-3826",
+    "url": "https://www.oppco.org/basic-needs/housing/help-with-rent/",
+    "hours": "Monday-Thursday 8 am-noon",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 141.8
+    "source_url": "https://www.oppco.org/basic-needs/housing/help-with-rent/",
+    "source_name": "Hand-checked entry from https://www.oppco.org/basic-needs/housing/help-with-rent/",
+    "score": 147.9
    },
    {
     "service_id": "curated:e156c49ffbb7",
@@ -18426,7 +18430,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 184,
+  "n_candidates": 185,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -18755,7 +18759,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 267,
+  "n_candidates": 269,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19079,7 +19083,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 933,
+  "n_candidates": 934,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19412,7 +19416,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 65,
+  "n_candidates": 66,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -20648,47 +20652,48 @@
     "score": 156.4
    },
    {
-    "service_id": "commerce_coordinated_entry:42b4764cb537",
-    "name": "Associated Ministries",
-    "org": null,
-    "sector": null,
-    "why": "your answers suggest housing",
+    "service_id": "curated:a8b811d1e9dc",
+    "name": "Pierce County Eviction Prevention Program (past-due rent, monthly lottery)",
+    "org": "Pierce County Human Services",
+    "sector": "government",
+    "why": "your answers suggest housing; free",
     "needs_met": [
-     "housing"
+     "housing",
+     "money"
     ],
     "needs_met_directly": [
-     "housing"
+     "housing",
+     "money"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 3.2,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "virtual"
     ],
-    "address": "901 S 13th St Tacoma",
-    "phone": "(253) 383-3056",
-    "url": "https://associatedministries.org/",
-    "hours": null,
+    "address": null,
+    "phone": null,
+    "url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "hours": "Lottery on the 10th of each month",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 98.6
+    "source_url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "source_name": "Hand-checked entry from https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "score": 107.9
    },
    {
     "service_id": "curated:ffe30c4db870",
@@ -20734,7 +20739,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 657,
+  "n_candidates": 659,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -22895,7 +22900,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 162,
+  "n_candidates": 163,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23394,7 +23399,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 262,
+  "n_candidates": 264,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -24847,7 +24852,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 821,
+  "n_candidates": 823,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25171,7 +25176,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 169,
+  "n_candidates": 170,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26172,47 +26177,50 @@
   ],
   "top": [
    {
-    "service_id": "commerce_coordinated_entry:c5b53e110921",
-    "name": "Council for the Homeless Housing Hotline",
-    "org": null,
-    "sector": null,
-    "why": "you asked for help with housing",
+    "service_id": "curated:93632306b981",
+    "name": "Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County)",
+    "org": "Housing Solutions Center",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
     "needs_met": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
     "needs_met_directly": [
-     "housing"
+     "housing",
+     "money",
+     "utilities"
     ],
-    "eligibility": "likely_fit",
-    "programs": [
-     "housing_coordinated_entry: likely_fit"
-    ],
-    "distance_km": 2.6,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "2306 NE Andresen RD, Vancouver",
+    "address": null,
     "phone": "(360) 695-9677",
-    "url": "https://www.councilforthehomeless.org/emergency-shelter/",
-    "hours": null,
+    "url": "https://hsc-swwa.org/find-help/",
+    "hours": "Monday-Friday 9 am-8 pm; weekends and holidays 11 am-5 pm",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://deptofcommerce.app.box.com/v/CEAccessPoints",
-    "source_name": "Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness",
-    "score": 139.8
+    "source_url": "https://hsc-swwa.org/find-help/",
+    "source_name": "Hand-checked entry from https://hsc-swwa.org/find-help/",
+    "score": 149.3
    },
    {
     "service_id": "curated:976f091a3f77",
@@ -26306,7 +26314,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 169,
+  "n_candidates": 170,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -27939,7 +27947,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 823,
+  "n_candidates": 825,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28256,7 +28264,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 263,
+  "n_candidates": 265,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29071,7 +29079,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 159,
+  "n_candidates": 160,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29392,7 +29400,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 170,
+  "n_candidates": 171,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29555,7 +29563,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 578,
+  "n_candidates": 580,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -29719,7 +29727,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 653,
+  "n_candidates": 655,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30037,7 +30045,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 338,
+  "n_candidates": 340,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -30367,7 +30375,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 159,
+  "n_candidates": 160,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30527,7 +30535,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 931,
+  "n_candidates": 932,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30855,7 +30863,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 821,
+  "n_candidates": 823,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -32300,7 +32308,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 248,
+  "n_candidates": 250,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -33282,7 +33290,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 335,
+  "n_candidates": 337,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -37948,6 +37956,1357 @@
   ],
   "excluded": [],
   "n_candidates": 211,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-234",
+  "county": "Spokane",
+  "zip": "99202",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "dental"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:b79b94e02dad",
+    "name": "CHAS Health dental - East Central Dental",
+    "org": "CHAS Health",
+    "sector": "nonprofit",
+    "why": "you asked for help with dental; sliding fee",
+    "needs_met": [
+     "dental"
+    ],
+    "needs_met_directly": [
+     "dental"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "2211 E. Hartson Ave., Spokane",
+    "phone": "(509) 444-8200",
+    "url": "https://chas.org/get-care/dental/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://chas.org/get-care/dental/",
+    "source_name": "Hand-checked entry from https://chas.org/get-care/dental/",
+    "score": 156.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-039518",
+    "name": "Spokane Pediatrics, a CHAS Health Clinic",
+    "org": "Community Health Association Of Spokane",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_later"
+    ],
+    "distance_km": 2.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "601 W 5th Ave, Suite 200, Spokane",
+    "phone": "(509) 444-8888",
+    "url": null,
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 91.4
+   },
+   {
+    "service_id": "dshs_cso:2983bad310a3",
+    "name": "Spokane Maple Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 4.0,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1313 N Maple St, Spokane",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 89.9
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 274,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-235",
+  "county": "Pierce",
+  "zip": "98404",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "housing",
+   "money"
+  ],
+  "needs_screened": [
+   "legal_help"
+  ],
+  "top": [
+   {
+    "service_id": "curated:a8b811d1e9dc",
+    "name": "Pierce County Eviction Prevention Program (past-due rent, monthly lottery)",
+    "org": "Pierce County Human Services",
+    "sector": "government",
+    "why": "you asked for help with housing, money; free",
+    "needs_met": [
+     "housing",
+     "money"
+    ],
+    "needs_met_directly": [
+     "housing",
+     "money"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
+    "address": null,
+    "phone": null,
+    "url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "hours": "Lottery on the 10th of each month",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "source_name": "Hand-checked entry from https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+    "score": 147.9
+   },
+   {
+    "service_id": "curated:976f091a3f77",
+    "name": "Eviction Defense Screening Line (free lawyer for renters facing eviction)",
+    "org": "Northwest Justice Project",
+    "sector": "nonprofit",
+    "why": "your answers suggest legal help; free",
+    "needs_met": [
+     "legal_help"
+    ],
+    "needs_met_directly": [
+     "legal_help"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": "Seattle",
+    "phone": "(855) 657-8387",
+    "url": "https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state",
+    "source_name": "Hand-checked entry from https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state",
+    "score": 107.9
+   },
+   {
+    "service_id": "dshs_cso:426e81b4f81e",
+    "name": "Pierce Central Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you asked for help with money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 2.1,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1301 E 72nd St, Tacoma",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 163.7
+   }
+  ],
+  "excluded": [
+   {
+    "sites": 0,
+    "program": "pregnant_women_assistance",
+    "reason": "PWA is for pregnant people.",
+    "rule_ids": [
+     "wac-388-400-0055",
+     "wac-388-478-0035"
+    ]
+   },
+   {
+    "sites": 0,
+    "program": "tanf",
+    "reason": "Total income $1900 > max earned $1640 for 2.",
+    "rule_ids": [
+     "wac-388-400-0055",
+     "wac-388-478-0035"
+    ]
+   }
+  ],
+  "n_candidates": 765,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-236",
+  "county": "Clark",
+  "zip": "98661",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "housing"
+  ],
+  "needs_screened": [
+   "legal_help"
+  ],
+  "top": [
+   {
+    "service_id": "curated:93632306b981",
+    "name": "Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County)",
+    "org": "Housing Solutions Center",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
+    "needs_met": [
+     "housing",
+     "money",
+     "utilities"
+    ],
+    "needs_met_directly": [
+     "housing",
+     "money",
+     "utilities"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(360) 695-9677",
+    "url": "https://hsc-swwa.org/find-help/",
+    "hours": "Monday-Friday 9 am-8 pm; weekends and holidays 11 am-5 pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://hsc-swwa.org/find-help/",
+    "source_name": "Hand-checked entry from https://hsc-swwa.org/find-help/",
+    "score": 149.3
+   },
+   {
+    "service_id": "curated:976f091a3f77",
+    "name": "Eviction Defense Screening Line (free lawyer for renters facing eviction)",
+    "org": "Northwest Justice Project",
+    "sector": "nonprofit",
+    "why": "your answers suggest legal help; free",
+    "needs_met": [
+     "legal_help"
+    ],
+    "needs_met_directly": [
+     "legal_help"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": "Seattle",
+    "phone": "(855) 657-8387",
+    "url": "https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state",
+    "source_name": "Hand-checked entry from https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state",
+    "score": 107.9
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-035153",
+    "name": "Sea Mar CHC - 2502 E. Fourth Plain Blvd.",
+    "org": "Sea Mar Community Health Centers",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.4,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "2502 E Fourth Plain Blvd, Vancouver",
+    "phone": "(360) 831-0904",
+    "url": null,
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 93.6
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 170,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-237",
+  "county": "Thurston",
+  "zip": "98501",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "transportation",
+   "utilities"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:30cd684a4030",
+    "name": "Intercity Transit zero-fare buses",
+    "org": "Intercity Transit",
+    "sector": "government",
+    "why": "you asked for help with transportation; free",
+    "needs_met": [
+     "transportation"
+    ],
+    "needs_met_directly": [
+     "transportation"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 4.1,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person",
+     "phone"
+    ],
+    "address": null,
+    "phone": "(360) 786-1881",
+    "url": "https://www.intercitytransit.com/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.intercitytransit.com/",
+    "source_name": "Hand-checked entry from https://www.intercitytransit.com/",
+    "score": 189.7
+   },
+   {
+    "service_id": "curated:a1ca1145f6fd",
+    "name": "City of Olympia Helping Neighbors utility voucher (Community Action Council)",
+    "org": "Community Action Council of Lewis, Mason, and Thurston Counties",
+    "sector": "nonprofit",
+    "why": "you asked for help with utilities; free",
+    "needs_met": [
+     "housing",
+     "money",
+     "utilities"
+    ],
+    "needs_met_directly": [
+     "housing",
+     "money",
+     "utilities"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": "Olympia",
+    "phone": "(360) 438-1100",
+    "url": "https://caclmt.org/utility-assistance/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://caclmt.org/utility-assistance/",
+    "source_name": "Hand-checked entry from https://caclmt.org/utility-assistance/",
+    "score": 147.9
+   },
+   {
+    "service_id": "dshs_cso:7e36164ec670",
+    "name": "Olympia Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 2.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "6860 Capitol Blvd SE, Tumwater",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 92.9
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 264,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-238",
+  "county": "Kitsap",
+  "zip": "98337",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "housing"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:07b49ada5477",
+    "name": "Kitsap Housing Solutions Center (Kitsap Community Resources)",
+    "org": "Kitsap Community Resources",
+    "sector": "nonprofit",
+    "why": "you asked for help with housing; free",
+    "needs_met": [
+     "housing",
+     "money",
+     "utilities"
+    ],
+    "needs_met_directly": [
+     "housing",
+     "money",
+     "utilities"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1201 Park Avenue, Bremerton",
+    "phone": "(360) 473-2056",
+    "url": "https://www.kcr.org/housing/",
+    "hours": null,
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.kcr.org/housing/",
+    "source_name": "Hand-checked entry from https://www.kcr.org/housing/",
+    "score": 156.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-002221",
+    "name": "PCHS-Bremerton Clinic",
+    "org": "Peninsula Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_later"
+    ],
+    "distance_km": 0.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "616 6th St, Bremerton",
+    "phone": "(360) 377-3776",
+    "url": "https://www.pchsweb.org",
+    "hours": "61.25 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 96.0
+   },
+   {
+    "service_id": "dshs_cso:83902e87a989",
+    "name": "Bremerton Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 3.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "4710 Auto Center Blvd, Bremerton",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 90.5
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 1099,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-239",
+  "county": "Snohomish",
+  "zip": "98201",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "dental"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:94d28e633e82",
+    "name": "Community Health Center of Snohomish County dental clinics (walk-in for dental emergencies)",
+    "org": "Community Health Center of Snohomish County",
+    "sector": "nonprofit",
+    "why": "you asked for help with dental; sliding fee",
+    "needs_met": [
+     "dental"
+    ],
+    "needs_met_directly": [
+     "dental"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 6.3,
+    "distance_precision": "county",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": null,
+    "phone": "(425) 789-3789",
+    "url": "https://www.chcsno.org/services/dental-care/",
+    "hours": "Walk-ins Monday-Saturday 7 am-2 pm",
+    "access_mode": "walk_in",
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.chcsno.org/services/dental-care/",
+    "source_name": "Hand-checked entry from https://www.chcsno.org/services/dental-care/",
+    "score": 146.7
+   },
+   {
+    "service_id": "dshs_cso:b394a365536b",
+    "name": "Everett Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 1.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "840 N Broadway, Everett",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 95.3
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-003011",
+    "name": "Everett-North Clinic",
+    "org": "Community Health Center Of Snohomish County",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: missing_info",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1424 Broadway, Everett",
+    "phone": "(425) 789-2000",
+    "url": "https://chcsno.org",
+    "hours": "63 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 93.4
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 613,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-240",
+  "county": "Pierce",
+  "zip": "98371",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "utilities"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "commerce_liheap:5fa51acaef97",
+    "name": "Energy assistance (LIHEAP) - Metropolitan Development Council",
+    "org": "Metropolitan Development Council",
+    "sector": null,
+    "why": "you asked for help with utilities",
+    "needs_met": [
+     "utilities"
+    ],
+    "needs_met_directly": [
+     "utilities"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [
+     "liheap: likely_fit"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual",
+     "phone"
+    ],
+    "address": "Tacoma",
+    "phone": "(253) 383-3921",
+    "url": "https://mdc-hope.org/energy-assistance/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://mdc-hope.org/energy-assistance/",
+    "source_name": "LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page)",
+    "score": 141.4
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-033823",
+    "name": "New Puyallup Clinic",
+    "org": "Community Health Care",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 0.9,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "201 W Main, Puyallup",
+    "phone": "(253) 597-4550",
+    "url": "https://www.commhealth.org",
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 94.6
+   },
+   {
+    "service_id": "dshs_cso:0b74ea35b077",
+    "name": "Kiosk at South Hill Mall Community Services Office Outstation",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 3.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "3500 S Meridian, Puyallup",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Wed 10:00am-2:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 90.5
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 678,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-241",
+  "county": "Whatcom",
+  "zip": "98225",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "money"
+  ],
+  "needs_screened": [
+   "housing",
+   "legal_help"
+  ],
+  "top": [
+   {
+    "service_id": "curated:0c0100e1373a",
+    "name": "Opportunity Council Homeless Prevention line (rent help screening)",
+    "org": "Opportunity Council",
+    "sector": "nonprofit",
+    "why": "you asked for help with money; free",
+    "needs_met": [
+     "housing",
+     "money",
+     "utilities"
+    ],
+    "needs_met_directly": [
+     "housing",
+     "money",
+     "utilities"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(360) 746-3826",
+    "url": "https://www.oppco.org/basic-needs/housing/help-with-rent/",
+    "hours": "Monday-Thursday 8 am-noon",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.oppco.org/basic-needs/housing/help-with-rent/",
+    "source_name": "Hand-checked entry from https://www.oppco.org/basic-needs/housing/help-with-rent/",
+    "score": 207.9
+   },
+   {
+    "service_id": "curated:fd5753a34cd7",
+    "name": "LAW Advocates",
+    "org": "LAW Advocates",
+    "sector": null,
+    "why": "your answers suggest legal help",
+    "needs_met": [
+     "legal_help"
+    ],
+    "needs_met_directly": [
+     "legal_help"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1407 Commercial Street, Bellingham",
+    "phone": "(360) 671-6079",
+    "url": "https://lawadvocates.org/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://lawadvocates.org/",
+    "source_name": "Hand-checked entry from https://lawadvocates.org/",
+    "score": 110.0
+   },
+   {
+    "service_id": "dshs_cso:0c5690c9071e",
+    "name": "Bellingham Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you asked for help with money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 4.2,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "4101 Meridian St, Bellingham",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 159.5
+   }
+  ],
+  "excluded": [
+   {
+    "sites": 0,
+    "program": "pregnant_women_assistance",
+    "reason": "PWA is for pregnant people.",
+    "rule_ids": [
+     "wac-388-400-0055",
+     "wac-388-478-0035"
+    ]
+   },
+   {
+    "sites": 0,
+    "program": "tanf",
+    "reason": "Total income $1900 > max earned $1640 for 2.",
+    "rule_ids": [
+     "wac-388-400-0055",
+     "wac-388-478-0035"
+    ]
+   }
+  ],
+  "n_candidates": 181,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {

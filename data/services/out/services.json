@@ -532813,5 +532813,1992 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from ecseattle.org"
+ },
+ {
+  "id": "curated:a8b811d1e9dc",
+  "name": "Pierce County Eviction Prevention Program (past-due rent, monthly lottery)",
+  "org": "Pierce County Human Services",
+  "sector": "government",
+  "service_tags": [
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+  "languages": [],
+  "hours": "Lottery on the 10th of each month",
+  "eligibility_notes": "Help with past-due rent for low-income renters facing eviction in Pierce County. You must have an eviction notice or a 14- or 30-day pay-or-vacate notice, be 3 months or less behind, live in an unsubsidized unit and have household income under 80% of area median. Apply online; households are picked by a random lottery on the 10th of each month. Not for utilities only.",
+  "attributes": {},
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rent_utility_help",
+     "quote": "The Pierce County Eviction Prevention program supports eligible low-income households facing eviction with their past-due rent.",
+     "url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:32+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Lottery on the 10th of each month",
+     "quote": "The Lottery is held on the 10th of each month.",
+     "url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Pierce+County+Eviction+Prevention+Program+%28past-due+rent%2C+monthly+lottery%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Pierce+County+Eviction+Prevention+Program+%28past-due+rent%2C+monthly+lottery%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Pierce+County+Eviction+Prevention+Program+%28past-due+rent%2C+monthly+lottery%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+  "source_publisher": "Pierce County Human Services",
+  "source_record_id": null,
+  "source_url": "https://www.piercecountywa.gov/7142/Eviction-and-Homeless-Prevention",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from piercecountywa.gov"
+ },
+ {
+  "id": "curated:93632306b981",
+  "name": "Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County)",
+  "org": "Housing Solutions Center",
+  "sector": "nonprofit",
+  "service_tags": [
+   "emergency_shelter",
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 695-9677",
+  "url": "https://hsc-swwa.org/find-help/",
+  "languages": [],
+  "hours": "Monday-Friday 9 am-8 pm; weekends and holidays 11 am-5 pm",
+  "eligibility_notes": "Phone line for anyone in Clark County who needs emergency shelter or housing assistance; staff help you find shelter and other housing options. Help is limited.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "emergency_shelter",
+     "quote": "If you need emergency shelter or housing assistance, call the Housing Hotline.",
+     "url": "https://hsc-swwa.org/find-help/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:33+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 9 am-8 pm; weekends and holidays 11 am-5 pm",
+     "quote": "Monday - Friday: 9 AM - 8 PM",
+     "url": "https://hsc-swwa.org/find-help/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:36+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours",
+   "Can start by phone"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Housing+Solutions+Center+Housing+Hotline+%28formerly+Council+for+the+Homeless%2C+Clark+County%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Housing+Solutions+Center+Housing+Hotline+%28formerly+Council+for+the+Homeless%2C+Clark+County%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Housing+Solutions+Center+Housing+Hotline+%28formerly+Council+for+the+Homeless%2C+Clark+County%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://hsc-swwa.org/find-help/",
+  "source_publisher": "Housing Solutions Center",
+  "source_record_id": null,
+  "source_url": "https://hsc-swwa.org/find-help/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from hsc-swwa.org"
+ },
+ {
+  "id": "curated:07b49ada5477",
+  "name": "Kitsap Housing Solutions Center (Kitsap Community Resources)",
+  "org": "Kitsap Community Resources",
+  "sector": "nonprofit",
+  "service_tags": [
+   "emergency_shelter",
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": "1201 Park Avenue",
+  "city": "Bremerton",
+  "state": "WA",
+  "zip": "98337",
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 473-2056",
+  "url": "https://www.kcr.org/housing/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "First stop for Kitsap County residents who are homeless or at risk of becoming homeless: a navigator checks eligibility and refers you to emergency shelter, rent and deposit help, or landlords. Help depends on what is available.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rent_utility_help",
+     "quote": "HSC can connect individuals to housing resources throughout the county, including emergency shelter, rental & deposit assistance, and/or landlord referral.",
+     "url": "https://www.kcr.org/housing/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:36+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Kitsap+Housing+Solutions+Center+%28Kitsap+Community+Resources%29+Bremerton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Kitsap+Housing+Solutions+Center+%28Kitsap+Community+Resources%29&find_loc=Bremerton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Kitsap+Housing+Solutions+Center+%28Kitsap+Community+Resources%29%22+Bremerton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.kcr.org/housing/",
+  "source_publisher": "Kitsap Community Resources",
+  "source_record_id": null,
+  "source_url": "https://www.kcr.org/housing/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from kcr.org"
+ },
+ {
+  "id": "curated:0c0100e1373a",
+  "name": "Opportunity Council Homeless Prevention line (rent help screening)",
+  "org": "Opportunity Council",
+  "sector": "nonprofit",
+  "service_tags": [
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Whatcom",
+  "county_inferred": false,
+  "service_area": [
+   "Whatcom"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 746-3826",
+  "url": "https://www.oppco.org/basic-needs/housing/help-with-rent/",
+  "languages": [],
+  "hours": "Monday-Thursday 8 am-noon",
+  "eligibility_notes": "Screening for rental assistance and problem-solving help for households worried about losing housing. As of December 1, 2026 the rental assistance interest list is full and reopens in February 2027; the screening line still helps. Monday-Thursday 8 am-noon.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rent_utility_help",
+     "quote": "Our Homeless Prevention Specialist can screen for available rental assistance programs",
+     "url": "https://www.oppco.org/basic-needs/housing/help-with-rent/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:37+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Thursday 8 am-noon",
+     "quote": "Monday - Thursday from 8:00am-12:00pm",
+     "url": "https://www.oppco.org/basic-needs/housing/help-with-rent/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:40+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Opportunity+Council+Homeless+Prevention+line+%28rent+help+screening%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Opportunity+Council+Homeless+Prevention+line+%28rent+help+screening%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Opportunity+Council+Homeless+Prevention+line+%28rent+help+screening%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.oppco.org/basic-needs/housing/help-with-rent/",
+  "source_publisher": "Opportunity Council",
+  "source_record_id": null,
+  "source_url": "https://www.oppco.org/basic-needs/housing/help-with-rent/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from oppco.org"
+ },
+ {
+  "id": "curated:a1ca1145f6fd",
+  "name": "City of Olympia Helping Neighbors utility voucher (Community Action Council)",
+  "org": "Community Action Council of Lewis, Mason, and Thurston Counties",
+  "sector": "nonprofit",
+  "service_tags": [
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Olympia",
+  "state": "WA",
+  "zip": null,
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 438-1100",
+  "url": "https://caclmt.org/utility-assistance/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "A $150 voucher once a year toward City of Olympia utility bills, for Olympia residents and utility customers with a past-due notice who meet the city income limits. Call to schedule a phone appointment; first come, first served.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rent_utility_help",
+     "quote": "Eligible customers can now receive a $150 voucher once per calendar year, to be used to pay for City of Olympia utility services.",
+     "url": "https://caclmt.org/utility-assistance/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:40+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=City+of+Olympia+Helping+Neighbors+utility+voucher+%28Community+Action+Council%29+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=City+of+Olympia+Helping+Neighbors+utility+voucher+%28Community+Action+Council%29&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22City+of+Olympia+Helping+Neighbors+utility+voucher+%28Community+Action+Council%29%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://caclmt.org/utility-assistance/",
+  "source_publisher": "Community Action Council of Lewis, Mason, and Thurston Counties",
+  "source_record_id": null,
+  "source_url": "https://caclmt.org/utility-assistance/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from caclmt.org"
+ },
+ {
+  "id": "curated:1ace497f2fa6",
+  "name": "Intercity Transit zero-fare buses (Thurston County)",
+  "org": "Intercity Transit",
+  "sector": "government",
+  "service_tags": [
+   "rides_general"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.intercitytransit.com/plan-your-trip/zero-fare",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Intercity Transit does not collect fares on its fixed-route buses and Dial-A-Lift in Thurston County (zero-fare program through at least January 1, 2028).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rides_general",
+     "quote": "Intercity Transit will suspend fare collections as authorized under Resolution 03-2019 on fixed-route and Dial-A-Lift",
+     "url": "https://www.intercitytransit.com/plan-your-trip/zero-fare",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:42+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Intercity Transit will not collect fares from passengers for some of its services.",
+     "url": "https://www.intercitytransit.com/plan-your-trip/zero-fare",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:43+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Intercity+Transit+zero-fare+buses+%28Thurston+County%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Intercity+Transit+zero-fare+buses+%28Thurston+County%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Intercity+Transit+zero-fare+buses+%28Thurston+County%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.intercitytransit.com/plan-your-trip/zero-fare",
+  "source_publisher": "Intercity Transit",
+  "source_record_id": null,
+  "source_url": "https://www.intercitytransit.com/plan-your-trip/zero-fare",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from intercitytransit.com"
+ },
+ {
+  "id": "curated:b05eef38a866",
+  "name": "ORCA LIFT reduced fare (Pierce Transit)",
+  "org": "Pierce Transit",
+  "sector": "government",
+  "service_tags": [
+   "transit_fare_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 756-5437",
+  "url": "https://piercetransit.org/orca",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Reduced adult transit fare for people with income at or below 200% of the federal poverty level, good on Pierce Transit, Sound Transit, King County Metro and Kitsap Transit. The first card is free. Apply at an enrollment location, online, or by calling CHAP.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "transit_fare_help",
+     "quote": "ORCA LIFT is a reduced adult fare program",
+     "url": "https://piercetransit.org/orca",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:43+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Initial ORCA LIFT card is free",
+     "url": "https://piercetransit.org/orca",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:44+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=ORCA+LIFT+reduced+fare+%28Pierce+Transit%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=ORCA+LIFT+reduced+fare+%28Pierce+Transit%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22ORCA+LIFT+reduced+fare+%28Pierce+Transit%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://piercetransit.org/orca",
+  "source_publisher": "Pierce Transit",
+  "source_record_id": null,
+  "source_url": "https://piercetransit.org/orca",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from piercetransit.org"
+ },
+ {
+  "id": "curated:3955764ddee4",
+  "name": "Community Health Care dental clinics (Pierce County)",
+  "org": "Community Health Care",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 722-2151",
+  "url": "https://www.commhealth.org/services/dental/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Dental care for children and adults, including expectant mothers (ABCD-certified dentists). Apple Health accepted; sliding fee for people without insurance. No one is turned away due to inability to pay. Call for the nearest clinic.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Our dental clinics provide preventive and restorative services for all ages, children and adults.",
+     "url": "https://www.commhealth.org/services/dental/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:44+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "Patients who are uninsured or are under-insured will be billed on a sliding-fee scale.",
+     "url": "https://www.commhealth.org/services/dental/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:45+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Health+Care+dental+clinics+%28Pierce+County%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Health+Care+dental+clinics+%28Pierce+County%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Health+Care+dental+clinics+%28Pierce+County%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.commhealth.org/services/dental/",
+  "source_publisher": "Community Health Care",
+  "source_record_id": null,
+  "source_url": "https://www.commhealth.org/services/dental/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from commhealth.org"
+ },
+ {
+  "id": "curated:94d28e633e82",
+  "name": "Community Health Center of Snohomish County dental clinics (walk-in for dental emergencies)",
+  "org": "Community Health Center of Snohomish County",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 789-3789",
+  "url": "https://www.chcsno.org/services/dental-care/",
+  "languages": [],
+  "hours": "Walk-ins Monday-Saturday 7 am-2 pm",
+  "eligibility_notes": "Dental care for children and adults. Dental clinics take walk-ins for dental emergencies (pain, swelling) 7 am-2 pm, Monday-Saturday. Apple Health accepted; sliding fee for people without insurance. Not for L&I claims.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "CHC pediatric and adult dental services include, but are not limited to:",
+     "url": "https://www.chcsno.org/services/dental-care/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:45+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Walk-ins Monday-Saturday 7 am-2 pm",
+     "quote": "Our dental clinics accept walk-ins between 7am and 2pm, Monday-Saturday.",
+     "url": "https://www.chcsno.org/services/dental-care/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Health+Center+of+Snohomish+County+dental+clinics+%28walk-in+for+dental+emergencies%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Health+Center+of+Snohomish+County+dental+clinics+%28walk-in+for+dental+emergencies%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Health+Center+of+Snohomish+County+dental+clinics+%28walk-in+for+dental+emergencies%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.chcsno.org/services/dental-care/",
+  "source_publisher": "Community Health Center of Snohomish County",
+  "source_record_id": null,
+  "source_url": "https://www.chcsno.org/services/dental-care/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chcsno.org"
+ },
+ {
+  "id": "curated:ad2579e7770d",
+  "name": "CHAS Health dental - Cheney Health Center",
+  "org": "CHAS Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "1720 2nd St.",
+  "city": "Cheney",
+  "state": "WA",
+  "zip": "99004",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 444-8200",
+  "url": "https://chas.org/get-care/dental/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "CHAS Health dental: exams, cleanings, fillings, extractions and emergency care for children and adults; dental care is safe during pregnancy. Medicaid accepted; sliding fee for uninsured patients who qualify.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Dental services are offered at the following locations:",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:49+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "For uninsured patients, a sliding fee scale is offered for those who qualify.",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CHAS+Health+dental+-+Cheney+Health+Center+Cheney+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CHAS+Health+dental+-+Cheney+Health+Center&find_loc=Cheney%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CHAS+Health+dental+-+Cheney+Health+Center%22+Cheney"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://chas.org/get-care/dental/",
+  "source_publisher": "CHAS Health",
+  "source_record_id": null,
+  "source_url": "https://chas.org/get-care/dental/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chas.org"
+ },
+ {
+  "id": "curated:59eddff8729e",
+  "name": "CHAS Health dental - Denny Murphy Clinic",
+  "org": "CHAS Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "1001 W. 2nd Ave.",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99201",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 444-8200",
+  "url": "https://chas.org/get-care/dental/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "CHAS Health dental: exams, cleanings, fillings, extractions and emergency care for children and adults; dental care is safe during pregnancy. Medicaid accepted; sliding fee for uninsured patients who qualify.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Dental services are offered at the following locations:",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "For uninsured patients, a sliding fee scale is offered for those who qualify.",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CHAS+Health+dental+-+Denny+Murphy+Clinic+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CHAS+Health+dental+-+Denny+Murphy+Clinic&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CHAS+Health+dental+-+Denny+Murphy+Clinic%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://chas.org/get-care/dental/",
+  "source_publisher": "CHAS Health",
+  "source_record_id": null,
+  "source_url": "https://chas.org/get-care/dental/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chas.org"
+ },
+ {
+  "id": "curated:b79b94e02dad",
+  "name": "CHAS Health dental - East Central Dental",
+  "org": "CHAS Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "2211 E. Hartson Ave.",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99202",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 444-8200",
+  "url": "https://chas.org/get-care/dental/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "CHAS Health dental: exams, cleanings, fillings, extractions and emergency care for children and adults; dental care is safe during pregnancy. Medicaid accepted; sliding fee for uninsured patients who qualify.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Dental services are offered at the following locations:",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "For uninsured patients, a sliding fee scale is offered for those who qualify.",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CHAS+Health+dental+-+East+Central+Dental+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CHAS+Health+dental+-+East+Central+Dental&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CHAS+Health+dental+-+East+Central+Dental%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://chas.org/get-care/dental/",
+  "source_publisher": "CHAS Health",
+  "source_record_id": null,
+  "source_url": "https://chas.org/get-care/dental/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chas.org"
+ },
+ {
+  "id": "curated:37f332e2bdc0",
+  "name": "CHAS Health dental - East Mission Dental Clinic",
+  "org": "CHAS Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "1502 N. Vercler Rd.",
+  "city": "Spokane Valley",
+  "state": "WA",
+  "zip": "99216",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 444-8200",
+  "url": "https://chas.org/get-care/dental/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "CHAS Health dental: exams, cleanings, fillings, extractions and emergency care for children and adults; dental care is safe during pregnancy. Medicaid accepted; sliding fee for uninsured patients who qualify.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Dental services are offered at the following locations:",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "For uninsured patients, a sliding fee scale is offered for those who qualify.",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CHAS+Health+dental+-+East+Mission+Dental+Clinic+Spokane+Valley+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CHAS+Health+dental+-+East+Mission+Dental+Clinic&find_loc=Spokane+Valley%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CHAS+Health+dental+-+East+Mission+Dental+Clinic%22+Spokane+Valley"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://chas.org/get-care/dental/",
+  "source_publisher": "CHAS Health",
+  "source_record_id": null,
+  "source_url": "https://chas.org/get-care/dental/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chas.org"
+ },
+ {
+  "id": "curated:246568b69a13",
+  "name": "CHAS Health dental - Family Dental",
+  "org": "CHAS Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "203 E. Dalke Ave.",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99208",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 444-8200",
+  "url": "https://chas.org/get-care/dental/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "CHAS Health dental: exams, cleanings, fillings, extractions and emergency care for children and adults; dental care is safe during pregnancy. Medicaid accepted; sliding fee for uninsured patients who qualify.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Dental services are offered at the following locations:",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "For uninsured patients, a sliding fee scale is offered for those who qualify.",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CHAS+Health+dental+-+Family+Dental+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CHAS+Health+dental+-+Family+Dental&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CHAS+Health+dental+-+Family+Dental%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://chas.org/get-care/dental/",
+  "source_publisher": "CHAS Health",
+  "source_record_id": null,
+  "source_url": "https://chas.org/get-care/dental/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chas.org"
+ },
+ {
+  "id": "curated:3e99442d3e0f",
+  "name": "CHAS Health dental - Iron Bridge Health Center",
+  "org": "CHAS Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "731 N. Iron Bridge Way",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99202",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 444-8200",
+  "url": "https://chas.org/get-care/dental/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "CHAS Health dental: exams, cleanings, fillings, extractions and emergency care for children and adults; dental care is safe during pregnancy. Medicaid accepted; sliding fee for uninsured patients who qualify.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Dental services are offered at the following locations:",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "For uninsured patients, a sliding fee scale is offered for those who qualify.",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CHAS+Health+dental+-+Iron+Bridge+Health+Center+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CHAS+Health+dental+-+Iron+Bridge+Health+Center&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CHAS+Health+dental+-+Iron+Bridge+Health+Center%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://chas.org/get-care/dental/",
+  "source_publisher": "CHAS Health",
+  "source_record_id": null,
+  "source_url": "https://chas.org/get-care/dental/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chas.org"
+ },
+ {
+  "id": "curated:81724d1df307",
+  "name": "CHAS Health dental - Maple Street Clinic",
+  "org": "CHAS Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "3919 N. Maple St.",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99205",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 444-8200",
+  "url": "https://chas.org/get-care/dental/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "CHAS Health dental: exams, cleanings, fillings, extractions and emergency care for children and adults; dental care is safe during pregnancy. Medicaid accepted; sliding fee for uninsured patients who qualify.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Dental services are offered at the following locations:",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "For uninsured patients, a sliding fee scale is offered for those who qualify.",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CHAS+Health+dental+-+Maple+Street+Clinic+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CHAS+Health+dental+-+Maple+Street+Clinic&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CHAS+Health+dental+-+Maple+Street+Clinic%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://chas.org/get-care/dental/",
+  "source_publisher": "CHAS Health",
+  "source_record_id": null,
+  "source_url": "https://chas.org/get-care/dental/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chas.org"
+ },
+ {
+  "id": "curated:733f3837a0b9",
+  "name": "CHAS Health dental - North County Clinic",
+  "org": "CHAS Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "401 S. Main St.",
+  "city": "Deer Park",
+  "state": "WA",
+  "zip": "99006",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 444-8200",
+  "url": "https://chas.org/get-care/dental/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "CHAS Health dental: exams, cleanings, fillings, extractions and emergency care for children and adults; dental care is safe during pregnancy. Medicaid accepted; sliding fee for uninsured patients who qualify.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Dental services are offered at the following locations:",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "For uninsured patients, a sliding fee scale is offered for those who qualify.",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CHAS+Health+dental+-+North+County+Clinic+Deer+Park+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CHAS+Health+dental+-+North+County+Clinic&find_loc=Deer+Park%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CHAS+Health+dental+-+North+County+Clinic%22+Deer+Park"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://chas.org/get-care/dental/",
+  "source_publisher": "CHAS Health",
+  "source_record_id": null,
+  "source_url": "https://chas.org/get-care/dental/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chas.org"
+ },
+ {
+  "id": "curated:b22f172baca4",
+  "name": "CHAS Health dental - Lewis & Clark Dental",
+  "org": "CHAS Health",
+  "sector": "nonprofit",
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "844 6th St.",
+  "city": "Clarkston",
+  "state": "WA",
+  "zip": "99403",
+  "county": "Asotin",
+  "county_inferred": false,
+  "service_area": [
+   "Asotin"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(208) 848-8300",
+  "url": "https://chas.org/get-care/dental/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "CHAS Health dental: exams, cleanings, fillings, extractions and emergency care for children and adults; dental care is safe during pregnancy. Medicaid accepted; sliding fee for uninsured patients who qualify.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "Dental services are offered at the following locations:",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "For uninsured patients, a sliding fee scale is offered for those who qualify.",
+     "url": "https://chas.org/get-care/dental/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:43:51+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=CHAS+Health+dental+-+Lewis+%26+Clark+Dental+Clarkston+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=CHAS+Health+dental+-+Lewis+%26+Clark+Dental&find_loc=Clarkston%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22CHAS+Health+dental+-+Lewis+%26+Clark+Dental%22+Clarkston"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://chas.org/get-care/dental/",
+  "source_publisher": "CHAS Health",
+  "source_record_id": null,
+  "source_url": "https://chas.org/get-care/dental/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chas.org"
  }
 ]

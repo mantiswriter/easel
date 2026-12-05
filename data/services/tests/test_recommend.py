@@ -306,6 +306,14 @@ class TestRecommend(unittest.TestCase):
         self.assertNotEqual(rc.evaluate_site(fw, dict(p, zip="98003"), {}, {"food"}, set())[0], "skip")
         self.assertNotEqual(rc.evaluate_site(fw, dict(p, zip=""), {}, {"food"}, set())[0], "skip")  # no ZIP never excludes
 
+    def test_rent_help_not_for_utilities_only(self):
+        ep = site("ep", ["rent_utility_help"], eligibility_notes="Past-due rent for renters facing eviction. Not for utilities only.")
+        self.assertTrue(rc.stated_restrictions(ep)["no_utilities"])
+        p = persona(help_wanted="utilities")
+        self.assertEqual(rc.evaluate_site(ep, p, {}, {"utilities"}, set())[0], "skip")
+        kind, info = rc.evaluate_site(ep, persona(help_wanted="money"), {}, {"money"}, set())
+        self.assertEqual((kind, info["met"]), ("candidate", ["money"]))
+
     def test_stated_area_and_dental_only(self):
         king_only = site("king_only", ["diaper_bank"], lat=47.58, lon=-122.40, service_area=["King"])
         dental = site("Kids Dental Clinic", ["health_center", "primary_care"], lat=47.61, lon=-122.33, county="Kitsap", zip="98312")
