@@ -7,8 +7,8 @@ Excluded programs list the engine's rule ids (see `evals/persona_experiment/v3/S
 
 Asked for: childcare, emotional support, phone internet, pregnancy and parenting support. Screening suggests: nothing more.
 
-1. **Child Academy Child Care Center LLC** (0.0 km (same ZIP area)). Why: you asked for help with childcare; not eligible for working connections child care; may cost money. Contact: https://www.findchildcarewa.org/. Source: [DCYF Licensed Childcare Center and School Age Program Providers](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000)
-2. **Parent Trust Family Help Line** (by phone). Why: you asked for help with pregnancy and parenting support. Contact: (800) 932-4673. Source: [Hand-checked entry from https://parenttrust.org/](https://parenttrust.org/)
+1. **Families of Color Seattle (FOCS) parent groups** (13.5 km (approximate (site has no map point))). Why: you asked for help with emotional support, pregnancy and parenting support. Contact: https://www.focseattle.org/. Source: [Hand-checked entry from https://www.focseattle.org/](https://www.focseattle.org/)
+2. **Child Academy Child Care Center LLC** (0.0 km (same ZIP area)). Why: you asked for help with childcare; not eligible for working connections child care; may cost money. Contact: https://www.findchildcarewa.org/. Source: [DCYF Licensed Childcare Center and School Age Program Providers](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000)
 3. **Perinatal Support Washington Warm Line** (by phone). Why: you asked for help with emotional support. Contact: (888) 404-7763. Source: [Hand-checked entry from https://perinatalsupport.org/](https://perinatalsupport.org/)
 
 Not covered by these 3: phone internet (no site they qualify for in our data: phone internet).
@@ -16,8 +16,8 @@ Not covered by these 3: phone internet (no site they qualify for in our data: ph
 Clearly not eligible (sites hidden):
 
 - early head start: Income $8190 > 130% FPL $2960. Rules: dcyf-head-start. 25 nearby sites hidden.
+- lifeline: Income over 135% FPL and no qualifying program. Rules: cfr-47-54-409. 1 nearby sites hidden.
 - first steps: Requires Apple Health (parent or infant). Rules: hca-mss-icm-bg-2026-01, wac-182-505-0115.
-- lifeline: Income over 135% FPL and no qualifying program. Rules: cfr-47-54-409.
 - nurse family partnership: Enrolls first-time pregnant people by 28 weeks. Rules: changent-nfp.
 - working connections child care: Income $8190 > 60% SMI $6166 for family of 3. Rules: dcyf-wccc, dcyf-wccc-copay-2026.
 
@@ -26,7 +26,7 @@ Clearly not eligible (sites hidden):
 Asked for: childcare, food. Screening suggests: safety.
 
 1. **Bezos Academy** (0.0 km (same ZIP area)). Why: you asked for help with childcare; not eligible for working connections child care; may cost money. Contact: https://www.findchildcarewa.org/. Source: [DCYF Licensed Childcare Center and School Age Program Providers](https://data.wa.gov/resource/was8-3ni8.json?%24limit=50000)
-2. **Global Solidarity Network Seattle** (27.8 km (approximate (site has no map point))). Why: you asked for help with food; free. Contact: https://gsnseattle.org/. Source: [Hand-checked entry from https://gsnseattle.org/](https://gsnseattle.org/)
+2. **Global Solidarity Network Seattle** (27.9 km (approximate (site has no map point))). Why: you asked for help with food; free. Contact: https://gsnseattle.org/. Source: [Hand-checked entry from https://gsnseattle.org/](https://gsnseattle.org/)
 3. **Help Me Grow Washington Hotline** (by phone). Why: you qualify for help with child health, health coverage; staff speak Spanish; free. Contact: (800) 322-2588. Source: [Hand-checked entry from https://helpmegrowwa.org/hotline](https://helpmegrowwa.org/hotline)
 
 Not covered by these 3: safety.

@@ -246,7 +246,8 @@ def recommend(p, services, places, top_n=3):
         if kind != "candidate":
             continue
         met = set(info["met"])
-        score = 100 * bool(met & asked) + 60 * bool(met & screened) + 30 * bool(met & implied and not met & (asked | screened)) + info["elig"]
+        need_pts = 100 * bool(met & asked) + 60 * bool(met & screened) + 30 * bool(met & implied and not met & (asked | screened))
+        score = need_pts + info["elig"]
         why = []
         dist, prec = None, None
         if remote(s):
@@ -271,7 +272,7 @@ def recommend(p, services, places, top_n=3):
             score += 5
             why.append("free" if s["cost"] == "free" else "sliding fee")
         score += (s.get("burden_score") or 0) / 10
-        cands.append({"s": s, "score": round(score, 1), "met": info["met"], "elig_label": info["elig_label"],
+        cands.append({"s": s, "score": round(score, 1), "other": round(score - need_pts, 1), "met": info["met"], "elig_label": info["elig_label"],
                       "statuses": info["statuses"], "screened": screened, "km": dist, "km_precision": prec, "why": why})
     cands.sort(key=lambda c: (-c["score"], c["km"] if c["km"] is not None else 999, c["s"]["name"]))
     # Pick top N spread across needs and kinds of place.
@@ -279,8 +280,15 @@ def recommend(p, services, places, top_n=3):
     pool = list(cands)
     while pool and len(top) < top_n:
         def eff(c):
+            # Marginal value: each asked need this pick would newly cover is worth 100, each screened need 60.
+            # So a pick that covers two uncovered asked needs beats one that repeats a covered need.
             fresh = set(c["met"]) - covered
-            return c["score"] - (100 if not fresh else 0) - (50 if _kind(c["s"]) in kinds else 0)
+            gain = 100 * len(fresh & asked) + 60 * len(fresh & screened)
+            if not gain and set(c["met"]) & asked:
+                gain = 50  # a second option for something they asked for beats an unasked need
+            if not gain and fresh & implied:
+                gain = 30
+            return gain + c["other"] - (50 if _kind(c["s"]) in kinds else 0)
         best = max(pool, key=lambda c: (eff(c), -pool.index(c)))
         top.append(best)
         covered |= set(best["met"])
