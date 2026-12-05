@@ -86,6 +86,8 @@ SENSITIVE_TAGS = {"domestic_violence", "sexual_assault"}
 # A site that only helps people apply or points them elsewhere meets a need indirectly.
 INDIRECT_RELATIONS = {"enrollment_help", "refers"}
 INDIRECT_TAGS = {"resource_navigation"}
+# A mutual aid group's rent or utility help is small and depends on donations: count it as indirect.
+MUTUAL_AID_INDIRECT_TAGS = {"rent_utility_help"}
 # Treatment programs are suggested only when the person's answers mention substance use.
 SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program"}
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
@@ -183,6 +185,8 @@ _VETERAN = re.compile(r"\bveterans?\b", re.I)
 _AGE_RANGE = re.compile(r"(?:ages?|between|adults?)\s*(\d+(?:\.\d+)?)\s*(?:-|to|and)\s*(\d+)", re.I)
 _TO_AGE = re.compile(r"\bto age (\d+)", re.I)
 _NO_KIDS = re.compile(r"non-parenting|(?<!with or )without children", re.I)
+# School-based health centers (named for a school or "SBHC") mainly serve that school's students.
+_SCHOOL_BASED = re.compile(r"\b(school[- ]based|SBHC|(elementary|middle|junior high|high|secondary) school|school district)\b", re.I)
 _HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
 
 
@@ -199,6 +203,8 @@ def stated_restrictions(s):
         r["no_children"] = True
     if _VETERAN.search(s.get("name") or ""):
         r["veterans"] = True
+    if _SCHOOL_BASED.search(s.get("name") or "") or (s.get("attributes") or {}).get("location_setting") == "Co-located with School":
+        r["school_based"] = True
     if _HEN_ONLY.search(t):
         r["hen_only"] = True  # Housing and Essential Needs referral required (DSHS incapacity criteria)
     return r
@@ -219,6 +225,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         return "skip", f"for ages {lim['age'][0]:g} to {lim['age'][1]:g}"
     if lim.get("no_children") and is_parent(p):
         return "skip", "for people without children"
+    if lim.get("school_based"):  # we don't know which school the children attend
+        return "skip", "school-based clinic, mainly for its own students"
     if lim.get("hen_only") and p.get("hen_referral") not in ("yes", True):
         return "skip", "Housing and Essential Needs clients only"
     tags = set(s["service_tags"])
@@ -263,7 +271,7 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
     relation = {pid: rel for pid, rel in linked}
     direct = []
     for n in met:
-        via_tag = NEED_TAGS.get(n, set()) & (tags - INDIRECT_TAGS)
+        via_tag = NEED_TAGS.get(n, set()) & (tags - INDIRECT_TAGS - (MUTUAL_AID_INDIRECT_TAGS if "mutual_aid" in tags else set()))
         via_prog = any(pid in NEED_PROGRAMS[n] and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"}
                        and relation.get(pid, "delivers") not in INDIRECT_RELATIONS for pid in statuses)
         if via_tag or via_prog:
@@ -338,13 +346,12 @@ def recommend(p, services, places, top_n=3):
             # So a pick that covers two uncovered asked needs beats one that repeats a covered need.
             # A site that meets a need directly is worth full points; a hotline or navigator that only helps
             # people apply is worth 40%, so it takes a slot only when no direct site covers that need.
-            # A direct site still gains (at 60%) on a need a hotline already covered only indirectly.
+            # A site that meets directly a need a hotline covered only indirectly still gains 70% of the points.
             d = set(c["direct"])
-            fd_new = (d - cov_any)
-            fd_up = (d & cov_any) - cov_direct
+            fd = d - cov_any
+            fu = (d & cov_any) - cov_direct
             fi = set(c["met"]) - d - cov_any
-            gain = (100 * len(fd_new & asked) + 60 * len(fd_new & screened)
-                    + 60 * len(fd_up & asked) + 36 * len(fd_up & screened)
+            gain = (100 * len(fd & asked) + 60 * len(fd & screened) + 70 * len(fu & asked) + 42 * len(fu & screened)
                     + 40 * len(fi & asked) + 24 * len(fi & screened))
             if not gain and d & asked:
                 gain = 50  # a second direct option for something they asked for beats an unasked need
