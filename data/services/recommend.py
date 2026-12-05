@@ -113,7 +113,7 @@ NOT_SCREENED_TAGS = {"aian_head_start": "Tribal Head Start: eligibility set by t
 STATUS_POINTS = {"eligible_now": 30, "likely_fit": 15, "eligible_later": 10, "needs_review": 5, "missing_info": 5}
 GOOD = {"eligible_now", "likely_fit", "eligible_later"}
 TRAVEL_KM = {"none": 5, "public_transit": 15, "rideshare": 20, "car": 40, "": 15}
-LANG_ALIASES = {"Chinese": {"Chinese", "Mandarin", "Cantonese"}}
+LANG_ALIASES = {"Chinese": {"Chinese", "Mandarin", "Cantonese"}, "Sign language": {"Sign language", "ASL"}}
 
 
 def lst(v):
@@ -293,7 +293,9 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
             # The person's own answer, or a depression/anxiety screen for mental health groups (NAMI)
             if "perinatal_mental_health" in lst(p.get("risk_factors")):
                 mine = mine | {"mental_health"}
-            if not dis & mine and not (attrs.get("serves_families") and p.get("child_special_health_needs") == "yes"):
+            # A sign-language user is served by a Deaf center whose staff sign, whether or not they named a disability.
+            signs = set(s.get("languages") or []) & LANG_ALIASES.get(p.get("language") or "", set())
+            if not dis & mine and not signs and not (attrs.get("serves_families") and p.get("child_special_health_needs") == "yes"):
                 return "skip", "for people with " + "; ".join(attrs.get("disabilities_served") or [])
     if lim.get("lgbtq_only") and p.get("lgbtq_affirming") != "required":
         return "skip", "for LGBTQIA+ people (offered when the person asks for LGBTQ+ affirming care)"
@@ -462,7 +464,10 @@ def recommend(p, services, places, top_n=3):
             loc, prec = places.of_site(s)
             if home and loc:
                 dist = round(km(home, loc), 1)
-                score += 30 * max(0.0, 1 - dist / limit) if dist <= limit else -40
+                if dist <= limit:
+                    score += 30 * max(0.0, 1 - dist / limit)
+                elif not (p.get("county") in s["service_area"] and {"phone", "virtual"} & set(s["modality"])):
+                    score -= 40  # too far to go; a regional office that names this county and answers by phone is not
             # unknown location: no distance points, no penalty
         langs = set(s["languages"])
         if lang not in ("English", "", "declined") and langs & LANG_ALIASES.get(lang, {lang}):
@@ -480,6 +485,8 @@ def recommend(p, services, places, top_n=3):
         if want_dis and sdis & want_dis:  # a preference, like community: ranks only
             score += 25
             why.append("serves people with your disability (" + "; ".join(DISABILITIES[d].lower() for d in sorted(sdis & want_dis)) + ")")
+        if "perinatal_mental_health" in s["service_tags"] and "emotional_support" in (asked | screened) and p.get("pregnancy_status") in ("pregnant", "postpartum"):
+            score += 10  # a perinatal mood service before a general mental health group
         how = {CONTACT_MODALITY[x] for x in lst(p.get("contact_preference")) if x in CONTACT_MODALITY}
         if how & set(s["modality"]):  # optional `contact_preference`: ranks only
             score += 10
