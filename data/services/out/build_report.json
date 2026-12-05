@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T05:10:00+00:00",
- "total_records": 4251,
+ "built_at": "2026-12-05T05:13:43+00:00",
+ "total_records": 4280,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -111,6 +111,15 @@
    "warnings": 17
   },
   {
+   "id": "wscap_caa",
+   "status": "PASS",
+   "build_status": "ok",
+   "normalized": 29,
+   "kept": 29,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
    "id": "planned_parenthood_wa",
    "status": "PENDING (blocked)",
    "build_status": "no raw data",
@@ -203,9 +212,9 @@
   "pregnant_postpartum_program": 228,
   "wic_clinic": 207,
   "parenting_support": 203,
+  "resource_navigation": 200,
   "prenatal_care": 196,
   "head_start": 174,
-  "resource_navigation": 171,
   "midwife": 128,
   "early_head_start": 106,
   "coordinated_entry": 96,

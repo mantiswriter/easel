@@ -209,6 +209,16 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertTrue(all({"program_id": "nurse_family_partnership", "relation": "delivers"} in r["programs"]
                             for r in nfp))
 
+    def test_wscap_caa(self):
+        caa = {r["name"]: r for r in self.ids("wscap_caa")}
+        self.assertNotIn("Seattle Conservation Corps (City of Seattle)", caa)
+        bf = caa["Benton-Franklin Community Action Connections (BFCAC)"]
+        self.assertEqual((bf["phone"], bf["service_area"], bf["county"]), ("(509) 545-4042", ["Benton", "Franklin"], None))
+        self.assertEqual(caa["Hopelink"]["service_area"], ["King"])
+        asotin = caa["Community Action Partnership (serving Asotin County)"]
+        self.assertIsNone(asotin["county"])
+        self.assertIn("Idaho", asotin["eligibility_notes"])
+
     def test_efap_leads(self):
         efap = {r["name"]: r for r in self.ids("wsda_efap_leads")}
         bmac = efap["Blue Mountain Action Council"]

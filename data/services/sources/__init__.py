@@ -13,6 +13,7 @@ ORDER = [
     "hca_first_steps_mss",
     "dcyf_strengthening_families",
     "wsda_efap_leads",
+    "wscap_caa",
     "planned_parenthood_wa",
     "seattle_food_committee",
     "commerce_liheap",
