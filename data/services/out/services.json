@@ -532927,222 +532927,6 @@
   "license": "Facts from piercecountywa.gov"
  },
  {
-  "id": "curated:93632306b981",
-  "name": "Housing Solutions Center Housing Hotline (formerly Council for the Homeless, Clark County)",
-  "org": "Housing Solutions Center",
-  "sector": "nonprofit",
-  "service_tags": [
-   "emergency_shelter",
-   "rent_utility_help"
-  ],
-  "programs": [],
-  "address": null,
-  "city": null,
-  "state": "WA",
-  "zip": null,
-  "county": "Clark",
-  "county_inferred": false,
-  "service_area": [
-   "Clark"
-  ],
-  "lat": null,
-  "lon": null,
-  "phone": "(360) 695-9677",
-  "url": "https://hsc-swwa.org/find-help/",
-  "languages": [],
-  "hours": "Monday-Friday 9 am-8 pm; weekends and holidays 11 am-5 pm",
-  "eligibility_notes": "Phone line for anyone in Clark County who needs emergency shelter or housing assistance; staff help you find shelter and other housing options. Help is limited.",
-  "attributes": {},
-  "modality": [
-   "phone"
-  ],
-  "fit_tags": [],
-  "culturally_specific_for": [],
-  "access_mode": null,
-  "cost": "free",
-  "id_required": null,
-  "transit_access": null,
-  "waitlist_status": null,
-  "accepts_apple_health": null,
-  "access_basis": "Read on the row's source_url page",
-  "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {
-   "service_tags": [
-    {
-     "value": "emergency_shelter",
-     "quote": "If you need emergency shelter or housing assistance, call the Housing Hotline.",
-     "url": "https://hsc-swwa.org/find-help/",
-     "confidence": "high",
-     "needs_human_review": false,
-     "checked_at": "2026-12-05T20:43:33+00:00"
-    }
-   ],
-   "hours": [
-    {
-     "value": "Monday-Friday 9 am-8 pm; weekends and holidays 11 am-5 pm",
-     "quote": "Monday - Friday: 9 AM - 8 PM",
-     "url": "https://hsc-swwa.org/find-help/",
-     "confidence": "high",
-     "needs_human_review": false,
-     "checked_at": "2026-12-05T20:43:36+00:00"
-    }
-   ]
-  },
-  "access_badges": [
-   "Free or sliding fee",
-   "Evening or weekend hours",
-   "Can start by phone"
-  ],
-  "burden_score": 43,
-  "burden_inputs": {
-   "walk_in": {
-    "value": "unknown",
-    "based_on": "access_mode"
-   },
-   "no_id": {
-    "value": "unknown",
-    "based_on": "id_required"
-   },
-   "free_or_sliding": {
-    "value": "yes",
-    "based_on": "cost"
-   },
-   "near_transit": {
-    "value": "unknown",
-    "based_on": "transit_access"
-   },
-   "evening_weekend": {
-    "value": "yes",
-    "based_on": "hours"
-   },
-   "no_waitlist": {
-    "value": "unknown",
-    "based_on": "waitlist_status"
-   },
-   "phone_option": {
-    "value": "yes",
-    "based_on": "modality"
-   }
-  },
-  "review_links": {
-   "google_maps": "https://www.google.com/maps/search/?api=1&query=Housing+Solutions+Center+Housing+Hotline+%28formerly+Council+for+the+Homeless%2C+Clark+County%29+WA",
-   "yelp": "https://www.yelp.com/search?find_desc=Housing+Solutions+Center+Housing+Hotline+%28formerly+Council+for+the+Homeless%2C+Clark+County%29&find_loc=WA",
-   "reddit": "https://www.reddit.com/search/?q=%22Housing+Solutions+Center+Housing+Hotline+%28formerly+Council+for+the+Homeless%2C+Clark+County%29%22"
-  },
-  "community_feedback": null,
-  "source_id": "curated",
-  "source_name": "Hand-checked entry from https://hsc-swwa.org/find-help/",
-  "source_publisher": "Housing Solutions Center",
-  "source_record_id": null,
-  "source_url": "https://hsc-swwa.org/find-help/",
-  "retrieved_at": "2026-12-05",
-  "source_updated_at": null,
-  "license": "Facts from hsc-swwa.org"
- },
- {
-  "id": "curated:07b49ada5477",
-  "name": "Kitsap Housing Solutions Center (Kitsap Community Resources)",
-  "org": "Kitsap Community Resources",
-  "sector": "nonprofit",
-  "service_tags": [
-   "emergency_shelter",
-   "rent_utility_help"
-  ],
-  "programs": [],
-  "address": "1201 Park Avenue",
-  "city": "Bremerton",
-  "state": "WA",
-  "zip": "98337",
-  "county": "Kitsap",
-  "county_inferred": false,
-  "service_area": [
-   "Kitsap"
-  ],
-  "lat": null,
-  "lon": null,
-  "phone": "(360) 473-2056",
-  "url": "https://www.kcr.org/housing/",
-  "languages": [],
-  "hours": null,
-  "eligibility_notes": "First stop for Kitsap County residents who are homeless or at risk of becoming homeless: a navigator checks eligibility and refers you to emergency shelter, rent and deposit help, or landlords. Help depends on what is available.",
-  "attributes": {},
-  "modality": [
-   "in_person"
-  ],
-  "fit_tags": [],
-  "culturally_specific_for": [],
-  "access_mode": null,
-  "cost": "free",
-  "id_required": null,
-  "transit_access": null,
-  "waitlist_status": null,
-  "accepts_apple_health": null,
-  "access_basis": "Read on the row's source_url page",
-  "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {
-   "service_tags": [
-    {
-     "value": "rent_utility_help",
-     "quote": "HSC can connect individuals to housing resources throughout the county, including emergency shelter, rental & deposit assistance, and/or landlord referral.",
-     "url": "https://www.kcr.org/housing/",
-     "confidence": "high",
-     "needs_human_review": false,
-     "checked_at": "2026-12-05T20:43:36+00:00"
-    }
-   ]
-  },
-  "access_badges": [
-   "Free or sliding fee"
-  ],
-  "burden_score": 14,
-  "burden_inputs": {
-   "walk_in": {
-    "value": "unknown",
-    "based_on": "access_mode"
-   },
-   "no_id": {
-    "value": "unknown",
-    "based_on": "id_required"
-   },
-   "free_or_sliding": {
-    "value": "yes",
-    "based_on": "cost"
-   },
-   "near_transit": {
-    "value": "unknown",
-    "based_on": "transit_access"
-   },
-   "evening_weekend": {
-    "value": "unknown",
-    "based_on": "no hours listed"
-   },
-   "no_waitlist": {
-    "value": "unknown",
-    "based_on": "waitlist_status"
-   },
-   "phone_option": {
-    "value": "unknown",
-    "based_on": "modality"
-   }
-  },
-  "review_links": {
-   "google_maps": "https://www.google.com/maps/search/?api=1&query=Kitsap+Housing+Solutions+Center+%28Kitsap+Community+Resources%29+Bremerton+WA",
-   "yelp": "https://www.yelp.com/search?find_desc=Kitsap+Housing+Solutions+Center+%28Kitsap+Community+Resources%29&find_loc=Bremerton%2C+WA",
-   "reddit": "https://www.reddit.com/search/?q=%22Kitsap+Housing+Solutions+Center+%28Kitsap+Community+Resources%29%22+Bremerton"
-  },
-  "community_feedback": null,
-  "source_id": "curated",
-  "source_name": "Hand-checked entry from https://www.kcr.org/housing/",
-  "source_publisher": "Kitsap Community Resources",
-  "source_record_id": null,
-  "source_url": "https://www.kcr.org/housing/",
-  "retrieved_at": "2026-12-05",
-  "source_updated_at": null,
-  "license": "Facts from kcr.org"
- },
- {
   "id": "curated:0c0100e1373a",
   "name": "Opportunity Council Homeless Prevention line (rent help screening)",
   "org": "Opportunity Council",
@@ -534800,5 +534584,3050 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from chas.org"
+ },
+ {
+  "id": "curated:a94fe14e51fa",
+  "name": "Community Living Connections family caregiver support (King County)",
+  "org": "Community Living Connections",
+  "sector": null,
+  "service_tags": [
+   "caregiver_support"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(844) 348-5464",
+  "url": "https://www.communitylivingconnections.org/wecanhelp/caregivers/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free support for unpaid caregivers 18 and older caring for an older adult or an adult with a disability: referrals to support groups and counseling, training and practical advice. Respite care on a sliding fee. Start with a phone interview.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "caregiver_support",
+     "quote": "Caregivers may qualify for caregiver support services if they are:",
+     "url": "https://www.communitylivingconnections.org/wecanhelp/caregivers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T20:59:58+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Most services are free.",
+     "url": "https://www.communitylivingconnections.org/wecanhelp/caregivers/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T20:59:59+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Living+Connections+family+caregiver+support+%28King+County%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Living+Connections+family+caregiver+support+%28King+County%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Living+Connections+family+caregiver+support+%28King+County%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.communitylivingconnections.org/wecanhelp/caregivers/",
+  "source_publisher": "Community Living Connections",
+  "source_record_id": null,
+  "source_url": "https://www.communitylivingconnections.org/wecanhelp/caregivers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from communitylivingconnections.org"
+ },
+ {
+  "id": "curated:3c7fefe02bd0",
+  "name": "Elizabeth Gregory Home Day Shelter (women: meals, showers, laundry)",
+  "org": "Elizabeth Gregory Home",
+  "sector": "nonprofit",
+  "service_tags": [
+   "hygiene_center",
+   "meal_program"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://eghseattle.org/get-help/",
+  "languages": [],
+  "hours": "Sunday-Friday 9 am-4:30 pm",
+  "eligibility_notes": "Drop-in day center for individual women (cisgender and transgender) in the University District: free breakfast and lunch, private showers, laundry, computers, mail, and case managers. Open Sunday-Friday 9 am-4:30 pm; closed Saturday. No overnight shelter.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "Schedule up to 30 minutes in our accessible, private showers",
+     "url": "https://eghseattle.org/get-help/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:00+00:00"
+    },
+    {
+     "value": "meal_program",
+     "quote": "Nutritious food , including breakfast (9:30 am - 10:30 am) , lunch (12:00 pm - 1:30 pm) , and snacks, is available.",
+     "url": "https://eghseattle.org/get-help/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:02+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Sunday-Friday 9 am-4:30 pm",
+     "quote": "open Sunday through Friday 9am to 4:30pm",
+     "url": "https://eghseattle.org/get-help/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:02+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Elizabeth+Gregory+Home+Day+Shelter+%28women%3A+meals%2C+showers%2C+laundry%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Elizabeth+Gregory+Home+Day+Shelter+%28women%3A+meals%2C+showers%2C+laundry%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Elizabeth+Gregory+Home+Day+Shelter+%28women%3A+meals%2C+showers%2C+laundry%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://eghseattle.org/get-help/",
+  "source_publisher": "Elizabeth Gregory Home",
+  "source_record_id": null,
+  "source_url": "https://eghseattle.org/get-help/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from eghseattle.org"
+ },
+ {
+  "id": "curated:abf97e2df2da",
+  "name": "Evergreen Goodwill Job Training and Education Center (Seattle)",
+  "org": "Evergreen Goodwill",
+  "sector": null,
+  "service_tags": [
+   "employment_services",
+   "adult_education"
+  ],
+  "programs": [],
+  "address": "700 Dearborn Place S",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98144",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 329-1000",
+  "url": "https://evergreengoodwill.org/job-training-and-education/career-services/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free job search classes, drop-in computer labs and workshops on finding work, plus tuition-free adult education classes.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "employment_services",
+     "quote": "Get help and advice on how to search for work online in our Job Search class",
+     "url": "https://evergreengoodwill.org/job-training-and-education/career-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:02+00:00"
+    },
+    {
+     "value": "adult_education",
+     "quote": "The leading provider of tuition-free adult education.",
+     "url": "https://www.evergreengoodwill.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:03+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Evergreen+Goodwill+Job+Training+and+Education+Center+%28Seattle%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Evergreen+Goodwill+Job+Training+and+Education+Center+%28Seattle%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Evergreen+Goodwill+Job+Training+and+Education+Center+%28Seattle%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://evergreengoodwill.org/job-training-and-education/career-services/",
+  "source_publisher": "Evergreen Goodwill",
+  "source_record_id": null,
+  "source_url": "https://evergreengoodwill.org/job-training-and-education/career-services/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from evergreengoodwill.org"
+ },
+ {
+  "id": "curated:11f5b303e655",
+  "name": "King County Bar neighborhood legal clinics (free legal advice)",
+  "org": "King County Bar Association",
+  "sector": null,
+  "service_tags": [
+   "legal_aid"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.kcba.org/?pg=Neighborhood-Legal-Clinics",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free neighborhood legal clinics (general practice, debt and bankruptcy, immigration, civil rights), mostly by phone; request an appointment. Family law clinics closed to new applications until early 2027.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "legal_aid",
+     "quote": "are OPEN and accepting appointment requests, with most clinics operating via telephone.",
+     "url": "https://www.kcba.org/?pg=Neighborhood-Legal-Clinics",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:04+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=King+County+Bar+neighborhood+legal+clinics+%28free+legal+advice%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=King+County+Bar+neighborhood+legal+clinics+%28free+legal+advice%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22King+County+Bar+neighborhood+legal+clinics+%28free+legal+advice%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.kcba.org/?pg=Neighborhood-Legal-Clinics",
+  "source_publisher": "King County Bar Association",
+  "source_record_id": null,
+  "source_url": "https://www.kcba.org/?pg=Neighborhood-Legal-Clinics",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from kcba.org"
+ },
+ {
+  "id": "curated:84202e99a1cc",
+  "name": "Bridge Disability Ministries Meyer Medical Equipment Center (Redmond)",
+  "org": "Bridge Disability Ministries",
+  "sector": "nonprofit",
+  "service_tags": [
+   "disability_services"
+  ],
+  "programs": [],
+  "address": "15411 NE 95th Street",
+  "city": "Redmond",
+  "state": "WA",
+  "zip": "98052",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://bridgemin.org/get-equipment/",
+  "languages": [],
+  "hours": "Monday-Thursday 9:30 am-5 pm",
+  "eligibility_notes": "Medical and mobility equipment for anyone with a long- or short-term disability, on a donate-what-you-can basis, with no application for most items. Keep it as long as you need. Open Monday-Thursday 9:30 am-5 pm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "disability_services",
+     "quote": "provides medical and mobility equipment to anyone in need on a donate-what-you-can basis",
+     "url": "https://bridgemin.org/get-equipment/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:06+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Thursday 9:30 am-5 pm",
+     "quote": "Mon-Thu: 9:30 am to 5:00 pm",
+     "url": "https://bridgemin.org/contact/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:10+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Bridge+Disability+Ministries+Meyer+Medical+Equipment+Center+%28Redmond%29+Redmond+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Bridge+Disability+Ministries+Meyer+Medical+Equipment+Center+%28Redmond%29&find_loc=Redmond%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Bridge+Disability+Ministries+Meyer+Medical+Equipment+Center+%28Redmond%29%22+Redmond"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://bridgemin.org/get-equipment/",
+  "source_publisher": "Bridge Disability Ministries",
+  "source_record_id": null,
+  "source_url": "https://bridgemin.org/get-equipment/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from bridgemin.org"
+ },
+ {
+  "id": "curated:2acfc4dcaa0f",
+  "name": "Jubilee Women's Center free clothing boutique",
+  "org": "Jubilee Women's Center",
+  "sector": null,
+  "service_tags": [
+   "free_store"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://jwcenter.org/services/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free clothing and accessories for any woman with low income, in a boutique set up like a clothing store.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_store",
+     "quote": "Jubilee's free clothing boutique is a longstanding and vital resource for any woman with low income in our area.",
+     "url": "https://jwcenter.org/services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:10+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Jubilee+Women%27s+Center+free+clothing+boutique+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Jubilee+Women%27s+Center+free+clothing+boutique&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Jubilee+Women%27s+Center+free+clothing+boutique%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://jwcenter.org/services/",
+  "source_publisher": "Jubilee Women's Center",
+  "source_record_id": null,
+  "source_url": "https://jwcenter.org/services/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from jwcenter.org"
+ },
+ {
+  "id": "curated:0a4747fc1020",
+  "name": "One Health Clinic (free vet care for pets of people experiencing homelessness)",
+  "org": "One Health Clinic",
+  "sector": null,
+  "service_tags": [
+   "pet_care"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.onehealthclinic.org/seattle-clinic",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free veterinary care, up to 3 pets per family a year, for people experiencing homelessness, in supportive housing or at risk of losing housing. Clinics on 3rd Wednesdays at noon at the Clinic at Hobson Place (age 18+), and 2nd and 4th Wednesdays at 2 pm at New Horizons in Belltown (ages 13-25).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pet_care",
+     "quote": "currently able to provide free veterinary care for up to 3 pets per family over the span of one year",
+     "url": "https://www.onehealthclinic.org/seattle-clinic",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:12+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=One+Health+Clinic+%28free+vet+care+for+pets+of+people+experiencing+homelessness%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=One+Health+Clinic+%28free+vet+care+for+pets+of+people+experiencing+homelessness%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22One+Health+Clinic+%28free+vet+care+for+pets+of+people+experiencing+homelessness%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.onehealthclinic.org/seattle-clinic",
+  "source_publisher": "One Health Clinic",
+  "source_record_id": null,
+  "source_url": "https://www.onehealthclinic.org/seattle-clinic",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from onehealthclinic.org"
+ },
+ {
+  "id": "curated:a91861356ad8",
+  "name": "Queen Anne Helpline rent and utility help (Queen Anne and Magnolia)",
+  "org": "Queen Anne Helpline",
+  "sector": null,
+  "service_tags": [
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 282-1540",
+  "url": "https://www.queenannehelpline.org/financial-services",
+  "languages": [],
+  "hours": "Applications 1st-10th of each month",
+  "eligibility_notes": "For ZIP 98109, 98119 or 98199 only, with an active lease in your name: up to $800 or one month of rent (whichever is lower) toward rent, utilities or a move-in deposit. Applications open the 1st-10th of each month. Not for emergency eviction help.",
+  "attributes": {},
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rent_utility_help",
+     "quote": "we may be able to help you with financial assistance for your rent, utilities, or move-in deposit",
+     "url": "https://www.queenannehelpline.org/financial-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:15+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Applications 1st-10th of each month",
+     "quote": "We accept applications for financial assistance between the 1st and the 10th of each month.",
+     "url": "https://www.queenannehelpline.org/financial-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:16+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Queen+Anne+Helpline+rent+and+utility+help+%28Queen+Anne+and+Magnolia%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Queen+Anne+Helpline+rent+and+utility+help+%28Queen+Anne+and+Magnolia%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Queen+Anne+Helpline+rent+and+utility+help+%28Queen+Anne+and+Magnolia%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.queenannehelpline.org/financial-services",
+  "source_publisher": "Queen Anne Helpline",
+  "source_record_id": null,
+  "source_url": "https://www.queenannehelpline.org/financial-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from queenannehelpline.org"
+ },
+ {
+  "id": "curated:6062d4030f96",
+  "name": "Queen Anne Helpline resource center (clothing, hygiene items, bus tickets, food bag)",
+  "org": "Queen Anne Helpline",
+  "sector": null,
+  "service_tags": [
+   "free_store",
+   "transit_fare_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 282-1540",
+  "url": "https://www.queenannehelpline.org/nonfinancial-services",
+  "languages": [],
+  "hours": "Monday 10 am-2 pm; Thursday 10 am-6 pm",
+  "eligibility_notes": "Open to everyone regardless of ZIP, once every 30 days: clothing, up to 8 hygiene items, King County Metro bus tickets and a one-day food bag, as available. Monday 10 am-2 pm and Thursday 10 am-6 pm; appointments encouraged, walk-ins if space allows.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_store",
+     "quote": "Up to 8 hygiene items (such as soap, toothbrushes, etc)",
+     "url": "https://www.queenannehelpline.org/nonfinancial-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:16+00:00"
+    },
+    {
+     "value": "transit_fare_help",
+     "quote": "Bus tickets for King County Metro (amount depending on availability)",
+     "url": "https://www.queenannehelpline.org/nonfinancial-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:18+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday 10 am-2 pm; Thursday 10 am-6 pm",
+     "quote": "Our office is open to everyone, regardless of zip code, for non-financial services on Mondays 10am-2pm and Thursdays 10am-6pm.",
+     "url": "https://www.queenannehelpline.org/nonfinancial-services",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:18+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Queen+Anne+Helpline+resource+center+%28clothing%2C+hygiene+items%2C+bus+tickets%2C+food+bag%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Queen+Anne+Helpline+resource+center+%28clothing%2C+hygiene+items%2C+bus+tickets%2C+food+bag%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Queen+Anne+Helpline+resource+center+%28clothing%2C+hygiene+items%2C+bus+tickets%2C+food+bag%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.queenannehelpline.org/nonfinancial-services",
+  "source_publisher": "Queen Anne Helpline",
+  "source_record_id": null,
+  "source_url": "https://www.queenannehelpline.org/nonfinancial-services",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from queenannehelpline.org"
+ },
+ {
+  "id": "curated:fe35c9712f72",
+  "name": "Aurora Commons drop-in (meals and community for people experiencing homelessness)",
+  "org": "Aurora Commons",
+  "sector": null,
+  "service_tags": [
+   "meal_program",
+   "social_connection"
+  ],
+  "programs": [],
+  "address": "8914 Aurora Ave N",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98103",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.auroracommons.org/programs",
+  "languages": [],
+  "hours": "Women-only drop-in Wednesday 6:30-8:30 pm",
+  "eligibility_notes": "Drop-in space on North Aurora for people experiencing homelessness and poverty: rest, share a meal, connect to resources. Women-only drop-in Wednesday nights 6:30-8:30 pm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "Drop In Hours offer a welcoming space for our unhoused neighbors to rest, share a meal, connect to resources",
+     "url": "https://www.auroracommons.org/programs",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:18+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Women-only drop-in Wednesday 6:30-8:30 pm",
+     "quote": "Wednesday Nights from 6:30-8:30pm we offer Women's only Drop-in hours.",
+     "url": "https://www.auroracommons.org/programs",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:21+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Aurora+Commons+drop-in+%28meals+and+community+for+people+experiencing+homelessness%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Aurora+Commons+drop-in+%28meals+and+community+for+people+experiencing+homelessness%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Aurora+Commons+drop-in+%28meals+and+community+for+people+experiencing+homelessness%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.auroracommons.org/programs",
+  "source_publisher": "Aurora Commons",
+  "source_record_id": null,
+  "source_url": "https://www.auroracommons.org/programs",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from auroracommons.org"
+ },
+ {
+  "id": "curated:35110df5fcb4",
+  "name": "Community Lunch on Capitol Hill (free breakfast and lunch, Monday-Friday)",
+  "org": "Community Lunch on Capitol Hill",
+  "sector": "nonprofit",
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.communitylunch.org/",
+  "languages": [],
+  "hours": "Monday-Friday breakfast 9:30-10:30 am, lunch 11:30 am-1 pm",
+  "eligibility_notes": "Free hot breakfast and lunch, open to all with no sign-in, at Broadway and E Republican: coffee and breakfast 9:30-10:30 am, lunch 11:30 am-1 pm, Monday-Friday. Clothing too.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "Our meals are open to all in a welcoming and inclusive environment. No sign-in is ever required.",
+     "url": "https://www.communitylunch.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:23+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday breakfast 9:30-10:30 am, lunch 11:30 am-1 pm",
+     "quote": "We serve Monday through Friday, coffee and breakfast 9:30am-10:30am, lunch 11:30am-1:00pm.",
+     "url": "https://www.communitylunch.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:27+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Lunch+on+Capitol+Hill+%28free+breakfast+and+lunch%2C+Monday-Friday%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Lunch+on+Capitol+Hill+%28free+breakfast+and+lunch%2C+Monday-Friday%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Lunch+on+Capitol+Hill+%28free+breakfast+and+lunch%2C+Monday-Friday%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.communitylunch.org/",
+  "source_publisher": "Community Lunch on Capitol Hill",
+  "source_record_id": null,
+  "source_url": "https://www.communitylunch.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from communitylunch.org"
+ },
+ {
+  "id": "curated:5f31ef43f9fd",
+  "name": "Seattle's Open Meal Service (OSL)",
+  "org": "OSL",
+  "sector": "nonprofit",
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.oslserves.org/open-meal-service",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free meals with no requirements or restrictions; vegetarian, diabetic-friendly, pork-free and allergy-aware options.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "There are no requirements or restrictions for access to a nutritionally dense, nutritious meal.",
+     "url": "https://www.oslserves.org/open-meal-service",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:27+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Seattle%27s+Open+Meal+Service+%28OSL%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Seattle%27s+Open+Meal+Service+%28OSL%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Seattle%27s+Open+Meal+Service+%28OSL%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.oslserves.org/open-meal-service",
+  "source_publisher": "OSL",
+  "source_record_id": null,
+  "source_url": "https://www.oslserves.org/open-meal-service",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from oslserves.org"
+ },
+ {
+  "id": "curated:8a1044332138",
+  "name": "Seattle Veterinary Outreach mobile pet clinics",
+  "org": "Seattle Veterinary Outreach",
+  "sector": null,
+  "service_tags": [
+   "pet_care"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King",
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://seattlevet.org/clinic-calendar/",
+  "languages": [],
+  "hours": "Most Wednesdays, Fridays and 2nd Saturday",
+  "eligibility_notes": "Mobile vet clinics in King and Snohomish counties for people who are unhoused or low-income on SNAP, WIC, SSDI, TANF or in subsidized housing. Pay what you can (suggested $25 per pet); pet food and supplies even without a vet visit. Most Wednesdays, Fridays and the 2nd Saturday; line up early.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "sliding_scale",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "pet_care",
+     "quote": "we offer pet supplies like flea medication, food, collars, leashes, and toys",
+     "url": "https://seattlevet.org/clinic-calendar/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:29+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Most Wednesdays, Fridays and 2nd Saturday",
+     "quote": "We hold outreach clinics most Wednesdays, Fridays, and the second Saturday of each month.",
+     "url": "https://seattlevet.org/clinic-calendar/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:31+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sliding_scale",
+     "quote": "Pay What You Can",
+     "url": "https://seattlevet.org/clinic-calendar/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T21:00:31+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Seattle+Veterinary+Outreach+mobile+pet+clinics+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Seattle+Veterinary+Outreach+mobile+pet+clinics&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Seattle+Veterinary+Outreach+mobile+pet+clinics%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://seattlevet.org/clinic-calendar/",
+  "source_publisher": "Seattle Veterinary Outreach",
+  "source_record_id": null,
+  "source_url": "https://seattlevet.org/clinic-calendar/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from seattlevet.org"
+ },
+ {
+  "id": "curated:5fc853d2d94d",
+  "name": "Shoreline Community Care rent and utility help",
+  "org": "Shoreline Community Care",
+  "sector": null,
+  "service_tags": [
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Shoreline",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 496-3116",
+  "url": "https://shorelinecommunitycare.org/get-help/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "For ZIP 98133, 98155 or 98177 (people living in the City of Shoreline, not Lake Forest Park): after an interview, a check of up to $300 to a landlord or utility, plus budgeting help and referrals. Call to schedule; no walk-ins.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rent_utility_help",
+     "quote": "A check of up to $300 may be mailed directly to a landlord or utility company.",
+     "url": "https://shorelinecommunitycare.org/get-help/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:31+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Shoreline+Community+Care+rent+and+utility+help+Shoreline+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Shoreline+Community+Care+rent+and+utility+help&find_loc=Shoreline%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Shoreline+Community+Care+rent+and+utility+help%22+Shoreline"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://shorelinecommunitycare.org/get-help/",
+  "source_publisher": "Shoreline Community Care",
+  "source_record_id": null,
+  "source_url": "https://shorelinecommunitycare.org/get-help/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from shorelinecommunitycare.org"
+ },
+ {
+  "id": "curated:5a86429be046",
+  "name": "Somali Community Services of Seattle (housing help, ESL, youth programs)",
+  "org": "Somali Community Services of Seattle",
+  "sector": null,
+  "service_tags": [
+   "resource_navigation",
+   "adult_education"
+  ],
+  "programs": [],
+  "address": "5907 M L K Jr Way South",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98118",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 440-6641",
+  "url": "https://www.somcss.org/our-services/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Help for refugee, immigrant and low-income families: housing referrals and application support, ESL classes and youth programs.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "resource_navigation",
+     "quote": "Housing referrals and application support",
+     "url": "https://www.somcss.org/our-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:34+00:00"
+    },
+    {
+     "value": "adult_education",
+     "quote": "From housing assistance to youth programs and ESL classes",
+     "url": "https://www.somcss.org/our-services/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:36+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Somali+Community+Services+of+Seattle+%28housing+help%2C+ESL%2C+youth+programs%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Somali+Community+Services+of+Seattle+%28housing+help%2C+ESL%2C+youth+programs%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Somali+Community+Services+of+Seattle+%28housing+help%2C+ESL%2C+youth+programs%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.somcss.org/our-services/",
+  "source_publisher": "Somali Community Services of Seattle",
+  "source_record_id": null,
+  "source_url": "https://www.somcss.org/our-services/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from somcss.org"
+ },
+ {
+  "id": "curated:33382fe10654",
+  "name": "St. Francis House (free clothing, socks, toiletries)",
+  "org": "St. Francis House",
+  "sector": null,
+  "service_tags": [
+   "free_store"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 268-0784",
+  "url": "https://www.stfrancishouseseattle.org/get-help",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free clothing, socks, underwear and toiletries; inventory changes daily. No appointment; photo ID required; arrive by 1:30 pm to shop.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_store",
+     "quote": "socks, underwear, toiletries and hand sanitizer",
+     "url": "https://www.stfrancishouseseattle.org/get-help",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:40+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=St.+Francis+House+%28free+clothing%2C+socks%2C+toiletries%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=St.+Francis+House+%28free+clothing%2C+socks%2C+toiletries%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22St.+Francis+House+%28free+clothing%2C+socks%2C+toiletries%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.stfrancishouseseattle.org/get-help",
+  "source_publisher": "St. Francis House",
+  "source_record_id": null,
+  "source_url": "https://www.stfrancishouseseattle.org/get-help",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from stfrancishouseseattle.org"
+ },
+ {
+  "id": "curated:bf3bbc19308a",
+  "name": "The Bridge Care Center (Ballard): clothing rooms, community room",
+  "org": "The Bridge Care Center",
+  "sector": null,
+  "service_tags": [
+   "free_store",
+   "social_connection"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.bridgecarecenter.org/services.html",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Men's and women's clothing rooms with shoes, socks, hygiene products and coats; a warm community room with coffee; computers; case management by appointment.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_store",
+     "quote": "The men's and women's clothing rooms include shoes/socks, hygiene products, clothing",
+     "url": "https://www.bridgecarecenter.org/services.html",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:41+00:00"
+    },
+    {
+     "value": "social_connection",
+     "quote": "Our community room is the social center for community at The BCC.",
+     "url": "https://www.bridgecarecenter.org/services.html",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:43+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=The+Bridge+Care+Center+%28Ballard%29%3A+clothing+rooms%2C+community+room+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=The+Bridge+Care+Center+%28Ballard%29%3A+clothing+rooms%2C+community+room&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22The+Bridge+Care+Center+%28Ballard%29%3A+clothing+rooms%2C+community+room%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.bridgecarecenter.org/services.html",
+  "source_publisher": "The Bridge Care Center",
+  "source_record_id": null,
+  "source_url": "https://www.bridgecarecenter.org/services.html",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from bridgecarecenter.org"
+ },
+ {
+  "id": "curated:2c768b7c85dc",
+  "name": "United Way of King County rent help (online intake)",
+  "org": "United Way of King County",
+  "sector": null,
+  "service_tags": [
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.uwkc.org/renthelp/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Rental assistance for King County renters; fill out the online Client Intake Form. Funding is limited and not everyone who applies is selected.",
+  "attributes": {},
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rent_utility_help",
+     "quote": "See if you qualify for rental assistance in King County.",
+     "url": "https://www.uwkc.org/renthelp/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:43+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Can start by phone"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=United+Way+of+King+County+rent+help+%28online+intake%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=United+Way+of+King+County+rent+help+%28online+intake%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22United+Way+of+King+County+rent+help+%28online+intake%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.uwkc.org/renthelp/",
+  "source_publisher": "United Way of King County",
+  "source_record_id": null,
+  "source_url": "https://www.uwkc.org/renthelp/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from uwkc.org"
+ },
+ {
+  "id": "curated:86fcb24c0f74",
+  "name": "United Way of King County free tax preparation (opens January)",
+  "org": "United Way of King County",
+  "sector": null,
+  "service_tags": [
+   "tax_prep"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.uwkc.org/need-help/tax-help/",
+  "languages": [],
+  "hours": "reopens in January",
+  "eligibility_notes": "Free tax help during tax season; closed now and reopening in January. Sign up online for site locations and reminders.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "tax_prep",
+     "quote": "Looking for free tax help?",
+     "url": "https://www.uwkc.org/need-help/tax-help/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:45+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "reopens in January",
+     "quote": "We are closed for the season and will reopen in January.",
+     "url": "https://www.uwkc.org/need-help/tax-help/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:46+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=United+Way+of+King+County+free+tax+preparation+%28opens+January%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=United+Way+of+King+County+free+tax+preparation+%28opens+January%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22United+Way+of+King+County+free+tax+preparation+%28opens+January%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.uwkc.org/need-help/tax-help/",
+  "source_publisher": "United Way of King County",
+  "source_record_id": null,
+  "source_url": "https://www.uwkc.org/need-help/tax-help/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from uwkc.org"
+ },
+ {
+  "id": "curated:3b7fcf704dbf",
+  "name": "Tenants Union of Washington State (tenant counseling, know-your-rights workshops)",
+  "org": "Tenants Union of Washington State",
+  "sector": null,
+  "service_tags": [
+   "tenant_rights"
+  ],
+  "programs": [],
+  "address": null,
+  "city": null,
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.tenantsunion.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Tenant counseling and know-your-rights workshops for Washington renters, including workshops in Spanish and for domestic violence survivor tenants.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "tenant_rights",
+     "quote": "Know Your Rights Workshops: Washington Tenants",
+     "url": "https://www.tenantsunion.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:46+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Tenants+Union+of+Washington+State+%28tenant+counseling%2C+know-your-rights+workshops%29+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Tenants+Union+of+Washington+State+%28tenant+counseling%2C+know-your-rights+workshops%29&find_loc=WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Tenants+Union+of+Washington+State+%28tenant+counseling%2C+know-your-rights+workshops%29%22"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.tenantsunion.org/",
+  "source_publisher": "Tenants Union of Washington State",
+  "source_record_id": null,
+  "source_url": "https://www.tenantsunion.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from tenantsunion.org"
+ },
+ {
+  "id": "curated:ca9bb4057082",
+  "name": "Free showers at Delridge Community Center (Seattle Parks)",
+  "org": "Seattle Parks and Recreation",
+  "sector": "government",
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "4501 Delridge Way SW",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98106",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "languages": [],
+  "hours": "Monday-Friday 10 am-4 pm (closed first Friday)",
+  "eligibility_notes": "Free showers from Seattle Parks and Recreation for community members and Seattle Public Schools students; call the community center to confirm hours.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "The free shower program run by Seattle Parks and Recreation for Seattle Public Schools students and community members",
+     "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:48+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 10 am-4 pm (closed first Friday)",
+     "quote": "Mon-Fri: 10am-4:00pm (last shower at 3:45)",
+     "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Delridge+Community+Center+%28Seattle+Parks%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Delridge+Community+Center+%28Seattle+Parks%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Delridge+Community+Center+%28Seattle+Parks%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "source_publisher": "Seattle Parks and Recreation",
+  "source_record_id": null,
+  "source_url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from parkways.seattle.gov"
+ },
+ {
+  "id": "curated:069b0710127a",
+  "name": "Free showers at Meadowbrook Community Center (Seattle Parks)",
+  "org": "Seattle Parks and Recreation",
+  "sector": "government",
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "10517 35th Ave NE",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98125",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "languages": [],
+  "hours": "Monday-Friday 10:30 am-4:30 pm",
+  "eligibility_notes": "Free showers from Seattle Parks and Recreation for community members and Seattle Public Schools students; call the community center to confirm hours.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "The free shower program run by Seattle Parks and Recreation for Seattle Public Schools students and community members",
+     "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:49+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 10:30 am-4:30 pm",
+     "quote": "10517 35th Ave NE, Seattle Mon-Fri: 10:30am-4:30pm.",
+     "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Meadowbrook+Community+Center+%28Seattle+Parks%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Meadowbrook+Community+Center+%28Seattle+Parks%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Meadowbrook+Community+Center+%28Seattle+Parks%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "source_publisher": "Seattle Parks and Recreation",
+  "source_record_id": null,
+  "source_url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from parkways.seattle.gov"
+ },
+ {
+  "id": "curated:32c03fff7ebf",
+  "name": "Free showers at Green Lake Community Center (Seattle Parks)",
+  "org": "Seattle Parks and Recreation",
+  "sector": "government",
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "7201 East Green Lake Dr N",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98115",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "languages": [],
+  "hours": "Tuesday and Thursday 10 am-1 pm",
+  "eligibility_notes": "Free showers from Seattle Parks and Recreation for community members and Seattle Public Schools students; call the community center to confirm hours.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "The free shower program run by Seattle Parks and Recreation for Seattle Public Schools students and community members",
+     "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:49+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Tuesday and Thursday 10 am-1 pm",
+     "quote": "7201 East Green Lake Dr N, Seattle Tues & Thurs: 10:am-1pm (last shower at 12:30)",
+     "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Green+Lake+Community+Center+%28Seattle+Parks%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Green+Lake+Community+Center+%28Seattle+Parks%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Green+Lake+Community+Center+%28Seattle+Parks%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "source_publisher": "Seattle Parks and Recreation",
+  "source_record_id": null,
+  "source_url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from parkways.seattle.gov"
+ },
+ {
+  "id": "curated:769a1d66aba9",
+  "name": "Free showers at Rainier Community Center (Seattle Parks)",
+  "org": "Seattle Parks and Recreation",
+  "sector": "government",
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "4600 38th Ave S",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98118",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "languages": [],
+  "hours": "Monday-Friday 10:30 am-5 pm",
+  "eligibility_notes": "Free showers from Seattle Parks and Recreation for community members and Seattle Public Schools students; call the community center to confirm hours.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "The free shower program run by Seattle Parks and Recreation for Seattle Public Schools students and community members",
+     "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:49+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 10:30 am-5 pm",
+     "quote": "Mon - Fri: 10:30am-5:00pm",
+     "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Rainier+Community+Center+%28Seattle+Parks%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Rainier+Community+Center+%28Seattle+Parks%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Rainier+Community+Center+%28Seattle+Parks%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "source_publisher": "Seattle Parks and Recreation",
+  "source_record_id": null,
+  "source_url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from parkways.seattle.gov"
+ },
+ {
+  "id": "curated:5db9e49fb859",
+  "name": "Free showers at Miller Community Center (Seattle Parks)",
+  "org": "Seattle Parks and Recreation",
+  "sector": "government",
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "330 19th Ave E",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98112",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "languages": [],
+  "hours": "Monday-Friday 10 am-5:30 pm",
+  "eligibility_notes": "Free showers from Seattle Parks and Recreation for community members and Seattle Public Schools students; call the community center to confirm hours.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "The free shower program run by Seattle Parks and Recreation for Seattle Public Schools students and community members",
+     "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:49+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 10 am-5:30 pm",
+     "quote": "Mon - Fri: 10am-5:30pm (last shower at 5pm)",
+     "url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Miller+Community+Center+%28Seattle+Parks%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Miller+Community+Center+%28Seattle+Parks%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Miller+Community+Center+%28Seattle+Parks%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "source_publisher": "Seattle Parks and Recreation",
+  "source_record_id": null,
+  "source_url": "https://parkways.seattle.gov/2020/03/16/seattle-parks-and-recreations-free-shower-program-operating-on-modified-schedule-at-5-community-centers/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from parkways.seattle.gov"
+ },
+ {
+  "id": "curated:c044ce68b223",
+  "name": "WorkSource Auburn employment center",
+  "org": "WorkSource Seattle-King County",
+  "sector": null,
+  "service_tags": [
+   "employment_services"
+  ],
+  "programs": [],
+  "address": "2707 I St. NE",
+  "city": "Auburn",
+  "state": "WA",
+  "zip": "98002",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.worksourceskc.org/locations/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Job and training services in one place, with free workshops and staff from partner organizations, on site or virtual.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "employment_services",
+     "quote": "WorkSource Centers are the main places where you can access all job and training services in one spot.",
+     "url": "https://www.worksourceskc.org/locations/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:49+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=WorkSource+Auburn+employment+center+Auburn+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=WorkSource+Auburn+employment+center&find_loc=Auburn%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22WorkSource+Auburn+employment+center%22+Auburn"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.worksourceskc.org/locations/",
+  "source_publisher": "WorkSource Seattle-King County",
+  "source_record_id": null,
+  "source_url": "https://www.worksourceskc.org/locations/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from worksourceskc.org"
+ },
+ {
+  "id": "curated:685c75866555",
+  "name": "WorkSource North Seattle (North Seattle College) employment center",
+  "org": "WorkSource Seattle-King County",
+  "sector": null,
+  "service_tags": [
+   "employment_services"
+  ],
+  "programs": [],
+  "address": "9600 College Way N, OCE&E Bldg",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98103",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.worksourceskc.org/locations/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Job and training services in one place, with free workshops and staff from partner organizations, on site or virtual.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "employment_services",
+     "quote": "WorkSource Centers are the main places where you can access all job and training services in one spot.",
+     "url": "https://www.worksourceskc.org/locations/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=WorkSource+North+Seattle+%28North+Seattle+College%29+employment+center+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=WorkSource+North+Seattle+%28North+Seattle+College%29+employment+center&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22WorkSource+North+Seattle+%28North+Seattle+College%29+employment+center%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.worksourceskc.org/locations/",
+  "source_publisher": "WorkSource Seattle-King County",
+  "source_record_id": null,
+  "source_url": "https://www.worksourceskc.org/locations/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from worksourceskc.org"
+ },
+ {
+  "id": "curated:94f79198d8c2",
+  "name": "WorkSource Rainier employment center",
+  "org": "WorkSource Seattle-King County",
+  "sector": null,
+  "service_tags": [
+   "employment_services"
+  ],
+  "programs": [],
+  "address": "2531 Rainier Ave S",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98144",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.worksourceskc.org/locations/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Job and training services in one place, with free workshops and staff from partner organizations, on site or virtual.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "employment_services",
+     "quote": "WorkSource Centers are the main places where you can access all job and training services in one spot.",
+     "url": "https://www.worksourceskc.org/locations/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:00:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=WorkSource+Rainier+employment+center+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=WorkSource+Rainier+employment+center&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22WorkSource+Rainier+employment+center%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.worksourceskc.org/locations/",
+  "source_publisher": "WorkSource Seattle-King County",
+  "source_record_id": null,
+  "source_url": "https://www.worksourceskc.org/locations/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from worksourceskc.org"
  }
 ]
