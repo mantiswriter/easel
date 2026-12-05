@@ -18,11 +18,12 @@ The key comes only from the GOOGLE_PLACES_API_KEY environment variable. Never co
     python3 -m unittest discover -s data/services/places/tests      # no network
 
 Statuses in out/place_matches.csv:
-    auto          strong match: Google's pin within 150 m of ours, names agree, place not shared
-    needs_review  weak match: a person must check it (`review`) before it counts or is shown
+    auto          the place is at our address (same street address, or pin within 150 m) and no other
+                  row got it; the names may differ (review_note says so)
+    needs_review  names agree but the address does not, or the place is shared: a person checks it (`review`)
     confirmed     a person checked a weak match and said it is this site
     rejected      a person said it is not this site (place_id cleared)
-    no_match      Google returned nothing
+    no_match      Google returned nothing, or a different name at a different address (place_id cleared)
 Only `auto` and `confirmed` rows count toward coverage or are shown to navigators.
 """
 from __future__ import annotations
@@ -125,13 +126,18 @@ def address_match(s: dict, formatted: str) -> bool:
 
 
 def classify(name_s: float, dist_m, shared: int, same_address: bool = False) -> str:
-    """Strong only when the names agree, no other row got the same place, and the place is shown to be ours:
-    Google's pin is close to our point, or, when we have no point, Google's street address equals ours."""
-    near = dist_m is not None and dist_m <= AUTO_MAX_M
-    located = near or (dist_m is None and same_address)
-    if located and name_s >= AUTO_MIN_NAME and shared <= 1:
-        return "auto"
-    return "needs_review"
+    """The reviewer's rule (MB, 2026-12-05). The place is "at our address" when Google's street address equals
+    ours or its pin is within 150 m of our point.
+        at our address, names agree          -> auto
+        at our address, names differ         -> auto (review_note flags it)
+        elsewhere,      names agree          -> needs_review
+        elsewhere,      names differ         -> no_match (place_id cleared)
+    A place two of our rows share always goes to a person."""
+    at_address = same_address or (dist_m is not None and dist_m <= AUTO_MAX_M)
+    names_agree = name_s >= AUTO_MIN_NAME
+    if at_address:
+        return "auto" if shared <= 1 else "needs_review"
+    return "needs_review" if names_agree else "no_match"
 
 
 def api_key() -> str:
@@ -257,9 +263,9 @@ def match(args) -> None:
     today = date.today().isoformat()
     try:
         for i, s in enumerate(todo, 1):
-            query = f"{s['name']}, {s['address']}, {s.get('city') or ''} WA {s['zip']}"
+            query = f"{s['name']}, {s['address']}, {s.get('city') or ''} WA {s.get('zip') or ''}"
             p = search(key, query, s.get("lat"), s.get("lon"))
-            row = {"service_id": s["id"], "zip": s["zip"], "matched_on": today, "reviewed_by": "", "review_note": ""}
+            row = {"service_id": s["id"], "zip": s.get("zip") or "", "matched_on": today, "reviewed_by": "", "review_note": ""}
             if not p:
                 row.update(place_id="", name_score="", distance_m="", status="no_match")
             else:
@@ -267,11 +273,14 @@ def match(args) -> None:
                 loc = p.get("location") or {}
                 dist = (round(meters(s["lat"], s["lon"], loc["latitude"], loc["longitude"]))
                         if s.get("lat") is not None and loc else None)
-                same = dist is None and address_match(s, p.get("formattedAddress", ""))
+                same = address_match(s, p.get("formattedAddress", ""))
+                status = classify(ns, dist, 1, same)
                 row.update(place_id=p["id"], name_score=str(ns), distance_m="" if dist is None else str(dist),
-                           status=classify(ns, dist, 1, same))
-                if same:
-                    row["review_note"] = "street address matches Google (our record has no map point)"
+                           status=status)
+                if status == "no_match":
+                    row.update(place_id="", distance_m="", review_note="Google's result: different name and address")
+                elif status == "auto" and ns < AUTO_MIN_NAME:
+                    row["review_note"] = "names differ; same address as Google"
             rows[s["id"]] = row
             print(f"[{i}/{len(todo)}] {row['status']:<12} {s['name'][:60]}")
             if i % SAVE_EVERY == 0:

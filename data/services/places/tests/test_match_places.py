@@ -17,18 +17,20 @@ class MatchPlacesTest(unittest.TestCase):
                                              "Yakima Neighborhood Health Services"), 0.5)
         self.assertLess(M.name_score(["Apple Health pregnancy coverage"], "Washington State Health Care Authority"), 0.5)
 
-    def test_classify_needs_close_pin_and_matching_name(self):
-        self.assertEqual(M.classify(0.9, 40, 1), "auto")
-        self.assertEqual(M.classify(0.9, 400, 1), "needs_review")   # pin too far
-        self.assertEqual(M.classify(0.2, 40, 1), "needs_review")    # names disagree
-        self.assertEqual(M.classify(0.9, None, 1), "needs_review")  # we have no coordinates
-        self.assertEqual(M.classify(0.9, 40, 2), "needs_review")    # shared with another row
-
-    def test_same_address_counts_only_without_our_own_point(self):
+    def test_classify_reviewers_rule(self):
+        # at our address (same street address, or pin within 150 m): counts, whatever the names say
         self.assertEqual(M.classify(0.9, None, 1, True), "auto")
-        self.assertEqual(M.classify(0.3, None, 1, True), "needs_review")   # names still must agree
-        self.assertEqual(M.classify(0.9, None, 2, True), "needs_review")   # still not when shared
-        self.assertEqual(M.classify(0.9, 400, 1, True), "needs_review")    # our point wins over the address
+        self.assertEqual(M.classify(0.0, None, 1, True), "auto")
+        self.assertEqual(M.classify(0.9, 40, 1), "auto")
+        self.assertEqual(M.classify(0.2, 40, 1), "auto")
+        # somewhere else: a person checks it if the names agree, otherwise it is not a match
+        self.assertEqual(M.classify(0.9, 400, 1), "needs_review")
+        self.assertEqual(M.classify(0.9, None, 1), "needs_review")
+        self.assertEqual(M.classify(0.2, 400, 1), "no_match")
+        self.assertEqual(M.classify(0.2, None, 1, False), "no_match")
+        # a place two of our rows share always goes to a person
+        self.assertEqual(M.classify(0.9, 40, 2), "needs_review")
+        self.assertEqual(M.classify(0.9, None, 2, True), "needs_review")
 
     def test_address_match(self):
         s = {"address": "33710 9th Ave S. Suite 1", "zip": "98003", "city": "Federal Way"}
@@ -100,6 +102,33 @@ class MatchPlacesTest(unittest.TestCase):
         rows = self._with_tmp_out(run)
         self.assertEqual(sorted(rows), ["s0", "s1"])
         self.assertEqual({r["status"] for r in rows.values()}, {"auto"})
+
+    def test_match_applies_the_rule_and_stores_no_place_for_a_non_match(self):
+        site = lambda i, name: {"id": f"s{i}", "name": name, "org": "", "address": f"{i}00 Main St",  # noqa: E731
+                                "city": "Seattle", "zip": "98118", "lat": None, "lon": None}
+        sites = [site(1, "Clinic One"), site(2, "Clinic Two"), site(3, "Clinic Three")]
+        google = {"Clinic One": ("Corner Pharmacy", "100 Main St, Seattle, WA 98118, USA"),   # other name, our address
+                  "Clinic Two": ("Clinic Two", "999 Pine St, Seattle, WA 98118, USA"),       # our name, other address
+                  "Clinic Three": ("Corner Pharmacy", "999 Pine St, Seattle, WA 98118, USA")}  # neither
+
+        def fake_search(key, query, lat=None, lon=None):
+            name, addr = google[query.split(",")[0]]
+            return {"id": "P_" + query.split(",")[0], "displayName": {"text": name}, "formattedAddress": addr}
+
+        def run():
+            saved = (M.search, M.load_services, M.api_key, M.time.sleep)
+            M.search, M.load_services, M.api_key = fake_search, lambda *a: sites, lambda: "k"
+            M.time.sleep = lambda s: None
+            try:
+                M.main(["match"])
+                return M.read_matches()
+            finally:
+                M.search, M.load_services, M.api_key, M.time.sleep = saved
+        rows = self._with_tmp_out(run)
+        self.assertEqual(rows["s1"]["status"], "auto")
+        self.assertIn("names differ", rows["s1"]["review_note"])
+        self.assertEqual(rows["s2"]["status"], "needs_review")
+        self.assertEqual((rows["s3"]["status"], rows["s3"]["place_id"]), ("no_match", ""))
 
     def test_refresh_keeps_a_persons_answers(self):
         sites = [{"id": k} for k in ("a", "b", "c", "d")]

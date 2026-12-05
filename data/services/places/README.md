@@ -45,11 +45,17 @@ The cloud sandbox can't reach Google, so run these on a laptop.
 | `status` | `auto`, `needs_review`, `confirmed`, `rejected` or `no_match` |
 | `matched_on`, `reviewed_by`, `review_note` | When it was matched, who checked it, and why |
 
-A match is `auto` only when the names overlap at least half, no other row matched the same place, and the
-place is shown to be ours: Google's pin is within 150 m of our point, or, when our record has no point, Google's
-street number, street name and ZIP (city if we have no ZIP) equal ours. Suite numbers are ignored; a direction
-(N, S...) must agree when both give one. Google's address is compared in memory and never written to disk.
-Everything else is `needs_review` until a person runs `review`.
+Each lookup is sorted by the reviewer's rule (Meagan, 2026-12-05). Google's place is "at our address" when its
+street number, street name and ZIP (city if we have no ZIP) equal ours, or its pin is within 150 m of our point.
+Suite numbers are ignored; a direction (N, S...) must agree when both give one. Google's address is compared in
+memory and never written to disk.
+
+| | Names agree (overlap at least half) | Names differ |
+|---|---|---|
+| **At our address** | `auto` | `auto`, with the note "names differ; same address as Google" |
+| **Elsewhere** | `needs_review` | `no_match`, place ID not kept |
+
+A Google place that two of our rows share always goes to `needs_review`, whatever the table says.
 **Only `auto` and `confirmed` rows are shown to navigators or counted in the writeup's coverage figure.**
 
 Shared places matter: a WIC office inside a health center, or two programs at one address, land on the same
