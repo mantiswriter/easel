@@ -31,7 +31,7 @@ with no phone or internet. An in-person pick for a phone-only person is capped a
 - **Met directly**: share of asked needs that a pick serves directly (N = 2), not only through a hotline.
 - **Fully covered cases**: people for whom every asked need is served.
 - **Clearly ineligible picks**: share of picks with E = 0.
-- **Win / tie / loss**: per case, which list has the higher core fit total.
+- **Win / tie / loss**: per case, which list has the higher core fit per slot. A difference of 0.3 points per slot or less is a tie.
 
 ## Rule-based proxies (100 profiles only)
 
