@@ -4409,17 +4409,21 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Checks:** must meet directly child support
 
-**Our top 3 today (pass):**
+**Our top 3 today (pass, warning):**
 
-1. DSHS Division of Child Support (child_support)
-   - Source quote (service tags): "Secure your family’s well-being with child support enforcement, parentage establishment services" ([page](https://www.dshs.wa.gov/esa/division-child-support))
-   - Record source: [Hand-checked entry from https://www.dshs.wa.gov/esa/division-child-support](https://www.dshs.wa.gov/esa/division-child-support)
+1. DSHS Division of Child Support office (Vancouver) (child_support, 7.9 km)
+   - Source quote (service tags): "Child Support Services" ([page](https://www.dshs.wa.gov/office-locations?title=&field_office_type_target_id=1075))
+   - Source quote (service tags): "Secure your family’s well-being with child support enforcement, parentage establishment services, resources for employers and other programs for the community." ([page](https://www.dshs.wa.gov/esa/division-child-support))
+   - Record source: [Hand-checked entry from https://www.dshs.wa.gov/office-locations?title=&field_office_type_target_id=1075](https://www.dshs.wa.gov/office-locations?title=&field_office_type_target_id=1075)
 2. Sea Mar CHC - 2502 E. Fourth Plain Blvd. (child health, health coverage, 1.4 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Columbia River Community Services Office (food, money, 7.3 km)
-   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
-   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Sea Mar Community Health Centers – Vancouver Rose Village (pregnancy and parenting support, 0.0 km)
+   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
+
+Notes: warning: same organization twice: Sea Mar Community Health Centers
 
 ## EDGE-179: Wynn (Snohomish County)
 
@@ -4435,11 +4439,12 @@ Notes: no pick tagged smoke_alarm (known data gap)
 
 **Our top 3 today (pass):**
 
-1. Centralized Intake (housing, 6.3 km)
+1. DOL driver licensing office: state ID cards (Everett) (id_documents, 4.6 km)
+   - Source quote (service tags): "Get an ID card." ([page](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=209&oid=18))
+   - Source quote (access mode): "Walk-in services are extremely limited or may be unavailable." ([page](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=209&oid=18))
+   - Record source: [Hand-checked entry from https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=209&oid=18](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=209&oid=18)
+2. Centralized Intake (housing, 6.3 km)
    - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
-2. Free Washington birth certificate for people experiencing homelessness (DOH, through an agency) (id_documents)
-   - Source quote (service tags): "A birth certificate for homeless persons living in Washington state (only available from the Department of Health)." ([page](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances))
-   - Record source: [Hand-checked entry from https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances)
 3. Everett Community Services Office (food, money, 1.3 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
@@ -5101,9 +5106,10 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 1. North King County: Solid Ground - North Seattle (housing, 0.6 km)
    - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
-2. Free Washington birth certificate for people experiencing homelessness (DOH, through an agency) (id_documents)
-   - Source quote (service tags): "A birth certificate for homeless persons living in Washington state (only available from the Department of Health)." ([page](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances))
-   - Record source: [Hand-checked entry from https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances](https://doh.wa.gov/licenses-permits-and-certificates/vital-records/vital-records-no-fee-specific-circumstances)
+2. DOL driver licensing office: state ID cards (Seattle-Queen Anne) (id_documents, 4.9 km)
+   - Source quote (service tags): "Get an ID card." ([page](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=583&oid=24))
+   - Source quote (access mode): "Walk-in services are extremely limited or may be unavailable." ([page](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=583&oid=24))
+   - Record source: [Hand-checked entry from https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=583&oid=24](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=583&oid=24)
 3. Queen Anne Helpline resource center (clothing, hygiene items, bus tickets, food bag) (transportation, 0.6 km)
    - Source quote (service tags): "Up to 8 hygiene items (such as soap, toothbrushes, etc)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
    - Source quote (service tags): "Bus tickets for King County Metro (amount depending on availability)" ([page](https://www.queenannehelpline.org/nonfinancial-services))
@@ -6300,3 +6306,202 @@ Notes: warning: same organization twice: Sea Mar Community Health Centers
 3. Seattle Community Fridge - Phinney Ridge (food, 0.0 km)
    - Source quote (eligibility requirements): "All food and other necessities are freely available to all, without restriction, judgment, or access control." ([page](https://www.seattlecommunityfridge.org/about))
    - Record source: [Hand-checked entry from https://www.seattlecommunityfridge.org/locations](https://www.seattlecommunityfridge.org/locations)
+
+## EDGE-255: Annika (King County)
+
+**Case:** Bellevue 98004, expecting first baby: a free car seat check
+
+**Profile:** Age 29; pregnant, due 2027-03-10; King County (ZIP 98004); speaks English; works full time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** car seat
+
+> I'm pregnant, due in March. I need car seat.
+
+**Checks:** must meet car seat; must meet directly car seat
+
+**Our top 3 today (pass):**
+
+1. Seattle Children's free car seat checks (Bellevue) (car_seat, 0.0 km)
+   - Source quote (service tags): "Join us for a free car seat safety check with certified Child Passenger Safety Technicians!" ([page](https://www.seattlechildrens.org/health-safety/injury-prevention/car-seat-checks/))
+   - Source quote (access mode): "Registration is required." ([page](https://www.seattlechildrens.org/health-safety/injury-prevention/car-seat-checks/))
+   - Record source: [Hand-checked entry from https://www.seattlechildrens.org/health-safety/injury-prevention/car-seat-checks/](https://www.seattlechildrens.org/health-safety/injury-prevention/car-seat-checks/)
+2. ICHS Bellevue Medical and Dental Clinic (child health, health coverage, 3.2 km)
+   - Source quote (languages): "If you speak one of the below languages, we generally have staff who can provide translation: Amharic Chinese (including Cantonese, Mandarin, and Toisanese) Filipino (including Ilocano, Tagalog, and Visayan) French Japanese Khmer Korean Lao Mien Russian Samoan Somali Spanish Taiwanese Thai Tigrinya Vietnamese" ([page](https://www.ichs.com/interpreter-services))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+
+## EDGE-256: Lourdes (Snohomish County)
+
+**Case:** Lynnwood 98037, pregnant, staying in a car: a shower
+
+**Profile:** Age 25; pregnant, due 2027-04-02; Snohomish County (ZIP 98037); speaks English; unemployed; Apple Health (Medicaid); no steady place to stay; has a car.
+
+**Needs asked:** hygiene. **Also screened:** housing
+
+> I'm pregnant, due in April. I don't have a steady place to stay. I need hygiene.
+
+**Checks:** must meet hygiene; must meet directly hygiene
+
+**Our top 3 today (pass):**
+
+1. Lynnwood Hygiene Center (Jean Kim Foundation) (hygiene, 1.9 km)
+   - Source quote (service tags): "We have two private showers available to all genders." ([page](https://www.jeankimfoundation.org/our-services))
+   - Source quote (hours): "is open Monday-Saturday from 10:00am-6:00pm throughout the year except winter when we are open 10:00am-5:00pm with the last shower at 4:00pm." ([page](https://www.jeankimfoundation.org/our-services))
+   - Record source: [Hand-checked entry from https://www.jeankimfoundation.org/our-services](https://www.jeankimfoundation.org/our-services)
+2. Centralized Intake (housing, 11.5 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+3. Alderwood Community Services Office (food, money, 3.5 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-257: Mirela (Spokane County)
+
+**Case:** Spokane Valley 99216, postpartum, no home internet for telehealth: a library hotspot in the top 3 (device lending counts as indirect, like the Lifeline line)
+
+**Profile:** Age 30; postpartum; 2 children (ages 0, 3); Spokane County (ZIP 99216); speaks English; not working; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** phone or internet
+
+> I had my baby. I need a working phone or internet.
+
+**Checks:** must meet phone or internet; one pick tagged internet device
+
+**Our top 3 today (pass, warning):**
+
+1. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+2. Spokane County Library District mobile hotspot lending (phone or internet, 1.9 km)
+   - Source quote (service tags): "In-District library customers can check out a mobile hotspot for a 28-day borrowing period." ([page](https://www.scld.org/mobile-hotspots))
+   - Record source: [Hand-checked entry from https://www.scld.org/mobile-hotspots](https://www.scld.org/mobile-hotspots)
+3. East Mission Dental (health coverage, 0.9 km)
+   - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+
+Notes: warning: phone_internet met only by a hotline or navigator
+
+## EDGE-258: Tatum (Douglas County)
+
+**Case:** East Wenatchee 98802, on WIC, returning to work: a breast pump
+
+**Profile:** Age 26; postpartum; 1 child (age 0); Douglas County (ZIP 98802); speaks English; works part time; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** breast pump
+
+> I had my baby. I need breast pump.
+
+**Checks:** must meet breast pump; must meet directly breast pump
+
+**Our top 3 today (pass):**
+
+1. Chelan-Douglas Health District WIC breast pumps and breastfeeding help (breast_pump, pregnancy and parenting support, 0.0 km)
+   - Source quote (service tags): "We have breastfeeding experts that can help you with troubleshooting feeding difficulties, provide information and resources about breastfeeding after going back to work or school and can help provide breast pumps" ([page](https://www.cdhd.wa.gov/wic-women-infants-children))
+   - Source quote (hours): "Office Hours: 9am to 5pm (Monday through Thursday)" ([page](https://www.cdhd.wa.gov/wic-women-infants-children))
+   - Record source: [Hand-checked entry from https://www.cdhd.wa.gov/wic-women-infants-children](https://www.cdhd.wa.gov/wic-women-infants-children)
+2. Wenatchee Community Services Office (food, money, 1.9 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. CVCH East Wenatchee Express Care (child health, health coverage, 0.6 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-259: Zainab (King County)
+
+**Case:** Kent 98032, pregnant, lost wallet: a state ID card
+
+**Profile:** Age 24; pregnant, due 2027-05-20; 1 child (age 2); King County (ZIP 98032); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** id documents
+
+> I'm pregnant, due in May. I need id documents.
+
+**Checks:** must meet id documents; must meet directly id documents
+
+**Our top 3 today (pass):**
+
+1. DOL driver licensing office: state ID cards (Kent) (id_documents, 0.0 km)
+   - Source quote (service tags): "Get an ID card." ([page](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=316&oid=26))
+   - Source quote (access mode): "Walk-in services are extremely limited or may be unavailable." ([page](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=316&oid=26))
+   - Record source: [Hand-checked entry from https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=316&oid=26](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=316&oid=26)
+2. King South Community Services Office (food, money, 0.3 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Sea Mar CHC - Kent 233 2nd Ave. S. (child health, health coverage, 1.3 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+
+## EDGE-260: Shanice (Pierce County)
+
+**Case:** Tacoma 98405, postpartum, father not paying: child support
+
+**Profile:** Age 28; postpartum; 2 children (ages 0, 5); Pierce County (ZIP 98405); speaks English; not working; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** child support
+
+> I had my baby. I need child support.
+
+**Checks:** must meet child support; must meet directly child support
+
+**Our top 3 today (pass):**
+
+1. DSHS Division of Child Support office (Tacoma) (child_support, 0.0 km)
+   - Source quote (service tags): "Child Support Services" ([page](https://www.dshs.wa.gov/office-locations?title=&field_office_type_target_id=1075))
+   - Source quote (service tags): "Secure your family’s well-being with child support enforcement, parentage establishment services, resources for employers and other programs for the community." ([page](https://www.dshs.wa.gov/esa/division-child-support))
+   - Record source: [Hand-checked entry from https://www.dshs.wa.gov/office-locations?title=&field_office_type_target_id=1075](https://www.dshs.wa.gov/office-locations?title=&field_office_type_target_id=1075)
+2. Sea Mar CHC - Tacoma S. Cushman Ave. (child health, health coverage, 0.4 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
+
+## EDGE-261: Kaycee (Asotin County)
+
+**Case:** Clarkston 99403 (Asotin), pregnant, needs ID for a job: a state ID card nearby
+
+**Profile:** Age 22; pregnant, due 2027-02-14; 1 child (age 1); Asotin County (ZIP 99403); speaks English; unemployed; Apple Health (Medicaid); stable housing; has a car.
+
+**Needs asked:** id documents
+
+> I'm pregnant, due in February. I need id documents.
+
+**Checks:** must meet id documents; must meet directly id documents
+
+**Our top 3 today (pass):**
+
+1. DOL driver licensing office: state ID cards (Clarkston) (id_documents, 0.0 km)
+   - Source quote (service tags): "Get an ID card." ([page](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=115&oid=64))
+   - Source quote (access mode): "Walk-in services are extremely limited or may be unavailable." ([page](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=115&oid=64))
+   - Record source: [Hand-checked entry from https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=115&oid=64](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=115&oid=64)
+2. Clarkston Community Services Office (food, money, 1.2 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Lewis and Clark Dental Clinic (health coverage, 0.8 km)
+   - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+
+## EDGE-262: Rosario (Clark County)
+
+**Case:** Vancouver 98660, pregnant, doubled up: shower and laundry
+
+**Profile:** Age 33; pregnant, due 2027-06-12; Clark County (ZIP 98660); speaks English; unemployed; Apple Health (Medicaid); doubled up with others; walk.
+
+**Needs asked:** hygiene. **Also screened:** housing
+
+> I'm pregnant, due in June. We're staying with family. I need hygiene.
+
+**Checks:** must meet hygiene; must meet directly hygiene
+
+**Our top 3 today (pass):**
+
+1. Friends of the Carpenter day center: showers and laundry (Vancouver) (hygiene, 0.0 km)
+   - Source quote (service tags): "Friends of the Carpenter has two on-site showers. Showers are limited to 20 minutes each, and we have on-site hygiene products, washcloths, and towels." ([page](https://www.friendsofthecarpenter.org/pages/our-services))
+   - Source quote (service tags): "Friends of the Carpenter has four on-site washers and dryers." ([page](https://www.friendsofthecarpenter.org/pages/our-services))
+   - Record source: [Hand-checked entry from https://www.friendsofthecarpenter.org/pages/our-services](https://www.friendsofthecarpenter.org/pages/our-services)
+2. Council for the Homeless Housing Hotline (housing, 6.7 km)
+   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
+3. Sea Mar CHC - Vancouver 317 E 39th St (child health, health coverage, 1.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))

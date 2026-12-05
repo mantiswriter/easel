@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T21:31:34+00:00",
- "total_records": 3487,
+ "built_at": "2026-12-05T21:46:19+00:00",
+ "total_records": 3555,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -54,7 +54,7 @@
    "normalized": 295,
    "kept": 295,
    "errors": 0,
-   "warnings": 555
+   "warnings": 554
   },
   {
    "id": "commerce_coordinated_entry",
@@ -195,19 +195,19 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 965,
-   "kept": 965,
+   "normalized": 1033,
+   "kept": 1033,
    "errors": 0,
-   "warnings": 742
+   "warnings": 806
   }
  ],
  "issue_counts": {
-  "warning:no_coords": 1464,
-  "warning:no_county": 25,
+  "warning:no_coords": 1528,
+  "warning:no_county": 24,
   "warning:stale_source": 466
  },
  "fetch_errors": {},
- "possible_duplicates": 639,
+ "possible_duplicates": 660,
  "per_program": {
   "apple_health_pregnancy": 446,
   "apple_health_kids": 446,
@@ -232,7 +232,7 @@
   "primary_care": 555,
   "eceap": 469,
   "health_center": 443,
-  "resource_navigation": 317,
+  "resource_navigation": 318,
   "parenting_support": 310,
   "pregnant_postpartum_program": 249,
   "food_bank": 211,
@@ -252,13 +252,14 @@
   "doula": 63,
   "benefits_office": 63,
   "adult_education": 55,
-  "lactation": 51,
+  "lactation": 52,
   "family_planning": 51,
   "pregnancy_testing": 51,
+  "id_documents": 47,
   "sexual_assault": 45,
   "diaper_bank": 44,
+  "statewide": 40,
   "nemt_broker": 39,
-  "statewide": 39,
   "caregiver_support": 37,
   "meal_program": 36,
   "legal_aid": 35,
@@ -267,8 +268,8 @@
   "aian_head_start": 27,
   "baby_supplies": 27,
   "weatherization": 24,
+  "hygiene_center": 24,
   "employment_services": 23,
-  "hygiene_center": 22,
   "perinatal_mental_health": 21,
   "home_repair": 21,
   "rides_general": 20,
@@ -276,6 +277,7 @@
   "rent_utility_help": 18,
   "free_store": 17,
   "dental_care": 17,
+  "child_support": 15,
   "pcap": 15,
   "mental_health": 14,
   "tax_prep": 14,
@@ -284,6 +286,7 @@
   "pet_care": 13,
   "mutual_aid": 10,
   "community_fridge": 6,
+  "car_seat": 5,
   "immigration_legal": 4,
   "diabetes_education": 4,
   "lead_hazard": 3,
@@ -291,29 +294,26 @@
   "tenant_rights": 2,
   "medication_help": 2,
   "tobacco_quitline": 2,
+  "breast_pump": 2,
   "immunization": 2,
-  "id_documents": 2,
+  "internet_device": 2,
   "paid_leave": 1,
   "phone_internet_help": 1,
   "child_care_referral": 1,
   "child_care_subsidy": 1,
   "opioid_treatment_program": 1,
-  "breast_pump": 1,
-  "child_support": 1,
-  "car_seat": 1,
   "pregnancy_loss_support": 1,
   "deaf_mental_health": 1,
-  "internet_device": 1,
   "food_benefit": 1
  },
  "field_coverage": {
   "lat": 1525,
-  "languages": 172,
-  "hours": 899,
-  "modality": 3375,
-  "fit_tags": 64,
-  "access_mode": 100,
-  "cost": 1226,
+  "languages": 173,
+  "hours": 948,
+  "modality": 3443,
+  "fit_tags": 65,
+  "access_mode": 152,
+  "cost": 1230,
   "id_required": 42,
   "transit_access": 0,
   "waitlist_status": 6,
@@ -321,7 +321,7 @@
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 2029,
+  "accepted": 2166,
   "pending_review": 3,
   "rejected": [
    {
@@ -1125,36 +1125,36 @@
     ]
    }
   ],
-  "rejected_count": 1658,
+  "rejected_count": 1830,
   "coverage_before": {
-   "cost": 1208,
-   "access_mode": 92,
+   "cost": 1212,
+   "access_mode": 144,
    "id_required": 32,
-   "languages": 106,
+   "languages": 107,
    "populations_served": 0,
    "eligibility_requirements": 0,
-   "hours": 848,
-   "fit_tags": 35,
+   "hours": 897,
+   "fit_tags": 36,
    "waitlist_status": 6
   },
   "coverage_after": {
-   "cost": 1226,
-   "access_mode": 100,
+   "cost": 1230,
+   "access_mode": 152,
    "id_required": 42,
-   "languages": 172,
+   "languages": 173,
    "populations_served": 68,
    "eligibility_requirements": 250,
-   "hours": 899,
-   "fit_tags": 64,
+   "hours": 948,
+   "fit_tags": 65,
    "waitlist_status": 6
   }
  },
  "burden_score_mean": 8.6,
  "badges": {
-  "Free or sliding fee": 1226,
-  "Can start by phone": 682,
-  "Evening or weekend hours": 117,
-  "Walk-in, no appointment": 69,
+  "Free or sliding fee": 1230,
+  "Can start by phone": 684,
+  "Evening or weekend hours": 148,
+  "Walk-in, no appointment": 71,
   "No ID needed": 29
  },
  "referrals": {
