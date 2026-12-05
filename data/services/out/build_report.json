@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T05:22:50+00:00",
- "total_records": 4288,
+ "built_at": "2026-12-05T05:38:00+00:00",
+ "total_records": 4351,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -120,6 +120,15 @@
    "warnings": 0
   },
   {
+   "id": "dshs_dv_programs",
+   "status": "PASS",
+   "build_status": "ok",
+   "normalized": 63,
+   "kept": 63,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
    "id": "planned_parenthood_wa",
    "status": "PENDING (blocked)",
    "build_status": "no raw data",
@@ -220,6 +229,7 @@
   "coordinated_entry": 96,
   "food_bank": 90,
   "substance_use_treatment": 86,
+  "domestic_violence": 71,
   "birth_center": 69,
   "doula": 63,
   "lactation": 51,
@@ -236,7 +246,6 @@
   "peer_support": 11,
   "mutual_aid": 10,
   "statewide": 9,
-  "domestic_violence": 8,
   "emergency_shelter": 7,
   "community_fridge": 5,
   "meal_program": 5,
@@ -254,7 +263,7 @@
   "lat": 2922,
   "languages": 135,
   "hours": 606,
-  "modality": 4210,
+  "modality": 4259,
   "fit_tags": 39,
   "access_mode": 42,
   "cost": 856,
@@ -292,10 +301,10 @@
    "waitlist_status": 4
   }
  },
- "burden_score_mean": 3.7,
+ "burden_score_mean": 3.8,
  "badges": {
   "Free or sliding fee": 856,
-  "Can start by phone": 191,
+  "Can start by phone": 240,
   "Evening or weekend hours": 33,
   "No ID needed": 24,
   "Walk-in, no appointment": 23

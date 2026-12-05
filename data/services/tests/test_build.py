@@ -209,6 +209,17 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertTrue(all({"program_id": "nurse_family_partnership", "relation": "delivers"} in r["programs"]
                             for r in nfp))
 
+    def test_dshs_dv_programs(self):
+        dv = self.ids("dshs_dv_programs")
+        names = {r["name"] for r in dv}
+        self.assertNotIn("Samish Social Services", names)  # tribal: link-only, left out
+        self.assertNotIn("Lummi Victims of Crime", names)
+        self.assertTrue(all(r["address"] is None and r["service_tags"] == ["domestic_violence"] for r in dv))
+        lw = next(r for r in dv if r["name"] == "LifeWire")
+        self.assertEqual((lw["phone"], lw["city"], lw["attributes"]["office_phone"]), ("(425) 746-1940", "Bellevue", "(425) 562-8840"))
+        mother_africa = next(r for r in dv if r["name"] == "Mother Africa")
+        self.assertEqual(mother_africa["attributes"]["dshs_category"], "Culturally and Community Specific")
+
     def test_wscap_caa(self):
         caa = {r["name"]: r for r in self.ids("wscap_caa")}
         self.assertNotIn("Seattle Conservation Corps (City of Seattle)", caa)

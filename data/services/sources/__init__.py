@@ -14,6 +14,7 @@ ORDER = [
     "dcyf_strengthening_families",
     "wsda_efap_leads",
     "wscap_caa",
+    "dshs_dv_programs",
     "planned_parenthood_wa",
     "seattle_food_committee",
     "commerce_liheap",
