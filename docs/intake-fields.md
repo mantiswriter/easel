@@ -36,9 +36,16 @@ field as **missing info**, never as "no". Source of the v3 fields: `evals/person
 
 | Field | Type | Notes |
 |-------|------|-------|
-| `help_wanted` | list: food, housing, health_insurance, bills, child_care, rides, baby_supplies, utilities, phone_internet, emotional_support, time_off_work, pregnancy_baby_support, child_health_needs, declined | Asked first, always |
+| `help_wanted` | list: food, housing, health_insurance, bills, child_care, rides, baby_supplies, utilities, phone_internet, emotional_support, time_off_work, pregnancy_baby_support, child_health_needs, home_repair_safety, legal_help, employment, social_connection, caregiver_support, pet_care, none_right_now, declined | Asked first, always. `rides` covers appointments, work and errands. `none_right_now` is a real answer (not missing info), different from `declined`, and is never combined with other codes. New codes map to service tags in `data/services/recommend.py` `NEED_TAGS` |
 | `hvs_worried_food`, `hvs_food_ran_out` | enum: often, sometimes, never, declined | Hunger Vital Sign (Hager et al., Pediatrics 2010); positive if either is often or sometimes. Cite when used |
-| `transport_barrier` | enum: yes, no, declined | Asked if rides not already picked |
+| `transport_barrier` | enum: yes, no, declined | No ride to a doctor visit or medicine, last 12 months. Asked if rides not already picked |
+| `transport_barrier_daily` | enum: yes, no, declined | No ride to work, school or errands, last 12 months. Asked if rides not already picked. Points to `transit_fare_help` and `rides_general` sites |
+| `financial_strain` | enum: very_hard, somewhat_hard, not_hard, declined | AHC HRSN financial strain item ("How hard is it for you to pay for the very basics..."). Positive if very or somewhat hard: screened need `financial_strain`. Cite when used |
+| `rent_late_12mo` | enum: yes, no, not_applicable, declined | Could not pay rent or mortgage on time, last 12 months. Asked if `housing_status` is stable or at_risk. Yes adds screened need `housing` |
+| `home_problems` | list: pests, mold, lead, no_heat, stove, smoke_alarm, water_leaks, none, declined | AHC HRSN housing quality item, cite when used. Any problem adds screened need `home_repair_safety`. Service tags: lead -> `lead_hazard`; no_heat -> `energy_assistance`, `weatherization`; pests, mold, stove, water_leaks -> `home_repair`; smoke_alarm -> `smoke_alarm`. Not asked in a shelter or with no steady place |
+| `followup_preference` | enum: navigator_call, text, client_calls, self_serve_online, declined | How the client wants help. Follow-up only, never eligibility or order. No phone number is stored in this project |
 | `risk_factors` | list: high_blood_pressure, diabetes, high_risk_pregnancy, depression_anxiety, substance_use, declined | Treatment programs are suggested only when substance_use is present |
 
 Optional fit preferences (for ranking, not eligibility): `language`, `transport`, `religion`, `lgbtq_affirming`, `diet`, `safety`.
+
+The ranking fields above cover every domain of Kaiser Permanente's Brief Social Health Screener (food, housing, housing quality, transportation, finances, help wanted, assistance preference). Kaiser's wording is not copied; the two AHC items are used under CMS's published citation terms. See `evals/persona_experiment/v3/SOURCES_RUN3.md`.
