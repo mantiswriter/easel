@@ -27,7 +27,7 @@ WA 211 data is excluded (terms forbid reuse); linking people to wa211.org is fin
 | [`commerce_liheap`](https://www.commerce.wa.gov/community-opportunities/liheap/) LIHEAP energy assistance agencies by county (WA Commerce list, checked on each agency's page) | WA Department of Commerce; each local agency | **PASS** | 30  | 2026-12-05 | Public state web page and agency pages (facts: agency names, phones, addresses, hours). Attribute WA Commerce. | Commerce page last updated 2026-11-18; agency pages read 2026-12-05. Re-check each heating season (October). |
 | [`dshs_cso`](https://www.dshs.wa.gov/office-locations) DSHS Community Services Office locations | WA Department of Social and Health Services | **PASS** | 51  | 2026-12-05 | Public state web page (facts: office names, addresses, phone, hours, coordinates). Attribute WA DSHS. | Read 2026-12-05 from the locator (Service = Community Services Office) and each office's own page. |
 | [`statewide_lines`](manual/statewide_lines.csv) Statewide program lines (see data/services/manual/statewide_lines.csv) | Each row cites its own official page | **PASS** | 4  | 2026-12-05 | Facts from each row's official page | Manual. Re-check rows older than 180 days. |
-| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 1136  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
+| [`curated`](curated/services.csv) Hand-curated rows (see data/services/curated/services.csv) | Each row cites its own official page | **PASS** | 1207  | 2026-12-04 | Facts from each row's source page | Manual. Re-check rows older than 180 days. |
 
 ## What each check found
 
