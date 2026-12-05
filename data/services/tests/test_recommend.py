@@ -211,6 +211,23 @@ class TestRecommend(unittest.TestCase):
         p["veteran"] = "yes"
         self.assertIn("vet", [t["service_id"] for t in rc.recommend(p, services, places)["top"]])
 
+    def test_stated_restrictions(self):
+        def name_site(n):
+            x = site("x", ["coordinated_entry"])
+            x["name"] = n
+            return rc.stated_restrictions(x)
+        self.assertEqual(name_site("Additional Access Points for Young Adults (Non-Parenting): For those between 17.5 and 24 years old"),
+                         {"age": (17.5, 24.0), "no_children": True})
+        self.assertEqual(name_site("Northwest Youth Services - Youth & Young Adults 13-24"), {"age": (13.0, 24.0)})
+        self.assertEqual(name_site("Community Youth Services - Youth & Young Adults to Age 24"), {"age": (0.0, 24.0)})
+        self.assertEqual(name_site("VOA - Youth & Young Adult Singles and Families with or without Children"), {})
+        self.assertEqual(name_site("Share and Care House - HEN Clients Only"), {"hen_only": True})
+        y = site("young", ["coordinated_entry"])
+        y["name"] = "Young Adults (Non-Parenting) between 17.5 and 24 years old"
+        services = self.services + [y]
+        p = persona(help_wanted="housing", HOUSING_status="eligible_now", age="22", pregnancy_status="pregnant")
+        self.assertNotIn("young", [t["service_id"] for t in rc.recommend(p, services, rc.Places(services))["top"]])
+
     def test_deterministic(self):
         a = rc.recommend(persona(), self.services, self.places)
         b = rc.recommend(persona(), list(self.services), rc.Places(self.services))

@@ -178,7 +178,7 @@
     ]
    }
   ],
-  "n_candidates": 1090,
+  "n_candidates": 1089,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -845,7 +845,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1377,
+  "n_candidates": 1375,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1331,7 +1331,7 @@
     ]
    }
   ],
-  "n_candidates": 1373,
+  "n_candidates": 1371,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1475,7 +1475,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1360,
+  "n_candidates": 1358,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1939,7 +1939,7 @@
     ]
    }
   ],
-  "n_candidates": 1365,
+  "n_candidates": 1359,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -2104,7 +2104,7 @@
     ]
    }
   ],
-  "n_candidates": 1166,
+  "n_candidates": 1165,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2611,7 +2611,7 @@
     ]
    }
   ],
-  "n_candidates": 832,
+  "n_candidates": 830,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -3705,7 +3705,7 @@
     ]
    },
    {
-    "sites": 18,
+    "sites": 13,
     "program": "housing_coordinated_entry",
     "reason": "No housing crisis reported.",
     "rule_ids": [
@@ -3731,7 +3731,7 @@
     ]
    }
   ],
-  "n_candidates": 1247,
+  "n_candidates": 1246,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4068,7 +4068,7 @@
     ]
    }
   ],
-  "n_candidates": 1395,
+  "n_candidates": 1393,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4571,7 +4571,7 @@
     ]
    }
   ],
-  "n_candidates": 209,
+  "n_candidates": 208,
   "unmet_needs": [
    "safety"
   ],
@@ -4716,7 +4716,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1246,
+  "n_candidates": 1245,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4868,7 +4868,7 @@
     ]
    }
   ],
-  "n_candidates": 1461,
+  "n_candidates": 1455,
   "unmet_needs": [
    "housing"
   ],
@@ -5012,7 +5012,7 @@
   ],
   "excluded": [
    {
-    "sites": 14,
+    "sites": 10,
     "program": "housing_coordinated_entry",
     "reason": "No housing crisis reported.",
     "rule_ids": [
@@ -5991,7 +5991,7 @@
     ]
    }
   ],
-  "n_candidates": 1245,
+  "n_candidates": 1240,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6143,7 +6143,7 @@
     ]
    }
   ],
-  "n_candidates": 1085,
+  "n_candidates": 1084,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6298,7 +6298,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 613,
+  "n_candidates": 612,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6438,7 +6438,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1206,
+  "n_candidates": 1205,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6581,7 +6581,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1360,
+  "n_candidates": 1358,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6683,48 +6683,45 @@
     "score": 147.3
    },
    {
-    "service_id": "curated:a27afd5a6555",
-    "name": "Southwest Youth & Family Services",
-    "org": "Southwest Youth & Family Services",
+    "service_id": "curated:c502ad37f343",
+    "name": "CISC South King County Family Resource Center (Renton)",
+    "org": "Chinese Information and Service Center",
     "sector": "nonprofit",
-    "why": "you asked for help with health coverage; free",
+    "why": "you asked for help with health coverage",
     "needs_met": [
      "health_coverage"
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 21.9,
+    "distance_km": 11.8,
     "distance_precision": "zip",
     "distance_note": "approximate (site has no map point)",
     "modality": [
-     "in_person",
-     "virtual"
+     "in_person"
     ],
-    "address": "4555 Delridge Way SW, Seattle",
-    "phone": "(206) 937-7680",
-    "url": "https://swyfs.org",
+    "address": "725 Powell Ave SW #100, Renton",
+    "phone": "(206) 624-5633",
+    "url": "https://cisc-seattle.org/family-support/",
     "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone"
-    ],
-    "burden_score": 29,
+    "access_mode": "appointment",
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
-     "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://swyfs.org",
-    "source_name": "Hand-checked entry from https://swyfs.org",
-    "score": 141.5
+    "source_url": "https://cisc-seattle.org/family-support/",
+    "source_name": "Hand-checked entry from https://cisc-seattle.org/family-support/",
+    "score": 141.2
    }
   ],
   "excluded": [],
-  "n_candidates": 196,
+  "n_candidates": 195,
   "unmet_needs": [
    "transportation"
   ],
@@ -6879,7 +6876,7 @@
     ]
    }
   ],
-  "n_candidates": 1330,
+  "n_candidates": 1328,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7359,7 +7356,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1349,
+  "n_candidates": 1347,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7512,7 +7509,7 @@
     ]
    }
   ],
-  "n_candidates": 1376,
+  "n_candidates": 1374,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7796,7 +7793,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1334,
+  "n_candidates": 1332,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8145,7 +8142,7 @@
     ]
    }
   ],
-  "n_candidates": 896,
+  "n_candidates": 894,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8294,7 +8291,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 833,
+  "n_candidates": 831,
   "unmet_needs": [
    "transportation"
   ],
@@ -8447,7 +8444,7 @@
     ]
    },
    {
-    "sites": 4,
+    "sites": 3,
     "program": "housing_coordinated_entry",
     "reason": "No housing crisis reported.",
     "rule_ids": [
@@ -8528,8 +8525,8 @@
     "score": 112.6
    },
    {
-    "service_id": "commerce_coordinated_entry:86c56753deed",
-    "name": "Catholic Community Services - HEN Clients Only",
+    "service_id": "commerce_coordinated_entry:2c2b8f8126d8",
+    "name": "Housing Solutions Center – Bremerton",
     "org": null,
     "sector": null,
     "why": "your answers suggest housing",
@@ -8546,9 +8543,9 @@
     "modality": [
      "in_person"
     ],
-    "address": "285 5th St Suite 2, Bremerton",
-    "phone": "(360) 373-0638",
-    "url": "https://ccsww.org",
+    "address": "1201 Park Ave, Bremerton",
+    "phone": "(360) 473-2035",
+    "url": "https://www.kcr.org/housing/",
     "hours": null,
     "access_mode": null,
     "cost": null,
@@ -8621,7 +8618,7 @@
     ]
    }
   ],
-  "n_candidates": 1077,
+  "n_candidates": 1071,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8776,7 +8773,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1436,
+  "n_candidates": 1434,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8945,7 +8942,7 @@
     ]
    }
   ],
-  "n_candidates": 1350,
+  "n_candidates": 1349,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -9393,7 +9390,7 @@
     ]
    }
   ],
-  "n_candidates": 82,
+  "n_candidates": 81,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9848,7 +9845,7 @@
     ]
    }
   ],
-  "n_candidates": 289,
+  "n_candidates": 288,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10652,7 +10649,7 @@
     ]
    }
   ],
-  "n_candidates": 79,
+  "n_candidates": 78,
   "unmet_needs": [
    "food"
   ],
@@ -10811,7 +10808,7 @@
     ]
    }
   ],
-  "n_candidates": 49,
+  "n_candidates": 48,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11107,7 +11104,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 313,
+  "n_candidates": 311,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11278,7 +11275,7 @@
     ]
    }
   ],
-  "n_candidates": 1225,
+  "n_candidates": 1220,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11424,7 +11421,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 138,
+  "n_candidates": 137,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11598,7 +11595,7 @@
     ]
    }
   ],
-  "n_candidates": 1391,
+  "n_candidates": 1389,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11770,7 +11767,7 @@
     ]
    }
   ],
-  "n_candidates": 1333,
+  "n_candidates": 1331,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12070,7 +12067,7 @@
     ]
    }
   ],
-  "n_candidates": 1288,
+  "n_candidates": 1287,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12387,7 +12384,7 @@
     ]
    }
   ],
-  "n_candidates": 172,
+  "n_candidates": 171,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12701,7 +12698,7 @@
     ]
    }
   ],
-  "n_candidates": 628,
+  "n_candidates": 623,
   "unmet_needs": [
    "housing"
   ],
@@ -12857,7 +12854,7 @@
     ]
    }
   ],
-  "n_candidates": 1360,
+  "n_candidates": 1358,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13024,7 +13021,7 @@
     ]
    }
   ],
-  "n_candidates": 1377,
+  "n_candidates": 1375,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -13197,7 +13194,7 @@
     ]
    }
   ],
-  "n_candidates": 172,
+  "n_candidates": 171,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13836,7 +13833,7 @@
     ]
    }
   ],
-  "n_candidates": 238,
+  "n_candidates": 236,
   "unmet_needs": [
    "food"
   ],
@@ -14306,7 +14303,7 @@
     ]
    }
   ],
-  "n_candidates": 920,
+  "n_candidates": 918,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14448,7 +14445,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1379,
+  "n_candidates": 1373,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14600,7 +14597,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1337,
+  "n_candidates": 1335,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14751,7 +14748,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1336,
+  "n_candidates": 1334,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14917,7 +14914,7 @@
     ]
    }
   ],
-  "n_candidates": 1354,
+  "n_candidates": 1348,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -15229,7 +15226,7 @@
     ]
    }
   ],
-  "n_candidates": 1409,
+  "n_candidates": 1402,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15390,7 +15387,7 @@
     ]
    }
   ],
-  "n_candidates": 841,
+  "n_candidates": 831,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15534,7 +15531,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 1351,
+  "n_candidates": 1345,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15690,7 +15687,7 @@
     ]
    }
   ],
-  "n_candidates": 1444,
+  "n_candidates": 1436,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15872,7 +15869,7 @@
     ]
    }
   ],
-  "n_candidates": 850,
+  "n_candidates": 844,
   "unmet_needs": [],
   "no_eligible_site": []
  }
