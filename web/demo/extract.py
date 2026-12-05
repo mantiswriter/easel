@@ -84,7 +84,10 @@ substring match; anything paraphrased is thrown away.
 YYYY-MM-DD; compute due_date from gestational weeks and the visit date if needed.
 - adults_in_household counts the client. children_ages excludes a baby not yet born.
 - help_wanted lists only what the client asked for; needs you only infer go in the screening fields instead.
-- Set confirm true for anything estimated, inferred, computed or sensitive (income, immigration, mental health, safety)."""
+- community: fill only when the client says they want services for a specific community, using the community \
+they name. Never infer it from language, name, country, religion or anything else.
+- Set confirm true for anything estimated, inferred, computed or sensitive (income, immigration, mental health, safety, \
+community)."""
 
 
 def _schema():

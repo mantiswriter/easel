@@ -7,10 +7,13 @@ to the navigator is taken from survey_v3.json, so the two can't drift.
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SURVEY = ROOT / "evals" / "persona_experiment" / "v3" / "survey_v3.json"
+sys.path.insert(0, str(ROOT / "data" / "services"))
+from lib.taxonomy import COMMUNITIES  # noqa: E402
 
 YN = [("yes", "Yes"), ("no", "No"), ("not_sure", "Not sure"), ("declined", "Prefer not to answer")]
 OFTEN = [("often", "Often true"), ("sometimes", "Sometimes true"), ("never", "Never true"), ("declined", "Prefer not to answer")]
@@ -78,8 +81,11 @@ FIELDS = {
     "lgbtq_affirming": ("LGBTQ+ affirming place", "one", [("required", "Must have"), ("preferred", "Would like"),
                                                           ("no_preference", "No preference")]),
     "safety": ("Safety needs", "many", [("confidential_address", "Confidential address"), ("women_only_staff", "Women staff")]),
+    # Optional, ranking only (never eligibility). Codes and labels come from data/services/lib/taxonomy.py.
+    "community": ("Services for a specific community (optional)", "many",
+                  [(k, lab) for k, (lab, _) in COMMUNITIES.items()] + [("declined", "Prefer not to answer")]),
 }
-SENSITIVE = {"immigration_status", "risk_factors", "income_earned_monthly", "income_other_monthly", "housing_status"}
+SENSITIVE = {"community", "immigration_status", "risk_factors", "income_earned_monthly", "income_other_monthly", "housing_status"}
 
 
 def catalog():

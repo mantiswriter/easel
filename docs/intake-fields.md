@@ -43,7 +43,8 @@ field as **missing info**, never as "no". Source of the v3 fields: `evals/person
 
 Optional fit preferences (for ranking, not eligibility): `language`, `transport`, `religion`, `lgbtq_affirming`, `diet`, `safety`, `community`.
 
-`community` (optional list, ranking only): communities the person chooses to name, from
+`community` (optional list, ranking only). Question: "Would you like services for a specific community?" The
+communities the person chooses to name, from
 `aian, black, african_immigrant, ethiopian, eritrean, somali, latino, asian, chinese, filipino, korean, vietnamese,
 south_asian, pacific_islander, marshallese, mena, afghan, immigrant_refugee, deaf` (or `declined`). Labels and parent
 groups are in `data/services/lib/taxonomy.py` (`COMMUNITIES`). It is never required, never shown to the engine and never

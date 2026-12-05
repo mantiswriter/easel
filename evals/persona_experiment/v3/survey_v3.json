@@ -471,10 +471,8 @@
         },
         {
           "id": "community",
-          "fields": [
-            "community"
-          ],
-          "text": "Some programs are run by and for a particular community. Would you like us to look for one for your community? You can name any community, or skip this.",
+          "field": "community",
+          "text": "Would you like services for a specific community? Some programs are run by and for a particular community. You can name one or more, or skip this.",
           "answers": "any of: aian, black, african_immigrant, ethiopian, eritrean, somali, latino, asian, chinese, filipino, korean, vietnamese, south_asian, pacific_islander, marshallese, mena, afghan, immigrant_refugee, deaf | skip",
           "why": "To put programs for your community first. It never changes what you qualify for, and skipping it changes nothing.",
           "affects": "ranking only",
