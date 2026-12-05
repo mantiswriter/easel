@@ -643,7 +643,7 @@ def recommend(p, services, places, top_n=3):
                       "statuses": info["statuses"], "screened": screened, "km": dist, "km_precision": prec, "why": why, "pref": pref})
     cands.sort(key=lambda c: (-c["score"], c["km"] if c["km"] is not None else 999, c["s"]["name"]))
     # Pick top N spread across needs and kinds of place.
-    top, cov_direct, cov_any, kinds = [], set(), set(), set()
+    top, cov_direct, cov_any, kinds, orgs = [], set(), set(), set(), set()
     pool = list(cands)
     # Urgent needs come first when three picks can't cover everything: safety, and housing for someone without a
     # steady place or at risk of losing one.
@@ -674,12 +674,15 @@ def recommend(p, services, places, top_n=3):
                 gain = 20
             # The private-practice penalty only applies until a community option for that need is picked.
             back = c["private_pen"] if set(c["met"]) <= cov_direct else 0
-            return gain + c["other"] + back - (50 if _kind(c["s"]) in kinds else 0)
+            # A second site of an organization already picked repeats what that organization offers: prefer another one.
+            same_org = 40 if (c["s"].get("org") or "") and c["s"]["org"] in orgs else 0
+            return gain + c["other"] + back - (50 if _kind(c["s"]) in kinds else 0) - same_org
         best = max(pool, key=lambda c: (eff(c), -pool.index(c)))
         top.append(best)
         cov_any |= set(best["met"])
         cov_direct |= set(best["direct"])
         kinds.add(_kind(best["s"]))
+        orgs.add(best["s"].get("org") or "")
         # The same place listed by two sources (an HRSA clinic and its First Steps listing): show it once.
         pool = [c for c in pool if c is not best and not _same_place(c["s"], best["s"])]
     # Programs this person is clearly ineligible for that would have met a need, even with no site nearby.

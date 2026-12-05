@@ -203,7 +203,7 @@
     ]
    }
   ],
-  "n_candidates": 202,
+  "n_candidates": 211,
   "unmet_needs": [
    "phone_internet",
    "transportation"
@@ -575,7 +575,7 @@
     ]
    }
   ],
-  "n_candidates": 120,
+  "n_candidates": 123,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -779,11 +779,13 @@
     "why": "you asked for help with health coverage; LGBTQ+ affirming; sliding fee",
     "needs_met": [
      "child_health",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
      "child_health",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "eligible_now",
     "programs": [
@@ -3530,9 +3532,9 @@
     "score": 119.4
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-029964",
-    "name": "Rhonda D Hauff Resource Center",
-    "org": "Yakima Neighborhood Health Services",
+    "service_id": "hrsa_health_centers:BPS-H80-040657",
+    "name": "Women's Health Mobile Unit",
+    "org": "Yakima Valley Farm Workers Clinic",
     "sector": null,
     "why": "you qualify for help with child health, health coverage; sliding fee",
     "needs_met": [
@@ -3548,16 +3550,16 @@
      "apple_health_pregnancy: eligible_now",
      "apple_health_kids: eligible_now"
     ],
-    "distance_km": 1.0,
+    "distance_km": 1.6,
     "distance_precision": "exact",
     "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "201 S 6th St, Yakima",
-    "phone": "(509) 853-2385",
-    "url": "https://www.ynhs.org",
-    "hours": "59.5 hours/week",
+    "address": "601 N Keys Rd, Yakima",
+    "phone": "(509) 865-6175",
+    "url": null,
+    "hours": "40 hours/week",
     "access_mode": null,
     "cost": "sliding_scale",
     "access_badges": [
@@ -3574,55 +3576,54 @@
     ],
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 95.7
+    "score": 95.2
    },
    {
-    "service_id": "hca_first_steps_mss:c708a05ced88",
-    "name": "Yakima Valley Farm Workers Clinic - Yakima Medical Dental Clinic",
-    "org": "Yakima Valley Farm Workers Clinic",
-    "sector": null,
-    "why": "you qualify for help with pregnancy and parenting support",
+    "service_id": "statewide_lines:e3d3a26ed7bf",
+    "name": "Lifeline Support Center (phone and internet discount)",
+    "org": "Universal Service Administrative Company (USAC)",
+    "sector": "government",
+    "why": "you qualify for help with phone internet; free",
     "needs_met": [
-     "pregnancy_and_parenting_support"
+     "phone_internet"
     ],
-    "needs_met_directly": [
-     "pregnancy_and_parenting_support"
-    ],
+    "needs_met_directly": [],
     "eligibility": "eligible_now",
     "programs": [
-     "first_steps: eligible_now"
+     "lifeline: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
     "modality": [
-     "in_person",
-     "home_visit"
+     "phone",
+     "virtual"
     ],
-    "address": "602 E Nob Hill Blvd., Yakima",
-    "phone": "(509) 248-3334",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "hours": null,
+    "address": null,
+    "phone": "(800) 234-9473",
+    "url": "https://www.lifelinesupport.org/",
+    "hours": "Every day 9am-9pm Eastern (6am-6pm Pacific)",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 43,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 90.0
+    "source_url": "https://www.lifelinesupport.org/get-help/",
+    "source_name": "Hand-checked entry from https://www.lifelinesupport.org/get-help/",
+    "score": 89.3
    }
   ],
   "excluded": [],
-  "n_candidates": 125,
+  "n_candidates": 128,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4508,7 +4509,7 @@
     ]
    }
   ],
-  "n_candidates": 47,
+  "n_candidates": 48,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5718,7 +5719,7 @@
     ]
    }
   ],
-  "n_candidates": 163,
+  "n_candidates": 167,
   "unmet_needs": [
    "transportation"
   ],
@@ -7703,47 +7704,54 @@
   ],
   "top": [
    {
-    "service_id": "curated:7cb2c20ebd9a",
-    "name": "Kaleidoscope Play & Learn group, Children’s Home Society of Washington (Seattle, Tuesdays & Thursdays 10:00 am, Spanish)",
-    "org": "Children’s Home Society of Washington",
-    "sector": "nonprofit",
-    "why": "you asked for help with pregnancy and parenting support; staff speak Spanish",
+    "service_id": "hrsa_health_centers:BPS-H80-004690",
+    "name": "ICHS - International District Medical & Dental Clinic",
+    "org": "International Community Health Services",
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support; staff speak Spanish; sliding fee",
     "needs_met": [
+     "child_health",
+     "health_coverage",
      "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
+     "child_health",
+     "health_coverage",
      "pregnancy_and_parenting_support"
     ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.9,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_later"
+    ],
+    "distance_km": 1.9,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "North Seattle Family Center, Northeast 125th Street, Seattle",
-    "phone": null,
-    "url": "https://www.brightspark.org/kaleidoscope/childrens-home-society-of-washington-2/",
-    "hours": "Tuesdays & Thursdays 10:00 am - 12:00 pm",
+    "address": "720 8th Ave S, Seattle",
+    "phone": "(206) 788-3700",
+    "url": "https://www.ichs.com",
+    "hours": "60 hours/week",
     "access_mode": null,
-    "cost": null,
+    "cost": "sliding_scale",
     "access_badges": [
+     "Free or sliding fee",
      "staff speak Spanish"
     ],
-    "burden_score": 0,
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.brightspark.org/kaleidoscope/childrens-home-society-of-washington-2/",
-    "source_name": "Hand-checked entry from https://www.brightspark.org/kaleidoscope/childrens-home-society-of-washington-2/",
-    "score": 164.3
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 180.0
    },
    {
     "service_id": "curated:0f92e8aad0c8",
@@ -7788,52 +7796,47 @@
     "score": 126.1
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-004690",
-    "name": "ICHS - International District Medical & Dental Clinic",
-    "org": "International Community Health Services",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; staff speak Spanish; sliding fee",
+    "service_id": "curated:7cb2c20ebd9a",
+    "name": "Kaleidoscope Play & Learn group, Children’s Home Society of Washington (Seattle, Tuesdays & Thursdays 10:00 am, Spanish)",
+    "org": "Children’s Home Society of Washington",
+    "sector": "nonprofit",
+    "why": "you asked for help with pregnancy and parenting support; staff speak Spanish",
     "needs_met": [
-     "child_health",
-     "health_coverage"
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
-     "child_health",
-     "health_coverage"
+     "pregnancy_and_parenting_support"
     ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_later"
-    ],
-    "distance_km": 1.9,
-    "distance_precision": "exact",
-    "distance_note": null,
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.9,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
      "in_person"
     ],
-    "address": "720 8th Ave S, Seattle",
-    "phone": "(206) 788-3700",
-    "url": "https://www.ichs.com",
-    "hours": "60 hours/week",
+    "address": "North Seattle Family Center, Northeast 125th Street, Seattle",
+    "phone": null,
+    "url": "https://www.brightspark.org/kaleidoscope/childrens-home-society-of-washington-2/",
+    "hours": "Tuesdays & Thursdays 10:00 am - 12:00 pm",
     "access_mode": null,
-    "cost": "sliding_scale",
+    "cost": null,
     "access_badges": [
-     "Free or sliding fee",
      "staff speak Spanish"
     ],
-    "burden_score": 14,
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 110.0
+    "source_url": "https://www.brightspark.org/kaleidoscope/childrens-home-society-of-washington-2/",
+    "source_name": "Hand-checked entry from https://www.brightspark.org/kaleidoscope/childrens-home-society-of-washington-2/",
+    "score": 164.3
    }
   ],
   "excluded": [],
@@ -7944,52 +7947,54 @@
     "score": 104.3
    },
    {
-    "service_id": "hrsa_health_centers:BPS-H80-010575",
-    "name": "Acrs",
-    "org": "International Community Health Services",
-    "sector": null,
-    "why": "you qualify for help with child health, health coverage; staff speak Spanish; sliding fee",
+    "service_id": "curated:bdfc561e97bc",
+    "name": "Help Me Grow Washington Hotline",
+    "org": "WithinReach",
+    "sector": "nonprofit",
+    "why": "you qualify for help with baby supplies, child health, food, health coverage, money; staff speak Spanish; free",
     "needs_met": [
+     "baby_supplies",
      "child_health",
-     "health_coverage"
+     "food",
+     "health_coverage",
+     "money"
     ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
+    "needs_met_directly": [],
     "eligibility": "eligible_now",
     "programs": [
      "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
+     "apple_health_kids: eligible_now",
+     "wic: eligible_now",
+     "basic_food: eligible_now"
     ],
-    "distance_km": 3.6,
-    "distance_precision": "exact",
+    "distance_km": null,
+    "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "in_person"
+     "phone"
     ],
-    "address": "3639 Martin Luther King Jr Way S, Seattle",
-    "phone": "(206) 788-3700",
-    "url": null,
-    "hours": "16 hours/week",
+    "address": null,
+    "phone": "(800) 322-2588",
+    "url": "https://helpmegrowwa.org/hotline",
+    "hours": null,
     "access_mode": null,
-    "cost": "sliding_scale",
+    "cost": "free",
     "access_badges": [
      "Free or sliding fee",
+     "Can start by phone",
      "staff speak Spanish"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 104.2
+    "source_url": "https://helpmegrowwa.org/hotline",
+    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
+    "score": 102.9
    }
   ],
   "excluded": [
@@ -8219,14 +8224,16 @@
     "name": "HealthPoint Kent East Hill",
     "org": "Healthpoint",
     "sector": null,
-    "why": "you qualify for help with child health, health coverage; LGBTQ+ affirming; sliding fee",
+    "why": "you qualify for help with child health, health coverage, pregnancy and parenting support; LGBTQ+ affirming; sliding fee",
     "needs_met": [
      "child_health",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
      "child_health",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "eligible_now",
     "programs": [
@@ -9018,7 +9025,7 @@
     ]
    }
   ],
-  "n_candidates": 64,
+  "n_candidates": 66,
   "unmet_needs": [
    "housing"
   ],
@@ -9253,10 +9260,12 @@
     "why": "your answers suggest child health; staff speak Spanish; sliding fee",
     "needs_met": [
      "child_health",
+     "family_planning",
      "health_coverage"
     ],
     "needs_met_directly": [
      "child_health",
+     "family_planning",
      "health_coverage"
     ],
     "eligibility": "eligible_now",
@@ -9363,6 +9372,56 @@
   ],
   "top": [
    {
+    "service_id": "hrsa_health_centers:BPS-H80-004690",
+    "name": "ICHS - International District Medical & Dental Clinic",
+    "org": "International Community Health Services",
+    "sector": null,
+    "why": "you asked for help with health coverage, pregnancy and parenting support; staff speak Spanish; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage",
+     "pregnancy_and_parenting_support"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage",
+     "pregnancy_and_parenting_support"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.9,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "720 8th Ave S, Seattle",
+    "phone": "(206) 788-3700",
+    "url": "https://www.ichs.com",
+    "hours": "60 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee",
+     "staff speak Spanish"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 177.6
+   },
+   {
     "service_id": "curated:9e5247842b88",
     "name": "THS Pregnant & Parenting Program (P3)",
     "org": "Therapeutic Health Services",
@@ -9407,54 +9466,6 @@
     "source_url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
     "source_name": "Hand-checked entry from https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
     "score": 208.8
-   },
-   {
-    "service_id": "hrsa_health_centers:BPS-H80-004690",
-    "name": "ICHS - International District Medical & Dental Clinic",
-    "org": "International Community Health Services",
-    "sector": null,
-    "why": "you asked for help with health coverage; staff speak Spanish; sliding fee",
-    "needs_met": [
-     "child_health",
-     "health_coverage"
-    ],
-    "needs_met_directly": [
-     "child_health",
-     "health_coverage"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now"
-    ],
-    "distance_km": 1.9,
-    "distance_precision": "exact",
-    "distance_note": null,
-    "modality": [
-     "in_person"
-    ],
-    "address": "720 8th Ave S, Seattle",
-    "phone": "(206) 788-3700",
-    "url": "https://www.ichs.com",
-    "hours": "60 hours/week",
-    "access_mode": null,
-    "cost": "sliding_scale",
-    "access_badges": [
-     "Free or sliding fee",
-     "staff speak Spanish"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-    "source_name": "Health Center Service Delivery and Look-Alike Sites",
-    "score": 177.6
    },
    {
     "service_id": "doh_wic_clinics:129",
@@ -9998,7 +10009,7 @@
     ]
    }
   ],
-  "n_candidates": 113,
+  "n_candidates": 121,
   "unmet_needs": [
    "transportation"
   ],
@@ -11324,7 +11335,7 @@
     ]
    }
   ],
-  "n_candidates": 99,
+  "n_candidates": 105,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -12266,13 +12277,15 @@
     "name": "Ichs - Holly Park Medical & Dental Clinic",
     "org": "International Community Health Services",
     "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "why": "you qualify for help with child health, family planning, health coverage; sliding fee",
     "needs_met": [
      "child_health",
+     "family_planning",
      "health_coverage"
     ],
     "needs_met_directly": [
      "child_health",
+     "family_planning",
      "health_coverage"
     ],
     "eligibility": "eligible_now",
@@ -13005,7 +13018,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 80,
+  "n_candidates": 82,
   "unmet_needs": [
    "food"
   ],
@@ -13180,7 +13193,7 @@
     ]
    }
   ],
-  "n_candidates": 125,
+  "n_candidates": 129,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -14028,7 +14041,7 @@
     ]
    }
   ],
-  "n_candidates": 134,
+  "n_candidates": 137,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -15615,11 +15628,13 @@
     "why": "your answers suggest child health; staff speak Russian; sliding fee",
     "needs_met": [
      "child_health",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
      "child_health",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "eligible_now",
     "programs": [
