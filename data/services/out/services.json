@@ -537629,5 +537629,3604 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from worksourceskc.org"
+ },
+ {
+  "id": "curated:b9e40d06010b",
+  "name": "St. James Cathedral Kitchen (hot dinner for anyone in need)",
+  "org": "St. James Cathedral",
+  "sector": null,
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": "804 Ninth Avenue",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98104",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 622-3559",
+  "url": "https://www.stjames-cathedral.org/outreach/kitchen.aspx",
+  "languages": [],
+  "hours": "Five days a week; dinner served 4:15 pm (line starts 3:00 pm)",
+  "eligibility_notes": "Hot dinner five days a week for anyone in need, all year (closed Christmas Day). Guests line up at 3:00 pm; dinner is served at 4:15 pm. Run by the Catholic cathedral.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "The Kitchen opens its doors five days a week to provide a nourishing, hot meal to those in need",
+     "url": "https://www.stjames-cathedral.org/outreach/kitchen.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:42+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "dinner 4:15 pm",
+     "quote": "All take their places in the Hall at 3:45pm and dinner is served at 4:15pm.",
+     "url": "https://www.stjames-cathedral.org/outreach/kitchen.aspx",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:43+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "The Cathedral Kitchen is one of many outreach programs of St. James Cathedral.",
+     "url": "https://www.stjames-cathedral.org/outreach/kitchen.aspx",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:43+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=St.+James+Cathedral+Kitchen+%28hot+dinner+for+anyone+in+need%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=St.+James+Cathedral+Kitchen+%28hot+dinner+for+anyone+in+need%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22St.+James+Cathedral+Kitchen+%28hot+dinner+for+anyone+in+need%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.stjames-cathedral.org/outreach/kitchen.aspx",
+  "source_publisher": "St. James Cathedral",
+  "source_record_id": null,
+  "source_url": "https://www.stjames-cathedral.org/outreach/kitchen.aspx",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from stjames-cathedral.org"
+ },
+ {
+  "id": "curated:b75bd5a153ff",
+  "name": "First Church Seattle Shared Breakfast (Sundays)",
+  "org": "First United Methodist Church of Seattle",
+  "sector": null,
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": "180 Denny Way",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://firstchurchseattle.org/shared-breakfast/",
+  "languages": [],
+  "hours": "Sunday 7:30-9:00 am",
+  "eligibility_notes": "Hot breakfast every Sunday 7:30-9:00 am at the Fellowship Hall entrance (corner of 2nd Ave and Denny Way). Open to anyone who needs a warm meal; dine-in or to-go.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "Shared Breakfast is First Church’s Food Ministry.",
+     "url": "https://firstchurchseattle.org/shared-breakfast/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:43+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Sunday 7:30-9:00 am",
+     "quote": "Join us every Sunday from 7:30–9:00 a.m. as we share food and fellowship with those who are hungry.",
+     "url": "https://firstchurchseattle.org/shared-breakfast/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:45+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "Shared Breakfast is First Church’s Food Ministry.",
+     "url": "https://firstchurchseattle.org/shared-breakfast/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:45+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=First+Church+Seattle+Shared+Breakfast+%28Sundays%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=First+Church+Seattle+Shared+Breakfast+%28Sundays%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22First+Church+Seattle+Shared+Breakfast+%28Sundays%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://firstchurchseattle.org/shared-breakfast/",
+  "source_publisher": "First United Methodist Church of Seattle",
+  "source_record_id": null,
+  "source_url": "https://firstchurchseattle.org/shared-breakfast/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from firstchurchseattle.org"
+ },
+ {
+  "id": "curated:d3be54fa060b",
+  "name": "All Pilgrims Church Community Dinner (Mondays)",
+  "org": "All Pilgrims Christian Church",
+  "sector": null,
+  "service_tags": [
+   "meal_program",
+   "social_connection"
+  ],
+  "programs": [],
+  "address": "500 Broadway East",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98102",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.allpilgrims.org/serve/",
+  "languages": [],
+  "hours": "Monday 5:00-6:00 pm",
+  "eligibility_notes": "Community dinner every Monday 5:00-6:00 pm in the church fellowship hall on Capitol Hill, for people from all walks of life.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "Community Dinner Every Monday from 5:00 - 6:00 pm, gather in our fellowship hall to join people from all walks of life",
+     "url": "https://www.allpilgrims.org/serve/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:45+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday 5:00-6:00 pm",
+     "quote": "Community Dinner Every Monday from 5:00 - 6:00 pm",
+     "url": "https://www.allpilgrims.org/serve/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:46+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "I was hungry and you gave me something to eat.",
+     "url": "https://www.allpilgrims.org/serve/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:47+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=All+Pilgrims+Church+Community+Dinner+%28Mondays%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=All+Pilgrims+Church+Community+Dinner+%28Mondays%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22All+Pilgrims+Church+Community+Dinner+%28Mondays%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.allpilgrims.org/serve/",
+  "source_publisher": "All Pilgrims Christian Church",
+  "source_record_id": null,
+  "source_url": "https://www.allpilgrims.org/serve/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from allpilgrims.org"
+ },
+ {
+  "id": "curated:8292b0801523",
+  "name": "PNA Hot Meal Program at St. John United Lutheran Church",
+  "org": "Phinney Neighborhood Association",
+  "sector": null,
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": "5515 Phinney Ave N",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98103",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.phinneycenter.org/social-services/hmp/",
+  "languages": [],
+  "hours": "Mon and Tue dinner 4-6 pm; Wed lunch 11 am-1 pm",
+  "eligibility_notes": "Three free community meals a week at St. John United Lutheran Church in Phinney Ridge: Monday and Tuesday dinner 4-6 pm, Wednesday lunch 11 am-1 pm. Bus #5.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "The Hot Meal Program serves three meals per week at St John United Lutheran Church.",
+     "url": "https://www.phinneycenter.org/social-services/hmp/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:47+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Mon and Tue 4-6 pm; Wed 11 am-1 pm",
+     "quote": "Mondays (dinner) 4pm – 6pm Tuesdays (dinner) 4pm – 6pm Wednesdays (lunch) 11am – 1pm",
+     "url": "https://www.phinneycenter.org/social-services/hmp/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:50+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=PNA+Hot+Meal+Program+at+St.+John+United+Lutheran+Church+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=PNA+Hot+Meal+Program+at+St.+John+United+Lutheran+Church&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22PNA+Hot+Meal+Program+at+St.+John+United+Lutheran+Church%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.phinneycenter.org/social-services/hmp/",
+  "source_publisher": "Phinney Neighborhood Association",
+  "source_record_id": null,
+  "source_url": "https://www.phinneycenter.org/social-services/hmp/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from phinneycenter.org"
+ },
+ {
+  "id": "curated:72ab25548f24",
+  "name": "Edible Hope weekday breakfast (St. Luke's Episcopal, Ballard)",
+  "org": "St. Luke's Episcopal Church",
+  "sector": null,
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://stlukesseattle.org/edible-hope/",
+  "languages": [],
+  "hours": "Weekday mornings",
+  "eligibility_notes": "Breakfast with a hot entree every weekday morning of the year, including holidays. During St. Luke's rebuilding it is served at St. Paul's United Church of Christ near Ballard High School on NW 65th St.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "We serve breakfast along with a substantial entree every weekday morning of the year – including holidays.",
+     "url": "https://stlukesseattle.org/edible-hope/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:50+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "Edible Hope is an indispensable part of our identity at St. Luke’s.",
+     "url": "https://stlukesseattle.org/edible-hope/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:52+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Edible+Hope+weekday+breakfast+%28St.+Luke%27s+Episcopal%2C+Ballard%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Edible+Hope+weekday+breakfast+%28St.+Luke%27s+Episcopal%2C+Ballard%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Edible+Hope+weekday+breakfast+%28St.+Luke%27s+Episcopal%2C+Ballard%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://stlukesseattle.org/edible-hope/",
+  "source_publisher": "St. Luke's Episcopal Church",
+  "source_record_id": null,
+  "source_url": "https://stlukesseattle.org/edible-hope/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from stlukesseattle.org"
+ },
+ {
+  "id": "curated:55f0fc130bd5",
+  "name": "Teen Feed nightly meal at University Congregational Church",
+  "org": "Teen Feed",
+  "sector": null,
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": "4515 16th Ave NE",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98105",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 802-5735",
+  "url": "https://teenfeed.org/contact/",
+  "languages": [],
+  "hours": "Daily 7:00-8:00 pm",
+  "eligibility_notes": "Dinner for young people experiencing homelessness in the Seattle area, every night 7:00-8:00 pm at University Congregational Church (enter down the steps on 16th Ave NE). Also Tuesdays and Thursdays 3:30-6:30 pm at the University District Youth Center.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [
+   "homeless youth"
+  ],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "Meals are served every night of the week:",
+     "url": "https://teenfeed.org/contact/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:52+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "daily 7:00-8:00 pm",
+     "quote": "7:00-8:00pm , 7 DAYS A WEEK (Mon-Sun) – University Congregational Church, 4515 16th Ave NE, Seattle, WA 98105",
+     "url": "https://teenfeed.org/contact/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:53+00:00"
+    }
+   ],
+   "populations_served": [
+    {
+     "value": "homeless youth",
+     "quote": "Supporting Homeless Youth in the Seattle Area",
+     "url": "https://www.teenfeed.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:53+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Teen+Feed+nightly+meal+at+University+Congregational+Church+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Teen+Feed+nightly+meal+at+University+Congregational+Church&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Teen+Feed+nightly+meal+at+University+Congregational+Church%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://teenfeed.org/contact/",
+  "source_publisher": "Teen Feed",
+  "source_record_id": null,
+  "source_url": "https://teenfeed.org/contact/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from teenfeed.org"
+ },
+ {
+  "id": "curated:8f424bccd981",
+  "name": "Salvation Army White Center food pantry",
+  "org": "The Salvation Army Seattle White Center",
+  "sector": null,
+  "service_tags": [
+   "food_bank",
+   "diaper_bank"
+  ],
+  "programs": [],
+  "address": "9050 16th Ave SW",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98106",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 767-3150",
+  "url": "https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+  "languages": [],
+  "hours": "Monday-Friday 1-2 pm",
+  "eligibility_notes": "Self-serve food pantry Monday-Friday 1-2 pm with groceries, plus diapers and pet food when available, for homeless and low-income individuals and families in White Center. Register once a year.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "food_bank",
+     "quote": "The Seattle White Center self-serve food pantry provides groceries, as well as diapers and pet food when available",
+     "url": "https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:55+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Mon-Fri 1-2 pm",
+     "quote": "Available Monday–Friday 1–2PM for Everyone",
+     "url": "https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:57+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "designed to meet human need in Christ's name",
+     "url": "https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:57+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Salvation+Army+White+Center+food+pantry+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Salvation+Army+White+Center+food+pantry&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Salvation+Army+White+Center+food+pantry%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+  "source_publisher": "The Salvation Army Seattle White Center",
+  "source_record_id": null,
+  "source_url": "https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from seattlewhitecenter.salvationarmy.org"
+ },
+ {
+  "id": "curated:f6f8e06154af",
+  "name": "Salvation Army White Center rent and utility help",
+  "org": "The Salvation Army Seattle White Center",
+  "sector": null,
+  "service_tags": [
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": "9050 16th Ave SW",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98106",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 767-3150 x458",
+  "url": "https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+  "languages": [],
+  "hours": "Social Services Office Monday-Friday 8 am-4:30 pm",
+  "eligibility_notes": "Rent help for households in danger of eviction and utility help (Puget Sound Energy, Seattle City Light, Seattle Public Utilities and others) for households facing disconnection. For ZIPs 98106, 98108, 98116, 98126, 98136, 98146, 98148, 98158, 98166, 98168, 98188 and 98198 only (98108 west of the Duwamish in South Park; 98198 north of 216th). Income at or below 125% of the Federal Poverty Level. Call (206) 767-3150 x458 on Monday at 8:30 am for an appointment. Bring the eviction or disconnection notice, proof of income, family size, address and photo ID.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rent_utility_help",
+     "quote": "We provide rental assistance to individuals or families that are in danger of being evicted.",
+     "url": "https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:57+00:00"
+    },
+    {
+     "value": "rent_utility_help",
+     "quote": "The Salvation Army helps to provide utility assistance to households that are in danger of disconnection.",
+     "url": "https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:57+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Mon-Fri 8am-4:30pm",
+     "quote": "Social Services Office open Monday–Friday, 8am–4:30pm",
+     "url": "https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:57+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "designed to meet human need in Christ's name",
+     "url": "https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:57+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Salvation+Army+White+Center+rent+and+utility+help+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Salvation+Army+White+Center+rent+and+utility+help&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Salvation+Army+White+Center+rent+and+utility+help%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+  "source_publisher": "The Salvation Army Seattle White Center",
+  "source_record_id": null,
+  "source_url": "https://seattlewhitecenter.salvationarmy.org/SeattleWhiteCenter/help",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from seattlewhitecenter.salvationarmy.org"
+ },
+ {
+  "id": "curated:6627e9d0d7e6",
+  "name": "Jewish Family Service financial assistance (rent help)",
+  "org": "Jewish Family Service of Greater Seattle",
+  "sector": null,
+  "service_tags": [
+   "rent_utility_help"
+  ],
+  "programs": [],
+  "address": "1601 16th Ave",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98122",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 461-3240",
+  "url": "https://www.jfsseattle.org/get-help/",
+  "languages": [],
+  "hours": "Application open Mondays 9 am-5 pm",
+  "eligibility_notes": "Short-term, limited financial help after an unexpected financial shock (job loss, income interruption, unexpected expense), focused on rent to keep housing stable. The online application opens Mondays 9 am-5 pm.",
+  "attributes": {},
+  "modality": [
+   "virtual"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "rent_utility_help",
+     "quote": "Our focus is on rent assistance to support housing stability.",
+     "url": "https://www.jfsseattle.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:57+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "application Mondays 9-5",
+     "quote": "If you’re looking for financial assistance, that application is available on Mondays from 9 a.m. to 5 p.m.",
+     "url": "https://www.jfsseattle.org/get-help/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:18:58+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Jewish+Family+Service+financial+assistance+%28rent+help%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Jewish+Family+Service+financial+assistance+%28rent+help%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Jewish+Family+Service+financial+assistance+%28rent+help%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.jfsseattle.org/get-help/",
+  "source_publisher": "Jewish Family Service of Greater Seattle",
+  "source_record_id": null,
+  "source_url": "https://www.jfsseattle.org/get-help/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from jfsseattle.org"
+ },
+ {
+  "id": "curated:6b9553ee8e41",
+  "name": "PREPARES pregnancy and parenting support (Catholic Community Services)",
+  "org": "Catholic Community Services of Western Washington",
+  "sector": null,
+  "service_tags": [
+   "pregnant_postpartum_program",
+   "baby_supplies",
+   "diaper_bank",
+   "parenting_support",
+   "social_connection"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 737-9264",
+  "url": "http://www.preparesforlife.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Volunteer-run support from pregnancy to a child's fifth birthday, based in local Catholic parishes: clothing, diapers and other essentials, parent support groups, and trained volunteer family companions. All families are welcome, whatever their background.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "baby_supplies",
+     "quote": "PREPARES helps to provide clothing, diapers, and other essential needs and resources.",
+     "url": "http://www.preparesforlife.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:00+00:00"
+    },
+    {
+     "value": "social_connection",
+     "quote": "Parent support groups offer a welcoming environment for connecting with other parents and receiving encouragement while navigating parenthood.",
+     "url": "http://www.preparesforlife.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:05+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=PREPARES+pregnancy+and+parenting+support+%28Catholic+Community+Services%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=PREPARES+pregnancy+and+parenting+support+%28Catholic+Community+Services%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22PREPARES+pregnancy+and+parenting+support+%28Catholic+Community+Services%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from http://www.preparesforlife.org/",
+  "source_publisher": "Catholic Community Services of Western Washington",
+  "source_record_id": null,
+  "source_url": "http://www.preparesforlife.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from preparesforlife.org"
+ },
+ {
+  "id": "curated:3f1bbcdf3eea",
+  "name": "Sikh Centre of Seattle langar (free Sunday meals, Bothell)",
+  "org": "Sikh Centre of Seattle",
+  "sector": null,
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": "20412 Bothell Everett Highway",
+  "city": "Bothell",
+  "state": "WA",
+  "zip": "98012",
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish",
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 487-4878",
+  "url": "https://www.sikhcentreofseattle.org/Langar-Sewa",
+  "languages": [],
+  "hours": "Sunday: breakfast about 10:30 am, lunch about 12:45 pm",
+  "eligibility_notes": "Free vegetarian langar meal every Sunday at the gurdwara: breakfast from about 10:30 am, lunch around 12:45 pm. Anyone from any background is welcome.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "Langar (free communal vegetarian meal) is available at the Gurdwara every Sunday",
+     "url": "https://www.sikhcentreofseattle.org/Langar-Sewa",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:07+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Sunday ~10:30 am and ~12:45 pm",
+     "quote": "starting with breakfast before the Diwan around 10:30 am, to lunch around 12:45 pm",
+     "url": "https://www.sikhcentreofseattle.org/Langar-Sewa",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:08+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "Langar (free communal vegetarian meal) is available at the Gurdwara every Sunday",
+     "url": "https://www.sikhcentreofseattle.org/Langar-Sewa",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:08+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Sikh+Centre+of+Seattle+langar+%28free+Sunday+meals%2C+Bothell%29+Bothell+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Sikh+Centre+of+Seattle+langar+%28free+Sunday+meals%2C+Bothell%29&find_loc=Bothell%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Sikh+Centre+of+Seattle+langar+%28free+Sunday+meals%2C+Bothell%29%22+Bothell"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.sikhcentreofseattle.org/Langar-Sewa",
+  "source_publisher": "Sikh Centre of Seattle",
+  "source_record_id": null,
+  "source_url": "https://www.sikhcentreofseattle.org/Langar-Sewa",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from sikhcentreofseattle.org"
+ },
+ {
+  "id": "curated:bd42029978cf",
+  "name": "Partners INW Clothing Bank (Spokane Valley)",
+  "org": "Partners Inland Northwest",
+  "sector": "nonprofit",
+  "service_tags": [
+   "free_store",
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "10814 E Broadway Ave",
+  "city": "Spokane Valley",
+  "state": "WA",
+  "zip": "99206",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 927-1153",
+  "url": "https://partnersinw.org/get-help/clothing-bank/",
+  "languages": [],
+  "hours": "Monday-Friday 9 am-3 pm",
+  "eligibility_notes": "Clothing, shoes, coats, personal care items and other essentials for individuals and families. Visit during regular business hours (Monday-Friday 9 am-3 pm).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_store",
+     "quote": "The Partners INW Clothing Bank provides clothing, shoes, personal care items, and other essentials for individuals and families throughout our community.",
+     "url": "https://partnersinw.org/get-help/clothing-bank/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:08+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "walk_in",
+     "quote": "Visit the Clothing Bank during regular business hours and our team will help guide you through the process.",
+     "url": "https://partnersinw.org/get-help/clothing-bank/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:10+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Mon-Fri 9-3",
+     "quote": "Hours: Monday-Friday, 9:00 AM-3:00 PM",
+     "url": "https://partnersinw.org/resources/contact/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:10+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Partners+INW+Clothing+Bank+%28Spokane+Valley%29+Spokane+Valley+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Partners+INW+Clothing+Bank+%28Spokane+Valley%29&find_loc=Spokane+Valley%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Partners+INW+Clothing+Bank+%28Spokane+Valley%29%22+Spokane+Valley"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://partnersinw.org/get-help/clothing-bank/",
+  "source_publisher": "Partners Inland Northwest",
+  "source_record_id": null,
+  "source_url": "https://partnersinw.org/get-help/clothing-bank/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from partnersinw.org"
+ },
+ {
+  "id": "curated:3cb296df7b23",
+  "name": "Just Threads Clothing Bank (Pierce County Court Resource Center)",
+  "org": "Pierce County",
+  "sector": "government",
+  "service_tags": [
+   "free_store"
+  ],
+  "programs": [],
+  "address": "925 Tacoma Ave S",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98402",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 798-7631",
+  "url": "https://www.piercecountywa.gov/5704/Just-Threads-Clothing-Bank",
+  "languages": [],
+  "hours": "Varies; call first",
+  "eligibility_notes": "Free clothing for anyone in the community: work and interview clothes, everyday basics like underwear and socks. One visit every 3 months (a complete outfit or five items). No appointment; hours vary, so call first.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_store",
+     "quote": "Just Threads Clothing Bank provides clothing to anyone in our community at no cost.",
+     "url": "https://www.piercecountywa.gov/5704/Just-Threads-Clothing-Bank",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:11+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "walk_in",
+     "quote": "Everyone is welcome at Just Threads. No appointment needed.",
+     "url": "https://www.piercecountywa.gov/5704/Just-Threads-Clothing-Bank",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:12+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Just+Threads+Clothing+Bank+%28Pierce+County+Court+Resource+Center%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Just+Threads+Clothing+Bank+%28Pierce+County+Court+Resource+Center%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Just+Threads+Clothing+Bank+%28Pierce+County+Court+Resource+Center%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.piercecountywa.gov/5704/Just-Threads-Clothing-Bank",
+  "source_publisher": "Pierce County",
+  "source_record_id": null,
+  "source_url": "https://www.piercecountywa.gov/5704/Just-Threads-Clothing-Bank",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from piercecountywa.gov"
+ },
+ {
+  "id": "curated:1ec3f9c7c8c5",
+  "name": "The Giving Closet free community store (Vancouver)",
+  "org": "The Giving Closet",
+  "sector": null,
+  "service_tags": [
+   "free_store",
+   "baby_supplies"
+  ],
+  "programs": [],
+  "address": "2804 A NE 65th Ave",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": "98661",
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 993-4800",
+  "url": "https://www.givingcloset.org/",
+  "languages": [],
+  "hours": "By appointment; drop-in Thursdays 2:30-3:30 pm",
+  "eligibility_notes": "Free community store for people who qualify: clothing for all ages and sizes, shoes, household goods, bedding, toys and food items. Shopping is by appointment (email or call); a drop-in clothing hour with a warm meal runs Thursdays 2:30-3:30 pm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_store",
+     "quote": "The Giving Closet offers a Free Community Store for those who qualify.",
+     "url": "https://www.givingcloset.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:12+00:00"
+    },
+    {
+     "value": "free_store",
+     "quote": "We offer clothing for ALL ages and ALL sizes, shoes, household goods, bedding, linens, toys, household kits, and food items from the Clark County Food Bank.",
+     "url": "https://www.givingcloset.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:14+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "are offered by APPOINTMENT ONLY",
+     "url": "https://www.givingcloset.org/shopping",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:14+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Thu 2:30-3:30 drop-in",
+     "quote": "just come by on Thursdays from 2:30-3:30 pm",
+     "url": "https://www.givingcloset.org/shopping",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:16+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=The+Giving+Closet+free+community+store+%28Vancouver%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=The+Giving+Closet+free+community+store+%28Vancouver%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22The+Giving+Closet+free+community+store+%28Vancouver%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.givingcloset.org/",
+  "source_publisher": "The Giving Closet",
+  "source_record_id": null,
+  "source_url": "https://www.givingcloset.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from givingcloset.org"
+ },
+ {
+  "id": "curated:9fd32f1502c8",
+  "name": "Free showers at Gordon Family YMCA (YMCA Shower Access Program)",
+  "org": "YMCA of Pierce and Kitsap Counties",
+  "sector": null,
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "16101 64th St E",
+  "city": "Sumner",
+  "state": "WA",
+  "zip": "98390",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "languages": [],
+  "hours": "Monday-Friday 6-8 am",
+  "eligibility_notes": "Free 30-minute shower access for community members in need, Monday-Friday 6-8 am. Photo ID required. Guests stop being accepted 30 minutes before the end time.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "Please visit our community centers during these times for free 30-minute access.",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:16+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 6-8 am",
+     "quote": "Gordon Family YMCA | Monday-Friday | 6-8am",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Gordon+Family+YMCA+%28YMCA+Shower+Access+Program%29+Sumner+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Gordon+Family+YMCA+%28YMCA+Shower+Access+Program%29&find_loc=Sumner%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Gordon+Family+YMCA+%28YMCA+Shower+Access+Program%29%22+Sumner"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "source_publisher": "YMCA of Pierce and Kitsap Counties",
+  "source_record_id": null,
+  "source_url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ymcapkc.org"
+ },
+ {
+  "id": "curated:30ffe93e3d32",
+  "name": "Free showers at Lakewood Family YMCA (YMCA Shower Access Program)",
+  "org": "YMCA of Pierce and Kitsap Counties",
+  "sector": null,
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "9715 Lakewood Dr SW",
+  "city": "Lakewood",
+  "state": "WA",
+  "zip": "98499",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "languages": [],
+  "hours": "Monday-Friday 6-8 am",
+  "eligibility_notes": "Free 30-minute shower access for community members in need, Monday-Friday 6-8 am. Photo ID required. Guests stop being accepted 30 minutes before the end time.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "Please visit our community centers during these times for free 30-minute access.",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 6-8 am",
+     "quote": "Lakewood Family YMCA | Monday-Friday | 6-8am",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Lakewood+Family+YMCA+%28YMCA+Shower+Access+Program%29+Lakewood+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Lakewood+Family+YMCA+%28YMCA+Shower+Access+Program%29&find_loc=Lakewood%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Lakewood+Family+YMCA+%28YMCA+Shower+Access+Program%29%22+Lakewood"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "source_publisher": "YMCA of Pierce and Kitsap Counties",
+  "source_record_id": null,
+  "source_url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ymcapkc.org"
+ },
+ {
+  "id": "curated:e70eaac5982f",
+  "name": "Free showers at Mel Korum Family YMCA (YMCA Shower Access Program)",
+  "org": "YMCA of Pierce and Kitsap Counties",
+  "sector": null,
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "302 43rd Ave SE",
+  "city": "Puyallup",
+  "state": "WA",
+  "zip": "98374",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "languages": [],
+  "hours": "Monday-Friday 6-8 am",
+  "eligibility_notes": "Free 30-minute shower access for community members in need, Monday-Friday 6-8 am. Photo ID required. Guests stop being accepted 30 minutes before the end time.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "Please visit our community centers during these times for free 30-minute access.",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 6-8 am",
+     "quote": "Mel Korum Family YMCA | Monday-Friday | 6-8am",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Mel+Korum+Family+YMCA+%28YMCA+Shower+Access+Program%29+Puyallup+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Mel+Korum+Family+YMCA+%28YMCA+Shower+Access+Program%29&find_loc=Puyallup%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Mel+Korum+Family+YMCA+%28YMCA+Shower+Access+Program%29%22+Puyallup"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "source_publisher": "YMCA of Pierce and Kitsap Counties",
+  "source_record_id": null,
+  "source_url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ymcapkc.org"
+ },
+ {
+  "id": "curated:45d0bf3dce27",
+  "name": "Free showers at Pearl Street Family YMCA (YMCA Shower Access Program)",
+  "org": "YMCA of Pierce and Kitsap Counties",
+  "sector": null,
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "1002 S Pearl St",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98465",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "languages": [],
+  "hours": "Monday-Friday 6-8 am",
+  "eligibility_notes": "Free 30-minute shower access for community members in need, Monday-Friday 6-8 am. Photo ID required. Guests stop being accepted 30 minutes before the end time.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "Please visit our community centers during these times for free 30-minute access.",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 6-8 am",
+     "quote": "Pearl Street Family YMCA | Monday-Friday | 6-8am",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Pearl+Street+Family+YMCA+%28YMCA+Shower+Access+Program%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Pearl+Street+Family+YMCA+%28YMCA+Shower+Access+Program%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Pearl+Street+Family+YMCA+%28YMCA+Shower+Access+Program%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "source_publisher": "YMCA of Pierce and Kitsap Counties",
+  "source_record_id": null,
+  "source_url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ymcapkc.org"
+ },
+ {
+  "id": "curated:82eb8797b941",
+  "name": "Free showers at Tacoma Center YMCA (YMCA Shower Access Program)",
+  "org": "YMCA of Pierce and Kitsap Counties",
+  "sector": null,
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "1144 Market St",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98402",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "languages": [],
+  "hours": "Monday-Thursday 1:30-3:00 pm (ages 15+)",
+  "eligibility_notes": "Free 30-minute shower access for community members in need, Monday-Thursday 1:30-3:00 pm (ages 15+). Photo ID required. Guests stop being accepted 30 minutes before the end time.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "Please visit our community centers during these times for free 30-minute access.",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Thursday 1:30-3:00 pm (ages 15+)",
+     "quote": "Tacoma Center YMCA | Monday-Thursday | 1:30-3:00pm | Ages 15+",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Tacoma+Center+YMCA+%28YMCA+Shower+Access+Program%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Tacoma+Center+YMCA+%28YMCA+Shower+Access+Program%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Tacoma+Center+YMCA+%28YMCA+Shower+Access+Program%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "source_publisher": "YMCA of Pierce and Kitsap Counties",
+  "source_record_id": null,
+  "source_url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ymcapkc.org"
+ },
+ {
+  "id": "curated:1821042acfbf",
+  "name": "Free showers at Tom Taylor Family YMCA (YMCA Shower Access Program)",
+  "org": "YMCA of Pierce and Kitsap Counties",
+  "sector": null,
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "10550 Harbor Hill Drive",
+  "city": "Gig Harbor",
+  "state": "WA",
+  "zip": "98332",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "languages": [],
+  "hours": "Monday-Friday 6-8 am",
+  "eligibility_notes": "Free 30-minute shower access for community members in need, Monday-Friday 6-8 am. Photo ID required. Guests stop being accepted 30 minutes before the end time.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "Please visit our community centers during these times for free 30-minute access.",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 6-8 am",
+     "quote": "Tom Taylor Family YMCA | Monday-Friday | 6-8am",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Tom+Taylor+Family+YMCA+%28YMCA+Shower+Access+Program%29+Gig+Harbor+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Tom+Taylor+Family+YMCA+%28YMCA+Shower+Access+Program%29&find_loc=Gig+Harbor%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Tom+Taylor+Family+YMCA+%28YMCA+Shower+Access+Program%29%22+Gig+Harbor"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "source_publisher": "YMCA of Pierce and Kitsap Counties",
+  "source_record_id": null,
+  "source_url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ymcapkc.org"
+ },
+ {
+  "id": "curated:d8cf2691c12d",
+  "name": "Free showers at Bremerton Family YMCA (YMCA Shower Access Program)",
+  "org": "YMCA of Pierce and Kitsap Counties",
+  "sector": null,
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "2261 Homer Jones Dr",
+  "city": "Bremerton",
+  "state": "WA",
+  "zip": "98310",
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "languages": [],
+  "hours": "Monday-Friday 6-8 am",
+  "eligibility_notes": "Free 30-minute shower access for community members in need, Monday-Friday 6-8 am. Photo ID required. Guests stop being accepted 30 minutes before the end time.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "Please visit our community centers during these times for free 30-minute access.",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 6-8 am",
+     "quote": "Bremerton Family YMCA | Monday-Friday | 6-8am",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Bremerton+Family+YMCA+%28YMCA+Shower+Access+Program%29+Bremerton+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Bremerton+Family+YMCA+%28YMCA+Shower+Access+Program%29&find_loc=Bremerton%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Bremerton+Family+YMCA+%28YMCA+Shower+Access+Program%29%22+Bremerton"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "source_publisher": "YMCA of Pierce and Kitsap Counties",
+  "source_record_id": null,
+  "source_url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ymcapkc.org"
+ },
+ {
+  "id": "curated:a09d3bf47c24",
+  "name": "Free showers at Haselwood Family YMCA (YMCA Shower Access Program)",
+  "org": "YMCA of Pierce and Kitsap Counties",
+  "sector": null,
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "3909 NW Randall Way",
+  "city": "Silverdale",
+  "state": "WA",
+  "zip": "98383",
+  "county": "Kitsap",
+  "county_inferred": false,
+  "service_area": [
+   "Kitsap"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "languages": [],
+  "hours": "Monday-Friday 6-8 am",
+  "eligibility_notes": "Free 30-minute shower access for community members in need, Monday-Friday 6-8 am. Photo ID required. Guests stop being accepted 30 minutes before the end time.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": "yes",
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "Please visit our community centers during these times for free 30-minute access.",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Monday-Friday 6-8 am",
+     "quote": "Haselwood Family YMCA | Monday-Friday | 6-8am",
+     "url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "no",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Free+showers+at+Haselwood+Family+YMCA+%28YMCA+Shower+Access+Program%29+Silverdale+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Free+showers+at+Haselwood+Family+YMCA+%28YMCA+Shower+Access+Program%29&find_loc=Silverdale%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Free+showers+at+Haselwood+Family+YMCA+%28YMCA+Shower+Access+Program%29%22+Silverdale"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "source_publisher": "YMCA of Pierce and Kitsap Counties",
+  "source_record_id": null,
+  "source_url": "https://www.ymcapkc.org/blog/ymca-shower-access-program",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ymcapkc.org"
+ },
+ {
+  "id": "curated:65720e441e18",
+  "name": "Olympia Union Gospel Mission showers and laundry",
+  "org": "Olympia Union Gospel Mission",
+  "sector": null,
+  "service_tags": [
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Olympia",
+  "state": "WA",
+  "zip": null,
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 709-9725",
+  "url": "https://ougm.org/our-programs/meals-services-and-more/",
+  "languages": [],
+  "hours": "Showers Mon-Fri 10:30 am-3:30 pm; laundry Mon-Fri from 10:30 am",
+  "eligibility_notes": "Hot showers Monday-Friday 10:30 am-3:30 pm (sign up at the front office) and laundry Monday-Friday from 10:30 am (up to 6 loads a day).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "Hot Showers: M-F 10:30AM – 3:30PM",
+     "url": "https://ougm.org/our-programs/meals-services-and-more/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:17+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "laundry",
+     "quote": "Laundry: M-F, 10:30am ( Limit: 6 Loads Per Day )",
+     "url": "https://ougm.org/our-programs/meals-services-and-more/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:21+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "Our commitment is to respect each person we meet and to demonstrate God’s love in practical ways.",
+     "url": "https://www.ougm.org/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:21+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Olympia+Union+Gospel+Mission+showers+and+laundry+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Olympia+Union+Gospel+Mission+showers+and+laundry&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Olympia+Union+Gospel+Mission+showers+and+laundry%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ougm.org/our-programs/meals-services-and-more/",
+  "source_publisher": "Olympia Union Gospel Mission",
+  "source_record_id": null,
+  "source_url": "https://ougm.org/our-programs/meals-services-and-more/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ougm.org"
+ },
+ {
+  "id": "curated:b21d1991b271",
+  "name": "Olympia Union Gospel Mission clothing bank",
+  "org": "Olympia Union Gospel Mission",
+  "sector": null,
+  "service_tags": [
+   "free_store"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Olympia",
+  "state": "WA",
+  "zip": null,
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 709-9725",
+  "url": "https://ougm.org/our-programs/meals-services-and-more/",
+  "languages": [],
+  "hours": "Mon, Wed, Thu, Fri 10 am-noon and 1-3 pm",
+  "eligibility_notes": "Clothing bank open Monday, Wednesday, Thursday and Friday, 10 am-noon and 1-3 pm.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_store",
+     "quote": "Clothing Bank: M W T & F, 10:00am – noon, 1:00pm-3:00pm",
+     "url": "https://ougm.org/our-programs/meals-services-and-more/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:24+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "Our commitment is to respect each person we meet and to demonstrate God’s love in practical ways.",
+     "url": "https://www.ougm.org/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:24+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Olympia+Union+Gospel+Mission+clothing+bank+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Olympia+Union+Gospel+Mission+clothing+bank&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Olympia+Union+Gospel+Mission+clothing+bank%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ougm.org/our-programs/meals-services-and-more/",
+  "source_publisher": "Olympia Union Gospel Mission",
+  "source_record_id": null,
+  "source_url": "https://ougm.org/our-programs/meals-services-and-more/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ougm.org"
+ },
+ {
+  "id": "curated:1c99a1cc0fa8",
+  "name": "Olympia Union Gospel Mission No-Fee Dental Clinic",
+  "org": "Olympia Union Gospel Mission",
+  "sector": null,
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "309 Washington St NE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98501",
+  "county": "Thurston",
+  "county_inferred": false,
+  "service_area": [
+   "Thurston"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 943-6400",
+  "url": "https://ougm.org/our-programs/dental-clinic/",
+  "languages": [],
+  "hours": "Mon-Wed 8 am-4 pm; Thu-Fri 8 am-1 pm",
+  "eligibility_notes": "No-fee dental care by volunteer dentists for low-income people without the means to pay, including people who earn too much for state insurance but cannot afford a dentist. Call for an appointment (Mon-Wed 8 am-4 pm, Thu-Fri 8 am-1 pm). Staff do not speak Spanish.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "The clinic serves over 1,800 patients who are low-income and without the financial resources to pay for care.",
+     "url": "https://ougm.org/our-programs/dental-clinic/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:24+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "M-W 8-4, Th-F 8-1",
+     "quote": "M – W, 8am – 4pm TH, Fri – 8am- 1pm",
+     "url": "https://ougm.org/our-programs/dental-clinic/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:26+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "Our commitment is to respect each person we meet and to demonstrate God’s love in practical ways.",
+     "url": "https://www.ougm.org/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:26+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Olympia+Union+Gospel+Mission+No-Fee+Dental+Clinic+Olympia+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Olympia+Union+Gospel+Mission+No-Fee+Dental+Clinic&find_loc=Olympia%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Olympia+Union+Gospel+Mission+No-Fee+Dental+Clinic%22+Olympia"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ougm.org/our-programs/dental-clinic/",
+  "source_publisher": "Olympia Union Gospel Mission",
+  "source_record_id": null,
+  "source_url": "https://ougm.org/our-programs/dental-clinic/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ougm.org"
+ },
+ {
+  "id": "curated:2412c798edfe",
+  "name": "Women's Hearth day center (Transitions, Spokane)",
+  "org": "Transitions",
+  "sector": null,
+  "service_tags": [
+   "hygiene_center",
+   "social_connection"
+  ],
+  "programs": [],
+  "address": "920 W 2nd Ave",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99201",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 455-4249",
+  "url": "https://transitionsspokane.org/programs/womens-hearth/",
+  "languages": [],
+  "hours": "Mon 9 am-1:30 pm; Tue 9 am-3:30 pm; Wed 11 am-3:30 pm",
+  "eligibility_notes": "Free daytime drop-in space downtown for women, trans women and non-binary people: showers, food, hygiene products, shared meals, support groups and help connecting to resources. Open Monday 9 am-1:30 pm, Tuesday 9 am-3:30 pm, Wednesday 11 am-3:30 pm (call for other days).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "hygiene_center",
+     "quote": "Access to showers, food, hygiene products, and other essentials in a welcoming daytime space.",
+     "url": "https://transitionsspokane.org/programs/womens-hearth/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:26+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "Women’s Hearth provides free services that help meet immediate needs while supporting connection, growth, and long term stability.",
+     "url": "https://transitionsspokane.org/programs/womens-hearth/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T21:19:27+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Mon/Tue/Wed",
+     "quote": "Monday: 9:00 AM to 1:30 PM Tuesday: 9:00 AM to 3:30 PM Wednesday: 11:00 AM to 3:30 PM",
+     "url": "https://transitionsspokane.org/programs/womens-hearth/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:27+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Women%27s+Hearth+day+center+%28Transitions%2C+Spokane%29+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Women%27s+Hearth+day+center+%28Transitions%2C+Spokane%29&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Women%27s+Hearth+day+center+%28Transitions%2C+Spokane%29%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://transitionsspokane.org/programs/womens-hearth/",
+  "source_publisher": "Transitions",
+  "source_record_id": null,
+  "source_url": "https://transitionsspokane.org/programs/womens-hearth/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from transitionsspokane.org"
+ },
+ {
+  "id": "curated:4a8f14093073",
+  "name": "Our Place Community Outreach clothing and hygiene items",
+  "org": "Our Place Community Outreach",
+  "sector": null,
+  "service_tags": [
+   "free_store",
+   "hygiene_center"
+  ],
+  "programs": [],
+  "address": "1509 W College Ave",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": null,
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.ourplacespokane.org/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free emergency clothing and hygiene items (also food, utility help and bus passes) in West Central Spokane. All services are free.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "free_store",
+     "quote": "providing emergency resources such as food, clothing, hygiene, utility assistance, and bus passes",
+     "url": "https://www.ourplacespokane.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:27+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "All services are free,",
+     "url": "https://www.ourplacespokane.org/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T21:19:28+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Our+Place+Community+Outreach+clothing+and+hygiene+items+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Our+Place+Community+Outreach+clothing+and+hygiene+items&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Our+Place+Community+Outreach+clothing+and+hygiene+items%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.ourplacespokane.org/",
+  "source_publisher": "Our Place Community Outreach",
+  "source_record_id": null,
+  "source_url": "https://www.ourplacespokane.org/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ourplacespokane.org"
+ },
+ {
+  "id": "curated:f0db0da58867",
+  "name": "Clark College Dental Hygiene Clinic (low-cost cleanings)",
+  "org": "Clark College",
+  "sector": null,
+  "service_tags": [
+   "dental_care"
+  ],
+  "programs": [],
+  "address": "1933 Fort Vancouver Way",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip": null,
+  "county": "Clark",
+  "county_inferred": false,
+  "service_area": [
+   "Clark"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 992-2158",
+  "url": "https://www.clark.edu/academics/programs/health-care-and-biosciences/dental/clinic",
+  "languages": [],
+  "hours": "Clinic Mon, Tue, Thu; screenings Friday mornings",
+  "eligibility_notes": "Low-cost dental hygiene care (x-rays, exam, cleaning) by supervised dental hygiene students on the Clark College main campus. Start with a free one-hour screening appointment (Friday mornings) to check eligibility; treatment takes several visits. Clinic days Monday, Tuesday, Thursday.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "dental_care",
+     "quote": "offers affordable dental care for more than 2,000 patients",
+     "url": "https://www.clark.edu/academics/programs/health-care-and-biosciences/dental/clinic",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:28+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Clark+College+Dental+Hygiene+Clinic+%28low-cost+cleanings%29+Vancouver+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Clark+College+Dental+Hygiene+Clinic+%28low-cost+cleanings%29&find_loc=Vancouver%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Clark+College+Dental+Hygiene+Clinic+%28low-cost+cleanings%29%22+Vancouver"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.clark.edu/academics/programs/health-care-and-biosciences/dental/clinic",
+  "source_publisher": "Clark College",
+  "source_record_id": null,
+  "source_url": "https://www.clark.edu/academics/programs/health-care-and-biosciences/dental/clinic",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from clark.edu"
+ },
+ {
+  "id": "curated:56cba51be7bb",
+  "name": "Providence Community Wellness diabetes education (Spokane)",
+  "org": "Providence",
+  "sector": null,
+  "service_tags": [
+   "diabetes_education"
+  ],
+  "programs": [],
+  "address": "1313 N Atlantic St - Suite 4900",
+  "city": "Spokane",
+  "state": "WA",
+  "zip": "99201",
+  "county": "Spokane",
+  "county_inferred": false,
+  "service_area": [
+   "Spokane"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(509) 473-6007",
+  "url": "https://www.providence.org/locations/wa/community-wellness",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Diabetes self-management education and support (DSMES), nutrition counseling with registered dietitians and diabetes educators, for people newly diagnosed or managing diabetes, and for prevention. Covered by Medicare, Medicaid (Apple Health) and most insurance; financial assistance if uninsured. A referral from your primary care provider may be needed.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "diabetes_education",
+     "quote": "Diabetes self-management education and support (DSMES)",
+     "url": "https://www.providence.org/locations/wa/community-wellness",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:29+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Providence+Community+Wellness+diabetes+education+%28Spokane%29+Spokane+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Providence+Community+Wellness+diabetes+education+%28Spokane%29&find_loc=Spokane%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Providence+Community+Wellness+diabetes+education+%28Spokane%29%22+Spokane"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.providence.org/locations/wa/community-wellness",
+  "source_publisher": "Providence",
+  "source_record_id": null,
+  "source_url": "https://www.providence.org/locations/wa/community-wellness",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from providence.org"
+ },
+ {
+  "id": "curated:3cc16b836922",
+  "name": "Providence Everett Diabetes Basics and Beyond class",
+  "org": "Providence",
+  "sector": null,
+  "service_tags": [
+   "diabetes_education"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Everett",
+  "state": "WA",
+  "zip": null,
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 316-5125",
+  "url": "https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Class for people with Type 2 diabetes on self-care, taught by a nurse, pharmacist and social worker. Only for patients with a Providence Medical Group primary care provider; appointment required. One support person may come.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "diabetes_education",
+     "quote": "This is a class designed to help people with Type 2 diabetes learn more about diabetes and proper self-care.",
+     "url": "https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:31+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Providence+Everett+Diabetes+Basics+and+Beyond+class+Everett+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Providence+Everett+Diabetes+Basics+and+Beyond+class&find_loc=Everett%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Providence+Everett+Diabetes+Basics+and+Beyond+class%22+Everett"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+  "source_publisher": "Providence",
+  "source_record_id": null,
+  "source_url": "https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from providence.org"
+ },
+ {
+  "id": "curated:c45a89f2366e",
+  "name": "Providence Everett Freedom From Smoking class (free)",
+  "org": "Providence",
+  "sector": null,
+  "service_tags": [
+   "tobacco_quitline"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Everett",
+  "state": "WA",
+  "zip": null,
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 404-7848",
+  "url": "https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+  "languages": [],
+  "hours": "Wednesdays 5:00-7:00 pm",
+  "eligibility_notes": "Free American Lung Association Freedom From Smoking quit-tobacco class in Everett, Wednesdays 5:00-7:00 pm. Call to register.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "tobacco_quitline",
+     "quote": "When you’re ready to quit Providence can help you with the American Lung Association’s Freedom From Smoking© program.",
+     "url": "https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:33+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Wed 5-7 pm",
+     "quote": "Classes are held every Wednesday from 5:00 to 7:00 p.m.",
+     "url": "https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T21:19:33+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "There is no cost for this program",
+     "url": "https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T21:19:33+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Providence+Everett+Freedom+From+Smoking+class+%28free%29+Everett+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Providence+Everett+Freedom+From+Smoking+class+%28free%29&find_loc=Everett%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Providence+Everett+Freedom+From+Smoking+class+%28free%29%22+Everett"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+  "source_publisher": "Providence",
+  "source_record_id": null,
+  "source_url": "https://www.providence.org/locations/wa/providence-regional-medical-center-everett/classes-and-events",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from providence.org"
  }
 ]
