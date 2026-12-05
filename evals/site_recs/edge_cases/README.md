@@ -1,6 +1,6 @@
 # Edge-case profiles for site recommendations
 
-254 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
+262 synthetic profiles (fictional people) that check the recommender on edge cases and county coverage:
 the 9 smallest or most rural counties, unsheltered vs housed, a 16-year-old, a veteran, pregnancy loss,
 private vs Apple Health insurance, a child with a disability, LGBTQ+ affirming care required, a Dari speaker,
 substance use, no needs asked, already on Basic Food, twins with paid leave.
@@ -106,3 +106,5 @@ EDGE-234 to 241 (round 11) check the gap-table fills: CHAS dental in Spokane, Co
 EDGE-242 to 247 (Emerald City guide batch) check King County additions: Queen Anne Helpline and Shoreline Community Care rent help only for their own ZIPs (a Kent renter must not get them), Seattle Parks showers in Rainier Valley, Community Living Connections caregiver support and free clothing in Ballard. EDGE-196 now accepts public showers open to all.
 
 EDGE-248 to 254 (round 12) check new coverage: YMCA free showers in Tacoma, Women's Hearth in Spokane, the Olympia Union Gospel Mission no-fee dental clinic, the Giving Closet in Vancouver, Providence diabetes education in Spokane, Salvation Army White Center rent help for a 98106 renter (its own ZIP list), and the Phinney Hot Meal Program for food.
+
+EDGE-255 to 262 (round 13) check new coverage: a Seattle Children's car seat check in Bellevue, the Lynnwood Hygiene Center, a library hotspot in Spokane Valley, WIC breast pumps in East Wenatchee, DOL offices for a state ID in Kent and Clarkston, the Tacoma child support office, and Friends of the Carpenter showers in Vancouver.
