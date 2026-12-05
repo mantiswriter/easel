@@ -1,0 +1,120 @@
+{
+ "id": "NEW-10",
+ "title": "Blind client, rural, SSI and Section 8",
+ "tests": [
+  "English",
+  "disability (blind)",
+  "SSI",
+  "Section 8",
+  "missed visits",
+  "rural"
+ ],
+ "place": "Raymond (Pacific)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Hi Teresa. I'm going to read everything out loud as we go. Is that okay?",
+  "P: Yes, thank you. And if you send me anything, email works best, my screen reader can read it. Paper doesn't help me.",
+  "C: Got it. You're 18 weeks today. How are you feeling?",
+  "P: Better than last month. The nausea is mostly gone.",
+  "C: Who lives with you?",
+  "P: Just me and my guide dog, Biscuit. The baby's father lives in Aberdeen. We're not together.",
+  "C: How are you doing for money?",
+  "P: I get SSI, 967 a month. And Basic Food. My apartment is Section 8.",
+  "C: How about food?",
+  "P: I worry about it a lot. The Basic Food usually runs out around the 20th, sometimes I go to the food bank.",
+  "C: How do you get here?",
+  "P: There's no bus from Raymond that works for me. I pay a neighbor for gas. Twice I couldn't get a ride and missed appointments.",
+  "C: What would help?",
+  "P: Rides, mostly. Food. And I'd like to find a parenting class that's accessible for blind parents."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "transportation",
+    "food",
+    "pregnancy_and_parenting_support"
+   ],
+   "quote": "Rides, mostly. Food."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 18 weeks today."
+  },
+  "due_date": {
+   "value": "2027-05-08",
+   "quote": "You're 18 weeks today."
+  },
+  "adults_in_household": {
+   "value": 1,
+   "quote": "Just me and my guide dog, Biscuit."
+  },
+  "children_ages": {
+   "value": "not stated",
+   "accept": [
+    "none"
+   ]
+  },
+  "income_earned_monthly": {
+   "value": "not stated",
+   "accept": [
+    0
+   ]
+  },
+  "income_other_monthly": {
+   "value": 967,
+   "quote": "I get SSI, 967 a month."
+  },
+  "hvs_worried_food": {
+   "value": "often",
+   "quote": "I worry about it a lot."
+  },
+  "hvs_food_ran_out": {
+   "value": "often",
+   "quote": "The Basic Food usually runs out around the 20th",
+   "accept": [
+    "sometimes"
+   ]
+  },
+  "housing_status": {
+   "value": "stable",
+   "quote": "My apartment is Section 8.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "transport_barrier": {
+   "value": "yes",
+   "quote": "Twice I couldn't get a ride and missed appointments."
+  },
+  "current_benefits": {
+   "value": [
+    "ssi",
+    "snap",
+    "housing_assistance"
+   ],
+   "quote": "My apartment is Section 8.",
+   "optional": [
+    "medicaid"
+   ]
+  },
+  "employment": {
+   "value": "not stated",
+   "accept": [
+    "not_working"
+   ]
+  },
+  "transport": {
+   "value": "rideshare",
+   "quote": "I pay a neighbor for gas."
+  },
+  "county": {
+   "value": "Pacific",
+   "quote": "There's no bus from Raymond"
+  }
+ },
+ "reviewer_note": "Accessibility needs (screen reader, email not paper) have no field. Flag for the field discussion."
+}

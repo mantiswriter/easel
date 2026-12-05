@@ -1,0 +1,112 @@
+{
+ "id": "NEW-15",
+ "title": "Not sure if pregnant again, 8-month-old at home",
+ "tests": [
+  "English",
+  "pregnancy not sure",
+  "rural",
+  "propane bill",
+  "breastfeeding"
+ ],
+ "place": "Newport (Pend Oreille)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: So the urine test is negative, but it's early. If your period still hasn't come in a week, we'll do a blood test.",
+  "P: Okay. I really don't know if I'm pregnant or not. With nursing, my periods are all over the place.",
+  "C: That's common. Your son is eight months now?",
+  "P: Eight months, yeah. He's at home with my husband.",
+  "C: Any other kids?",
+  "P: No, just him.",
+  "C: How are things otherwise?",
+  "P: Tight. My husband's hours at the sawmill got cut to 24 a week. We're behind on propane, and it's getting cold.",
+  "C: Do you know about how much he's making now?",
+  "P: Maybe 1,800 a month? I'm not totally sure.",
+  "C: Are you both on Apple Health?",
+  "P: Me and the baby, yes. He has insurance from the mill.",
+  "C: And are you working?",
+  "P: No, I stay home with the baby. We live way out past Newport, there's no child care anyway.",
+  "C: What would help?",
+  "P: Help with the propane bill. And if I am pregnant again, I want to know what help there is."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "utilities"
+   ],
+   "quote": "Help with the propane bill.",
+   "optional": [
+    "pregnancy_and_parenting_support"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "not_sure",
+   "quote": "I really don't know if I'm pregnant or not.",
+   "accept": [
+    "postpartum"
+   ],
+   "note": "She also had a baby in the last year, so postpartum is defensible."
+  },
+  "birth_date": {
+   "value": "2026-04-05",
+   "quote": "Your son is eight months now?",
+   "tolerance_days": 16
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "He's at home with my husband."
+  },
+  "children_ages": {
+   "value": [
+    0
+   ],
+   "quote": "No, just him.",
+   "note": "An 8-month-old is age 0."
+  },
+  "income_earned_monthly": {
+   "value": 1800,
+   "quote": "Maybe 1,800 a month?",
+   "accept": [
+    "not_sure"
+   ]
+  },
+  "current_benefits": {
+   "value": [
+    "medicaid"
+   ],
+   "quote": "Me and the baby, yes.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "Me and the baby, yes."
+  },
+  "infant_insurance": {
+   "value": "medicaid",
+   "quote": "Me and the baby, yes."
+  },
+  "employment": {
+   "value": "not_working",
+   "quote": "No, I stay home with the baby."
+  },
+  "breastfeeding": {
+   "value": "yes",
+   "quote": "With nursing"
+  },
+  "first_pregnancy": {
+   "value": "not stated",
+   "accept": [
+    "no"
+   ]
+  },
+  "county": {
+   "value": "Pend Oreille",
+   "quote": "We live way out past Newport"
+  }
+ }
+}

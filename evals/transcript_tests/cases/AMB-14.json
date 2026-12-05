@@ -1,0 +1,96 @@
+{
+ "id": "AMB-14",
+ "title": "Miscarriage, eviction notice, child support",
+ "tests": [
+  "English",
+  "pregnancy ended",
+  "eviction notice",
+  "other income"
+ ],
+ "place": "Spokane Valley",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: I'm so sorry about the miscarriage. How are you doing?",
+  "P: Not good. It was at 11 weeks, October 1st. Everyone acts like I should be over it.",
+  "C: There's no timeline. How's your blood pressure been?",
+  "P: It's up. 150 something at home. I'm back on lisinopril.",
+  "C: Okay. Who's at home with you?",
+  "P: My three, they're 8, 10 and 15. Their dad pays some support, 500. I work at a call center, 2,600.",
+  "C: Is money tight?",
+  "P: Since I took time off, yeah. I'm behind on rent, they gave me a notice.",
+  "C: What would help?",
+  "P: Talking to someone. Maybe a group for, you know, loss. And help with the rent before we get kicked out."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "emotional_support",
+    "housing"
+   ],
+   "quote": "Talking to someone.",
+   "optional": [
+    "money"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "pregnancy_ended_no_birth",
+   "quote": "I'm so sorry about the miscarriage."
+  },
+  "pregnancy_end_date": {
+   "value": "2026-10-01",
+   "quote": "It was at 11 weeks, October 1st."
+  },
+  "adults_in_household": {
+   "value": 1,
+   "quote": "My three, they're 8, 10 and 15."
+  },
+  "children_ages": {
+   "value": [
+    8,
+    10,
+    15
+   ],
+   "quote": "they're 8, 10 and 15"
+  },
+  "income_earned_monthly": {
+   "value": 2600,
+   "quote": "I work at a call center, 2,600."
+  },
+  "income_other_monthly": {
+   "value": 500,
+   "quote": "Their dad pays some support, 500."
+  },
+  "housing_status": {
+   "value": "at_risk",
+   "quote": "I'm behind on rent, they gave me a notice."
+  },
+  "employment": {
+   "value": "not stated",
+   "accept": [
+    "full_time",
+    "part_time"
+   ]
+  },
+  "first_pregnancy": {
+   "value": "not stated",
+   "accept": [
+    "no"
+   ],
+   "note": "Not a current pregnancy; field may be left blank."
+  },
+  "risk_factors": {
+   "value": [
+    "hypertension"
+   ],
+   "quote": "I'm back on lisinopril.",
+   "optional": [
+    "perinatal_mental_health"
+   ]
+  }
+ }
+}

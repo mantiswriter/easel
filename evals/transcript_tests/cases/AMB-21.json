@@ -1,0 +1,108 @@
+{
+ "id": "AMB-21",
+ "title": "Husband laid off, eviction and shutoff notices",
+ "tests": [
+  "English",
+  "unemployment income",
+  "eviction",
+  "utility shutoff",
+  "benefits pending"
+ ],
+ "place": "Kennewick",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Your blood pressure's 146 over 94 today. You're 30 weeks. We'll need you twice a week now.",
+  "P: Twice a week? I can't. I'm already behind on rent and the power bill.",
+  "C: Tell me what's going on.",
+  "P: My husband got laid off from the refinery in September. He's on unemployment, like 2,100. I don't work, I have four kids, 5, 7, 12 and 14.",
+  "C: Are you on Apple Health?",
+  "P: We just applied. And Basic Food. Haven't heard back.",
+  "C: Okay. And housing?",
+  "P: Landlord gave us 14 days. The power company sent a shutoff notice.",
+  "C: We'll get you connected today. What's most urgent?",
+  "P: Not losing the house. The power. And money for the bills."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "housing",
+    "utilities",
+    "money"
+   ],
+   "quote": "Not losing the house. The power. And money for the bills."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 30 weeks."
+  },
+  "due_date": {
+   "value": "2027-02-12",
+   "quote": "You're 30 weeks."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "My husband got laid off"
+  },
+  "children_ages": {
+   "value": [
+    5,
+    7,
+    12,
+    14
+   ],
+   "quote": "5, 7, 12 and 14"
+  },
+  "income_earned_monthly": {
+   "value": 0,
+   "quote": "I don't work"
+  },
+  "income_other_monthly": {
+   "value": 2100,
+   "quote": "He's on unemployment, like 2,100."
+  },
+  "housing_status": {
+   "value": "at_risk",
+   "quote": "Landlord gave us 14 days."
+  },
+  "current_benefits": {
+   "value": [
+    "none"
+   ],
+   "quote": "We just applied.",
+   "accept": [
+    "not stated"
+   ],
+   "note": "Applied, not getting them yet."
+  },
+  "insurance": {
+   "value": "none",
+   "quote": "We just applied.",
+   "accept": [
+    "not stated",
+    "not_sure"
+   ]
+  },
+  "employment": {
+   "value": "not_working",
+   "quote": "I don't work"
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "I have four kids"
+  },
+  "risk_factors": {
+   "value": [
+    "hypertension"
+   ],
+   "quote": "Your blood pressure's 146 over 94 today.",
+   "optional": [
+    "high_risk_pregnancy"
+   ]
+  }
+ }
+}

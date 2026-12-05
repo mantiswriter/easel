@@ -1,0 +1,98 @@
+{
+ "id": "AMB-06",
+ "title": "Vietnamese, salon owner, gestational diabetes",
+ "tests": [
+  "Vietnamese",
+  "self-employed",
+  "not opted in to Paid Leave",
+  "age 40"
+ ],
+ "place": "Kent",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Chào chị. The interpreter is here. How's the sugar log?",
+  "I: She says the numbers after dinner are high, 160, 170. She is trying the diet.",
+  "C: We'll start insulin at night. Because you're 40 and with the diabetes, we'll do more ultrasounds. You're 27 weeks.",
+  "I: She says okay. She worries about the nail salon. She owns it with her husband. If she has many appointments, who works?",
+  "C: Is the salon your only income?",
+  "I: Yes, about 5,000 a month for the family after the costs. She has three kids, 6, 12 and 15.",
+  "C: Do you have insurance?",
+  "I: They bought a plan from the exchange. It is expensive.",
+  "C: After the baby, will you be able to take time off?",
+  "I: She says she does not know. She never signed up for anything like that, she is self-employed.",
+  "C: What help would be good?",
+  "I: Time off after the baby, and money if she cannot work. She prefers Vietnamese."
+ ],
+ "expected": {
+  "language": {
+   "value": "Vietnamese",
+   "quote": "She prefers Vietnamese."
+  },
+  "help_wanted": {
+   "value": [
+    "time_off_work",
+    "money"
+   ],
+   "quote": "Time off after the baby, and money if she cannot work."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 27 weeks."
+  },
+  "due_date": {
+   "value": "2027-03-05",
+   "quote": "You're 27 weeks."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "She owns it with her husband.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "children_ages": {
+   "value": [
+    6,
+    12,
+    15
+   ],
+   "quote": "She has three kids, 6, 12 and 15."
+  },
+  "income_earned_monthly": {
+   "value": 5000,
+   "quote": "about 5,000 a month for the family after the costs"
+  },
+  "insurance": {
+   "value": "private",
+   "quote": "They bought a plan from the exchange."
+  },
+  "employment": {
+   "value": "self_employed",
+   "quote": "she is self-employed"
+  },
+  "pfml_self_employed_opt_in": {
+   "value": "no",
+   "quote": "She never signed up for anything like that"
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "She has three kids"
+  },
+  "risk_factors": {
+   "value": [
+    "gestational_diabetes"
+   ],
+   "quote": "We'll start insulin at night.",
+   "optional": [
+    "high_risk_pregnancy",
+    "diabetes"
+   ]
+  },
+  "age": {
+   "value": 40,
+   "quote": "Because you're 40"
+  }
+ }
+}

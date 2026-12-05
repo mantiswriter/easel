@@ -1,0 +1,82 @@
+{
+ "id": "AMB-13",
+ "title": "Accountant on state paid leave, no infant care",
+ "tests": [
+  "English",
+  "postpartum",
+  "high income",
+  "child care waitlist"
+ ],
+ "place": "Vancouver",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Six weeks postpartum, how are you healing?",
+  "P: Good. Back to almost normal. Just tired.",
+  "C: You mentioned work stress last time.",
+  "P: Yeah. I'm a full-time accountant, I've been there four years. I'm on paid leave now through the state, it ends in January.",
+  "C: Good. Who's at home?",
+  "P: My husband and the baby. Just the three of us. We make about 9,800 together.",
+  "C: And after leave?",
+  "P: That's my question. We can't find infant care anywhere. Every center has a waitlist until next fall.",
+  "C: Anything else?",
+  "P: No, we're okay otherwise. Just the child care."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "childcare"
+   ],
+   "quote": "Just the child care."
+  },
+  "pregnancy_status": {
+   "value": "postpartum",
+   "quote": "Six weeks postpartum"
+  },
+  "birth_date": {
+   "value": "2026-10-23",
+   "quote": "Six weeks postpartum"
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "Just the three of us."
+  },
+  "children_ages": {
+   "value": [
+    0
+   ],
+   "quote": "My husband and the baby."
+  },
+  "income_earned_monthly": {
+   "value": 9800,
+   "quote": "We make about 9,800 together."
+  },
+  "housing_status": {
+   "value": "not stated",
+   "accept": [
+    "stable"
+   ]
+  },
+  "employment": {
+   "value": "full_time",
+   "quote": "I'm a full-time accountant"
+  },
+  "hours_worked_last_12mo": {
+   "value": "not stated",
+   "accept": [
+    2080
+   ],
+   "note": "Full time for four years, but hours not given."
+  },
+  "first_pregnancy": {
+   "value": "not stated",
+   "accept": [
+    "yes"
+   ]
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "AMB-04",
+ "title": "Rural postpartum depression, electric bill",
+ "tests": [
+  "English",
+  "postpartum",
+  "depression",
+  "rural",
+  "utilities"
+ ],
+ "place": "Omak (rural Okanogan)",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: How have you been since the baby? She's five months now?",
+  "P: Five months, yeah. Born in late June. I'm... not great. I cry a lot. I don't really want to do anything.",
+  "C: Thank you for telling me. Your screening score today is 17, that's in the range where we want to get you support. Any thoughts of hurting yourself?",
+  "P: No. No, nothing like that. I just feel heavy.",
+  "C: Okay. Who's at home?",
+  "P: My husband, the baby, and our other three, they're 3, 7 and 10. He works at the mill, about 3,400 a month.",
+  "C: Is there anything stressing you on top of this?",
+  "P: The electric bill. We heat with electric and it was 380 last month. We're behind.",
+  "C: That's a lot. Have you got Apple Health?",
+  "P: The kids do. I had it for pregnancy.",
+  "C: Would you be open to talking to someone? There aren't many counselors up here.",
+  "P: I can't drive to Wenatchee every week. If someone could do it on the phone, maybe. Or video, but our internet is bad.",
+  "C: Okay, phone it is."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "emotional_support"
+   ],
+   "quote": "If someone could do it on the phone, maybe.",
+   "optional": [
+    "utilities"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "postpartum",
+   "quote": "She's five months now?"
+  },
+  "birth_date": {
+   "value": "2026-06-25",
+   "quote": "Born in late June.",
+   "note": "'Late June': any date in the last week of June is right."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "My husband, the baby, and our other three"
+  },
+  "children_ages": {
+   "value": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "quote": "they're 3, 7 and 10"
+  },
+  "income_earned_monthly": {
+   "value": 3400,
+   "quote": "about 3,400 a month"
+  },
+  "current_benefits": {
+   "value": [
+    "medicaid"
+   ],
+   "quote": "The kids do."
+  },
+  "insurance": {
+   "value": "not stated",
+   "accept": [
+    "medicaid",
+    "not_sure"
+   ],
+   "note": "'I had it for pregnancy' doesn't say whether she has it now."
+  },
+  "infant_insurance": {
+   "value": "medicaid",
+   "quote": "The kids do.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "employment": {
+   "value": "not stated",
+   "accept": [
+    "not_working"
+   ]
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "our other three"
+  },
+  "risk_factors": {
+   "value": [
+    "perinatal_mental_health"
+   ],
+   "quote": "Your screening score today is 17"
+  },
+  "transport": {
+   "value": "not stated",
+   "accept": [
+    "car"
+   ]
+  }
+ }
+}

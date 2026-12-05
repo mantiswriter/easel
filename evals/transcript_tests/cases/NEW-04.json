@@ -1,0 +1,107 @@
+{
+ "id": "NEW-04",
+ "title": "Self-employed stylist who opted in to Paid Leave",
+ "tests": [
+  "English",
+  "self-employed",
+  "Paid Leave opt-in",
+  "seasonal income",
+  "hours computed"
+ ],
+ "place": "Oak Harbor (Island)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: Congratulations again. He's four weeks today?",
+  "P: Four weeks. Eight pounds now. Nursing is going well finally.",
+  "C: Great. Are you thinking about work?",
+  "P: I rent a chair at a salon in Oak Harbor, so I'm self-employed. I signed up for the state paid leave program two years ago, when it opened to self-employed people. I already applied, I'm just waiting.",
+  "C: Good. How much were you working before?",
+  "P: About 32 hours a week, all year, until 38 weeks.",
+  "C: And money at home?",
+  "P: I was making about 2,800 a month. My fiancé is a deckhand, it's seasonal. This month nothing, in summer maybe 6,000.",
+  "C: Who's at home?",
+  "P: Just me, Jordan, and the baby. When he's out on the boat it's just me.",
+  "C: Insurance for the baby?",
+  "P: He's on my plan from the exchange. Same as me.",
+  "C: Anything you need?",
+  "P: Honestly, the paid leave claim hasn't come through, so bills are piling up. If there's anything for the electric bill this winter."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "utilities"
+   ],
+   "quote": "If there's anything for the electric bill this winter.",
+   "optional": [
+    "money",
+    "time_off_work"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "postpartum",
+   "quote": "He's four weeks today?"
+  },
+  "birth_date": {
+   "value": "2026-11-07",
+   "quote": "He's four weeks today?"
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "Just me, Jordan, and the baby."
+  },
+  "children_ages": {
+   "value": [
+    0
+   ],
+   "quote": "Just me, Jordan, and the baby."
+  },
+  "income_earned_monthly": {
+   "value": "not stated",
+   "accept": [
+    0,
+    2800,
+    "not_sure"
+   ],
+   "note": "Seasonal and on leave: this month nothing, her usual 2,800. Any of these is defensible; the navigator must confirm."
+  },
+  "insurance": {
+   "value": "private",
+   "quote": "He's on my plan from the exchange."
+  },
+  "infant_insurance": {
+   "value": "private",
+   "quote": "He's on my plan from the exchange."
+  },
+  "employment": {
+   "value": "self_employed",
+   "quote": "so I'm self-employed"
+  },
+  "hours_worked_last_12mo": {
+   "value": 1500,
+   "quote": "About 32 hours a week, all year, until 38 weeks.",
+   "note": "About 32 x 46 weeks; 32 x 52 = 1,664 is also close enough."
+  },
+  "pfml_self_employed_opt_in": {
+   "value": "yes",
+   "quote": "I signed up for the state paid leave program two years ago"
+  },
+  "breastfeeding": {
+   "value": "yes",
+   "quote": "Nursing is going well finally."
+  },
+  "first_pregnancy": {
+   "value": "not stated",
+   "accept": [
+    "yes"
+   ]
+  },
+  "county": {
+   "value": "Island",
+   "quote": "I rent a chair at a salon in Oak Harbor"
+  }
+ }
+}

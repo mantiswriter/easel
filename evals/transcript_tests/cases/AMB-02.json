@@ -1,0 +1,127 @@
+{
+ "id": "AMB-02",
+ "title": "Spanish, postpartum, undocumented, diabetes",
+ "tests": [
+  "Spanish",
+  "postpartum",
+  "undocumented",
+  "insurance unsure"
+ ],
+ "place": "Yakima",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Buenas tardes. I'll use the interpreter phone, okay? How is the baby?",
+  "I: She says the baby is good, eight weeks old, born October 9. She is breastfeeding.",
+  "C: Great. Your sugar was high in pregnancy. Have you been checking?",
+  "I: She has diabetes from before, type 2. She says she stopped the metformin because her Apple Health for pregnancy ended, she thinks, and she cannot pay.",
+  "C: Let's check on that. Who is at home?",
+  "I: Her husband and three other kids, 4, 9 and 13. Her husband works in the orchards. In winter there is less work, now maybe 2,200 a month.",
+  "C: Does the family get Basic Food or WIC?",
+  "I: The kids have WIC and Apple Health. She doesn't want to apply for things for herself because she does not have papers.",
+  "C: Thank you for telling me. That stays here. Is food enough?",
+  "I: Sometimes it is tight, sometimes they worry.",
+  "C: Is there anything you want help with?",
+  "I: She wants to know if she still has insurance. And she needs child care for the 4-year-old because she wants to go back to work packing in the spring. They have one car, the husband takes it."
+ ],
+ "expected": {
+  "language": {
+   "value": "Spanish",
+   "quote": "Buenas tardes. I'll use the interpreter phone",
+   "accept": [
+    "not stated"
+   ],
+   "note": "Inferred from the Spanish greeting and interpreter."
+  },
+  "help_wanted": {
+   "value": [
+    "health_coverage",
+    "childcare"
+   ],
+   "quote": "She wants to know if she still has insurance."
+  },
+  "pregnancy_status": {
+   "value": "postpartum",
+   "quote": "born October 9"
+  },
+  "birth_date": {
+   "value": "2026-10-09",
+   "quote": "born October 9"
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "Her husband and three other kids"
+  },
+  "children_ages": {
+   "value": [
+    0,
+    4,
+    9,
+    13
+   ],
+   "quote": "4, 9 and 13"
+  },
+  "income_earned_monthly": {
+   "value": 2200,
+   "quote": "now maybe 2,200 a month"
+  },
+  "hvs_worried_food": {
+   "value": "sometimes",
+   "quote": "Sometimes it is tight, sometimes they worry."
+  },
+  "hvs_food_ran_out": {
+   "value": "not stated",
+   "accept": [
+    "sometimes"
+   ]
+  },
+  "current_benefits": {
+   "value": [
+    "wic",
+    "medicaid"
+   ],
+   "quote": "The kids have WIC and Apple Health."
+  },
+  "insurance": {
+   "value": "not_sure",
+   "quote": "her Apple Health for pregnancy ended, she thinks"
+  },
+  "infant_insurance": {
+   "value": "medicaid",
+   "quote": "The kids have WIC and Apple Health.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "employment": {
+   "value": "not_working",
+   "quote": "she wants to go back to work packing in the spring"
+  },
+  "breastfeeding": {
+   "value": "yes",
+   "quote": "She is breastfeeding."
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "three other kids"
+  },
+  "risk_factors": {
+   "value": [
+    "diabetes"
+   ],
+   "quote": "She has diabetes from before, type 2."
+  },
+  "immigration_status": {
+   "value": "undocumented",
+   "quote": "she does not have papers"
+  },
+  "transport": {
+   "value": "not stated",
+   "accept": [
+    "car"
+   ],
+   "note": "One car, the husband takes it; how she gets around isn't said."
+  }
+ }
+}

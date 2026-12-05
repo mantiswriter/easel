@@ -1,0 +1,121 @@
+{
+ "id": "NEW-13",
+ "title": "In a DV shelter after being kicked, TANF",
+ "tests": [
+  "English",
+  "DV / safety",
+  "shelter",
+  "TANF",
+  "legal help (no field)"
+ ],
+ "place": "Goldendale (Klickitat)",
+ "visit_date": "2026-12-05",
+ "synthetic": true,
+ "transcript": [
+  "C: I see you're staying at the shelter in Goldendale. Are you safe there?",
+  "P: Yeah. It's the first time I've slept in weeks. He doesn't know where it is.",
+  "C: I'm glad. You're 16 weeks. Any bleeding, any pain?",
+  "P: Some cramping after... after what happened. It stopped.",
+  "C: Okay, I'll check you carefully today. Did he hurt your belly?",
+  "P: He kicked me. That's when I left with the kids.",
+  "C: I'm so sorry. How old are your kids?",
+  "P: One and three.",
+  "C: Do you have any money coming in?",
+  "P: I just started TANF, 570 a month. That's it. I quit my job because he kept showing up there.",
+  "C: Insurance?",
+  "P: Apple Health. And they put me on Basic Food too.",
+  "C: What do you need most?",
+  "P: A phone he doesn't have the number to. Somewhere to live after the shelter, it's only 30 days. And a lawyer for the protection order."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "phone_internet",
+    "housing"
+   ],
+   "quote": "A phone he doesn't have the number to."
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 16 weeks."
+  },
+  "due_date": {
+   "value": "2027-05-22",
+   "quote": "You're 16 weeks."
+  },
+  "adults_in_household": {
+   "value": 1,
+   "quote": "That's when I left with the kids.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "children_ages": {
+   "value": [
+    1,
+    3
+   ],
+   "quote": "One and three."
+  },
+  "income_earned_monthly": {
+   "value": 0,
+   "quote": "I quit my job"
+  },
+  "income_other_monthly": {
+   "value": 570,
+   "quote": "I just started TANF, 570 a month."
+  },
+  "housing_status": {
+   "value": "shelter",
+   "quote": "you're staying at the shelter in Goldendale"
+  },
+  "current_benefits": {
+   "value": [
+    "tanf",
+    "snap"
+   ],
+   "quote": "I just started TANF, 570 a month.",
+   "optional": [
+    "medicaid"
+   ]
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "Apple Health."
+  },
+  "employment": {
+   "value": "not_working",
+   "quote": "I quit my job"
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "How old are your kids?"
+  },
+  "risk_factors": {
+   "value": [
+    "intimate_partner_violence"
+   ],
+   "quote": "He kicked me.",
+   "optional": [
+    "high_risk_pregnancy"
+   ]
+  },
+  "safety": {
+   "value": [
+    "confidential_address"
+   ],
+   "quote": "He doesn't know where it is.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "county": {
+   "value": "Klickitat",
+   "quote": "the shelter in Goldendale"
+  }
+ },
+ "reviewer_note": "Legal help (protection order) has no help_wanted code."
+}

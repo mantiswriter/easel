@@ -1,0 +1,363 @@
+[
+ {
+  "field": "language",
+  "label": "Language",
+  "kind": "text",
+  "hint": "Name the language the client uses or asks for (e.g. English, Spanish, Dari, ASL). English if the visit is in English with no interpreter and no other language mentioned.",
+  "question": "What language would you like to use today?"
+ },
+ {
+  "field": "help_wanted",
+  "label": "Asked for help with",
+  "kind": "many",
+  "hint": "Only what the client (or their support person) asks for. Needs you only infer go in the screening fields.",
+  "codes": {
+   "food": "Food",
+   "housing": "A safe place to live",
+   "health_coverage": "Health insurance",
+   "money": "Money for bills",
+   "childcare": "Child care",
+   "transportation": "Rides to appointments",
+   "baby_supplies": "Diapers and baby supplies",
+   "utilities": "Heat or electric bills",
+   "phone_internet": "Phone or internet",
+   "emotional_support": "Feeling stressed, sad or worried",
+   "time_off_work": "Time off work for the baby",
+   "pregnancy_and_parenting_support": "Support during pregnancy or with a new baby",
+   "child_health": "My child's health needs"
+  },
+  "question": "What would you like help with today? Pick as many as you want."
+ },
+ {
+  "field": "pregnancy_status",
+  "label": "Pregnancy",
+  "kind": "one",
+  "codes": {
+   "pregnant": "Pregnant now",
+   "postpartum": "Had a baby in the last year",
+   "pregnancy_ended_no_birth": "Pregnancy ended, no birth",
+   "not_pregnant": "Not pregnant",
+   "not_sure": "Not sure"
+  },
+  "question": "Are you pregnant now, or have you been pregnant in the last year?"
+ },
+ {
+  "field": "due_date",
+  "label": "Due date",
+  "kind": "date",
+  "hint": "Compute from weeks pregnant and the visit date if needed (visit date + (40 - weeks) x 7 days).",
+  "tolerance_days": 14,
+  "question": "When is your baby due? A month is fine."
+ },
+ {
+  "field": "birth_date",
+  "label": "Baby's birth date",
+  "kind": "date",
+  "hint": "Compute from the baby's age and the visit date if needed.",
+  "tolerance_days": 7,
+  "question": "What is your baby's birth date?"
+ },
+ {
+  "field": "pregnancy_end_date",
+  "label": "Pregnancy end date",
+  "kind": "date",
+  "tolerance_days": 7,
+  "question": "About when did your pregnancy end? A month is fine."
+ },
+ {
+  "field": "expected_babies",
+  "label": "Babies expected",
+  "kind": "one",
+  "codes": {
+   "1": "One",
+   "2": "Twins or more",
+   "not_sure": "Not sure"
+  },
+  "question": "Are you expecting one baby, or twins or more?"
+ },
+ {
+  "field": "adults_in_household",
+  "label": "Adults sharing money or food (incl. client)",
+  "kind": "number",
+  "hint": "Adults who live with the client and share money or food, counting the client.",
+  "question": "How many adults live with you and share money or food, counting you?"
+ },
+ {
+  "field": "children_ages",
+  "label": "Children's ages (not the baby on the way)",
+  "kind": "ages",
+  "hint": "Ages in whole years, youngest first. A baby already born counts as 0; a baby on the way does not count. \"none\" if the client has no children at home.",
+  "question": "How old are the children who live with you? Don't count a baby you're expecting."
+ },
+ {
+  "field": "income_earned_monthly",
+  "label": "Household earnings, $/month before tax",
+  "kind": "number",
+  "hint": "All household earnings from work, per month, before tax. 0 if nobody works.",
+  "question": "About how much does your household earn from work each month, before taxes?",
+  "sensitive": true,
+  "tolerance": 0.05
+ },
+ {
+  "field": "income_other_monthly",
+  "label": "Other money, $/month",
+  "kind": "number",
+  "hint": "Child support, unemployment, SSI/SSDI, cash help, per month. Food benefits don't count.",
+  "question": "Does anyone get other money each month? This can be child support, help when out of work, or disability pay. About how much?",
+  "sensitive": true,
+  "tolerance": 0.05
+ },
+ {
+  "field": "hvs_worried_food",
+  "label": "Worried food would run out (12 mo)",
+  "kind": "one",
+  "codes": {
+   "often": "Often true",
+   "sometimes": "Sometimes true",
+   "never": "Never true",
+   "declined": "Prefer not to answer"
+  },
+  "question": "In the last 12 months, did you worry that your food would run out before you got money to buy more? Was that often true, sometimes true, or never true?"
+ },
+ {
+  "field": "hvs_food_ran_out",
+  "label": "Food ran out, no money for more (12 mo)",
+  "kind": "one",
+  "codes": {
+   "often": "Often true",
+   "sometimes": "Sometimes true",
+   "never": "Never true",
+   "declined": "Prefer not to answer"
+  },
+  "question": "In the last 12 months, did the food you bought run out, and you didn't have money to get more? Was that often true, sometimes true, or never true?"
+ },
+ {
+  "field": "housing_status",
+  "label": "Where staying now",
+  "kind": "one",
+  "codes": {
+   "stable": "Own place, stable",
+   "at_risk": "Own place, may lose it",
+   "doubled_up": "Staying with others",
+   "shelter": "Shelter",
+   "hotel_motel": "Hotel or motel",
+   "no_steady_place": "No steady place",
+   "declined": "Prefer not to answer"
+  },
+  "question": "Which best describes where you're staying now?",
+  "sensitive": true
+ },
+ {
+  "field": "transport_barrier",
+  "label": "Missed a visit for lack of a ride (12 mo)",
+  "kind": "one",
+  "hint": "yes only if a visit or needed trip was missed for lack of a ride.",
+  "codes": {
+   "yes": "Yes",
+   "no": "No",
+   "declined": "Prefer not to answer"
+  },
+  "question": "In the last 12 months, did you miss a doctor visit or other trip you needed because you had no ride?"
+ },
+ {
+  "field": "current_benefits",
+  "label": "Gets now",
+  "kind": "many",
+  "codes": {
+   "medicaid": "Apple Health",
+   "snap": "Basic Food (EBT)",
+   "wic": "WIC",
+   "tanf": "TANF cash",
+   "ssi": "SSI",
+   "housing_assistance": "Public housing / Section 8",
+   "none": "None of these"
+  },
+  "question": "Do you or anyone in your home get any of these now?"
+ },
+ {
+  "field": "insurance",
+  "label": "Health insurance",
+  "kind": "one",
+  "codes": {
+   "medicaid": "Apple Health",
+   "private": "Job or self-bought",
+   "other": "Other",
+   "none": "None",
+   "not_sure": "Not sure"
+  },
+  "question": "What health insurance do you have now?"
+ },
+ {
+  "field": "infant_insurance",
+  "label": "Baby's insurance",
+  "kind": "one",
+  "codes": {
+   "medicaid": "Apple Health",
+   "private": "Other",
+   "none": "None",
+   "not_sure": "Not sure"
+  },
+  "question": "Does your baby have health insurance? Which kind?"
+ },
+ {
+  "field": "employment",
+  "label": "Work or school",
+  "kind": "one",
+  "codes": {
+   "full_time": "Full time",
+   "part_time": "Part time",
+   "multiple_jobs": "More than one job",
+   "self_employed": "Self-employed",
+   "student": "In school",
+   "not_working": "Not working"
+  },
+  "question": "Are you working or in school right now?"
+ },
+ {
+  "field": "hours_worked_last_12mo",
+  "label": "Hours worked, last 12 months",
+  "kind": "number",
+  "hint": "Total hours the client worked in the last 12 months. Weekly hours x 52 only if they worked that way all year.",
+  "question": "About how many hours a week have you worked over the last year? Count all jobs.",
+  "tolerance": 0.12
+ },
+ {
+  "field": "pfml_self_employed_opt_in",
+  "label": "Self-employed, opted in to Paid Leave",
+  "kind": "one",
+  "codes": {
+   "yes": "Yes",
+   "no": "No",
+   "not_sure": "Not sure"
+  },
+  "question": "Did you sign up for Washington Paid Leave as a self-employed person?"
+ },
+ {
+  "field": "child_special_health_needs",
+  "label": "Child with extra health needs",
+  "kind": "one",
+  "codes": {
+   "yes": "Yes",
+   "no": "No",
+   "not_sure": "Not sure",
+   "declined": "Prefer not to answer"
+  },
+  "question": "Do any of your kids have a health problem or disability that needs extra care?"
+ },
+ {
+  "field": "breastfeeding",
+  "label": "Breastfeeding",
+  "kind": "one",
+  "codes": {
+   "yes": "Yes",
+   "no": "No",
+   "not_sure": "Not sure",
+   "declined": "Prefer not to answer"
+  },
+  "question": "Are you breastfeeding or giving breast milk?"
+ },
+ {
+  "field": "first_pregnancy",
+  "label": "First baby",
+  "kind": "one",
+  "codes": {
+   "yes": "Yes",
+   "no": "No"
+  },
+  "question": "Is this your first baby?"
+ },
+ {
+  "field": "risk_factors",
+  "label": "Health flags",
+  "kind": "many",
+  "hint": "Health flags the client or clinician states, including diagnoses the clinician names.",
+  "codes": {
+   "hypertension": "High blood pressure",
+   "diabetes": "Diabetes",
+   "gestational_diabetes": "Gestational diabetes",
+   "high_risk_pregnancy": "High-risk pregnancy",
+   "perinatal_mental_health": "Depressed or anxious",
+   "substance_use": "Alcohol or drugs",
+   "intimate_partner_violence": "Not safe at home"
+  },
+  "question": "Do any of these apply to you? You can skip this.",
+  "sensitive": true
+ },
+ {
+  "field": "age",
+  "label": "Age",
+  "kind": "number",
+  "question": "How old are you?"
+ },
+ {
+  "field": "minor_lives_with_parents",
+  "label": "Lives with a parent (if under 18)",
+  "kind": "one",
+  "codes": {
+   "yes": "Yes",
+   "no": "No",
+   "not_sure": "Not sure",
+   "declined": "Prefer not to answer"
+  },
+  "question": "Do you live with a parent or guardian?"
+ },
+ {
+  "field": "immigration_status",
+  "label": "Immigration status (optional)",
+  "kind": "one",
+  "codes": {
+   "us_citizen": "U.S. citizen",
+   "lpr_5yr_plus": "Green card 5+ years",
+   "lpr_under_5yr": "Green card under 5 years",
+   "refugee_asylee": "Refugee or asylee",
+   "other_lawfully_present": "Other lawful status",
+   "daca": "DACA",
+   "undocumented": "Undocumented",
+   "declined": "Prefer not to answer"
+  },
+  "question": "This last one is optional. Some programs ask about immigration status. Apple Health for pregnancy, WIC and many others do not. Would you like to tell us your status?",
+  "sensitive": true
+ },
+ {
+  "field": "zip",
+  "label": "ZIP code",
+  "kind": "text",
+  "hint": "Only if a ZIP code is said."
+ },
+ {
+  "field": "county",
+  "label": "County",
+  "kind": "text",
+  "hint": "Washington county. Fill it if the county, or a WA city, town or neighborhood in one county, is named."
+ },
+ {
+  "field": "transport",
+  "label": "Usually gets around by",
+  "kind": "one",
+  "codes": {
+   "car": "Car",
+   "public_transit": "Bus or train",
+   "rideshare": "Rides from others / rideshare",
+   "none": "Walks only"
+  }
+ },
+ {
+  "field": "lgbtq_affirming",
+  "label": "LGBTQ+ affirming place",
+  "kind": "one",
+  "codes": {
+   "required": "Must have",
+   "preferred": "Would like",
+   "no_preference": "No preference"
+  }
+ },
+ {
+  "field": "safety",
+  "label": "Safety needs",
+  "kind": "many",
+  "codes": {
+   "confidential_address": "Confidential address",
+   "women_only_staff": "Women staff"
+  }
+ }
+]

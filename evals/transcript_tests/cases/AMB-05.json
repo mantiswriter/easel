@@ -1,0 +1,92 @@
+{
+ "id": "AMB-05",
+ "title": "Same-sex couple, freelance, paid leave unsure",
+ "tests": [
+  "English",
+  "support person speaks",
+  "self-employed",
+  "LGBTQ+ affirming"
+ ],
+ "place": "Tacoma",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Hi, and welcome, both of you. Who do we have here?",
+  "P: I'm Jess, and this is my wife, Sam. Sam's my support person today.",
+  "C: Great to meet you, Sam. Jess, you're about 20 weeks?",
+  "P: Twenty weeks Tuesday. Due in late April.",
+  "C: How are things going?",
+  "P: Physically fine. Emotionally it's a lot. We had a really bad experience at our last clinic. The front desk kept asking where the father was.",
+  "C: I'm sorry. That shouldn't happen. We'll make sure your chart says what you want.",
+  "S: We want a birth class and maybe a doula where we don't have to explain ourselves.",
+  "C: Understood. How about insurance and work?",
+  "P: I'm on Sam's plan through her job at the port. We're okay money-wise, about 7,500 a month between us. Sam's leave is figured out but I'm a freelance designer.",
+  "C: Have you thought about leave for yourself?",
+  "P: That's the thing. I don't know if I can get paid leave.",
+  "C: Any history of anxiety or depression?",
+  "P: Anxiety, yeah. I've been seeing a therapist but she's not perinatal."
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "pregnancy_and_parenting_support"
+   ],
+   "quote": "We want a birth class and maybe a doula",
+   "optional": [
+    "time_off_work",
+    "emotional_support"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "Twenty weeks Tuesday."
+  },
+  "due_date": {
+   "value": "2027-04-23",
+   "quote": "Due in late April."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "this is my wife, Sam",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "income_earned_monthly": {
+   "value": 7500,
+   "quote": "about 7,500 a month between us"
+  },
+  "insurance": {
+   "value": "private",
+   "quote": "I'm on Sam's plan through her job at the port."
+  },
+  "employment": {
+   "value": "self_employed",
+   "quote": "I'm a freelance designer"
+  },
+  "pfml_self_employed_opt_in": {
+   "value": "not_sure",
+   "quote": "I don't know if I can get paid leave.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "risk_factors": {
+   "value": [
+    "perinatal_mental_health"
+   ],
+   "quote": "Anxiety, yeah."
+  },
+  "lgbtq_affirming": {
+   "value": "required",
+   "quote": "where we don't have to explain ourselves",
+   "accept": [
+    "preferred"
+   ]
+  }
+ }
+}

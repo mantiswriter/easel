@@ -1,0 +1,140 @@
+{
+ "id": "AMB-01",
+ "title": "Somali, doubled up, high blood pressure",
+ "tests": [
+  "Somali",
+  "interpreter",
+  "doubled up",
+  "large family",
+  "women staff"
+ ],
+ "place": "Seattle (Rainier Valley)",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: Thanks for waiting. The interpreter is on the line. How are you feeling this week?",
+  "I: She says she is tired. The baby is moving a lot. She is 31 weeks now.",
+  "C: Your blood pressure is up again today, 142 over 92. Are you taking the medicine?",
+  "I: She says yes, but sometimes she runs out before the pharmacy refills it.",
+  "C: Okay. Who is at home with you?",
+  "I: She lives with her sister's family right now. She and her four children, ages 2, 5, 8 and 11. She says they had to leave their apartment in August because the rent went up.",
+  "C: I'm sorry. Is it okay there for now?",
+  "I: She says it is crowded, eight people in two bedrooms, and her sister says they need to find their own place soon.",
+  "C: Is food ever tight?",
+  "I: She says often the food runs out before the end of the month. The EBT is not enough with the children.",
+  "C: Is anyone working?",
+  "I: Her husband drives for a delivery app, maybe 1,800 dollars a month. Not steady.",
+  "C: You have Apple Health, right?",
+  "I: Yes. And the children too.",
+  "C: Anything you need for the baby?",
+  "I: She says diapers and a car seat. And she asks if there is help with food and a place to live. She prefers someone who speaks Somali, and a woman.",
+  "C: We can do that. Do you get to appointments okay?",
+  "I: She takes the bus. With the children it is hard but she comes."
+ ],
+ "expected": {
+  "language": {
+   "value": "Somali",
+   "quote": "She prefers someone who speaks Somali"
+  },
+  "help_wanted": {
+   "value": [
+    "food",
+    "housing",
+    "baby_supplies"
+   ],
+   "quote": "she asks if there is help with food and a place to live"
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "She is 31 weeks now."
+  },
+  "due_date": {
+   "value": "2027-02-05",
+   "quote": "She is 31 weeks now."
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "Her husband drives for a delivery app",
+   "accept": [
+    "not stated"
+   ],
+   "note": "Staying with sister's family; whether they share food is unclear."
+  },
+  "children_ages": {
+   "value": [
+    2,
+    5,
+    8,
+    11
+   ],
+   "quote": "ages 2, 5, 8 and 11"
+  },
+  "income_earned_monthly": {
+   "value": 1800,
+   "quote": "maybe 1,800 dollars a month"
+  },
+  "hvs_food_ran_out": {
+   "value": "often",
+   "quote": "often the food runs out before the end of the month"
+  },
+  "hvs_worried_food": {
+   "value": "not stated",
+   "accept": [
+    "often"
+   ]
+  },
+  "housing_status": {
+   "value": "doubled_up",
+   "quote": "She lives with her sister's family right now"
+  },
+  "transport_barrier": {
+   "value": "no",
+   "quote": "With the children it is hard but she comes.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "current_benefits": {
+   "value": [
+    "medicaid",
+    "snap"
+   ],
+   "quote": "The EBT is not enough with the children."
+  },
+  "insurance": {
+   "value": "medicaid",
+   "quote": "You have Apple Health, right?"
+  },
+  "employment": {
+   "value": "not stated",
+   "accept": [
+    "not_working"
+   ],
+   "note": "Her own work is never discussed."
+  },
+  "risk_factors": {
+   "value": [
+    "hypertension"
+   ],
+   "quote": "Your blood pressure is up again today, 142 over 92.",
+   "optional": [
+    "high_risk_pregnancy"
+   ]
+  },
+  "first_pregnancy": {
+   "value": "no",
+   "quote": "her four children"
+  },
+  "transport": {
+   "value": "public_transit",
+   "quote": "She takes the bus."
+  },
+  "safety": {
+   "value": [
+    "women_only_staff"
+   ],
+   "quote": "and a woman"
+  }
+ }
+}

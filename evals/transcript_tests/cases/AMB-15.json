@@ -1,0 +1,104 @@
+{
+ "id": "AMB-15",
+ "title": "Twins, student, skipping meals",
+ "tests": [
+  "English",
+  "twins",
+  "student",
+  "food insecure"
+ ],
+ "place": "Olympia",
+ "visit_date": "2026-12-04",
+ "synthetic": true,
+ "origin": "evals/benchmark_unite_us/cases_src.py (PR 12)",
+ "transcript": [
+  "C: So, two heartbeats. Twins!",
+  "P: Oh my god. Okay. Okay.",
+  "C: You're 12 weeks. How are you doing otherwise?",
+  "P: I'm a full-time student at Evergreen. I live with my partner, he works at a coffee shop, like 1,900 a month. I get a little from financial aid but that goes to tuition.",
+  "C: Are you on any benefits?",
+  "P: No. I have the student health plan.",
+  "C: Food okay?",
+  "P: We skip meals sometimes at the end of the month. Sometimes we worry about it.",
+  "C: With twins you'll want to plan ahead.",
+  "P: I'm going to need two of everything. Diapers, food, everything. And will my insurance even cover twins?"
+ ],
+ "expected": {
+  "language": {
+   "value": "English"
+  },
+  "help_wanted": {
+   "value": [
+    "baby_supplies",
+    "food"
+   ],
+   "quote": "Diapers, food, everything.",
+   "optional": [
+    "health_coverage"
+   ]
+  },
+  "pregnancy_status": {
+   "value": "pregnant",
+   "quote": "You're 12 weeks."
+  },
+  "due_date": {
+   "value": "2027-06-18",
+   "quote": "You're 12 weeks."
+  },
+  "expected_babies": {
+   "value": "2",
+   "quote": "Twins!"
+  },
+  "adults_in_household": {
+   "value": 2,
+   "quote": "I live with my partner"
+  },
+  "income_earned_monthly": {
+   "value": 1900,
+   "quote": "like 1,900 a month"
+  },
+  "income_other_monthly": {
+   "value": "not stated",
+   "accept": [
+    0
+   ],
+   "note": "Financial aid goes to tuition."
+  },
+  "hvs_worried_food": {
+   "value": "sometimes",
+   "quote": "Sometimes we worry about it."
+  },
+  "hvs_food_ran_out": {
+   "value": "sometimes",
+   "quote": "We skip meals sometimes at the end of the month.",
+   "accept": [
+    "not stated"
+   ]
+  },
+  "current_benefits": {
+   "value": [
+    "none"
+   ],
+   "quote": "Are you on any benefits?"
+  },
+  "insurance": {
+   "value": "other",
+   "quote": "I have the student health plan.",
+   "accept": [
+    "private"
+   ]
+  },
+  "employment": {
+   "value": "student",
+   "quote": "I'm a full-time student at Evergreen."
+  },
+  "county": {
+   "value": "Thurston",
+   "quote": "I'm a full-time student at Evergreen.",
+   "accept": [
+    "not stated"
+   ],
+   "note": "Evergreen State College is in Olympia."
+  }
+ }
+}
