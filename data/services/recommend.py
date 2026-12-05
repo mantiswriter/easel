@@ -199,6 +199,7 @@ _SCHOOL_BASED = re.compile(r"\b(school[- ]based|SBHC|(elementary|middle|junior h
 # "from pregnancy to the child's 5th birthday", "children up to their 4th birthday"
 _CHILD_LIMIT = re.compile(r"(?:to|until|up to)\s+(?:the|their|a)?\s*(?:child'?s?|children'?s?|baby'?s?)?\s*(\d+)(?:st|nd|rd|th) birthday", re.I)
 _DISABILITY_FAMILIES = re.compile(r"(?:parents|families) of (?:a )?(?:child|children|kids) with (?:a )?(?:disabilit|special)", re.I)
+_HOMELESS_ONLY = re.compile(r"\bfor (?:[\w-]+ ){0,4}?(?:families|people|individuals)(?: with children)? (?:facing|experiencing) homelessness", re.I)
 _HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
 
 
@@ -219,6 +220,8 @@ def stated_restrictions(s):
         r["school_based"] = True
     if _DISABILITY_FAMILIES.search(" ".join([t] + list(s.get("populations_served") or []))):
         r["child_disability"] = True
+    if _HOMELESS_ONLY.search(t):
+        r["homeless_only"] = True
     lims = [int(x) for x in _CHILD_LIMIT.findall(t)]
     if lims:
         r["child_under"] = max(lims)
@@ -251,6 +254,11 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
             return "skip", f"for families with a child under {lim['child_under']}"
     if lim.get("child_disability") and p.get("child_special_health_needs") != "yes":
         return "skip", "for parents of a child with a disability"
+    if lim.get("homeless_only") and p.get("housing_status") not in HOMELESS | {"at_risk"}:
+        return "skip", "for families facing homelessness"
+    if (any(pg["program_id"] == "first_steps" and pg["relation"] == "delivers" for pg in s["programs"])
+            and p.get("insurance") in ("private", "other")):
+        return "skip", "First Steps is for people with Apple Health"
     if lim.get("school_based"):  # we don't know which school the children attend
         return "skip", "school-based clinic, mainly for its own students"
     if lim.get("hen_only") and p.get("hen_referral") not in ("yes", True):
@@ -377,7 +385,10 @@ def recommend(p, services, places, top_n=3):
         if (info["met"] == ["pregnancy_and_parenting_support"] and set(s["service_tags"]) <= PRIVATE_PRACTICE_TAGS
                 and s["cost"] not in ("free", "sliding_scale")):
             score -= 25
-        cands.append({"s": s, "score": round(score, 1), "other": round(score - need_pts, 1), "met": info["met"], "direct": info["direct"], "elig_label": info["elig_label"],
+            private_pen = 25
+        else:
+            private_pen = 0
+        cands.append({"s": s, "score": round(score, 1), "other": round(score - need_pts, 1), "private_pen": private_pen, "met": info["met"], "direct": info["direct"], "elig_label": info["elig_label"],
                       "statuses": info["statuses"], "screened": screened, "km": dist, "km_precision": prec, "why": why})
     cands.sort(key=lambda c: (-c["score"], c["km"] if c["km"] is not None else 999, c["s"]["name"]))
     # Pick top N spread across needs and kinds of place.
@@ -401,7 +412,9 @@ def recommend(p, services, places, top_n=3):
                 # but not a first (even indirect) option for another asked need (40)
             if not gain and (set(c["met"]) - cov_any) & implied:
                 gain = 20
-            return gain + c["other"] - (50 if _kind(c["s"]) in kinds else 0)
+            # The private-practice penalty only applies until a community option for that need is picked.
+            back = c["private_pen"] if set(c["met"]) <= cov_direct else 0
+            return gain + c["other"] + back - (50 if _kind(c["s"]) in kinds else 0)
         best = max(pool, key=lambda c: (eff(c), -pool.index(c)))
         top.append(best)
         cov_any |= set(best["met"])
