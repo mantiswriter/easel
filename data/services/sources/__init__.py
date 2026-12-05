@@ -195,4 +195,7 @@ REJECTED = [
                "Housing Solutions Center refers to rent help rather than giving it. Skagit's winter shelters are "
                "volunteer-run (not the agency). Pages read for CDCAC, Coastal CAP, Lower Columbia CAP and MDC state no rent "
                "or shelter program; ncac-wa.org did not resolve."},
+    {"name": "Colfax Food Pantry (Whitman County)", "url": "",
+     "reason": "No own site found. Only a Whitman County Gazette column (April 2026) and directory listings with "
+               "conflicting hours and a closed operator (Council on Aging); not added until a current official page exists."},
 ]
