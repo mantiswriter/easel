@@ -337,3 +337,14 @@ J.update({
  ("AMB-14", "The Arc of Spokane Parent to Parent"): (1, 0, "", "for parents of a child with a disability; she asked for a pregnancy loss group and none of her children has a disability on record"),
  ("AMB-23", "HealthPoint Specialty Services Clinic"): (1, 2, "", "health centre; not asked for"),
 })
+
+# v5 re-run on PR 20 head 57c0dcc.
+J.update({
+ ("AMB-01", "Renewal Food Bank"): (2, 2, "food;baby_supplies", "groceries and baby supplies; registration in 6 languages; 12.7 km"),
+ ("AMB-05", "Open Arms Perinatal Services - Outreach doula home visiting"): (2, 1, "pregnancy_and_parenting_support", "DCYF home visiting serving Pierce; eligibility not stated, state home visiting often prioritises low income"),
+ ("AMB-07", "Babies of Homelessness diaper delivery"): (1, 0, "", "for families facing homelessness; she is stably housed"),
+ ("AMB-09", "Gabriel's Arts Kids LLC"): (0, 2, "", "child care not asked"),
+ ("AMB-15", "Dry Tikes & Wet Wipes diaper bank"): (2, 2, "baby_supplies", "no qualifications; 4.7 km"),
+ ("AMB-17", "Public Health Seattle King County - Federal Way Public Health"): (2, 0, "pregnancy_and_parenting_support", "MSS/ICM is for Apple Health clients; she has private insurance (same judgment as Unite Us's MSS/ICM item)"),
+ ("AMB-18", "Open Arms Perinatal Services - Outreach doula home visiting"): (2, 1, "pregnancy_and_parenting_support", "DCYF home visiting serving King; eligibility not stated, $14,000/month may be over any income guideline"),
+})

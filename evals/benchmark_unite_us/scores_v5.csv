@@ -1,5 +1,5 @@
 case_id,tool,rank,name,N,E,A,L,C,X,S,core,total,needs,note
-AMB-01,ours,1,PHSKC-Odessa Brown-Othello,2,2,2,1,1,2,2,8,12,food;baby_supplies,"WIC clinic; pregnant, on Apple Health = adjunctive WIC eligibility"
+AMB-01,ours,1,Renewal Food Bank,2,2,2,1,1,1,2,8,11,food;baby_supplies,groceries and baby supplies; registration in 6 languages; 12.7 km
 AMB-01,ours,2,King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter,2,2,2,1,1,2,2,8,12,housing,"pregnant, doubled up with 4 children: family shelter intake applies"
 AMB-01,ours,3,Ichs - Holly Park Medical & Dental Clinic,1,2,2,2,2,2,2,9,13,,"Somali-speaking staff, sliding fee; health care was not asked for"
 AMB-01,uniteus_raw,1,Senior Nutrition Project's Food Pantry Offered By Filipino Community Of Seattle,2,1,2,0,1,1,1,6,8,food,"senior nutrition project; says it welcomes all, unclear"
@@ -36,7 +36,7 @@ AMB-04,uniteus_nav,1,Family Health Centers,2,2,1,2,1,1,1,8,10,emotional_support,
 AMB-04,uniteus_nav,2,Low-Income Emergency Assistance Program (LIHEAP),2,2,1,2,2,1,1,9,11,utilities,3400/mo for 6 is under the LIHEAP limit
 AMB-04,uniteus_nav,3,Mental Health Services,2,2,1,2,2,1,1,9,11,emotional_support,
 AMB-05,ours,1,Rainbow Center,2,2,2,2,1,1,2,9,12,emotional_support,LGBTQ+ centre with support groups; client asked for affirming care; not perinatal-specific
-AMB-05,ours,2,Fern Infant Feeding And Wellness,1,2,2,2,1,1,2,8,11,,lactation and midwifery; not a doula or class
+AMB-05,ours,2,Open Arms Perinatal Services - Outreach doula home visiting,2,1,2,2,0,1,2,7,10,pregnancy_and_parenting_support,"DCYF home visiting serving Pierce; eligibility not stated, state home visiting often prioritises low income"
 AMB-05,ours,3,Paid Family and Medical Leave customer care,2,1,2,2,2,1,2,9,12,time_off_work,"self-employed: covered only if they opted in, not discussed"
 AMB-05,uniteus_raw,1,Outpatient Treatment For Expectant Mothers,0,0,2,2,2,1,1,6,8,,"substance use treatment; she has anxiety, no SUD"
 AMB-05,uniteus_raw,2,Mental & Emotional Health Services,2,2,2,2,2,1,1,10,12,emotional_support,
@@ -52,7 +52,7 @@ AMB-06,uniteus_raw,2,Adoption Support Program,0,0,2,0,2,1,1,4,6,,adoptive famili
 AMB-06,uniteus_raw,3,Victim Assistance Restitution Offered By King County Prosecuting Attorney,0,0,2,0,1,1,1,3,5,,crime victims
 AMB-06,uniteus_nav,1,Shared Bread,2,1,2,0,2,1,1,7,9,money,emergency financial help; requirements not shown
 AMB-07,ours,1,Everett-North Clinic,2,2,2,1,2,2,2,9,13,health_coverage,health centre; can check and enroll the baby's Apple Health
-AMB-07,ours,2,Sea MAR CHC-Everett,1,2,2,1,1,2,2,7,11,,"WIC clinic: formula and food, not diapers"
+AMB-07,ours,2,Babies of Homelessness diaper delivery,1,0,1,1,1,1,2,4,7,,for families facing homelessness; she is stably housed
 AMB-07,ours,3,Lifeline Support Center (phone and internet discount),2,2,1,0,2,2,2,7,11,phone_internet,"on Apple Health, so Lifeline-eligible; she has no cell plan"
 AMB-07,uniteus_raw,1,Pathway of Hope,1,1,2,0,2,1,1,6,8,,Salvation Army case management
 AMB-07,uniteus_raw,2,Free or low-cost internet access,2,2,2,0,0,0,1,6,7,phone_internet,
@@ -71,7 +71,7 @@ AMB-08,uniteus_nav,2,Child Care Aware of Eastern Washington/Early Achievers,2,2,
 AMB-08,uniteus_nav,3,Fixed Bus Route,1,2,2,0,2,0,1,7,8,transportation,fixed route bus; she needs rides
 AMB-09,ours,1,UCNW 218 Unity,2,2,2,2,2,2,2,10,14,health_coverage,health center with enrollment help
 AMB-09,ours,2,Brigid Collins Parenting Academy,2,1,2,2,1,1,2,8,11,pregnancy_and_parenting_support,parenting programs; free baby groups start after birth
-AMB-09,ours,3,"Bellingham Birth Center, Inc, Ps",1,2,2,2,1,1,2,8,11,,birth center; not home visiting
+AMB-09,ours,3,Gabriel's Arts Kids LLC,0,2,2,2,0,2,2,6,10,,child care not asked
 AMB-09,uniteus_raw,1,Early Head Start,2,1,2,2,2,1,1,9,11,pregnancy_and_parenting_support,EHS income test unclear (mother's income counts?)
 AMB-09,uniteus_raw,2,Refugee Medical Assistance,0,0,2,2,2,1,1,6,8,,refugees
 AMB-09,uniteus_raw,3,Nurse-Family Partnership,2,1,2,2,1,1,1,8,10,pregnancy_and_parenting_support,first-time parent; income test unclear
@@ -123,7 +123,7 @@ AMB-14,uniteus_nav,2,"Food, Rent, and Utility Assistance",2,1,2,2,2,1,1,9,11,hou
 AMB-14,uniteus_nav,3,Financial Assistance,1,1,2,2,2,1,1,8,10,,Camp Fire program
 AMB-15,ours,1,Sea Mar CHC-Olympia,2,2,2,2,1,2,2,9,13,food,WIC clinic
 AMB-15,ours,2,Sea Mar CHC - Tumwater Capitol Blvd SE,2,2,2,2,2,2,2,10,14,health_coverage,
-AMB-15,ours,3,Thurston County Food Bank Olympia Pantry,2,2,2,2,2,1,2,10,13,food,
+AMB-15,ours,3,Dry Tikes & Wet Wipes diaper bank,2,2,2,2,2,1,2,10,13,baby_supplies,no qualifications; 4.7 km
 AMB-15,uniteus_raw,1,COVID-19: Grab 'n Go Meals,1,0,2,2,1,1,1,6,8,,17 and under
 AMB-15,uniteus_raw,2,Monthly Food and Supply Bank,2,2,2,2,2,1,1,10,12,food;baby_supplies,
 AMB-15,uniteus_raw,3,Statewide Health Insurance Benefits Assistance (SHIBA),1,1,1,2,0,1,1,5,7,,mainly Medicare counselling
@@ -140,7 +140,7 @@ AMB-16,uniteus_nav,1,Ride coordination,2,1,1,2,0,0,1,6,7,transportation,Union Ga
 AMB-16,uniteus_nav,2,Food Bank,2,2,2,2,2,1,1,10,12,food,
 AMB-16,uniteus_nav,3,WIC Program,2,2,2,2,2,1,1,10,12,food;pregnancy_and_parenting_support,AI/AN; she is enrolled Yakama
 AMB-17,ours,1,Christian Faith Federal Way,2,1,2,1,0,2,2,6,10,childcare,infant openings unknown
-AMB-17,ours,2,Doula Tab LLC,1,1,2,1,1,1,2,6,9,,doula; out-of-state phone number
+AMB-17,ours,2,Public Health Seattle King County - Federal Way Public Health,2,0,2,1,1,1,2,6,9,pregnancy_and_parenting_support,MSS/ICM is for Apple Health clients; she has private insurance (same judgment as Unite Us's MSS/ICM item)
 AMB-17,ours,3,ICHS at Sound Auburn,1,2,2,2,2,2,2,9,13,,"Tagalog-speaking staff, sliding fee; she asked for child care and pregnancy support"
 AMB-17,uniteus_raw,1,Summer day Camps Offered At Federal Way Community Center,0,0,2,0,1,1,1,3,5,,"ages 3-18, summer"
 AMB-17,uniteus_raw,2,Parenting Support Services Offered By Care Net Pregnancy & Family Services,1,2,2,0,1,1,1,6,8,,
@@ -149,7 +149,7 @@ AMB-17,uniteus_nav,1,Maternity Support Services and Infant Case Management (MSS/
 AMB-17,uniteus_nav,2,Prenatal And Postnatal Care Offered At Healthpoint's Federal Way clinic,1,2,2,0,1,1,1,6,8,,
 AMB-18,ours,1,Families of Color Seattle (FOCS) parent groups,2,2,2,1,0,1,2,7,10,emotional_support,peer parent groups for BIPOC families; Mandarin not stated
 AMB-18,ours,2,FamilyWorks Family Resource Center diaper bank,2,1,2,1,2,1,2,8,11,pregnancy_and_parenting_support,family resource centre with parenting classes and playgroups; diapers from the 8th month
-AMB-18,ours,3,Christina Gutierrez Nd Lm Inc Ps,1,2,2,1,1,1,2,7,10,,midwife; not a class
+AMB-18,ours,3,Open Arms Perinatal Services - Outreach doula home visiting,2,1,2,1,0,1,2,6,9,pregnancy_and_parenting_support,"DCYF home visiting serving King; eligibility not stated, $14,000/month may be over any income guideline"
 AMB-18,uniteus_raw,1,Cancer Support Services Offered At Cancer Lifeline,0,0,2,0,0,1,1,2,4,,cancer
 AMB-18,uniteus_raw,2,Well Women Care Offered at 3W Medical for Women,1,2,2,0,1,1,1,6,8,,
 AMB-18,uniteus_raw,3,Counseling and Therapy Offered at Seattle Institute for Sex Therapy,1,1,2,0,1,1,1,5,7,,

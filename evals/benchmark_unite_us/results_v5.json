@@ -3,24 +3,24 @@
   "ours": {
    "items": 78,
    "empty_slots": 0,
-   "core_per_item": 8.19,
-   "core_per_slot": 8.19,
-   "total_per_item": 11.78,
-   "total_no_source_per_item": 9.78,
-   "mean_N": 1.65,
-   "mean_E": 1.76,
-   "mean_A": 1.9,
+   "core_per_item": 8.1,
+   "core_per_slot": 8.1,
+   "total_per_item": 11.68,
+   "total_no_source_per_item": 9.68,
+   "mean_N": 1.68,
+   "mean_E": 1.69,
+   "mean_A": 1.88,
    "mean_L": 1.6,
-   "mean_C": 1.28,
-   "mean_X": 1.59,
+   "mean_C": 1.24,
+   "mean_X": 1.58,
    "mean_S": 2,
-   "pct_items_likely_eligible": 0.769,
-   "pct_items_eligible_or_unclear": 0.987,
-   "pct_items_clearly_ineligible": 0.013,
-   "pct_items_direct_need_match": 0.731,
+   "pct_items_likely_eligible": 0.731,
+   "pct_items_eligible_or_unclear": 0.962,
+   "pct_items_clearly_ineligible": 0.038,
+   "pct_items_direct_need_match": 0.769,
    "pct_items_good_fit": 0.538,
-   "pct_asked_needs_covered": 0.905,
-   "cases_all_needs_covered": 20
+   "pct_asked_needs_covered": 0.952,
+   "cases_all_needs_covered": 23
   },
   "uniteus_raw": {
    "items": 78,
@@ -67,15 +67,15 @@
    "cases_all_needs_covered": 16
   },
   "ours_vs_uniteus_raw_core_per_slot": {
-   "ours_wins": 23,
-   "ties": 1,
+   "ours_wins": 22,
+   "ties": 2,
    "ours_loses": 2,
    "tie_band": "within 0.3 points per slot"
   },
   "ours_vs_uniteus_nav_core_per_slot": {
-   "ours_wins": 17,
-   "ties": 2,
-   "ours_loses": 7,
+   "ours_wins": 15,
+   "ties": 3,
+   "ours_loses": 8,
    "tie_band": "within 0.3 points per slot"
   },
   "overlap": {
@@ -83,7 +83,7 @@
    "cases_with_any_shared_item_nav": 0,
    "shared_items_raw": 0,
    "shared_items_nav": 0,
-   "cases_with_shared_org_any_unite_us_list": 8,
+   "cases_with_shared_org_any_unite_us_list": 7,
    "method": "items: exact match on normalised listing name; orgs: substring match on normalised org name, ignoring King County / Public Health"
   }
  },
@@ -98,12 +98,12 @@
    ],
    "ours": {
     "items": [
-     "PHSKC-Odessa Brown-Othello",
+     "Renewal Food Bank",
      "King County Emergency Family Shelter Intake line: Coordinates emergency shelter at multiple agencies and locations across King County for families with children as well as people who are pregnant. King county does not currently use CE for access to shelter",
      "Ichs - Holly Park Medical & Dental Clinic"
     ],
     "core_per_slot": 8.33,
-    "total_per_slot": 12.33,
+    "total_per_slot": 12.0,
     "needs_covered": [
      "baby_supplies",
      "food",
@@ -318,16 +318,17 @@
    "ours": {
     "items": [
      "Rainbow Center",
-     "Fern Infant Feeding And Wellness",
+     "Open Arms Perinatal Services - Outreach doula home visiting",
      "Paid Family and Medical Leave customer care"
     ],
-    "core_per_slot": 8.67,
-    "total_per_slot": 11.67,
+    "core_per_slot": 8.33,
+    "total_per_slot": 11.33,
     "needs_covered": [
      "emotional_support",
+     "pregnancy_and_parenting_support",
      "time_off_work"
     ],
-    "pct_needs": 0.667
+    "pct_needs": 1.0
    },
    "uniteus_raw": {
     "items": [
@@ -417,11 +418,11 @@
    "ours": {
     "items": [
      "Everett-North Clinic",
-     "Sea MAR CHC-Everett",
+     "Babies of Homelessness diaper delivery",
      "Lifeline Support Center (phone and internet discount)"
     ],
-    "core_per_slot": 7.67,
-    "total_per_slot": 11.67,
+    "core_per_slot": 6.67,
+    "total_per_slot": 10.33,
     "needs_covered": [
      "health_coverage",
      "phone_internet"
@@ -526,10 +527,10 @@
     "items": [
      "UCNW 218 Unity",
      "Brigid Collins Parenting Academy",
-     "Bellingham Birth Center, Inc, Ps"
+     "Gabriel's Arts Kids LLC"
     ],
-    "core_per_slot": 8.67,
-    "total_per_slot": 12.0,
+    "core_per_slot": 8.0,
+    "total_per_slot": 11.67,
     "needs_covered": [
      "health_coverage",
      "pregnancy_and_parenting_support"
@@ -843,15 +844,16 @@
     "items": [
      "Sea Mar CHC-Olympia",
      "Sea Mar CHC - Tumwater Capitol Blvd SE",
-     "Thurston County Food Bank Olympia Pantry"
+     "Dry Tikes & Wet Wipes diaper bank"
     ],
     "core_per_slot": 9.67,
     "total_per_slot": 13.33,
     "needs_covered": [
+     "baby_supplies",
      "food",
      "health_coverage"
     ],
-    "pct_needs": 0.667
+    "pct_needs": 1.0
    },
    "uniteus_raw": {
     "items": [
@@ -883,9 +885,7 @@
    },
    "overlap_ours_raw": 0,
    "overlap_ours_nav": 0,
-   "shared_orgs": [
-    "thurstoncountyfoodbank"
-   ]
+   "shared_orgs": []
   },
   {
    "case_id": "AMB-16",
@@ -955,15 +955,16 @@
    "ours": {
     "items": [
      "Christian Faith Federal Way",
-     "Doula Tab LLC",
+     "Public Health Seattle King County - Federal Way Public Health",
      "ICHS at Sound Auburn"
     ],
     "core_per_slot": 7.0,
     "total_per_slot": 10.67,
     "needs_covered": [
-     "childcare"
+     "childcare",
+     "pregnancy_and_parenting_support"
     ],
-    "pct_needs": 0.5
+    "pct_needs": 1.0
    },
    "uniteus_raw": {
     "items": [
@@ -1003,10 +1004,10 @@
     "items": [
      "Families of Color Seattle (FOCS) parent groups",
      "FamilyWorks Family Resource Center diaper bank",
-     "Christina Gutierrez Nd Lm Inc Ps"
+     "Open Arms Perinatal Services - Outreach doula home visiting"
     ],
-    "core_per_slot": 7.33,
-    "total_per_slot": 10.33,
+    "core_per_slot": 7.0,
+    "total_per_slot": 10.0,
     "needs_covered": [
      "emotional_support",
      "pregnancy_and_parenting_support"
