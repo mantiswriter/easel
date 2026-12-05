@@ -200,6 +200,9 @@ _SCHOOL_BASED = re.compile(r"\b(school[- ]based|SBHC|(elementary|middle|junior h
 _CHILD_LIMIT = re.compile(r"(?:to|until|up to)\s+(?:the|their|a)?\s*(?:child'?s?|children'?s?|baby'?s?)?\s*(\d+)(?:st|nd|rd|th) birthday", re.I)
 _DISABILITY_FAMILIES = re.compile(r"(?:parents|families) of (?:a )?(?:child|children|kids) with (?:a )?(?:disabilit|special)", re.I)
 _HOMELESS_ONLY = re.compile(r"\bfor (?:[\w-]+ ){0,4}?(?:families|people|individuals)(?: with children)? (?:facing|experiencing) homelessness", re.I)
+# HRSA lists dental-only sites with the same tags as medical clinics; a dental clinic doesn't meet child health.
+_DENTAL_ONLY = re.compile(r"\bdental\b", re.I)
+_MEDICAL = re.compile(r"\b(medical|health center|family medicine|pediatric|clinic and|primary care)\b", re.I)
 _HEN_ONLY = re.compile(r"\bHEN clients only\b", re.I)
 _LANG_ONLY = re.compile(r"\b(Spanish|Russian|Vietnamese|Somali|Chinese|Korean|Ukrainian)-language\b")
 _DADS_ONLY = re.compile(r"\b(?:fatherhood group|group for dads|for dads-to-be and dads)\b", re.I)
@@ -222,6 +225,9 @@ def stated_restrictions(s):
         r["school_based"] = True
     if _DISABILITY_FAMILIES.search(" ".join([t] + list(s.get("populations_served") or []))):
         r["child_disability"] = True
+    nm = s.get("name") or ""
+    if _DENTAL_ONLY.search(nm) and not _MEDICAL.search(nm):
+        r["dental_only"] = True
     if _HOMELESS_ONLY.search(t):
         r["homeless_only"] = True
     lims = [int(x) for x in _CHILD_LIMIT.findall(t)]
@@ -322,6 +328,8 @@ def evaluate_site(s, p, res, asked, screened, implied=frozenset()):
         if not any(pid in NEED_PROGRAMS["health_coverage"] and pid not in COVERAGE_SUPPORT_ONLY
                    and statuses[pid]["status"] in GOOD | {"needs_review", "missing_info"} for pid in statuses):
             met.remove("health_coverage")
+    if stated_restrictions(s).get("dental_only") and "child_health" in met:
+        met.remove("child_health")  # dental care only (HRSA lists dental sites with medical tags)
     if not met:
         return "skip", "meets none of this person's needs"
     # Direct = the site itself delivers the help (a food bank for food, a WIC clinic for WIC).
@@ -355,6 +363,8 @@ def recommend(p, services, places, top_n=3):
     for s in services:
         if not serves_area(s, p.get("county")):
             if remote(s):  # a phone or online service limited to other counties does not serve this person
+                continue
+            if s["service_area"]:  # the source names the counties it serves, and this county is not one
                 continue
             loc, _ = places.of_site(s)
             if not (home and loc and km(home, loc) <= 40):

@@ -295,6 +295,17 @@ class TestRecommend(unittest.TestCase):
         self.assertNotIn("fs2", ids(dict(p, insurance="private")))
         self.assertIn("fs2", ids(dict(p, insurance="medicaid")))
 
+    def test_stated_area_and_dental_only(self):
+        king_only = site("king_only", ["diaper_bank"], lat=47.58, lon=-122.40, service_area=["King"])
+        dental = site("Kids Dental Clinic", ["health_center", "primary_care"], lat=47.61, lon=-122.33, county="Kitsap", zip="98312")
+        services = self.services + [king_only, dental]
+        places = rc.Places(services)
+        p = persona(help_wanted="baby_supplies;child_health", county="Kitsap", zip="98312", children_ages="0",
+                    child_special_health_needs="yes")
+        ids = [t["service_id"] for t in rc.recommend(p, services, places)["top"]]
+        self.assertNotIn("king_only", ids)          # the source says it serves King County only
+        self.assertNotIn("Kids Dental Clinic", ids)  # dental-only site does not meet child health
+
     def test_treatment_only_with_substance_use(self):
         sud = site("sud", ["substance_use_treatment", "perinatal_mental_health"])
         services = self.services + [sud]
