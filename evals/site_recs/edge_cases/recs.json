@@ -1760,7 +1760,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 574,
+  "n_candidates": 577,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -3211,7 +3211,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 759,
+  "n_candidates": 762,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7095,7 +7095,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 718,
+  "n_candidates": 721,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7483,6 +7483,48 @@
     "score": 152.2
    },
    {
+    "service_id": "curated:c5403b14169d",
+    "name": "Onelife Community Dinner Church (Magnuson Park, Mondays)",
+    "org": "Onelife Church Seattle",
+    "sector": null,
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 12.5,
+    "distance_precision": "zip",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://onelifeseattle.org/community-dinner",
+    "hours": "Mondays 5:00-6:30 pm",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://onelifeseattle.org/community-dinner",
+    "source_name": "Hand-checked entry from https://onelifeseattle.org/community-dinner",
+    "score": 149.9
+   },
+   {
     "service_id": "curated:2a1ad9d95535",
     "name": "Free Food For All Really (Really) Free Market",
     "org": "Free Food For All",
@@ -7523,48 +7565,6 @@
     "source_url": "https://www.freefoodforall.org/about-us.html",
     "source_name": "Hand-checked entry from https://www.freefoodforall.org/about-us.html",
     "score": 149.9
-   },
-   {
-    "service_id": "curated:d83233191150",
-    "name": "Seattle Community Fridge - Capitol Hill",
-    "org": "Seattle Community Fridge",
-    "sector": "mutual_aid",
-    "why": "you asked for help with food; free",
-    "needs_met": [
-     "food"
-    ],
-    "needs_met_directly": [
-     "food"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 13.6,
-    "distance_precision": "zip",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "745 19th Ave E, Seattle",
-    "phone": null,
-    "url": "https://www.seattlecommunityfridge.org/",
-    "hours": null,
-    "access_mode": "walk_in",
-    "cost": "free",
-    "access_badges": [
-     "Walk-in, no appointment",
-     "No ID needed",
-     "Free or sliding fee"
-    ],
-    "burden_score": 43,
-    "access_unknown": [
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.seattlecommunityfridge.org/locations",
-    "source_name": "Hand-checked entry from https://www.seattlecommunityfridge.org/locations",
-    "score": 149.1
    }
   ],
   "excluded": [
@@ -7588,7 +7588,7 @@
     ]
    }
   ],
-  "n_candidates": 66,
+  "n_candidates": 69,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -7762,7 +7762,7 @@
     ]
    }
   ],
-  "n_candidates": 779,
+  "n_candidates": 782,
   "unmet_needs": [
    "legal_help"
   ],
@@ -8246,7 +8246,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 618,
+  "n_candidates": 621,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8426,7 +8426,7 @@
     ]
    }
   ],
-  "n_candidates": 575,
+  "n_candidates": 578,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8600,7 +8600,7 @@
     ]
    }
   ],
-  "n_candidates": 722,
+  "n_candidates": 725,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8768,7 +8768,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 536,
+  "n_candidates": 539,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -8926,7 +8926,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 742,
+  "n_candidates": 745,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9447,7 +9447,7 @@
     ]
    }
   ],
-  "n_candidates": 569,
+  "n_candidates": 572,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9611,7 +9611,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 292,
+  "n_candidates": 295,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9776,7 +9776,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 694,
+  "n_candidates": 697,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -9936,7 +9936,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 513,
+  "n_candidates": 516,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10102,7 +10102,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 575,
+  "n_candidates": 578,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10263,7 +10263,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 586,
+  "n_candidates": 589,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -10431,7 +10431,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 566,
+  "n_candidates": 569,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16487,7 +16487,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 735,
+  "n_candidates": 738,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -16653,7 +16653,7 @@
     ]
    }
   ],
-  "n_candidates": 539,
+  "n_candidates": 542,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17132,7 +17132,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 782,
+  "n_candidates": 785,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17294,7 +17294,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 562,
+  "n_candidates": 565,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -17625,7 +17625,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 561,
+  "n_candidates": 564,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -19913,7 +19913,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 769,
+  "n_candidates": 772,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -23525,7 +23525,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 581,
+  "n_candidates": 584,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -25623,7 +25623,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 610,
+  "n_candidates": 613,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26766,7 +26766,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 566,
+  "n_candidates": 569,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -26930,7 +26930,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 560,
+  "n_candidates": 563,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -27763,10 +27763,10 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:48246db9c7db",
-    "name": "ArrayRx prescription discount card (WA Prescription Drug Program)",
-    "org": "Washington State Health Care Authority",
-    "sector": "government",
+    "service_id": "curated:68af910e0ef5",
+    "name": "Community Health Care pharmacy (Hilltop)",
+    "org": "Community Health Care",
+    "sector": null,
     "why": "you asked for help with medications",
     "needs_met": [
      "medications"
@@ -27776,34 +27776,32 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "distance_km": 3.1,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone",
-     "virtual"
+     "in_person"
     ],
-    "address": null,
-    "phone": null,
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions",
+    "address": "Tacoma",
+    "phone": "(253) 441-4779",
+    "url": "https://www.commhealth.org/services/pharmacy/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions",
-    "source_name": "Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions",
-    "score": 141.4
+    "source_url": "https://www.commhealth.org/services/pharmacy/",
+    "source_name": "Hand-checked entry from https://www.commhealth.org/services/pharmacy/",
+    "score": 147.7
    },
    {
     "service_id": "dshs_cso:0b14912ae31c",
@@ -27904,7 +27902,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 329,
+  "n_candidates": 336,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -28546,7 +28544,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 573,
+  "n_candidates": 576,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -30655,7 +30653,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 563,
+  "n_candidates": 566,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31612,7 +31610,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 582,
+  "n_candidates": 585,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31768,7 +31766,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 570,
+  "n_candidates": 573,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -31931,7 +31929,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 570,
+  "n_candidates": 573,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -32750,7 +32748,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 592,
+  "n_candidates": 595,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -33254,10 +33252,10 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "curated:48246db9c7db",
-    "name": "ArrayRx prescription discount card (WA Prescription Drug Program)",
-    "org": "Washington State Health Care Authority",
-    "sector": "government",
+    "service_id": "curated:2772ee56aa41",
+    "name": "Community Health Center of Snohomish County pharmacies",
+    "org": "Community Health Center of Snohomish County",
+    "sector": null,
     "why": "you asked for help with medications",
     "needs_met": [
      "medications"
@@ -33267,34 +33265,32 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "distance_km": 5.9,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone",
-     "virtual"
+     "in_person"
     ],
-    "address": null,
+    "address": "Everett",
     "phone": null,
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions",
+    "url": "https://www.chcsno.org/services/pharmacy/",
     "hours": null,
     "access_mode": null,
     "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions",
-    "source_name": "Hand-checked entry from https://www.hca.wa.gov/free-or-low-cost-health-care/get-help-paying-prescriptions",
-    "score": 141.4
+    "source_url": "https://www.chcsno.org/services/pharmacy/",
+    "source_name": "Hand-checked entry from https://www.chcsno.org/services/pharmacy/",
+    "score": 145.6
    },
    {
     "service_id": "dshs_cso:b394a365536b",
@@ -33395,7 +33391,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 189,
+  "n_candidates": 190,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -33547,7 +33543,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 576,
+  "n_candidates": 579,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35619,7 +35615,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 564,
+  "n_candidates": 567,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35782,7 +35778,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 567,
+  "n_candidates": 570,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -35940,7 +35936,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 563,
+  "n_candidates": 566,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36096,7 +36092,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 563,
+  "n_candidates": 566,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36264,7 +36260,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 565,
+  "n_candidates": 568,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36288,6 +36284,92 @@
    "transportation"
   ],
   "top": [
+   {
+    "service_id": "curated:1b73f6d9ee17",
+    "name": "PICA-WA Federal Way food pantry",
+    "org": "Pacific Islander Community Association of WA (PICA-WA)",
+    "sector": null,
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "33710 9th Ave S. Suite 1, Federal Way",
+    "phone": "(206) 686-5221",
+    "url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "hours": "Pantry days 10 am-2 pm (see events calendar)",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "source_name": "Hand-checked entry from https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "score": 157.9
+   },
+   {
+    "service_id": "hca_nemt_brokers:481902ec14ea",
+    "name": "Hopelink",
+    "org": null,
+    "sector": null,
+    "why": "your answers suggest transportation",
+    "needs_met": [
+     "transportation"
+    ],
+    "needs_met_directly": [
+     "transportation"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_rides: eligible_now"
+    ],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone"
+    ],
+    "address": null,
+    "phone": "(800) 923-7433",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
+    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
+    "score": 111.4
+   },
    {
     "service_id": "dshs_cso:c9114a5d9190",
     "name": "Federal Way Community Services Office",
@@ -36337,95 +36419,10 @@
     "source_url": "https://www.dshs.wa.gov/office-locations",
     "source_name": "DSHS Community Services Office locations",
     "score": 156.5
-   },
-   {
-    "service_id": "hca_nemt_brokers:481902ec14ea",
-    "name": "Hopelink",
-    "org": null,
-    "sector": null,
-    "why": "your answers suggest transportation",
-    "needs_met": [
-     "transportation"
-    ],
-    "needs_met_directly": [
-     "transportation"
-    ],
-    "eligibility": "eligible_now",
-    "programs": [
-     "apple_health_rides: eligible_now"
-    ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "phone"
-    ],
-    "address": null,
-    "phone": "(800) 923-7433",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [
-     "Can start by phone"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency",
-    "source_name": "Transportation broker directory (Apple Health nonemergency transportation)",
-    "score": 111.4
-   },
-   {
-    "service_id": "curated:3ff6728d1394",
-    "name": "Market at Redondo Heights Food Bank (Multi-Service Center)",
-    "org": "Multi-Service Center",
-    "sector": "nonprofit",
-    "why": "you asked for help with food; free",
-    "needs_met": [
-     "food"
-    ],
-    "needs_met_directly": [
-     "food"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
-    "modality": [
-     "in_person"
-    ],
-    "address": "27614 Pacific Hwy S., Federal Way",
-    "phone": "(253) 387-1717",
-    "url": "https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
-    "hours": "Tuesday-Thursday 10 am-4 pm (by appointment)",
-    "access_mode": "appointment",
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee"
-    ],
-    "burden_score": 14,
-    "access_unknown": [
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
-    "source_name": "Hand-checked entry from https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
-    "score": 156.4
    }
   ],
   "excluded": [],
-  "n_candidates": 559,
+  "n_candidates": 562,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36584,7 +36581,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 571,
+  "n_candidates": 574,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36739,7 +36736,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 558,
+  "n_candidates": 561,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -36761,6 +36758,48 @@
   ],
   "needs_screened": [],
   "top": [
+   {
+    "service_id": "curated:1b73f6d9ee17",
+    "name": "PICA-WA Federal Way food pantry",
+    "org": "Pacific Islander Community Association of WA (PICA-WA)",
+    "sector": null,
+    "why": "you asked for help with food; run for your community (Native Hawaiian/Pacific Islander); free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "33710 9th Ave S. Suite 1, Federal Way",
+    "phone": "(206) 686-5221",
+    "url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "hours": "Pantry days 10 am-2 pm (see events calendar)",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "source_name": "Hand-checked entry from https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "score": 182.9
+   },
    {
     "service_id": "dshs_cso:c9114a5d9190",
     "name": "Federal Way Community Services Office",
@@ -36858,52 +36897,10 @@
     "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
     "source_name": "Health Center Service Delivery and Look-Alike Sites",
     "score": 105.0
-   },
-   {
-    "service_id": "curated:29f195e53cf0",
-    "name": "PSI online support group: Asian, Pacific Islander, and Desi Moms",
-    "org": "Postpartum Support International",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support; run for your community (Asian, South Asian, Pacific Islander, or Asian American); free",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
-    "modality": [
-     "virtual"
-    ],
-    "address": null,
-    "phone": null,
-    "url": "https://postpartum.net/get-help/psi-online-support-meetings/",
-    "hours": null,
-    "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist"
-    ],
-    "source_url": "https://postpartum.net/get-help/psi-online-support-meetings/",
-    "source_name": "Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/",
-    "score": 102.9
    }
   ],
   "excluded": [],
-  "n_candidates": 558,
+  "n_candidates": 561,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -37088,7 +37085,7 @@
     ]
    }
   ],
-  "n_candidates": 582,
+  "n_candidates": 585,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39420,7 +39417,7 @@
     ]
    }
   ],
-  "n_candidates": 575,
+  "n_candidates": 578,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39581,7 +39578,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 602,
+  "n_candidates": 605,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39742,7 +39739,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 584,
+  "n_candidates": 587,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -39898,7 +39895,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 567,
+  "n_candidates": 570,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -40081,7 +40078,7 @@
     ]
    }
   ],
-  "n_candidates": 584,
+  "n_candidates": 587,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -40239,7 +40236,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 567,
+  "n_candidates": 570,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41217,7 +41214,7 @@
     ]
    }
   ],
-  "n_candidates": 774,
+  "n_candidates": 777,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41375,7 +41372,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 565,
+  "n_candidates": 568,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -41530,7 +41527,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 521,
+  "n_candidates": 524,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -42169,7 +42166,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 570,
+  "n_candidates": 573,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -42965,7 +42962,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 548,
+  "n_candidates": 551,
   "unmet_needs": [],
   "no_eligible_site": [],
   "checks": {
@@ -43452,6 +43449,816 @@
    "warn": [
     "same organization twice: Sea Mar Community Health Centers"
    ]
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-268",
+  "county": "Snohomish",
+  "zip": "98201",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [
+   "immunizations"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:1e7f9a17e2d2",
+    "name": "Snohomish County Health Department Public Health Clinic vaccines (Everett)",
+    "org": "Snohomish County Health Department",
+    "sector": "government",
+    "why": "you asked for help with immunizations; free",
+    "needs_met": [
+     "immunizations"
+    ],
+    "needs_met_directly": [
+     "immunizations"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "3020 Rucker Avenue, Everett",
+    "phone": "(425) 339-5234",
+    "url": "https://snohd.org/Faq.aspx?QID=587",
+    "hours": null,
+    "access_mode": "appointment",
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://snohd.org/Faq.aspx?QID=587",
+    "source_name": "Hand-checked entry from https://snohd.org/Faq.aspx?QID=587",
+    "score": 156.4
+   },
+   {
+    "service_id": "dshs_cso:b394a365536b",
+    "name": "Everett Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: likely_fit",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 1.3,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "840 N Broadway, Everett",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 96.9
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-003011",
+    "name": "Everett-North Clinic",
+    "org": "Community Health Center Of Snohomish County",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.5,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1424 Broadway, Everett",
+    "phone": "(425) 789-2000",
+    "url": "https://chcsno.org",
+    "hours": "63 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.3
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 236,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-269",
+  "county": "Pierce",
+  "zip": "98409",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "immunizations"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:392a5a7bbf06",
+    "name": "Mary Bridge Children's Immunization Clinic (Tacoma)",
+    "org": "Mary Bridge Children's (MultiCare)",
+    "sector": null,
+    "why": "you asked for help with immunizations",
+    "needs_met": [
+     "immunizations"
+    ],
+    "needs_met_directly": [
+     "immunizations"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "3319 S. Adams St., Tacoma",
+    "phone": "(253) 403-1767",
+    "url": "https://tpchd.org/health/immunizations/children/",
+    "hours": null,
+    "access_mode": "appointment",
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
+    "access_unknown": [
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://tpchd.org/health/immunizations/children/",
+    "source_name": "Hand-checked entry from https://tpchd.org/health/immunizations/children/",
+    "score": 150.0
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-018504",
+    "name": "Sea Mar CHC - Tacoma S. Cedar St.",
+    "org": "Sea Mar Community Health Centers",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "3712 S Cedar St, Tacoma",
+    "phone": "(253) 682-2860",
+    "url": "https://www.seamar.org",
+    "hours": "40 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 93.2
+   },
+   {
+    "service_id": "dshs_cso:0b14912ae31c",
+    "name": "Pierce North Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 3.7,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1949 S State St, Tacoma",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 90.5
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 343,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-270",
+  "county": "King",
+  "zip": "98118",
+  "location_precision": "zip",
+  "transport": "bus",
+  "travel_limit_km": 15,
+  "language": "Vietnamese",
+  "needs_asked": [
+   "medications"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "curated:770ae51b6805",
+    "name": "ICHS pharmacy (Holly Park)",
+    "org": "International Community Health Services (ICHS)",
+    "sector": null,
+    "why": "you asked for help with medications; staff speak Vietnamese",
+    "needs_met": [
+     "medications"
+    ],
+    "needs_met_directly": [
+     "medications"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "3815 S Othello St, Seattle",
+    "phone": "(206) 788-3563",
+    "url": "https://ichs.com/services/pharmacy",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "staff speak Vietnamese"
+    ],
+    "burden_score": 0,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://ichs.com/services/pharmacy",
+    "source_name": "Hand-checked entry from https://ichs.com/services/pharmacy",
+    "score": 165.0
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-010575",
+    "name": "Acrs",
+    "org": "International Community Health Services",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; staff speak Vietnamese; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 3.6,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "3639 Martin Luther King Jr Way S, Seattle",
+    "phone": "(206) 788-3700",
+    "url": null,
+    "hours": "16 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee",
+     "staff speak Vietnamese"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 104.2
+   },
+   {
+    "service_id": "dshs_cso:b96248f6d18f",
+    "name": "Rainier Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 0.9,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "3600 S Graham St, Seattle",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 96.1
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 745,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-271",
+  "county": "Spokane",
+  "zip": "99201",
+  "location_precision": "zip",
+  "transport": "car",
+  "travel_limit_km": 40,
+  "language": "English",
+  "needs_asked": [],
+  "needs_screened": [
+   "home_repair_safety"
+  ],
+  "top": [
+   {
+    "service_id": "curated:b5acdc0b56bf",
+    "name": "Spokane Fire Department smoke alarm installation program",
+    "org": "City of Spokane Fire Department",
+    "sector": "government",
+    "why": "your answers suggest home repair safety",
+    "needs_met": [
+     "home_repair_safety"
+    ],
+    "needs_met_directly": [
+     "home_repair_safety"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 2.6,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person",
+     "phone"
+    ],
+    "address": "Spokane",
+    "phone": "(509) 625-7000",
+    "url": "https://my.spokanecity.org/fire/prevention/education/",
+    "hours": null,
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Can start by phone"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://my.spokanecity.org/fire/prevention/education/",
+    "source_name": "Hand-checked entry from https://my.spokanecity.org/fire/prevention/education/",
+    "score": 109.5
+   },
+   {
+    "service_id": "dshs_cso:2983bad310a3",
+    "name": "Spokane Maple Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you qualify for help with food, money; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: not_eligible",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 1.0,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "1313 N Maple St, Spokane",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 97.2
+   },
+   {
+    "service_id": "hrsa_health_centers:BPS-H80-005567",
+    "name": "Denny Murphy Clinic",
+    "org": "Community Health Association Of Spokane",
+    "sector": null,
+    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "needs_met": [
+     "child_health",
+     "health_coverage"
+    ],
+    "needs_met_directly": [
+     "child_health",
+     "health_coverage"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
+    ],
+    "distance_km": 1.0,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person"
+    ],
+    "address": "1001 W 2nd Ave, Spokane",
+    "phone": "(509) 444-8200",
+    "url": "https://www.chas.org/",
+    "hours": "61.5 hours/week",
+    "access_mode": null,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 95.7
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 132,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
+  }
+ },
+ {
+  "persona_id": "SYN-EDGE-272",
+  "county": "King",
+  "zip": "98109",
+  "location_precision": "zip",
+  "transport": "walk",
+  "travel_limit_km": 15,
+  "language": "English",
+  "needs_asked": [
+   "food"
+  ],
+  "needs_screened": [],
+  "top": [
+   {
+    "service_id": "dshs_cso:672a9c346d41",
+    "name": "Belltown Community Services Office",
+    "org": "WA DSHS",
+    "sector": "government",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food",
+     "money"
+    ],
+    "needs_met_directly": [
+     "food",
+     "money"
+    ],
+    "eligibility": "eligible_now",
+    "programs": [
+     "tanf: not_eligible",
+     "pregnant_women_assistance: eligible_now",
+     "basic_food: eligible_now"
+    ],
+    "distance_km": 2.0,
+    "distance_precision": "exact",
+    "distance_note": null,
+    "modality": [
+     "in_person",
+     "phone",
+     "virtual"
+    ],
+    "address": "2106 2nd Ave, Seattle",
+    "phone": "(877) 501-2233",
+    "url": "https://www.washingtonconnection.org/home/",
+    "hours": "Mon-Fri 8:00am-5:00pm",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.dshs.wa.gov/office-locations",
+    "source_name": "DSHS Community Services Office locations",
+    "score": 163.9
+   },
+   {
+    "service_id": "curated:b73bcf2cfa63",
+    "name": "Bethany Presbyterian Church Wednesday Night Dinner (Queen Anne)",
+    "org": "Bethany Presbyterian Church",
+    "sector": null,
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "1818 Queen Anne Ave. N., Seattle",
+    "phone": "(206) 284-2222",
+    "url": "https://www.bethanypc.org/ministries/wednesday-night-dinner/",
+    "hours": "Wednesdays 5:00-6:30 pm (not in August)",
+    "access_mode": "walk_in",
+    "cost": "free",
+    "access_badges": [
+     "Walk-in, no appointment",
+     "Free or sliding fee",
+     "Evening or weekend hours"
+    ],
+    "burden_score": 43,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.bethanypc.org/ministries/wednesday-night-dinner/",
+    "source_name": "Hand-checked entry from https://www.bethanypc.org/ministries/wednesday-night-dinner/",
+    "score": 159.3
+   },
+   {
+    "service_id": "seattle_food_committee:95e815d1541b",
+    "name": "Queen Anne Food Bank at Sacred Heart",
+    "org": null,
+    "sector": "nonprofit",
+    "why": "you asked for help with food; free",
+    "needs_met": [
+     "food"
+    ],
+    "needs_met_directly": [
+     "food"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
+    "modality": [
+     "in_person"
+    ],
+    "address": "232 Warren Ave N, Seattle",
+    "phone": "(206) 216-4102",
+    "url": "https://ccsww.org/services/the-queen-anne-food-bank/",
+    "hours": "Monday-Friday 8:30-10:30 am (prepared food); Thursday 1:00-2:30 pm shop for free",
+    "access_mode": null,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://www.seattlefoodcommittee.org/food_bank/queen-anne-food-bank-at-sacred-heart/",
+    "source_name": "Seattle Food Committee food bank list",
+    "score": 156.4
+   }
+  ],
+  "excluded": [],
+  "n_candidates": 556,
+  "unmet_needs": [],
+  "no_eligible_site": [],
+  "checks": {
+   "fail": [],
+   "known_gap": [],
+   "warn": []
   }
  }
 ]

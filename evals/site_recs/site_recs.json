@@ -915,7 +915,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 615,
+  "n_candidates": 618,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1418,7 +1418,7 @@
     ]
    }
   ],
-  "n_candidates": 534,
+  "n_candidates": 537,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1485,10 +1485,10 @@
     "score": 157.9
    },
    {
-    "service_id": "curated:3ff6728d1394",
-    "name": "Market at Redondo Heights Food Bank (Multi-Service Center)",
-    "org": "Multi-Service Center",
-    "sector": "nonprofit",
+    "service_id": "curated:1b73f6d9ee17",
+    "name": "PICA-WA Federal Way food pantry",
+    "org": "Pacific Islander Community Association of WA (PICA-WA)",
+    "sector": null,
     "why": "your answers suggest food; free",
     "needs_met": [
      "food"
@@ -1504,16 +1504,17 @@
     "modality": [
      "in_person"
     ],
-    "address": "27614 Pacific Hwy S., Federal Way",
-    "phone": "(253) 387-1717",
-    "url": "https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
-    "hours": "Tuesday-Thursday 10 am-4 pm (by appointment)",
-    "access_mode": "appointment",
+    "address": "33710 9th Ave S. Suite 1, Federal Way",
+    "phone": "(206) 686-5221",
+    "url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "hours": "Pantry days 10 am-2 pm (see events calendar)",
+    "access_mode": "walk_in",
     "cost": "free",
     "access_badges": [
+     "Walk-in, no appointment",
      "Free or sliding fee"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "no_id",
      "near_transit",
@@ -1521,9 +1522,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
-    "source_name": "Hand-checked entry from https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
-    "score": 116.4
+    "source_url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "source_name": "Hand-checked entry from https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "score": 117.9
    },
    {
     "service_id": "hca_nemt_brokers:481902ec14ea",
@@ -1571,7 +1572,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 543,
+  "n_candidates": 546,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2053,7 +2054,7 @@
     ]
    }
   ],
-  "n_candidates": 565,
+  "n_candidates": 569,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -4328,7 +4329,7 @@
     ]
    }
   ],
-  "n_candidates": 496,
+  "n_candidates": 499,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -5171,7 +5172,7 @@
     ]
    }
   ],
-  "n_candidates": 554,
+  "n_candidates": 557,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -6709,6 +6710,47 @@
   ],
   "top": [
    {
+    "service_id": "curated:93a299bae0ed",
+    "name": "Seattle Fire Department free smoke/CO alarms for homeowners",
+    "org": "Seattle Fire Department",
+    "sector": "government",
+    "why": "your answers suggest home repair safety; free",
+    "needs_met": [
+     "home_repair_safety"
+    ],
+    "needs_met_directly": [
+     "home_repair_safety"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": 0.9,
+    "distance_precision": "city",
+    "distance_note": "approximate (site has no map point)",
+    "modality": [
+     "in_person"
+    ],
+    "address": "Seattle",
+    "phone": null,
+    "url": "https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
+    "hours": null,
+    "access_mode": "appointment",
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
+    "access_unknown": [
+     "no_id",
+     "near_transit",
+     "evening_weekend",
+     "no_waitlist",
+     "phone_option"
+    ],
+    "source_url": "https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
+    "source_name": "Hand-checked entry from https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
+    "score": 115.7
+   },
+   {
     "service_id": "hrsa_health_centers:BPS-H80-001300",
     "name": "Neighborcare Health at Pike Place Market",
     "org": "Neighborcare Health",
@@ -6799,58 +6841,12 @@
     "source_url": "https://childcareawarewa.org/families/",
     "source_name": "Hand-checked entry from https://childcareawarewa.org/families/",
     "score": 87.9
-   },
-   {
-    "service_id": "curated:e8cf29d250e4",
-    "name": "Mary's Place Allen Family Center",
-    "org": "Mary's Place",
-    "sector": "nonprofit",
-    "why": "you qualify for help with pregnancy and parenting support; free",
-    "needs_met": [
-     "pregnancy_and_parenting_support"
-    ],
-    "needs_met_directly": [
-     "pregnancy_and_parenting_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 0.9,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [
-     "in_person"
-    ],
-    "address": "3190 South Martin Luther King Jr. Way, Seattle",
-    "phone": "(206) 584-2832",
-    "url": "https://marysplaceseattle.org/get-help/family-resource-center",
-    "hours": "Monday-Friday 9 am-4:30 pm",
-    "access_mode": "walk_in",
-    "cost": "free",
-    "access_badges": [
-     "Walk-in, no appointment",
-     "Free or sliding fee"
-    ],
-    "burden_score": 29,
-    "access_unknown": [
-     "no_id",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://marysplaceseattle.org/get-help/family-resource-center",
-    "source_name": "Hand-checked entry from https://marysplaceseattle.org/get-help/family-resource-center",
-    "score": 87.2
    }
   ],
   "excluded": [],
-  "n_candidates": 345,
-  "unmet_needs": [
-   "home_repair_safety"
-  ],
-  "no_eligible_site": [
-   "home_repair_safety"
-  ]
+  "n_candidates": 346,
+  "unmet_needs": [],
+  "no_eligible_site": []
  },
  {
   "persona_id": "SYN3-WA-041",
@@ -6999,7 +6995,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 504,
+  "n_candidates": 507,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7314,7 +7310,7 @@
     ]
    }
   ],
-  "n_candidates": 717,
+  "n_candidates": 720,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -7838,7 +7834,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 550,
+  "n_candidates": 553,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8003,7 +7999,7 @@
     ]
    }
   ],
-  "n_candidates": 563,
+  "n_candidates": 566,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8306,7 +8302,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 534,
+  "n_candidates": 537,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9340,7 +9336,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 600,
+  "n_candidates": 603,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9509,7 +9505,7 @@
     ]
    }
   ],
-  "n_candidates": 591,
+  "n_candidates": 594,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -11385,11 +11381,11 @@
     "score": 133.1
    },
    {
-    "service_id": "curated:13c6c5be58c0",
-    "name": "King County Housing Repair Program",
-    "org": "King County Department of Community and Human Services",
+    "service_id": "curated:93a299bae0ed",
+    "name": "Seattle Fire Department free smoke/CO alarms for homeowners",
+    "org": "Seattle Fire Department",
     "sector": "government",
-    "why": "your answers suggest home repair safety",
+    "why": "your answers suggest home repair safety; free",
     "needs_met": [
      "home_repair_safety"
     ],
@@ -11402,30 +11398,28 @@
     "distance_precision": "city",
     "distance_note": "approximate (site has no map point)",
     "modality": [
-     "phone",
      "in_person"
     ],
     "address": "Seattle",
-    "phone": "(206) 263-9095",
-    "url": "https://kingcounty.gov/en/dept/dchs/human-social-services/housing-homeless-services/homeowners-renter-resources/housing-repair",
+    "phone": null,
+    "url": "https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
     "hours": null,
-    "access_mode": null,
-    "cost": null,
+    "access_mode": "appointment",
+    "cost": "free",
     "access_badges": [
-     "Can start by phone"
+     "Free or sliding fee"
     ],
     "burden_score": 14,
     "access_unknown": [
-     "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://kingcounty.gov/en/dept/dchs/human-social-services/housing-homeless-services/homeowners-renter-resources/housing-repair",
-    "source_name": "Hand-checked entry from https://kingcounty.gov/en/dept/dchs/human-social-services/housing-homeless-services/homeowners-renter-resources/housing-repair",
-    "score": 109.6
+    "source_url": "https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
+    "source_name": "Hand-checked entry from https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
+    "score": 114.6
    },
    {
     "service_id": "curated:3b25da612847",
@@ -11488,7 +11482,7 @@
     ]
    }
   ],
-  "n_candidates": 70,
+  "n_candidates": 74,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11711,10 +11705,10 @@
     "score": 162.2
    },
    {
-    "service_id": "curated:3ff6728d1394",
-    "name": "Market at Redondo Heights Food Bank (Multi-Service Center)",
-    "org": "Multi-Service Center",
-    "sector": "nonprofit",
+    "service_id": "curated:1b73f6d9ee17",
+    "name": "PICA-WA Federal Way food pantry",
+    "org": "Pacific Islander Community Association of WA (PICA-WA)",
+    "sector": null,
     "why": "you asked for help with food; free",
     "needs_met": [
      "food"
@@ -11730,16 +11724,17 @@
     "modality": [
      "in_person"
     ],
-    "address": "27614 Pacific Hwy S., Federal Way",
-    "phone": "(253) 387-1717",
-    "url": "https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
-    "hours": "Tuesday-Thursday 10 am-4 pm (by appointment)",
-    "access_mode": "appointment",
+    "address": "33710 9th Ave S. Suite 1, Federal Way",
+    "phone": "(206) 686-5221",
+    "url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "hours": "Pantry days 10 am-2 pm (see events calendar)",
+    "access_mode": "walk_in",
     "cost": "free",
     "access_badges": [
+     "Walk-in, no appointment",
      "Free or sliding fee"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "no_id",
      "near_transit",
@@ -11747,9 +11742,9 @@
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
-    "source_name": "Hand-checked entry from https://mschelps.org/ill_resources/market-at-redondo-heights-food-bank-in-federal-way/",
-    "score": 156.4
+    "source_url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "source_name": "Hand-checked entry from https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+    "score": 157.9
    },
    {
     "service_id": "curated:9b1c711c67e9",
@@ -11801,7 +11796,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 320,
+  "n_candidates": 323,
   "unmet_needs": [
    "disability_support"
   ],
@@ -12328,7 +12323,7 @@
     ]
    }
   ],
-  "n_candidates": 565,
+  "n_candidates": 568,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12510,7 +12505,7 @@
     ]
    }
   ],
-  "n_candidates": 533,
+  "n_candidates": 536,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13661,7 +13656,7 @@
     ]
    }
   ],
-  "n_candidates": 558,
+  "n_candidates": 561,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13845,7 +13840,7 @@
     ]
    }
   ],
-  "n_candidates": 609,
+  "n_candidates": 612,
   "unmet_needs": [
    "emotional_support",
    "home_repair_safety"
@@ -15331,7 +15326,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 556,
+  "n_candidates": 560,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -15491,7 +15486,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 551,
+  "n_candidates": 555,
   "unmet_needs": [
    "home_repair_safety",
    "phone_internet"
@@ -15654,7 +15649,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 548,
+  "n_candidates": 551,
   "unmet_needs": [
    "disability_support"
   ],
@@ -15827,7 +15822,7 @@
     ]
    }
   ],
-  "n_candidates": 594,
+  "n_candidates": 597,
   "unmet_needs": [
    "food",
    "home_repair_safety",
@@ -16151,7 +16146,7 @@
     ]
    }
   ],
-  "n_candidates": 744,
+  "n_candidates": 747,
   "unmet_needs": [
    "transportation"
   ],
@@ -16488,7 +16483,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 694,
+  "n_candidates": 697,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16660,7 +16655,7 @@
     ]
    }
   ],
-  "n_candidates": 572,
+  "n_candidates": 575,
   "unmet_needs": [
    "caregiver_support",
    "home_repair_safety"

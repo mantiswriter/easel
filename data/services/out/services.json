@@ -366913,5 +366913,2502 @@
   "retrieved_at": "2026-12-05",
   "source_updated_at": null,
   "license": "Facts from seamar.org"
+ },
+ {
+  "id": "curated:b73bcf2cfa63",
+  "name": "Bethany Presbyterian Church Wednesday Night Dinner (Queen Anne)",
+  "org": "Bethany Presbyterian Church",
+  "sector": null,
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": "1818 Queen Anne Ave. N.",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98109",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 284-2222",
+  "url": "https://www.bethanypc.org/ministries/wednesday-night-dinner/",
+  "languages": [],
+  "hours": "Wednesdays 5:00-6:30 pm (not in August)",
+  "eligibility_notes": "Free homemade community dinner every Wednesday in the Fellowship Hall: doors open 5:00 pm for coffee, hot chocolate and snacks, dinner served 5:30-6:30 pm. Everyone is welcome. No dinner in August.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "WE SERVE A FREE COMMUNITY MEAL ONCE WEEKLY",
+     "url": "https://www.bethanypc.org/ministries/wednesday-night-dinner/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:09+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Wed 5-6:30 pm",
+     "quote": "Doors open at 5:00pm for coffee, hot chocolate, and snacks followed by a homemade meal served from 5:30 - 6:30pm.",
+     "url": "https://www.bethanypc.org/ministries/wednesday-night-dinner/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:10+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "And the food is always free.",
+     "url": "https://www.bethanypc.org/ministries/wednesday-night-dinner/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:25:10+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "Wednesday Night Dinner (WND) is an open door community of Bethany Presbyterian Church",
+     "url": "https://www.bethanypc.org/ministries/wednesday-night-dinner/",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:10+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Bethany+Presbyterian+Church+Wednesday+Night+Dinner+%28Queen+Anne%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Bethany+Presbyterian+Church+Wednesday+Night+Dinner+%28Queen+Anne%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Bethany+Presbyterian+Church+Wednesday+Night+Dinner+%28Queen+Anne%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.bethanypc.org/ministries/wednesday-night-dinner/",
+  "source_publisher": "Bethany Presbyterian Church",
+  "source_record_id": null,
+  "source_url": "https://www.bethanypc.org/ministries/wednesday-night-dinner/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from bethanypc.org"
+ },
+ {
+  "id": "curated:c5403b14169d",
+  "name": "Onelife Community Dinner Church (Magnuson Park, Mondays)",
+  "org": "Onelife Church Seattle",
+  "sector": null,
+  "service_tags": [
+   "meal_program"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98115",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://onelifeseattle.org/community-dinner",
+  "languages": [],
+  "hours": "Mondays 5:00-6:30 pm",
+  "eligibility_notes": "Free Monday dinner, 5-6:30 pm, in the lower Santos Community Room at Santos Place Apartments in Magnuson Park. Everyone is welcome. It is a church gathering: a warm meal, then a short story about Christ and prayer for those who want to stay.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [
+   "faith_based"
+  ],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "meal_program",
+     "quote": "Come check out our FREE Community Dinner Church! This service happens every Monday night from 5-6:30pm located inside the lower Santos Community Room in the Santos Place Apartments in Magnuson Park.",
+     "url": "https://onelifeseattle.org/community-dinner",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:10+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "Mon 5-6:30 pm",
+     "quote": "This service happens every Monday night from 5-6:30pm",
+     "url": "https://onelifeseattle.org/community-dinner",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:12+00:00"
+    }
+   ],
+   "fit_tags": [
+    {
+     "value": "faith_based",
+     "quote": "Second, we take time to encourage the soul by retelling a short story about Christ and offering prayer for those who want to stay.",
+     "url": "https://onelifeseattle.org/community-dinner",
+     "confidence": "medium",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:12+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee",
+   "Evening or weekend hours"
+  ],
+  "burden_score": 43,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "yes",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Onelife+Community+Dinner+Church+%28Magnuson+Park%2C+Mondays%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Onelife+Community+Dinner+Church+%28Magnuson+Park%2C+Mondays%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Onelife+Community+Dinner+Church+%28Magnuson+Park%2C+Mondays%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://onelifeseattle.org/community-dinner",
+  "source_publisher": "Onelife Church Seattle",
+  "source_record_id": null,
+  "source_url": "https://onelifeseattle.org/community-dinner",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from onelifeseattle.org"
+ },
+ {
+  "id": "curated:93a299bae0ed",
+  "name": "Seattle Fire Department free smoke/CO alarms for homeowners",
+  "org": "Seattle Fire Department",
+  "sector": "government",
+  "service_tags": [
+   "smoke_alarm",
+   "home_repair"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Seattle firefighters install free battery combination smoke/CO alarms in owner-occupied Seattle homes. You must own and live in the home and be two of: 65 or older, low income, or living with a disability. Rentals do not qualify: landlords must provide working alarms. Apply online; your local fire station calls to schedule.",
+  "attributes": {
+   "local_only_km": 13
+  },
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "own and live in home; two of senior, low income, disability",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "smoke_alarm",
+     "quote": "Free combination smoke/CO alarms are provided and installed in the homes of qualifying Seattle homeowners",
+     "url": "https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:12+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "own and live in home; two of senior, low income, disability",
+     "quote": "Own and live in your home ( rental properties do not qualify, and this program is not meant to satisfy sale/purchase requirements )",
+     "url": "https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:25:13+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "After submitting your request you will be contacted by your local fire station to schedule an appointment.",
+     "url": "https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:13+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Seattle+Fire+Department+free+smoke%2FCO+alarms+for+homeowners+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Seattle+Fire+Department+free+smoke%2FCO+alarms+for+homeowners&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Seattle+Fire+Department+free+smoke%2FCO+alarms+for+homeowners%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
+  "source_publisher": "Seattle Fire Department",
+  "source_record_id": null,
+  "source_url": "https://seattle.gov/fire/safety-and-community/smoke-and-carbon-monoxide-alarms",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from seattle.gov"
+ },
+ {
+  "id": "curated:1e7f9a17e2d2",
+  "name": "Snohomish County Health Department Public Health Clinic vaccines (Everett)",
+  "org": "Snohomish County Health Department",
+  "sector": "government",
+  "service_tags": [
+   "immunization"
+  ],
+  "programs": [],
+  "address": "3020 Rucker Avenue",
+  "city": "Everett",
+  "state": "WA",
+  "zip": "98201",
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(425) 339-5234",
+  "url": "https://snohd.org/Faq.aspx?QID=587",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free vaccines for all children through age 18 who live in Snohomish County, regardless of insurance (usually age 3 and up). A limited supply of some vaccines at no cost for uninsured adults 19+. Appointments strongly encouraged. No RSV vaccine here.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "We can vaccinate all children through age 18 that reside within Snohomish County, at no cost, regardless of insurance coverage.",
+     "url": "https://snohd.org/Faq.aspx?QID=587",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:13+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Appointments are strongly encouraged",
+     "url": "https://snohd.org/Faq.aspx?QID=587",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:15+00:00"
+    }
+   ],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "at no cost, regardless of insurance coverage",
+     "url": "https://snohd.org/Faq.aspx?QID=587",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:25:15+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Free or sliding fee"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Snohomish+County+Health+Department+Public+Health+Clinic+vaccines+%28Everett%29+Everett+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Snohomish+County+Health+Department+Public+Health+Clinic+vaccines+%28Everett%29&find_loc=Everett%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Snohomish+County+Health+Department+Public+Health+Clinic+vaccines+%28Everett%29%22+Everett"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://snohd.org/Faq.aspx?QID=587",
+  "source_publisher": "Snohomish County Health Department",
+  "source_record_id": null,
+  "source_url": "https://snohd.org/Faq.aspx?QID=587",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from snohd.org"
+ },
+ {
+  "id": "curated:b780505cacec",
+  "name": "Tacoma-Pierce County Health Department vaccine help line and free vaccine events",
+  "org": "Tacoma-Pierce County Health Department",
+  "sector": "government",
+  "service_tags": [
+   "immunization"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 649-1412",
+  "url": "https://tpchd.org/healthy-people/immunizations/",
+  "languages": [],
+  "hours": "Monday-Friday 8 am-4:30 pm",
+  "eligibility_notes": "Call to find free vaccines for children and for uninsured adults in Pierce County, and see upcoming community vaccine events. Open 8 am-4:30 pm, Monday-Friday.",
+  "attributes": {},
+  "modality": [
+   "phone"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "Learn about vaccines and where you can find them.",
+     "url": "https://tpchd.org/healthy-people/immunizations/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:15+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "M-F 8-4:30",
+     "quote": "We’re open 8 a.m.–4:30 p.m., Monday–Friday.",
+     "url": "https://tpchd.org/healthy-people/immunizations/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:18+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Can start by phone"
+  ],
+  "burden_score": 14,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "yes",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Tacoma-Pierce+County+Health+Department+vaccine+help+line+and+free+vaccine+events+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Tacoma-Pierce+County+Health+Department+vaccine+help+line+and+free+vaccine+events&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Tacoma-Pierce+County+Health+Department+vaccine+help+line+and+free+vaccine+events%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://tpchd.org/healthy-people/immunizations/",
+  "source_publisher": "Tacoma-Pierce County Health Department",
+  "source_record_id": null,
+  "source_url": "https://tpchd.org/healthy-people/immunizations/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from tpchd.org"
+ },
+ {
+  "id": "curated:0398536037ee",
+  "name": "Kirk's Pharmacy free back-to-school vaccines (Eatonville)",
+  "org": "Kirk's Pharmacy",
+  "sector": null,
+  "service_tags": [
+   "immunization"
+  ],
+  "programs": [],
+  "address": "104 Mashell Ave. N.",
+  "city": "Eatonville",
+  "state": "WA",
+  "zip": "98328",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(360) 832-3121",
+  "url": "https://tpchd.org/health/immunizations/children/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free back-to-school vaccines for children 4-18; no insurance or ID needed. Call to check stock and set a time. Bring the child’s immunization record (MyIR).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "Vaccines are free for kids 0–18 years old at Washington healthcare providers and pharmacies that participate in the Vaccines for Children program.",
+     "url": "https://tpchd.org/health/immunizations/children/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:18+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Call (360) 832-3121 to see if the vaccines you need are in stock and set up a time to come in.",
+     "url": "https://tpchd.org/health/immunizations/children/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:19+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Kirk%27s+Pharmacy+free+back-to-school+vaccines+%28Eatonville%29+Eatonville+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Kirk%27s+Pharmacy+free+back-to-school+vaccines+%28Eatonville%29&find_loc=Eatonville%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Kirk%27s+Pharmacy+free+back-to-school+vaccines+%28Eatonville%29%22+Eatonville"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://tpchd.org/health/immunizations/children/",
+  "source_publisher": "Kirk's Pharmacy",
+  "source_record_id": null,
+  "source_url": "https://tpchd.org/health/immunizations/children/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from tpchd.org"
+ },
+ {
+  "id": "curated:4a28a2d9415c",
+  "name": "Acts Pharmacy free back-to-school vaccines (Tacoma)",
+  "org": "Acts Pharmacy and Healthcare Services",
+  "sector": null,
+  "service_tags": [
+   "immunization"
+  ],
+  "programs": [],
+  "address": "1901 S. Union, Bldg. B, Ste. 2011",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98405",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 272-0324",
+  "url": "https://tpchd.org/health/immunizations/children/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free back-to-school vaccines for children 4-18, plus flu and COVID-19 vaccines from 6 months. Appointment online; no walk-ins. An administration fee may apply. Bring the child’s immunization record (MyIR).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "Vaccines are free for kids 0–18 years old at Washington healthcare providers and pharmacies that participate in the Vaccines for Children program.",
+     "url": "https://tpchd.org/health/immunizations/children/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:19+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Appointment required, make one online . No walk-ins.",
+     "url": "https://tpchd.org/health/immunizations/children/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:19+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Acts+Pharmacy+free+back-to-school+vaccines+%28Tacoma%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Acts+Pharmacy+free+back-to-school+vaccines+%28Tacoma%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Acts+Pharmacy+free+back-to-school+vaccines+%28Tacoma%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://tpchd.org/health/immunizations/children/",
+  "source_publisher": "Acts Pharmacy and Healthcare Services",
+  "source_record_id": null,
+  "source_url": "https://tpchd.org/health/immunizations/children/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from tpchd.org"
+ },
+ {
+  "id": "curated:392a5a7bbf06",
+  "name": "Mary Bridge Children's Immunization Clinic (Tacoma)",
+  "org": "Mary Bridge Children's (MultiCare)",
+  "sector": null,
+  "service_tags": [
+   "immunization"
+  ],
+  "programs": [],
+  "address": "3319 S. Adams St.",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": "98409",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 403-1767",
+  "url": "https://tpchd.org/health/immunizations/children/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free vaccines for children up to 18. Call for an appointment; no walk-ins. Administration fee may apply. Bring the child’s immunization record (MyIR).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "Vaccines are free for kids 0–18 years old at Washington healthcare providers and pharmacies that participate in the Vaccines for Children program.",
+     "url": "https://tpchd.org/health/immunizations/children/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:19+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Call (253) 403-1767 to schedule an appointment. No walk-ins.",
+     "url": "https://tpchd.org/health/immunizations/children/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:19+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Mary+Bridge+Children%27s+Immunization+Clinic+%28Tacoma%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Mary+Bridge+Children%27s+Immunization+Clinic+%28Tacoma%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Mary+Bridge+Children%27s+Immunization+Clinic+%28Tacoma%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://tpchd.org/health/immunizations/children/",
+  "source_publisher": "Mary Bridge Children's (MultiCare)",
+  "source_record_id": null,
+  "source_url": "https://tpchd.org/health/immunizations/children/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from tpchd.org"
+ },
+ {
+  "id": "curated:bde89e95aa80",
+  "name": "Sea Mar Lakewood vaccines for children",
+  "org": "Sea Mar Community Health Centers",
+  "sector": null,
+  "service_tags": [
+   "immunization"
+  ],
+  "programs": [],
+  "address": "7424 Bridgeport Way W. #201",
+  "city": "Lakewood",
+  "state": "WA",
+  "zip": "98499",
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 581-2111",
+  "url": "https://tpchd.org/health/immunizations/children/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Vaccines for children up to 18; your child does not have to be a Sea Mar patient. Call for an appointment or walk in (first come, first served). Bring the child’s immunization record (MyIR).",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "appointment",
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "Vaccines are free for kids 0–18 years old at Washington healthcare providers and pharmacies that participate in the Vaccines for Children program.",
+     "url": "https://tpchd.org/health/immunizations/children/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:19+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "appointment",
+     "quote": "Call (253) 581-2111 to schedule an appointment. Walk-ins are first-come, first-served.",
+     "url": "https://tpchd.org/health/immunizations/children/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:19+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "no",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Sea+Mar+Lakewood+vaccines+for+children+Lakewood+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Sea+Mar+Lakewood+vaccines+for+children&find_loc=Lakewood%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Sea+Mar+Lakewood+vaccines+for+children%22+Lakewood"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://tpchd.org/health/immunizations/children/",
+  "source_publisher": "Sea Mar Community Health Centers",
+  "source_record_id": null,
+  "source_url": "https://tpchd.org/health/immunizations/children/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from tpchd.org"
+ },
+ {
+  "id": "curated:43a5950b79d0",
+  "name": "Public Health Seattle & King County free mobile vaccine clinics",
+  "org": "Public Health – Seattle & King County",
+  "sector": "government",
+  "service_tags": [
+   "immunization"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Seattle",
+  "state": "WA",
+  "zip": null,
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(800) 756-5437",
+  "url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/immunizations/where-to-get-vaccine",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Free mobile vaccine clinics for insured and uninsured children 18 and younger; some also vaccinate uninsured adult caregivers 19+. No proof of residency; walk-ins welcome, registration encouraged. Dates and places are posted on the page. The Access and Outreach line helps find a clinic or insurance.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "immunization",
+     "quote": "These clinics provide vaccines for insured and uninsured children ages 18 and younger.",
+     "url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/immunizations/where-to-get-vaccine",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:19+00:00"
+    }
+   ],
+   "access_mode": [
+    {
+     "value": "walk_in",
+     "quote": "Registration is encouraged but not required - walk-in appointments are available.",
+     "url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/immunizations/where-to-get-vaccine",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:20+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Public+Health+Seattle+%26+King+County+free+mobile+vaccine+clinics+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Public+Health+Seattle+%26+King+County+free+mobile+vaccine+clinics&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Public+Health+Seattle+%26+King+County+free+mobile+vaccine+clinics%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/immunizations/where-to-get-vaccine",
+  "source_publisher": "Public Health – Seattle & King County",
+  "source_record_id": null,
+  "source_url": "https://kingcounty.gov/en/dept/dph/health-safety/health-centers-programs-services/immunizations/where-to-get-vaccine",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from kingcounty.gov"
+ },
+ {
+  "id": "curated:68af910e0ef5",
+  "name": "Community Health Care pharmacy (Hilltop)",
+  "org": "Community Health Care",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 441-4779",
+  "url": "https://www.commhealth.org/services/pharmacy/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Low-cost clinic pharmacy for Community Health Care patients only. Uninsured or under-insured patients may get a sliding fee by income and family size; prices are set on a non-profit basis. Free mail-order refills.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "CHC patients only",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "Customers who are uninsured, or are under-insured may qualify for a sliding fee discount based on income and family size.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:20+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "CHC patients only",
+     "quote": "Pharmacy services at each of our clinics are available only for use by Community Health Care (CHC) Patients.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Health+Care+pharmacy+%28Hilltop%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Health+Care+pharmacy+%28Hilltop%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Health+Care+pharmacy+%28Hilltop%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.commhealth.org/services/pharmacy/",
+  "source_publisher": "Community Health Care",
+  "source_record_id": null,
+  "source_url": "https://www.commhealth.org/services/pharmacy/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from commhealth.org"
+ },
+ {
+  "id": "curated:77883b04934e",
+  "name": "Community Health Care pharmacy (Tanbara (Eastside))",
+  "org": "Community Health Care",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 284-2226",
+  "url": "https://www.commhealth.org/services/pharmacy/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Low-cost clinic pharmacy for Community Health Care patients only. Uninsured or under-insured patients may get a sliding fee by income and family size; prices are set on a non-profit basis. Free mail-order refills.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "CHC patients only",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "Customers who are uninsured, or are under-insured may qualify for a sliding fee discount based on income and family size.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "CHC patients only",
+     "quote": "Pharmacy services at each of our clinics are available only for use by Community Health Care (CHC) Patients.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Health+Care+pharmacy+%28Tanbara+%28Eastside%29%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Health+Care+pharmacy+%28Tanbara+%28Eastside%29%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Health+Care+pharmacy+%28Tanbara+%28Eastside%29%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.commhealth.org/services/pharmacy/",
+  "source_publisher": "Community Health Care",
+  "source_record_id": null,
+  "source_url": "https://www.commhealth.org/services/pharmacy/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from commhealth.org"
+ },
+ {
+  "id": "curated:6810b1dd0526",
+  "name": "Community Health Care pharmacy (Lakewood)",
+  "org": "Community Health Care",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Lakewood",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 589-7190",
+  "url": "https://www.commhealth.org/services/pharmacy/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Low-cost clinic pharmacy for Community Health Care patients only. Uninsured or under-insured patients may get a sliding fee by income and family size; prices are set on a non-profit basis. Free mail-order refills.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "CHC patients only",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "Customers who are uninsured, or are under-insured may qualify for a sliding fee discount based on income and family size.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "CHC patients only",
+     "quote": "Pharmacy services at each of our clinics are available only for use by Community Health Care (CHC) Patients.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Health+Care+pharmacy+%28Lakewood%29+Lakewood+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Health+Care+pharmacy+%28Lakewood%29&find_loc=Lakewood%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Health+Care+pharmacy+%28Lakewood%29%22+Lakewood"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.commhealth.org/services/pharmacy/",
+  "source_publisher": "Community Health Care",
+  "source_record_id": null,
+  "source_url": "https://www.commhealth.org/services/pharmacy/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from commhealth.org"
+ },
+ {
+  "id": "curated:47167dd9d70b",
+  "name": "Community Health Care pharmacy (Parkland)",
+  "org": "Community Health Care",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Tacoma",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 536-6257",
+  "url": "https://www.commhealth.org/services/pharmacy/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Low-cost clinic pharmacy for Community Health Care patients only. Uninsured or under-insured patients may get a sliding fee by income and family size; prices are set on a non-profit basis. Free mail-order refills.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "CHC patients only",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "Customers who are uninsured, or are under-insured may qualify for a sliding fee discount based on income and family size.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "CHC patients only",
+     "quote": "Pharmacy services at each of our clinics are available only for use by Community Health Care (CHC) Patients.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Health+Care+pharmacy+%28Parkland%29+Tacoma+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Health+Care+pharmacy+%28Parkland%29&find_loc=Tacoma%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Health+Care+pharmacy+%28Parkland%29%22+Tacoma"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.commhealth.org/services/pharmacy/",
+  "source_publisher": "Community Health Care",
+  "source_record_id": null,
+  "source_url": "https://www.commhealth.org/services/pharmacy/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from commhealth.org"
+ },
+ {
+  "id": "curated:488a69922a7c",
+  "name": "Community Health Care pharmacy (Spanaway)",
+  "org": "Community Health Care",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Spanaway",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 210-5271",
+  "url": "https://www.commhealth.org/services/pharmacy/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Low-cost clinic pharmacy for Community Health Care patients only. Uninsured or under-insured patients may get a sliding fee by income and family size; prices are set on a non-profit basis. Free mail-order refills.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "CHC patients only",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "Customers who are uninsured, or are under-insured may qualify for a sliding fee discount based on income and family size.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "CHC patients only",
+     "quote": "Pharmacy services at each of our clinics are available only for use by Community Health Care (CHC) Patients.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Health+Care+pharmacy+%28Spanaway%29+Spanaway+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Health+Care+pharmacy+%28Spanaway%29&find_loc=Spanaway%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Health+Care+pharmacy+%28Spanaway%29%22+Spanaway"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.commhealth.org/services/pharmacy/",
+  "source_publisher": "Community Health Care",
+  "source_record_id": null,
+  "source_url": "https://www.commhealth.org/services/pharmacy/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from commhealth.org"
+ },
+ {
+  "id": "curated:6a4096703ea7",
+  "name": "Community Health Care pharmacy (Puyallup)",
+  "org": "Community Health Care",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Puyallup",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 268-1189",
+  "url": "https://www.commhealth.org/services/pharmacy/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Low-cost clinic pharmacy for Community Health Care patients only. Uninsured or under-insured patients may get a sliding fee by income and family size; prices are set on a non-profit basis. Free mail-order refills.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "CHC patients only",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "Customers who are uninsured, or are under-insured may qualify for a sliding fee discount based on income and family size.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "CHC patients only",
+     "quote": "Pharmacy services at each of our clinics are available only for use by Community Health Care (CHC) Patients.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Health+Care+pharmacy+%28Puyallup%29+Puyallup+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Health+Care+pharmacy+%28Puyallup%29&find_loc=Puyallup%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Health+Care+pharmacy+%28Puyallup%29%22+Puyallup"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.commhealth.org/services/pharmacy/",
+  "source_publisher": "Community Health Care",
+  "source_record_id": null,
+  "source_url": "https://www.commhealth.org/services/pharmacy/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from commhealth.org"
+ },
+ {
+  "id": "curated:430e9d01fe79",
+  "name": "Community Health Care pharmacy (Key Center)",
+  "org": "Community Health Care",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Lakebay",
+  "state": "WA",
+  "zip": null,
+  "county": "Pierce",
+  "county_inferred": false,
+  "service_area": [
+   "Pierce"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(253) 366-7964",
+  "url": "https://www.commhealth.org/services/pharmacy/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Low-cost clinic pharmacy for Community Health Care patients only. Uninsured or under-insured patients may get a sliding fee by income and family size; prices are set on a non-profit basis. Free mail-order refills.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": "CHC patients only",
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "Customers who are uninsured, or are under-insured may qualify for a sliding fee discount based on income and family size.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ],
+   "eligibility_requirements": [
+    {
+     "value": "CHC patients only",
+     "quote": "Pharmacy services at each of our clinics are available only for use by Community Health Care (CHC) Patients.",
+     "url": "https://www.commhealth.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": true,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Health+Care+pharmacy+%28Key+Center%29+Lakebay+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Health+Care+pharmacy+%28Key+Center%29&find_loc=Lakebay%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Health+Care+pharmacy+%28Key+Center%29%22+Lakebay"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.commhealth.org/services/pharmacy/",
+  "source_publisher": "Community Health Care",
+  "source_record_id": null,
+  "source_url": "https://www.commhealth.org/services/pharmacy/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from commhealth.org"
+ },
+ {
+  "id": "curated:1abf944833b5",
+  "name": "ICHS pharmacy (International District)",
+  "org": "International Community Health Services (ICHS)",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": "720 8th Ave S",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98104",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 788-3770",
+  "url": "https://ichs.com/services/pharmacy",
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin",
+   "Vietnamese",
+   "English;Chinese;Vietnamese"
+  ],
+  "hours": null,
+  "eligibility_notes": "On-site clinic pharmacy. Financial help with prescriptions for qualifying ICHS patients; ask pharmacy staff. Phone refills in English, Cantonese, Mandarin and Vietnamese; interpretation in 50+ languages.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "Financial assistance to pay for pharmacy prescriptions is available to qualifying ICHS patients.",
+     "url": "https://ichs.com/services/pharmacy",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:21+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "English;Chinese;Vietnamese",
+     "quote": "quickly order refills in English, Cantonese, Mandarin, and Vietnamese over the phone",
+     "url": "https://ichs.com/services/pharmacy",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:24+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=ICHS+pharmacy+%28International+District%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=ICHS+pharmacy+%28International+District%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22ICHS+pharmacy+%28International+District%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ichs.com/services/pharmacy",
+  "source_publisher": "International Community Health Services (ICHS)",
+  "source_record_id": null,
+  "source_url": "https://ichs.com/services/pharmacy",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ichs.com"
+ },
+ {
+  "id": "curated:770ae51b6805",
+  "name": "ICHS pharmacy (Holly Park)",
+  "org": "International Community Health Services (ICHS)",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": "3815 S Othello St",
+  "city": "Seattle",
+  "state": "WA",
+  "zip": "98118",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 788-3563",
+  "url": "https://ichs.com/services/pharmacy",
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin",
+   "Vietnamese",
+   "English;Chinese;Vietnamese"
+  ],
+  "hours": null,
+  "eligibility_notes": "On-site clinic pharmacy. Financial help with prescriptions for qualifying ICHS patients; ask pharmacy staff. Phone refills in English, Cantonese, Mandarin and Vietnamese; interpretation in 50+ languages.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "Financial assistance to pay for pharmacy prescriptions is available to qualifying ICHS patients.",
+     "url": "https://ichs.com/services/pharmacy",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:24+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "English;Chinese;Vietnamese",
+     "quote": "quickly order refills in English, Cantonese, Mandarin, and Vietnamese over the phone",
+     "url": "https://ichs.com/services/pharmacy",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:24+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=ICHS+pharmacy+%28Holly+Park%29+Seattle+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=ICHS+pharmacy+%28Holly+Park%29&find_loc=Seattle%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22ICHS+pharmacy+%28Holly+Park%29%22+Seattle"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ichs.com/services/pharmacy",
+  "source_publisher": "International Community Health Services (ICHS)",
+  "source_record_id": null,
+  "source_url": "https://ichs.com/services/pharmacy",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ichs.com"
+ },
+ {
+  "id": "curated:f26d227b7a74",
+  "name": "ICHS pharmacy (Shoreline)",
+  "org": "International Community Health Services (ICHS)",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": "16549 Aurora Ave N",
+  "city": "Shoreline",
+  "state": "WA",
+  "zip": "98133",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 533-2720",
+  "url": "https://ichs.com/services/pharmacy",
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin",
+   "Vietnamese",
+   "English;Chinese;Vietnamese"
+  ],
+  "hours": null,
+  "eligibility_notes": "On-site clinic pharmacy. Financial help with prescriptions for qualifying ICHS patients; ask pharmacy staff. Phone refills in English, Cantonese, Mandarin and Vietnamese; interpretation in 50+ languages.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "Financial assistance to pay for pharmacy prescriptions is available to qualifying ICHS patients.",
+     "url": "https://ichs.com/services/pharmacy",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:24+00:00"
+    }
+   ],
+   "languages": [
+    {
+     "value": "English;Chinese;Vietnamese",
+     "quote": "quickly order refills in English, Cantonese, Mandarin, and Vietnamese over the phone",
+     "url": "https://ichs.com/services/pharmacy",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:24+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=ICHS+pharmacy+%28Shoreline%29+Shoreline+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=ICHS+pharmacy+%28Shoreline%29&find_loc=Shoreline%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22ICHS+pharmacy+%28Shoreline%29%22+Shoreline"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://ichs.com/services/pharmacy",
+  "source_publisher": "International Community Health Services (ICHS)",
+  "source_record_id": null,
+  "source_url": "https://ichs.com/services/pharmacy",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from ichs.com"
+ },
+ {
+  "id": "curated:2772ee56aa41",
+  "name": "Community Health Center of Snohomish County pharmacies",
+  "org": "Community Health Center of Snohomish County",
+  "sector": null,
+  "service_tags": [
+   "medication_help"
+  ],
+  "programs": [],
+  "address": null,
+  "city": "Everett",
+  "state": "WA",
+  "zip": null,
+  "county": "Snohomish",
+  "county_inferred": false,
+  "service_area": [
+   "Snohomish"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": null,
+  "url": "https://www.chcsno.org/services/pharmacy/",
+  "languages": [],
+  "hours": null,
+  "eligibility_notes": "Lower-priced prescriptions for CHC patients at six clinic pharmacies in Snohomish County. Uninsured patients can get help enrolling in Apple Health or applying for the sliding fee discount.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [],
+  "access_mode": null,
+  "cost": null,
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "medication_help",
+     "quote": "patients can access lower-priced prescriptions, patient-focused care, and six convenient pharmacy locations.",
+     "url": "https://www.chcsno.org/services/pharmacy/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:24+00:00"
+    }
+   ]
+  },
+  "access_badges": [],
+  "burden_score": 0,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "unknown",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "unknown",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "no hours listed"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=Community+Health+Center+of+Snohomish+County+pharmacies+Everett+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=Community+Health+Center+of+Snohomish+County+pharmacies&find_loc=Everett%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22Community+Health+Center+of+Snohomish+County+pharmacies%22+Everett"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.chcsno.org/services/pharmacy/",
+  "source_publisher": "Community Health Center of Snohomish County",
+  "source_record_id": null,
+  "source_url": "https://www.chcsno.org/services/pharmacy/",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from chcsno.org"
+ },
+ {
+  "id": "curated:1b73f6d9ee17",
+  "name": "PICA-WA Federal Way food pantry",
+  "org": "Pacific Islander Community Association of WA (PICA-WA)",
+  "sector": null,
+  "service_tags": [
+   "food_bank"
+  ],
+  "programs": [],
+  "address": "33710 9th Ave S. Suite 1",
+  "city": "Federal Way",
+  "state": "WA",
+  "zip": "98003",
+  "county": "King",
+  "county_inferred": false,
+  "service_area": [
+   "King"
+  ],
+  "lat": null,
+  "lon": null,
+  "phone": "(206) 686-5221",
+  "url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+  "languages": [],
+  "hours": "Pantry days 10 am-2 pm (see events calendar)",
+  "eligibility_notes": "No-cost pantry at the PICA Federal Way office, 10 am-2 pm on pantry days (posted on the PICA events calendar). No pre-registration, proof of residency or proof of income. Bring reusable bags or boxes.",
+  "attributes": {},
+  "modality": [
+   "in_person"
+  ],
+  "fit_tags": [],
+  "culturally_specific_for": [
+   "Native Hawaiian/Pacific Islander"
+  ],
+  "access_mode": "walk_in",
+  "cost": "free",
+  "id_required": null,
+  "transit_access": null,
+  "waitlist_status": null,
+  "accepts_apple_health": null,
+  "access_basis": "Read on the row's source_url page",
+  "populations_served": [],
+  "eligibility_requirements": null,
+  "evidence": {
+   "service_tags": [
+    {
+     "value": "food_bank",
+     "quote": "We open our office up as a no-cost food pantry for community to shop our available food items (availability varies).",
+     "url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:27+00:00"
+    }
+   ],
+   "hours": [
+    {
+     "value": "10-2",
+     "quote": "10:00 AM - 2:00 PM",
+     "url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:28+00:00"
+    }
+   ],
+   "culturally_specific_for": [
+    {
+     "value": [
+      "Native Hawaiian/Pacific Islander"
+     ],
+     "quote": "advocate to further the wellness of our Native Hawaiian/Pacific Islander (NH/PI) communities",
+     "url": "https://www.picawa.org/",
+     "confidence": "high",
+     "needs_human_review": false,
+     "checked_at": "2026-12-05T22:25:30+00:00"
+    }
+   ]
+  },
+  "access_badges": [
+   "Walk-in, no appointment",
+   "Free or sliding fee"
+  ],
+  "burden_score": 29,
+  "burden_inputs": {
+   "walk_in": {
+    "value": "yes",
+    "based_on": "access_mode"
+   },
+   "no_id": {
+    "value": "unknown",
+    "based_on": "id_required"
+   },
+   "free_or_sliding": {
+    "value": "yes",
+    "based_on": "cost"
+   },
+   "near_transit": {
+    "value": "unknown",
+    "based_on": "transit_access"
+   },
+   "evening_weekend": {
+    "value": "unknown",
+    "based_on": "hours"
+   },
+   "no_waitlist": {
+    "value": "unknown",
+    "based_on": "waitlist_status"
+   },
+   "phone_option": {
+    "value": "unknown",
+    "based_on": "modality"
+   }
+  },
+  "review_links": {
+   "google_maps": "https://www.google.com/maps/search/?api=1&query=PICA-WA+Federal+Way+food+pantry+Federal+Way+WA",
+   "yelp": "https://www.yelp.com/search?find_desc=PICA-WA+Federal+Way+food+pantry&find_loc=Federal+Way%2C+WA",
+   "reddit": "https://www.reddit.com/search/?q=%22PICA-WA+Federal+Way+food+pantry%22+Federal+Way"
+  },
+  "community_feedback": null,
+  "source_id": "curated",
+  "source_name": "Hand-checked entry from https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+  "source_publisher": "Pacific Islander Community Association of WA (PICA-WA)",
+  "source_record_id": null,
+  "source_url": "https://www.picawa.org/events/federal-way-food-pantry-795/?occurrence=2026-12-10&time=1796896800",
+  "retrieved_at": "2026-12-05",
+  "source_updated_at": null,
+  "license": "Facts from picawa.org"
  }
 ]
