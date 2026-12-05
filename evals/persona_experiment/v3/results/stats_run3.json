@@ -1,0 +1,289 @@
+{
+ "results_sha256_16": "bcd55002d68cf4fa",
+ "mix": {
+  "pregnancy_status": {
+   "postpartum": 44,
+   "pregnant": 49,
+   "not_sure": 3,
+   "pregnancy_ended_no_birth": 3,
+   "not_pregnant": 1
+  },
+  "housing_status": {
+   "stable": 75,
+   "declined": 1,
+   "doubled_up": 16,
+   "at_risk": 7,
+   "hotel_motel": 1
+  },
+  "_stratum": {
+   "random": 63,
+   "near_lifeline_135": 3,
+   "near_wic_185": 7,
+   "near_ah_215": 1,
+   "near_bf_200": 1,
+   "interview_profile": 25
+  },
+  "employment": {
+   "part_time": 25,
+   "full_time": 35,
+   "not_working": 26,
+   "student": 7,
+   "self_employed": 4,
+   "multiple_jobs": 3
+  }
+ },
+ "counts": {
+  "AH": {
+   "not_eligible": 36,
+   "eligible_now": 53,
+   "missing_info": 9,
+   "declined": 2
+  },
+  "AHK": {
+   "not_eligible": 13,
+   "eligible_now": 65,
+   "eligible_later": 10,
+   "missing_info": 11,
+   "declined": 1
+  },
+  "WIC": {
+   "not_eligible": 26,
+   "eligible_now": 62,
+   "missing_info": 8,
+   "eligible_later": 3,
+   "declined": 1
+  },
+  "BF": {
+   "not_eligible": 30,
+   "needs_review": 8,
+   "eligible_now": 42,
+   "declined": 10,
+   "missing_info": 10
+  },
+  "PFML": {
+   "not_eligible": 47,
+   "eligible_later": 29,
+   "missing_info": 11,
+   "eligible_now": 13
+  },
+  "FS": {
+   "not_eligible": 29,
+   "eligible_now": 36,
+   "eligible_later": 26,
+   "missing_info": 8,
+   "declined": 1
+  },
+  "PWA": {
+   "not_eligible": 87,
+   "missing_info": 9,
+   "eligible_now": 2,
+   "needs_review": 1,
+   "declined": 1
+  },
+  "TANF": {
+   "not_eligible": 64,
+   "needs_review": 3,
+   "likely_fit": 7,
+   "declined": 9,
+   "eligible_now": 9,
+   "missing_info": 8
+  },
+  "LIFELINE": {
+   "not_eligible": 28,
+   "eligible_now": 56,
+   "eligible_later": 8,
+   "missing_info": 7,
+   "declined": 1
+  },
+  "LIHEAP": {
+   "not_eligible": 50,
+   "likely_fit": 35,
+   "missing_info": 13,
+   "declined": 2
+  },
+  "EHS": {
+   "not_eligible": 38,
+   "likely_fit": 53,
+   "missing_info": 8,
+   "declined": 1
+  },
+  "NFP": {
+   "not_eligible": 84,
+   "likely_fit": 5,
+   "missing_info": 7,
+   "needs_review": 4
+  },
+  "PSW": {
+   "likely_fit": 96,
+   "not_eligible": 4
+  },
+  "DIAPER": {
+   "not_eligible": 33,
+   "likely_fit": 60,
+   "missing_info": 6,
+   "declined": 1
+  },
+  "WCCC": {
+   "not_eligible": 49,
+   "eligible_now": 32,
+   "eligible_later": 7,
+   "missing_info": 11,
+   "declined": 1
+  },
+  "NEMT": {
+   "not_eligible": 12,
+   "eligible_later": 32,
+   "eligible_now": 48,
+   "missing_info": 7,
+   "declined": 1
+  },
+  "HOUSING": {
+   "not_eligible": 75,
+   "declined": 1,
+   "likely_fit": 24
+  },
+  "CYSHCN": {
+   "not_eligible": 86,
+   "missing_info": 8,
+   "likely_fit": 6
+  }
+ },
+ "actionable_per_persona": {
+  "mean": 6.6,
+  "max": 13,
+  "hist": {
+   "0": 2,
+   "1": 9,
+   "2": 11,
+   "3": 3,
+   "4": 5,
+   "5": 4,
+   "6": 9,
+   "7": 8,
+   "8": 13,
+   "9": 12,
+   "10": 13,
+   "11": 6,
+   "12": 4,
+   "13": 1
+  }
+ },
+ "needs": {
+  "personas_with_any_need": 91,
+  "asked_freq": {
+   "childcare": 36,
+   "food": 18,
+   "money": 17,
+   "housing": 16,
+   "pregnancy_and_parenting_support": 15,
+   "health_coverage": 14,
+   "baby_supplies": 14,
+   "time_off_work": 9,
+   "phone_internet": 7,
+   "emotional_support": 6,
+   "utilities": 6,
+   "child_health": 4,
+   "transportation": 4
+  },
+  "screened_only_freq": {
+   "food": 37,
+   "emotional_support": 14,
+   "housing": 11,
+   "transportation": 5,
+   "child_health": 4
+  },
+  "help_wanted_declined": 6,
+  "hvs_positive": 52,
+  "top3_with_need_match_mean": 1.7
+ },
+ "needs_without_any_program": {
+  "childcare": 14,
+  "pregnancy_and_parenting_support": 7,
+  "food": 7,
+  "health_coverage": 5,
+  "baby_supplies": 4,
+  "time_off_work": 4,
+  "money": 3,
+  "housing": 3,
+  "transportation": 3,
+  "emotional_support": 2,
+  "phone_internet": 1
+ },
+ "follow_ups": {
+  "mean": 2.1,
+  "max": 5,
+  "kinds": {
+   "Re-run the screening after the birth": 46,
+   "Prepare Paid Family Leave claim": 26,
+   "Check Apple Health approval, then apply for the programs it ": 20,
+   "After-pregnancy Apple Health ends next month: check other co": 18,
+   "Check whether Housing help: county coordinated entry made co": 18,
+   "Bonding leave window closes in 30 days": 12,
+   "Check whether Early Head Start": 12,
+   "Add the baby to Apple Health": 10,
+   "Ask about children's health needs": 8,
+   "Ask about hours worked in the last year": 8,
+   "Ask about household income": 8,
+   "WIC for the parent ends at 6 months if not breastfeeding": 6
+  }
+ },
+ "declined": {
+  "decisions": 33,
+  "personas": 15
+ },
+ "missing_personas": 26,
+ "missing_fields": {
+  "income": 85,
+  "pregnancy_status": 20,
+  "household (adults / children_ages)": 16,
+  "child_special_health_needs": 8,
+  "hours_worked_last_12mo": 8,
+  "children_ages": 4
+ },
+ "questions": {
+  "eligibility_and_needs_questions": 27,
+  "mean_asked": 15.3,
+  "min": 10,
+  "max": 18
+ },
+ "doubled_up": {
+  "personas": 16,
+  "ehs_via_homeless_any_category": 17,
+  "ehs_via_homeless_doubled_up_only": 16
+ },
+ "new_programs_good": {
+  "WCCC": 39,
+  "NEMT": 80,
+  "HOUSING": 24,
+  "CYSHCN": 6
+ },
+ "interview_profile_vs_random": {
+  "interview_profile": {
+   "n": 25,
+   "mean_now": 6.0,
+   "mean_likely": 4.1,
+   "mean_actionable": 8.7,
+   "mean_follow_ups": 2.5,
+   "wccc_good": 11,
+   "housing_good": 15,
+   "nemt_good": 24
+  },
+  "random": {
+   "n": 63,
+   "mean_now": 3.3,
+   "mean_likely": 2.3,
+   "mean_actionable": 5.5,
+   "mean_follow_ups": 1.8,
+   "wccc_good": 19,
+   "housing_good": 7,
+   "nemt_good": 44
+  }
+ },
+ "needs_and_prefs_status_violations": 0,
+ "needs_scramble_changed_top3": 76,
+ "run2_reference": {
+  "questions_mean": 10.6,
+  "actionable_mean": 6.2,
+  "missing_personas": 28
+ }
+}

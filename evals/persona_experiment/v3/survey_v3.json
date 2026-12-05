@@ -1,0 +1,479 @@
+{
+  "_about": "Survey v3 for the eligibility navigator. A navigator reads it aloud by phone or in person, or the client fills it in on a phone. Every question offers 'Prefer not to answer' (stored as 'declined'), which is never treated as missing info. 'Not sure' is stored as 'not_sure' and may prompt a gentle follow-up. Each question has an id so it can be translated. The navigator's language comes first so an interpreter can join before anything else. Synthetic-data project: no real client answers are stored here.",
+  "version": "3.0",
+  "opener": {
+    "id": "opener",
+    "text": "I'm going to ask some questions to find programs that can help you and your family. It takes about 10 minutes. You can skip any question. Your answers are private and are only used to find help. We can update them any time your situation changes.",
+    "note_for_navigator": "Ask permission before starting. If the client seems upset, pause and offer to continue later."
+  },
+  "sections": [
+    {
+      "id": "language",
+      "title": "Language",
+      "questions": [
+        {
+          "id": "language",
+          "field": "language",
+          "text": "What language would you like to use today?",
+          "answers": [
+            "English",
+            "Spanish",
+            "Vietnamese",
+            "Russian",
+            "Ukrainian",
+            "Somali",
+            "Chinese",
+            "Tagalog",
+            "Marshallese",
+            "Other",
+            "Prefer not to answer"
+          ],
+          "why": "So we can get you an interpreter at no cost.",
+          "affects": "interpreter only; never eligibility",
+          "ask_if": "always"
+        }
+      ]
+    },
+    {
+      "id": "needs",
+      "title": "What you'd like help with",
+      "questions": [
+        {
+          "id": "help_wanted",
+          "field": "help_wanted",
+          "type": "multi",
+          "text": "What would you like help with today? Pick as many as you want.",
+          "answers": [
+            "Food",
+            "A safe place to live",
+            "Health insurance",
+            "Money for bills",
+            "Child care",
+            "Rides to appointments",
+            "Diapers and baby supplies",
+            "Heat or electric bills",
+            "Phone or internet",
+            "Feeling stressed, sad or worried",
+            "Time off work for the baby",
+            "Support during pregnancy or with a new baby",
+            "My child's health needs",
+            "Prefer not to answer"
+          ],
+          "why": "So we show you the help you asked for first.",
+          "affects": "order of results only",
+          "ask_if": "always"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy",
+      "title": "Pregnancy and baby",
+      "questions": [
+        {
+          "id": "pregnancy_status",
+          "field": "pregnancy_status",
+          "text": "Are you pregnant now, or have you been pregnant in the last year?",
+          "answers": {
+            "pregnant": "I'm pregnant now",
+            "postpartum": "I had a baby in the last year",
+            "pregnancy_ended_no_birth": "My pregnancy ended in the last year, without a birth",
+            "not_pregnant": "No",
+            "not_sure": "Not sure",
+            "declined": "Prefer not to answer"
+          },
+          "why": "Many programs are for pregnancy and the year after.",
+          "affects": "eligibility",
+          "ask_if": "always",
+          "note_for_navigator": "Pregnancy loss: say 'I'm sorry for your loss.' Coverage after a pregnancy ends still applies. Don't ask about the reason."
+        },
+        {
+          "id": "due_date",
+          "field": "due_date",
+          "text": "When is your baby due? A month is fine.",
+          "answers": "date | not_sure | declined",
+          "why": "Some programs have deadlines tied to your due date.",
+          "affects": "eligibility, follow-up dates",
+          "ask_if": "pregnancy_status = pregnant"
+        },
+        {
+          "id": "birth_date",
+          "field": "birth_date",
+          "text": "What is your baby's birth date?",
+          "answers": "date | declined",
+          "why": "Some help lasts for the baby's first year.",
+          "affects": "eligibility, follow-up dates",
+          "ask_if": "pregnancy_status = postpartum"
+        },
+        {
+          "id": "pregnancy_end_date",
+          "field": "pregnancy_end_date",
+          "text": "About when did your pregnancy end? A month is fine.",
+          "answers": "date | declined",
+          "why": "Health coverage can continue for a year after.",
+          "affects": "eligibility",
+          "ask_if": "pregnancy_status = pregnancy_ended_no_birth"
+        },
+        {
+          "id": "expected_babies",
+          "field": "expected_babies",
+          "text": "Are you expecting one baby, or twins or more?",
+          "answers": [
+            "One",
+            "Twins or more",
+            "Not sure"
+          ],
+          "why": "It can change income limits.",
+          "affects": "eligibility (rarely)",
+          "ask_if": "pregnant, and only if the answer could change a result"
+        }
+      ]
+    },
+    {
+      "id": "household",
+      "title": "Your household",
+      "questions": [
+        {
+          "id": "adults_in_household",
+          "field": "adults_in_household",
+          "text": "How many adults live with you and share money or food, counting you?",
+          "answers": "number | declined",
+          "why": "Programs count your household in different ways. We do the math for you.",
+          "affects": "eligibility",
+          "ask_if": "always"
+        },
+        {
+          "id": "children_ages",
+          "field": "children_ages",
+          "text": "How old are the children who live with you? Don't count a baby you're expecting.",
+          "answers": "list of ages | none | not_sure | declined",
+          "why": "Some help is for children of certain ages.",
+          "affects": "eligibility",
+          "ask_if": "always"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money",
+      "questions": [
+        {
+          "id": "income_earned_monthly",
+          "field": "income_earned_monthly",
+          "text": "About how much does your household earn from work each month, before taxes?",
+          "answers": "dollars | not_sure | declined",
+          "why": "Most programs have income limits. A close guess is OK.",
+          "affects": "eligibility",
+          "ask_if": "always",
+          "note_for_navigator": "If the answer is close to a limit (the tool shows this), double-check it with the client."
+        },
+        {
+          "id": "income_other_monthly",
+          "field": "income_other_monthly",
+          "text": "Does anyone get other money each month? This can be child support, help when out of work, or disability pay. About how much?",
+          "answers": "dollars | none | not_sure | declined",
+          "why": "Some programs count it.",
+          "affects": "eligibility",
+          "ask_if": "always"
+        },
+        {
+          "id": "hvs_worried_food",
+          "field": "hvs_worried_food",
+          "text": "In the last 12 months, did you worry that your food would run out before you got money to buy more? Was that often true, sometimes true, or never true?",
+          "answers": [
+            "often",
+            "sometimes",
+            "never",
+            "declined"
+          ],
+          "why": "So we can point you to food help first.",
+          "affects": "order of results only",
+          "ask_if": "'Food' not already picked",
+          "wording_source": "Hunger Vital Sign item 1 (Hager et al., Pediatrics 2010), adapted to first person and spoken form. Original: 'Within the past 12 months we worried whether our food would run out before we got money to buy more.' Positive if often or sometimes true. Cite when used."
+        },
+        {
+          "id": "hvs_food_ran_out",
+          "field": "hvs_food_ran_out",
+          "text": "In the last 12 months, did the food you bought run out, and you didn't have money to get more? Was that often true, sometimes true, or never true?",
+          "answers": [
+            "often",
+            "sometimes",
+            "never",
+            "declined"
+          ],
+          "why": "So we can point you to food help first.",
+          "affects": "order of results only",
+          "ask_if": "'Food' not already picked, and the first food question was 'never' or skipped (either item makes the screen positive)",
+          "wording_source": "Hunger Vital Sign item 2 (Hager et al., 2010), adapted. Original: 'Within the past 12 months the food we bought just didn't last and we didn't have money to get more.'"
+        }
+      ]
+    },
+    {
+      "id": "housing_transport",
+      "title": "Home and getting around",
+      "questions": [
+        {
+          "id": "housing_status",
+          "field": "housing_status",
+          "text": "Which best describes where you're staying now?",
+          "answers": {
+            "stable": "My own place (I rent or own)",
+            "at_risk": "My own place, but I'm worried about losing it",
+            "doubled_up": "With family or friends because I can't afford my own place",
+            "shelter": "A shelter",
+            "hotel_motel": "A hotel or motel",
+            "no_steady_place": "No steady place (car, outside, moving around)",
+            "declined": "Prefer not to answer"
+          },
+          "why": "Some programs give priority to families without a stable home, including families staying with others.",
+          "affects": "eligibility (Early Head Start priority, free child care) and order of results",
+          "ask_if": "always",
+          "wording_source": "Our own wording. The answer categories follow the McKinney-Vento definition used by Head Start ('sharing the housing of other persons due to loss of housing, economic hardship, or a similar reason'). We did not copy PRAPARE's housing item: its use requires notifying NACHC first."
+        },
+        {
+          "id": "transport_barrier",
+          "field": "transport_barrier",
+          "text": "In the last 12 months, did you miss a doctor visit or other trip you needed because you had no ride?",
+          "answers": [
+            "yes",
+            "no",
+            "declined"
+          ],
+          "why": "Apple Health can cover rides to medical visits. Many people don't know this.",
+          "affects": "order of results only",
+          "ask_if": "'Rides' not already picked",
+          "wording_source": "Our own wording. PRAPARE's transportation item needs NACHC notification before use, so we did not copy it."
+        }
+      ]
+    },
+    {
+      "id": "coverage_work",
+      "title": "Health coverage, benefits and work",
+      "questions": [
+        {
+          "id": "current_benefits",
+          "field": "current_benefits",
+          "type": "multi",
+          "text": "Do you or anyone in your home get any of these now?",
+          "answers": [
+            "Apple Health (Medicaid)",
+            "Basic Food (EBT)",
+            "WIC",
+            "TANF cash",
+            "SSI",
+            "Public housing or Section 8",
+            "None",
+            "Prefer not to answer"
+          ],
+          "why": "If you already get one, you may qualify for others faster.",
+          "affects": "eligibility",
+          "ask_if": "only if the answer could change a result"
+        },
+        {
+          "id": "insurance",
+          "field": "insurance",
+          "text": "What health insurance do you have now?",
+          "answers": [
+            "Apple Health (Medicaid)",
+            "Through a job or bought myself",
+            "Other",
+            "None",
+            "Not sure",
+            "Prefer not to answer"
+          ],
+          "why": "To see if you can get coverage or extra services.",
+          "affects": "eligibility",
+          "ask_if": "only if the answer could change a result"
+        },
+        {
+          "id": "infant_insurance",
+          "field": "infant_insurance",
+          "text": "Does your baby have health insurance? Which kind?",
+          "answers": [
+            "Apple Health",
+            "Other",
+            "None",
+            "Not sure",
+            "Prefer not to answer"
+          ],
+          "why": "Your baby may qualify even if you don't.",
+          "affects": "eligibility",
+          "ask_if": "postpartum, and only if it could change a result"
+        },
+        {
+          "id": "employment",
+          "field": "employment",
+          "text": "Are you working or in school right now?",
+          "answers": [
+            "Full time",
+            "Part time",
+            "More than one job",
+            "Self-employed",
+            "In school",
+            "Not working right now",
+            "Prefer not to answer"
+          ],
+          "why": "For paid leave and child care help.",
+          "affects": "eligibility",
+          "ask_if": "always"
+        },
+        {
+          "id": "hours_worked_last_12mo",
+          "field": "hours_worked_last_12mo",
+          "text": "About how many hours a week have you worked over the last year? Count all jobs.",
+          "answers": "hours per week x weeks (the tool converts) | not_sure | declined",
+          "why": "Paid leave needs about 16 hours a week over a year.",
+          "affects": "eligibility",
+          "ask_if": "only if the answer could change a result"
+        },
+        {
+          "id": "pfml_self_employed_opt_in",
+          "field": "pfml_self_employed_opt_in",
+          "text": "Did you sign up for Washington Paid Leave as a self-employed person?",
+          "answers": [
+            "yes",
+            "no",
+            "not_sure"
+          ],
+          "why": "Self-employed people are covered only if they signed up.",
+          "affects": "eligibility",
+          "ask_if": "employment = self-employed"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health",
+      "questions": [
+        {
+          "id": "child_special_health_needs",
+          "field": "child_special_health_needs",
+          "text": "Do any of your kids have a health problem or disability that needs extra care?",
+          "answers": [
+            "yes",
+            "no",
+            "not_sure",
+            "declined"
+          ],
+          "why": "There are local coordinators who help families with this, at no cost.",
+          "affects": "eligibility (CYSHCN referral) and order",
+          "ask_if": "has children or a baby"
+        },
+        {
+          "id": "breastfeeding",
+          "field": "breastfeeding",
+          "text": "Are you breastfeeding or giving breast milk?",
+          "answers": [
+            "yes",
+            "no",
+            "not_sure",
+            "declined"
+          ],
+          "why": "WIC can support you longer if you are.",
+          "affects": "eligibility (rarely)",
+          "ask_if": "postpartum, and only if it could change a result"
+        },
+        {
+          "id": "first_pregnancy",
+          "field": "first_pregnancy",
+          "text": "Is this your first baby?",
+          "answers": [
+            "yes",
+            "no",
+            "declined"
+          ],
+          "why": "Some home-visit programs are for first-time parents.",
+          "affects": "eligibility",
+          "ask_if": "only if the answer could change a result"
+        },
+        {
+          "id": "risk_factors",
+          "field": "risk_factors",
+          "type": "multi",
+          "text": "Do any of these apply to you? You can skip this.",
+          "answers": [
+            "High blood pressure",
+            "Diabetes",
+            "A high-risk pregnancy",
+            "Feeling depressed or anxious",
+            "Help with alcohol or drugs",
+            "Prefer not to answer"
+          ],
+          "why": "To connect you with support that fits.",
+          "affects": "order of results only",
+          "ask_if": "only if the answer could change a result",
+          "note_for_navigator": "Don't ask about violence at home in front of others. If the client raises safety, use your agency's safety protocol."
+        }
+      ]
+    },
+    {
+      "id": "about_you",
+      "title": "About you",
+      "questions": [
+        {
+          "id": "age",
+          "field": "age",
+          "text": "How old are you?",
+          "answers": "number | declined",
+          "why": "Rules can be different for people under 18.",
+          "affects": "flags only",
+          "ask_if": "only if the answer could change a result"
+        },
+        {
+          "id": "minor_lives_with_parents",
+          "field": "minor_lives_with_parents",
+          "text": "Do you live with a parent or guardian?",
+          "answers": [
+            "yes",
+            "no",
+            "declined"
+          ],
+          "why": "It changes whose income counts.",
+          "affects": "eligibility (flag)",
+          "ask_if": "age under 18"
+        },
+        {
+          "id": "immigration_status",
+          "field": "immigration_status",
+          "text": "This last one is optional. Some programs ask about immigration status. Apple Health for pregnancy, WIC and many others do not. Would you like to tell us your status?",
+          "answers": [
+            "U.S. citizen",
+            "Green card 5+ years",
+            "Green card under 5 years",
+            "Refugee or asylee",
+            "Other lawful status",
+            "DACA",
+            "Undocumented",
+            "Prefer not to answer"
+          ],
+          "why": "It matters only for Basic Food and cash help. We never share it.",
+          "affects": "eligibility (Basic Food, PWA, TANF only)",
+          "ask_if": "only if the answer could change a result; always last"
+        }
+      ]
+    },
+    {
+      "id": "optional_fit",
+      "title": "Optional: what makes a program a good fit",
+      "questions": [
+        {
+          "id": "fit_prefs",
+          "fields": [
+            "religion",
+            "lgbtq_affirming",
+            "diet",
+            "safety"
+          ],
+          "text": "Is there anything that would make a place feel safe or right for you? For example: faith-based or not, LGBTQ-friendly staff, food needs, or keeping your address private.",
+          "answers": "free choice | skip",
+          "why": "To sort programs. It never changes what you qualify for.",
+          "affects": "ranking only",
+          "ask_if": "optional"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "closing",
+    "text": "Thank you. Here are the top next steps for you. I can text them to you with the official websites, so you know they're real. I'll check in with you on the dates we set."
+  }
+}
