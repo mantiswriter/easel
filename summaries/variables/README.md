@@ -22,6 +22,57 @@ Intake asks for a **status plus one date**. It does not ask for gestational week
 - **No EHR fields yet.** Nothing in the repo reads gestational age, LMP or EDD from an EHR. If the EHR stores EDD or gestational age, either converts to `due_date` (EDD is the due date; gestational age plus today's date gives it). An EHR delivery date maps to `birth_date`.
 - Unknown or declined answers are treated as missing information, never as "no".
 
+## Crosswalk with the team's intake form
+
+Of the 34 fields on Meagan and Jess's form, 16 match ours, 5 match at a different level of detail, 5 match in part and 8 are not in our intake. All 5 of their "priority ask at minimum" fields are covered at least in part. This is a comparison only; nothing in our intake has been changed.
+
+**Their 5 priority fields:** job status and social needs match. Income matches at a finer level (we split wages from other income, monthly before tax). Priorities match at a different level (our `help_wanted` is a pick list, not free text). Current and prior resources match in part (we record current benefits, not prior resources).
+
+**Not in our intake (8):** consent to record, contact phone and address (we deliberately store none so far), interpreter preference, tribal enrollment, gender identity, sexuality, race and ethnicity (by design; PR 29's opt-in community question is used for matching instead), and marital status. None of these changes eligibility under our current rules. Tribal enrollment could matter for tribal programs, which our database only links to.
+
+**Matched in part (5):** how and when to reach them (we have the channel, not safe times or message language), childcare needs, faith-based preference (our `religion` field has no defined values), chronic conditions, and current and prior resources.
+
+**Ours that their form lacks, and that change eligibility:** `pregnancy_end_date` (coverage after a pregnancy ends), `expected_babies`, `minor_lives_with_parents`, `infant_insurance`, `hours_worked_last_12mo` and `pfml_self_employed_opt_in` (Paid Leave), `child_special_health_needs` (CYSHCN), `breastfeeding` (WIC length), and the split of `adults_in_household` and `children_ages`. Ranking-only fields they lack: the Hunger Vital Sign items, `risk_factors`, `safety`, and PR 33's `financial_strain`, `rent_late_12mo` and `home_problems`.
+
+**Their source column:** 11 fields come from the EHR alone or EHR first (age, pregnancy status, gestational week, county or ZIP, contact info, spoken language, insurance, social needs screen, gender identity, race and ethnicity, chronic conditions). 5 come from the EHR or the conversation, and 18 from the conversation only (ambient). Our intake has no source column; any field can be filled from either.
+
+| Team field | Their source | Priority | Our field | Match | Notes |
+| --- | --- | --- | --- | --- | --- |
+| Consent to record | Ambient, before the conversation | | — | Missing on ours | We have no consent field. The web demo extracts from a transcript but does not record consent. |
+| Age | EHR | | `age` | Same | |
+| Pregnant or postpartum | EHR | | `pregnancy_status` | Same | Ours also has pregnancy_ended_no_birth, which keeps a year of coverage. |
+| Gestational week | EHR | | derived from `due_date` | Different granularity | We never ask it; weeks = 40 minus weeks left to the due date. Send either one. |
+| Due date, or delivery date if postpartum | EHR or ambient | | `due_date`, `birth_date` | Same | Ours also has `pregnancy_end_date`. |
+| First pregnancy | EHR or ambient | | `first_pregnancy` | Same | Asked only when it could change a result (home visiting). |
+| County or ZIP code | EHR address, else ambient | | `county`, `zip` | Same | |
+| Contact info: phone and address | EHR, updated by ambient | | — | Missing on ours | Deliberate so far: the project stores no phone numbers or addresses. |
+| How and when to reach them (phone or text, message language, safe times) | Ambient | | `contact_preference` (PR 29), `followup_preference` (PR 33) | Partial | We have the channel. No safe times and no message language. |
+| Spoken and written language | EHR | | `language` | Different granularity | Ours is one language for ranking; no spoken vs written split. |
+| Language of care preference (interpreter acceptable or not) | Ambient, only if it comes up | | — | Missing on ours | |
+| Insurance status | EHR | | `insurance`, `infant_insurance` | Same | Ours adds the baby's insurance. |
+| Current enrollment: Apple Health, WIC, Basic Food, TANF | Ambient | | `current_benefits` | Same | Ours also lists SSI and public housing. |
+| Current and prior resources | Ambient | Yes | `current_benefits` | Partial | Current benefits only; no prior resources or past referrals. |
+| Income | Ambient | Yes | `income_earned_monthly`, `income_other_monthly` | Different granularity | Ours splits wages and other income, monthly before tax, because limits use gross monthly income. |
+| Job status | Ambient | Yes | `employment`, `hours_worked_last_12mo` | Same | Hours worked drives Paid Leave. |
+| Household size, counting the pregnancy | Ambient | | `household_size` (or `adults_in_household` + `children_ages` + `expected_babies`) | Same | Ours counts twins as two. |
+| Children under 5 in the household | EHR or ambient | | `children_ages` | Different granularity | Ours has every child's age, which gives under-5 too. |
+| Housing status | Ambient | | `housing_status`; PR 33 adds `rent_late_12mo`, `home_problems` | Same | |
+| Transportation (car, transit, none) | Ambient | | `transport`, `transport_barrier`; PR 33 adds `transport_barrier_daily` | Same | |
+| Childcare needs | Ambient | | `help_wanted` = child_care | Partial | A yes via the needs list; no detail (ages, hours). |
+| Disability or accessibility needs | EHR or ambient | | `disability` (PR 29), `child_special_health_needs` | Same | Pending PR 29. |
+| Social needs | EHR screen, updated by ambient | Yes | `hvs_*`, `transport_barrier`, `housing_status`; PR 33 adds `financial_strain`, `rent_late_12mo`, `home_problems` | Same | With PR 33 we cover every Kaiser screener domain. |
+| Food insecurity and dietary restrictions | Ambient | | `hvs_worried_food`, `hvs_food_ran_out`, `diet` | Same | |
+| Priorities, as the patient names them | Ambient | Yes | `help_wanted` | Different granularity | Ours is a pick list, not free text, and not ranked. |
+| Faith-based services: wanted, acceptable or not wanted | Ambient | | `religion` (fit preference) | Partial | Field exists but its values are not defined; theirs has three levels. |
+| Tribal enrollment | EHR or ambient | | — | Missing on ours | Tribal services are link-level only in our database. |
+| Citizenship or immigration status | Ambient, optional | | `immigration_status` | Same | Both default to prefer not to say. |
+| Gender identity | EHR, optional | | — | Missing on ours | We only ask for an LGBTQ+ affirming preference. |
+| Sexuality | Ambient, optional | | — | Missing on ours | Same: `lgbtq_affirming` preference only. |
+| Race and ethnicity | EHR | | — | Missing on ours | By design. PR 29's opt-in `community` question replaces it for matching; nothing is inferred. |
+| Marital status | Ambient | | — | Missing on ours | No current rule uses it. |
+| Chronic conditions | EHR | | `risk_factors`; `disability` = chronic_illness (PR 29) | Partial | Ours covers high blood pressure, diabetes, high-risk pregnancy, depression or anxiety, substance use. |
+| Identity-matched care preferences | Ambient, if raised | | `community` (PR 29), `lgbtq_affirming` | Same | Pending PR 29. Ranking only, never inferred. |
+
 ## Intake form fields
 
 Every field is optional, and almost all accept `declined`. Eligibility fields change which programs a client qualifies for. Ranking fields only change the order of services shown. "PR 29" and "PR 33" mark fields in open pull requests that are not on main yet.
@@ -140,5 +191,7 @@ One row per service location or line: 4,584 rows on main. "% filled" is counted 
 | `community_feedback` | Navigator notes from referrals (synthetic only; real ones stay out of git) | text | 0% |
 
 PR 29 adds no new columns. It adds 42 rows and `attributes.disabilities_served` (which disabilities a site serves, in the source's words).
+
+Team form: "Intake form fields - Form fields" (Meagan and Jess, shared 2026-12-05).
 
 Sources: [`docs/intake-fields.md`](../../docs/intake-fields.md), [`survey_v3.json`](../../evals/persona_experiment/v3/survey_v3.json), [`data/services/lib/taxonomy.py`](../../data/services/lib/taxonomy.py), [PR 29](https://github.com/mantiswriter/eligibility-navigator/pull/29), [PR 33](https://github.com/mantiswriter/eligibility-navigator/pull/33).
