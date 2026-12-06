@@ -332,6 +332,19 @@ class TestAuditOverrides(unittest.TestCase):
                          ("19950 Seventh Ave NE", "Poulsbo", "98370", None, None))
 
 
+    def test_set_org_and_withhold(self):
+        from lib import audit
+        recs = [self.rec("a", org="Jane Doe", name="Sunny Days Early Learning Center")]
+        rep = audit.apply(recs, [
+            {"id": "a", "action": "set_org", "into": "Sunny Days Early Learning Center", "reason": "person's name",
+             "checked_on": "2026-12-06"},
+            {"id": "a", "action": "blank_address", "into": "", "reason": "licensee", "checked_on": "2026-12-06"}])
+        r = recs[0]
+        self.assertEqual(r["org"], "Sunny Days Early Learning Center")
+        self.assertIsNone(r["address"])
+        self.assertEqual(rep["org_renamed"], ["a"])
+
+
 class TestOrgEmail(unittest.TestCase):
     """Round 24: an optional org mailbox; a person's address is never stored."""
 

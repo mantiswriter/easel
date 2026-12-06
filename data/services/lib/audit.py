@@ -10,6 +10,8 @@ blank_address: the street address (and coordinates) is cleared, city and ZIP kep
 set_address: the street address is replaced by `into`, as the organization's own page gives it (coordinates kept);
         `street | city | zip` also changes the town and clears the coordinates, which no longer apply.
 set_phone: the phone is replaced by `into`, as the organization's own page gives it.
+set_org: the organization name is replaced by `into` (round 30): for a list row whose provider is a person's name
+        (a licensee), the program or center is named instead, so no row names a private individual.
 set_url: the row's link becomes `into`, the organization's own page for that site where the address and phone (or
         org email) were confirmed (round 25); attributes.own_page_checked records the date.
 merge:  the row is dropped and its tags, programs, languages, modality and evidence are added to the `into` row,
@@ -60,6 +62,9 @@ def apply(records: list[dict], rows: list[dict] | None = None) -> dict:
         elif act == "set_phone":
             rec["phone"] = o["into"].strip()
             rep.setdefault("phone_fixed", []).append(rid)
+        elif act == "set_org":
+            rec["org"] = o["into"].strip()
+            rep.setdefault("org_renamed", []).append(rid)
         elif act == "set_url":
             # Round 25: the organization's own page for this site, where its address and phone (or org email) were
             # confirmed. source_url (the list the row came from) is kept.

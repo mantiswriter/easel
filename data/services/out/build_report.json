@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T03:20:30+00:00",
- "total_records": 3747,
+ "built_at": "2026-12-06T03:31:19+00:00",
+ "total_records": 3746,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -43,7 +43,7 @@
    "status": "PASS (caveat)",
    "build_status": "ok",
    "normalized": 469,
-   "kept": 469,
+   "kept": 468,
    "errors": 0,
    "warnings": 3
   },
@@ -231,7 +231,7 @@
  },
  "per_tag": {
   "primary_care": 514,
-  "eceap": 469,
+  "eceap": 468,
   "health_center": 443,
   "resource_navigation": 326,
   "parenting_support": 315,
@@ -311,10 +311,10 @@
   "food_benefit": 1
  },
  "field_coverage": {
-  "lat": 1509,
+  "lat": 1502,
   "languages": 180,
   "hours": 1025,
-  "modality": 3635,
+  "modality": 3634,
   "fit_tags": 70,
   "access_mode": 184,
   "cost": 1398,
@@ -535,6 +535,11 @@
     "id": "headstart_locator:126647",
     "name": "Keller Early Head Start",
     "reason": "Not listed on the tribe's own public page (tribal rule, PR 73); removed per the coordinator's round 29 brief, applying Isaac's 2026-12-06 decision on the tribal WIC rows"
+   },
+   {
+    "id": "dcyf_eceap:23444",
+    "name": "Swinomish Tribal ECEAP",
+    "reason": "Not confirmed on the tribe's own public page (tribal rule, PR 73); removed per the coordinator's round 30 brief. swinomish-nsn.gov (read in Chrome) describes a Toddler and Preschool program for members but names no ECEAP, address or phone"
    }
   ],
   "merged": [
@@ -618,7 +623,13 @@
    "nppes_perinatal:1912790700",
    "nppes_perinatal:1073057089",
    "nppes_perinatal:1366923120",
-   "nppes_perinatal:1609392216"
+   "nppes_perinatal:1609392216",
+   "dcyf_eceap:23637",
+   "dcyf_eceap:23711",
+   "dcyf_eceap:23749",
+   "dcyf_eceap:23833",
+   "dcyf_eceap:23836",
+   "dcyf_eceap:24058"
   ],
   "address_fixed": [
    "hrsa_health_centers:BPS-H80-001577",
@@ -650,7 +661,11 @@
    "headstart_locator:124666",
    "headstart_locator:124667",
    "headstart_locator:154759",
-   "headstart_locator:108970"
+   "headstart_locator:108970",
+   "dcyf_eceap:22148",
+   "dcyf_eceap:22830",
+   "dcyf_eceap:22950",
+   "dcyf_eceap:23184"
   ],
   "url_set": [
    "hrsa_health_centers:BPS-H80-033031",
@@ -1570,11 +1585,26 @@
    "cms_rhc:3dcba6859936",
    "cms_rhc:6b59c9b21710",
    "cms_rhc:942c54432b2b",
-   "cms_rhc:0a1c6170d186"
+   "cms_rhc:0a1c6170d186",
+   "dcyf_eceap:22064",
+   "dcyf_eceap:22148",
+   "dcyf_eceap:22830",
+   "dcyf_eceap:22950",
+   "dcyf_eceap:22952",
+   "dcyf_eceap:23184",
+   "dcyf_eceap:23844"
+  ],
+  "org_renamed": [
+   "dcyf_eceap:23637",
+   "dcyf_eceap:23711",
+   "dcyf_eceap:23749",
+   "dcyf_eceap:23833",
+   "dcyf_eceap:23836",
+   "dcyf_eceap:24058"
   ]
  },
  "evidence": {
-  "accepted": 2797,
+  "accepted": 2801,
   "pending_review": 3,
   "rejected": [
    {
@@ -2396,7 +2426,7 @@
    "id_required": 44,
    "languages": 180,
    "populations_served": 68,
-   "eligibility_requirements": 267,
+   "eligibility_requirements": 270,
    "hours": 1025,
    "fit_tags": 70,
    "waitlist_status": 6
