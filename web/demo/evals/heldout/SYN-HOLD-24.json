@@ -1,0 +1,26 @@
+{
+  "id": "SYN-HOLD-24",
+  "label": "Held-out Case 24",
+  "place": "ZIP 99114 (Colville)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Nurse (RN)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (RN): Hi, I'm one of the nurses. Thanks for coming in for your visit. Before you see the provider, I'd like to ask a few questions about how things are going at home. Is that all right? I'll take some notes.\nClient: That's fine.\nStaff (RN): You're thirty-three weeks now. How are you feeling?\nClient: Pretty good. Heavy. Still doing chores, but my husband's taken over the heavy stuff.\nStaff (RN): Tell me about home. Where are you living?\nClient: We have a small cattle ranch up north of Colville. It's way out. Our ZIP is 99114, but we're a good forty minutes from town on gravel.\nStaff (RN): And where are you planning to deliver?\nClient: At the hospital in Spokane. The doctor wants me there because my first birth had some bleeding after. From our place it's about two hours on a good day.\nStaff (RN): And in winter?\nClient: That's what worries me. My due date is mid-January. If it snows, our road can close for a day or two, and the highway gets bad. I'm scared I'll go into labor and we won't make it, or we'll be stuck on the pass.\nStaff (RN): That's a real worry, and I'm glad you're thinking ahead. Has your provider talked about going to stay closer to the hospital before your due date?\nClient: She said it might be smart to be close by the last week or two. But we can't afford a hotel in Spokane for two weeks. And I'd still need gas to get there and back for appointments.\nStaff (RN): Let me get a few things down so I can look for help. How old are you?\nClient: Thirty-eight.\nStaff (RN): What language do you prefer?\nClient: English.\nStaff (RN): The form asks about race and ethnicity. You can skip it.\nClient: White.\nStaff (RN): And what insurance do you have?\nClient: Medicaid. We switched last year when the ranch had a bad year.\nStaff (RN): About how much money comes into the household each month?\nClient: It goes up and down with cattle sales, but if you average it, maybe twenty-six hundred a month.\nStaff (RN): And for work, would you say you're self-employed on the ranch?\nClient: Yes. Self-employed, it's our small ranch. My husband and I both work it.\nStaff (RN): Okay. If you had to say what would help most, in order?\nClient: First is a place to stay near the hospital before the birth. Somewhere cheap or free, for me and my husband, for maybe a week or two before my due date. That's the big one. Then I don't have to worry about the roads.\nStaff (RN): A place to stay near the hospital, first. What's second?\nClient: Second is gas money. Between the appointments, and driving down and back, and then home with the baby, it's a lot. Our truck isn't great on gas and we're already stretched.\nStaff (RN): So first a place to stay close to the hospital before the birth, and second help with gas for the long drives. Is that right?\nClient: That's right.\nStaff (RN): Who will look after the ranch if you're both away?\nClient: My neighbor said he'd feed the cattle. That part's covered.\nStaff (RN): Good. Anything else, like food or heat at the house?\nClient: No, we have a good wood stove and a freezer full of beef. We're fine there.\nStaff (RN): Okay. I'll look for places near the hospital in Spokane that help families stay close before a birth, and for help with gas or travel costs for medical visits. I can't promise what they'll cover, but I'll write down what I find and who to call. I'll also share your winter worry with your provider so you two can make a plan for when to go down.\nClient: Thank you. It helps just to have a plan started.\nStaff (RN): And if you have any signs of labor or bleeding and the roads are bad, call 911 right away. Don't try to wait it out.\nClient: I will.",
+  "expected": {
+    "Zip": "99114",
+    "Age": "38",
+    "Race": "White",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$31k",
+    "Social Needs": "1) A place to stay near the hospital for the birth; 2) Gas money",
+    "Job Status": "Self-employed (small ranch)",
+    "Other": "Very rural, 40 minutes on gravel from town; delivering hospital about 2 hours away in Spokane; due mid-January and worried about winter roads; prior birth had bleeding"
+  },
+  "eval_focus": "A good set finds low-cost or free lodging near the Spokane delivery hospital for the last weeks of pregnancy, plus help with gas or travel costs for long medical trips from a rural area, rather than options only near Colville."
+}

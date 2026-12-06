@@ -1,0 +1,26 @@
+{
+  "id": "SYN-HOLD-19",
+  "label": "Held-out Case 19",
+  "place": "ZIP 98926 (Ellensburg)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Resource Specialist (CRS)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CRS): Hi, thanks for stopping by. I help people find community resources. Is it okay if I ask you some questions and write down a few notes? You can skip anything.\nClient: Sure, that's fine.\nStaff (CRS): Great. What brings you in today?\nClient: I'm pregnant, about twenty-four weeks, and I'm a student at the university here. Things are getting complicated.\nStaff (CRS): Congratulations, and thanks for coming in. Can I start with a few basics? How old are you?\nClient: Twenty-one.\nStaff (CRS): And what's your ZIP code?\nClient: I'm in the dorms, so 98926. Ellensburg.\nStaff (CRS): What language do you prefer?\nClient: English.\nStaff (CRS): Some forms ask about race and ethnicity. Do you want to share that, or skip it?\nClient: I'm Black. You can put that.\nStaff (CRS): Thank you. Do you have health insurance?\nClient: Yeah, I have Medicaid. I signed up when I found out I was pregnant.\nStaff (CRS): Good. Are you working?\nClient: I'm a full-time student and I have a part-time job at the campus library. Like twelve hours a week.\nStaff (CRS): And about how much money do you have coming in each month? A rough number is fine.\nClient: About eight hundred a month from the library job. My financial aid covers tuition and the dorm, but that's not cash I can really use. My parents can't help much.\nStaff (CRS): Okay, thank you. Tell me more about what's getting complicated.\nClient: A couple of things. My meal plan is the cheap one, so I get a certain number of swipes a week and it's not enough now that I'm pregnant. I'm hungry all the time. I end up buying snacks at the store and that eats up my paycheck. Food's been a real issue.\nStaff (CRS): That makes sense. Your body needs more right now.\nClient: Right. And then the bigger, scary thing is housing. I live in a dorm and they don't allow babies. My due date is in the middle of spring quarter. So I need to figure out where I'm going to live with a baby while still being a student. I want to stay enrolled.\nStaff (CRS): So you need a place where you and the baby can live while you finish school.\nClient: Exactly. Some kind of family housing, I guess. I heard there might be apartments for students with kids, but I don't know how any of that works or if there's a waitlist.\nStaff (CRS): Okay. Is anyone else going to be living with you and the baby?\nClient: No. The father isn't really involved. It'll just be me.\nStaff (CRS): Thank you for sharing that. So I'm hearing food and housing. Is one of those more urgent for you, or are they both on your mind?\nClient: Honestly they're both on my mind. I'm hungry right now, but the housing thing is coming fast. I can't really say one's more important.\nStaff (CRS): That's fair. I'll keep both in mind together. Are you getting to your prenatal appointments okay?\nClient: Yeah, the clinic is walkable from campus. That's fine.\nStaff (CRS): Good. How are you feeling otherwise, emotionally?\nClient: Stressed, but okay. I have a couple of friends who've been great. My mom calls me every day.\nStaff (CRS): It's good you have people. Have you talked with anyone at the school about being pregnant?\nClient: Just my advisor. She was nice about it. She said I could maybe take fewer credits in spring. I haven't decided.\nStaff (CRS): That sounds like a good conversation to keep having. Is there anything else you need, like baby things, rides, or help with bills?\nClient: Not right now. I'll probably need baby stuff eventually, but I can't even think about that until I know where I'm living.\nStaff (CRS): That makes sense. Here's what I'll do. I'll look for places that might be able to help with food now, and with family housing for students. I can't promise what's available or what you'll qualify for, but I'll pull together some options.\nClient: Okay. That would help a lot.\nStaff (CRS): What's the best way to get those to you?\nClient: Email is easiest. I check my school email all day.\nStaff (CRS): I'll send them there. And if you run out of food before then, let us know, okay?\nClient: I will. Thank you.",
+  "expected": {
+    "Zip": "98926",
+    "Age": "21",
+    "Race": "Black",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$10k",
+    "Social Needs": "No order stated: food; family housing as a college student",
+    "Job Status": "Student (college), part-time job",
+    "Other": "24 weeks pregnant; full-time university student living in a dorm that does not allow babies; due mid spring term; will be a single parent; meal plan not enough; wants to stay enrolled"
+  },
+  "eval_focus": "A good set covers food help available now near Ellensburg and housing where a student can live with a baby while staying enrolled, such as family housing for students or affordable family rentals. Neither need should be dropped, since the client did not rank them."
+}
