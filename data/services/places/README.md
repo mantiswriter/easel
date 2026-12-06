@@ -22,6 +22,10 @@ python3 data/services/places/match_places.py prune               # after a rebui
 python3 -m unittest discover -s data/services/places/tests       # no network
 ```
 
+Add `--radius-mi 10` to any command to cover sites within 10 miles of each ZIP's center, the area the ZIP-focus
+rounds use (DECISIONS.md, round 10). ZIP centers and site points come from `geo/area_centroids.json` exactly as in
+`recommend.py`; a site placed only by its county is left out of a radius. In the focus ZIPs that is 726 sites.
+
 `match` skips rows already in the table; add `--refresh` to redo them (a person's `confirmed` and `rejected` answers
 are always kept), or `--zips 98118,98003` for others. It saves every 10 lookups and again if Google or the network
 fails partway, so paid lookups are never lost; `review` saves after each answer.
@@ -41,8 +45,17 @@ The cloud sandbox can't reach Google, so run these on a laptop.
 | `status` | `auto`, `needs_review`, `confirmed`, `rejected` or `no_match` |
 | `matched_on`, `reviewed_by`, `review_note` | When it was matched, who checked it, and why |
 
-A match is `auto` only when Google's pin is within 150 m of ours, the names overlap at least half, and no
-other row matched the same place. Everything else is `needs_review` until a person runs `review`.
+Each lookup is sorted by the reviewer's rule (Meagan, 2026-12-05). Google's place is "at our address" when its
+street number, street name and ZIP (city if we have no ZIP) equal ours, or its pin is within 150 m of our point.
+Suite numbers are ignored; a direction (N, S...) must agree when both give one. Google's address is compared in
+memory and never written to disk.
+
+| | Names agree (overlap at least half) | Names differ |
+|---|---|---|
+| **At our address** | `auto` | `needs_review`, with the note "names differ; same address as Google" |
+| **Elsewhere** | `needs_review` | `no_match`, place ID not kept |
+
+A Google place that two of our rows share always goes to `needs_review`, whatever the table says.
 **Only `auto` and `confirmed` rows are shown to navigators or counted in the writeup's coverage figure.**
 
 Shared places matter: a WIC office inside a health center, or two programs at one address, land on the same
