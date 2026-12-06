@@ -453,7 +453,7 @@ P = [
     # Optional community question (ranking only): picks run for the chosen community should surface.
     dict(id="EDGE-101", why="Rainier Valley (King), Amharic, chose Ethiopian community: food and parenting",
          row=dict(pregnancy_status="pregnant", due_date="2027-03-20", age="29", children_ages="4", county="King", zip="98118", immigration_status="lpr_under_5yr", employment="part_time", household_income_monthly="1900", insurance="medicaid", housing_status="stable", language="Amharic", community="ethiopian", help_wanted="food;pregnancy_and_parenting_support", transport="public_transit"),
-         expect=dict(cover=["food", "pregnancy_and_parenting_support"], community=["ethiopian"])),
+         expect=dict(cover=["food", "pregnancy_and_parenting_support"], community=["ethiopian"], known_gap=["community:ethiopian"])),  # round 22: Ethiopian Community in Seattle offers neither food nor parenting help (its own programs page); a community pick only came in when it was the only health-coverage helper nearby
     dict(id="EDGE-102", why="Beacon Hill (King), chose Black community, postpartum: emotional and parenting support",
          row=dict(pregnancy_status="postpartum", birth_date="2026-10-28", age="27", children_ages="0", county="King", zip="98144", employment="full_time", household_income_monthly="3600", insurance="medicaid", housing_status="stable", community="black", help_wanted="emotional_support;pregnancy_and_parenting_support", transport="car"),
          expect=dict(cover=["emotional_support", "pregnancy_and_parenting_support"], community=["black"])),
@@ -1059,4 +1059,16 @@ P = [
     dict(id="EDGE-299", why="Toppenish 98948, postpartum, wants birth control at a clinic in town",
          row=dict(pregnancy_status="postpartum", birth_date="2026-09-15", children_ages="0;2", age="25", employment="part_time", household_income_monthly="2000", insurance="medicaid", housing_status="stable", county="Yakima", zip="98948", help_wanted="family_planning", transport="walk"),
          expect=dict(direct=["family_planning"])),
+    dict(id="EDGE-300", why="Toppenish 98948, postpartum, substance use in pregnancy, wants food; naloxone stays a second option",
+         row=dict(pregnancy_status="postpartum", birth_date="2026-10-20", children_ages="0", age="27", employment="not_working", household_income_monthly="600", insurance="medicaid", risk_factors="substance_use", housing_status="stable", county="Yakima", zip="98948", help_wanted="food", transport="car"),
+         expect=dict(cover=["food"])),
+    dict(id="EDGE-301", why="Federal Way 98003, pregnancy loss at 20 weeks: emotional support",
+         row=dict(pregnancy_status="pregnancy_ended_no_birth", children_ages="2", age="31", employment="full_time", household_income_monthly="4200", insurance="private", housing_status="stable", county="King", zip="98003", help_wanted="emotional_support", transport="car"),
+         expect=dict(cover=["emotional_support"], any_tag=["pregnancy_loss_support", "perinatal_mental_health", "peer_support"])),
+    dict(id="EDGE-302", why="Rainier Valley 98118, 17 and pregnant, still in high school: parenting support",
+         row=dict(pregnancy_status="pregnant", due_date="2027-04-01", age="17", minor_lives_with_parents="TRUE", employment="student", household_income_monthly="0", insurance="medicaid", housing_status="stable", county="King", zip="98118", help_wanted="pregnancy_and_parenting_support", transport="bus"),
+         expect=dict(cover=["pregnancy_and_parenting_support"])),
+    dict(id="EDGE-303", why="Rainier Valley 98118, newborn, no safe place for baby to sleep",
+         row=dict(pregnancy_status="postpartum", birth_date="2026-11-20", children_ages="0", age="23", employment="not_working", household_income_monthly="1100", insurance="medicaid", housing_status="doubled_up", county="King", zip="98118", help_wanted="baby_supplies", transport="bus"),
+         expect=dict(cover=["baby_supplies"])),
 ]

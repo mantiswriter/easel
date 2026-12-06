@@ -108,6 +108,9 @@ SERVICE_TAGS = {
     "recovery_support": "Recovery mutual aid helplines and meeting finders (AA, NA, SMART Recovery), offered only when substance use is mentioned",
     "tenant_rights": "Free legal help and eviction prevention for renters (eviction defense, repairs, deposits, back-rent help)",
     "rides_general": "Rides for work, shopping and daily needs (not only medical): dial-a-ride, volunteer drivers, community vans",
+    # round 22
+    "naloxone": "Free naloxone (Narcan) to reverse an opioid overdose, from the DOH Naloxone Finder; offered only when substance use is mentioned",
+    "gender_affirming_care": "Gender-affirming hormone therapy (estrogen, testosterone, blockers), only where the organization's own page says it prescribes it",
     # misc
     "statewide": "Serves the whole state (phone/online)",
 }
