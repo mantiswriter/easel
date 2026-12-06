@@ -292,6 +292,37 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class TestAuditOverrides(unittest.TestCase):
+    """Rounds 24-25: fixes from the audit are applied at build time from curated/audit_overrides.csv."""
+
+    def rec(self, rid, **kw):
+        r = {"id": rid, "name": rid, "address": "1 Main St", "lat": 1.0, "lon": 2.0, "phone": "(206) 555-0100",
+             "url": "https://state.example/list", "attributes": {}, "programs": [], "evidence": {}}
+        for f in ("service_tags", "languages", "modality", "fit_tags", "culturally_specific_for", "populations_served",
+                  "service_area"):
+            r[f] = []
+        r.update(kw)
+        return r
+
+    def test_actions(self):
+        from lib import audit
+        recs = [self.rec("a"), self.rec("b", service_tags=["wic"]), self.rec("c"), self.rec("d"), self.rec("e")]
+        rep = audit.apply(recs, [
+            {"id": "a", "action": "remove", "into": "", "reason": "closed", "checked_on": "2026-12-06"},
+            {"id": "b", "action": "merge", "into": "c", "reason": "same site", "checked_on": "2026-12-06"},
+            {"id": "d", "action": "set_url", "into": "https://org.example/locations/d", "reason": "own page",
+             "checked_on": "2026-12-06"},
+            {"id": "e", "action": "blank_address", "into": "", "reason": "looks like a home", "checked_on": "2026-12-06"},
+            {"id": "zz", "action": "remove", "into": "", "reason": "gone", "checked_on": "2026-12-06"}])
+        by = {r["id"]: r for r in recs}
+        self.assertEqual(sorted(by), ["c", "d", "e"])
+        self.assertEqual(by["c"]["service_tags"], ["wic"])
+        self.assertEqual(by["d"]["url"], "https://org.example/locations/d")
+        self.assertEqual(by["d"]["attributes"]["own_page_checked"], "2026-12-06")
+        self.assertIsNone(by["e"]["address"])
+        self.assertEqual(rep["missing"], ["zz"])
+
+
 class TestOrgEmail(unittest.TestCase):
     """Round 24: an optional org mailbox; a person's address is never stored."""
 

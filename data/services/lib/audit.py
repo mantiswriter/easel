@@ -9,6 +9,8 @@ blank_address: the street address (and coordinates) is cleared, city and ZIP kep
         looks like a private home (an apartment or unit with no suite), so we never publish where a person lives.
 set_address: the street address is replaced by `into`, as the organization's own page gives it (coordinates kept).
 set_phone: the phone is replaced by `into`, as the organization's own page gives it.
+set_url: the row's link becomes `into`, the organization's own page for that site where the address and phone (or
+        org email) were confirmed (round 25); attributes.own_page_checked records the date.
 merge:  the row is dropped and its tags, programs, languages, modality and evidence are added to the `into` row,
         whose attributes list the merged ids. Only for the same service at the same site; distinct services at one
         site stay separate rows (the recommender already shows one place once).
@@ -53,6 +55,12 @@ def apply(records: list[dict], rows: list[dict] | None = None) -> dict:
         elif act == "set_phone":
             rec["phone"] = o["into"].strip()
             rep.setdefault("phone_fixed", []).append(rid)
+        elif act == "set_url":
+            # Round 25: the organization's own page for this site, where its address and phone (or org email) were
+            # confirmed. source_url (the list the row came from) is kept.
+            rec["url"] = o["into"].strip()
+            rec["attributes"]["own_page_checked"] = o.get("checked_on") or None
+            rep.setdefault("url_set", []).append(rid)
         elif act == "merge":
             tgt = by_id.get(o["into"].strip())
             if tgt is None or tgt is rec:

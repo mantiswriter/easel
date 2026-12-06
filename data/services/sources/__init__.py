@@ -103,8 +103,10 @@ REJECTED = [
                "banks but runs none, and searches found only directories and 211 entries. Share Vancouver (meals and shelter, not "
                "a pantry) skipped. Nourish Pierce County hours are only in a PDF/script, so hours left blank. Marysville hours "
                "are in a column layout that does not read reliably, so left blank. Yakima County's list: Northwest Harvest "
-               "(terms forbid automated collection), McKinley Indian Mission and Yakama Nation (tribal: add only from the tribe's own page) and veterans-, "
-               "student- and 60+-only programs not added. Head Start / ECEAP hours: none filled; grantee pages (EOCF, Spokane "
+               "(terms forbid automated collection), Yakama Nation (tribal: add only from the tribe's own page) and veterans-, "
+               "student- and 60+-only programs not added. (Corrected round 25: McKinley Indian Mission was wrongly listed here as "
+               "tribal; it is a Presbyterian mission, not a tribal program, and its pantry was added as a row in round 23 from the "
+               "Yakima County food bank list.) Head Start / ECEAP hours: none filled; grantee pages (EOCF, Spokane "
                "Public Schools, Inspire Development Centers) give no per-site hours; the hours found online were on directories, "
                "211 and ccwa.doh.wa.gov (same record ids as WA 211), which are not used."},
     {"name": "Emerald City guide orgs added without a stated sector", "url": "https://ths-wa.org/substance-use-treatment/pregnant-parenting-program/",
