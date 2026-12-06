@@ -2,7 +2,7 @@
 # Deploy the demo to Vercel (team vk-0d0f, project easle-demo; live at https://easel-wa.vercel.app) from this checkout.
 #   bash web/demo/deploy_vercel.sh
 # Copies only what the demo reads into web/demo/.vercel-bundle/ (synthetic samples, the services database, the
-# recommender, the rules engine; no benchmark or Unite Us files), then deploys that folder to production.
+# recommender, the rules engine; no benchmark, eval runs or Unite Us files), then deploys that folder to production.
 # Keys and DEMO_PASSWORD live in the Vercel project's Environment Variables, never in this repo.
 set -euo pipefail
 ROOT="${ROOT:-$(cd "$(dirname "$0")/../.." && pwd)}"
@@ -10,7 +10,7 @@ OUT="$ROOT/web/demo/.vercel-bundle"
 mkdir -p "$OUT"
 find "$OUT" -mindepth 1 -maxdepth 1 ! -name .vercel -exec rm -rf {} +
 mkdir -p "$OUT/api" "$OUT/web" "$OUT/data/services/out" "$OUT/data/services/places/out" "$OUT/evals/persona_experiment"
-rsync -a --exclude .vercel-bundle --exclude tests --exclude __pycache__ --exclude 'essel-*' "$ROOT/web/demo" "$OUT/web/"
+rsync -a --exclude .vercel-bundle --exclude tests --exclude __pycache__ --exclude 'essel-*' --exclude /demo/evals --exclude /demo/handouts "$ROOT/web/demo" "$OUT/web/"
 cp "$ROOT"/data/services/*.py "$OUT/data/services/"
 rsync -a --exclude __pycache__ "$ROOT/data/services/lib" "$OUT/data/services/"
 cp "$ROOT/data/services/out/services.json" "$OUT/data/services/out/"
