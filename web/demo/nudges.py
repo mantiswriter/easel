@@ -9,7 +9,6 @@ answer and never triggers one. Each nudge carries:
 """
 from __future__ import annotations
 
-import datetime as dt
 import re
 
 import pipeline as P
@@ -18,27 +17,15 @@ E = P.E  # the run 3 rules engine, for FIELD_MAP
 
 # Order matters: this is the order the card shows them in.
 KEY_QUESTIONS = [
-    {"key": "priorities", "title": "Her priorities", "fields": ["help_wanted"], "section": "asked",
+    {"key": "priorities", "title": "Client's priorities", "fields": ["help_wanted"], "section": "asked",
      "question": "What would help you most right now?",
-     "why": "Her answer picks the top 3 next steps and places.",
+     "why": "The client's answer picks the top 3 next steps and places.",
      "words": ["help with", "help me", "would like", "want", "need", "looking for", "worried about"]},
-    {"key": "current_help", "title": "Help she gets now", "fields": ["current_benefits"], "section": "coverage",
+    {"key": "current_help", "title": "Help the client gets now", "fields": ["current_benefits"], "section": "coverage",
      "question": "Do you get Apple Health, Basic Food (EBT), WIC or cash help now?",
-     "why": "So we don't send her to apply for help she already has.",
+     "why": "So we don't send the client to apply for help they already have.",
      "words": ["WIC", "EBT", "food stamps", "Basic Food", "Apple Health", "Medicaid", "SNAP", "TANF", "SSI",
                "Section 8", "benefits", "assistance"]},
-    {"key": "social_needs", "title": "Home, food and rides",
-     "fields": ["housing_status", "hvs_worried_food", "hvs_food_ran_out", "transport"], "section": "home",
-     "question": {"housing_status": "Where are you staying now?",
-                  "hvs_worried_food": "In the last year, did you worry food would run out?",
-                  "hvs_food_ran_out": "Did food run out before you had money to buy more?",
-                  "transport": "How do you get to your visits?"},
-     "why": "Shows needs she may not ask for, like food, a safe place to live, or rides.",
-     "words": {"housing_status": ["rent", "landlord", "apartment", "lives with", "live with", "staying", "shelter",
-                                  "evict", "couch", "mortgage"],
-               "hvs_worried_food": ["food", "groceries", "hungry", "eat", "meals"],
-               "hvs_food_ran_out": ["food", "groceries", "hungry", "eat", "meals"],
-               "transport": ["bus", "car", "ride", "rides", "drive", "transit", "train"]}},
     {"key": "job", "title": "Work or school", "fields": ["employment"], "section": "work",
      "question": "Do you work or go to school now?",
      "why": "Work and school change which programs fit.",
@@ -48,9 +35,6 @@ KEY_QUESTIONS = [
      "why": "Most programs have an income limit.",
      "words": ["a month", "per month", "an hour", "paycheck", "income", "money", "makes", "earn", "paid", "$"]},
 ]
-# Short names for the parts of a group, shown as "Not asked yet: ..."
-PART = {"housing_status": "where she stays", "hvs_worried_food": "worry about food",
-        "hvs_food_ran_out": "food running out", "transport": "rides"}
 KEY_FIELDS = [f for k in KEY_QUESTIONS for f in k["fields"]]
 _SPEAKER = re.compile(r"^[A-Z][A-Za-z]{0,11}:\s*")
 _SENT = re.compile(r"[^.!?\n]+[.!?]*")
@@ -117,7 +101,6 @@ def gaps(fields: dict, transcript: str, plan: dict) -> list:
                     if any(f in empty for m in p.get("missing", []) for f in E.FIELD_MAP.get(m, [m])))
         out.append({"key": k["key"], "title": k["title"], "fields": empty, "section": k["section"],
                     "question": _pick(k["question"], empty), "why": k["why"],
-                    "parts": [PART[f] for f in empty if f in PART] if len(k["fields"]) > 1 else [],
                     "programs": progs, "quote": find_quote(transcript, _words(k, empty))})
     return out
 
@@ -126,16 +109,15 @@ def covered(fields: dict) -> int:
     return sum(1 for k in KEY_QUESTIONS if not any(is_empty(fields.get(f)) for f in k["fields"]))
 
 
-def follow_up_tasks(plan: dict, ask_later: list, visit_date: str, fields: dict | None = None) -> list:
-    """'Ask at follow-up' nudges become dated tasks on the first follow-up date the engine already set."""
+def saved_questions(ask_later: list, fields: dict, ranked: list) -> list:
+    """Questions the navigator saved for follow-up go first, then the ranked ones not already covered."""
     by_key = {k["key"]: k for k in KEY_QUESTIONS}
-    dates = sorted(f["date"] for f in plan.get("follow_ups", []) if f.get("kind") == "program")
-    day = dates[0] if dates else (dt.date.fromisoformat(visit_date) + dt.timedelta(days=7)).isoformat()
-    out = []
-    for k in ask_later:
-        if k not in by_key:
+    out, seen = [], set()
+    for key in ask_later:
+        if key not in by_key:
             continue
-        q = by_key[k]
-        empty = [f for f in q["fields"] if fields is None or is_empty(fields.get(f))] or q["fields"]
-        out.append({"date": day, "what": f"Ask: {_pick(q['question'], empty)}", "kind": "ask"})
-    return out
+        q = by_key[key]
+        empty = [f for f in q["fields"] if is_empty(fields.get(f))] or q["fields"]
+        out.append({"fields": empty, "plain": q["title"], "question": _pick(q["question"], empty), "programs": [], "saved": True})
+        seen.update(empty)
+    return out + [q for q in ranked if not seen.intersection(q["fields"])]

@@ -3,46 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Perinatal benefits navigator: visit to plan</title>
+<title>Easle · Perinatal benefits navigator</title>
+<link rel="icon" type="image/svg+xml" href="/brand/easle-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <style>
 /* Design language: calm, warm, clinical. Two weights (400/600), 4px spacing base, flat surfaces. */
-:root{--bg:#FCFAF8;--card:#fff;--ink:#28030F;--on-ink:#F9F4F1;--mute:#6B5A5E;--line:#EADDD3;--soft:#F0DFD1;--attn:#FBF582;
---ok:#1F7A4D;--ok-bg:#E7F3EC;--later:#8A5A00;--later-bg:#FBF1DC;
---sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:"Instrument Serif",Georgia,"Times New Roman",serif}
+:root{--bg:#F5F7FC;--card:#fff;--ink:#14213D;--on-ink:#fff;--accent:#235AC8;--on-accent:#fff;--mute:#5A6478;--line:#E1E6F0;--soft:#EAF0FB;--attn:#D6E4FD;
+--ok:#1F7A4D;--ok-bg:#E7F3EC;--later:#3B4CB8;--later-bg:#E9ECFB;
+--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box}
 body{margin:0;font:400 15.5px/1.6 var(--sans);background:var(--bg);color:var(--ink)}
 b,strong,th,h2,h3{font-weight:600}
-a{color:var(--ink);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:12px}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:12px}
 .hidden{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .mute{color:var(--mute)}.small{font-size:14px}
 
-header{padding:28px 24px 12px;max-width:1320px;margin:0 auto;display:flex;align-items:baseline;gap:12px 16px;flex-wrap:wrap}
-header h1{font:400 38px/1.1 var(--serif);margin:0 16px 0 0;letter-spacing:-.01em}
+header{padding:24px 24px 12px;max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px;margin-right:16px}
+.brand .logo{display:block;height:38px;width:auto}
+#s1 .row label{max-width:100%}#sample{max-width:100%;min-width:0;text-overflow:ellipsis}
+.brand h1{font:600 22px/1.2 var(--sans);margin:0;padding-left:14px;border-left:1px solid var(--line);color:var(--ink);letter-spacing:-.01em}
 .chip{display:inline-flex;align-items:center;font-size:13px;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--ink);white-space:nowrap}
 .pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:3px 12px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
 .pill.ok{background:var(--ok-bg);color:var(--ok)}
 .pill.plan{border-color:var(--ink);color:var(--ink);background:transparent}
-.pill.attn{background:var(--attn);color:var(--ink)}
+.pill.attn{background:#E4E4E7;color:var(--ink)}
 .pill.mutep{background:var(--soft);color:var(--mute);font-weight:400}
 
-nav.steps{display:flex;gap:8px;padding:8px 24px 16px;max-width:1320px;margin:0 auto;flex-wrap:wrap}
-nav.steps button{min-height:44px;border:1px solid var(--line);background:var(--card);padding:8px 16px;border-radius:999px;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
-nav.steps button.on{background:var(--ink);border-color:var(--ink);color:var(--on-ink);font-weight:600}
-nav.steps button:disabled{color:var(--mute);background:transparent;cursor:default}
+/* Step navigation: icon stepper (Lucide icons, ISC license) */
+nav.steps{max-width:1320px;margin:0 auto;padding:8px 24px 20px}
+nav.steps ol{list-style:none;margin:0 auto;padding:20px 16px 16px;display:flex;background:var(--card);border:1px solid var(--line);border-radius:20px}
+nav.steps li{flex:1 1 0;position:relative;display:flex;justify-content:center;min-width:0}
+nav.steps li+li::before{content:"";position:absolute;top:21px;left:calc(-50% + 30px);right:calc(50% + 30px);height:2px;border-radius:2px;background:var(--line)}
+nav.steps li.past::before{background:var(--accent)}
+nav.steps button{display:flex;flex-direction:column;align-items:center;gap:8px;min-height:44px;border:0;background:none;padding:0 4px;color:var(--ink);font:inherit;font-size:14px;line-height:1.3;text-align:center;cursor:pointer}
+nav.steps .sic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--line);background:var(--card);color:var(--mute)}
+nav.steps .sic .ic{width:20px;height:20px}
+nav.steps button:not(:disabled) .sic{color:var(--ink)}
+nav.steps li.past .sic{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+nav.steps li.past .slab{color:var(--accent)}
+nav.steps button.on .sic{box-shadow:0 0 0 4px var(--card),0 0 0 6px var(--accent)}
+nav.steps button.on .slab{font-weight:600}
+nav.steps button:disabled{color:var(--mute);cursor:default}
+nav.steps button:not(:disabled):not(.on):hover .slab{text-decoration:underline;text-underline-offset:3px}
+nav.steps button:focus-visible{outline:none}
+nav.steps button:focus-visible .sic{outline:3px solid var(--accent);outline-offset:6px}
+@media (max-width:640px){nav.steps{padding:4px 12px 16px}nav.steps ol{padding:16px 4px 12px}nav.steps button{font-size:12px}nav.steps .sic{width:38px;height:38px}nav.steps li+li::before{top:18px;left:calc(-50% + 24px);right:calc(50% + 24px)}}
 main{max-width:1320px;margin:0 auto;padding:4px 24px 80px}
 
 .card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;margin-bottom:20px}
-h2{font:400 28px/1.2 var(--serif);margin:0 0 8px}
+h2{font:600 24px/1.25 var(--sans);letter-spacing:-.01em;margin:0 0 8px}
 h3{font-size:16px;margin:0 0 8px}
 .row{display:flex;gap:20px;flex-wrap:wrap}.grow{flex:1;min-width:300px}
 .lead{color:var(--mute);margin:0 0 16px;max-width:72ch}
 
-button{font:inherit;color:inherit}
-.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 20px;border-radius:18px;font-weight:600;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:var(--on-ink);text-decoration:none}
+button,input{font:inherit;color:inherit}
+.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 20px;border-radius:18px;font-weight:600;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:var(--on-accent);text-decoration:none}
 .btn:disabled{opacity:.45;cursor:not-allowed}
 .btn.sec{background:var(--card);color:var(--ink);border-color:var(--line);border-radius:999px;font-weight:400}
 .btn.sec:hover{border-color:var(--mute)}
@@ -52,15 +74,39 @@ button{font:inherit;color:inherit}
 
 label{cursor:pointer}
 select,input[type=text],input[type=date],input[type=number]{font:inherit;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);max-width:100%}
-textarea{width:100%;min-height:380px;font:14px/1.6 ui-monospace,Menlo,monospace;border:1px solid var(--line);border-radius:16px;padding:14px;background:#fff;color:var(--ink)}
+textarea{width:100%;min-height:380px;font:15px/1.6 var(--sans);border:1px solid var(--line);border-radius:16px;padding:14px;background:#fff;color:var(--ink)}
 .check{display:inline-flex;align-items:center;gap:8px;min-height:44px}
-input[type=checkbox]{width:20px;height:20px;flex-shrink:0;accent-color:var(--ink)}
+input[type=checkbox]{width:20px;height:20px;flex-shrink:0;accent-color:var(--accent)}
 .err{background:#FDECEA;color:#8A1C1C;padding:10px 14px;border-radius:12px;margin-top:12px;display:none}
 
 /* Step 2 layout */
-.confirm{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:start}
-.side{position:sticky;top:12px}
-@media (max-width:1000px){.confirm{grid-template-columns:1fr}.side{position:static}}
+.confirm{min-width:0}
+/* Transcript and visit summary: a side drawer, opened on request */
+dialog.drawer{margin:12px 12px 12px auto;height:calc(100% - 24px);max-height:calc(100% - 24px);width:min(560px,calc(100% - 24px));max-width:calc(100% - 24px);border:1px solid var(--line);border-radius:22px;padding:0;background:var(--card);color:var(--ink);box-shadow:0 12px 40px rgba(20,33,61,.16);overflow:hidden}
+dialog.drawer[open]{display:flex;flex-direction:column}
+dialog.drawer::backdrop{background:rgba(20,33,61,.4)}
+.dhead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 16px 16px 24px;border-bottom:1px solid var(--line)}
+.dhead h2{font:600 20px/1.25 var(--sans);margin:0}
+.dhead .meta{display:block;font-size:13px;color:var(--mute);margin-top:2px}
+.dhead .dact2{display:flex;align-items:center;gap:8px}
+.dhead .sep{width:1px;height:24px;background:var(--line)}
+.dtabs{padding:16px 24px 0}
+.dtabs .tabs{margin-bottom:0}
+.dclose{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:999px;background:none;color:var(--mute);cursor:pointer}
+.dclose:hover{background:var(--soft);color:var(--ink)}
+.dclose:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.dbody{flex:1;min-height:0;display:flex;flex-direction:column;padding:16px 24px 24px}
+.dbody .panel{flex:1;min-height:0;max-height:none}
+.vrec{display:inline-flex;align-items:center;gap:8px}
+@media (prefers-reduced-motion:no-preference){dialog.drawer[open]{animation:dIn .22s ease-out}@keyframes dIn{from{transform:translateX(24px);opacity:0}}}
+@media (max-width:640px){dialog.drawer{margin:0;border:0;border-radius:0;width:100%;max-width:100%;height:100%;max-height:100%}}
+/* Transcript as speaker turns */
+.turns{list-style:none;margin:0;padding:0}
+.turn{padding:12px 0;border-top:1px dashed var(--line)}
+.turn:first-child{border-top:0;padding-top:4px}
+.turn .who{display:block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.turn.client .who{color:var(--accent)}
+.turn .said{white-space:pre-wrap}
 
 /* Nudge card */
 .nudge{padding:0;overflow:hidden}
@@ -73,9 +119,6 @@ input[type=checkbox]{width:20px;height:20px;flex-shrink:0;accent-color:var(--ink
 .nlist>li:first-child{border-top:0}
 .ntitle{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:8px}
 .ntitle b{font-size:16px}
-.nquote{display:block;width:100%;text-align:left;margin:0 0 8px;padding:10px 14px;border-left:3px solid var(--soft);background:var(--bg);border-radius:0 12px 12px 0;font-style:italic;border-top:0;border-right:0;border-bottom:0;cursor:pointer;min-height:44px}
-.nquote:hover{border-left-color:var(--ink)}
-.nnone{margin:0 0 8px;color:var(--mute);font-size:14px}
 .nask{margin:0 0 2px}.nwhy{margin:0 0 12px;color:var(--mute);font-size:14px}
 .nact{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .nlist>li.folded{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:12px 0;color:var(--mute)}
@@ -85,20 +128,47 @@ input[type=checkbox]{width:20px;height:20px;flex-shrink:0;accent-color:var(--ink
 table{border-collapse:collapse;width:100%}
 td,th{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
 th{font-size:13px;color:var(--mute)}
-tr.flag{background:#FEFCE0}
+tr.flag{background:#F4F4F5}
 tr.sel{outline:2px solid var(--ink);outline-offset:-2px}
 tr.flash{animation:flash 1.6s ease-out}
 @keyframes flash{from{background:var(--attn)}to{background:transparent}}
 .quote{display:block;text-align:left;background:none;border:0;padding:4px 0;font-size:14px;color:var(--mute);font-style:italic;cursor:pointer;min-height:44px}
 .quote:hover{color:var(--ink)}
+.qtxt{display:-webkit-box;-webkit-line-clamp:3;line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}  /* long quotes: 3 lines here, full text in the transcript */
 .multi{display:flex;flex-wrap:wrap;gap:6px}
 .multi label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:#fff}
 .multi label:has(input:checked){background:var(--soft);border-color:var(--soft)}
+/* Dropdown checklist (long multi-choice fields) */
+.dd{position:relative;max-width:360px}
+.dd summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer}
+.dd summary::-webkit-details-marker{display:none}
+.dd summary:hover{border-color:var(--mute)}
+.rank{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-width:460px}
+.rank li{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 6px 4px 10px;min-height:44px}
+.rank li:first-child{border-color:var(--accent)}
+.rnk{width:24px;height:24px;border-radius:50%;background:var(--soft);color:var(--accent);font-weight:600;font-size:13px;display:grid;place-items:center;flex-shrink:0}
+.rank li:first-child .rnk{background:var(--accent);color:var(--on-accent)}
+.rlab{flex:1;min-width:0}
+.rbtn{width:36px;height:36px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.rbtn:disabled{opacity:.35;cursor:default}
+.rbtn:not(:disabled):hover{border-color:var(--accent);color:var(--accent)}
+.dd[open] summary{border-color:var(--accent)}
+.ddv{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ddc{width:8px;height:8px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg) translateY(-2px);flex-shrink:0}
+.dd[open] .ddc{transform:rotate(-135deg) translateY(-2px)}
+.ddp{position:absolute;z-index:20;left:0;right:0;min-width:260px;margin-top:6px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px rgba(20,33,61,.12);padding:8px}
+.ddf{width:100%;font:inherit;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:6px}
+.ddl{max-height:280px;overflow:auto}
+.ddl label{display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 8px;border-radius:10px;font-size:14px}
+.ddl label:hover{background:var(--bg)}
+.ddl label:has(input:checked){background:var(--soft)}
+.ddfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 4px 2px;border-top:1px solid var(--line);margin-top:6px}
+@media (max-width:640px){.dd{max-width:none}.ddp{position:static;box-shadow:none}}
 .declined{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 /* Confirm-all modal */
 dialog.modal{border:1px solid var(--line);border-radius:22px;padding:24px;width:min(560px,calc(100% - 32px));max-height:calc(100% - 32px);background:var(--card);color:var(--ink)}
-dialog.modal::backdrop{background:rgba(40,3,15,.4)}
-dialog.modal h2{font:400 28px/1.15 var(--serif);margin:0 0 8px}
+dialog.modal::backdrop{background:rgba(20,33,61,.4)}
+dialog.modal h2{font:600 24px/1.25 var(--sans);margin:0 0 8px}
 dialog.modal p{margin:0 0 12px;color:var(--mute);font-size:15px}
 .dlist{list-style:none;margin:0 0 20px;padding:0;max-height:46vh;overflow:auto;border-top:1px solid var(--line)}
 .dlist li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
@@ -107,23 +177,22 @@ dialog.modal p{margin:0 0 12px;color:var(--mute);font-size:15px}
 .dact{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
 @media (max-width:640px){
   #ftab thead{display:none}
-  #ftab tr,#ftab td{display:block;border:0}
+  #ftab,#ftab tbody,#ftab tr,#ftab td{display:block;border:0;width:100%;min-width:0}
   #ftab tr{border-bottom:1px solid var(--line);padding:8px 0}
   #ftab td{padding:4px 0}
   .card{padding:18px;border-radius:20px}
   .nudge{padding:0}.nudge-head{padding:14px 18px}.nlist{padding:0 18px}
-  header h1{font-size:32px}
+  .brand h1{font-size:18px}.brand .logo{height:32px}
 }
 
 /* Tabs + transcript + summary */
 .tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
 .tabs [role=tab]{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer}
-.tabs [role=tab][aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--on-ink);font-weight:600}
+.tabs [role=tab][aria-selected=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
 .panel{max-height:72vh;overflow:auto}
-@media (max-width:1000px){.panel{max-height:none}}
-.transcript{font:14px/1.7 ui-monospace,Menlo,monospace;white-space:pre-wrap}
+.transcript{font:15px/1.6 var(--sans)}
 .transcript mark{background:var(--attn);color:var(--ink);border-radius:3px;padding:1px 0}
-.transcript .q{background:#F7EEE6;border-bottom:1px dotted var(--mute)}
+.transcript .q{background:#EEF3FD;border-bottom:1px dotted var(--mute)}
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
 .toolbar .end{margin-left:auto}
 .note h3{font-size:16px;margin:18px 0 4px}
@@ -157,30 +226,171 @@ dialog.modal p{margin:0 0 12px;color:var(--mute);font-size:15px}
 .steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media (max-width:1000px){.steps3{grid-template-columns:1fr}}
 .site{border:1px solid var(--line);border-radius:20px;padding:16px 18px;background:#fff;position:relative}
-.site .n{position:absolute;top:8px;right:16px;font:400 34px/1 var(--serif);color:var(--mute)}
+.site .n{position:absolute;top:8px;right:16px;font:400 30px/1 var(--sans);color:var(--mute)}
 .badge{display:inline-block;font-size:12.5px;padding:2px 10px;margin:2px 4px 2px 0;border-radius:999px;background:var(--ok-bg);color:var(--ok)}
-.badge.u{background:#F6F2EF;color:var(--mute);text-decoration:line-through}
+.badge.u{background:#F1F3F8;color:var(--mute);text-decoration:line-through}
 .kv{font-size:14px;margin:4px 0}.kv span{color:var(--mute)}
 .tl{list-style:none;padding:0;margin:0}
 .tl li{display:flex;flex-wrap:wrap;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
 .tl .d{min-width:110px;font-weight:600}
 .tl .k{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.tl .body{flex:1;min-width:240px}
+.esc{margin-top:10px;padding:12px 14px;border-radius:14px;background:var(--soft)}
+.esc p{margin:0 0 8px}
+.esc .ph{color:var(--mute);font-size:14px}
+.fq{margin:0;padding-left:22px}
+.fq li{padding:10px 0;border-bottom:1px solid var(--line)}
+.fq li:last-child{border-bottom:0}
+.fq .why{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.pill.future{border-color:var(--accent);color:var(--accent);background:transparent}
+.agsteps{margin:0 0 16px;padding-left:22px}
+.agsteps li{padding:4px 0}
 pre.sms{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px;font:15px/1.6 var(--sans);margin:0}
 .legend{font-size:14px;color:var(--mute)}
+
+/* Step 4 map */
+.mapwrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start;margin-bottom:20px}
+@media (max-width:1000px){.mapwrap{grid-template-columns:1fr}}
+#map{height:420px;border-radius:18px;border:1px solid var(--line);background:var(--bg);z-index:0}
+@media (max-width:640px){#map{height:320px}}
+.maplegend{list-style:none;margin:0;padding:0;font-size:14px}
+.maplegend li{display:flex;gap:10px;align-items:center;padding:6px 0}
+.maplegend i{flex-shrink:0;display:inline-block}
+.lg-top{width:22px;height:22px;border-radius:50%;background:var(--accent)}
+.lg-approx{width:22px;height:22px;border-radius:50%;background:var(--card);border:2px dashed var(--accent)}
+.lg-more{width:14px;height:14px;border-radius:50%;background:var(--card);border:2px solid var(--mute);margin:0 4px}
+.lg-area{width:22px;height:22px;border-radius:50%;background:rgba(214,228,253,.8);border:1px solid #8FAEE6}
+.lg-range{width:22px;height:22px;border-radius:50%;border:2px dashed var(--mute)}
+.pin{display:flex;align-items:center;justify-content:center;border-radius:50%;font:600 14px/1 var(--sans);box-shadow:0 1px 3px rgba(20,33,61,.35)}
+.pin.top{width:30px;height:30px;background:var(--accent);color:var(--on-accent);border:2px solid #fff}
+.pin.top.approx{background:var(--card);color:var(--accent);border:2px dashed var(--accent)}
+.pin.more{width:16px;height:16px;background:var(--card);border:2px solid var(--mute)}
+.leaflet-container{font:inherit}
+.leaflet-popup-content{font-size:14px;line-height:1.5;margin:12px 16px}
+.leaflet-popup-content b{display:block}
+.offmap{font-size:14px;margin:12px 0 0}
+.site .tomap{margin-top:6px}
+.site.lit{outline:3px solid var(--ink);outline-offset:2px}
+/* Step 4: list + map, like a resource directory */
+.s4head{margin:0 0 16px}
+.s4head h2{margin:0 0 4px}
+.locline{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;margin:0;font-size:15px}
+.locline .ic{width:20px;height:20px;color:var(--ink)}
+.s4grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:20px;align-items:start;margin-bottom:20px}
+.s4map{position:sticky;top:12px}
+.s4map #map{height:calc(100vh - 160px);min-height:420px;max-height:760px}
+.s4map .maplegend{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:10px;font-size:13px;color:var(--mute)}
+.s4map .maplegend li{padding:2px 0}
+.s4map .maplegend i{transform:scale(.8)}
+@media (max-width:1000px){.s4grid{grid-template-columns:1fr}.s4map{position:static;order:-1}.s4map #map{height:340px;min-height:0}}
+.rlist{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.rcard{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px 16px 22px}
+.rcard.lit{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.rnum{position:absolute;top:18px;right:18px;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14px}
+.rtitle{font:600 21px/1.25 var(--sans);margin:0 44px 4px 0;letter-spacing:-.01em}
+.rtitle a{text-decoration:none;color:var(--ink)}
+.rcard a:hover,.rcard a:focus-visible,.alink:hover,.alink:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.rat{font-size:16px;margin-bottom:6px}
+.prio{display:inline-block;margin:0 0 8px;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--accent);font-size:13px;font-weight:600}
+.rdesc{font-size:14px;color:var(--mute);margin:0 0 8px}
+.raddr{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px}
+.rdist{white-space:nowrap;font-weight:600}
+.alink{background:none;border:0;padding:0;text-align:left;cursor:pointer;color:var(--ink);min-height:32px}
+.rcontact{display:flex;flex-wrap:wrap;gap:6px 18px;margin:6px 0 14px;font-size:15px}
+.rcontact a{display:inline-flex;align-items:center;gap:6px;min-height:32px;word-break:break-word;text-decoration:none}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.rfacts{margin:0;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:10px;font-size:15px}
+.rfacts>div{display:grid;grid-template-columns:auto 1fr;gap:2px 8px}
+.rfacts dt{font-weight:600;display:inline-flex;align-items:flex-start;gap:8px;white-space:nowrap}
+.rfacts dt .ic{margin-top:2px}
+.rfacts dd{margin:0}
+.rfacts.fb{margin-top:10px}
+.stars{color:var(--accent);letter-spacing:1px}
+.fbtopics ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.topic{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}
+.topic span{color:var(--mute)}
+.topic.pos{background:#E6F4EA}.topic.neg{background:#F4F4F5}
+.rv{padding:10px 0;border-top:1px dashed var(--line)}
+.rv:first-of-type{border-top:0}
+.rv p{margin:4px 0 0}
+@media (max-width:640px){.rfacts>div{grid-template-columns:1fr}.rcard{padding:18px 16px 14px}.rtitle{font-size:19px}}
+.racc{margin-top:12px;font-size:14px}
+.racc summary{cursor:pointer;min-height:36px;display:flex;align-items:center;gap:6px;color:var(--mute);list-style:none}
+.racc summary::-webkit-details-marker{display:none}
+.racc summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg) translateY(-2px)}
+.racc[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.racc summary:hover{color:var(--ink)}
+/* Step 4 search + filters */
+.s4tools{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:0 0 12px;display:grid;gap:12px}
+.srow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.srow.sfields{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr))}
+.srow.sfields>label{min-width:0}
+.srow.sfields select{width:100%;min-width:0;text-overflow:ellipsis}
+.srch{flex:1 1 320px;display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:0 12px;min-height:44px;background:#fff}
+.srch:focus-within{outline:2px solid var(--accent);outline-offset:1px}
+.srch input{border:0;outline:0;flex:1;min-width:0;font-size:16px;background:none;min-height:42px}
+.srch .ic{color:var(--mute)}
+.s4tools select{min-height:44px;border:1px solid var(--line);border-radius:12px;padding:0 10px;background:#fff;font:inherit;font-size:15px;color:var(--ink)}
+.chip-rev{gap:6px}.chip-rev .ic{width:16px;height:16px}
+.chip{min-height:36px;border:1px solid var(--line);border-radius:999px;padding:4px 14px;background:#fff;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.chip:focus-visible,.s4tools select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.fstat{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:14px;color:var(--mute);margin:0 0 14px}
+.fstat b{color:var(--ink)}
+.fstat label{display:inline-flex;gap:6px;align-items:center;min-height:32px;color:var(--ink)}
+.fmore{margin-top:14px}
+.srow>label:not(.srch){display:flex}
+@media (max-width:1000px){.srow.sfields{grid-template-columns:repeat(2,minmax(0,1fr))}.srow.sfields .srch{grid-column:1/-1}}
+@media (max-width:640px){.srch{flex-basis:100%}.srow>label:not(.srch){flex:1 1 calc(50% - 4px);min-width:0}.s4tools select{width:100%;min-width:0;font-size:14px}.chip{padding:4px 12px}}
+.s4list .more{margin-top:20px}
+/* Step 4 more options */
+.more h3{font:600 20px/1.25 var(--sans);margin:0 0 4px}
+.more details{border-top:1px solid var(--line)}
+.more details:last-child{border-bottom:1px solid var(--line)}
+.more summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:8px;font-weight:600;list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary::before{content:"+";display:inline-flex;width:22px;justify-content:center;font-weight:400;font-size:20px}
+.more details[open] summary::before{content:"–"}
+.more ul{list-style:none;margin:0 0 12px;padding:0 0 0 30px}
+.more li{padding:10px 0;border-top:1px dashed var(--line)}
+.more li:first-child{border-top:0}
+.more .kv{margin:2px 0}
+/* Step 5 send */
+fieldset.pick{border:0;margin:0;padding:0}
+.pick label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line);min-height:44px}
+.pick label:first-child{border-top:0}
+.pick input{margin-top:3px}
+.pick .sens{display:block;font-size:13px;color:var(--later)}
+.addmore{border-top:1px solid var(--line);margin-top:4px}
+.addmore summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-weight:600;color:var(--accent)}
+.addmore summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+.mgrp{padding:4px 0 8px}
+.mneed{margin:10px 0 0;font-size:13px;color:var(--ink);text-transform:capitalize}
+.mhide label:first-child{border-top:1px solid var(--line)}
+.linkbtn{background:none;border:0;padding:6px 0;min-height:44px;color:var(--accent);font:inherit;font-size:14px;cursor:pointer}
+.linkbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.addmore .grp{margin:8px 0 0;font-size:13px;font-weight:600;color:var(--mute)}
+.pick .kind{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;display:block}
+#sms{max-height:420px;overflow:auto}
+.btn.disabled{opacity:.45;cursor:not-allowed}
 </style>
 </head>
 <body>
 <header>
-  <h1>Perinatal benefits navigator</h1>
+  <div class="brand"><svg class="logo" role="img" aria-label="Easle" viewBox="40 40 720 240" fill="none"><g transform="translate(20, 10) scale(0.58)"><path fill="#2356C7" fill-rule="evenodd" d="M216 64 H296 Q316 64 316 84 V144 Q316 196 368 196 H428 Q448 196 448 216 V296 Q448 316 428 316 H368 Q316 316 316 368 V428 Q316 448 296 448 H216 Q196 448 196 428 V368 Q196 316 144 316 H84 Q64 316 64 296 V216 Q64 196 84 196 H144 Q196 196 196 144 V84 Q196 64 216 64 Z M272 172 C226 172 198 202 198 236 C198 252 210 262 228 262 C206 272 196 290 196 310 C196 334 218 346 244 346 C284 346 320 312 322 274 C323 262 316 256 308 258 C296 262 284 294 260 302 C248 306 240 298 244 286 C250 268 274 246 276 234 C278 224 272 220 262 224 C250 230 242 238 236 236 C230 234 232 220 242 208 C252 198 266 196 276 202 C282 206 284 218 288 224 C294 232 308 228 312 216 C318 196 304 172 272 172 Z"/></g><text x="345" y="214" fill="#2356C7" font-family="var(--sans)" font-size="168" font-weight="600" letter-spacing="-3">Easle</text></svg>
+    <h1>Perinatal benefits navigator</h1></div>
   <span class="chip">Synthetic data only. Not a real patient or recording.</span>
   <span class="chip" id="modeTag"></span>
+  <span class="chip" id="dataTag" hidden></span>
 </header>
 <nav class="steps" id="nav" aria-label="Steps">
-  <button data-s="1" class="on">1 · Visit transcript</button>
-  <button data-s="2" disabled>2 · Navigator confirms</button>
-  <button data-s="3" disabled>3 · Eligibility</button>
-  <button data-s="4" disabled>4 · Top 3 places</button>
-  <button data-s="5" disabled>5 · Follow-up plan</button>
+  <ol>
+    <li class="past"><button data-s="1" class="on" aria-current="step"><span class="sic"><i data-ic="file-text"></i></span><span class="slab"><span class="vh">Step 1: </span>Visit transcript</span></button></li>
+    <li><button data-s="2" disabled><span class="sic"><i data-ic="clipboard-check"></i></span><span class="slab"><span class="vh">Step 2: </span>Navigator confirms</span></button></li>
+    <li><button data-s="3" disabled><span class="sic"><i data-ic="list-checks"></i></span><span class="slab"><span class="vh">Step 3: </span>Eligibility</span></button></li>
+    <li><button data-s="4" disabled><span class="sic"><i data-ic="map-pin"></i></span><span class="slab"><span class="vh">Step 4: </span>Top 3 places</span></button></li>
+    <li><button data-s="5" disabled><span class="sic"><i data-ic="calendar-check"></i></span><span class="slab"><span class="vh">Step 5: </span>Follow-up plan</span></button></li>
+  </ol>
 </nav>
 <main>
 
@@ -190,9 +400,9 @@ pre.sms{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
     <h2>Appointment transcript</h2>
     <p class="lead">The visit's transcript goes in. Claude drafts the intake answers, each tied to the exact words said. Nothing is decided here: the navigator confirms every answer, then a rules engine (no AI) checks eligibility.</p>
     <div class="row" style="align-items:center;margin-bottom:12px;gap:12px 20px">
-      <label>Sample visit <select id="sample"></select></label>
+      <label>Test transcript <select id="sample"></select></label>
       <label>Visit date <input type="date" id="vdate"></label>
-      <label class="check"><input type="checkbox" id="live"> Use Claude live (needs API access)</label>
+      <label class="check"><input type="checkbox" id="live"> <span id="liveText">Use Claude live (needs API access)</span></label>
     </div>
     <textarea id="tx" spellcheck="false" aria-label="Transcript"></textarea>
     <div style="margin-top:12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
@@ -211,11 +421,12 @@ pre.sms{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
       <div class="card">
         <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap">
           <h2 style="margin:0">Confirm the intake</h2>
-          <span id="prog2" class="mute small"></span>
+          <span style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span id="prog2" class="mute small"></span>
+          <button class="btn sec sm vrec" id="openRec" aria-haspopup="dialog"><i data-ic="file-text"></i> Transcript and summary</button></span>
         </div>
-        <p class="lead small" style="margin-top:8px">Yellow rows were estimated, inferred, sensitive or not discussed: check each with the client or chart. Click a quote to see it in the transcript. Edit anything that is wrong.</p>
+        <p class="lead small" style="margin-top:8px">Grey rows were estimated, inferred, sensitive or not discussed: check each with the client or chart. Click a quote to see it in the transcript. Edit anything that is wrong.</p>
         <label class="check small" style="margin-bottom:8px"><input type="checkbox" id="showAll"> Show unanswered questions too</label>
-        <table id="ftab"><thead><tr><th style="width:24%">Question</th><th>Answer</th><th style="width:28%">Heard in visit</th><th style="width:84px">OK?</th></tr></thead><tbody></tbody></table>
+        <table id="ftab"><thead><tr><th style="width:24%">Question</th><th>Answer</th><th style="width:34%">Heard in visit</th><th style="width:84px">OK?</th></tr></thead><tbody></tbody></table>
         <div style="margin-top:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
           <button class="btn" id="go2">Check eligibility →</button>
           <button class="btn sec" id="confAll">Mark all confirmed</button>
@@ -224,11 +435,18 @@ pre.sms{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
         <div class="err" id="err2" role="alert"></div>
       </div>
     </div>
-    <div class="side card">
+  </div>
+</section>
+<dialog class="drawer" id="recDlg" aria-labelledby="recH">
+  <div class="dhead"><div><h2 id="recH">Visit record</h2><span class="meta" id="recMeta"></span></div>
+    <div class="dact2"><span class="sep" aria-hidden="true"></span>
+    <button class="dclose" id="recClose" aria-label="Close visit record"><i data-ic="x"></i></button></div></div>
+  <div class="dtabs">
       <div class="tabs" role="tablist" aria-label="Visit views">
         <button role="tab" id="tabT" aria-selected="true" aria-controls="tview">Transcript</button>
         <button role="tab" id="tabS" aria-selected="false" aria-controls="sview" tabindex="-1">Visit summary</button>
-      </div>
+      </div></div>
+  <div class="dbody">
       <div class="panel transcript" id="tview" role="tabpanel" aria-labelledby="tabT" tabindex="0"></div>
       <div class="panel hidden" id="sview" role="tabpanel" aria-labelledby="tabS">
         <div class="toolbar">
@@ -240,9 +458,8 @@ pre.sms{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
         <div class="sumfoot" id="sumfoot"></div>
         <span class="mute small" id="copyNote" role="status"></span>
       </div>
-    </div>
   </div>
-</section>
+</dialog>
 
 <!-- STEP 3 -->
 <section id="s3" class="hidden">
@@ -250,10 +467,11 @@ pre.sms{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
     <h2>Top 3 next steps</h2>
     <p class="lead small" id="needsLine"></p>
     <div class="steps3" id="topSteps"></div>
+    <p class="small" id="alsoApply" style="margin:14px 0 0"></p>
   </div>
   <div class="card">
-    <h2>All 18 programs</h2>
-    <p class="legend">Decided by the deterministic rules engine from the confirmed answers. Each card shows why, with the rule ids and the official source they cite.</p>
+    <h2>All 19 programs</h2>
+    <p class="legend">Decided by the deterministic rules engine from the confirmed answers. Each card names the official source it is based on.</p>
     <div class="cols" id="cols"></div>
   </div>
   <button class="btn" onclick="show(4)">See top 3 places →</button>
@@ -261,13 +479,54 @@ pre.sms{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
 
 <!-- STEP 4 -->
 <section id="s4" class="hidden">
-  <div class="card">
-    <h2>Top 3 places near the client</h2>
-    <p class="lead small" id="siteLine"></p>
-    <div class="steps3" id="sites"></div>
-    <p class="small" id="unmet"></p>
-    <details class="small" id="exclWrap"><summary>Programs hidden because the client clearly doesn't qualify</summary><ul id="excl"></ul></details>
-    <p class="legend">Burden badges show only what a source confirms (walk-in, no ID, free or sliding fee, near transit, evening or weekend hours, no waitlist, can start by phone). Struck-through badges are unknown, never assumed.</p>
+  <div class="s4head">
+    <h2 id="s4title">Top 3 places near the client</h2>
+    <p class="locline"><i data-ic="map-pin"></i>
+      <b id="locTxt"></b><span class="mute" id="siteLine"></span></p>
+  </div>
+  <div class="s4tools" role="search" aria-label="Search and filter places">
+    <div class="srow sfields">
+      <label class="srch"><i data-ic="search"></i>
+        <span class="vh">Search places</span><input id="q" type="search" placeholder="Search name, service, address or ZIP" autocomplete="off"></label>
+      <label><span class="vh">Need</span><select id="fNeed"></select></label>
+      <label><span class="vh">Distance</span><select id="fDist">
+        <option value="">Any distance</option><option value="1">Within 1 mi</option><option value="3">Within 3 mi</option><option value="5">Within 5 mi</option><option value="10">Within 10 mi</option></select></label>
+      <label><span class="vh">Language</span><select id="fLang"></select></label>
+      <label><span class="vh">Sort</span><select id="fSort">
+        <option value="match">Sort: best match</option><option value="near">Sort: nearest</option><option value="az">Sort: name A to Z</option></select></label>
+    </div>
+    <div class="srow" aria-label="Only show places that are">
+      <button type="button" class="chip" data-f="free" aria-pressed="false">Free or sliding fee</button>
+      <button type="button" class="chip" data-f="walkin" aria-pressed="false">Walk-in</button>
+      <button type="button" class="chip" data-f="phone" aria-pressed="false">Can start by phone</button>
+      <button type="button" class="chip" data-f="evening" aria-pressed="false">Evening or weekend</button>
+      <button type="button" class="chip" data-f="lgbtq" aria-pressed="false">LGBTQ+ affirming</button>
+      <button type="button" class="chip chip-rev" data-f="reviews" aria-pressed="false" title="Places with a checked Google listing that help with one of the client's priorities"><i data-ic="message-square"></i><span id="revLbl">Has reviews, fits priorities</span></button>
+    </div>
+  </div>
+  <p class="fstat" id="fStat" aria-live="polite"></p>
+  <div class="s4grid">
+    <div class="s4list">
+      <ol class="rlist" id="sites"></ol>
+      <p class="small" id="unmet"></p>
+      <div class="card more" id="moreCard">
+        <h3>More places that may help</h3>
+        <p class="lead small">These also match what the client asked for. We put them lower because they are farther, have a wait, or we know less about them. Call first to check they can help.</p>
+        <div id="more"></div>
+      </div>
+      <details class="small" id="exclWrap"><summary>Programs hidden because the client clearly doesn't qualify</summary><ul id="excl"></ul></details>
+    </div>
+    <aside class="s4map" aria-label="Map">
+      <div id="map" role="region" aria-label="Map of the top 3 places and the client's area"></div>
+      <ul class="maplegend">
+        <li><i class="lg-top" aria-hidden="true"></i> <span id="legTop">Top 3 (number matches the list)</span></li>
+        <li><i class="lg-approx" aria-hidden="true"></i> Location approximate (ZIP area)</li>
+        <li><i class="lg-more" aria-hidden="true"></i> More options (open a need)</li>
+        <li><i class="lg-area" aria-hidden="true"></i> Client's area (ZIP, never an address)</li>
+        <li><i class="lg-range" aria-hidden="true"></i> <span id="rangeTxt">Travel range</span></li>
+      </ul>
+      <p class="offmap" id="offmap"></p>
+    </aside>
   </div>
   <button class="btn" onclick="show(5)">See follow-up plan →</button>
 </section>
@@ -281,17 +540,30 @@ pre.sms{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
         <p class="lead small">Dated tasks for the navigator. Referral checks go in the referrals log so we learn which places actually helped.</p>
         <ul class="tl" id="tl"></ul>
       </div>
+      <div class="card">
+        <h3>Top 3 follow-up questions</h3>
+        <p class="mute small">The answers most likely to change a result. Ask these on the follow-up call.</p>
+        <ol class="fq small" id="qleft"></ol>
+        <p class="mute small" id="qmore" style="margin-top:8px"></p>
+      </div>
     </div>
     <div class="grow">
-      <div class="card">
-        <h2>Text for the client</h2>
-        <pre class="sms" id="sms"></pre>
-        <button class="btn soft sm" style="margin-top:12px" onclick="navigator.clipboard.writeText(document.getElementById('sms').textContent)">Copy</button>
-      </div>
-      <div class="card">
-        <h3>Still worth asking</h3>
-        <p class="mute small">Questions that could still change a result.</p>
-        <ul id="qleft" class="small"></ul>
+      <div class="card" id="sendCard">
+        <h2>Send to the client</h2>
+        <p class="lead small">The top 3 places are in by default. Add programs or more places if they help. Each item says how to sign up and what to bring only when the place's own source says so. If it doesn't, the message says to call first and ask.</p>
+        <fieldset class="pick"><legend class="vh">Items to include</legend><div id="pickList"></div></fieldset>
+        <div class="tabs" role="tablist" aria-label="Message format" style="margin-top:16px">
+          <button role="tab" id="fmtT" aria-selected="true" aria-controls="sms">Text message</button>
+          <button role="tab" id="fmtE" aria-selected="false" aria-controls="sms">Email</button>
+        </div>
+        <pre class="sms" id="sms" role="tabpanel" aria-live="polite"></pre>
+        <p class="mute small" id="smsCount"></p>
+        <div class="nact" style="margin-top:8px">
+          <a class="btn sm" id="openApp" href="#">Open in Messages</a>
+          <button class="btn soft sm" id="copyMsg">Copy</button>
+          <span class="mute small" id="copyMsgNote" role="status"></span>
+        </div>
+        <p class="mute small" style="margin-top:12px">Nothing is sent from here. Your messages or email app opens with this text; you add the client's number or address and press send.</p>
       </div>
     </div>
   </div>
@@ -307,6 +579,13 @@ pre.sms{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
     <button class="btn" id="confYes">Confirm all</button>
   </div>
 </dialog>
+<dialog class="modal" id="agDlg" aria-labelledby="agDlgH" aria-describedby="agDlgP">
+  <span class="pill future">Future direction</span>
+  <h2 id="agDlgH" style="margin-top:12px">The agent calls for the client</h2>
+  <p id="agDlgP">Where we want to head: with the client's OK and your approval, an agent makes this call and reports back. This is a preview. Nothing is called.</p>
+  <ol class="agsteps" id="agSteps"></ol>
+  <div class="dact"><button class="btn" id="agClose">Close preview</button></div>
+</dialog>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -321,20 +600,49 @@ async function api(path, body) {
   if (!r.ok) throw new Error(j.error || r.statusText);
   return j;
 }
+// Icons: Lucide (https://lucide.dev, ISC license). Shapes copied from lucide-react 1.70.0; one library for every icon.
+const LUCIDE = {
+  "file-text": '<path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>',
+  "clipboard-check": '<rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/>',
+  "list-checks": '<path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/>',
+  "map-pin": '<path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/>',
+  "calendar-check": '<path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="m9 15 2 2 4-4"/>',
+  "search": '<path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/>',
+  "chevron-up": '<path d="m18 15-6-6-6 6"/>',
+  "chevron-down": '<path d="m6 9 6 6 6-6"/>',
+  "phone": '<path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/>',
+  "globe": '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
+  "tag": '<path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/>',
+  "lightbulb": '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',
+  "languages": '<path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/>',
+  "info": '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
+  "bot": '<path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/>',
+  "message-square": '<path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/>',
+  "x": '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+  "clock": '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+};
+const SVG = d => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const LU = name => SVG(LUCIDE[name]);
+document.querySelectorAll("i[data-ic]").forEach(el => el.outerHTML = LU(el.dataset.ic));
 function show(n) {
   for (let i = 1; i <= 5; i++) $("#s" + i).classList.toggle("hidden", i !== n);
-  document.querySelectorAll("#nav button").forEach(b => { b.classList.toggle("on", +b.dataset.s === n); b.toggleAttribute("aria-current", +b.dataset.s === n); });
+  document.querySelectorAll("#nav button").forEach(b => { const on = +b.dataset.s === n; b.classList.toggle("on", on); b.parentElement.classList.toggle("past", +b.dataset.s <= n); on ? b.setAttribute("aria-current", "step") : b.removeAttribute("aria-current"); });
   window.scrollTo(0, 0);
+  if (n === 4) mapShow();
 }
-function enable(n) { document.querySelectorAll("#nav button").forEach(b => { if (+b.dataset.s <= n) b.disabled = false; }); }
+function enable(n) { document.querySelectorAll("#nav button").forEach(b => { if (+b.dataset.s <= n) { b.disabled = false; } }); }
 document.querySelectorAll("#nav button").forEach(b => b.onclick = () => show(+b.dataset.s));
 
 async function init() {
   const [samples, cat, status] = await Promise.all([api("/api/samples"), api("/api/fields"), api("/api/status")]);
   SAMPLES = samples; CAT = cat;
-  $("#sample").innerHTML = samples.map((s, i) => `<option value="${i}">${esc(s.id)} · ${esc(s.place)}</option>`).join("");
+  $("#sample").innerHTML = samples.map((s, i) => `<option value="${i}">${esc(s.label)} · ${esc(s.place)}${s.staff_role ? " · " + esc(s.staff_role.replace(/.*\((\w+)\)$/, "$1")) : ""}</option>`).join("");
   $("#live").disabled = !status.live;
+  if (status.provider === "openai") $("#liveText").textContent = "Use OpenAI live (needs API access)";
   $("#modeTag").textContent = status.live ? `Live extraction: ${status.model}` : "Offline: saved drafts for sample visits";
+  if (status.data && status.data.date) { const d = status.data;
+    $("#dataTag").textContent = `Data: ${d.services.toLocaleString()} services, updated ${new Date(d.date + "T12:00").toLocaleDateString(undefined, {month: "short", day: "numeric"})}`;
+    $("#dataTag").title = `Services database from commit ${d.commit}`; $("#dataTag").hidden = false; }
   pick(0);
 }
 function pick(i) {
@@ -354,6 +662,7 @@ $("#go1").onclick = async () => {
       ST[c.field] = {value: f ? f.value : "", orig: f ? f.value : "", quote: f?.quote || null, rejected: f?.quote_rejected || null,
                      flag: f ? f.confirm : false, ok: f ? !f.confirm : false, extracted: !!f};
     }
+    rankSync(true);
     renderConfirm(); enable(2); show(2);
     $("#s1note").textContent = "";
   } catch (e) { $("#err1").textContent = e.message; $("#err1").style.display = "block"; $("#s1note").textContent = ""; }
@@ -361,24 +670,58 @@ $("#go1").onclick = async () => {
 };
 
 /* ---------- Step 2: intake table ---------- */
+const DROPDOWN = new Set(["help_wanted", "risk_factors"]);  // long multi-choice fields shown as a dropdown checklist
+let DD = {field: null, filter: ""};          // which dropdown is open, kept across table re-renders
+function ddClose(f, focus = true) {
+  const d = document.querySelector(`details[data-dd="${f}"]`);
+  DD = {field: null, filter: ""};
+  if (d) { d.open = false; d.querySelectorAll(".ddl label").forEach(l => l.hidden = false); d.querySelector(".ddf").value = ""; if (focus) d.querySelector("summary").focus(); }
+}
 function control(c, st) {
   const v = st.value ?? "";
   if (v === "declined") return `<div class="declined"><span class="pill mutep">Prefers not to say</span><button class="btn sec sm" data-undecline="${c.field}">Change</button></div>`;
   const lab = `aria-label="${esc(c.label)}"`;
   if (c.kind === "one") return `<select data-f="${c.field}" ${lab}><option value="">—</option>${c.options.map(o =>
       `<option value="${esc(o.value)}" ${o.value === v ? "selected" : ""}>${esc(o.label)}</option>`).join("")}</select>`;
+  if (c.kind === "many" && DROPDOWN.has(c.field)) { const have = v.split(";").filter(Boolean);
+    const names = Object.fromEntries(c.options.map(o => [o.value, o.label]));
+    const sum = have.length ? have.slice(0, 3).map(x => names[x] || NEED(x)).join(", ") + (have.length > 3 ? ` +${have.length - 3} more` : "") : "Choose…";
+    const open = DD.field === c.field;
+    return `<details class="dd" data-dd="${c.field}" ${open ? "open" : ""}>
+      <summary aria-label="${esc(c.label)}: ${have.length ? esc(have.length + " selected") : "none selected"}"><span class="ddv ${have.length ? "" : "mute"}">${esc(sum)}</span><span class="ddc" aria-hidden="true"></span></summary>
+      <div class="ddp">
+        <input type="search" class="ddf" data-ddf="${c.field}" placeholder="Filter" aria-label="Filter ${esc(c.label).toLowerCase()}" value="${esc(open ? DD.filter : "")}">
+        <div class="ddl" role="group" ${lab}>${c.options.map(o => `<label ${open && DD.filter && !o.label.toLowerCase().includes(DD.filter.toLowerCase()) ? "hidden" : ""}><input type="checkbox" data-f="${c.field}" value="${esc(o.value)}" ${have.includes(o.value) ? "checked" : ""}> ${esc(o.label)}</label>`).join("")}</div>
+        <div class="ddfoot"><span class="small mute">${have.length} selected</span><button type="button" class="btn sm" data-ddclose="${c.field}">Done</button></div>
+      </div></details>`; }
   if (c.kind === "many") { const have = v.split(";").filter(Boolean);
     return `<div class="multi" role="group" ${lab}>${c.options.map(o => `<label><input type="checkbox" data-f="${c.field}" value="${esc(o.value)}" ${have.includes(o.value) ? "checked" : ""}> ${esc(o.label)}</label>`).join("")}</div>`; }
+  if (c.kind === "rank") { const names = Object.fromEntries(CAT.find(x => x.field === "help_wanted").options.map(o => [o.value, o.label]));
+    const items = v.split(";").filter(Boolean), n = items.length;
+    return `<ol class="rank" aria-label="${esc(c.label)}, most important first">${items.map((x, i) => `<li><span class="rnk">${i + 1}</span><span class="rlab">${esc(names[x] || NEED(x))}</span>
+      <button type="button" class="rbtn" data-rank="${i}" data-dir="-1" ${i === 0 ? "disabled" : ""} aria-label="Move ${esc(names[x] || NEED(x))} up">${LU("chevron-up")}</button>
+      <button type="button" class="rbtn" data-rank="${i}" data-dir="1" ${i === n - 1 ? "disabled" : ""} aria-label="Move ${esc(names[x] || NEED(x))} down">${LU("chevron-down")}</button></li>`).join("")}</ol>`; }
   if (c.kind === "date") return `<input type="date" data-f="${c.field}" value="${esc(v)}" ${lab}>`;
   if (c.kind === "number") return `<input type="number" data-f="${c.field}" value="${esc(v)}" style="width:140px" ${lab}>`;
   if (c.kind === "ages") return `<input type="text" data-f="${c.field}" value="${esc(v.replace(/;/g, ", "))}" placeholder="e.g. 3, 7" style="width:140px" ${lab}>`;
   return `<input type="text" data-f="${c.field}" value="${esc(v)}" style="width:160px" ${lab}>`;
 }
+// "Most important to the client": the asked-for needs in the client's order. Kept in step with help_wanted (new needs go to the
+// end, removed ones drop out). Shown only when there are 2+ needs to rank; never guessed, the navigator asks.
+function rankSync(fresh) {
+  const st = ST.priority_needs; if (!st) return;
+  const asked = (ST.help_wanted?.value || "").split(";").filter(x => x && x !== "declined");
+  const kept = (st.value || "").split(";").filter(x => asked.includes(x));
+  st.value = [...kept, ...asked.filter(x => !kept.includes(x))].join(";");
+  if (asked.length < 2) { st.extracted = false; st.ok = true; return; }
+  if (fresh || !st.extracted) { st.extracted = true; st.flag = true; st.ok = !!st.quote && !fresh ? st.ok : false; }
+}
 function renderConfirm() {
+  rankSync();
   const all = $("#showAll").checked;
   const rows = CAT.filter(c => all || ST[c.field].extracted || FORCE.has(c.field)).map(c => {
     const st = ST[c.field];
-    const heard = st.quote ? `<span class="pill mutep">transcript</span><button class="quote" data-q="${c.field}">“${esc(st.quote)}”</button>`
+    const heard = c.kind === "rank" && !st.quote ? `<span class="pill mutep">${st.ok ? "navigator asked" : "ask the client"}</span>` : st.quote ? `<span class="pill mutep">transcript</span><button class="quote" data-q="${c.field}" aria-label="Show in transcript: ${esc(st.quote)}"><span class="qtxt">“${esc(st.quote)}”</span></button>`
       : st.extracted ? `<span class="pill mutep">chart / not said</span>` : `<span class="pill mutep">not asked</span>`;
     const rej = st.rejected ? `<div class="small" style="color:#8A1C1C">Quote not found word for word in the transcript, so it was dropped: “${esc(st.rejected)}”</div>` : "";
     const why = st.flag && !st.ok ? `<div><span class="pill attn">Check</span></div>` : "";
@@ -402,17 +745,54 @@ function renderTranscript() {
   for (const q of qs) { const i = TX.indexOf(q); if (i >= 0 && q !== SELQ && !marks.some(m => i < m[1] && i + q.length > m[0])) marks.push([i, i + q.length, false]); }
   if (SELQ) { const i = TX.indexOf(SELQ); if (i >= 0) { for (let k = marks.length - 1; k >= 0; k--) if (i < marks[k][1] && i + SELQ.length > marks[k][0]) marks.splice(k, 1); marks.push([i, i + SELQ.length, true]); } }
   marks.sort((a, b) => a[0] - b[0]);
-  let out = "", pos = 0;
-  for (const [a, b, sel] of marks) { if (a < pos) continue; out += esc(TX.slice(pos, a)) + (sel ? `<mark id="hit">` : `<span class="q">`) + esc(TX.slice(a, b)) + (sel ? "</mark>" : "</span>"); pos = b; }
-  out += esc(TX.slice(pos));
-  $("#tview").innerHTML = `<div class="small mute" style="font-family:var(--sans);margin-bottom:8px">Shaded = used as evidence · yellow = selected</div>` + out;
+  // One row per turn: the speaker as a label, then what they said. Marks are clipped to each line.
+  const hit = {done: false};
+  const seg = (a, b) => {
+    let out = "", pos = a;
+    for (const [x, y, sel] of marks) {
+      const s = Math.max(x, pos), e = Math.min(y, b); if (e <= s) continue;
+      out += esc(TX.slice(pos, s)) + (sel ? `<mark${hit.done ? "" : ' id="hit"'}>` : `<span class="q">`) + esc(TX.slice(s, e)) + (sel ? "</mark>" : "</span>");
+      if (sel) hit.done = true; pos = e;
+    }
+    return out + esc(TX.slice(pos, b));
+  };
+  const rows = []; let at = 0, turns = 0;
+  for (const line of TX.split("\n")) {
+    const a = at, b = at + line.length; at = b + 1;
+    if (!line.trim()) continue;
+    const m = line.match(/^([A-Z][^:\n]{0,30}):\s*/);
+    if (m) {
+      turns++;
+      const who = m[1].replace(/\s*\((.+)\)$/, " · $1"), client = /^(Client|Patient|P)\b/.test(m[1]);
+      rows.push(`<li class="turn${client ? " client" : ""}"><span class="who">${esc(who)}</span><span class="said">${seg(a + m[0].length, b)}</span></li>`);
+    } else rows.push(`<li class="turn"><span class="said">${seg(a, b)}</span></li>`);
+  }
+  $("#tview").innerHTML = `<ol class="turns">${rows.join("")}</ol>`;
+  $("#recMeta").textContent = `${turns} turns${$("#vdate").value ? ` · visit on ${$("#vdate").value}` : ""}`;
 }
+let REC_FROM = null;
+function openRec(from) {  // the transcript and summary drawer; focus goes back to what opened it
+  const d = $("#recDlg");
+  if (!d.open) { REC_FROM = from || document.activeElement; d.showModal(); }
+}
+$("#openRec").onclick = e => { openRec(e.currentTarget); (($("#tabT").getAttribute("aria-selected") === "true") ? $("#tabT") : $("#tabS")).focus(); };
+$("#recClose").onclick = () => $("#recDlg").close();
+$("#recDlg").addEventListener("click", e => { if (e.target === e.currentTarget) e.currentTarget.close(); });  // click on the dimmed page
+$("#recDlg").addEventListener("close", () => {  // a selector when the opener is re-rendered (quote buttons)
+  const el = typeof REC_FROM === "string" ? document.querySelector(REC_FROM) : REC_FROM;
+  if (el && document.contains(el)) el.focus();
+});
 function highlight(quote) {  // show one exact quote in the transcript tab
-  SELQ = quote; selectTab("T"); renderTranscript();
+  openRec(); SELQ = quote; selectTab("T"); renderTranscript();
   const hit = document.getElementById("hit"); if (hit) hit.scrollIntoView({block: "center", behavior: "smooth"});
 }
 $("#ftab").addEventListener("click", e => {
-  const q = e.target.closest("[data-q]"); if (q) { SEL = q.dataset.q; renderConfirm(); return highlight(ST[SEL].quote); }
+  const rb = e.target.closest("[data-rank]");
+  if (rb) { const st = ST.priority_needs, a = st.value.split(";"), i = +rb.dataset.rank, j = i + +rb.dataset.dir;
+    [a[i], a[j]] = [a[j], a[i]]; st.value = a.join(";"); st.ok = true;
+    renderConfirm(); const again = document.querySelector(`[data-rank="${j}"][data-dir="${rb.dataset.dir}"]:not(:disabled)`) || document.querySelector(`[data-rank="${j}"]:not(:disabled)`);
+    if (again) again.focus(); return; }
+  const q = e.target.closest("[data-q]"); if (q) { SEL = q.dataset.q; openRec(`[data-q="${SEL}"]`); renderConfirm(); return highlight(ST[SEL].quote); }
   const u = e.target.closest("[data-undecline]");
   if (u) { const f = u.dataset.undecline; ST[f].value = ""; FORCE.add(f); renderConfirm(); focusField(f); }
 });
@@ -429,11 +809,32 @@ $("#ftab").addEventListener("change", e => {
   renderConfirm(); const el = document.querySelector(keep); if (el) el.focus();
 });
 $("#showAll").onchange = renderConfirm;
+// Dropdown checklist: remember which one is open (the table re-renders on every change), filter, close on
+// Done, Escape or a click outside.
+$("#ftab").addEventListener("toggle", e => {
+  const d = e.target; if (!d.matches || !d.matches("details[data-dd]")) return;
+  if (d.open) { document.querySelectorAll("details[data-dd][open]").forEach(o => { if (o !== d) o.open = false; });
+    if (DD.field !== d.dataset.dd) { DD = {field: d.dataset.dd, filter: ""}; d.querySelector(".ddf").focus(); } }
+  else if (DD.field === d.dataset.dd) DD = {field: null, filter: ""};
+}, true);
+$("#ftab").addEventListener("input", e => {
+  const t = e.target; if (!t.dataset.ddf) return;
+  DD.filter = t.value; const q = t.value.trim().toLowerCase();
+  t.closest(".ddp").querySelectorAll(".ddl label").forEach(l => l.hidden = !!q && !l.textContent.toLowerCase().includes(q));
+});
+$("#ftab").addEventListener("click", e => { const b = e.target.closest("[data-ddclose]"); if (b) ddClose(b.dataset.ddclose); });
+$("#ftab").addEventListener("keydown", e => {
+  if (e.key !== "Escape") return; const d = e.target.closest("details[data-dd]");
+  if (d && d.open) { e.preventDefault(); ddClose(d.dataset.dd); }
+});
+document.addEventListener("click", e => { if (DD.field && !e.target.closest(`details[data-dd="${DD.field}"]`)) ddClose(DD.field, false); });
 /* Mark all confirmed: if answers still need checking, ask first in a modal */
 function shownValue(c, v) {
   if (v === "" || v == null) return "No answer";
   if (v === "declined") return "Prefers not to say";
   if (c.field === "household_income_monthly" && /^\d+$/.test(v)) return "$" + Number(v).toLocaleString("en-US") + " a month";
+  if (c.kind === "rank") { const hw = Object.fromEntries(CAT.find(x => x.field === "help_wanted").options.map(o => [o.value, o.label]));
+    return v.split(";").filter(Boolean).map((x, i) => `${i + 1}. ${hw[x] || NEED(x)}`).join(", "); }
   const names = Object.fromEntries(c.options.map(o => [o.value, o.label]));
   return v.split(";").filter(Boolean).map(x => names[x] || x.replace(/_/g, " ")).join(", ");
 }
@@ -485,10 +886,8 @@ function renderNudges() {
     <p>Ask now, mark “prefers not to say”, or save it for the follow-up call.</p></div>
     <ol class="nlist">${gaps.map(g => ASK.has(g.key) ? `<li class="folded"><b>${esc(g.title)}</b> <span class="pill plan">Will ask at follow-up</span>
         <button class="btn sec sm" data-act="undo" data-k="${g.key}">Undo</button></li>` : `<li>
-      <div class="ntitle"><b>${esc(g.title)}</b>${g.programs > 0 ? `<span class="pill attn">Decides ${g.programs} of her programs</span>` : ""}
-        ${g.parts.length ? `<span class="small mute">Not asked yet: ${esc(g.parts.join(", "))}</span>` : ""}</div>
-      ${g.quote ? `<button class="nquote" data-act="quote" data-k="${g.key}" aria-label="Show in transcript: ${esc(g.quote)}">“${esc(g.quote)}”</button>`
-                : `<p class="nnone">Not mentioned in the visit</p>`}
+      <div class="ntitle"><b>${esc(g.title)}</b>${g.programs > 0 ? `<span class="pill attn">Decides ${g.programs} of the client's programs</span>` : ""}
+</div>
       <p class="nask"><b>Ask:</b> ${esc(g.question)}</p>
       <p class="nwhy">Why it matters: ${esc(g.why)}</p>
       <div class="nact">
@@ -502,7 +901,6 @@ $("#nudge").addEventListener("click", e => {
   const b = e.target.closest("[data-act]"); if (!b) return;
   const g = REVIEW.nudges.find(x => x.key === b.dataset.k); if (!g) return;
   const act = b.dataset.act;
-  if (act === "quote") return highlight(g.quote);
   if (act === "add") { g.fields.forEach(f => FORCE.add(f)); renderConfirm(); return focusField(g.fields[0]); }
   if (act === "decline") { for (const f of g.fields) { Object.assign(ST[f], {value: "declined", ok: true, extracted: true}); } return renderConfirm(); }
   if (act === "later" || act === "undo") {
@@ -528,7 +926,7 @@ document.querySelector("[role=tablist]").addEventListener("keydown", e => {
   selectTab(want); (want === "T" ? $("#tabT") : $("#tabS")).focus();
 });
 function openSection(id) {
-  selectTab("S");
+  openRec(); selectTab("S");
   const sec = document.getElementById("sum-" + id); if (!sec) return;
   sec.scrollIntoView({block: "start", behavior: "smooth"});
   sec.classList.remove("target"); void sec.offsetWidth; sec.classList.add("target");
@@ -576,71 +974,491 @@ const STATUS_TXT = {eligible_now: "Qualifies now", likely_fit: "Likely fit: cont
 const KIND_TXT = {referral: "referral check", ask: "ask at follow-up", program: "program"};
 function fmtStarts(s) { return s ? (/^\d{4}-/.test(s) ? `from ${s}` : s) : ""; }
 function stars(n) { return n == null ? "" : "★".repeat(Math.round(n)) + "☆".repeat(5 - Math.round(n)); }
-// Live Google rating and reviews, fetched through our server (the key stays there). For reading only:
-// they never change the ranking. Nothing shows when there is no checked match, no key or no network.
+// Community feedback: live Google rating and reviews, fetched through our server (the key stays there).
+// For reading only: never stored, never used for ranking. Topics are found in the review text in the browser,
+// each with how many reviews mention it and whether those reviews were mostly good or mostly poor.
+const GCACHE = {};
+const TOPICS = [
+  ["Staff and respect", /\b(staff|friendly|kind|rude|respect\w*|helpful|caring|welcom\w*|judg\w*|nice)\b/i],
+  ["Wait times", /\b(wait\w*|line|hours? long|took forever|quick(ly)?|fast)\b/i],
+  ["Calling and reaching them", /\b(call(ed|ing)? back|phone|voicemail|answer\w*|no one picks|reach)\b/i],
+  ["Language help", /\b(spanish|interpret\w*|translat\w*|language|bilingual)\b/i],
+  ["Getting help or not", /\b(turned (me )?away|denied|helped me|got help|resources?|referr\w*|assist\w*)\b/i],
+  ["Clean and safe", /\b(clean|dirty|safe|unsafe|security)\b/i],
+  ["Getting there", /\b(parking|bus|location|hard to find|accessible)\b/i],
+  ["Food and supplies", /\b(food|fresh|expired|produce|diapers?|formula|groceries)\b/i],
+];
+function topicsOf(reviews) {
+  return TOPICS.map(([name, re]) => {
+    const hits = reviews.filter(r => re.test(r.text || ""));
+    const good = hits.filter(r => r.rating >= 4).length, poor = hits.filter(r => r.rating <= 2).length;
+    return {name, n: hits.length, tone: good > poor ? "mostly positive" : poor > good ? "mostly negative" : "mixed"};
+  }).filter(t => t.n).sort((a, b) => b.n - a.n);
+}
+const FEEDBACK_EMPTY = {no_match: "No checked Google listing for this place yet.",
+  no_key: "Google reviews are off: the server has no Google Places key.", unreachable: "Couldn't reach Google just now."};
 async function loadGoogleReviews() {
   for (const el of document.querySelectorAll(".greviews")) {
-    let g = {};
-    try { g = await (await fetch("/api/place?service_id=" + encodeURIComponent(el.dataset.sid))).json(); } catch (e) { g = {}; }
-    if (!g.listing_url) continue;
-    el.innerHTML = `<div class="small" style="margin-top:8px"><b>${g.rating != null ? esc(g.rating.toFixed(1)) + " " + stars(g.rating) : "No rating"}</b>
-      · ${esc(g.rating_count)} Google reviews · <a href="${esc(g.listing_url)}" target="_blank" rel="noopener">See listing on Google Maps</a></div>
-      ${g.reviews.length ? `<details class="small"><summary>Read recent reviews</summary>${g.reviews.map(r => `<div style="margin-top:6px">
-        <b>${stars(r.rating)}</b> <a href="${esc(r.author_url || "#")}" target="_blank" rel="noopener">${esc(r.author || "Google user")}</a>
-        <span class="mute">${esc(r.when || "")}</span>
-        <div>${esc(r.text)}</div>${r.review_url ? `<a href="${esc(r.review_url)}" target="_blank" rel="noopener" class="mute">View on Google Maps</a>` : ""}</div>`).join("")}</details>` : ""}
-      <div class="small mute">${esc(g.attribution)}. ${esc(g.note)}</div>`;
+    const sid = el.dataset.sid;
+    if (!(sid in GCACHE)) { try { GCACHE[sid] = await (await fetch("/api/place?service_id=" + encodeURIComponent(sid))).json(); } catch (e) { GCACHE[sid] = {status: "unreachable"}; } }
+    const g = GCACHE[sid];
+    const head = `<dt>${LU("message-square")}Community feedback:</dt>`;
+    if (g.status !== "ok" || !g.listing_url) {
+      el.innerHTML = g.status ? `<dl class="rfacts fb">${"<div>" + head}<dd class="mute">${esc(FEEDBACK_EMPTY[g.status] || "")}</dd></div></dl>` : "";
+      continue;
+    }
+    const tops = topicsOf(g.reviews);
+    el.innerHTML = `<dl class="rfacts fb"><div>${head}<dd>
+        <b>${g.rating != null ? esc(g.rating.toFixed(1)) : "No rating"}</b> <span class="stars" aria-hidden="true">${stars(g.rating)}</span>
+        <span class="mute">· ${esc((g.rating_count || 0).toLocaleString())} Google reviews</span></dd></div>
+      ${tops.length ? `<div><dt class="vh">What people mention</dt><dd class="fbtopics" style="grid-column:1/-1">
+        <span class="small mute">In the ${g.reviews.length} most relevant reviews, people mention:</span>
+        <ul>${tops.map(t => `<li class="topic ${t.tone === "mostly positive" ? "pos" : t.tone === "mostly negative" ? "neg" : ""}">${esc(t.name)} <span>${t.n} · ${t.tone}</span></li>`).join("")}</ul></dd></div>` : ""}
+      </dl>
+      ${g.reviews.length ? `<details class="racc"><summary>Read what people say (${g.reviews.length})</summary>${g.reviews.map(r => `<div class="rv">
+        <div><b aria-label="${r.rating} out of 5 stars">${stars(r.rating)}</b> <a href="${esc(r.author_url || g.listing_url)}" target="_blank" rel="noopener">${esc(r.author || "Google user")}<span class="vh"> (opens in new tab)</span></a>
+        <span class="mute">${esc(r.when || "")}</span></div>
+        <p>${esc(r.text)}</p></div>`).join("")}
+        <a href="${esc(g.listing_url)}" target="_blank" rel="noopener">See all reviews on Google Maps ↗<span class="vh"> (opens in new tab)</span></a></details>` : ""}
+      <div class="small mute" style="margin-top:6px">${esc(g.attribution)}. Read only: reviews never change the ranking.</div>`;
   }
 }
+const MI = km => { const m = km * 0.621371; return (m < 10 ? m.toFixed(1) : Math.round(m)) + " mi"; };
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
+const TRAVEL = {car: "car", public_transit: "bus or train", none: "walking or rides"};
+const ICON = {phone: LU("phone"), globe: LU("globe"), tag: LU("tag"), why: LU("lightbulb"), lang: LU("languages"), info: LU("info"), clock: LU("clock")};
 function renderPlan() {
   const P = PLAN;
-  $("#needsLine").textContent = `Asked for: ${P.needs_asked.map(NEED).join(", ") || "nothing"}. Screening also suggests: ${P.needs_screened.map(NEED).join(", ") || "nothing more"}.`;
-  $("#topSteps").innerHTML = P.top_steps.map((s, i) => `<div class="site"><div class="n">${i + 1}</div>
-    <b style="display:block;padding-right:30px">${esc(s.label)}</b>
-    <div class="kv"><span>${esc(STATUS_TXT[s.status] || s.status)}</span> ${esc(fmtStarts(s.starts))}</div>
-    <div class="kv">Why: ${esc(s.why || "it fits the client's answers")}</div>
-    ${s.waitlist ? `<div class="kv" style="color:var(--later)">Waitlists are common</div>` : ""}
-    <div class="kv"><a href="${esc(s.link)}" target="_blank" rel="noopener">Official source</a></div></div>`).join("");
+  const PR = P.sites.priorities || [];
+  const askedTxt = PR.length ? [...PR.map((n, i) => `${i + 1}. ${NEED(n)}`), ...P.needs_asked.filter(n => !PR.includes(n)).map(NEED)].join(", ")
+    : P.needs_asked.map(NEED).join(", ");
+  const linked = new Set(P.next_steps.filter(n => n.program).map(n => n.program.program));
+  const also = P.top_steps.filter(s => !linked.has(s.program));
+  $("#needsLine").textContent = `${PR.length ? "Client's priorities" : "Asked for"}: ${askedTxt || "nothing"}. Screening also suggests: ${P.needs_screened.map(NEED).join(", ") || "nothing more"}. Each step matches a place in Top 3 places, in the same order.`;
+  // One step per top 3 place, same order as the Top 3 places page.
+  $("#topSteps").innerHTML = P.next_steps.map((n, i) => {
+    const g = n.program;
+    return `<div class="site"><div class="n">${i + 1}</div>
+    <b style="display:block;padding-right:30px">${esc(n.place.split(": ")[0])}</b>
+    ${n.priority_rank ? `<div class="prio">Client's #${n.priority_rank} priority: ${esc(NEED(PR[n.priority_rank - 1]))}</div>` : ""}
+    <div class="kv">For: ${esc(n.needs.map(NEED).join(", ") || "the client's needs")}</div>
+    ${g ? `<div class="kv"><b>Apply here for:</b> ${esc(g.label)}</div>
+      <div class="kv"><span>${esc(STATUS_TXT[g.status] || g.status)}</span> ${esc(fmtStarts(g.starts))}</div>
+      <div class="kv">Why: ${esc(g.why || "it fits the client's answers")}</div>
+      ${g.waitlist ? `<div class="kv" style="color:var(--later)">Waitlists are common</div>` : ""}
+      <div class="kv"><a href="${esc(g.link)}" target="_blank" rel="noopener" aria-label="Official source for ${esc(g.label)} (opens in new tab)">Official source ↗</a></div>`
+    : `<div class="kv"><b>Next step:</b> contact them directly. No program application needed.</div>
+      ${n.phone ? `<div class="kv">Phone: ${esc(n.phone)}</div>` : ""}`}
+    </div>`;
+  }).join("");
+  $("#alsoApply").innerHTML = also.length ? `<b>Also worth applying for:</b> ${also.map(s => `${esc(s.label)} (${esc((STATUS_TXT[s.status] || s.status).toLowerCase())})`).join("; ")}. Full list under All 19 programs.` : "";
   $("#cols").innerHTML = GROUPS.map(([g, t]) => {
     const ps = P.programs.filter(p => p.group === g);
     return `<div class="col ${g}"><h3>${t}<span>${ps.length}</span></h3>${ps.map(p => `<div class="prog">
       <b>${esc(p.label)}</b>
       <div class="small">${esc(STATUS_TXT[p.status] || p.status)} ${esc(fmtStarts(p.starts))}</div>
       ${p.missing.length ? `<div class="small">Ask: ${esc(p.missing.join(", ").replace(/_/g, " "))}</div>` : ""}
-      <details><summary>Why · sources</summary><div>${esc(p.note) || "<span class='mute'>No note.</span>"}</div>
-      <div style="margin-top:4px">${p.rules.map(r => `<div><code>${esc(r.rule_id)}</code> → ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.source_id)}</a>` : esc(r.source_id)}</div>`).join("")}</div>
+      <details><summary>Sources</summary>${p.note ? `<div>${esc(p.note)}</div>` : ""}
+      <div style="margin-top:4px">${p.sources.map(r => `<div>Based on: ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener" aria-label="${esc(r.name)} (opens in new tab)">${esc(r.name)} ↗</a>` : esc(r.name)}</div>`).join("")}</div>
       ${p.flags.length ? `<div class="mute">Flags: ${esc(p.flags.join(", "))}</div>` : ""}</details></div>`).join("")}</div>`;
   }).join("");
 
   const S = P.sites;
-  $("#siteLine").textContent = `From ZIP ${S.zip || "?"} (${S.county || "?"} County) · travel limit ${S.travel_limit_km} km by ${NEED(S.transport || "unknown")} · language ${S.language} · ${S.n_candidates} places considered.`;
-  $("#sites").innerHTML = S.top.map((t, i) => {
-    const have = new Set(t.access_badges);
-    const where = t.distance_km != null ? `${t.distance_km} km${t.distance_note ? " (" + t.distance_note + ")" : ""}` : (t.modality || []).includes("in_person") ? "distance unknown" : "by phone / online";
-    return `<div class="site"><div class="n">${i + 1}</div>
-      <b style="display:block;padding-right:30px">${esc(t.name)}</b>
-      <div class="small mute">${esc(t.org || "")}</div>
-      <div class="kv" style="margin-top:6px">${esc(t.why)}</div>
-      <div class="kv"><span>Eligibility:</span> ${esc(STATUS_TXT[t.eligibility] || t.eligibility)}</div>
-      <div class="kv"><span>Where:</span> ${esc([t.address, where].filter(Boolean).join(" · "))}</div>
-      <div class="kv"><span>Phone:</span> ${esc(t.phone || "not listed")} · <span>Hours:</span> ${esc(t.hours || "not listed")}</div>
-      <div style="margin-top:8px"><div class="small"><b>Access burden</b> · ${t.burden_score ?? 0}/100 confirmed easy</div>
-        <div class="bar"><i style="width:${t.burden_score || 0}%"></i></div>
-        ${t.access_badges.filter(b => b.startsWith("staff speak")).map(b => `<span class="badge">${esc(b)}</span>`).join("")}
-        ${BADGES.map(b => `<span class="badge ${have.has(b) ? "" : "u"}">${esc(b)}</span>`).join("")}</div>
-      <div class="kv small" style="margin-top:6px">${t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">Website</a> · ` : ""}Source: <a href="${esc(t.source_url)}" target="_blank" rel="noopener">${esc(t.source_name || "source")}</a></div>
-      <div class="greviews" data-sid="${esc(t.service_id)}"></div></div>`;
-  }).join("");
-  loadGoogleReviews();
-  $("#unmet").innerHTML = S.unmet_needs.length ? `<b>Not covered by these 3 places:</b> ${S.unmet_needs.map(NEED).join(", ")}. See the program list for these.` : "";
+  $("#locTxt").textContent = S.zip ? `ZIP ${S.zip}${S.county ? ", " + S.county + " County" + (S.county_from_zip ? " (from the ZIP)" : "") : ""}` : `${S.county || "?"} County`;
+  $("#siteLine").textContent = ` · within ${MI(S.travel_limit_km)}${TRAVEL[S.transport] ? " by " + TRAVEL[S.transport] : ""} · ${S.n_candidates.toLocaleString("en-US")} places checked`;
+  SRCH_S = S;
+  renderMore(S);
+  setupSearch(S);
+  mapBuild(S);
+  applySearch();
+  const moreFor = new Set((S.more || []).map(g => g.need));
+  const inMore = S.unmet_needs.filter(n => moreFor.has(n)), none = S.unmet_needs.filter(n => !moreFor.has(n));
+  const pr = S.priorities || [];
+  const tag = n => pr.includes(n) ? `${NEED(n)} (priority #${pr.indexOf(n) + 1})` : NEED(n);
+  $("#unmet").innerHTML = S.unmet_needs.length ? `<b>Not covered by these 3 places:</b> ${S.unmet_needs.map(tag).join(", ")}.`
+    + (inMore.length ? ` See "More places that may help" below for ${inMore.map(NEED).join(", ")}.` : "")
+    + (none.length ? ` No nearby place found for ${none.map(NEED).join(", ")}; see the program list.` : "") : "";
   $("#excl").innerHTML = S.excluded.map(e => `<li>${esc(NEED(e.program))}: ${esc(e.reason)}${e.sites ? ` (${e.sites} nearby places hidden)` : ""}</li>`).join("");
   $("#exclWrap").style.display = S.excluded.length ? "" : "none";
 
-  $("#tl").innerHTML = P.follow_ups.map(f => `<li><div class="d">${esc(f.date)}</div><div><div class="k">${KIND_TXT[f.kind] || f.kind}</div>${esc(f.what)}</div></li>`).join("");
-  $("#sms").textContent = P.client_text;
-  const lab = Object.fromEntries(CAT.map(c => [c.field, c.label]));
-  $("#qleft").innerHTML = P.questions_left.map(f => `<li>${esc(lab[f] || NEED(f))}</li>`).join("") || "<li>None</li>";
+  $("#tl").innerHTML = P.follow_ups.map((f, i) => `<li><div class="d">${esc(f.date)}</div><div class="body"><div class="k">${KIND_TXT[f.kind] || f.kind}</div>${esc(f.what)}
+    ${f.kind === "referral" ? `<div class="esc"><p><b>If they haven't reached them:</b> offer to call this place for them. Ask first, and call together if they'd like.</p>
+      ${f.phone ? `<p class="ph">Number from the place's source: <a href="tel:${esc(f.phone.replace(/[^0-9+]/g, ""))}">${esc(f.phone)}</a></p>` : `<p class="ph">The source has no phone number. Look it up on their own site first.</p>`}
+      <div class="nact"><button class="btn sec sm" data-agent="${i}">${LU("bot")} Agent calls for them <span class="pill future">Preview</span></button></div></div>` : ""}</div></li>`).join("");
+  $("#tl").querySelectorAll("[data-agent]").forEach(b => b.onclick = () => agentPreview(P.follow_ups[+b.dataset.agent], b));
+  renderSend(P);
+  const cat = Object.fromEntries(CAT.map(c => [c.field, c]));
+  const qs = P.follow_up_questions || [], top = qs.slice(0, 3);
+  $("#qleft").innerHTML = top.map(q => {
+    const c = cat[q.fields[0]] || {};
+    const ask = q.question || c.question || `Ask about ${q.plain || (c.label || NEED(q.fields[0])).toLowerCase()}.`;
+    const why = q.saved ? "You saved this for the follow-up call."
+      : `Could change ${q.programs.length} program${q.programs.length === 1 ? "" : "s"}: ${q.programs.join(", ")}.`;
+    return `<li>${esc(ask)}${q.fields.some(f => (cat[f] || {}).sensitive) ? ` <span class="pill mutep">sensitive</span>` : ""}<span class="why">${esc(why)}</span></li>`;
+  }).join("") || "<li>Nothing left that would change a result.</li>";
+  $("#qmore").textContent = qs.length > 3 ? `${qs.length - 3} more could change a result. These three matter most.` : "";
 }
+// ---- Future direction: preview of the agent making the escalation call. Nothing is called. ----
+let AG_FROM = null;
+function agentPreview(f, from) {
+  AG_FROM = from;
+  $("#agSteps").innerHTML = [
+    "The client says yes to having someone call for them.",
+    `You approve the call to ${esc(f.site)}${f.phone ? ` at ${esc(f.phone)}` : ""}.`,
+    "The agent asks only what the client needs: are they taking new people, how to sign up, what to bring.",
+    "It shares nothing about the client beyond what you approved.",
+    "It reports back to you with what they said. You check it before anything goes to the client.",
+  ].map(t => `<li>${t}</li>`).join("");
+  $("#agDlg").showModal();
+}
+$("#agClose").onclick = () => $("#agDlg").close();
+$("#agDlg").addEventListener("close", () => AG_FROM && AG_FROM.focus());
+// ---- Step 5: message for the client (text or email). Only sourced facts; unknown -> "call first and ask". ----
+let SEND_ITEMS = [], FMT = "T";
+const SEND_STATUS = {eligible_now: "You qualify now.", likely_fit: "You may qualify. They will check.", eligible_later: "You can apply later."};
+const COST_TXT = {free: "Free.", sliding_scale: "Cost is based on what you can pay."};
+function renderSend(P) {
+  // Default: the top 3 places only. Programs and the other places that may help are there to add.
+  SEND_ITEMS = [];
+  const seen = new Set(P.sites.top.map(t => t.service_id));
+  P.sites.top.forEach(t => SEND_ITEMS.push({kind: "place", d: t, on: !t.sensitive, top: true}));
+  P.top_steps.filter(s => SEND_STATUS[s.status]).forEach(s => SEND_ITEMS.push({kind: "program", d: s, on: false}));
+  (P.sites.more || []).forEach(g => g.items.forEach(t => {
+    if (!seen.has(t.service_id)) { seen.add(t.service_id); SEND_ITEMS.push({kind: "place", d: t, on: false, need: g.need}); }
+  }));
+  const row = (it, i) => `<label><input type="checkbox" data-i="${i}" ${it.on ? "checked" : ""}>
+    <span><span class="kind">${it.kind === "program" ? "Program" : it.top ? "Top 3 place" : "Place"}</span>${esc(it.kind === "program" ? it.d.label : it.d.name.split(": ")[0])}
+    ${it.d.sensitive ? `<span class="sens">Sensitive. Left out by default: check it's safe to name in a text or email on a device that may be shared.</span>` : ""}</span></label>`;
+  const idx = SEND_ITEMS.map((it, i) => [it, i]);
+  const progs = idx.filter(([it]) => it.kind === "program"), more = idx.filter(([it]) => it.kind === "place" && !it.top);
+  $("#pickList").innerHTML = idx.filter(([it]) => it.top).map(([it, i]) => row(it, i)).join("")
+    + (progs.length || more.length ? `<details class="addmore" id="addMore"><summary><span id="addMoreTxt"></span></summary>
+      ${progs.length ? `<p class="grp">Programs to apply for</p>${progs.map(([it, i]) => row(it, i)).join("")}` : ""}
+      ${more.length ? `<p class="grp">More places that may help</p>${moreGroups(more, row)}` : ""}</details>` : "");
+  $("#pickList").querySelectorAll("input").forEach(c => c.onchange = () => { SEND_ITEMS[+c.dataset.i].on = c.checked; buildMsg(); });
+  $("#pickList").querySelectorAll("[data-mg]").forEach(b => b.onclick = () => {
+    const box = b.closest(".mgrp"), open = b.getAttribute("aria-expanded") !== "true";
+    box.querySelectorAll(".mhide").forEach(el => el.hidden = !open);
+    b.setAttribute("aria-expanded", String(open));
+    b.textContent = open ? "Show fewer" : b.dataset.more;
+    if (open) box.querySelector(".mhide input")?.focus();
+  });
+  buildMsg();
+}
+// More places, grouped by the need they cover: the best one shows, the rest open on request.
+function moreGroups(more, row) {
+  const groups = [];
+  more.forEach(p => { const g = groups.find(x => x.need === p[0].need); g ? g.items.push(p) : groups.push({need: p[0].need, items: [p]}); });
+  return groups.map((g, gi) => {
+    const rest = g.items.length - 1, label = `Show ${rest} more for ${NEED(g.need)}`;
+    return `<div class="mgrp" id="mg${gi}"><p class="mneed">${esc(NEED(g.need))}</p>${row(...g.items[0])}
+      ${rest ? `<div class="mhide" hidden>${g.items.slice(1).map(p => row(...p)).join("")}</div>
+      <button type="button" class="linkbtn" data-mg="${gi}" data-more="${esc(label)}" aria-expanded="false" aria-controls="mg${gi}">${esc(label)}</button>` : ""}</div>`;
+  }).join("");
+}
+function addMoreLabel() {
+  const ex = SEND_ITEMS.filter(it => !it.top), on = ex.filter(it => it.on).length;
+  if ($("#addMoreTxt")) $("#addMoreTxt").textContent = `Add more to the message (${ex.length} more${on ? `, ${on} added` : ""})`;
+}
+function itemLines(it, n, email) {
+  const L = [];
+  if (it.kind === "program") {
+    const s = it.d;
+    L.push(`${n}. ${s.label}`);
+    L.push(s.status === "eligible_later" && s.starts ? `You can apply from ${s.starts}.` : SEND_STATUS[s.status]);
+    if (s.client_link) L.push(email ? `How to sign up and what to bring: see the official page ${s.client_link}` : `Sign up and what to bring: ${s.client_link}`);
+    else L.push("How to sign up and what to bring: ask your navigator.");
+    if (s.waitlist) L.push("There is often a waitlist. Apply soon.");
+    return L;
+  }
+  const t = it.d, su = t.signup || {};
+  L.push(`${n}. ${t.name.split(": ")[0]}`);  // some source names carry a description after a colon
+  if (t.phone) L.push(`Phone: ${t.phone}`);
+  if (t.address) L.push(`Where: ${t.address}`);
+  else if (!(t.modality || []).includes("in_person")) L.push("By phone or online.");
+  if (su.who) L.push(`Who it's for: ${su.who.text}`);
+  if (!su.how && !su.bring) L.push("Call first. Ask how to sign up and what to bring.");
+  else {
+    L.push(`How to sign up: ${su.how ? su.how.text : "Call first and ask."}`);
+    L.push(`What to bring: ${su.bring ? su.bring.text : "Call first and ask."}`);
+  }
+  if (COST_TXT[t.cost]) L.push(COST_TXT[t.cost]);
+  if (su.apple_health) L.push(su.apple_health.text);
+  if (t.hours) L.push(`Hours: ${t.hours}`);
+  if (t.url) L.push(`More: ${t.url}`);
+  if (email) {
+    const srcs = [...new Set([t.source_url, su.how?.url, su.bring?.url, su.who?.url].filter(Boolean))];
+    L.push(`Source: ${srcs.join(" , ")}${t.checked ? ` (checked ${t.checked})` : ""}`);
+  }
+  return L;
+}
+function buildMsg() {
+  addMoreLabel();
+  const email = FMT === "E", picked = SEND_ITEMS.filter(i => i.on);
+  const body = [email ? "Hi,\n\nHere are your next steps from today's visit." : "Hi! Here are your next steps from today's visit."];
+  picked.forEach((it, i) => body.push(itemLines(it, i + 1, email).join("\n")));
+  body.push(email
+    ? "These are screening results, not a final decision. Each program or place makes its own decision.\nWhere we don't know how to sign up or what to bring, please call first and ask, so there are no surprises.\nEverything here comes from each program's or place's own public information."
+    : "These are screening results, not a final decision. If it says call first, please call and ask so there are no surprises.");
+  const text = picked.length ? body.join("\n\n") : "";
+  $("#sms").textContent = text || "Pick at least one item to include.";
+  $("#smsCount").textContent = picked.length ? `${picked.length} item${picked.length > 1 ? "s" : ""} · ${text.length} characters${!email && text.length > 160 ? " (sends as several texts)" : ""}` : "";
+  const subj = "Your next steps from today's visit";
+  const a = $("#openApp");
+  a.textContent = email ? "Open in email" : "Open in Messages";
+  a.href = !picked.length ? "#" : email ? `mailto:?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(text)}` : `sms:?&body=${encodeURIComponent(text)}`;
+  a.classList.toggle("disabled", !picked.length);
+  a.setAttribute("aria-disabled", String(!picked.length));
+}
+function setFmt(f) {
+  FMT = f;
+  $("#fmtT").setAttribute("aria-selected", f === "T"); $("#fmtE").setAttribute("aria-selected", f === "E");
+  buildMsg();
+}
+$("#fmtT").onclick = () => setFmt("T");
+$("#fmtE").onclick = () => setFmt("E");
+$("#openApp").addEventListener("click", e => { if ($("#openApp").getAttribute("aria-disabled") === "true") e.preventDefault(); });
+$("#copyMsg").onclick = async () => {
+  try { await navigator.clipboard.writeText($("#sms").textContent); $("#copyMsgNote").textContent = "Copied."; }
+  catch { $("#copyMsgNote").textContent = "Couldn't copy. Select the text and copy it."; }
+};
+
+// ---- Step 4: cards, search + filters, more options, map ----
+function cardHtml(t, i) {
+    const have = new Set(t.access_badges), su = t.signup || {};
+    const approx = t.map_precision && t.map_precision !== "exact";
+    const dist = t.distance_km != null ? (approx && t.distance_km < 0.2 ? "in the client's ZIP" : (approx ? "about " : "") + MI(t.distance_km))
+      : (t.modality || []).includes("in_person") ? "distance unknown" : "phone or online";
+    const [nm, ...rest] = t.name.split(": "), desc = rest.join(": ");  // some source names carry a description after a colon
+    const title = t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(nm)}<span class="vh"> (opens in new tab)</span></a>` : esc(nm);
+    const extra = t.why.split("; ").slice(1);  // the first part repeats "Helps with"
+    const addr = t.address ? (t.lat != null ? `<button class="alink" data-pin="top${i}" aria-label="${esc(t.address)}, show on map">${esc(t.address)}</button>` : `<span>${esc(t.address)}</span>`) : `<span class="mute">${(t.modality || []).includes("in_person") ? "Address not listed" : "By phone or online"}</span>`;
+    const contact = [t.phone ? `<a href="tel:${esc(t.phone.replace(/[^\d+]/g, ""))}">${ICON.phone}${esc(t.phone)}</a>` : "",
+      t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${ICON.globe}${esc(host(t.url))}<span class="vh"> (opens in new tab)</span></a>` : ""].filter(Boolean).join("");
+    const elig = [STATUS_TXT[t.eligibility] || t.eligibility, su.who ? su.who.text : ""].filter(Boolean).join(". ");
+    return `<li class="rcard" id="site${i}">
+      <div class="rnum" aria-hidden="true">${i + 1}</div>
+      <h3 class="rtitle"><span class="vh">${i + 1}. </span>${title}</h3>
+      ${t.org && t.org !== nm ? `<div class="rat">at ${esc(t.org)}</div>` : ""}
+      ${t.priority_rank && !ACTIVE ? `<div class="prio">Client's #${t.priority_rank} priority: ${esc(NEED(SRCH_S.priorities[t.priority_rank - 1]))}</div>`
+        : ACTIVE && CHIPS.has("reviews") && prioRank(t) < 99 ? `<div class="prio">${SRCH_S.priorities && SRCH_S.priorities.length ? `Client's #${prioRank(t) + 1} priority` : "Asked for"}: ${esc(NEED(prioNeeds()[prioRank(t)]))}</div>` : ""}
+      ${desc ? `<p class="rdesc">${esc(desc)}</p>` : ""}
+      <div class="raddr">${addr}<span class="rdist">${esc(dist)}</span></div>
+      ${contact ? `<div class="rcontact">${contact}</div>` : `<div class="rcontact mute">No phone or website listed</div>`}
+      <dl class="rfacts">
+        <div><dt>${ICON.tag}Helps with:</dt><dd>${esc(t.needs_met.map(n => NEED(n)).join(", "))}</dd></div>
+        ${extra.length ? `<div><dt>${ICON.why}Good to know:</dt><dd>${esc(extra.join("; "))}</dd></div>` : ""}
+        <div><dt>${ICON.lang}Languages:</dt><dd>${t.languages.length ? esc(t.languages.join(", ")) : '<span class="mute">Not listed</span>'}</dd></div>
+        <div><dt>${ICON.info}Eligibility:</dt><dd>${esc(elig)}</dd></div>
+        ${t.hours ? `<div><dt>${ICON.clock}Hours:</dt><dd>${esc(t.hours)}</dd></div>` : ""}
+      </dl>
+      <div class="greviews" data-sid="${esc(t.service_id)}"></div>
+      <details class="racc"><summary>Access and source</summary>
+        <div class="small"><b>Access burden</b> · ${t.burden_score ?? 0}/100 confirmed easy</div>
+        <div class="bar"><i style="width:${t.burden_score || 0}%"></i></div>
+        ${t.access_badges.filter(b => b.startsWith("staff speak")).map(b => `<span class="badge">${esc(b)}</span>`).join("")}
+        ${BADGES.map(b => `<span class="badge ${have.has(b) ? "" : "u"}">${esc(b)}</span>`).join("")}
+        <p class="small mute" style="margin:6px 0 0">Struck-through badges are unknown, never assumed. Source: <a href="${esc(t.source_url)}" target="_blank" rel="noopener">${esc(t.source_name || "source")}<span class="vh"> (opens in new tab)</span></a></p>
+      </details>
+    </li>`;
+}
+// Search + filters over every eligible place nearby (S.nearby). Without any, the list is the top 3 picks.
+// A filter on a fact the source may not state (free, walk-in, LGBTQ+...) hides places that don't say,
+// but says how many and lets the navigator show them: blank never means "no".
+let SRCH_S = null, CUR = [], ACTIVE = false, SHOWN = 10, INCL_UNK = false;
+const CHIPS = new Set();
+const PAGE = 10;
+const badge = (b, u) => t => t.access_badges.includes(b) ? true : (t.access_unknown || []).includes(u) ? null : false;
+const FILT = {
+  free: t => ["free", "sliding_scale"].includes(t.cost) ? true : t.cost ? false : null,
+  walkin: badge("Walk-in, no appointment", "walk_in"),
+  phone: badge("Can start by phone", "phone_option"),
+  evening: badge("Evening or weekend hours", "evening_weekend"),
+  lgbtq: t => t.lgbtq ? true : null,  // only from the org's own words; absence is unknown, never "no"
+  reviews: t => !!t.has_reviews && prioRank(t) < 99,  // a checked Google listing and one of the client's priorities
+};
+// The client's priorities in order; without a ranking, the needs they asked for.
+const prioNeeds = () => (SRCH_S && SRCH_S.priorities && SRCH_S.priorities.length) ? SRCH_S.priorities : (PLAN ? PLAN.needs_asked : []);
+function prioRank(t) { const pr = prioNeeds(); const r = Math.min(...t.needs_met.map(n => pr.indexOf(n)).filter(i => i >= 0)); return isFinite(r) ? r : 99; }
+const langList = t => t.languages.flatMap(l => l.split(/\s*;\s*/)).filter(l => l && !/^\.+$/.test(l));  // some sources list several in one value
+function setupSearch(S) {
+  const nb = S.nearby || [];
+  const needs = [...new Set(nb.flatMap(t => t.needs_met))].sort((a, b) => NEED(a).localeCompare(NEED(b)));
+  $("#fNeed").innerHTML = `<option value="">All needs</option>` + needs.map(n => `<option value="${esc(n)}">${esc(NEED(n).replace(/^./, c => c.toUpperCase()))}</option>`).join("");
+  const langs = [...new Set(nb.flatMap(t => langList(t)))].sort();
+  $("#fLang").innerHTML = `<option value="">Any language</option>` + langs.map(l => `<option>${esc(l)}</option>`).join("");
+  $("#q").value = ""; ["#fNeed", "#fDist", "#fLang"].forEach(k => $(k).value = ""); $("#fSort").value = "match";
+  CHIPS.clear(); document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "false"));
+  $("#revLbl").textContent = `Has reviews, fits priorities (${nb.filter(FILT.reviews).length})`;
+  INCL_UNK = false;
+}
+function hay(t) {
+  return t._h || (t._h = [t.name, t.org, t.address, t.phone, t.hours, ...t.needs_met.map(NEED), ...(t.tags || []).map(x => x.replace(/_/g, " ")), ...t.languages].filter(Boolean).join(" ").toLowerCase());
+}
+function applySearch(keepPage) {
+  const S = SRCH_S; if (!S) return;
+  const q = $("#q").value.trim().toLowerCase(), need = $("#fNeed").value, dist = +$("#fDist").value, lang = $("#fLang").value, sort = $("#fSort").value;
+  ACTIVE = !!(q || need || dist || lang || CHIPS.size || sort !== "match");
+  if (!keepPage) SHOWN = PAGE;
+  let unk = 0;
+  if (!ACTIVE) CUR = S.top;
+  else {
+    const words = q.split(/\s+/).filter(Boolean);
+    const rows = (S.nearby || []).map((t, idx) => ({t, idx})).filter(({t}) => {
+      if (words.length && !words.every(w => hay(t).includes(w))) return false;
+      if (need && !t.needs_met.includes(need)) return false;
+      let blank = false;
+      if (dist) {
+        if (t.distance_km == null) { if ((t.modality || []).includes("in_person")) blank = true; }  // phone/online places reach everyone
+        else if (t.distance_km / 1.609 > dist) return false;
+      }
+      if (lang) { if (!t.languages.length) blank = true; else if (!langList(t).includes(lang)) return false; }
+      for (const f of CHIPS) { const v = FILT[f](t); if (v === false) return false; if (v === null) blank = true; }
+      if (blank) { unk++; return INCL_UNK; }
+      return true;
+    });
+    const d = t => t.distance_km ?? 999;
+    rows.sort(sort === "near" ? (a, b) => d(a.t) - d(b.t) || a.idx - b.idx
+      : sort === "az" ? (a, b) => a.t.name.localeCompare(b.t.name)
+      : CHIPS.has("reviews") ? (a, b) => prioRank(a.t) - prioRank(b.t) || a.idx - b.idx  // #1 priority first
+      : (a, b) => a.idx - b.idx);
+    CUR = rows.map(r => r.t);
+  }
+  const list = ACTIVE ? CUR.slice(0, SHOWN) : CUR;
+  $("#sites").innerHTML = list.map(cardHtml).join("") + (ACTIVE && !CUR.length ? `<li class="card">No places match. Try fewer filters${unk && !INCL_UNK ? ", or show places whose source doesn't say" : ""}.</li>` : "");
+  $("#sites").querySelectorAll("[data-pin]").forEach(b => b.onclick = () => mapFocus(b.dataset.pin));
+  loadGoogleReviews();
+  $("#fMore")?.remove();
+  if (ACTIVE && CUR.length > SHOWN) {
+    $("#sites").insertAdjacentHTML("afterend", `<button class="btn sec fmore" id="fMore" type="button">Show ${Math.min(PAGE, CUR.length - SHOWN)} more of ${CUR.length - SHOWN}</button>`);
+    $("#fMore").onclick = () => { SHOWN += PAGE; applySearch(true); };
+  }
+  ["#unmet", "#moreCard", "#exclWrap"].forEach(k => $(k).classList.toggle("hidden", ACTIVE));
+  if (!ACTIVE) $("#moreCard").classList.toggle("hidden", !(S.more || []).length);
+  $("#s4title").textContent = ACTIVE ? "Places near the client" : "Top 3 places near the client";
+  $("#legTop").textContent = ACTIVE ? "Results shown (number matches the list)" : "Top 3 (number matches the list)";
+  const total = (S.nearby || []).length;
+  $("#fStat").innerHTML = !ACTIVE
+    ? `<span>Showing our top 3 picks. Search or filter ${total < (S.nearby_total || 0) ? `the ${total.toLocaleString("en-US")} best-matching of ${S.nearby_total.toLocaleString("en-US")}` : `all ${total.toLocaleString("en-US")}`} places nearby the client can use.</span>`
+    : `<span><b>${CUR.length.toLocaleString("en-US")} place${CUR.length === 1 ? "" : "s"}</b> match${CUR.length === 1 ? "es" : ""}${CUR.length > SHOWN ? ` · showing ${SHOWN}` : ""}</span>`
+      + (unk ? `<label><input type="checkbox" id="fUnk" ${INCL_UNK ? "checked" : ""}> ${INCL_UNK ? "Including" : "Also show"} ${unk} place${unk === 1 ? "" : "s"} whose source doesn't say</label>` : "")
+      + `<button class="btn link" type="button" id="fClear" style="min-height:32px;padding:0">Clear search and filters</button>`;
+  if ($("#fUnk")) $("#fUnk").onchange = e => { INCL_UNK = e.target.checked; applySearch(); };
+  if ($("#fClear")) $("#fClear").onclick = () => { setupSearch(S); applySearch(); $("#q").focus(); };
+  mapBuild(S);
+}
+let SRCH_T = null;
+$("#q").addEventListener("input", () => { clearTimeout(SRCH_T); SRCH_T = setTimeout(() => applySearch(), 150); });
+["#fNeed", "#fDist", "#fLang", "#fSort"].forEach(k => $(k).addEventListener("change", () => applySearch()));
+document.querySelectorAll(".chip").forEach(c => c.onclick = () => {
+  const on = c.getAttribute("aria-pressed") !== "true";
+  c.setAttribute("aria-pressed", String(on)); on ? CHIPS.add(c.dataset.f) : CHIPS.delete(c.dataset.f);
+  applySearch();
+});
+function whereTxt(t) {
+  return t.distance_km != null ? MI(t.distance_km) : (t.modality || []).includes("in_person") ? "distance unknown" : "by phone or online";
+}
+function renderMore(S) {
+  const groups = S.more || [];
+  $("#moreCard").classList.toggle("hidden", !groups.length);
+  $("#more").innerHTML = groups.map((g, gi) => `<details data-g="${gi}">
+    <summary>More options for ${esc(NEED(g.need))} (${g.items.length})</summary>
+    <ul>${g.items.map((t, i) => `<li>
+      <b>${esc(t.name)}</b> <span class="mute small">· ${esc(whereTxt(t))}</span>
+      <div class="kv small"><span>Lower because:</span> ${esc(t.lower_because.join("; "))}</div>
+      ${t.unknown.length ? `<div class="kv small"><span>We don't know:</span> ${esc(t.unknown.join(", "))}</div>` : ""}
+      <div class="kv small">${esc(t.phone || "Phone not listed")}${t.address ? " · " + esc(t.address) : ""}${t.url ? ` · <a href="${esc(t.url)}" target="_blank" rel="noopener">Website<span class="vh"> (opens in new tab)</span></a>` : ""}
+        ${t.lat != null ? ` · <button class="btn link sm" style="min-height:32px;padding:0" data-pin="m${gi}_${i}">Show on map</button>` : ""}</div>
+    </li>`).join("")}</ul></details>`).join("");
+  $("#more").querySelectorAll("details").forEach(d => d.addEventListener("toggle", () => mapMore(+d.dataset.g, d.open)));
+  $("#more").querySelectorAll("[data-pin]").forEach(b => b.onclick = () => mapFocus(b.dataset.pin));
+}
+
+let MAP = null, PINS = {}, MORE_LAYERS = [], MAP_BOUNDS = null, MAP_S = null;
+const CALM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function pinIcon(cls, label) {
+  const size = cls.includes("more") ? 16 : 30;
+  return L.divIcon({className: "", html: `<div class="pin ${cls}">${label}</div>`, iconSize: [size, size], iconAnchor: [size / 2, size / 2], popupAnchor: [0, -size / 2]});
+}
+function popupHtml(t, tag) {
+  const approx = t.map_precision && t.map_precision !== "exact" ? `<div class="mute">Location approximate (${esc(t.map_precision === "zip" ? "its ZIP area" : "its city")})</div>` : "";
+  return `<b>${esc(tag)}${esc(t.name)}</b><div>${esc(whereTxt(t))}${t.address ? " · " + esc(t.address) : ""}</div>${approx}`;
+}
+function mapBuild(S) {
+  MAP_S = S;
+  if (typeof L === "undefined") { $("#map").innerHTML = `<p class="mute small" style="padding:16px">The map couldn't load (no internet?). The list below has everything.</p>`; return; }
+  if (!MAP) {
+    MAP = L.map("map", {scrollWheelZoom: false, zoomAnimation: !CALM, fadeAnimation: !CALM, markerZoomAnimation: !CALM});
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 18,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'}).addTo(MAP);
+  }
+  MAP.eachLayer(l => { if (!(l instanceof L.TileLayer)) MAP.removeLayer(l); });
+  PINS = {}; MORE_LAYERS = [];
+  const pts = [];
+  if (S.home) {
+    const h = [S.home.lat, S.home.lon];
+    L.circle(h, {radius: S.travel_limit_km * 1000, color: "#5A6478", weight: 2, dashArray: "6 6", fill: false, interactive: false}).addTo(MAP);
+    L.circle(h, {radius: S.home.precision === "zip" ? 900 : 4000, color: "#8FAEE6", weight: 1, fillColor: "#D6E4FD", fillOpacity: .8})
+      .bindTooltip(S.home.precision === "zip" ? `Client's area: ZIP ${S.zip}` : `Client's area: ${S.county} County`).addTo(MAP);
+    pts.push(h);
+  }
+  $("#rangeTxt").textContent = `Travel range: ${MI(S.travel_limit_km)}`;
+  CUR.forEach((t, i) => {
+    if (t.lat == null || (ACTIVE && i >= SHOWN)) return;
+    const approx = t.map_precision !== "exact";
+    const m = L.marker([t.lat, t.lon], {icon: pinIcon("top" + (approx ? " approx" : ""), i + 1), title: `${i + 1}. ${t.name}`, alt: `${i + 1}. ${t.name}`, zIndexOffset: 1000 - i})
+      .bindPopup(popupHtml(t, `${i + 1}. `)).addTo(MAP);
+    m.on("click", () => { lightCard(i); const c = $("#site" + i); if (c && !inView(c)) c.scrollIntoView({behavior: CALM ? "auto" : "smooth", block: "nearest"}); });
+    PINS["top" + i] = m; pts.push([t.lat, t.lon]);
+  });
+  (ACTIVE ? [] : S.more || []).forEach((g, gi) => {
+    const layer = L.layerGroup();
+    g.items.forEach((t, i) => {
+      if (t.lat == null) return;
+      PINS[`m${gi}_${i}`] = L.marker([t.lat, t.lon], {icon: pinIcon("more", ""), title: t.name, alt: t.name}).bindPopup(popupHtml(t, `More for ${NEED(g.need)}: `)).addTo(layer);
+    });
+    MORE_LAYERS.push(layer);
+  });
+  const offWhy = t => !(t.modality || []).includes("in_person") ? "online or by phone, no address"
+    : !t.address ? "no address listed"
+    : /\d/.test(t.address) ? "address couldn't be placed on the map"
+    : /multiple|several|various/i.test(t.address) ? "several locations, see its website" : "no street address listed";
+  const off = (ACTIVE ? [] : S.top).map((t, i) => t.lat == null ? `${i + 1}. ${t.name.split(": ")[0]}: ${offWhy(t)}.` : null).filter(Boolean);
+  $("#offmap").innerHTML = off.length ? `<b>Not on the map</b><br>${off.map(esc).join("<br>")}` : "";
+  MAP_BOUNDS = pts.length ? L.latLngBounds(pts) : null;
+  mapShow();
+}
+function mapShow() {
+  if (!MAP || $("#s4").classList.contains("hidden")) return;
+  MAP.invalidateSize();
+  if (MAP_BOUNDS) MAP.fitBounds(MAP_BOUNDS.pad(.25), {maxZoom: 14, animate: false});
+  else MAP.setView([47.4, -120.5], 6);
+}
+function mapMore(gi, open) {
+  const layer = MORE_LAYERS[gi];
+  if (!MAP || !layer) return;
+  if (open) {
+    layer.addTo(MAP);
+    const b = L.latLngBounds([]);
+    if (MAP_BOUNDS) b.extend(MAP_BOUNDS);
+    layer.eachLayer(m => b.extend(m.getLatLng()));
+    if (b.isValid()) MAP.fitBounds(b.pad(.2), {maxZoom: 14, animate: !CALM});
+  } else MAP.removeLayer(layer);
+}
+function mapFocus(key) {
+  const m = PINS[key];
+  if (!MAP || !m) return;
+  if (key.startsWith("m")) { const gi = +key.slice(1).split("_")[0]; const d = $(`#more details[data-g="${gi}"]`); if (!d.open) d.open = true; MORE_LAYERS[gi].addTo(MAP); }
+  if (!inView($("#map"))) $("#map").scrollIntoView({behavior: CALM ? "auto" : "smooth", block: "center"});
+  MAP.setView(m.getLatLng(), Math.max(MAP.getZoom(), 14), {animate: !CALM});
+  m.openPopup();
+  if (key.startsWith("top")) lightCard(+key.slice(3));
+}
+function inView(el) { const r = el.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }
+function lightCard(i) {
+  document.querySelectorAll("#sites .rcard").forEach((el, j) => el.classList.toggle("lit", j === i));
+}
+
 init().catch(e => { $("#err1").textContent = "Server not reachable: " + e.message; $("#err1").style.display = "block"; });
 </script>
 </body>

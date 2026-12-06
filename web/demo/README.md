@@ -3,9 +3,23 @@
 **Synthetic data only.** Every transcript here is fictional. Never paste a real visit into this demo.
 
 ```
-python3 web/demo/server.py          # open http://localhost:8765
+python3 web/demo/server.py                # open http://localhost:8765
+python3 web/demo/server.py --follow-main  # same, and pull new data from origin/main every 10 minutes
 python3 -m unittest discover web/demo/tests
 ```
+
+**Run it in GitHub Codespaces (no install):** on the repo page, pick this branch, then **Code → Codespaces →
+Create codespace**. The demo starts on its own and opens on port 8765 (`.devcontainer/devcontainer.json`). For live
+extraction and Google reviews, add `OPENAI_API_KEY` and `GOOGLE_PLACES_API_KEY` as Codespaces secrets
+(github.com → Settings → Codespaces → Secrets, and allow this repo). Without them the sample transcripts still work.
+To share it, set port 8765's visibility to your organization or public in the Ports tab; it stays up only while the
+codespace runs. Log: `/tmp/demo.log`.
+
+The server restarts itself when the services database, the recommender, the engine or the demo's code changes
+on disk, so it always serves what is in the checkout. `--follow-main` keeps the checkout current: every 10 minutes
+(`--every` seconds) it fetches `origin/main` and fast-forwards only, so it never merges or touches local edits.
+If it can't fast-forward (local commits, or a file you changed), it logs why and keeps the current data. The page
+header shows which data it's serving ("Data: 3,746 services, updated Dec 5").
 
 Stdlib Python, no install needed. It reads `data/services/out/services.json` and the run 3 engine from
 `evals/persona_experiment/v3/`, so run it on a checkout that has PRs 6, 10, 11 and 12 (or this branch).
@@ -43,6 +57,9 @@ Only step 2's draft. Two modes:
   `evals/benchmark_unite_us/cases_src.py`). Any edit to the transcript needs live mode.
 - **Live**: `pip install anthropic`, then `ant auth login` (or set `ANTHROPIC_API_KEY`), restart the server and
   tick "Use Claude live". Uses `claude-opus-5-5` with a JSON schema (`extract.py`); set `DEMO_MODEL` to change it.
+- **Live with OpenAI**: `pip install openai`, set `OPENAI_API_KEY`, restart the server and tick "Use OpenAI live".
+  Uses `gpt-6.2-sol` with a strict JSON schema; `DEMO_MODEL` changes it. Claude wins when both are set up;
+  `DEMO_PROVIDER=openai` (or `anthropic`) forces one. The verbatim-quote check is the same for both.
 
 Eligibility, ranking and dates never call a model.
 
@@ -58,6 +75,7 @@ Eligibility, ranking and dates never call a model.
 | `summary.py` | Note-style visit summary from confirmed answers (step 2) |
 | `static/index.html` | The five-step page (DM Sans and Instrument Serif from Google Fonts, system fallbacks offline) |
 | `samples/DEMO-01.json` | The demo visit, with its saved extraction |
+| `samples/easel/EASEL-0*.json` | The team's 6 synthetic EASEL test cases: the only transcripts in the dropdown. Conversation only; the case's variables table is kept as `expected` (never sent to the model). Each has a saved draft from a live run, so it runs offline |
 | `tests/test_demo.py` | Quote check, all 27 samples end to end, demo case expectations |
 | `tests/test_nudges.py` | Nudge shows when empty, never when declined, counts from the plan, every quote verbatim |
 

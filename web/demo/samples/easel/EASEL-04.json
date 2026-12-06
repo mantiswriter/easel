@@ -1,0 +1,79 @@
+{
+  "id": "EASEL-04",
+  "label": "Test Case 4",
+  "place": "ZIP 98003 (Federal Way)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "source_file": "EASEL_Test_Case_4_Transcript.docx",
+  "staff_role": "Community Resource Specialist (CRS)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CRS): Hi, thanks for talking with me today. I'm a community resource specialist. I'd like to hear how things are going and see whether there are resources that might help you and your family. How are you doing?\nClient: I'm alright. I'm pregnant, so there's a lot going on, but I'm okay.\nStaff (CRS): That makes sense. Pregnancy brings a lot of changes. Can I ask a few questions to get a better sense of your situation?\nClient: Sure.\nStaff (CRS): How old are you?\nClient: I'm 34.\nStaff (CRS): And what's your zip code?\nClient: 98003.\nStaff (CRS): Thanks, that's Federal Way. Some programs ask for demographic information, but you can skip anything you'd like. How do you describe your race?\nClient: Asian.\nStaff (CRS): And your gender identity?\nClient: Female.\nStaff (CRS): Thank you. Do you have health insurance?\nClient: Yes, private insurance.\nStaff (CRS): Okay. Are you working right now?\nClient: No, I'm unemployed. My husband works.\nStaff (CRS): Thanks for sharing that. About how much does your household make in a year?\nClient: About $45,000.\nStaff (CRS): Okay, thank you. So what's on your mind most right now? What kind of support would be helpful?\nClient: Mostly finances. With only my husband working, money is tight, and we're trying to plan for the baby.\nStaff (CRS): That's a lot of pressure, especially when you're getting ready for a new baby. When you say money is tight, what's the biggest area where you're feeling it?\nClient: Food, for one. Groceries are so expensive now. And then everything for the baby. Clothes, supplies, all of it adds up.\nStaff (CRS): That's completely understandable. Let's start with food. Depending on your household size and income, you might qualify for WIC. WIC helps pregnant people and families with young children get healthy foods, and it also offers nutrition support. There are also food banks in the Federal Way area, and some have regular grocery distributions. Would you be interested in either of those?\nClient: I didn't know if I'd qualify for WIC. I'd like to find out.\nStaff (CRS): We can check that together. Now for baby supplies and clothes, there are a few options. There are diaper banks, community programs that give out baby clothes and newborn essentials, and some organizations that help with bigger items. Would you like me to put together a list for you?\nClient: Yes, that would really help.\nStaff (CRS): Okay. You also mentioned finances more generally. Would it be helpful to talk with someone about budgeting or financial planning for the baby, or to look into other programs that help with household costs?\nClient: Yeah, I think so. Anything that helps us stretch what we have.\nStaff (CRS): That makes sense. I'll include some options for financial support and planning too. Let me make sure I've got everything. You're 34, pregnant, and living in 98003. You're not working right now, your husband works, and your household makes about $45,000 a year. You have private insurance. You'd like help with finances, food, and baby supplies and clothes. Did I get that right?\nClient: Yes, that's right.\nStaff (CRS): Great. Where would you like to start?\nClient: Probably checking on WIC and the baby supplies.\nStaff (CRS): That sounds like a good plan. I'll help you check your WIC eligibility and send you the list of baby supply resources. Then we can follow up on the financial support. Thank you for talking with me today.\nClient: Thank you. This was helpful.",
+  "expected": {
+    "Zip": "98003",
+    "Age": "34",
+    "Race": "Asian",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "Not specified (blank)",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Private",
+    "Income": "$45k",
+    "Social Needs": "Finance, food; baby supplies/clothes",
+    "Job Status": "Unemployed; husband works",
+    "Other": "Not specified (blank)"
+  },
+  "fields": {
+    "language": [
+      "English",
+      "I'm alright. I'm pregnant, so there's a lot going on, but I'm okay.",
+      true
+    ],
+    "help_wanted": [
+      "financial_strain;food;baby_supplies",
+      "You'd like help with finances, food, and baby supplies and clothes. Did I get that right?\nClient: Yes, that's right.",
+      false
+    ],
+    "pregnancy_status": [
+      "pregnant",
+      "I'm pregnant",
+      false
+    ],
+    "adults_in_household": [
+      "2",
+      "With only my husband working, money is tight, and we're trying to plan for the baby.",
+      true
+    ],
+    "household_income_monthly": [
+      "3750",
+      "About how much does your household make in a year?\nClient: About $45,000.",
+      true
+    ],
+    "insurance": [
+      "private",
+      "Yes, private insurance.",
+      false
+    ],
+    "employment": [
+      "not_working",
+      "No, I'm unemployed.",
+      false
+    ],
+    "age": [
+      "34",
+      "I'm 34.",
+      false
+    ],
+    "zip": [
+      "98003",
+      "98003.",
+      false
+    ],
+    "county": [
+      "King",
+      "Client: 98003.\nStaff (CRS): Thanks, that's Federal Way.",
+      true
+    ]
+  },
+  "fields_note": "Draft made by gpt-6.2-sol live extraction on 2026-12-05, saved so the demo runs offline. The navigator still confirms every field."
+}

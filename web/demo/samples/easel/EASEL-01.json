@@ -1,0 +1,89 @@
+{
+  "id": "EASEL-01",
+  "label": "Test Case 1",
+  "place": "ZIP 98118 (Seattle)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "source_file": "EASEL_Test_Case_1_Transcript.docx",
+  "staff_role": "Community Health Worker (CHW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CHW): Hi, thanks so much for taking the time to talk with me today. I'm a community health worker, and my job is really just to check in, hear how things are going for you, and see if there's anything I can help connect you with. Does that sound okay?\nClient: Yeah, that's fine.\nStaff (CHW): Great. So to start, how are you doing? How's the pregnancy going for you?\nClient: Honestly, it's been a lot. Being pregnant is hard enough, and I don't have a place to stay right now. I'm homeless.\nStaff (CHW): Thank you for telling me that. That's a lot to carry, especially while you're pregnant. I'm glad you're here, and we can take things one step at a time. Can I ask a few basic questions first so I know which programs might be a fit for you?\nClient: Sure.\nStaff (CHW): How old are you?\nClient: I'm 22.\nStaff (CHW): And what zip code are you usually in, or where you spend most of your time?\nClient: 98118.\nStaff (CHW): Okay, so the Rainier Valley area of Seattle. That helps me look for things close by. Some programs also ask for demographic information. You can skip anything you don't want to answer. How do you describe your race?\nClient: I'm Black.\nStaff (CHW): Thank you. And how do you describe your gender identity?\nClient: Female. And I'm queer, if that matters. It kind of does for me, actually.\nStaff (CHW): It absolutely matters, and thank you for sharing that. I'll keep that in mind and focus on places that are known to be affirming and welcoming for queer folks. Do you have health insurance right now?\nClient: Yeah, I have Medicaid.\nStaff (CHW): Good, that opens up some options for you. In Washington, Medicaid is called Apple Health, and it covers prenatal care and some other services we can talk about. Are you working right now?\nClient: No, I'm unemployed.\nStaff (CHW): Okay. Thanks for sharing that. You mentioned housing first. Can you tell me a bit more about what you need there?\nClient: I just need somewhere stable before the baby comes. And it's complicated because I have a pet, and a lot of shelters won't take pets. I'm not going to give them up.\nStaff (CHW): That makes a lot of sense. Your pet is family. There are some shelters and housing programs that accept pets, and there are also programs that can help with pet care, like food or vet care, when someone is unhoused. Would you be interested in me looking into both of those?\nClient: Yes, both. That would help a lot.\nStaff (CHW): Okay. What about food? Are you able to get enough to eat right now?\nClient: Not really. Some days are okay, some days aren't.\nStaff (CHW): I hear you. Eating enough is really important for you and the baby. There are a few options. WIC is a nutrition program for pregnant people that helps with healthy foods, and Basic Food, which is Washington's version of SNAP, can help with groceries. There are also food banks and free meal programs in your area. Would you want help applying for any of those?\nClient: Yeah. I've heard of WIC but never signed up.\nStaff (CHW): We can do that together. How are you getting around right now, like to appointments?\nClient: That's another thing. Transportation is hard. Getting to appointments isn't easy.\nStaff (CHW): That's really common, and there's help for it. Because you have Apple Health, you can get free rides to medical appointments, including prenatal visits. I can also look into reduced-fare transit options for you. Would that be helpful?\nClient: Yes, definitely.\nStaff (CHW): Okay. I also want to check in about how you're doing emotionally. Pregnancy plus everything you're dealing with can be really heavy. How has your mental health been?\nClient: Not great, honestly. It's been rough.\nStaff (CHW): Thank you for being honest with me. You don't have to go through that alone. Would you be open to connecting with someone for mental health support? I can look for providers who are queer-affirming and who take Apple Health.\nClient: Yeah, I think I'd like that, as long as they're okay with who I am.\nStaff (CHW): That will be a priority. Is there anything else going on that you'd want support with? Sometimes people are dealing with things like substance use, and there's no judgment here. I only ask so I can connect you with the right support if you want it.\nClient: Yeah, I've been dealing with substance use. I want to get help with it, especially now.\nStaff (CHW): I really appreciate you trusting me with that. Wanting support is a big step. There are programs that work specifically with pregnant people around substance use, and they focus on care, not judgment. Would you like me to include those in what I look into?\nClient: Yes.\nStaff (CHW): Okay, let me make sure I've got everything. You're 22, living in the 98118 area, currently homeless, and pregnant. You have Apple Health, and you're not working right now. You're looking for help with housing that allows your pet, pet care support, food, transportation to appointments, mental health support, and support with substance use. And you'd like everything to be queer-affirming. Did I miss anything?\nClient: No, that's it.\nStaff (CHW): Okay. Where would you like to start? We don't have to do everything today.\nClient: Probably housing and food first. Those are the biggest.\nStaff (CHW): That sounds like a good plan. Let's start there, and I'll follow up with you on the rest. You did a really good thing today by reaching out.\nClient: Thanks. I appreciate it.",
+  "expected": {
+    "Zip": "98118",
+    "Age": "22",
+    "Race": "Black",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "Not specified (blank)",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "Not specified (blank)",
+    "Social Needs": "Housing, food, transportation",
+    "Job Status": "Unemployed",
+    "Other": "Mental health, queer, homeless, substance use, pet care"
+  },
+  "fields": {
+    "language": [
+      "English",
+      "Yeah, that's fine.",
+      true
+    ],
+    "help_wanted": [
+      "housing;pet_care;food;transportation;emotional_support",
+      "You're looking for help with housing that allows your pet, pet care support, food, transportation to appointments, mental health support, and support with substance use.",
+      true
+    ],
+    "pregnancy_status": [
+      "pregnant",
+      "Being pregnant is hard enough",
+      false
+    ],
+    "housing_status": [
+      "no_steady_place",
+      "I don't have a place to stay right now. I'm homeless.",
+      false
+    ],
+    "current_benefits": [
+      "medicaid",
+      "Yeah, I have Medicaid.",
+      false
+    ],
+    "insurance": [
+      "medicaid",
+      "Yeah, I have Medicaid.",
+      false
+    ],
+    "employment": [
+      "not_working",
+      "No, I'm unemployed.",
+      false
+    ],
+    "risk_factors": [
+      "perinatal_mental_health;substance_use",
+      "How has your mental health been?\nClient: Not great, honestly. It's been rough.\nStaff (CHW): Thank you for being honest with me. You don't have to go through that alone. Would you be open to connecting with someone for mental health support? I can look for providers who are queer-affirming and who take Apple Health.\nClient: Yeah, I think I'd like that, as long as they're okay with who I am.\nStaff (CHW): That will be a priority. Is there anything else going on that you'd want support with? Sometimes people are dealing with things like substance use, and there's no judgment here. I only ask so I can connect you with the right support if you want it.\nClient: Yeah, I've been dealing with substance use.",
+      true
+    ],
+    "age": [
+      "22",
+      "I'm 22.",
+      false
+    ],
+    "zip": [
+      "98118",
+      "98118.",
+      false
+    ],
+    "county": [
+      "King",
+      "98118.",
+      true
+    ],
+    "lgbtq_affirming": [
+      "required",
+      "Yeah, I think I'd like that, as long as they're okay with who I am.",
+      true
+    ]
+  },
+  "fields_note": "Draft made by gpt-6.2-sol live extraction on 2026-12-05, saved so the demo runs offline. The navigator still confirms every field."
+}
