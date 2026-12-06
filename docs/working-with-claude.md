@@ -3,8 +3,8 @@
 ## Setup (5 minutes)
 
 ```bash
-git clone https://github.com/mantiswriter/eligibility-navigator.git
-cd eligibility-navigator
+git clone https://github.com/mantiswriter/easel.git
+cd easel
 git checkout main && git pull
 python3 -m unittest discover -s data/services/tests   # should say OK
 ```
