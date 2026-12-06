@@ -169,7 +169,7 @@ COMMUNITY_OF_SOURCE_TEXT = {
     "Latino/a community": {"latino"}, "Latinx communities": {"latino"},
     "Asian": {"asian"}, "Native Hawaiian/Pacific Islander": {"pacific_islander"},
     "BIPOC families": {"poc"}, "mothers of color": {"poc"},
-    "African American families": {"black"}, "Black mothers": {"black"}, "Black and trans communities": {"black"},
+    "African American families": {"black"}, "Black and African American families": {"black"}, "Black mothers": {"black"}, "Black and trans communities": {"black"},
     "immigrants who speak Cantonese, Mandarin, Russian, Vietnamese, Ukrainian, Spanish": {"immigrant_refugee"},
     "refugees": {"immigrant_refugee"}, "immigrants": {"immigrant_refugee"},
     "Afghan immigrants and refugees": {"afghan", "immigrant_refugee"}, "Afghan families": {"afghan"},

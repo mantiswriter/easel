@@ -51,7 +51,7 @@ Not covered by these 3: housing.
 
 Clearly not eligible (sites hidden):
 
-- wic: Income $6430 > $5088 for 4. Rules: cfr-7-246-7, doh-wic-eligibility. 12 nearby sites hidden.
+- wic: Income $6430 > $5088 for 4. Rules: cfr-7-246-7, doh-wic-eligibility. 4 nearby sites hidden.
 - housing coordinated entry: No housing crisis reported. Rules: commerce-coordinated-entry, wa-gov-housing. 3 nearby sites hidden.
 - diaper program: Distributors prioritize low-income families; income above 200% FPL. Rules: commerce-diaper-program.
 - liheap: Gross $6430 > $3415; net income might still qualify. Rules: commerce-liheap.
