@@ -12,6 +12,7 @@ teammate (or their Claude session) can go from a question to the evidence in two
 | [research.md](research.md) | User interviews, competitor landscape, why Unite Us was the benchmark |
 | [status.md](status.md) | Open PRs, work in progress, open team decisions, known gaps, next steps |
 | [glossary.md](glossary.md) | Program names, statuses and acronyms |
+| [claude-work-summary.md](claude-work-summary.md) | What Claude built over the 3 days, how it was tested, the data audit, and what's still open (2026-12-06) |
 | [working-with-claude.md](working-with-claude.md) | How teammates should run their own Claude sessions on this repo, with example prompts |
 | [intake-fields.md](intake-fields.md) | Shared contract: the intake fields (survey v3) |
 | [api.md](api.md) | Shared contract: `POST /eligibility` (stub; not built yet) |
