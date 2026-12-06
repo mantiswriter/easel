@@ -10,6 +10,8 @@ database tests and 23 demo tests all pass on that commit.
 **Caveat on every result:** all people in this repo are synthetic (ids start with `SYN`). The benchmark was run and
 scored by Claude, not a blind human rater (see [results.md](results.md), "Caveats").
 
+The writeup the team submitted is [`docs/submission/Easel_Brown_Team1.pdf`](submission/Easel_Brown_Team1.pdf) (added in PR 88).
+
 ## In one paragraph
 
 We built a Washington perinatal benefits navigator for clinicians and social workers. A navigator records a visit,
