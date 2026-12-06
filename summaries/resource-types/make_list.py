@@ -77,7 +77,7 @@ Z = [('98118', 'Rainier Valley'), ('98003', 'Federal Way'), ('98948', 'Toppenish
 sha = subprocess.check_output(['git', 'rev-parse', '--short', 'origin/main']).decode().strip()
 o = []
 o.append("# Resource types in the services database\n")
-o.append(f"As of 2026-12-06, counted from `data/services/out/services.json` on `main` (commit {sha}, after resource round 23, PR 69). "
+o.append(f"As of 2026-12-06, counted from `data/services/out/services.json` on `main` (commit {sha}, after data audit round 33, PR 84). "
          "Regenerate with `python3 summaries/resource-types/make_list.py`.\n")
 o.append(f"The database holds **{D['total']:,} services**, each tagged with one or more of **{len(rows)} resource types** in "
          f"{len(G) - 1} groups. {D['statewide']} of them are statewide services, mostly phone or online.\n")

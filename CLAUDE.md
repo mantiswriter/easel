@@ -24,7 +24,7 @@ The lane folders `extraction/`, `engine/`, `api/` hold only READMEs. The working
 |---|---|
 | Rules engine (19 programs, deterministic) | `evals/persona_experiment/v3/engine_v3.py` (prototype; the Lane B engine will replace it) |
 | Intake survey (needs-first, v3) | `evals/persona_experiment/v3/survey_v3.json` → `SURVEY_V3.md`; contract in `docs/intake-fields.md` |
-| Services database (4,584 WA sites, 39 counties) | `data/services/` (`build.py`, `sources/`, `curated/`, `manual/`, `out/`) |
+| Services database (3,746 WA sites, 39 counties, after the rounds 24 to 33 audit) | `data/services/` (`build.py`, `sources/`, `curated/`, `manual/`, `out/`) |
 | Top-3 site recommender | `data/services/recommend.py` |
 | Demo web app (transcript → form → eligibility → top 3 → follow-up) | `web/demo/` (`python3 web/demo/server.py`) |
 | Benchmark vs Unite Us (26 synthetic visits) | `evals/benchmark_unite_us/` |

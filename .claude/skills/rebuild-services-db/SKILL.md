@@ -22,7 +22,7 @@ Notes:
   passes none.
 
 Check `data/services/out/build_report.json`:
-- `total_records` (4,584 at PR 25), `counties_covered` (39), `errors` (must be empty), `fetch_errors`,
+- `total_records` (3,746 after PR 84), `counties_covered` (39), `errors` (must be empty), `fetch_errors`,
   `per_source`, `issue_counts` (warnings like stale data are expected for WIC), `field_coverage`, `evidence`.
 - Compare with the previous build (`git diff --stat data/services/out/`); explain big drops.
 

@@ -10,8 +10,7 @@ near you without saying whether **this person** qualifies or which place fits wh
 **Easel** turns a visit transcript into a checked intake, an eligibility screen for 19 WA programs, the top 3
 nearby places for the needs the client asked for, and a dated follow-up plan.
 
-- **Live demo:** https://easel-wa.vercel.app (password-protected; ask the team). Its code is on the
-  `web/openai-extraction` branch until that PR merges.
+- **Live demo:** https://easel-wa.vercel.app (password-protected; ask the team). Its code is in `web/demo/`.
 - All data in this repo is **synthetic**. Never paste a real visit into the demo.
 
 ## How it works
@@ -38,7 +37,7 @@ Stdlib Python 3.8+, no install.
 python3 web/demo/server.py                            # demo at http://localhost:8765
 python3 -m unittest discover web/demo/tests           # demo tests
 python3 -m unittest discover -s data/services/tests   # services database tests
-python3 evals/site_recs/edge_cases/run.py             # 100 synthetic edge-case profiles
+python3 evals/site_recs/edge_cases/run.py             # 306 synthetic edge-case profiles, all 39 counties
 ```
 
 Without an API key the demo runs on its saved sample extractions. For live extraction set `OPENAI_API_KEY` or
@@ -88,6 +87,18 @@ human re-score is pending.
 - **How a user would notice:** the navigator sees the three places and the need each one covers before anything
   is sent, and the "needs not covered" list. The fix is a separate DV-shelter need, not done yet.
 
+## Where to look
+
+| You want | Open |
+|---|---|
+| The submitted write-up | [`docs/submission/`](docs/submission/) |
+| The pitch, users and what we built | [`docs/overview.md`](docs/overview.md) |
+| Results and their caveats | [`docs/results.md`](docs/results.md) |
+| Where every data source came from, and what we refused | [`docs/data-sources.md`](docs/data-sources.md), [`data/services/SOURCES.md`](data/services/SOURCES.md) |
+| The row-by-row data audit | [`data/services/AUDIT_SUMMARY.md`](data/services/AUDIT_SUMMARY.md) |
+| Why each decision was made | [`DECISIONS.md`](DECISIONS.md) |
+| What's unfinished | [`docs/status.md`](docs/status.md) |
+
 ## Repo map
 
 | Piece | Where it is |
@@ -95,7 +106,7 @@ human re-score is pending.
 | Demo web app (transcript → intake → eligibility → top 3 → follow-up) | `web/demo/` |
 | Rules engine, 19 programs | `evals/persona_experiment/v3/engine_v3.py` |
 | Intake survey (v3) | `evals/persona_experiment/v3/survey_v3.json`, contract in `docs/intake-fields.md` |
-| WA services database (all 39 counties; no 211 data) | `data/services/` |
+| WA services database (3,746 sites, 79 resource types, all 39 counties; no 211 data) | `data/services/` |
 | Top 3 recommender | `data/services/recommend.py` |
 | Evals: Unite Us benchmark, persona runs, edge cases | `evals/` |
 | Demo evals: 25 cases, 25 held-out cases, DeepEval runner | `web/demo/evals/` |

@@ -1,28 +1,28 @@
 {
 "rows": [
 {
-"total": 5151,
-"sources": 22,
-"needs": 35,
+"total": 3746,
+"sources": 21,
+"needs": 36,
 "counties_covered": 39,
-"child_care_preschool": 2361,
-"child_care_pct": 46,
-"non_childcare": 2790,
-"quoted_claims": 2791,
-"quotes_found": 2791,
-"rows_with_quote": 945,
-"with_language": 168,
-"real_hours": 281,
-"rated_services": 1988,
-"rating_rows": 2427,
-"king": 1438,
-"yakima": 295,
-"smallest": 19,
+"child_care_preschool": 468,
+"child_care_pct": 12,
+"non_childcare": 3278,
+"quoted_claims": 5084,
+"quotes_found": 5084,
+"rows_with_quote": 1567,
+"with_language": 180,
+"real_hours": 582,
+"rated_services": 441,
+"rating_rows": 880,
+"king": 871,
+"yakima": 230,
+"smallest": 20,
 "smallest_county": "Garfield",
-"king_pct": 28,
-"edge_profiles": 206,
-"no_need_rows": 655,
-"built": "2026-12-05 19:27 UTC"
+"king_pct": 23,
+"edge_profiles": 306,
+"no_need_rows": 62,
+"built": "2026-12-06 07:10 UTC"
 }
 ],
 "meta": [
@@ -34,7 +34,7 @@
 },
 {
 "label": "Input",
-"value": "data/services/out/services.json on main (build 2026-12-05 19:27 UTC)"
+"value": "data/services/out/services.json on main (build 2026-12-06 07:10 UTC)"
 },
 {
 "label": "What",

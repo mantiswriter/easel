@@ -28,10 +28,10 @@ Repeatable workflows are Claude skills in [`.claude/skills/`](../.claude/skills/
 | `data-check` | Check any source (dataset, web page, PDF, program document) before it goes into the repo |
 | `add-service-resource` | Add an organization or a whole source to the services database |
 | `rebuild-services-db` | Rebuild `data/services/out/` and check the build report |
-| `run-evals` | Run tests, the 100 edge-case profiles and the persona runs |
+| `run-evals` | Run tests, the 306 edge-case profiles and the persona runs |
 | `rescore-unite-us-benchmark` | Re-run our top 3 on the 26 benchmark cases and score a new version (v8, ...) |
 | `add-program` | Add or change a program rule in the engine, with its cited source |
 | `run-demo` | Start the demo app, saved or live extraction |
 
-Numbers in these docs are as of **2026-12-05, main at PR 25** (benchmark v7). When they change, update
-`results.md` and `status.md` in the same PR.
+Numbers in these docs are as of **2026-12-06, main after PR 84** (3,746 services, 19 programs, 306 edge cases;
+benchmark v7 from 2026-12-05). When they change, update `results.md` and `status.md` in the same PR.

@@ -1,6 +1,6 @@
 ---
 name: run-evals
-description: Run the project's tests and evaluations (unit tests, 100 edge-case profiles, run 3 persona experiment, site recommendations) and report what changed. Use before a PR touching data/services, the engine or the demo, or when asked how the tool performs.
+description: Run the project's tests and evaluations (unit tests, 306 edge-case profiles, run 3 persona experiment, site recommendations) and report what changed. Use before a PR touching data/services, the engine or the demo, or when asked how the tool performs.
 ---
 
 # Run the evals
@@ -9,11 +9,11 @@ All stdlib Python, deterministic and seeded. Synthetic data only.
 
 ## Fast checks (run before every relevant PR)
 ```bash
-python3 -m unittest discover -s data/services/tests     # 55 tests at PR 25
+python3 -m unittest discover -s data/services/tests     # 90 tests after PR 84
 python3 -m unittest discover web/demo/tests             # 4 tests; all 27 demo samples end to end
-python3 evals/site_recs/edge_cases/run.py               # 100 profiles; exits 1 on any failed check
+python3 evals/site_recs/edge_cases/run.py               # 306 profiles; exits 1 on any failed check
 ```
-Edge cases at PR 25: 100 pass, 0 fail, 12 known gaps (mostly language), 15 warnings. It rewrites `intake.csv`, `recs.json`,
+Edge cases after PR 84: 306 pass, 0 fail, 12 known gaps (mostly language), 17 warnings. It rewrites `intake.csv`, `recs.json`,
 `RESULTS.md`; commit those if they changed. Checks live in `personas_src.py` (`expect`, `known_gap`).
 
 ## Persona experiment, run 3 (engine changes)
