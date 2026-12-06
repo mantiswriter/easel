@@ -1,0 +1,24 @@
+{
+  // GitHub Codespaces: opens the web demo (web/demo) with no setup. The server starts on its own on port 8765.
+  // Keys are optional and never stored in the repo: add them as Codespaces secrets (see "secrets" below).
+  // Without them the demo still runs on the saved extractions for the bundled synthetic transcripts.
+  "name": "Easel demo",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "pip install --user openai anthropic",
+  "postStartCommand": "nohup python3 web/demo/server.py > /tmp/demo.log 2>&1 &",
+  "forwardPorts": [8765],
+  "portsAttributes": {
+    "8765": { "label": "Easel demo", "onAutoForward": "openBrowser" }
+  },
+  "secrets": {
+    "OPENAI_API_KEY": {
+      "description": "Optional. Live extraction from a pasted transcript. Without it, the sample transcripts use their saved extractions."
+    },
+    "GOOGLE_PLACES_API_KEY": {
+      "description": "Optional. Live Google ratings and reviews on place cards (Places API (New)). Never sent to the browser or stored."
+    }
+  },
+  "customizations": {
+    "codespaces": { "openFiles": ["web/demo/README.md"] }
+  }
+}

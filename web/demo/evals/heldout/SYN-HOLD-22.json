@@ -1,0 +1,26 @@
+{
+  "id": "SYN-HOLD-22",
+  "label": "Held-out Case 22",
+  "place": "ZIP 98366 (Port Orchard)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Health Worker (CHW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CHW): Hi, thanks for meeting with me. I'm a community health worker. I help families find resources. Is it okay if I take some notes while we talk?\nClient: Sure, that's fine.\nStaff (CHW): Great. How's the baby, and how are you doing?\nClient: She's good. She's ten weeks old and finally sleeping a little longer stretches. I'm doing okay, honestly better than I expected. But I'm stressed about going back to work.\nStaff (CHW): Tell me more about that.\nClient: I'm supposed to go back in three weeks. I work full time at a dental office in Bremerton, front desk and billing. They held my job, which is great, but I still don't have anywhere for the baby to go. Every place I've called either has a waitlist into next year or doesn't take babies under a year.\nStaff (CHW): That sounds really stressful, with the date coming up so soon. Is there a partner or family who can help with care?\nClient: My husband works too, he's an electrician and he's gone early. My mom lives in Spokane. My mother-in-law said she could do one day a week, maybe, but that's it.\nStaff (CHW): So you'd need care for most of the week. What hours would you need?\nClient: Monday through Friday, about seven-thirty to five-thirty with the drive. Somewhere near Port Orchard or on the way to Bremerton would be ideal.\nStaff (CHW): Got it. Let me grab some basic information. How old are you?\nClient: Thirty.\nStaff (CHW): And your ZIP code?\nClient: 98366, Port Orchard.\nStaff (CHW): Thanks. What language do you prefer for written materials?\nClient: English.\nStaff (CHW): Our form also asks about race and ethnicity. You can answer or skip.\nClient: White. That's it.\nStaff (CHW): Thanks. What kind of health insurance do you and the baby have?\nClient: Private, through my husband's job.\nStaff (CHW): And roughly what's your household income for the year?\nClient: Together it's about eighty-five thousand.\nStaff (CHW): And for work, you're full time but on leave right now, is that right?\nClient: Yes. Full time, on leave until the end of the month after next... no, sorry, three weeks from Monday.\nStaff (CHW): No problem. So if you had to put things in order, what matters most right now?\nClient: Number one is child care for an infant. If I don't find care, I can't go back, and we really need my paycheck. That's the big one.\nStaff (CHW): Okay, infant child care first. What's next?\nClient: Second is questions about my leave. I've been on paid leave from the state, I think, and part of it came from my sick time at work. I don't really understand how many weeks I have left, or if I could take some time later, like part time, if the child care thing falls apart. My boss doesn't really know either.\nStaff (CHW): So you want someone who can explain your paid leave: how much is left and whether you can use it differently. Is that right?\nClient: Exactly. I don't want to mess it up and lose money.\nStaff (CHW): That makes sense. Anything else going on, like food, housing, or how you're feeling?\nClient: No, we're okay on that. I'm a little anxious but it's mostly about this deadline. I've got a follow-up with my midwife next week, so I'll mention it.\nStaff (CHW): Good, I'm glad you have that. So, to say it back: first, infant care near Port Orchard or on the way to Bremerton, weekdays about seven-thirty to five-thirty, starting in about three weeks. Second, clear answers about your paid leave and whether you can use the rest later. Did I miss anything?\nClient: No, that's it.\nStaff (CHW): I'll look for places that help families find infant care openings and places that can answer questions about leave. I can't promise there will be an opening that fast, but I'll send you what I find by email in the next couple of days. Is email okay?\nClient: Email is perfect. Thank you so much.\nStaff (CHW): You're welcome. And if it gets close to your date and nothing has worked out, call me and we'll look again together.",
+  "expected": {
+    "Zip": "98366",
+    "Age": "30",
+    "Race": "White",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Postpartum",
+    "Gender Identity": "Female",
+    "Insurance": "Private",
+    "Income": "$85k",
+    "Social Needs": "1) Infant child care so she can go back to work; 2) Questions about paid leave",
+    "Job Status": "Full-time (on leave)",
+    "Other": "Baby 10 weeks old; return-to-work date in 3 weeks; needs weekday care about 7:30 to 5:30 near Port Orchard or on the way to Bremerton"
+  },
+  "eval_focus": "A good set helps her find infant care openings near Port Orchard on a short timeline and gives her a reliable place to get answers about her paid leave and how to use what is left; income-limited options alone would not fit her household income."
+}

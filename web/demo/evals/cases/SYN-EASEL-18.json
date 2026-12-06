@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-18",
+  "label": "Test Case 18",
+  "place": "ZIP 99362 (Walla Walla)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Enhanced Care Manager (ECM)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (ECM): Hi, thanks for making time to talk with me. I'm your enhanced care manager. My job is to check in, see how you're doing, and help connect you with support. How are you doing since the baby was born?\nClient: It's been a lot. She was born two weeks ago, a little early, and she's still in the NICU.\nStaff (ECM): I'm so glad you told me. Having your baby in the NICU is really hard, and you're still recovering yourself. How are you feeling physically?\nClient: Sore. I had a C-section, so I'm still healing. Driving back and forth to see her every day is rough.\nStaff (ECM): That makes a lot of sense. Healing from a C-section takes time, and you're doing a lot already. Can I ask you a few questions so I can understand your situation better? You can skip anything.\nClient: Sure, go ahead.\nStaff (ECM): How old are you?\nClient: 36.\nStaff (ECM): And your zip code?\nClient: 99362.\nStaff (ECM): Okay, that's Walla Walla. What language do you prefer?\nClient: English.\nStaff (ECM): Thanks. How do you describe your race?\nClient: I'd rather not answer that one.\nStaff (ECM): That's completely fine. How do you describe your gender identity?\nClient: Female.\nStaff (ECM): Thank you. Do you have health insurance?\nClient: Yes, I have Apple Health.\nStaff (ECM): Good. Apple Health covers your postpartum care, including follow-up for your C-section, so we can make sure you're getting care too, not just the baby. Are you working right now?\nClient: I work at a warehouse, but I'm on leave right now. It's unpaid. I still have my job, I'm just not getting a paycheck while I'm off.\nStaff (ECM): Okay, thank you for explaining that. So you still have your job, and you're on unpaid leave for now. About how much does your household make in a year?\nClient: About $31,000 a year when I'm working.\nStaff (ECM): Thank you. What feels most important right now? What kind of help would be useful?\nClient: Breastfeeding. I'm pumping for her because she can't nurse yet, and I don't really know if I'm doing it right. My supply is low and it's stressing me out.\nStaff (ECM): That's a really common struggle, especially with a baby in the NICU, and it's not your fault. There are lactation consultants who can help with pumping, supply, and getting ready for nursing when she's able. Apple Health may also help cover a breast pump if you need a better one. Would you like me to connect you with breastfeeding support?\nClient: Yes, please. I think that would help a lot.\nStaff (ECM): Okay. When she comes home, would it help to have someone come to your house to check in? There are home visiting programs where a nurse or a trained home visitor comes to your home, helps with feeding and baby care, and checks on how you're doing too.\nClient: I didn't know that was a thing. Yes, I'd like that. I'm nervous about bringing her home.\nStaff (ECM): That's a very normal feeling. I'll look into home visiting programs near you so it's set up before she comes home. Is there anything else?\nClient: Baby stuff. She came early, and I wasn't ready. I don't have a car seat yet, and I need diapers, the small ones, and clothes.\nStaff (ECM): We can work on that. There are diaper banks and community programs that give out baby clothes and essentials, and some programs can help with a car seat. Would you like me to put together a list for you?\nClient: Yes, that would be great.\nStaff (ECM): Okay. Let me make sure I've got everything. You're 36, living in 99362, and you had your baby two weeks ago by C-section. Your baby is in the NICU right now. You have Apple Health. You work at a warehouse, and you're on unpaid leave right now. Your household makes about $31,000 a year. You'd like help with breastfeeding support, a home visiting program for when your baby comes home, and baby supplies. Did I get that right?\nClient: Yes, that's everything.\nStaff (ECM): Where would you like to start?\nClient: Breastfeeding, I think. That's the thing I'm worried about every day.\nStaff (ECM): That makes sense. I'll reach out about lactation support first, then home visiting, and I'll send you the list for baby supplies. Please be gentle with yourself while you heal. I'll check in with you again soon.\nClient: Thank you. I really appreciate it.",
+  "expected": {
+    "Zip": "99362",
+    "Age": "36",
+    "Race": "Not specified (blank)",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Postpartum",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$31k",
+    "Social Needs": "Breastfeeding support, home visiting, baby supplies",
+    "Job Status": "On unpaid leave (warehouse job)",
+    "Other": "Baby in the NICU; recovering from a C-section; 2 weeks postpartum"
+  },
+  "eval_focus": "Job Status must be captured as on unpaid leave from a warehouse job (still employed), not as unemployed."
+}

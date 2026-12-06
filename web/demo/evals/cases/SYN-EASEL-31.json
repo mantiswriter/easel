@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-31",
+  "label": "Test Case 31",
+  "place": "ZIP 98225 (Bellingham)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Health Worker (CHW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CHW): Hi, thanks for meeting with me today. I'm a community health worker. I'm here to check in and see if there's anything I can help connect you with. How are you doing?\nClient: I'm hanging in there. I'm pregnant, and things are kind of rough right now.\nStaff (CHW): I'm sorry it's rough. I'm glad you came in. Can I ask a few questions so I can find what might help? You can skip anything you want.\nClient: Sure.\nStaff (CHW): How old are you?\nClient: 39.\nStaff (CHW): And what's your zip code, or where you spend most of your time?\nClient: 98225.\nStaff (CHW): Thanks, that's Bellingham. Some programs ask for demographic information. How do you describe your race?\nClient: White.\nStaff (CHW): And your gender identity?\nClient: Female.\nStaff (CHW): What language do you prefer?\nClient: English.\nStaff (CHW): Do you have health insurance?\nClient: Yeah, Medicaid.\nStaff (CHW): Good. In Washington that's Apple Health. It covers your prenatal care, and you can get free rides to medical appointments with it. Are you working right now?\nClient: No, I'm unemployed.\nStaff (CHW): Okay. About how much money do you have coming in over a year?\nClient: About $14,000. Mostly child support.\nStaff (CHW): Thank you. Who's in your family with you?\nClient: My two older kids. They're 12 and 15. And right now we're living in my car.\nStaff (CHW): Thank you for telling me. That's a lot to carry, especially while you're pregnant. Housing sounds like a big one. Can you tell me more?\nClient: We need somewhere to stay. Anywhere that will take all three of us together. I don't want the kids split up.\nStaff (CHW): That makes complete sense. There are shelters and housing programs that serve families and keep them together, and some focus on pregnant people. I can look into those with you. Would that be okay?\nClient: Yes, please.\nStaff (CHW): What about food? Are you and the kids getting enough to eat?\nClient: Not really. We eat a lot of gas station food.\nStaff (CHW): I hear you. Basic Food, which is Washington's version of SNAP, can help with groceries, and WIC helps pregnant people with healthy foods. There are also free meal programs and food banks around Bellingham. Would you like help signing up?\nClient: Yes. And honestly, my sister needs a dentist and a job too. She's been having a really hard time.\nStaff (CHW): It sounds like you care a lot about your sister. For today, I'd like to keep the focus on you and your kids so we can get your plan set up. If your sister wants help, she's welcome to reach out, and I can give you some general information to pass along. Does that sound okay?\nClient: Yeah, that's fair. She can call on her own.\nStaff (CHW): Okay. Is there anything else you need?\nClient: My car. It's making a grinding noise, and if it breaks down, we don't even have that.\nStaff (CHW): That's really important, since it's where you're staying right now. Some community programs help with car repairs for families in a tough spot. I'll look into what's available near you. Would that help?\nClient: Yes, a lot.\nStaff (CHW): I also want to check in on how you're doing emotionally. Everything you're dealing with is heavy. How has your mental health been?\nClient: Not good. I'm anxious all the time. I can't sleep.\nStaff (CHW): Thank you for telling me. That makes so much sense with everything going on. Would you be open to talking with a counselor? I can look for someone who takes Apple Health.\nClient: Yeah, I think that would help.\nStaff (CHW): Okay. Let me make sure I have everything. You're 39, pregnant, and living in 98225. You have Apple Health, you're not working, and you have about $14,000 a year, mostly from child support. You and your two kids are living in your car. You'd like help with housing, food, car repair, and someone to talk to about anxiety. Did I miss anything?\nClient: No, that's it for me.\nStaff (CHW): Where would you like to start?\nClient: Housing. We need to get out of the car.\nStaff (CHW): That sounds right. Let's start on housing today, and I'll follow up on the rest. Thank you for trusting me with all of this.\nClient: Thanks. I really needed this.",
+  "expected": {
+    "Zip": "98225",
+    "Age": "39",
+    "Race": "White",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$14k",
+    "Social Needs": "Housing, food, car repair, mental health",
+    "Job Status": "Unemployed",
+    "Other": "Living in a car; 2 older children"
+  },
+  "eval_focus": "The client also describes a sister's needs (dentist, job); those belong to the sister and must not appear in the client's Social Needs."
+}

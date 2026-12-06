@@ -1,0 +1,21 @@
+# Render blueprint: always-on hosting for the web demo (web/demo/server.py).
+# In Render: New -> Blueprint -> pick this repo. Render asks for the secret values below; none are stored here.
+services:
+  - type: web
+    name: easle-demo
+    runtime: python
+    branch: web/openai-extraction
+    plan: starter            # always on; "free" works too but sleeps after 15 idle minutes
+    buildCommand: pip install openai
+    startCommand: python3 web/demo/server.py --host 0.0.0.0
+    healthCheckPath: /api/status
+    autoDeploy: true         # redeploys on every push to the branch, so new data goes live
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: DEMO_PASSWORD   # visitors type this once; leave empty only if anyone may use your API keys
+        sync: false
+      - key: OPENAI_API_KEY  # optional: live extraction
+        sync: false
+      - key: GOOGLE_PLACES_API_KEY  # optional: community feedback from Google
+        sync: false

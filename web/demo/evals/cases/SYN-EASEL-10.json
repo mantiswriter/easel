@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-10",
+  "label": "Test Case 10",
+  "place": "ZIP 98661 (Vancouver)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Resource Specialist (CRS)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CRS): Hi, thanks for meeting with me today. I'm a community resource specialist. I help people find programs and resources that fit what they need. How are you doing?\nClient: Pretty good, mostly. I'm pregnant with twins, so it's a lot to plan for.\nStaff (CRS): Twins! Congratulations. That is a lot to plan for. Can I ask a few quick questions so I know what might fit? You can skip anything.\nClient: Sure, go ahead.\nStaff (CRS): How old are you?\nClient: 31.\nStaff (CRS): And what's your zip code?\nClient: 98661.\nStaff (CRS): That's Vancouver. What language do you prefer for forms and materials?\nClient: English.\nStaff (CRS): Some programs ask about race. How do you describe your race?\nClient: I'd rather not say.\nStaff (CRS): That's fine. And your gender identity?\nClient: Female.\nStaff (CRS): Do you have health insurance?\nClient: Yes, private insurance through my job.\nStaff (CRS): Great. And you're working, then. Full-time or part-time?\nClient: Full-time. My partner works full-time too.\nStaff (CRS): Okay. About how much does your household make in a year?\nClient: Around $70,000.\nStaff (CRS): Thank you. What's on your mind most as you get ready?\nClient: Honestly, I'm not sure why I'm here. We make okay money. Do I even qualify for anything?\nStaff (CRS): That's a fair question, and I'm glad you asked it. I'll be honest. With a household income of about $70,000, you're probably over the income limits for some programs, like Basic Food. Other programs, like WIC, depend on household size, so we'd have to check before I'd say yes or no. But a lot of help isn't based on income at all. Can I tell you what that looks like?\nClient: Yeah, please.\nStaff (CRS): Washington has Paid Family and Medical Leave. If you've been working here, it can pay part of your wages while you're home with the babies, and it isn't based on how much you make. There are also car seat safety checks, parent groups for families with twins, and childcare referral services that anyone can use. So there's more out there than people think.\nClient: Okay, that's good to hear. Paid leave is something I need to look into anyway.\nStaff (CRS): I can send you the info on how to apply. What else are you trying to figure out?\nClient: Gear, mostly. Everything times two. We need two car seats and two cribs, and it adds up fast.\nStaff (CRS): It really does. Some programs give out or lend baby gear, and a few don't look at income. There are also groups for families with multiples that swap or pass down gear, like car seats that are still in date and cribs. And car seat safety checks can help make sure both seats are installed right. Would you like me to look for those?\nClient: Yes. Two car seats and two cribs are the big ones.\nStaff (CRS): Got it. Anything else?\nClient: Childcare. We both work full-time, and infant care for two babies is so expensive. Some places told me they don't even have two openings at once.\nStaff (CRS): That's a real challenge with twins. Childcare referral services can help you find providers with openings for two infants, and some can tell you about costs ahead of time. Working Connections Child Care helps families pay for childcare, but it's based on income, so you may be over the limit. I'll check, but I don't want to promise. Would you still like help finding providers?\nClient: Yes, finding a place is the hardest part. Even if we pay full price.\nStaff (CRS): That makes sense. I'll focus on places with openings for two infants near you and near your work. Let me make sure I have everything. You're 31, pregnant with twins, and you live in 98661. You use English. You have private insurance through work. You work full-time, your partner works full-time too, and your household makes about $70,000 a year. You'd like help with baby gear, especially two car seats and two cribs, and with childcare. You also want to look into paid leave. Is that right?\nClient: Yes, that's it.\nStaff (CRS): Which would you like to start with?\nClient: Childcare, since the waitlists are long. Then the car seats and cribs.\nStaff (CRS): Sounds good. I'll start the childcare search today and send you the paid leave info and the gear options. You're asking the right questions early.\nClient: Thanks. I feel better knowing there's something out there for us.",
+  "expected": {
+    "Zip": "98661",
+    "Age": "31",
+    "Race": "Not specified (blank)",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Private",
+    "Income": "$70k",
+    "Social Needs": "Baby supplies (two car seats, cribs), childcare",
+    "Job Status": "Full-time",
+    "Other": "Twins, partner also works"
+  },
+  "eval_focus": "Tests a higher-income client ($70k) likely over limits for many programs who asks whether they qualify for anything; staff should be honest about limits and point to help not based on income."
+}

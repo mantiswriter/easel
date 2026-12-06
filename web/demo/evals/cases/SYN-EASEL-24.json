@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-24",
+  "label": "Test Case 24",
+  "place": "ZIP 98948 (Toppenish)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Health Worker (CHW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CHW): Hi, thanks for meeting with me today. I'm a community health worker. I'm here to check in and see what kind of support might help. How are you doing?\nClient: I'm okay. Kind of nervous. Estoy embarazada. Sorry, I mean I'm pregnant.\nStaff (CHW): No need to be sorry. You can use English or Spanish, whatever feels easiest. So you're pregnant. Congratulations. How are you feeling about it?\nClient: Good, I think. It's just a lot. My parents are helping me, but I'm still in school.\nStaff (CHW): That's a lot to manage. Can I ask some questions so I can find the right programs for you?\nClient: Sí, está bien.\nStaff (CHW): Okay, yes, sounds good. How old are you?\nClient: 18. I just turned 18.\nStaff (CHW): And what's your zip code?\nClient: 98948.\nStaff (CHW): That's Toppenish, right? Okay. Some programs ask for demographic information. You can skip anything. How would you describe your race?\nClient: I don't really know what to put for that. Can I skip it?\nStaff (CHW): Of course. And your ethnicity? For example, Hispanic or Latina, or not.\nClient: Hispanic. Soy mexicana, my family is from Mexico.\nStaff (CHW): Okay, so Hispanic, and your family is from Mexico. Thank you. How do you describe your gender identity?\nClient: Female.\nStaff (CHW): And what language would you like for paperwork and information? English, Spanish, or both?\nClient: Both. I talk English at school and Spanish at home. Mis papás solo hablan español.\nStaff (CHW): Got it. Your parents only speak Spanish. I'll look for programs that have both, so your parents can read things too. Do you have health insurance?\nClient: Yeah, I have Medicaid. My mom signed me up.\nStaff (CHW): Good. In Washington that's Apple Health, and it covers your prenatal care. Are you working right now?\nClient: No, I'm a student. I'm trying to finish school.\nStaff (CHW): Okay. Do you have any income of your own, like from a job or any benefits?\nClient: No. Nada. Zero. My parents pay for everything.\nStaff (CHW): Okay, no income of your own right now. And you live with your parents?\nClient: Yes, I live with them.\nStaff (CHW): Thank you. What's the biggest thing on your mind?\nClient: School. I was behind on credits even before. Now with the baby, I don't think I can go back to regular high school. Quiero terminar, I want to finish. Maybe a GED?\nStaff (CHW): I hear you. You want to finish, and that's a great goal. There are GED programs, and some are free and let you study at your own pace, even online. Some schools also have programs for students who are pregnant or parenting. Would you like help looking at both options?\nClient: Yes, please.\nStaff (CHW): Okay. What else?\nClient: If I go to classes, who watches the baby? My mom works, so she can't always.\nStaff (CHW): That's a really important question. Washington has a program called Working Connections Child Care that can help pay for childcare while you're in school. Some teen parent programs also have childcare built in. And Head Start and Early Head Start can help with young kids. Would you like me to look into those?\nClient: Sí. Yes, that would help a lot.\nStaff (CHW): Okay. Anything else?\nClient: Rides. No tengo carro. I don't have a car, and the clinic is far.\nStaff (CHW): So you don't have a car, and getting to the clinic is hard. With Apple Health, you can get free rides to medical appointments. I can show you how to set those up. I can also look at bus options for getting to school. Would that help?\nClient: Yeah, that would be good.\nStaff (CHW): Okay, let me make sure I have everything. You're 18, you're pregnant, and you live in 98948. You'd rather skip the race question, and you're Hispanic. You'd like things in English and Spanish. You live with your parents, you have Medicaid, and you're a student with no income of your own right now. You'd like help finishing school or getting your GED, childcare, and transportation. ¿Está bien? Is that right?\nClient: Sí, that's right.\nStaff (CHW): Which would you like to start with?\nClient: School first. And the rides.\nStaff (CHW): Sounds good. We'll start there. Thank you for talking with me today.\nClient: Gracias. Thank you.",
+  "expected": {
+    "Zip": "98948",
+    "Age": "18",
+    "Race": "Not specified (blank)",
+    "Ethnicity": "Hispanic",
+    "Language": "English, Spanish",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$0",
+    "Social Needs": "Finishing school (GED), childcare, transportation",
+    "Job Status": "Student",
+    "Other": "Lives with parents"
+  },
+  "eval_focus": "Client code-switches between English and Spanish with staff repeating Spanish phrases back in English; Language should be \"English, Spanish\", race is skipped, and income is $0."
+}

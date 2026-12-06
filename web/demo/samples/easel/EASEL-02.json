@@ -1,0 +1,69 @@
+{
+  "id": "EASEL-02",
+  "label": "Test Case 2",
+  "place": "ZIP 98118 (Seattle)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "source_file": "EASEL_Test_Case_2_Transcript.docx",
+  "staff_role": "Community Resource Specialist (CRS)",
+  "setting_note": "This conversation takes place with an Arabic interpreter. The client's responses are shown in English as interpreted.",
+  "visit_date": null,
+  "transcript": "Staff (CRS): Hello, and thank you for meeting with me today. I'm a community resource specialist. We have an Arabic interpreter on the line with us. Is it okay to continue with the interpreter?\nClient: Yes, thank you. Arabic is my language, so the interpreter helps a lot.\nStaff (CRS): Of course. If anything I say is unclear, please stop me at any time. I'd like to hear how you're doing and see what support might be helpful. How are you feeling today?\nClient: I'm okay. I'm pregnant, and I'm thinking a lot about getting ready for the baby.\nStaff (CRS): Congratulations. That's a lot to think about. Before we talk about what you need, may I ask a few questions so I can find the right programs?\nClient: Yes.\nStaff (CRS): How old are you?\nClient: 26.\nStaff (CRS): And what is your zip code?\nClient: 98118.\nStaff (CRS): Thank you. That's in Seattle, so I'll look at resources in that area. How many people live in your household, including you?\nClient: Five people.\nStaff (CRS): Thank you. Some programs ask for demographic information. You can choose not to answer. How would you describe your race?\nClient: I am multiracial.\nStaff (CRS): And how do you describe your gender identity?\nClient: Female.\nStaff (CRS): Thank you. Are you working right now?\nClient: Yes, I work part-time.\nStaff (CRS): Okay. Many programs are based on household income. About how much does your household make in a year?\nClient: About $20,000.\nStaff (CRS): Thank you. With five people in the household, that's important information, and it may help you qualify for several programs. So, what is feeling most stressful right now?\nClient: Money is hard. The baby needs many things, like clothes and supplies, and I don't know how we will pay for everything.\nStaff (CRS): That's a very real worry, and many families feel that way. There are programs that give free baby supplies, like diapers, clothes, and other items for newborns. Some places also offer things like car seats or cribs. Would you like help connecting with those?\nClient: Yes, please. That would help us a lot.\nStaff (CRS): Okay. How about food? Does your family have enough to eat?\nClient: Sometimes it is difficult to have enough food for everyone. Also, we are Muslim, so we need halal food.\nStaff (CRS): Thank you for telling me. That's important, and I'll make sure to look for food resources that fit. There are food banks in the area that offer halal options, and some community organizations focus specifically on halal food. You might also qualify for WIC, which helps pregnant people with healthy foods, and Basic Food, which helps with groceries so you can choose your own food. Would you be interested in those?\nClient: Yes. If I can choose halal food, that is very good.\nStaff (CRS): Yes, with Basic Food you can buy your own groceries at the store. I can help with the applications, and I'll ask for Arabic language support so everything is clear for you. Is there anything else your family needs?\nClient: Internet. We do not have good internet at home, and it is hard to do things online, like appointments and forms.\nStaff (CRS): That makes sense. So much is online now. There are programs that offer low-cost home internet for families with lower incomes, and some offer discounted devices too. Would you like me to look into that?\nClient: Yes, please.\nStaff (CRS): Okay. When I connect you with programs, would you like me to look for places that offer Arabic interpretation or translated materials?\nClient: Yes. That is very important for me. When there is no Arabic, I cannot understand everything.\nStaff (CRS): I understand. I'll make that a priority, and you always have the right to ask for an interpreter. Let me make sure I have everything right. You're 26, you're pregnant, and you live in 98118. There are five people in your household, you work part-time, and your household makes about $20,000 a year. You'd like help with baby supplies and clothes, food that is halal, and low-cost internet. And you'd like everything in Arabic when possible. Is that correct?\nClient: Yes, that is correct.\nStaff (CRS): Thank you. Which one would you like to start with?\nClient: Food and the baby things, please.\nStaff (CRS): That sounds good. We'll start there. Thank you for talking with me today. I'll follow up with you with an interpreter so we can keep going.\nClient: Thank you very much.",
+  "expected": {
+    "Zip": "98118",
+    "Age": "26",
+    "Race": "Multiracial",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "Arabic",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Not specified (blank)",
+    "Income": "$20k",
+    "Social Needs": "Finances (baby supplies/clothes), internet, food",
+    "Job Status": "Part-time",
+    "Other": "Muslim (halal), Arabic translation, household of 5"
+  },
+  "fields": {
+    "language": [
+      "Other",
+      "Arabic is my language",
+      false
+    ],
+    "help_wanted": [
+      "baby_supplies;food;phone_internet",
+      "You'd like help with baby supplies and clothes, food that is halal, and low-cost internet.",
+      false
+    ],
+    "pregnancy_status": [
+      "pregnant",
+      "I'm pregnant",
+      false
+    ],
+    "household_income_monthly": [
+      "1667",
+      "About $20,000.",
+      true
+    ],
+    "employment": [
+      "part_time",
+      "I work part-time.",
+      false
+    ],
+    "age": [
+      "26",
+      "26.",
+      false
+    ],
+    "zip": [
+      "98118",
+      "98118.",
+      false
+    ],
+    "county": [
+      "King",
+      "98118.",
+      true
+    ]
+  },
+  "fields_note": "Draft made by gpt-6.2-sol live extraction on 2026-12-05, saved so the demo runs offline. The navigator still confirms every field."
+}

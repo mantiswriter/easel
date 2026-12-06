@@ -1,0 +1,79 @@
+{
+  "id": "EASEL-06",
+  "label": "Test Case 6",
+  "place": "ZIP 98948 (Toppenish)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "source_file": "EASEL_Test_Case_6_Transcript.docx",
+  "staff_role": "Enhanced Care Manager (ECM)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (ECM): Hi, thanks for meeting with me today. I'm your enhanced care manager. My role is to check in with you, see how you're doing, and help connect you with support. How are you doing since having the baby?\nClient: Honestly, I'm tired. The postpartum period is a lot, and I have so much on my plate.\nStaff (ECM): That's completely understandable. Recovering after birth while caring for a newborn is a lot. I'm glad we have time to talk. Can I ask some questions so I can understand your situation better?\nClient: Yeah, go ahead.\nStaff (ECM): How old are you?\nClient: 35.\nStaff (ECM): And your zip code?\nClient: 98948.\nStaff (ECM): Okay, that's Toppenish. Some programs ask for demographic information. You can skip anything. How do you describe your race?\nClient: White.\nStaff (ECM): And your gender identity?\nClient: Female.\nStaff (ECM): Thank you. Do you have health insurance?\nClient: Yes, Medicaid.\nStaff (ECM): Okay, good. Apple Health covers postpartum care, so we can make sure you're getting the care you need too. Are you working right now?\nClient: No, I'm unemployed.\nStaff (ECM): Okay. Besides the baby, are there other children at home?\nClient: Yes, I have two other kids. One of them has special needs.\nStaff (ECM): Thank you for sharing that. Caring for a newborn and two other children, including one with special needs, is a lot for anyone. How are you holding up with all of the caregiving?\nClient: It's hard. I could really use some support.\nStaff (ECM): That makes so much sense. You deserve support too. There are caregiver support programs that can help, like respite care, which gives caregivers a break, and family support groups for parents of children with special needs. Would you be interested in hearing about those?\nClient: Yes. I didn't even know respite was something I could get.\nStaff (ECM): A lot of people don't. I'll look into what's available near you and what you might qualify for. What else is going on right now?\nClient: Housing. Things aren't stable. I'm worried about being able to stay where we are.\nStaff (ECM): Thank you for telling me. Housing instability is really stressful, especially with a new baby and the kids. There may be programs that can help, like rental assistance or help preventing eviction, and I can connect you with local housing resources. Would you like me to look into those?\nClient: Yes, please. That's one of the biggest things.\nStaff (ECM): Okay, I'll make that a priority. How about food? Are you and the kids able to get enough to eat?\nClient: Not always. Food is tight.\nStaff (ECM): I hear you. There are a few things that could help. WIC supports postpartum parents and young children with healthy foods. Basic Food can help with groceries for the whole family. There are also food banks in the area. Are you signed up for any of those now?\nClient: No, I'm not.\nStaff (ECM): Okay. Would you like help applying?\nClient: Yes, that would help.\nStaff (ECM): Let me make sure I've got everything. You're 35, you recently had your baby, and you live in 98948. You have Apple Health, and you're not working right now. You have two other children, and one has special needs. You'd like help with food, with your housing situation, and with caregiver support. Did I miss anything?\nClient: No, that's everything.\nStaff (ECM): What feels most urgent to start with?\nClient: Housing, then food.\nStaff (ECM): That sounds right. I'll start on housing resources and help you apply for WIC and Basic Food, and then we'll follow up on caregiver support. You're carrying a lot, and you don't have to do it by yourself. I'll check back in with you soon.\nClient: Thank you. That really means a lot.",
+  "expected": {
+    "Zip": "98948",
+    "Age": "35",
+    "Race": "White",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "Not specified (blank)",
+    "Pregnant/PP": "Postpartum",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "Not specified (blank)",
+    "Social Needs": "Food, housing instability; caregiver support",
+    "Job Status": "Unemployed",
+    "Other": "2 additional children; one with special needs"
+  },
+  "fields": {
+    "language": [
+      "English",
+      "Yeah, go ahead.",
+      true
+    ],
+    "help_wanted": [
+      "housing;food;caregiver_support",
+      "You'd like help with food, with your housing situation, and with caregiver support. Did I miss anything?\nClient: No, that's everything.",
+      false
+    ],
+    "pregnancy_status": [
+      "postpartum",
+      "The postpartum period is a lot, and I have so much on my plate.",
+      false
+    ],
+    "housing_status": [
+      "at_risk",
+      "Things aren't stable. I'm worried about being able to stay where we are.",
+      false
+    ],
+    "current_benefits": [
+      "medicaid",
+      "Yes, Medicaid.",
+      false
+    ],
+    "insurance": [
+      "medicaid",
+      "Yes, Medicaid.",
+      false
+    ],
+    "employment": [
+      "not_working",
+      "No, I'm unemployed.",
+      false
+    ],
+    "child_special_health_needs": [
+      "yes",
+      "One of them has special needs.",
+      true
+    ],
+    "age": [
+      "35",
+      "35.",
+      false
+    ],
+    "zip": [
+      "98948",
+      "98948.",
+      false
+    ]
+  },
+  "fields_note": "Draft made by gpt-6.2-sol live extraction on 2026-12-05, saved so the demo runs offline. The navigator still confirms every field."
+}

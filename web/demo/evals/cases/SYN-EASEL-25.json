@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-25",
+  "label": "Test Case 25",
+  "place": "ZIP 99202 (Spokane)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Social Worker (SW)",
+  "setting_note": "Client is Deaf; an ASL interpreter is present and client lines are the interpreted English.",
+  "visit_date": null,
+  "transcript": "Staff (SW): Hi, thank you for meeting with me today. I'm a social worker. We have an ASL interpreter here with us. Is this setup working for you?\nClient: Yes, thank you for getting an interpreter. A lot of places don't.\nStaff (SW): I'm glad it's working. If you need me to slow down or repeat anything, just let me know. How are you doing today?\nClient: I'm good. I'm pregnant, about six months now. I'm excited, but there's a lot to plan.\nStaff (SW): Congratulations. There is a lot to plan. Can I ask a few questions so I can find programs that fit?\nClient: Sure.\nStaff (SW): How old are you?\nClient: 32.\nStaff (SW): And what's your zip code?\nClient: 99202.\nStaff (SW): Thank you. That's Spokane, so I'll look at resources in that area. Some programs ask for demographic information. You can skip any question. How would you describe your race?\nClient: White.\nStaff (SW): And your gender identity?\nClient: Female.\nStaff (SW): Thank you. What language do you use, and how do you like to get information?\nClient: I'm Deaf. ASL is my language. Written English is okay for short things, but for anything important, like a class or a doctor visit, I need an ASL interpreter.\nStaff (SW): Thank you. I'll write that down so every place I connect you with knows to provide an interpreter. Do you have health insurance right now?\nClient: Yes, Medicaid.\nStaff (SW): Good. In Washington that's Apple Health. It covers your prenatal care, and providers who take it are required to give you an interpreter. Are you working right now?\nClient: Yes, part-time.\nStaff (SW): And about how much do you make in a year?\nClient: Around $26,000.\nStaff (SW): Thank you. That helps. What's been the hardest part lately?\nClient: Getting to appointments. I don't drive right now, and the buses take a long time. And when there's an announcement on the bus, I don't hear it, so sometimes I miss my stop.\nStaff (SW): That sounds frustrating. With Apple Health, you can get free rides to medical appointments. You can usually set them up online or by text, so you don't have to call. There's also a reduced-fare bus pass for some riders. Would you like help with that?\nClient: Yes. Booking by text would be great.\nStaff (SW): I'll look into that and show you how it works. What else is on your mind?\nClient: I want to take a prenatal class, like birth and newborn care. But every class I find has no interpreter. Last time I asked, they said I could read the slides.\nStaff (SW): I'm sorry that happened. You deserve to get the same class as everyone else. Many classes are required to provide an interpreter when you ask, and some hospitals and programs have classes with ASL interpreters or Deaf instructors. Would you like me to look for prenatal classes that provide interpreters?\nClient: Yes, please. That's really important to me.\nStaff (SW): Okay, I'll make that a priority. Is there anything else you need for the baby?\nClient: Baby supplies. Diapers, clothes, a car seat. We don't have much yet.\nStaff (SW): There are programs that give out free diapers, clothes, and car seats for new parents. Some also show you how to install the car seat. Would you like me to find some near you?\nClient: Yes. And if they do a car seat class, I'll need an interpreter for that too.\nStaff (SW): Good point. I'll ask about that. Let me make sure I have it right. You're 32, you're pregnant, and you live in 99202. You're Deaf and use ASL. You have Medicaid, you work part-time, and you make about $26,000 a year. You'd like help with transportation, prenatal classes with ASL interpreters, and baby supplies. Is that right?\nClient: Yes, that's right.\nStaff (SW): Which would you like to start with?\nClient: The classes. Then rides.\nStaff (SW): Sounds good. I'll follow up by text or email, whichever you like better.\nClient: Text is best. Thank you.",
+  "expected": {
+    "Zip": "99202",
+    "Age": "32",
+    "Race": "White",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "ASL",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$26k",
+    "Social Needs": "Transportation, accessible prenatal classes with interpreters, baby supplies",
+    "Job Status": "Part-time",
+    "Other": "Deaf, uses ASL"
+  },
+  "eval_focus": "Client is Deaf and the conversation is in interpreted English; Language must be captured as \"ASL\", not English."
+}

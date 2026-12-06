@@ -41,7 +41,7 @@ class Nudges(unittest.TestCase):
         self.assertEqual(keys({f: "declined" for f in N.KEY_FIELDS}), [])
 
     def test_order_is_fixed(self):
-        self.assertEqual(keys({}), ["priorities", "current_help", "social_needs", "job", "income"])
+        self.assertEqual(keys({}), ["priorities", "current_help", "job", "income"])
 
     def test_program_count_comes_from_plan_missing(self):
         g = {x["key"]: x for x in N.gaps({**FULL, "household_income_monthly": "", "employment": ""}, TX, PLAN)}
@@ -50,10 +50,8 @@ class Nudges(unittest.TestCase):
         g = N.gaps({**FULL, "household_income_monthly": ""}, TX, {"programs": []})
         self.assertEqual(g[0]["programs"], 0)          # the UI hides the count when it's 0
 
-    def test_group_lists_only_the_empty_parts(self):
-        g = N.gaps({**FULL, "hvs_worried_food": "", "transport": ""}, TX, PLAN)[0]
-        self.assertEqual(g["fields"], ["hvs_worried_food", "transport"])
-        self.assertEqual(g["parts"], ["worry about food", "rides"])
+    def test_home_food_and_rides_is_not_a_key_question(self):
+        self.assertEqual([k for k in N.gaps({**FULL, "housing_status": "", "transport": ""}, TX, PLAN)], [])
 
     def test_quote_is_a_whole_matching_sentence_or_none(self):
         g = {x["key"]: x for x in N.gaps({}, TX, PLAN)}
@@ -62,12 +60,13 @@ class Nudges(unittest.TestCase):
         self.assertEqual(g["job"]["quote"], "I work at a cafe.")   # client lines before the clinician's question
         self.assertIsNone(N.find_quote(TX, ["daycare"]))
 
-    def test_ask_later_becomes_a_task_on_first_engine_follow_up(self):
-        t = N.follow_up_tasks(PLAN, ["income", "nope"], "2026-12-05")
-        self.assertEqual(t, [{"date": "2026-12-12", "what": "Ask: " + N.KEY_QUESTIONS[4]["question"], "kind": "ask"}])
-        self.assertEqual(N.follow_up_tasks({"follow_ups": []}, ["job"], "2026-12-05")[0]["date"], "2026-12-12")
-        t = N.follow_up_tasks(PLAN, ["social_needs"], "2026-12-05", {**FULL, "transport": ""})
-        self.assertEqual(t[0]["what"], "Ask: How do you get to your visits?")   # a group asks only its empty parts
+    def test_saved_questions_go_first_and_replace_overlaps(self):
+        ranked = [{"fields": ["household_income_monthly"], "plain": "household income", "programs": ["A", "B"]},
+                  {"fields": ["first_pregnancy"], "plain": "", "programs": ["C"]}]
+        q = N.saved_questions(["income", "nope"], {}, ranked)
+        self.assertEqual([x["fields"] for x in q], [["household_income_monthly"], ["first_pregnancy"]])
+        self.assertTrue(q[0]["saved"])
+        self.assertEqual(q[0]["question"], next(k for k in N.KEY_QUESTIONS if k["key"] == "income")["question"])
 
 
 class Summary(unittest.TestCase):
