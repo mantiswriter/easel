@@ -29,7 +29,7 @@ class Demo(unittest.TestCase):
                 if v["quote"]:
                     self.assertIn(v["quote"], s["transcript"], f"{s['id']}.{f}")
             r = P.run({k: v["value"] for k, v in ex["fields"].items()}, s["visit_date"])
-            self.assertEqual(len(r["programs"]), 18)
+            self.assertEqual(len(r["programs"]), 19)
             self.assertLessEqual(len(r["sites"]["top"]), 3)
             self.assertTrue(all(f["date"] >= s["visit_date"] for f in r["follow_ups"]))
 

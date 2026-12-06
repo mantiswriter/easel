@@ -27,6 +27,9 @@ BORDERLINE = 0.05
 
 FPL_ANNUAL_2026 = {1: 15960, 2: 21640, 3: 27320, 4: 33000, 5: 38680, 6: 44360, 7: 50040, 8: 55720}
 AH_215 = {1: 2860, 2: 3879, 3: 4896, 4: 5913, 5: 6932, 6: 7949}              # hca-income-standards-2026-04
+# hca-fpo: "at or below 260 percent of the federal poverty level"; HCA's monthly table, household 1-8,
+# "Income amounts effective April 1, 2026 through March 31, 2027" (hca-fpo-brochure-2026-04).
+FPO_260 = {1: 3525, 2: 4781, 3: 6034, 4: 7288, 5: 8544, 6: 9797, 7: 11051, 8: 12307}
 AH_CHIP_317 = {1: 4216, 2: 5719, 3: 7218, 4: 8718, 5: 10220, 6: 11719}       # same chart, CHIP T2
 WIC_185 = {1: 2461, 2: 3337, 3: 4212, 4: 5088, 5: 5964, 6: 6839, 7: 7715}    # doh-wic-eligibility
 BF_CE_200 = {1: 2660, 2: 3607, 3: 4553, 4: 5500, 5: 6447, 6: 7393, 7: 8340, 8: 9287, 9: 10233, 10: 11180}
@@ -62,6 +65,10 @@ SRC = {
     "commerce-coordinated-entry": "https://www.commerce.wa.gov/?p=74544",
     "wa-gov-housing": "https://wa.gov/how-to-guides/housing-assistance",
     "doh-cyshcn": "https://www.doh.wa.gov/CYSHCN",
+    "wac-182-532-510": "https://app.leg.wa.gov/wac/default.aspx?cite=182-532-510",
+    "hca-fpo": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/family-planning-only",
+    "hca-fpo-brochure-2026-04": "https://www.hca.wa.gov/assets/free-or-low-cost/13-0073-family-planning-only-coverage.pdf",
+    "hca-fpo-noncitizen": "https://www.hca.wa.gov/assets/free-or-low-cost/13-0058.pdf",
 }
 
 PROGRAMS = {  # key: (label, kind)
@@ -83,6 +90,7 @@ PROGRAMS = {  # key: (label, kind)
     "apple_health_rides": ("Apple Health rides to medical appointments (NEMT)", "government"),
     "housing_coordinated_entry": ("Housing help: county coordinated entry", "government (waitlist)"),
     "cyshcn": ("Children with Special Health Care Needs coordinators", "government"),
+    "family_planning_only": ("Apple Health Family Planning Only (birth control coverage)", "government"),
 }
 UNIVERSAL = [
     ("Food banks (Food Lifeline map, Northwest Harvest network)", "wa-gov-find-food"),
@@ -664,6 +672,60 @@ def cyshcn(c):
     return R(k, "not_eligible", rules, "No child with special health care needs reported.")
 
 
+def family_planning_only(c, ah):
+    """Apple Health Family Planning Only (WAC 182-532-510). Birth control and family planning visits for people
+    who are not pregnant, at or below 260% FPL, and not covered by other Apple Health or (unless seeking
+    confidential care at 26 or younger) other insurance. Immigration status does not matter (state-funded
+    non-citizen version, hca-fpo-noncitizen). Sterilization and domestic violence are not asked: flagged."""
+    k = "family_planning_only"
+    rules = [("fpo-wa-001", "wac-182-532-510")]
+    fl = ["sterilization_not_asked"]
+    if c.st == "not_sure":
+        return R(k, "missing_info", rules, missing=["pregnancy_status"])
+    if c.st == "pregnant":
+        # WAC 182-532-510 (2)(a): not eligible if pregnant. Pregnancy coverage includes family planning after birth.
+        return R(k, "not_eligible", rules, "Not while pregnant. Apple Health pregnancy coverage covers birth control after the birth.")
+    hh = c.hh_born()
+    if hh is None and c.income is not None and c.income <= FPO_260[1]:
+        hh, fl = 1, fl + ["household_not_needed"]
+    miss = income_missing(c, hh)
+    if miss:
+        return R(k, "missing_info", rules, missing=miss, flags=fl)
+    lim, lf = pct_line(FPO_260, 260, hh)
+    rules += [("fpo-wa-income-001", "hca-fpo-brochure-2026-04")]
+    fl += lf + [border(c.income, lim)]
+    if c.income > lim:
+        return R(k, "not_eligible", rules, f"Income ${c.income} > ${lim} (260% of poverty) for {hh}.", flags=fl)
+    # (2)(c): not while covered by another Apple Health program that includes family planning.
+    if c.st in ("postpartum", "pregnancy_ended_no_birth") and ah["status"] == "eligible_now":
+        starts = ""
+        if c.st == "postpartum" and c.birth:
+            starts = (eom_after(c.birth, 12) + dt.timedelta(days=1)).isoformat()
+        return R(k, "eligible_later", rules,
+                 f"Apple Health after-pregnancy coverage includes birth control for 12 months after the pregnancy. When it "
+                 f"ends, if full Apple Health doesn't apply and income stays at or below ${lim}, Family Planning Only "
+                 f"covers birth control for 12 months at a time.", starts=starts or "when after-pregnancy coverage ends",
+                 flags=fl)
+    if c.on_medicaid:
+        return R(k, "not_eligible", rules, "Already on Apple Health, which covers family planning.", flags=fl)
+    if c.p.get("insurance") in ("private", "other"):
+        # (2)(d) unless (1)(e)(ii) age 26 or younger, or (iii) domestic violence victim, seeking confidential services.
+        if c.age is not None and c.age <= 26:
+            return R(k, "eligible_now", rules + [("fpo-wa-confidential-001", "wac-182-532-510")],
+                     f"Has other insurance, but at {c.age} can get birth control in confidence through Family Planning Only "
+                     f"(no bills or notices sent to the policy holder). Income ${c.income} <= ${lim} for {hh}.",
+                     flags=fl + ["confidential_services"])
+        return R(k, "needs_review", rules,
+                 "Has other insurance. Family Planning Only is open to insured people only for confidential care at 26 or "
+                 "younger, or for domestic violence survivors (not asked here).", flags=fl + ["dv_not_asked"])
+    if c.p.get("insurance") in UNKNOWN:
+        return R(k, "missing_info", rules, missing=["insurance"], flags=fl)
+    return R(k, "eligible_now", rules,
+             f"Not pregnant, income ${c.income} <= ${lim} (260% of poverty) for {hh}, no other coverage. Covers birth control "
+             f"and family planning visits for 12 months; immigration status does not matter. Apply at a clinic, by phone "
+             f"(1-800-562-3022 ext. 12533) or on form HCA 13-781 (13-0058 for non-citizens).", flags=fl)
+
+
 # ------------------------------------------------------------------ evaluate (+ declined handling)
 FIELD_MAP = {"income": ["household_income_monthly"], "household (adults / children_ages)": ["adults_in_household", "children_ages"]}
 
@@ -707,7 +769,7 @@ def evaluate(p):
     out = [ah, ahk, wic(c, ah), bf, paid_leave(c), first_steps(c, ah, ahk),
            cash_assistance(c, "pregnant_women_assistance"), cash_assistance(c, "tanf"),
            lifeline(c, ah, bf), liheap(c), early_head_start(c), nfp(c, ah), perinatal_support(c), diapers(c),
-           wccc(c), nemt(c, ah, ahk), coordinated_entry(c), cyshcn(c)]
+           wccc(c), nemt(c, ah, ahk), coordinated_entry(c), cyshcn(c), family_planning_only(c, ah)]
     for r in out:
         key = {"wic": "wic", "basic_food": "snap"}.get(r["program"])
         if key and key in c.ben and r["status"] != "eligible_now":
@@ -748,7 +810,7 @@ NEED_PROGRAMS = {
     "social_connection": [], "caregiver_support": [], "pet_care": [], "employment": [], "education": [],
     "legal_help": [], "clothing_household": [], "home_repair_safety": [],
     # Round 7 needs, met by service sites only
-    "medications": [], "dental": [], "family_planning": [], "quit_tobacco": [], "immunizations": [],
+    "medications": [], "dental": [], "family_planning": ["family_planning_only"], "quit_tobacco": [], "immunizations": [],
     "child_support": [], "id_documents": [], "car_seat": [], "breast_pump": [],
     # Round 8 needs, met by service sites only
     "hygiene": [], "diabetes": [],
@@ -911,6 +973,7 @@ CLIENT_LINK = {
     "perinatal_support_wa": "https://perinatalsupport.org/warm-line/",
     "diaper_program": "https://www.commerce.wa.gov/community-initiatives/wa-diaper-program/",
     "cyshcn": "https://www.doh.wa.gov/CYSHCN",
+    "family_planning_only": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/family-planning-only",
 }
 
 

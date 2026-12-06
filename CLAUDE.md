@@ -5,7 +5,7 @@ Instructions for every teammate's Claude session in this repo. Read this before 
 ## Start here (for a fresh Claude session)
 
 This is a 3-day women's health hackathon project: a **Washington State perinatal benefits and services navigator**
-for clinicians and social workers. It screens a pregnant or postpartum person for 18 programs with a deterministic
+for clinicians and social workers. It screens a pregnant or postpartum person for 19 programs with a deterministic
 rules engine, then recommends the top 3 nearby places to go, each backed by a cited public source.
 
 1. Read [`docs/README.md`](docs/README.md): the hub. It links every summary below.
@@ -22,7 +22,7 @@ The lane folders `extraction/`, `engine/`, `api/` hold only READMEs. The working
 
 | Piece | Where it actually is |
 |---|---|
-| Rules engine (18 programs, deterministic) | `evals/persona_experiment/v3/engine_v3.py` (prototype; the Lane B engine will replace it) |
+| Rules engine (19 programs, deterministic) | `evals/persona_experiment/v3/engine_v3.py` (prototype; the Lane B engine will replace it) |
 | Intake survey (needs-first, v3) | `evals/persona_experiment/v3/survey_v3.json` → `SURVEY_V3.md`; contract in `docs/intake-fields.md` |
 | Services database (4,584 WA sites, 39 counties) | `data/services/` (`build.py`, `sources/`, `curated/`, `manual/`, `out/`) |
 | Top-3 site recommender | `data/services/recommend.py` |
