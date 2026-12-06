@@ -97,6 +97,23 @@ def clean(s) -> str | None:
     return s or None
 
 
+ROLE_MAILBOX_WORDS = ("info", "intake", "contact", "office", "help", "hello", "admin", "support", "service", "referral",
+                      "frontdesk", "reception", "general", "inquir", "question", "team", "program", "clinic", "vita",
+                      "tax", "wic", "food", "pantry", "appointment", "schedul", "enroll", "family", "families", "parent",
+                      "outreach", "volunteer", "community", "resource", "assist", "care", "health", "member", "client")
+_EMAIL = re.compile(r"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$")
+
+
+def is_org_mailbox(addr) -> bool:
+    """True for a role mailbox (info@, intake@, wic@...). Anything else may be a person's address and is refused:
+    we never store a named person's email."""
+    a = (addr or "").strip().lower()
+    if not _EMAIL.match(a):
+        return False
+    local = a.split("@")[0]
+    return any(w in local for w in ROLE_MAILBOX_WORDS)
+
+
 def norm_phone(s) -> str | None:
     """Format the first US phone number found as (XXX) XXX-XXXX; keep extension."""
     if s is None:

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import csv
+import re
 import io
 
 from lib.common import (clean, norm_county, norm_phone, norm_url, norm_zip, read_raw,
@@ -29,6 +30,25 @@ def fetch(raw_dir):
     save_raw(SOURCE["id"], FILE, http_get(SOURCE["url"], timeout=300), SOURCE["url"])
 
 
+_ONLY = re.compile(r"\b(dental|wic|behavioral)\b", re.I)
+_MED = re.compile(r"medical|primary|family medicine|pediatric|women", re.I)
+
+
+def site_tags(name):
+    """HRSA lists service sites, not services. Every site is a health center; primary care is assumed only when the
+    site's own name does not say it is a dental, WIC or behavioral health site (round 24 audit: e.g. 'Mobile Dental
+    Unit' had been tagged primary_care)."""
+    n = name or ""
+    if not _ONLY.search(n) or _MED.search(n):
+        return ["health_center", "primary_care"]
+    tags = ["health_center"]
+    if re.search(r"\bdental\b", n, re.I):
+        tags.append("dental_care")
+    if re.search(r"\bbehavioral\b", n, re.I):
+        tags.append("mental_health")
+    return tags
+
+
 def normalize(raw_dir):
     data, meta = read_raw(raw_dir, SOURCE["id"], FILE)
     rows = csv.DictReader(io.StringIO(data.decode("utf-8-sig", errors="replace")))
@@ -46,7 +66,7 @@ def normalize(raw_dir):
             id=f"{SOURCE['id']}:{clean(r.get('BPHC Assigned Number'))}",
             name=title_case(r.get("Site Name")),
             org=title_case(r.get("Health Center Name")),
-            service_tags=["health_center", "primary_care"],
+            service_tags=site_tags(r.get("Site Name")),
             programs=[prog("apple_health_pregnancy", "enrollment_help"),
                       prog("apple_health_kids", "enrollment_help")],
             address=title_case(r.get("Site Address")),

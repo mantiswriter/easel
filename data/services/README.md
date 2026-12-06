@@ -48,7 +48,7 @@ WHERE p.program_id = 'wic' AND s.county = 'King';
 ## Record schema
 
 Defined in [`lib/schema.py`](lib/schema.py): `id, name, org, sector, service_tags[], programs[{program_id, relation}],
-address, city, state, zip, county, county_inferred, service_area[], lat, lon, phone, url, languages[], hours,
+address, city, state, zip, county, county_inferred, service_area[], lat, lon, phone, email, url, languages[], hours,
 eligibility_notes, attributes{}, modality[], fit_tags[], culturally_specific_for[], access_mode, cost, id_required,
 transit_access, waitlist_status, accepts_apple_health, access_basis, review_links{}, community_feedback, source_id, source_name, source_publisher, source_record_id, source_url, retrieved_at, source_updated_at, license`.
 
@@ -56,6 +56,9 @@ transit_access, waitlist_status, accepts_apple_health, access_basis, review_link
   program keys (same list as the persona experiment). `relation` says how the place relates to the program
   (`delivers`, `enrollment_help`, `ask_about_subsidy`, `refers`).
 - County-wide or phone-only services (ride brokers, warm lines) have no address and use `service_area`.
+- `email` (optional, round 24) is an organization mailbox only (`info@`, `intake@`, `vita@`...), set by an evidence
+  claim whose quote on the org's own page contains it. A named person's address is refused by the evidence check
+  and by validation (`is_org_mailbox` in `lib/common.py`).
 - `sector` is `nonprofit`, `mutual_aid`, `government` or `tribal` (see `SECTORS` in `lib/taxonomy.py`).
   It is null for rows from government directories (HRSA, Head Start, DCYF, ...), because those lists mix
   public, nonprofit and private operators. Tribal programs stay link-level only (data sovereignty).

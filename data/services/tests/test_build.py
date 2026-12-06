@@ -157,7 +157,15 @@ class TestFixtureBuild(unittest.TestCase):
             self.assertIn(pid, progs)
 
     def test_no_personal_fields(self):
-        blob = json.dumps(self.records).lower()
+        # Organization mailboxes (round 24) are the one place an address may appear; check them, then leave them out.
+        from lib.common import is_org_mailbox
+        recs = json.loads(json.dumps(self.records))
+        for r in recs:
+            if r.get("email"):
+                self.assertTrue(is_org_mailbox(r["email"]), r["email"])
+            r.pop("email", None)
+            (r.get("evidence") or {}).pop("email", None)
+        blob = json.dumps(recs).lower()
         for needle in ("primarycontact", "licensor", "@", "authorized_official"):
             self.assertNotIn(needle, blob)
 
@@ -282,3 +290,32 @@ class TestFixtureBuild(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestOrgEmail(unittest.TestCase):
+    """Round 24: an optional org mailbox; a person's address is never stored."""
+
+    def test_mailbox_rule(self):
+        from lib.common import is_org_mailbox
+        for ok in ("info@lffc.us", "intake@example.org", "vita@pimsavvy.com", "WIC@clinic.org"):
+            self.assertTrue(is_org_mailbox(ok), ok)
+        for bad in ("lbfiticcfs@gmail.com", "jane.doe@example.org", "jsmith@county.gov", "not-an-email", ""):
+            self.assertFalse(is_org_mailbox(bad), bad)
+
+    def test_evidence_refuses_personal_email(self):
+        from lib import evidence as E
+        rec = make_record(id="x:1", name="A", service_tags=["food_bank"], url="https://example.org/", source_id="x",
+                          source_name="x", source_publisher="x", source_url="https://example.org/", retrieved_at="2026",
+                          license="x")
+        base = {"field": "email", "url": "https://example.org/contact", "confidence": "high", "service_id": "x:1",
+                "check": {"quote_found": True, "robots_ok": True}}
+        self.assertEqual(E.problems({**base, "value": "info@example.org", "quote": "Email info@example.org"}, rec), [])
+        self.assertTrue(E.problems({**base, "value": "jane.doe@example.org", "quote": "jane.doe@example.org"}, rec))
+        self.assertTrue(E.problems({**base, "value": "info@example.org", "quote": "Email us"}, rec))
+
+    def test_validate_flags_personal_email(self):
+        rec = make_record(id="x:1", name="A", service_tags=["food_bank"], url="https://example.org/", source_id="x",
+                          source_name="x", source_publisher="x", source_url="https://example.org/", retrieved_at="2026",
+                          license="x", email="jane.doe@example.org", county="King")
+        issues = validate([rec])
+        self.assertIn("personal_email", json.dumps(issues, default=str))

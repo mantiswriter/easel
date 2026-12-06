@@ -1895,12 +1895,14 @@ Notes: warning: phone_internet met only by a hotline or navigator
 1. Parent-Child Assistance Program (PCAP) at Sound Pathways (Everett) (pregnancy and parenting support, substance_use_support, 15.1 km)
    - Source quote (service tags): "intensive case‐management model for pregnant and parenting individuals who have engaged in at-risk substance use during pregnancy" ([page](https://pcap.psychiatry.uw.edu/))
    - Record source: [Hand-checked entry from https://pcap.psychiatry.uw.edu/how-to-make-a-referral/](https://pcap.psychiatry.uw.edu/how-to-make-a-referral/)
-2. Centralized Intake (housing, 15.3 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
-3. Eviction Defense Screening Line (free lawyer for renters facing eviction) (legal_help)
+2. Eviction Defense Screening Line (free lawyer for renters facing eviction) (legal_help)
    - Source quote (eligibility requirements): "the tenant earns less than 200% of the Federal poverty level" ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
    - Source quote (service tags): "Renters who have a low income in Washington State may be appointed a free lawyer before a court can proceed with an eviction lawsuit." ([page](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state))
    - Record source: [Hand-checked entry from https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state](https://www.washingtonlawhelp.org/en/free-lawyers-renters-washington-state)
+3. Sea Mar Community Centers – Marysville Clinic (pregnancy and parenting support, 0.0 km)
+   - Source quote (eligibility requirements): "Individuals can receive MSS through the First Steps Program if they are pregnant or up to 60 days postpartum and receiving Apple Health." ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Source quote (eligibility requirements): "can continue up to the last day of the month of the baby’s first birthday" ([page](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-enhanced-services))
+   - Record source: [First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory)
 
 ## EDGE-77: Grace (Spokane County)
 
@@ -2216,8 +2218,8 @@ Notes: no pick lists Mixteco (known data gap)
 2. TCCH Kennewick - Medical & Dental (child health, health coverage, 0.4 km)
    - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
    - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
-3. Columbia Birth Center (pregnancy and parenting support, 0.0 km)
-   - Source: NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations) ([link](https://npiregistry.cms.hhs.gov/provider-view/1871573055))
+3. Desert Sky Womens Healthcare Inc (pregnancy and parenting support, 0.0 km)
+   - Source: NPPES NPI Registry API (WA birth centers, midwife/doula/lactation organizations) ([link](https://npiregistry.cms.hhs.gov/provider-view/1114383924))
 
 Notes: no pick lists Punjabi (known data gap)
 
@@ -4447,11 +4449,12 @@ Notes: no pick tagged smoke_alarm (known data gap)
    - Source quote (service tags): "Get an ID card." ([page](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=209&oid=18))
    - Source quote (access mode): "Walk-in services are extremely limited or may be unavailable." ([page](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=209&oid=18))
    - Record source: [Hand-checked entry from https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=209&oid=18](https://fortress.wa.gov/dol/dolprod/dsdoffices/OfficeInfo.aspx?cid=209&oid=18)
-2. Centralized Intake (housing, 6.3 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
-3. Everett Community Services Office (food, money, 1.3 km)
+2. Everett Community Services Office (food, money, 1.3 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Everett-North Clinic (child health, health coverage, 1.5 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
 
 ## EDGE-180: Yvette (Whatcom County)
 
@@ -5807,16 +5810,15 @@ Notes: warning: phone_internet met only by a hotline or navigator
 
 **Our top 3 today (pass):**
 
-1. CHAS Health dental - East Central Dental (dental, 0.0 km)
-   - Source quote (service tags): "Dental services are offered at the following locations:" ([page](https://chas.org/get-care/dental/))
-   - Source quote (cost): "For uninsured patients, a sliding fee scale is offered for those who qualify." ([page](https://chas.org/get-care/dental/))
-   - Record source: [Hand-checked entry from https://chas.org/get-care/dental/](https://chas.org/get-care/dental/)
-2. Spokane Pediatrics, a CHAS Health Clinic (child health, health coverage, 2.5 km)
+1. East Central Dental (dental, health coverage, 0.9 km)
    - Source quote (languages): "CHAS Health has Marshallese, Spanish-speaking , Russian-speaking, senior, and rural community health workers." ([page](https://chas.org/for-patients/patient-resources/))
    - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
-3. Spokane Maple Community Services Office (food, money, 4.0 km)
+2. Spokane Maple Community Services Office (food, money, 4.0 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Lifeline Support Center (phone and internet discount) (phone or internet)
+   - Source note (our summary, not a quote): Lifeline gives up to $9.25 a month off phone or internet service ($34.25 on Tribal lands). Income at or below 135% of the federal poverty guidelines, or in programs such as SNAP (Basic Food) or Medicaid (Apple Health). One per household. Apply through the National Verifier, a phone company, or ask for a paper form at this number.
+   - Source: Hand-checked entry from https://www.lifelinesupport.org/get-help/ ([link](https://www.lifelinesupport.org/get-help/))
 
 ## EDGE-235: Tamika (Pierce County)
 
@@ -6358,11 +6360,12 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Source quote (service tags): "We have two private showers available to all genders." ([page](https://www.jeankimfoundation.org/our-services))
    - Source quote (hours): "is open Monday-Saturday from 10:00am-6:00pm throughout the year except winter when we are open 10:00am-5:00pm with the last shower at 4:00pm." ([page](https://www.jeankimfoundation.org/our-services))
    - Record source: [Hand-checked entry from https://www.jeankimfoundation.org/our-services](https://www.jeankimfoundation.org/our-services)
-2. Centralized Intake (housing, 11.5 km)
-   - Source: Family and Adult Coordinated Entry Access Points for People Experiencing Homelessness ([link](https://deptofcommerce.app.box.com/v/CEAccessPoints))
-3. Alderwood Community Services Office (food, money, 3.5 km)
+2. Alderwood Community Services Office (food, money, 3.5 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Lynnwood Clinic (child health, health coverage, 2.3 km)
+   - Source note (our summary, not a quote): Serves everyone regardless of ability to pay; sliding fee scale.
+   - Source: Health Center Service Delivery and Look-Alike Sites ([link](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv))
 
 ## EDGE-257: Mirela (Spokane County)
 
