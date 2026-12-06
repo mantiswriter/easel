@@ -19,8 +19,7 @@ changes.
 
 | What | Where | State |
 |---|---|---|
-| Submission write-up (`docs/submission/`) and a summary of Claude's work (`docs/claude-work-summary.md`) | PR 85 | Open. The root README links both, so merge it first or together |
-| Duplicate Google place matches removed (`data/services/places/out/place_matches.csv`, Meagan's review) | PR 75 | Open since 2026-12-06 02:00 UTC, waiting on the team |
+| Submission write-up (`docs/submission/`) and a summary of Claude's work (`docs/claude-work-summary.md`) | PR 85 | Open. The root README links both, so merge it first or together. PR 75 was closed as redundant (PR 74 made the same fix) |
 | **Easel**, Venkat's rework of the demo: new design, top 3 drive the next steps, live Google reviews, OpenAI as a second live-extraction option, 25 eval cases with a DeepEval harness, Codespaces, Render and Vercel deploy configs. Live at easel-wa.vercel.app | branch `web/openai-extraction` (no PR) | Up to date with `main`; its 39 demo tests and the 306 edge cases pass. Team to decide on merging (see below) |
 
 Other remote branches are almost all merged `claude/*` work branches; see "Decisions" below.
@@ -33,9 +32,9 @@ Other remote branches are almost all merged `claude/*` work branches; see "Decis
 2. **Easel branch:** merge into `main` or keep separate. Before a merge: its eval cases live in `web/demo/evals/`
    rather than `evals/`; `render.yaml` deploys from the branch, not `main`; it adds OpenAI as a live-extraction
    option next to Claude.
-3. **Unite Us listings in the repo.** `evals/benchmark_unite_us/` stores the 80 Unite Us picks scored in the
-   benchmark. Unite Us's terms forbid collecting its listings without written consent, which is why no further
-   comparison was run. The repo is private; decide what stays if it is shared more widely.
+3. **Making the repo public** (Isaac, 2026-12-06: it should be public). The Unite Us picks stored in
+   `evals/benchmark_unite_us/` for the benchmark stay as they are, on the team's expert judgment (Isaac,
+   2026-12-06).
 4. **Old branches:** delete the merged `claude/*` branches or keep them.
 5. **Crisis pregnancy centers**: include faith-based pregnancy aid centers (and groups meeting at them) or not.
    Currently left out (`DECISIONS.md`, 2026-12-05).
