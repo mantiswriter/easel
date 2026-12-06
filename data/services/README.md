@@ -61,7 +61,7 @@ transit_access, waitlist_status, accepts_apple_health, access_basis, review_link
   and by validation (`is_org_mailbox` in `lib/common.py`).
 - `sector` is `nonprofit`, `mutual_aid`, `government` or `tribal` (see `SECTORS` in `lib/taxonomy.py`).
   It is null for rows from government directories (HRSA, Head Start, DCYF, ...), because those lists mix
-  public, nonprofit and private operators. Tribal programs stay link-level only (data sovereignty).
+  public, nonprofit and private operators. Tribal programs are rows only from the tribe's own public page, quoting who they serve (see DECISIONS.md, 2026-12-06).
 - Mutual aid rows are curated from each group's own site and kept only when there is a public site, a
   public meeting place or fridge, and some sign the group is still active. Groups reachable only by a
   personal account or DM are not listed.

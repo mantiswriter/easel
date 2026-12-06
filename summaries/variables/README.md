@@ -54,7 +54,7 @@ Of the 34 fields on Meagan and Jess's form, 16 match ours, 5 match at a differen
 
 **Their 5 priority fields:** job status and social needs match. Income matches at a finer level (we split wages from other income, monthly before tax). Priorities match at a different level (our `help_wanted` is a pick list, not free text). Current and prior resources match in part (we record current benefits, not prior resources).
 
-**Not in our intake (8):** consent to record, contact phone and address (we deliberately store none so far), interpreter preference, tribal enrollment, gender identity, sexuality, race and ethnicity (by design; PR 29's opt-in community question is used for matching instead), and marital status. None of these changes eligibility under our current rules. Tribal enrollment could matter for tribal programs, which our database only links to.
+**Not in our intake (8):** consent to record, contact phone and address (we deliberately store none so far), interpreter preference, tribal enrollment, gender identity, sexuality, race and ethnicity (by design; PR 29's opt-in community question is used for matching instead), and marital status. None of these changes eligibility under our current rules. Tribal enrollment could matter for tribal programs, which are rows only from the tribe's own page.
 
 **Matched in part (5):** how and when to reach them (we have the channel, not safe times or message language), childcare needs, faith-based preference (our `religion` field has no defined values), chronic conditions, and current and prior resources.
 
@@ -90,7 +90,7 @@ Of the 34 fields on Meagan and Jess's form, 16 match ours, 5 match at a differen
 | Food insecurity and dietary restrictions | Ambient | | `hvs_worried_food`, `hvs_food_ran_out`, `diet` | Same | |
 | Priorities, as the patient names them | Ambient | Yes | `help_wanted` | Different granularity | Ours is a pick list, not free text, and not ranked. |
 | Faith-based services: wanted, acceptable or not wanted | Ambient | | `religion` (fit preference) | Partial | Field exists but its values are not defined; theirs has three levels. |
-| Tribal enrollment | EHR or ambient | | — | Missing on ours | Tribal services are link-level only in our database. |
+| Tribal enrollment | EHR or ambient | | — | Missing on ours | Tribal programs are rows only from the tribe's own page (2026-12-06). |
 | Citizenship or immigration status | Ambient, optional | | `immigration_status` | Same | Both default to prefer not to say. |
 | Gender identity | EHR, optional | | — | Missing on ours | We only ask for an LGBTQ+ affirming preference. |
 | Sexuality | Ambient, optional | | — | Missing on ours | Same: `lgbtq_affirming` preference only. |

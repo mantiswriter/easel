@@ -110,7 +110,7 @@ o.append("- **Private child care centers and preschools.** All 1,892 DCYF licens
 o.append("- **Free theatre, dance, arts and recreation.** Removed on 2026-12-05 (`free_recreation` is retired). The YMCA of Greater "
          "Seattle financial assistance row was kept, as social connection.")
 o.append("- **Crisis pregnancy centers** and groups meeting at them: left out pending a team decision.")
-o.append("- **Tribal programs:** link-level only (data sovereignty), not imported as rows.")
+o.append("- **Tribal programs:** rows only from the tribe's own public page, quoting who they serve (rule changed 2026-12-06 from link-level only). State and other lists of tribal programs are discovery only.")
 o.append("- **Individual providers** (solo midwives or doulas registered as individuals, often at home addresses).")
 o.append("- **WA 211 and directories licensed from it** (terms forbid reuse), and copied reviews from Google, Yelp or Reddit.")
 o.append("- **Recovery meetings** are listed only as helplines and meeting finders, never as individual meetings.\n")

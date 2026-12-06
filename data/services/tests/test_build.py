@@ -211,7 +211,7 @@ class TestFixtureBuild(unittest.TestCase):
         self.assertTrue(all(r["accepts_apple_health"] == "yes" for r in mss.values()))
         sf = self.ids("dcyf_strengthening_families")
         self.assertGreater(len(sf), 50)
-        tribal_govts = ("Cowlitz Indian Tribe", "Lummi", "Suquamish", "Tulalip", "Nisqually")  # link-level only
+        tribal_govts = ("Cowlitz Indian Tribe", "Lummi", "Suquamish", "Tulalip", "Nisqually")  # tribal: from a state list, not the tribe's own page
         self.assertFalse(any(t in (r["org"] or "") for r in sf for t in tribal_govts))
         nfp = [r for r in sf if r["attributes"]["model"] == "NFP"]
         self.assertTrue(all({"program_id": "nurse_family_partnership", "relation": "delivers"} in r["programs"]
@@ -227,7 +227,7 @@ class TestFixtureBuild(unittest.TestCase):
     def test_dshs_dv_programs(self):
         dv = self.ids("dshs_dv_programs")
         names = {r["name"] for r in dv}
-        self.assertNotIn("Samish Social Services", names)  # tribal: link-only, left out
+        self.assertNotIn("Samish Social Services", names)  # tribal, from a third-party list: left out
         self.assertNotIn("Lummi Victims of Crime", names)
         self.assertTrue(all(r["address"] is None and r["service_tags"] == ["domestic_violence"] for r in dv))
         lw = next(r for r in dv if r["name"] == "LifeWire")

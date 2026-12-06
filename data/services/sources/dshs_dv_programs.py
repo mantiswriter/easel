@@ -22,7 +22,7 @@ SOURCE = {
     "refresh": "No date on the list (site footer 2017); read 2026-12-05 and spot-checked against programs' own sites "
                "(DVSAS Whatcom, LifeWire phones match). Re-read quarterly.",
     "checked_on": "2026-12-05",
-    "check_notes": "Programs in the directory's Tribal category are left out (tribal services are link-only). Only city "
+    "check_notes": "Programs in the directory's Tribal category are left out (a state list, not the tribes' own pages; tribal rule of 2026-12-06). Only city "
                    "and phones are kept; confidential shelter locations are never listed.",
     "status": "PASS",
 }

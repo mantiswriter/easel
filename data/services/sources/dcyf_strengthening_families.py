@@ -25,7 +25,7 @@ SOURCE = {
     "checked_on": "2026-12-05",
     "check_notes": "Home Visiting and Community Based Child Abuse Prevention sections transcribed (60 org-program rows). "
                    "Tribal government programs (Cowlitz Indian Tribe, Lummi, Suquamish, Tulalip, Nisqually) are not "
-                   "imported (link-level only). Concrete Supports section used only to find diaper and baby supply orgs.",
+                   "imported (a state list, not the tribes' own pages). Concrete Supports section used only to find diaper and baby supply orgs.",
     "status": "PASS",
 }
 CSV = ROOT / "curated" / "dcyf_strengthening_families.csv"

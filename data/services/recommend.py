@@ -153,8 +153,8 @@ INDIRECT_PROGRAM_NEEDS = {("wic", "baby_supplies")}
 # Programs that Apple Health pays for but that are not coverage themselves (support services for people already enrolled).
 COVERAGE_SUPPORT_ONLY = {"first_steps"}
 DELIVERY_ONLY_PROGRAMS = {"first_steps", "nurse_family_partnership"}
-# Needs a status we don't screen for. Tribal programs stay link-level (data sovereignty).
-NOT_SCREENED_TAGS = {"aian_head_start": "Tribal Head Start: eligibility set by the tribe; link only",
+# Needs a status we don't screen for (tribal enrollment, farmworker family).
+NOT_SCREENED_TAGS = {"aian_head_start": "Tribal Head Start: eligibility set by the tribe, which we don't screen",
                      "migrant_seasonal_head_start": "Migrant and Seasonal Head Start: needs farmworker family status, which we don't ask"}
 STATUS_POINTS = {"eligible_now": 30, "likely_fit": 15, "eligible_later": 10, "needs_review": 5, "missing_info": 5}
 GOOD = {"eligible_now", "likely_fit", "eligible_later"}

@@ -26,7 +26,7 @@ claim**. Record what fails, with the reason. Never skip this, even for "obvious"
 5. **Says what we claim.** For every value we'll store (service type, eligibility, cost, language, hours, identity
    fit), find the supporting words on the page. Identity fit (LGBTQ+ affirming, culturally specific, faith-based)
    only from the org's own words; never from a name, photo or host building.
-6. **Privacy.** No personal names, emails or personal phones; no individuals as rows; tribal programs link-only;
+6. **Privacy.** No personal names, emails or personal phones; no individuals as rows; tribal programs only from the tribe's own public page, quoting who they serve (members only or open to all);
    no confidential shelter addresses; nothing about real clients.
 7. **Record the result.**
    - Passes, services DB: a module's `SOURCE` dict (`status`, `checked_on`, `license`, `terms_note`, `refresh`,
