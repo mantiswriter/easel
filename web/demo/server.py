@@ -47,13 +47,20 @@ WATCH = [ROOT / "data" / "services" / "out", ROOT / "data" / "services" / "recom
 
 
 def git(*args: str) -> str:
-    r = subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True, timeout=120)
+    try:
+        r = subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True, timeout=120)
+    except (OSError, subprocess.SubprocessError):  # hosted copies may have no git
+        return ""
     return r.stdout.strip() if r.returncode == 0 else ""
 
 
 def data_version() -> dict:
     """The commit the services database comes from, shown in the page header."""
     out = git("log", "-1", "--format=%h|%cs", "--", "data/services/out/services.json").split("|")
+    stamp = HERE / "data_version.json"  # written by deploy_vercel.sh, where the hosted copy has no git
+    if not out[0] and stamp.is_file():
+        d = json.loads(stamp.read_text())
+        return dict(d, services=len(P.SERVICES))
     return {"commit": out[0] if out[0] else None, "date": out[1] if len(out) > 1 else None,
             "services": len(P.SERVICES), "head": git("rev-parse", "--short", "HEAD") or None}
 
