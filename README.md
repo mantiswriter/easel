@@ -3,6 +3,8 @@
 Built in 3 days for the Women's Health Research Acceleration Challenge (December 4–6, 2026).
 
 > **📄 Read the submission write-up: [Easel_Brown_Team1.pdf](docs/submission/Easel_Brown_Team1.pdf)** (problem, approach, evaluation, limits and next step; 5 pages)
+>
+> **🎞️ See the pitch deck: [Easel_pitch_2026-12-06.pptx](docs/presentation/Easel_pitch_2026-12-06.pptx)** (5 slides, 3-minute pitch with demo recordings; 16 MB, use Download on GitHub)
 
 **For** clinicians and social workers (care navigators) working with a pregnant or postpartum client in Washington
 State. **The bottleneck:** a client may qualify for a dozen programs (Apple Health, WIC, Basic Food, paid leave,
@@ -94,6 +96,7 @@ human re-score is pending.
 | You want | Open |
 |---|---|
 | The submitted write-up | [`docs/submission/Easel_Brown_Team1.pdf`](docs/submission/Easel_Brown_Team1.pdf) |
+| The pitch deck | [`docs/presentation/Easel_pitch_2026-12-06.pptx`](docs/presentation/Easel_pitch_2026-12-06.pptx) |
 | The pitch, users and what we built | [`docs/overview.md`](docs/overview.md) |
 | Results and their caveats | [`docs/results.md`](docs/results.md) |
 | Where every data source came from, and what we refused | [`docs/data-sources.md`](docs/data-sources.md), [`data/services/SOURCES.md`](data/services/SOURCES.md) |
