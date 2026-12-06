@@ -14,6 +14,8 @@ set_org: the organization name is replaced by `into` (round 30): for a list row 
         (a licensee), the program or center is named instead, so no row names a private individual.
 set_url: the row's link becomes `into`, the organization's own page for that site where the address and phone (or
         org email) were confirmed (round 25); attributes.own_page_checked records the date.
+clear_url: the row's link is removed (round 32): for a link whose domain now redirects to an unrelated site, so we
+        never send a family there. attributes.url_cleared records the reason.
 merge:  the row is dropped and its tags, programs, languages, modality and evidence are added to the `into` row,
         whose attributes list the merged ids. Only for the same service at the same site; distinct services at one
         site stay separate rows (the recommender already shows one place once).
@@ -71,6 +73,10 @@ def apply(records: list[dict], rows: list[dict] | None = None) -> dict:
             rec["url"] = o["into"].strip()
             rec["attributes"]["own_page_checked"] = o.get("checked_on") or None
             rep.setdefault("url_set", []).append(rid)
+        elif act == "clear_url":
+            rec["url"] = None
+            rec["attributes"]["url_cleared"] = o["reason"]
+            rep.setdefault("url_cleared", []).append(rid)
         elif act == "merge":
             tgt = by_id.get(o["into"].strip())
             if tgt is None or tgt is rec:
