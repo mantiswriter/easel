@@ -19,7 +19,7 @@ most (A2).
 or later, or why. Our baseline is **Unite Us**, the directory behind Kaiser Permanente's public resource hub, which
 the team knows from practice.
 
-**Scope.** All 39 Washington counties, 19 state and nonprofit programs, and three focus ZIP codes for depth:
+**Scope.** All 39 Washington counties, 19 benefit programs (benefits with their own eligibility rules, such as Apple Health, WIC, Basic Food and Paid Leave; full list in A0), and three focus ZIP codes for depth:
 98118 (Rainier Valley, urban and multilingual), 98003 (Federal Way, many births and few services) and 98948
 (Toppenish, rural, the clearest gap). All people in this work are synthetic.
 
@@ -130,6 +130,30 @@ referrals the person actually reaches at the 7-day follow-up.
 \newpage
 
 # Appendix
+
+**A0. The 19 programs.** A *program* is a benefit with its own eligibility rules (the engine screens these). A *service* or *site* is a place that delivers help (the database's 3,746 rows, which are ranked, not screened).
+
+| Program | Kind |
+|---|---|
+| Apple Health for pregnancy and after pregnancy (Medicaid) | government |
+| Apple Health for Kids (the baby and other children) | government |
+| Apple Health Family Planning Only (birth control coverage) | government |
+| WIC (food and nutrition for pregnant people, babies, young children) | government |
+| Basic Food (SNAP) | government |
+| Paid Family and Medical Leave | government |
+| First Steps (maternity support and infant case management) | government |
+| Pregnant Women Assistance (cash) | government |
+| TANF / WorkFirst (cash) | government |
+| Lifeline (phone and internet discount) | government |
+| LIHEAP (help with energy bills) | government, limited funds |
+| Early Head Start (expectant families and children 0 to 3) | government, limited slots |
+| Working Connections Child Care (child care subsidy) | government |
+| Apple Health rides to medical appointments (NEMT) | government |
+| Housing help through county coordinated entry | government, waitlist |
+| Children with Special Health Care Needs coordinators | government |
+| Nurse-Family Partnership (nurse home visits) | nonprofit |
+| Perinatal Support Washington (perinatal mental health) | nonprofit |
+| WA Diaper Program distributors | nonprofit, state-funded |
 
 **A1. Context figures.** From the team's competitor research (2026-12-04): about 50.6% of WIC-eligible pregnant
 women in Washington get WIC; Medicaid pays for about 34.7% of Washington births; 82% of Washington pregnancy-related

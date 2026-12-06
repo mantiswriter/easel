@@ -21,9 +21,33 @@ the rule. It then recommends the **top 3 nearby places** to go from a checked da
 
 ## What got built
 
+**What "programs" means here.** A *program* is a benefit with its own eligibility rules that a person applies or enrolls in, such as Apple Health or WIC. The rules engine checks a person against each program's official rules. A *service* (or *site*) is a place that delivers help, such as a WIC clinic or a food bank: the database's 3,746 services are where to go, and they are ranked, not screened. The engine screens these 19 programs (from `PROGRAMS` in `engine_v3.py`):
+
+| Program | Kind |
+|---|---|
+| Apple Health for pregnancy and after pregnancy (Medicaid) | government |
+| Apple Health for Kids (the baby and other children) | government |
+| Apple Health Family Planning Only (birth control coverage) | government |
+| WIC (food and nutrition for pregnant people, babies, young children) | government |
+| Basic Food (SNAP) | government |
+| Paid Family and Medical Leave | government |
+| First Steps (maternity support and infant case management) | government |
+| Pregnant Women Assistance (cash) | government |
+| TANF / WorkFirst (cash) | government |
+| Lifeline (phone and internet discount) | government |
+| LIHEAP (help with energy bills) | government, limited funds |
+| Early Head Start (expectant families and children 0 to 3) | government, limited slots |
+| Working Connections Child Care (child care subsidy) | government |
+| Apple Health rides to medical appointments (NEMT) | government |
+| Housing help through county coordinated entry | government, waitlist |
+| Children with Special Health Care Needs coordinators | government |
+| Nurse-Family Partnership (nurse home visits) | nonprofit |
+| Perinatal Support Washington (perinatal mental health) | nonprofit |
+| WA Diaper Program distributors | nonprofit, state-funded |
+
 | Piece | What it does | Where |
 |---|---|---|
-| Rules engine | Screens 19 WA programs (Apple Health, WIC, Basic Food, Paid Leave, First Steps, TANF, Early Head Start, child care subsidy, Family Planning Only and more). Every result carries rule ids and a cited source | [`engine_v3.py`](../evals/persona_experiment/v3/engine_v3.py), sources in [`data/SOURCES.md`](../data/SOURCES.md) (PR 5) |
+| Rules engine | Screens the 19 programs listed above. Every result carries rule ids and a cited source | [`engine_v3.py`](../evals/persona_experiment/v3/engine_v3.py), sources in [`data/SOURCES.md`](../data/SOURCES.md) (PR 5) |
 | Intake survey (v3) | Needs-first ("What would you like help with?"), skip logic, "why we ask" and "prefer not to say" on every question, about grade 3 reading level. Matched to the team's intake form in PRs 40 and 41 | [`intake-fields.md`](intake-fields.md), printable [intake form PDF](../summaries/intake-form/intake-form.pdf) (33 questions, PR 42) |
 | WA services database | 3,746 places from sources that passed the data check, each row linked to its source, tagged with 79 resource types. No WA 211 data | [`data/services/`](../data/services/), [resource types](../summaries/resource-types/README.md), [database summary](../summaries/services-database/README.md) |
 | Top-3 recommender | Ranks places by the needs the person asked for, eligibility, distance vs. their travel limit, language, fit and access burden. A place is excluded only when the engine says the person clearly can't use it, and the reason cites the rule | [`recommend.py`](../data/services/recommend.py) |
