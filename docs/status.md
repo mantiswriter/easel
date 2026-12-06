@@ -6,7 +6,7 @@ As of **2026-12-05 ~07:00 UTC**, main at PR 25. Update this page when something 
 
 | What | Where | State |
 |---|---|---|
-| Google place IDs and live ratings (`data/services/places/`, `web/demo/google_places.py`) | this PR | Matcher, review step, live fetch and the demo's reviews panel built and tested offline. Run 2026-12-05 for the focus ZIPs (Meagan's key), after PR 52 removed child care centers: 75 of 89 sites matched (15 auto, 60 confirmed by hand), 13 rejected, 1 no listing; 64 have a Google review, 56 have five or more. Run `prune` after any rebuild that removes sites |
+| Google place IDs and live ratings (`data/services/places/`, `web/demo/google_places.py`) | PR 59 | Matched 2026-12-05 on Meagan's key for every site within 10 miles of the focus ZIPs (797 sites after round 22): 606 counted (317 auto by name + address, 289 confirmed by hand), 66 rejected, 49 not on Google, 4 left for review, 72 added in rounds 18 to 22 not looked up yet. By ZIP: 98118 345 of 468, 98003 245 of 301, 98948 33 of 47. Matching is closed for the hackathon; unmatched sites simply show no Google panel (ranking is unchanged). To finish later: `match --radius-mi 10`, then `review --by <initials> --radius-mi 10`. Run `prune` after any rebuild that removes sites |
 | Verified WA program source manifest (`data/SOURCES.md`, `VERIFICATION.md`, `fetch_sources.sh`, income limits JSON) | PR 5 | Merged. The engine's source ids point at it |
 | Live Claude extraction check (`web/demo/live_check.py`) | PR 17 | Merged. Live mode is **untested**: needs an Anthropic API key (`ant auth login` or `ANTHROPIC_API_KEY`) |
 | Resources round 4 (KCSC food bank and parenting, ECS social services, WSHRC pregnancy job complaints; EDGE-51 to 100) | PR 25 | **Merged** after benchmark v7; benchmark not yet re-scored (v8). Further resource rounds may run on `claude/resources-round*` branches: check before editing `data/services/` |
@@ -23,7 +23,7 @@ As of **2026-12-05 ~07:00 UTC**, main at PR 25. Update this page when something 
 4. **Including NPPES individual providers** (`NPPES_INCLUDE_INDIVIDUALS=1`): off; needs a decision before committing.
 5. **findhelp** as a second benchmark: not run (Isaac: "not for now").
 6. **PRAPARE exact wording**: would need NACHC notified first.
-7. **Who owns the billed Google Places key** (an individual's card, a team account, or an institution's). Matching the 135 focus-ZIP sites is about 135 Text Search calls; live display is one Place Details call per shown site.
+7. **Who owns the billed Google Places key** (an individual's card, a team account, or an institution's). Matching the ~800 sites within 10 miles of the focus ZIPs is about 800 Text Search calls (more with `--refresh`); live display is one Place Details call per shown site.
 
 ## Known gaps
 
