@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T00:11:38+00:00",
- "total_records": 3797,
+ "built_at": "2026-12-06T00:23:51+00:00",
+ "total_records": 3800,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -195,19 +195,19 @@
    "id": "curated",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 1274,
-   "kept": 1274,
+   "normalized": 1277,
+   "kept": 1277,
    "errors": 0,
-   "warnings": 987
+   "warnings": 990
   }
  ],
  "issue_counts": {
-  "warning:no_coords": 1709,
+  "warning:no_coords": 1712,
   "warning:no_county": 24,
   "warning:stale_source": 466
  },
  "fetch_errors": {},
- "possible_duplicates": 821,
+ "possible_duplicates": 822,
  "per_program": {
   "apple_health_pregnancy": 447,
   "apple_health_kids": 447,
@@ -234,7 +234,7 @@
   "eceap": 469,
   "health_center": 443,
   "resource_navigation": 327,
-  "parenting_support": 314,
+  "parenting_support": 316,
   "pregnant_postpartum_program": 249,
   "food_bank": 212,
   "prenatal_care": 207,
@@ -250,7 +250,7 @@
   "peer_support": 94,
   "pregnancy_testing": 89,
   "substance_use_treatment": 87,
-  "lactation": 74,
+  "lactation": 84,
   "domestic_violence": 72,
   "birth_center": 69,
   "doula": 63,
@@ -282,7 +282,7 @@
   "free_store": 19,
   "transit_fare_help": 19,
   "medication_help": 18,
-  "tax_prep": 16,
+  "tax_prep": 17,
   "mental_health": 15,
   "mutual_aid": 15,
   "pet_care": 15,
@@ -314,10 +314,10 @@
   "lat": 1525,
   "languages": 180,
   "hours": 1025,
-  "modality": 3685,
+  "modality": 3688,
   "fit_tags": 70,
-  "access_mode": 183,
-  "cost": 1402,
+  "access_mode": 184,
+  "cost": 1403,
   "id_required": 44,
   "transit_access": 0,
   "waitlist_status": 6,
@@ -325,7 +325,7 @@
   "community_feedback": 0
  },
  "evidence": {
-  "accepted": 2696,
+  "accepted": 2713,
   "pending_review": 3,
   "rejected": [
    {
@@ -1129,10 +1129,10 @@
     ]
    }
   ],
-  "rejected_count": 2317,
+  "rejected_count": 2342,
   "coverage_before": {
-   "cost": 1384,
-   "access_mode": 175,
+   "cost": 1385,
+   "access_mode": 176,
    "id_required": 34,
    "languages": 113,
    "populations_served": 0,
@@ -1142,8 +1142,8 @@
    "waitlist_status": 6
   },
   "coverage_after": {
-   "cost": 1402,
-   "access_mode": 183,
+   "cost": 1403,
+   "access_mode": 184,
    "id_required": 44,
    "languages": 180,
    "populations_served": 68,
@@ -1155,7 +1155,7 @@
  },
  "burden_score_mean": 9.0,
  "badges": {
-  "Free or sliding fee": 1402,
+  "Free or sliding fee": 1403,
   "Can start by phone": 720,
   "Evening or weekend hours": 184,
   "Walk-in, no appointment": 86,

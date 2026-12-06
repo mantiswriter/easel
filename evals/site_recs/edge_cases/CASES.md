@@ -2161,8 +2161,9 @@ Notes: no pick lists Arabic (known data gap)
 1. Child Care Aware of Washington Family Center (child care referral line) (child care)
    - Source note (our summary, not a quote): Help finding child care, checking whether you qualify for child care financial assistance (including the Working Connections Child Care subsidy), and information about child care services. Call toll-free.
    - Source: Hand-checked entry from https://childcareawarewa.org/families/ ([link](https://childcareawarewa.org/families/))
-2. Yakima Valley FWC-Lincoln Ave Yakima (baby supplies, food, 0.7 km)
-   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+2. Yakima Valley FWC-Lincoln Ave Yakima (baby supplies, food, pregnancy and parenting support, 0.7 km)
+   - Source quote (service tags): "your local WIC office offers information and free, personalized breastfeeding support" ([page](https://www.yvfwc.com/wic/breastfeeding/))
+   - Record source: [WIC Clinics (WA DOH GIS)](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json)
 3. People for People (transportation)
    - Source note (our summary, not a quote): For Apple Health clients with no other way to a covered appointment. Call 7-14 days ahead.
    - Source: Transportation broker directory (Apple Health nonemergency transportation) ([link](https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/transportation-services-nonemergency))
@@ -5788,8 +5789,9 @@ Notes: warning: phone_internet met only by a hotline or navigator
 2. Toppenish Community Services Office (food, money, 1.8 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
-3. Yakama Nation-Toppenish (baby supplies, food, 0.9 km)
-   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+3. Yakima Valley FWC-Wapato (baby supplies, food, pregnancy and parenting support, 10.9 km)
+   - Source quote (service tags): "your local WIC office offers information and free, personalized breastfeeding support" ([page](https://www.yvfwc.com/wic/breastfeeding/))
+   - Record source: [WIC Clinics (WA DOH GIS)](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json)
 
 ## EDGE-234: Renee (Spokane County)
 
@@ -7529,3 +7531,81 @@ Notes: warning: phone_internet met only by a hotline or navigator
 3. Rainier Community Services Office (food, money, 0.9 km)
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+
+## EDGE-304: Yolotl (Yakima County)
+
+**Case:** Toppenish 98948, 3 weeks postpartum, breastfeeding is hard; WIC clinics in town now list breastfeeding support
+
+**Profile:** Age 24; postpartum, birth 2026-11-14; 1 child (age 0); Yakima County (ZIP 98948); speaks English; seasonal; Apple Health (Medicaid); gets wic; stable housing; has a car.
+
+**Needs asked:** pregnancy and parenting support
+
+> I had my baby in November. I need help with the pregnancy and parenting.
+
+**Checks:** must meet pregnancy and parenting support
+
+**Our top 3 today (pass):**
+
+1. Yvfwc - Toppenish (child health, family_planning, health coverage, pregnancy and parenting support, 1.1 km)
+   - Source quote (service tags): "General dentistry for adults and dental care for kids" ([page](https://www.yvfwc.com/locations/toppenish-medical-dental-clinic/))
+   - Source quote (service tags): "Gynecology (GYN)" ([page](https://www.yvfwc.com/locations/toppenish-medical-dental-clinic/))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+2. Toppenish Community Services Office (food, money, 1.8 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Yakima Valley FWC-Wapato (baby supplies, food, pregnancy and parenting support, 10.9 km)
+   - Source quote (service tags): "your local WIC office offers information and free, personalized breastfeeding support" ([page](https://www.yvfwc.com/wic/breastfeeding/))
+   - Record source: [WIC Clinics (WA DOH GIS)](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json)
+
+## EDGE-305: Amara (King County)
+
+**Case:** Rainier Valley 98118, chose Black community, pregnant with first baby: parenting support at home
+
+**Profile:** Age 27; pregnant, due 2027-03-20; King County (ZIP 98118); speaks English; works part time; Apple Health (Medicaid); stable housing; bus; community preference: black.
+
+**Needs asked:** pregnancy and parenting support
+
+> I'm pregnant, due in March. I need help with the pregnancy and parenting.
+
+**Checks:** must meet pregnancy and parenting support
+
+**Our top 3 today (pass):**
+
+1. Ichs - Holly Park Medical & Dental Clinic (child health, health coverage, pregnancy and parenting support, 0.6 km)
+   - Source quote (service tags): "Comprehensive adult and pediatric dental care" ([page](https://www.ichs.com/locations/holly-park-medical-and-dental-clinic))
+   - Source quote (service tags): "Family planning" ([page](https://www.ichs.com/locations/holly-park-medical-and-dental-clinic))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)
+2. Atlantic Street Center (pregnancy and parenting support, 5.7 km)
+   - Source quote (populations served): "We primarily serve no- and low-income African American families and other marginalized families" ([page](https://atlanticstreetcenter.org/about/mission/))
+   - Source quote (culturally specific for): "We primarily serve no- and low-income African American families" ([page](https://atlanticstreetcenter.org/about/mission/))
+   - Record source: [Hand-checked entry from https://atlanticstreetcenter.org](https://atlanticstreetcenter.org)
+3. PSI online support group: Black Moms Connect (emotional support)
+   - Source quote (service tags): "This group is for anyone pregnant or postpartum (up to two years) and identifies as Black or African-American." ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Source quote (cost): "Weekly Online Support Group / Join a Free Group Today" ([page](https://postpartum.net/get-help/psi-online-support-meetings/))
+   - Record source: [Hand-checked entry from https://postpartum.net/get-help/psi-online-support-meetings/](https://postpartum.net/get-help/psi-online-support-meetings/)
+
+## EDGE-306: Desta (King County)
+
+**Case:** Rainier Valley 98118, works part time, money is tight: wants help with taxes and the Working Families Tax Credit
+
+**Profile:** Age 30; postpartum, birth 2026-08-30; 2 children (ages 0, 4); King County (ZIP 98118); speaks English; works part time; Apple Health (Medicaid); stable housing; bus.
+
+**Needs asked:** financial strain
+
+> I had my baby in August. I need help with money stress and budgeting.
+
+**Checks:** must meet financial strain
+
+**Our top 3 today (pass):**
+
+1. United Way of King County free tax preparation (opens January) (financial_strain, 2.5 km)
+   - Source quote (service tags): "Looking for free tax help?" ([page](https://www.uwkc.org/need-help/tax-help/))
+   - Source quote (hours): "We are closed for the season and will reopen in January." ([page](https://www.uwkc.org/need-help/tax-help/))
+   - Record source: [Hand-checked entry from https://www.uwkc.org/need-help/tax-help/](https://www.uwkc.org/need-help/tax-help/)
+2. Rainier Community Services Office (food, money, 0.9 km)
+   - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
+   - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
+3. Ichs - Holly Park Medical & Dental Clinic (child health, family_planning, health coverage, pregnancy and parenting support, 0.6 km)
+   - Source quote (service tags): "Comprehensive adult and pediatric dental care" ([page](https://www.ichs.com/locations/holly-park-medical-and-dental-clinic))
+   - Source quote (service tags): "Family planning" ([page](https://www.ichs.com/locations/holly-park-medical-and-dental-clinic))
+   - Record source: [Health Center Service Delivery and Look-Alike Sites](https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv)

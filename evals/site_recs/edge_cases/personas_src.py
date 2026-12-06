@@ -1071,4 +1071,13 @@ P = [
     dict(id="EDGE-303", why="Rainier Valley 98118, newborn, no safe place for baby to sleep",
          row=dict(pregnancy_status="postpartum", birth_date="2026-11-20", children_ages="0", age="23", employment="not_working", household_income_monthly="1100", insurance="medicaid", housing_status="doubled_up", county="King", zip="98118", help_wanted="baby_supplies", transport="bus"),
          expect=dict(cover=["baby_supplies"])),
+    dict(id="EDGE-304", why="Toppenish 98948, 3 weeks postpartum, breastfeeding is hard; WIC clinics in town now list breastfeeding support",
+         row=dict(pregnancy_status="postpartum", birth_date="2026-11-14", children_ages="0", age="24", employment="seasonal", household_income_monthly="1700", insurance="medicaid", breastfeeding="yes", current_benefits="wic", housing_status="stable", county="Yakima", zip="98948", help_wanted="pregnancy_and_parenting_support", transport="car"),
+         expect=dict(cover=["pregnancy_and_parenting_support"])),
+    dict(id="EDGE-305", why="Rainier Valley 98118, chose Black community, pregnant with first baby: parenting support at home",
+         row=dict(community="black", pregnancy_status="pregnant", due_date="2027-03-20", first_pregnancy="TRUE", age="27", employment="part_time", household_income_monthly="2600", insurance="medicaid", housing_status="stable", county="King", zip="98118", help_wanted="pregnancy_and_parenting_support", transport="bus"),
+         expect=dict(cover=["pregnancy_and_parenting_support"])),
+    dict(id="EDGE-306", why="Rainier Valley 98118, works part time, money is tight: wants help with taxes and the Working Families Tax Credit",
+         row=dict(pregnancy_status="postpartum", birth_date="2026-08-30", children_ages="0;4", age="30", employment="part_time", household_income_monthly="2400", insurance="medicaid", housing_status="stable", county="King", zip="98118", help_wanted="financial_strain", transport="bus"),
+         expect=dict(cover=["financial_strain"])),
 ]
