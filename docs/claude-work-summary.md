@@ -118,7 +118,7 @@ Isaac's Claude sessions opened and merged 74 PRs. Teammates' merged PRs: Meagan 
 and live ratings (PRs 48 and 59) and reviewed the hand matches; Venkat (`UXVnkd`) added key-question nudges and the visit
 summary to the demo (PR 43).
 
-**Venkat (web demo, lane C).** Venkat reworked the demo, renamed Easle, on the branch `web/openai-extraction`
+**Venkat (web demo, lane C).** Venkat reworked the demo, renamed Easel, on the branch `web/openai-extraction`
 (two commits, no PR yet, so not on main). From his commit messages and the branch's
 [`web/demo/README.md`](https://github.com/mantiswriter/eligibility-navigator/blob/web/openai-extraction/web/demo/README.md):
 
@@ -132,7 +132,7 @@ summary to the demo (PR 43).
   sites, never stored), plus a "Has reviews, fits priorities" filter.
 - **Current data:** the header shows the data date and count ("Data: 3,746 services, updated Dec 5"), and the server
   restarts itself when the data or code changes (`--follow-main` pulls new data from main).
-- **Polish:** the Easle logo, pronoun-neutral wording, and layout and mobile fixes.
+- **Polish:** the Easel logo, pronoun-neutral wording, and layout and mobile fixes.
 - **Also on the branch:** an optional OpenAI model for the intake draft (same verbatim-quote check), Codespaces and
   Render hosting with an optional password, and the team's 6 EASEL synthetic test cases.
 

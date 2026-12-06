@@ -202,7 +202,7 @@ no ranking prompt: ranking is code in `data/services/recommend.py`.
 
 **A7. Team.** Isaac led the work with Claude sessions (74 merged PRs). Meagan added Google place matching and live
 ratings and hand-checked the matches; Venkat owned the web demo (lane C): he added key-question nudges and the visit summary (PR 43), then
-reworked it as Easle (branch `web/openai-extraction`, not yet merged): the top 3 places drive the next steps,
+reworked it as Easel (branch `web/openai-extraction`, not yet merged): the top 3 places drive the next steps,
 follow-up plan and client message; follow-ups add the top 3 questions, an offer to call a place with the client and a
 preview of agent-made calls; sources are shown in plain language ("Based on: HCA income standards, April 2026");
 live Google reviews with a "Has reviews, fits priorities" filter; the data date and count in the header; and
