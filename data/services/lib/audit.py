@@ -7,7 +7,8 @@
 remove: the row is dropped (the reason is also logged in sources REJECTED).
 blank_address: the street address (and coordinates) is cleared, city and ZIP kept: for a registry row whose address
         looks like a private home (an apartment or unit with no suite), so we never publish where a person lives.
-set_address: the street address is replaced by `into`, as the organization's own page gives it (coordinates kept).
+set_address: the street address is replaced by `into`, as the organization's own page gives it (coordinates kept);
+        `street | city | zip` also changes the town and clears the coordinates, which no longer apply.
 set_phone: the phone is replaced by `into`, as the organization's own page gives it.
 set_url: the row's link becomes `into`, the organization's own page for that site where the address and phone (or
         org email) were confirmed (round 25); attributes.own_page_checked records the date.
@@ -50,7 +51,11 @@ def apply(records: list[dict], rows: list[dict] | None = None) -> dict:
             rec["address"], rec["lat"], rec["lon"] = None, None, None
             rep.setdefault("address_withheld", []).append(rid)
         elif act == "set_address":
-            rec["address"] = o["into"].strip()
+            parts = [x.strip() for x in o["into"].split("|")]
+            rec["address"] = parts[0]
+            if len(parts) == 3:  # "street | city | zip": a move to another town; the old coordinates no longer apply
+                rec["city"], rec["zip"] = parts[1], parts[2]
+                rec["lat"], rec["lon"] = None, None
             rep.setdefault("address_fixed", []).append(rid)
         elif act == "set_phone":
             rec["phone"] = o["into"].strip()

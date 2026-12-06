@@ -601,4 +601,6 @@ REJECTED = [
      "reason": "EvergreenHealth's own page (read in a browser on 2026-12-06; the site blocks our fetcher) says it has closed "
                "Recovery Center operations at the Monroe facility and ended detox and residential treatment; only a virtual "
                "outpatient program remains. The in-person row is removed (curated/audit_overrides.csv)."},
+    {"name": "Round 27 audit: tribal rows not confirmed on the tribe's own page (10)", "url": "",
+     "reason": "Not listed on the tribe's own public page (tribal rule, PR 73); removed per Isaac 2026-12-06 (decision relayed by the coordinator). Rows: Makah Tribe-Neah Bay; Quinault Indian Nation-Queets; Quinault Indian Nation-Aberdeen; Quinault Indian Nation-Taholah; Lummi Tribal Health Center; Yakama Nation-White Swan; Quileute Tribe Health Center-Hoh River; SPIPA-Nisqually Indian-Olympia; SPIPA-Shoalwater Bay-Tokeland; Lower Elwha Klallam Tribe-Port Angeles."},
 ]
