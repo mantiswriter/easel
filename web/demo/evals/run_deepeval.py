@@ -258,6 +258,8 @@ def main():
     ap.add_argument("--base", default="https://easel-wa.vercel.app")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--only", default="", help="comma-separated case ids")
+    ap.add_argument("--cases", default="cases", help="case folder under evals/, e.g. heldout")
+    ap.add_argument("--tag", default="", help="added to the results file name")
     a = ap.parse_args()
     if not os.environ.get("OPENAI_API_KEY"):
         sys.exit("The DeepEval judge needs OPENAI_API_KEY in the environment.")
@@ -272,12 +274,12 @@ def main():
                      + ("DEMO_PASSWORD is empty: nothing was typed or exported." if not os.environ.get("DEMO_PASSWORD", "").strip()
                         else "DEMO_PASSWORD does not match the one set in Vercel."))
         raise
-    cases = [json.loads(f.read_text()) for f in sorted((HERE / "cases").glob("SYN-*.json"))]
+    cases = [json.loads(f.read_text()) for f in sorted((HERE / a.cases).glob("SYN-*.json"))]
     if a.only:
         cases = [c for c in cases if c["id"] in a.only.split(",")]
     if a.limit:
         cases = cases[: a.limit]
-    stamp = dt.datetime.now().strftime("%Y-%m-%d-%H%M")
+    stamp = dt.datetime.now().strftime("%Y-%m-%d-%H%M") + (f"-{a.tag}" if a.tag else "")
     rows, judge_model = [], ""
     for i, c in enumerate(cases, 1):
         t0 = time.time()
