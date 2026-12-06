@@ -597,4 +597,8 @@ REJECTED = [
      "reason": "Tribal program from a federal registry, not the tribe's own page, so the row was removed (rule of 2026-12-06 allows it only from the tribe's own page)."},
     {"name": "Round 24 audit: DSHS domestic violence program list refresh", "url": "https://www.domesticviolenceinforeferral.org/domestic-violence-programs",
      "reason": "The live DSHS list no longer names Atlantic Street Center, New Beginnings, Somali Family Safety Task Force or Interim Community Development Association as DV programs, so those 4 rows left with the refresh (ADWAS was renamed, not dropped). The refresh brought in API Chaya, Refugee Women's Alliance, Multi-Communities, Consejo and the Salvation Army DV programs from the same official list."},
+    {"name": "Round 26 audit: Recovery Center at EvergreenHealth Monroe (SAMHSA)", "url": "https://www.evergreenhealth.com/health-services/recovery-center-evergreenhealth-monroe",
+     "reason": "EvergreenHealth's own page (read in a browser on 2026-12-06; the site blocks our fetcher) says it has closed "
+               "Recovery Center operations at the Monroe facility and ended detox and residential treatment; only a virtual "
+               "outpatient program remains. The in-person row is removed (curated/audit_overrides.csv)."},
 ]

@@ -5361,7 +5361,8 @@ Notes: warning: phone_internet met only by a hotline or navigator
    - Source note (our summary, not a quote): Apply here for cash help (TANF, Pregnant Women Assistance) and Basic Food, or online at washingtonconnection.org or by phone at 877-501-2233. The application comes in 12 languages.
    - Source: DSHS Community Services Office locations ([link](https://www.dshs.wa.gov/office-locations))
 2. Colville Confederated Tribes-Omak (baby supplies, food, 1.2 km)
-   - Source: WIC Clinics (WA DOH GIS) ([link](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json))
+   - Source quote (eligibility requirements): "You do NOT need to be a Tribal member to use our services or get benefits." ([page](https://www.cct-hhs.com/wic))
+   - Record source: [WIC Clinics (WA DOH GIS)](https://services8.arcgis.com/rGGrs6HCnw87OFOT/arcgis/rest/services/Clinics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=json)
 3. Omak food pantry (OCCAC network) (food, 0.0 km)
    - Source quote (service tags): "To apply for food assistance, you can visit the food pantry closest to you and fill out an intake form during the days and times that they are open." ([page](https://occac.com/get-help/food-programs/))
    - Record source: [Hand-checked entry from https://occac.com/get-help/food-programs/](https://occac.com/get-help/food-programs/)
