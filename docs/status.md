@@ -20,7 +20,7 @@ changes.
 | What | Where | State |
 |---|---|---|
 | The write-up the team submitted (`docs/submission/Easel_Brown_Team1.pdf`, from the shared Google Doc) | PR 88 (Meagan) | Open |
-| Claude's draft write-up (`docs/submission/writeup.md` and `.pdf`) and a summary of Claude's work (`docs/claude-work-summary.md`) | PR 85 | Open. Decide whether to keep its writeup beside PR 88's or relabel it, so the repo has one writeup of record |
+| A summary of Claude's work (`docs/claude-work-summary.md`) | PR 85 | Open. Its draft writeup is being dropped (Isaac, 2026-12-06), so PR 88's PDF is the one writeup of record |
 | **Easel**, Venkat's rework of the demo (new design, top 3 drive the next steps, live Google reviews, OpenAI as a second live-extraction option, 50 eval cases with a DeepEval harness, Codespaces, Render and Vercel configs). Live at easel-wa.vercel.app | PR 87 | **Merged** 2026-12-06 21:29 UTC. `render.yaml` still deploys from `web/openai-extraction`; switch it to `main` |
 
 PR 75 was closed as redundant (PR 74 made the same fix). Other remote branches are almost all merged `claude/*` work branches; see "Decisions" below.
