@@ -1,7 +1,7 @@
-# Audit summary: rounds 24 to 32 (2026-12-05 to 2026-12-06)
+# Audit summary: rounds 24 to 33 (2026-12-05 to 2026-12-06)
 
-This page gathers the results of the nine quality-audit rounds into one table, one row per source. The details are in
-`AUDIT_ROUND24.md` to `AUDIT_ROUND32.md`. The fixes are in `curated/audit_overrides.csv`, and removed leads are in
+This page gathers the results of the ten quality-audit rounds into one table, one row per source. The details are in
+`AUDIT_ROUND24.md` to `AUDIT_ROUND33.md`. The fixes are in `curated/audit_overrides.csv`, and removed leads are in
 REJECTED in `sources/__init__.py`.
 
 **The rules, which were the same in every round:**
@@ -82,7 +82,7 @@ The row counts add up to 3,746. The tribal and non-tribal lines for WIC and Head
   - 18 NPPES rows with home-like addresses;
   - 6 ECEAP providers listed under a person's name;
   - 1 YWCA employment site at an emergency shelter (round 32).
-- **Phones fixed:** 42. Each now uses a program or front-desk line from the organization's own page.
+- **Phones fixed:** 47. Each now uses a program or front-desk line from the organization's own page.
 - **Links removed:** 1 (CIELO: its domain now redirects to an unrelated site).
 
 ## What stays unverifiable, and why
