@@ -5,6 +5,7 @@
 **Live demo:** https://easel-wa.vercel.app
 - Username: anything can be typed
 - Password: `Easel@2026`
+- **Please copy and paste the password** rather than typing it: it is case-sensitive and includes the `@`.
 
 ```
 python3 web/demo/server.py                # open http://localhost:8765
