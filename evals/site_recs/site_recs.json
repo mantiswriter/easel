@@ -203,7 +203,7 @@
     ]
    }
   ],
-  "n_candidates": 211,
+  "n_candidates": 214,
   "unmet_needs": [
    "phone_internet",
    "transportation"
@@ -396,7 +396,7 @@
     ]
    }
   ],
-  "n_candidates": 65,
+  "n_candidates": 66,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -575,7 +575,7 @@
     ]
    }
   ],
-  "n_candidates": 123,
+  "n_candidates": 125,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -746,7 +746,7 @@
     ]
    }
   ],
-  "n_candidates": 78,
+  "n_candidates": 80,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -917,7 +917,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 620,
+  "n_candidates": 622,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1098,7 +1098,7 @@
     ]
    }
   ],
-  "n_candidates": 240,
+  "n_candidates": 242,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1257,7 +1257,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 163,
+  "n_candidates": 165,
   "unmet_needs": [
    "transportation"
   ],
@@ -1420,7 +1420,7 @@
     ]
    }
   ],
-  "n_candidates": 552,
+  "n_candidates": 554,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -1574,7 +1574,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 561,
+  "n_candidates": 563,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1729,7 +1729,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 270,
+  "n_candidates": 272,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -1836,10 +1836,10 @@
     "score": 79.3
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
+    "service_id": "curated:e7c953593af6",
+    "name": "NISSA support after pregnancy, infant or child loss (Healing Together)",
+    "org": "Northwest Infant Survival & SIDS Alliance",
+    "sector": null,
     "why": "you qualify for help with emotional support",
     "needs_met": [
      "emotional_support"
@@ -1848,40 +1848,39 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: likely_fit"
-    ],
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "phone",
+     "virtual"
     ],
     "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
-    "hours": null,
+    "phone": "(206) 548-9290",
+    "url": "https://www.nwsids.org/",
+    "hours": "Available 24 hours a day",
     "access_mode": null,
     "cost": null,
     "access_badges": [
+     "Evening or weekend hours",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 71.4
+    "source_url": "https://www.nwsids.org/",
+    "source_name": "Hand-checked entry from https://www.nwsids.org/",
+    "score": 72.9
    }
   ],
   "excluded": [],
-  "n_candidates": 9,
+  "n_candidates": 10,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2056,7 +2055,7 @@
     ]
    }
   ],
-  "n_candidates": 571,
+  "n_candidates": 573,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2234,7 +2233,7 @@
     ]
    }
   ],
-  "n_candidates": 175,
+  "n_candidates": 176,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -2392,7 +2391,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 242,
+  "n_candidates": 244,
   "unmet_needs": [
    "food"
   ],
@@ -2579,7 +2578,7 @@
     ]
    }
   ],
-  "n_candidates": 121,
+  "n_candidates": 123,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -2757,7 +2756,7 @@
     ]
    }
   ],
-  "n_candidates": 337,
+  "n_candidates": 339,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -2959,7 +2958,7 @@
     ]
    }
   ],
-  "n_candidates": 33,
+  "n_candidates": 34,
   "unmet_needs": [
    "legal_help",
    "transportation"
@@ -3119,7 +3118,7 @@
     ]
    }
   ],
-  "n_candidates": 12,
+  "n_candidates": 13,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3185,9 +3184,9 @@
     "score": 147.9
    },
    {
-    "service_id": "dcyf_strengthening_families:528ce9814473",
-    "name": "Thurston County Public Health and Social Services Department - Nurse-Family Partnership home visiting",
-    "org": "Thurston County Public Health and Social Services Department",
+    "service_id": "curated:62e30fcddd6b",
+    "name": "Safe Start free online Safe Sleep 101 class (free sleep sack; portable crib program)",
+    "org": "Northwest Infant Survival & SIDS Alliance (Safe Start)",
     "sector": null,
     "why": "you asked for help with pregnancy and parenting support; free",
     "needs_met": [
@@ -3197,36 +3196,34 @@
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "nurse_family_partnership: needs_review"
-    ],
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "home_visit"
+     "virtual"
     ],
     "address": null,
     "phone": null,
-    "url": "https://thurstoncountywa.gov/departments/public-health-and-social-services/community-wellness/parent-child-health/nurse-family-partnership",
+    "url": "https://safestartnw.org/class/safe-sleep-101/",
     "hours": null,
     "access_mode": null,
     "cost": "free",
     "access_badges": [
-     "Free or sliding fee"
+     "Free or sliding fee",
+     "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
-    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
-    "score": 146.4
+    "source_url": "https://safestartnw.org/class/safe-sleep-101/",
+    "source_name": "Hand-checked entry from https://safestartnw.org/class/safe-sleep-101/",
+    "score": 147.9
    },
    {
     "service_id": "curated:30cd684a4030",
@@ -3309,7 +3306,7 @@
     ]
    }
   ],
-  "n_candidates": 42,
+  "n_candidates": 44,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3468,7 +3465,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 118,
+  "n_candidates": 120,
   "unmet_needs": [
    "transportation"
   ],
@@ -3623,7 +3620,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 128,
+  "n_candidates": 130,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3784,7 +3781,7 @@
     ]
    }
   ],
-  "n_candidates": 88,
+  "n_candidates": 90,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -3971,7 +3968,7 @@
     ]
    }
   ],
-  "n_candidates": 399,
+  "n_candidates": 401,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4152,7 +4149,7 @@
     ]
    }
   ],
-  "n_candidates": 196,
+  "n_candidates": 198,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -4327,7 +4324,7 @@
     ]
    }
   ],
-  "n_candidates": 501,
+  "n_candidates": 503,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -4509,7 +4506,7 @@
     ]
    }
   ],
-  "n_candidates": 48,
+  "n_candidates": 49,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4692,7 +4689,7 @@
     ]
    }
   ],
-  "n_candidates": 205,
+  "n_candidates": 207,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -4855,7 +4852,7 @@
     ]
    }
   ],
-  "n_candidates": 190,
+  "n_candidates": 191,
   "unmet_needs": [
    "emotional_support"
   ],
@@ -4877,14 +4874,16 @@
     "name": "Ichs - Holly Park Medical & Dental Clinic",
     "org": "International Community Health Services",
     "sector": null,
-    "why": "you qualify for help with child health, health coverage; sliding fee",
+    "why": "you qualify for help with child health, health coverage, pregnancy and parenting support; sliding fee",
     "needs_met": [
      "child_health",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
      "child_health",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "eligible_now",
     "programs": [
@@ -5008,7 +5007,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 357,
+  "n_candidates": 359,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -5173,7 +5172,7 @@
     ]
    }
   ],
-  "n_candidates": 559,
+  "n_candidates": 561,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -5391,7 +5390,7 @@
     ]
    }
   ],
-  "n_candidates": 93,
+  "n_candidates": 104,
   "unmet_needs": [
    "substance_use_support"
   ],
@@ -5545,7 +5544,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 134,
+  "n_candidates": 135,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -5719,7 +5718,7 @@
     ]
    }
   ],
-  "n_candidates": 167,
+  "n_candidates": 169,
   "unmet_needs": [
    "transportation"
   ],
@@ -5878,7 +5877,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 133,
+  "n_candidates": 135,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6045,7 +6044,7 @@
     ]
    }
   ],
-  "n_candidates": 14,
+  "n_candidates": 15,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6194,7 +6193,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 52,
+  "n_candidates": 53,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6356,7 +6355,7 @@
     ]
    }
   ],
-  "n_candidates": 560,
+  "n_candidates": 562,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6520,7 +6519,7 @@
     ]
    }
   ],
-  "n_candidates": 159,
+  "n_candidates": 160,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -6693,7 +6692,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 256,
+  "n_candidates": 258,
   "unmet_needs": [
    "home_repair_safety",
    "transportation"
@@ -6848,7 +6847,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 345,
+  "n_candidates": 347,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -6999,7 +6998,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 509,
+  "n_candidates": 511,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7149,7 +7148,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 151,
+  "n_candidates": 152,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7314,7 +7313,7 @@
     ]
    }
   ],
-  "n_candidates": 735,
+  "n_candidates": 737,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -7500,7 +7499,7 @@
     ]
    }
   ],
-  "n_candidates": 88,
+  "n_candidates": 90,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -7613,11 +7612,11 @@
     "score": 147.9
    },
    {
-    "service_id": "curated:c63cafe14367",
-    "name": "Perinatal Support Washington Warm Line",
-    "org": "Perinatal Support Washington",
-    "sector": "nonprofit",
-    "why": "you asked for help with emotional support; not eligible for perinatal support wa; may cost money",
+    "service_id": "curated:e7c953593af6",
+    "name": "NISSA support after pregnancy, infant or child loss (Healing Together)",
+    "org": "Northwest Infant Survival & SIDS Alliance",
+    "sector": null,
+    "why": "you asked for help with emotional support",
     "needs_met": [
      "emotional_support"
     ],
@@ -7625,36 +7624,35 @@
      "emotional_support"
     ],
     "eligibility": "open to anyone",
-    "programs": [
-     "perinatal_support_wa: not_eligible"
-    ],
+    "programs": [],
     "distance_km": null,
     "distance_precision": null,
     "distance_note": null,
     "modality": [
-     "phone"
+     "phone",
+     "virtual"
     ],
     "address": null,
-    "phone": "(888) 404-7763",
-    "url": "https://perinatalsupport.org/",
-    "hours": null,
+    "phone": "(206) 548-9290",
+    "url": "https://www.nwsids.org/",
+    "hours": "Available 24 hours a day",
     "access_mode": null,
     "cost": null,
     "access_badges": [
+     "Evening or weekend hours",
      "Can start by phone"
     ],
-    "burden_score": 14,
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
      "free_or_sliding",
      "near_transit",
-     "evening_weekend",
      "no_waitlist"
     ],
-    "source_url": "https://perinatalsupport.org/",
-    "source_name": "Hand-checked entry from https://perinatalsupport.org/",
-    "score": 141.4
+    "source_url": "https://www.nwsids.org/",
+    "source_name": "Hand-checked entry from https://www.nwsids.org/",
+    "score": 142.9
    }
   ],
   "excluded": [
@@ -7684,7 +7682,7 @@
     ]
    }
   ],
-  "n_candidates": 7,
+  "n_candidates": 8,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7840,7 +7838,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 555,
+  "n_candidates": 557,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -7858,49 +7856,56 @@
   "needs_screened": [],
   "top": [
    {
-    "service_id": "hca_first_steps_mss:7ae148e1704c",
-    "name": "International Community Health Services - Holly Park Medical and Dental Clinic",
+    "service_id": "hrsa_health_centers:BPS-H80-005436",
+    "name": "Ichs - Holly Park Medical & Dental Clinic",
     "org": "International Community Health Services",
     "sector": null,
-    "why": "you asked for help with pregnancy and parenting support; staff speak Spanish",
+    "why": "you asked for help with pregnancy and parenting support; staff speak Spanish; sliding fee",
     "needs_met": [
+     "child_health",
+     "family_planning",
+     "health_coverage",
      "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
+     "child_health",
+     "family_planning",
+     "health_coverage",
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "eligible_now",
     "programs": [
-     "first_steps: eligible_now"
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": 0.6,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "3815 S. Othello St., Seattle",
-    "phone": "(206) 788-3548",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "hours": null,
+    "address": "3815 S Othello St, Seattle",
+    "phone": "(206) 788-3500",
+    "url": "https://www.ichs.com",
+    "hours": "75 hours/week",
     "access_mode": null,
-    "cost": null,
+    "cost": "sliding_scale",
     "access_badges": [
+     "Free or sliding fee",
      "staff speak Spanish"
     ],
-    "burden_score": 0,
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 175.0
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 180.2
    },
    {
     "service_id": "statewide_lines:e3d3a26ed7bf",
@@ -7947,54 +7952,48 @@
     "score": 104.3
    },
    {
-    "service_id": "curated:bdfc561e97bc",
-    "name": "Help Me Grow Washington Hotline",
-    "org": "WithinReach",
-    "sector": "nonprofit",
-    "why": "you qualify for help with baby supplies, child health, food, health coverage, money; staff speak Spanish; free",
+    "service_id": "hca_first_steps_mss:09bafc53fba2",
+    "name": "Public Health Seattle King County - Columbia Center for Health",
+    "org": "Public Health Seattle King County",
+    "sector": null,
+    "why": "you asked for help with pregnancy and parenting support",
     "needs_met": [
-     "baby_supplies",
-     "child_health",
-     "food",
-     "health_coverage",
-     "money"
+     "pregnancy_and_parenting_support"
     ],
-    "needs_met_directly": [],
+    "needs_met_directly": [
+     "pregnancy_and_parenting_support"
+    ],
     "eligibility": "eligible_now",
     "programs": [
-     "apple_health_pregnancy: eligible_now",
-     "apple_health_kids: eligible_now",
-     "wic: eligible_now",
-     "basic_food: eligible_now"
+     "first_steps: eligible_now"
     ],
-    "distance_km": null,
-    "distance_precision": null,
-    "distance_note": null,
+    "distance_km": 0.0,
+    "distance_precision": "zip",
+    "distance_note": "same ZIP area",
     "modality": [
-     "phone"
+     "in_person",
+     "home_visit"
     ],
-    "address": null,
-    "phone": "(800) 322-2588",
-    "url": "https://helpmegrowwa.org/hotline",
+    "address": "4400 37th Ave. S, Seattle",
+    "phone": "(206) 263-7908",
+    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
     "hours": null,
     "access_mode": null,
-    "cost": "free",
-    "access_badges": [
-     "Free or sliding fee",
-     "Can start by phone",
-     "staff speak Spanish"
-    ],
-    "burden_score": 29,
+    "cost": null,
+    "access_badges": [],
+    "burden_score": 0,
     "access_unknown": [
      "walk_in",
      "no_id",
+     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist"
+     "no_waitlist",
+     "phone_option"
     ],
-    "source_url": "https://helpmegrowwa.org/hotline",
-    "source_name": "Hand-checked entry from https://helpmegrowwa.org/hotline",
-    "score": 102.9
+    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
+    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
+    "score": 160.0
    }
   ],
   "excluded": [
@@ -8007,7 +8006,7 @@
     ]
    }
   ],
-  "n_candidates": 581,
+  "n_candidates": 583,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8158,7 +8157,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 72,
+  "n_candidates": 74,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8312,7 +8311,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 539,
+  "n_candidates": 541,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8521,7 +8520,7 @@
     ]
    }
   ],
-  "n_candidates": 54,
+  "n_candidates": 56,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -8684,7 +8683,7 @@
     ]
    }
   ],
-  "n_candidates": 257,
+  "n_candidates": 259,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -8836,7 +8835,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 334,
+  "n_candidates": 336,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9025,7 +9024,7 @@
     ]
    }
   ],
-  "n_candidates": 66,
+  "n_candidates": 67,
   "unmet_needs": [
    "housing"
   ],
@@ -9184,7 +9183,7 @@
     ]
    }
   ],
-  "n_candidates": 276,
+  "n_candidates": 278,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9261,12 +9260,14 @@
     "needs_met": [
      "child_health",
      "family_planning",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
      "child_health",
      "family_planning",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "eligible_now",
     "programs": [
@@ -9348,7 +9349,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 618,
+  "n_candidates": 620,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9522,7 +9523,7 @@
     ]
    }
   ],
-  "n_candidates": 599,
+  "n_candidates": 644,
   "unmet_needs": [
    "time_off_work"
   ],
@@ -9582,6 +9583,49 @@
     "score": 79.3
    },
    {
+    "service_id": "curated:e7c953593af6",
+    "name": "NISSA support after pregnancy, infant or child loss (Healing Together)",
+    "org": "Northwest Infant Survival & SIDS Alliance",
+    "sector": null,
+    "why": "you qualify for help with emotional support",
+    "needs_met": [
+     "emotional_support"
+    ],
+    "needs_met_directly": [
+     "emotional_support"
+    ],
+    "eligibility": "open to anyone",
+    "programs": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "phone",
+     "virtual"
+    ],
+    "address": null,
+    "phone": "(206) 548-9290",
+    "url": "https://www.nwsids.org/",
+    "hours": "Available 24 hours a day",
+    "access_mode": null,
+    "cost": null,
+    "access_badges": [
+     "Evening or weekend hours",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
+    "access_unknown": [
+     "walk_in",
+     "no_id",
+     "free_or_sliding",
+     "near_transit",
+     "no_waitlist"
+    ],
+    "source_url": "https://www.nwsids.org/",
+    "source_name": "Hand-checked entry from https://www.nwsids.org/",
+    "score": 72.9
+   },
+   {
     "service_id": "curated:c63cafe14367",
     "name": "Perinatal Support Washington Warm Line",
     "org": "Perinatal Support Washington",
@@ -9624,49 +9668,10 @@
     "source_url": "https://perinatalsupport.org/",
     "source_name": "Hand-checked entry from https://perinatalsupport.org/",
     "score": 71.4
-   },
-   {
-    "service_id": "curated:ae6be5b3e495",
-    "name": "Families of Color Seattle (FOCS) parent groups",
-    "org": "Families of Color Seattle",
-    "sector": "nonprofit",
-    "why": "you qualify for help with emotional support",
-    "needs_met": [
-     "emotional_support"
-    ],
-    "needs_met_directly": [
-     "emotional_support"
-    ],
-    "eligibility": "open to anyone",
-    "programs": [],
-    "distance_km": 28.1,
-    "distance_precision": "city",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
-    "address": "Seattle",
-    "phone": null,
-    "url": "https://www.focseattle.org/",
-    "hours": null,
-    "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
-    "access_unknown": [
-     "walk_in",
-     "no_id",
-     "free_or_sliding",
-     "near_transit",
-     "evening_weekend",
-     "no_waitlist",
-     "phone_option"
-    ],
-    "source_url": "https://www.focseattle.org/",
-    "source_name": "Hand-checked entry from https://www.focseattle.org/",
-    "score": 58.9
    }
   ],
   "excluded": [],
-  "n_candidates": 7,
+  "n_candidates": 8,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -9822,7 +9827,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 77,
+  "n_candidates": 79,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -10009,7 +10014,7 @@
     ]
    }
   ],
-  "n_candidates": 121,
+  "n_candidates": 124,
   "unmet_needs": [
    "transportation"
   ],
@@ -10174,7 +10179,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 79,
+  "n_candidates": 81,
   "unmet_needs": [
    "disability_support",
    "transportation"
@@ -10331,7 +10336,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 26,
+  "n_candidates": 27,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10497,7 +10502,7 @@
     ]
    }
   ],
-  "n_candidates": 291,
+  "n_candidates": 293,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10645,7 +10650,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 56,
+  "n_candidates": 58,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -10817,7 +10822,7 @@
     ]
    }
   ],
-  "n_candidates": 7,
+  "n_candidates": 8,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11007,7 +11012,7 @@
     ]
    }
   ],
-  "n_candidates": 76,
+  "n_candidates": 78,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11157,7 +11162,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 36,
+  "n_candidates": 37,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11262,11 +11267,11 @@
     "score": 156.5
    },
    {
-    "service_id": "dcyf_strengthening_families:493ce9d0e65a",
-    "name": "Multicultural Child and Family Hope Center - Empowered Parenting: Stepping Stones Triple P",
-    "org": "Multicultural Child and Family Hope Center",
+    "service_id": "curated:62e30fcddd6b",
+    "name": "Safe Start free online Safe Sleep 101 class (free sleep sack; portable crib program)",
+    "org": "Northwest Infant Survival & SIDS Alliance (Safe Start)",
     "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
+    "why": "you asked for help with pregnancy and parenting support; free",
     "needs_met": [
      "pregnancy_and_parenting_support"
     ],
@@ -11275,30 +11280,33 @@
     ],
     "eligibility": "open to anyone",
     "programs": [],
-    "distance_km": 3.2,
-    "distance_precision": "county",
-    "distance_note": "approximate (site has no map point)",
-    "modality": [],
+    "distance_km": null,
+    "distance_precision": null,
+    "distance_note": null,
+    "modality": [
+     "virtual"
+    ],
     "address": null,
     "phone": null,
-    "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
+    "url": "https://safestartnw.org/class/safe-sleep-101/",
     "hours": null,
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "free",
+    "access_badges": [
+     "Free or sliding fee",
+     "Can start by phone"
+    ],
+    "burden_score": 29,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
-     "no_waitlist",
-     "phone_option"
+     "no_waitlist"
     ],
-    "source_url": "https://www.dcyf.wa.gov/sites/default/files/pdf/HV-ArrayServices.pdf",
-    "source_name": "Strengthening Families Washington: services by county (home visiting, parenting and perinatal mental health)",
-    "score": 147.6
+    "source_url": "https://safestartnw.org/class/safe-sleep-101/",
+    "source_name": "Hand-checked entry from https://safestartnw.org/class/safe-sleep-101/",
+    "score": 147.9
    }
   ],
   "excluded": [
@@ -11335,7 +11343,7 @@
     ]
    }
   ],
-  "n_candidates": 105,
+  "n_candidates": 106,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -11499,7 +11507,7 @@
     ]
    }
   ],
-  "n_candidates": 74,
+  "n_candidates": 75,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -11653,7 +11661,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 57,
+  "n_candidates": 59,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12001,7 +12009,7 @@
     ]
    }
   ],
-  "n_candidates": 560,
+  "n_candidates": 562,
   "unmet_needs": [
    "home_repair_safety",
    "legal_help"
@@ -12158,7 +12166,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 115,
+  "n_candidates": 116,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12277,16 +12285,18 @@
     "name": "Ichs - Holly Park Medical & Dental Clinic",
     "org": "International Community Health Services",
     "sector": null,
-    "why": "you qualify for help with child health, family planning, health coverage; sliding fee",
+    "why": "you qualify for help with child health, family planning, health coverage, pregnancy and parenting support; sliding fee",
     "needs_met": [
      "child_health",
      "family_planning",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
      "child_health",
      "family_planning",
-     "health_coverage"
+     "health_coverage",
+     "pregnancy_and_parenting_support"
     ],
     "eligibility": "eligible_now",
     "programs": [
@@ -12342,7 +12352,7 @@
     ]
    }
   ],
-  "n_candidates": 584,
+  "n_candidates": 586,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12524,7 +12534,7 @@
     ]
    }
   ],
-  "n_candidates": 551,
+  "n_candidates": 553,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12684,7 +12694,7 @@
     ]
    }
   ],
-  "n_candidates": 41,
+  "n_candidates": 42,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -12861,7 +12871,7 @@
     ]
    }
   ],
-  "n_candidates": 424,
+  "n_candidates": 426,
   "unmet_needs": [
    "transportation"
   ],
@@ -13018,7 +13028,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 82,
+  "n_candidates": 83,
   "unmet_needs": [
    "food"
   ],
@@ -13193,7 +13203,7 @@
     ]
    }
   ],
-  "n_candidates": 129,
+  "n_candidates": 131,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13344,7 +13354,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 94,
+  "n_candidates": 96,
   "unmet_needs": [
    "phone_internet"
   ],
@@ -13511,7 +13521,7 @@
     ]
    }
   ],
-  "n_candidates": 257,
+  "n_candidates": 259,
   "unmet_needs": [
    "home_repair_safety",
    "transportation"
@@ -13675,7 +13685,7 @@
     ]
    }
   ],
-  "n_candidates": 563,
+  "n_candidates": 565,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -13859,7 +13869,7 @@
     ]
    }
   ],
-  "n_candidates": 614,
+  "n_candidates": 616,
   "unmet_needs": [
    "emotional_support",
    "home_repair_safety"
@@ -14041,7 +14051,7 @@
     ]
    }
   ],
-  "n_candidates": 137,
+  "n_candidates": 139,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -14197,7 +14207,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 61,
+  "n_candidates": 63,
   "unmet_needs": [
    "emotional_support",
    "legal_help"
@@ -14352,7 +14362,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 125,
+  "n_candidates": 127,
   "unmet_needs": [
    "housing"
   ],
@@ -14527,7 +14537,7 @@
     ]
    }
   ],
-  "n_candidates": 106,
+  "n_candidates": 108,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -14695,7 +14705,7 @@
     ]
    }
   ],
-  "n_candidates": 220,
+  "n_candidates": 222,
   "unmet_needs": [
    "food",
    "home_repair_safety",
@@ -14857,7 +14867,7 @@
     ]
    }
   ],
-  "n_candidates": 100,
+  "n_candidates": 102,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15019,7 +15029,7 @@
     ]
    }
   ],
-  "n_candidates": 49,
+  "n_candidates": 50,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -15191,7 +15201,7 @@
     ]
    }
   ],
-  "n_candidates": 269,
+  "n_candidates": 271,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -15346,7 +15356,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 565,
+  "n_candidates": 609,
   "unmet_needs": [
    "home_repair_safety",
    "substance_use_support"
@@ -15507,7 +15517,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 570,
+  "n_candidates": 572,
   "unmet_needs": [
    "home_repair_safety",
    "phone_internet"
@@ -15672,7 +15682,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 553,
+  "n_candidates": 555,
   "unmet_needs": [
    "disability_support"
   ],
@@ -15845,7 +15855,7 @@
     ]
    }
   ],
-  "n_candidates": 599,
+  "n_candidates": 601,
   "unmet_needs": [
    "food",
    "home_repair_safety",
@@ -16002,7 +16012,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 35,
+  "n_candidates": 37,
   "unmet_needs": [
    "home_repair_safety"
   ],
@@ -16072,47 +16082,55 @@
     "score": 147.9
    },
    {
-    "service_id": "hca_first_steps_mss:7ae148e1704c",
-    "name": "International Community Health Services - Holly Park Medical and Dental Clinic",
+    "service_id": "hrsa_health_centers:BPS-H80-005436",
+    "name": "Ichs - Holly Park Medical & Dental Clinic",
     "org": "International Community Health Services",
     "sector": null,
-    "why": "you asked for help with pregnancy and parenting support",
+    "why": "you asked for help with pregnancy and parenting support; sliding fee",
     "needs_met": [
+     "child_health",
+     "family_planning",
+     "health_coverage",
      "pregnancy_and_parenting_support"
     ],
     "needs_met_directly": [
+     "child_health",
+     "family_planning",
+     "health_coverage",
      "pregnancy_and_parenting_support"
     ],
     "eligibility": "eligible_now",
     "programs": [
-     "first_steps: eligible_now"
+     "apple_health_pregnancy: eligible_now",
+     "apple_health_kids: eligible_now"
     ],
-    "distance_km": 0.0,
-    "distance_precision": "zip",
-    "distance_note": "same ZIP area",
+    "distance_km": 0.6,
+    "distance_precision": "exact",
+    "distance_note": null,
     "modality": [
      "in_person"
     ],
-    "address": "3815 S. Othello St., Seattle",
-    "phone": "(206) 788-3548",
-    "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "hours": null,
+    "address": "3815 S Othello St, Seattle",
+    "phone": "(206) 788-3500",
+    "url": "https://www.ichs.com",
+    "hours": "75 hours/week",
     "access_mode": null,
-    "cost": null,
-    "access_badges": [],
-    "burden_score": 0,
+    "cost": "sliding_scale",
+    "access_badges": [
+     "Free or sliding fee"
+    ],
+    "burden_score": 14,
     "access_unknown": [
      "walk_in",
      "no_id",
-     "free_or_sliding",
      "near_transit",
      "evening_weekend",
      "no_waitlist",
      "phone_option"
     ],
-    "source_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/first-steps-mss-and-icm-provider-directory",
-    "source_name": "First Steps MSS and ICM provider directory (Apple Health pregnancy and infant support)",
-    "score": 160.0
+    "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "source_name": "Health Center Service Delivery and Look-Alike Sites",
+    "score": 162.8
    },
    {
     "service_id": "doh_wic_clinics:250",
@@ -16169,7 +16187,7 @@
     ]
    }
   ],
-  "n_candidates": 762,
+  "n_candidates": 764,
   "unmet_needs": [
    "transportation"
   ],
@@ -16348,7 +16366,7 @@
     ]
    }
   ],
-  "n_candidates": 321,
+  "n_candidates": 323,
   "unmet_needs": [
    "home_repair_safety",
    "transportation"
@@ -16506,7 +16524,7 @@
    }
   ],
   "excluded": [],
-  "n_candidates": 699,
+  "n_candidates": 701,
   "unmet_needs": [],
   "no_eligible_site": []
  },
@@ -16678,7 +16696,7 @@
     ]
    }
   ],
-  "n_candidates": 590,
+  "n_candidates": 592,
   "unmet_needs": [
    "caregiver_support",
    "home_repair_safety"
@@ -16869,7 +16887,7 @@
     ]
    }
   ],
-  "n_candidates": 347,
+  "n_candidates": 349,
   "unmet_needs": [
    "child_health",
    "disability_support",

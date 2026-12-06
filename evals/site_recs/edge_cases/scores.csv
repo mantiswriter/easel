@@ -1,6 +1,6 @@
 profile,county,rank,name,N,E,A,L,C,X,S,core,total
 EDGE-01,Garfield,1,Child Care Aware of Washington Family Center (child care referral line),2,2,2,2,1,2,2,9,13
-EDGE-01,Garfield,2,Parent Trust Family Help Line,2,2,2,2,1,1,2,9,12
+EDGE-01,Garfield,2,Safe Start free online Safe Sleep 101 class (free sleep sack; portable crib program),2,2,2,2,0,1,2,8,11
 EDGE-01,Garfield,3,Garfield CHD-Pomeroy,0,2,2,2,1,2,2,7,11
 EDGE-02,Columbia,1,Perinatal Support Washington Warm Line,2,2,2,2,1,1,2,9,12
 EDGE-02,Columbia,2,Columbia CPHD-Dayton,1,2,2,2,1,2,2,8,12
@@ -71,7 +71,7 @@ EDGE-23,Grant,3,Moses Lake Community Health Center - Moses Lake Community Health
 EDGE-24,Kitsap,1,Bremerton Foodline,2,2,2,2,2,1,2,10,13
 EDGE-24,Kitsap,2,Paid Family and Medical Leave customer care,2,1,2,2,2,1,2,9,12
 EDGE-24,Kitsap,3,Peninsula Community Health Services - Kitsap Way Dental Clinic,0,2,2,2,2,2,2,8,12
-EDGE-25,Lincoln,1,Parent Trust Family Help Line,2,2,2,2,1,1,2,9,12
+EDGE-25,Lincoln,1,Safe Start free online Safe Sleep 101 class (free sleep sack; portable crib program),2,2,2,2,0,1,2,8,11
 EDGE-25,Lincoln,2,Lifeline Support Center (phone and internet discount),0,2,2,2,2,2,2,8,12
 EDGE-25,Lincoln,3,Lincoln CHD-Davenport,0,2,2,2,1,2,2,7,11
 EDGE-26,Adams,1,Child Care Aware of Washington Family Center (child care referral line),2,2,2,2,1,2,2,9,13
@@ -207,8 +207,8 @@ EDGE-69,Pierce,1,Spanaway Clinic,2,2,2,1,2,2,2,9,13
 EDGE-69,Pierce,2,MultiCare HS-Spanaway,2,2,2,1,1,2,2,8,12
 EDGE-69,Pierce,3,Nourish Southeast Food Bank,2,2,2,1,1,1,2,8,11
 EDGE-70,Pierce,1,"WA Warm Line (peer support line, Crisis Connections)",0,2,2,2,2,1,2,8,11
-EDGE-70,Pierce,2,Perinatal Support Washington Warm Line,0,2,2,2,1,1,2,7,10
-EDGE-70,Pierce,3,PSI online support group: Single Perinatal Parent Support,0,2,2,2,0,1,2,6,9
+EDGE-70,Pierce,2,"NISSA support after pregnancy, infant or child loss (Healing Together)",0,2,2,2,2,1,2,8,11
+EDGE-70,Pierce,3,Perinatal Support Washington Warm Line,0,2,2,2,1,1,2,7,10
 EDGE-71,Pierce,1,Pierce Transit Runner on-demand rides,2,2,0,2,0,1,2,6,9
 EDGE-71,Pierce,2,MultiCare HS-Eatonville,1,2,2,2,1,2,2,8,12
 EDGE-71,Pierce,3,Paratransit Services,2,2,2,2,1,2,2,9,13
@@ -222,8 +222,8 @@ EDGE-74,Snohomish,1,Paid Family and Medical Leave customer care,2,1,2,2,2,1,2,9,
 EDGE-74,Snohomish,2,Babies of Homelessness diaper delivery,2,2,2,2,1,1,2,9,12
 EDGE-74,Snohomish,3,Arlington Clinic,0,2,2,2,2,2,2,8,12
 EDGE-75,Snohomish,1,"WA Warm Line (peer support line, Crisis Connections)",1,2,2,2,2,1,2,9,12
-EDGE-75,Snohomish,2,Perinatal Support Washington Warm Line,1,2,2,2,1,1,2,8,11
-EDGE-75,Snohomish,3,PSI online support group: Single Perinatal Parent Support,1,2,2,2,0,1,2,7,10
+EDGE-75,Snohomish,2,"NISSA support after pregnancy, infant or child loss (Healing Together)",1,2,2,2,2,1,2,9,12
+EDGE-75,Snohomish,3,Perinatal Support Washington Warm Line,1,2,2,2,1,1,2,8,11
 EDGE-76,Snohomish,1,Parent-Child Assistance Program (PCAP) at Sound Pathways (Everett),2,2,2,2,1,1,2,9,12
 EDGE-76,Snohomish,2,Centralized Intake,1,2,2,2,1,2,2,8,12
 EDGE-76,Snohomish,3,Eviction Defense Screening Line (free lawyer for renters facing eviction),1,2,2,2,1,1,2,8,11
@@ -293,15 +293,15 @@ EDGE-97,Lewis,3,Lifeline Support Center (phone and internet discount),0,2,2,2,2,
 EDGE-98,Walla Walla,1,YWCA Walla Walla - Walla Walla,2,2,2,2,1,1,2,9,12
 EDGE-98,Walla Walla,2,Walla Walla Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-98,Walla Walla,3,Family Medical Center,0,2,2,2,2,2,2,8,12
-EDGE-99,Okanogan,1,Parent Trust Family Help Line,2,2,2,2,1,1,2,9,12
+EDGE-99,Okanogan,1,Safe Start free online Safe Sleep 101 class (free sleep sack; portable crib program),2,2,2,2,0,1,2,8,11
 EDGE-99,Okanogan,2,FHC Okanogan Dental clinic,0,2,2,2,2,2,2,8,12
 EDGE-99,Okanogan,3,Okanogan County Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-100,Clallam,1,"Energy assistance (LIHEAP) - OlyCAP, Port Angeles",2,2,2,2,1,1,2,9,12
 EDGE-100,Clallam,2,Lifeline Support Center (phone and internet discount),1,2,2,2,2,2,2,9,13
 EDGE-100,Clallam,3,PCs for People Washington (low-cost computers and internet),1,2,2,2,1,1,2,8,11
-EDGE-101,King,1,International Community Health Services - Holly Park Medical and Dental Clinic,2,2,2,2,1,2,2,9,13
+EDGE-101,King,1,Ichs - Holly Park Medical & Dental Clinic,2,2,2,2,2,2,2,10,14
 EDGE-101,King,2,PHSKC-Odessa Brown-Othello,2,2,2,1,1,2,2,8,12
-EDGE-101,King,3,Ethiopian Community in Seattle (social services),0,2,2,1,2,1,2,7,10
+EDGE-101,King,3,Rainier Community Services Office,2,2,2,1,2,1,2,9,12
 EDGE-102,King,1,Families of Color Seattle (FOCS) parent groups,2,2,2,2,0,1,2,8,11
 EDGE-102,King,2,PSI online support group: Black Moms Connect,2,2,2,2,0,1,2,8,11
 EDGE-102,King,3,Atlantic Street Center,2,2,2,2,1,1,2,9,12
@@ -373,7 +373,7 @@ EDGE-124,Lewis,2,Disability Rights Washington (legal advocacy),1,2,2,2,1,1,2,8,1
 EDGE-124,Lewis,3,Valley View Health Center Centralia Pediatric Dental,0,2,2,2,2,2,2,8,12
 EDGE-125,San Juan,1,PSI online support group: Deaf Perinatal Parents (ASL),2,2,2,2,0,1,2,8,11
 EDGE-125,San Juan,2,"DSHS Office of the Deaf and Hard of Hearing case management, North West office",1,2,1,2,2,1,2,8,11
-EDGE-125,San Juan,3,Perinatal Support Washington Warm Line,2,2,2,2,1,1,2,9,12
+EDGE-125,San Juan,3,"NISSA support after pregnancy, infant or child loss (Healing Together)",2,2,2,2,2,1,2,10,13
 EDGE-126,Chelan,1,Confluence Health,2,2,2,2,1,2,2,9,13
 EDGE-126,Chelan,2,Disability Rights Washington (legal advocacy),1,2,2,2,1,1,2,8,11
 EDGE-126,Chelan,3,PSI online support group: ADHD Support for Pregnant and Postpartum Moms,0,2,2,2,0,1,2,6,9
@@ -655,7 +655,7 @@ EDGE-218,Pend Oreille,2,Special Mobility Services,1,2,2,2,1,2,2,8,12
 EDGE-218,Pend Oreille,3,Newport Food Bank,2,2,2,2,2,1,2,10,13
 EDGE-219,King,1,Ichs - Holly Park Medical & Dental Clinic,2,2,2,2,2,2,2,10,14
 EDGE-219,King,2,Ethiopian Community in Seattle (social services),1,2,2,1,2,1,2,8,11
-EDGE-219,King,3,Public Health Seattle King County - Columbia Center for Health,0,2,2,1,1,2,2,6,10
+EDGE-219,King,3,Lifeline Support Center (phone and internet discount),0,2,2,0,2,2,2,6,10
 EDGE-220,King,1,Ichs - Holly Park Medical & Dental Clinic,2,2,2,2,2,2,2,10,14
 EDGE-220,King,2,Columbia City Center for Health dental clinic (Public Health),2,2,2,2,2,1,2,10,13
 EDGE-220,King,3,Rainier Community Services Office,0,2,2,2,2,2,2,8,12
@@ -874,7 +874,7 @@ EDGE-291,Clark,2,Community in Motion (formerly Human Services Council),1,2,2,2,1
 EDGE-291,Clark,3,Sea Mar Community Health Centers – Washougal MSS,0,2,2,2,1,2,2,7,11
 EDGE-292,King,1,Ichs - Holly Park Medical & Dental Clinic,2,2,2,2,2,2,2,10,14
 EDGE-292,King,2,Rainier Community Services Office,0,2,2,2,2,2,2,8,12
-EDGE-292,King,3,Public Health Seattle King County - Columbia Center for Health,0,2,2,2,1,2,2,7,11
+EDGE-292,King,3,Lifeline Support Center (phone and internet discount),0,2,2,2,2,2,2,8,12
 EDGE-293,King,1,HealthPoint Federal Way,2,2,2,2,2,2,2,10,14
 EDGE-293,King,2,Federal Way Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-293,King,3,"Federal Way Public Health Center (family planning, Federal Way)",2,2,2,2,1,1,2,9,12
@@ -896,3 +896,15 @@ EDGE-298,King,3,Multi-Service Center rent and emergency assistance,0,2,2,2,1,1,2
 EDGE-299,Yakima,1,Yvfwc - Toppenish,2,2,2,2,2,2,2,10,14
 EDGE-299,Yakima,2,Toppenish Community Services Office,0,2,2,2,2,2,2,8,12
 EDGE-299,Yakima,3,Lifeline Support Center (phone and internet discount),0,2,2,2,2,2,2,8,12
+EDGE-300,Yakima,1,Toppenish Community Services Office,2,2,2,2,2,2,2,10,14
+EDGE-300,Yakima,2,MERIT Resource Services (Toppenish),1,2,2,2,1,1,2,8,11
+EDGE-300,Yakima,3,Yakama Nation-Toppenish,2,2,2,2,1,2,2,9,13
+EDGE-301,King,1,"WA Warm Line (peer support line, Crisis Connections)",2,2,2,2,2,1,2,10,13
+EDGE-301,King,2,Catholic Community Services Federal Way Day Center,0,2,2,2,2,2,2,8,12
+EDGE-301,King,3,Child Care Aware of Washington Family Center (child care referral line),0,2,2,2,1,2,2,7,11
+EDGE-302,King,1,Ichs - Holly Park Medical & Dental Clinic,2,2,2,2,2,2,2,10,14
+EDGE-302,King,2,Public Health Seattle King County - Columbia Center for Health,2,2,2,2,1,2,2,9,13
+EDGE-302,King,3,Rainier Community Services Office,0,2,2,2,2,2,2,8,12
+EDGE-303,King,1,Empowering Youth and Families Outreach (EYFO) Community Diaper Bank,2,2,2,2,1,1,2,9,12
+EDGE-303,King,2,United Way of King County rent help (online intake),1,2,2,2,0,1,2,7,10
+EDGE-303,King,3,Rainier Community Services Office,0,2,2,2,2,2,2,8,12

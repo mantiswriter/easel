@@ -114,7 +114,7 @@ NEED_TAGS = {
     "phone_internet": {"internet_device"},
     "hygiene": {"hygiene_center"},
     "diabetes": {"diabetes_education"},
-    "substance_use_support": {"substance_use_treatment", "opioid_treatment_program", "pcap", "recovery_support"},
+    "substance_use_support": {"substance_use_treatment", "opioid_treatment_program", "pcap", "recovery_support", "naloxone"},
 }
 # Sites that deliver a program the engine links to several needs still serve only these needs (a LIHEAP agency
 # pays heating bills, it does not solve housing; Lifeline is a phone/internet discount, not utility help).
@@ -122,7 +122,7 @@ TAG_NEEDS = {"energy_assistance": {"utilities"}, "food_benefit": {"food"}, "bfet
              "paid_leave": {"time_off_work", "money"}, "benefits_office": {"money", "food"},
              "pregnancy_loss_support": {"emotional_support"}, "deaf_mental_health": {"emotional_support"},
              "internet_device": {"phone_internet"}, "hygiene_center": {"hygiene"}, "diabetes_education": {"diabetes"},
-             "recovery_support": {"substance_use_support"}}
+             "recovery_support": {"substance_use_support"}, "naloxone": {"substance_use_support"}}
 # A benefits office is where you apply; skip programs the person already receives (current_benefits values).
 RECEIVING = {"snap": "basic_food", "tanf": "tanf"}
 # Survivor services are suggested only when the person's own answers raise safety (never as a generic match).
@@ -136,10 +136,10 @@ PURCHASE_TAGS = {"internet_device"}
 # A mutual aid group's rent or utility help is small and depends on donations: count it as indirect.
 MUTUAL_AID_INDIRECT_TAGS = {"rent_utility_help"}
 # Treatment programs are suggested only when the person's answers mention substance use.
-SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program", "pcap", "recovery_support"}  # PCAP: for parents who used substances in pregnancy
+SUD_TAGS = {"substance_use_treatment", "opioid_treatment_program", "pcap", "recovery_support", "naloxone"}  # PCAP: for parents who used substances in pregnancy
 # Recovery helplines and meeting finders (AA, NA, SMART) and free recreation (community dance, free theatre) point
 # people to help or are a lighter option: they count like a navigator, so a direct site for the same need comes first.
-SECONDARY_TAGS = {"recovery_support"}
+SECONDARY_TAGS = {"recovery_support", "naloxone"}  # naloxone: a safety supply, not treatment
 HOMELESS = {"doubled_up", "shelter", "no_steady_place", "hotel_motel"}
 NO_RENTAL = {"shelter", "no_steady_place"}  # no lease or rent to help with
 # Tags whose sites exist to deliver one gated program: if that program is not_eligible, the site is excluded.
