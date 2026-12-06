@@ -10,6 +10,7 @@ from __future__ import annotations
 import collections
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -316,10 +317,33 @@ def _next_steps_from_places(top: list, ranked: list, top_steps: list, pr: list, 
     return out
 
 
+_AGE = re.compile(r"(\d+(?:\.\d+)?)\s*(day|week|wk|month|mo|year|yr)?", re.I)
+
+
+def clean_ages(v) -> str:
+    """Children's ages for the engine: whole years joined by ";". People say a baby's age in days, weeks or months
+    ("6 weeks", "3 months"); those are 0 years. Anything without a number is dropped, never guessed.
+    "not_sure" passes through untouched."""
+    if v is None or str(v).strip() in ("", "not_sure"):
+        return "" if v is None else str(v).strip()
+    text = re.sub(r"(\d+)\s*(?:years?|yrs?)(?:\s*old)?\s*,?\s*(?:and\s*)?\d+\s*(?:months?|mos?)", r"\1", str(v), flags=re.I)
+    text = re.sub(r"\bnew\s*born\b", "0", text, flags=re.I)
+    out = []
+    for part in re.split(r"[;,/]|\band\b", text):
+        m = _AGE.search(part)
+        if not m:
+            continue
+        n, unit = float(m.group(1)), (m.group(2) or "year").lower()
+        out.append(str(int(n // 12) if unit.startswith("mo") else 0 if unit[0] in "dw" else int(n)))
+    return ";".join(out)
+
+
 def run(fields: dict, visit_date: str | None = None) -> dict:
     day = dt.date.fromisoformat(visit_date) if visit_date else dt.date.today()
     E.REF_DATE = day  # the engine dates everything from the visit
     p = to_row(fields)
+    if "children_ages" in p:
+        p["children_ages"] = clean_ages(p["children_ages"])
     # People say their ZIP far more often than their county. Without a county, the area check lets through places
     # with no county of their own (e.g. a Chelan-only bus service for a Federal Way client), so fill it from the ZIP.
     county_filled = None

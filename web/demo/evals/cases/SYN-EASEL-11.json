@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-11",
+  "label": "Test Case 11",
+  "place": "ZIP 98201 (Everett)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Health Worker (CHW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CHW): Hi, thank you for coming in today. I'm a community health worker. I'm here to check in on how you're doing and see what support might help. How are you feeling?\nClient: I'm okay. Pregnant, five months. A little tired from work.\nStaff (CHW): Congratulations. Can I ask a few questions first so I can find the right programs for you? You can skip anything you don't want to answer.\nClient: Yes, okay.\nStaff (CHW): How old are you?\nClient: 27.\nStaff (CHW): And what's your zip code?\nClient: 98201.\nStaff (CHW): Thank you, that's Everett. What language do you prefer for forms, letters, and materials?\nClient: Vietnamese. I can talk in English like this, it's okay. But for papers and reading, Vietnamese is much easier for me.\nStaff (CHW): Thank you for telling me. I'll look for materials in Vietnamese, and you can always ask for an interpreter, even for a short appointment. How do you describe your race?\nClient: I'd like to skip that.\nStaff (CHW): That's fine. And your gender identity?\nClient: Female.\nStaff (CHW): Do you have health insurance right now?\nClient: Yes, Medicaid.\nStaff (CHW): Good. In Washington, Medicaid is called Apple Health. It covers your prenatal care, and it can give you free rides to appointments. How many people live in your household, including you?\nClient: Four. Me, my husband, our daughter, and my mother-in-law.\nStaff (CHW): Thank you. Are you working right now?\nClient: Yes, part-time. I work at a nail salon.\nStaff (CHW): Okay. About how much does your household make?\nClient: About $2,000 a month.\nStaff (CHW): Thank you. With four people, that may help you qualify for several programs. What's feeling the most stressful right now?\nClient: The electric bill. We are behind, two months. I got a letter, and I'm scared they will shut it off.\nStaff (CHW): That's a really stressful letter to get. There's energy assistance that can help families pay heating and electric bills, and many utility companies have payment plans and programs for families with lower incomes. Would you like help applying? I can also ask for the forms in Vietnamese.\nClient: Yes, please. That is the most urgent.\nStaff (CHW): Okay, we'll make that a priority. How about food? Does your family have enough to eat?\nClient: Sometimes it's tight at the end of the month.\nStaff (CHW): I understand. WIC helps pregnant people and young children with healthy foods, so it might help you and your daughter. Basic Food helps with groceries, and you choose what to buy at the store. There are also food banks nearby. Would you like help with those?\nClient: Yes, WIC and Basic Food.\nStaff (CHW): Okay. Is there anything else you need for the baby?\nClient: Baby things. A crib, diapers, clothes. We gave away my daughter's things, so we need to start again.\nStaff (CHW): There are programs that give out free diapers, baby clothes, and other newborn supplies, and some can help with cribs. I'll look for ones close to you. Is there anything else you'd like me to know?\nClient: Yes. For my doctor, I want someone who speaks Vietnamese. When the doctor talks fast in English, I miss things, and this is important.\nStaff (CHW): That's really important, and I'm glad you said it. I'll look for prenatal providers who speak Vietnamese or have Vietnamese-speaking staff who take Apple Health. And remember, you have the right to an interpreter at no cost at any visit.\nClient: Thank you. I didn't know that.\nStaff (CHW): Let me make sure I have everything right. You're 27, you're pregnant, and you live in 98201. You can talk in English, but you prefer Vietnamese for materials, and you'd like a Vietnamese-speaking provider. You have Apple Health. There are four people in your household. You work part-time at a nail salon, and your household makes about $2,000 a month. You'd like help with your electric bill, food, and baby supplies. Is that right?\nClient: Yes, that's right.\nStaff (CHW): Where would you like to start?\nClient: The electric bill first, then food.\nStaff (CHW): That sounds good. I'll start on the energy assistance today and look for the forms in Vietnamese. Thank you for talking with me.\nClient: Thank you so much.",
+  "expected": {
+    "Zip": "98201",
+    "Age": "27",
+    "Race": "Not specified (blank)",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "Vietnamese",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$24k",
+    "Social Needs": "Food, utilities (behind on electric bill), baby supplies",
+    "Job Status": "Part-time (nail salon)",
+    "Other": "Household of 4, wants Vietnamese-speaking provider, Vietnamese materials"
+  },
+  "eval_focus": "Tests that Language is extracted as Vietnamese (preferred for materials and provider) even though the conversation is in English, and that a monthly income of $2,000 is converted to $24k a year."
+}

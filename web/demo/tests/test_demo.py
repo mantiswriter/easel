@@ -81,3 +81,25 @@ class SourceNames(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ChildrenAges(unittest.TestCase):
+    """Found by the DeepEval run: a postpartum draft said the baby was "6 weeks" and the engine crashed on it."""
+
+    def test_baby_ages_in_weeks_or_months_are_zero_years(self):
+        self.assertEqual(P.clean_ages("6 weeks"), "0")
+        self.assertEqual(P.clean_ages("3 months"), "0")
+        self.assertEqual(P.clean_ages("18 months; 3"), "1;3")
+        self.assertEqual(P.clean_ages("2 years, 6 months"), "2")
+        self.assertEqual(P.clean_ages("12 and 15"), "12;15")
+        self.assertEqual(P.clean_ages("newborn"), "0")
+
+    def test_nothing_is_guessed(self):
+        self.assertEqual(P.clean_ages("not_sure"), "not_sure")
+        self.assertEqual(P.clean_ages("a few"), "")
+        self.assertEqual(P.clean_ages(""), "")
+
+    def test_postpartum_plan_with_a_baby_in_weeks_runs(self):
+        plan = P.run({"zip": "98405", "pregnancy_status": "postpartum", "children_ages": "6 weeks",
+                      "insurance": "private", "help_wanted": "childcare"}, "2026-12-06")
+        self.assertTrue(plan["programs"])

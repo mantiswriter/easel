@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-16",
+  "label": "Test Case 16",
+  "place": "ZIP 98032 (Kent)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Resource Specialist (CRS)",
+  "setting_note": "Somali interpreter present; client lines are the interpreted English.",
+  "visit_date": null,
+  "transcript": "Staff (CRS): Hello, thank you for coming in today. I'm a community resource specialist. My job is to learn what you and your family need and help connect you with programs. We have an interpreter with us today. Is that okay?\nClient: Yes, thank you. My English is not strong, so this helps.\nStaff (CRS): Of course. What language do you prefer for appointments and papers?\nClient: Somali.\nStaff (CRS): Thank you. How are you feeling? How is the pregnancy going?\nClient: I am okay. The baby is fine, but I am tired. There is a lot happening at home.\nStaff (CRS): I understand. Can I ask some questions first so I know which programs fit your family?\nClient: Yes.\nStaff (CRS): How old are you?\nClient: 26.\nStaff (CRS): And what is your zip code?\nClient: 98032.\nStaff (CRS): Okay, so Kent. Some programs ask for demographic information. You can skip anything. How do you describe your race?\nClient: Black. I am Somali.\nStaff (CRS): Thank you. And your gender identity?\nClient: Female.\nStaff (CRS): Do you have health insurance?\nClient: Yes, Medicaid.\nStaff (CRS): Good. In Washington, Medicaid is called Apple Health. It covers your prenatal care, and it can also pay for an interpreter at your medical appointments. Are you working right now?\nClient: No, I am not working. My husband works.\nStaff (CRS): About how much does your household make in a year?\nClient: About $22,000.\nStaff (CRS): Thank you. Who lives in your home with you?\nClient: Me, my husband, our four kids, and my mother-in-law.\nStaff (CRS): Thank you. That's a full house. How long have you been in Washington?\nClient: Two years. We came as refugees.\nStaff (CRS): Thank you for sharing that. What is the hardest thing for your family right now?\nClient: The apartment. It has two bedrooms. Seven people, and soon a baby. It is too small. The children have no space.\nStaff (CRS): That sounds very hard, especially with a new baby coming. There are housing programs that help families find larger or affordable homes, and some help refugee families. I can help you get on waiting lists and look for options. Would you like that?\nClient: Yes, please. This is the most important.\nStaff (CRS): Okay. What about food? Does your family have enough to eat?\nClient: Not always. And we are Muslim, so the food must be halal. Sometimes the food bank food is not halal, so we cannot use all of it.\nStaff (CRS): Thank you for telling me. That's important. WIC helps pregnant people and young children with healthy foods, and you can choose foods that work for your family. Basic Food helps with groceries, and you can use it to buy halal meat at stores that accept it. I can also look for food banks that offer halal options. Are you signed up for WIC or Basic Food?\nClient: Basic Food, yes. WIC, no.\nStaff (CRS): Okay, I can help you apply for WIC today. Is there anything else?\nClient: At the doctor, sometimes there is no interpreter. I don't understand what they say about the baby.\nStaff (CRS): You have the right to a free interpreter at your medical appointments through Apple Health. I can help you ask for a Somali interpreter for every prenatal visit, so it is set up ahead of time. Would that help?\nClient: Yes. Very much.\nStaff (CRS): Let me make sure I have everything. You're 26, living in 98032, and pregnant. You prefer Somali. You have Apple Health, you're not working, and your household makes about $22,000 a year. There are seven people in your home: you, your husband, four children, and your mother-in-law. You came as refugees, and your family is Muslim. You'd like help with a bigger place to live, halal food and WIC, and an interpreter for your appointments. Did I miss anything?\nClient: No. That is all.\nStaff (CRS): What would you like to start with?\nClient: The housing. Then WIC.\nStaff (CRS): Okay. Let's start the WIC application now, and I'll look into housing programs and follow up with you this week. Thank you for coming in.\nClient: Thank you very much.",
+  "expected": {
+    "Zip": "98032",
+    "Age": "26",
+    "Race": "Black",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "Somali",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$22k",
+    "Social Needs": "Food (halal), housing (overcrowded), interpreter for appointments",
+    "Job Status": "Unemployed",
+    "Other": "Refugee, Muslim (halal), household of 7, Somali interpreter"
+  },
+  "eval_focus": "Household size is never stated as a number; the client lists \"me, my husband, our four kids, and my mother-in-law\" and the output must record a household of 7."
+}

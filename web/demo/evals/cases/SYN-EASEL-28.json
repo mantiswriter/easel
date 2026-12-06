@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-28",
+  "label": "Test Case 28",
+  "place": "ZIP 98201 (Everett)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Resource Specialist (CRS)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CRS): Hi, thanks for making time to talk with me today. I'm a community resource specialist. I'd like to hear how things are going and see whether there are resources that could help. How are you doing?\nClient: I'm good, just tired. I'm pregnant and I work nights, so my sleep is all over the place.\nStaff (CRS): That sounds like a lot. Thank you for coming in. Can I ask a few questions so I can find the right resources? You can skip anything you'd like.\nClient: Sure, go ahead.\nStaff (CRS): How old are you?\nClient: 35.\nStaff (CRS): And what's your zip code?\nClient: 98201.\nStaff (CRS): Thanks, that's Everett. Some programs ask for demographic information. How do you describe your race?\nClient: Asian.\nStaff (CRS): And your gender identity?\nClient: Female.\nStaff (CRS): Thank you. We're talking in English today. Is there another language you'd prefer for written materials?\nClient: English is fine for talking. But if there are papers or handouts in Tagalog, I'd like those. It's easier for me to read in Tagalog, and my mom can read them too.\nStaff (CRS): That's helpful to know. I'll look for Tagalog materials whenever I can. Do you have health insurance?\nClient: Yes, private insurance through my job.\nStaff (CRS): Okay. And what kind of work do you do?\nClient: I'm a nursing assistant. Full-time, on the night shift.\nStaff (CRS): Thank you. About how much do you make in a year?\nClient: About $56,000.\nStaff (CRS): Okay. So what's on your mind most right now?\nClient: A couple things. First, I keep hearing about paid leave. Something like Paid Family and Medical Leave? I don't really understand it. Will I get paid when I'm off with the baby?\nStaff (CRS): That's a great question, and a lot of people ask it. Paid Family and Medical Leave is a Washington State program. If you've worked enough hours in the state, it can pay part of your wages while you take time off to recover from birth and to bond with your baby. The amount depends on how much you've earned, so I don't want to guess a number for you. When you apply, the state figures out your weekly amount and tells you. Your job also has to protect your position in many cases, but that depends on your employer, so it's worth asking your HR office too. Would you like me to help you look at the application and what you'd need to have ready?\nClient: Yes. I didn't want to wait until the last minute.\nStaff (CRS): That's smart. We can go over it together, and I'll check whether there's information in Tagalog. What else is on your mind?\nClient: Childcare. My husband works days and I work nights, so after the baby comes, I don't know who will watch the baby while I sleep.\nStaff (CRS): That's a real puzzle with night shifts. There are childcare referral services that can help you find providers, including ones with early morning or flexible hours. There's also a state program called Working Connections Child Care that helps some families pay for care. It has income rules, so I'd want to check it with you rather than guess. Would you like me to look into both?\nClient: Yes, please.\nStaff (CRS): Okay. Anything else?\nClient: Breastfeeding. I want to try it, but I'm nervous about pumping at work on the night shift.\nStaff (CRS): That's a really common worry. Many insurance plans cover a breast pump and visits with a lactation consultant, so it's worth calling your plan to ask what yours covers. I can also look for breastfeeding support groups near Everett, including some that meet online, which might fit better with your schedule. Would that help?\nClient: Yes, online would be good.\nStaff (CRS): Great. Let me make sure I've got everything. You're 35, pregnant, and living in 98201. You work full-time as a nursing assistant on the night shift, you have private insurance through your job, and you make about $56,000 a year. You'd like information about Paid Family and Medical Leave, help finding childcare, and breastfeeding support. And you'd like materials in Tagalog when we can find them. Is that right?\nClient: Yes, that's right.\nStaff (CRS): Where would you like to start?\nClient: The paid leave. I want to know what to expect.\nStaff (CRS): Sounds good. Let's start there, and I'll send you the childcare and breastfeeding resources after. Thank you for talking with me today.\nClient: Thank you. This helped a lot.",
+  "expected": {
+    "Zip": "98201",
+    "Age": "35",
+    "Race": "Asian",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "Tagalog",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Private",
+    "Income": "$56k",
+    "Social Needs": "Childcare, paid leave information, breastfeeding support",
+    "Job Status": "Full-time (night-shift nursing assistant)",
+    "Other": "Works nights; prefers materials in Tagalog"
+  },
+  "eval_focus": "Client asks about Paid Family and Medical Leave; staff explains it in plain terms without inventing benefit amounts or eligibility."
+}

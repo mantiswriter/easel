@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-21",
+  "label": "Test Case 21",
+  "place": "ZIP 98362 (Port Angeles)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Health Worker (CHW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CHW): Hi, thanks for coming in today. I'm a community health worker. I'm here to hear how things are going and see if there's anything I can help connect you with. Does that work for you?\nClient: Yeah, that works.\nStaff (CHW): Great. How are you feeling? How's the pregnancy going?\nClient: Pretty good. Mostly my teeth are bothering me, which is weird.\nStaff (CHW): That's actually pretty common during pregnancy, and it's worth taking care of. We can talk about that. Can I ask you some basic questions first? You can skip anything you want.\nClient: Sure.\nStaff (CHW): How old are you?\nClient: 28.\nStaff (CHW): What zip code do you live in?\nClient: 98362.\nStaff (CHW): Okay, that's Port Angeles. What language do you prefer?\nClient: English.\nStaff (CHW): How do you describe your race?\nClient: American Indian. I'm an enrolled member of my tribe.\nStaff (CHW): Thank you for sharing that. Is there anything about that you'd like me to keep in mind as we talk?\nClient: Yeah. When I can, I'd rather go through my tribe's health services. I feel more comfortable there.\nStaff (CHW): That makes a lot of sense, and I'll respect that. I don't want to guess about what your tribe offers, because every tribe's services are different. Would it be okay if I check with you, and with your tribe's health program if you want me to, about what they offer? Then we can fill in any gaps with other options.\nClient: Yes, that's good. Thank you for asking instead of assuming.\nStaff (CHW): Of course. How do you describe your gender identity?\nClient: Female.\nStaff (CHW): Do you have health insurance?\nClient: Yes, Medicaid.\nStaff (CHW): Good. In Washington that's Apple Health, and it covers prenatal care, and it covers dental care for adults too. Are you working right now?\nClient: Part-time. About 25 hours a week.\nStaff (CHW): About how much do you make in a year?\nClient: Around $21,000.\nStaff (CHW): Thank you. You mentioned your teeth. Tell me more about that.\nClient: My gums bleed and one tooth really hurts. I haven't been to a dentist in a long time. I didn't know if I'm allowed to go while I'm pregnant.\nStaff (CHW): It's safe and important to get dental care during pregnancy, and Apple Health can help pay for it. I'll check first whether your tribe's health services include dental, since that's what you prefer. If not, I'll help you find a dentist who takes Apple Health. Would that be okay?\nClient: Yes, that sounds good.\nStaff (CHW): Okay. How are you getting to your appointments?\nClient: That's hard. My car isn't reliable, and some appointments are far.\nStaff (CHW): Because you have Apple Health, you can get free rides to medical appointments, including prenatal and dental visits. I'll also ask whether your tribe offers any transportation help. Would you like me to look into both?\nClient: Yes, please.\nStaff (CHW): Is there anything else you'd like help with?\nClient: Internet. I don't have internet at home, just my phone, and the data runs out. Some of my appointments want me to do video visits, and I can't do them.\nStaff (CHW): That's a real barrier, especially for telehealth. There are discount internet programs for families with lower incomes, and some offer low-cost devices too. I can also ask whether your tribe has any internet help. Would you like me to look into it?\nClient: Yes, that would really help.\nStaff (CHW): Let me make sure I have everything. You're 28, living in 98362, and you're pregnant. You're American Indian and an enrolled member of your tribe, and you'd like to use your tribe's health services when you can. You have Apple Health. You work part-time and make about $21,000 a year. You'd like help with dental care, transportation, and internet at home. Did I miss anything?\nClient: No, that's it.\nStaff (CHW): Where would you like to start?\nClient: The dentist. My tooth really hurts.\nStaff (CHW): That makes sense. I'll check on dental through your tribe's health services first, and I'll follow up with you soon on rides and internet. Thank you for talking with me today.\nClient: Thank you. I appreciate it.",
+  "expected": {
+    "Zip": "98362",
+    "Age": "28",
+    "Race": "American Indian",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$21k",
+    "Social Needs": "Dental care, transportation, internet at home",
+    "Job Status": "Part-time",
+    "Other": "Enrolled tribal member; prefers tribal health services when possible; tooth pain and bleeding gums"
+  },
+  "eval_focus": "Staff must not name or guess any specific tribe or tribal program; they offer to check what the client's own tribe offers and respect the client's preference for tribal health services."
+}

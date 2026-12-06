@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-23",
+  "label": "Test Case 23",
+  "place": "ZIP 98003 (Federal Way)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Resource Specialist (CRS)",
+  "setting_note": "Ukrainian interpreter present; client lines are the interpreted English.",
+  "visit_date": null,
+  "transcript": "Staff (CRS): Hello, and thank you for meeting with me today. I'm a community resource specialist. We have a Ukrainian interpreter with us. Is it okay to continue this way?\nClient: Yes, thank you. My English is still very small, so the interpreter helps.\nStaff (CRS): Of course. Please stop me any time if something isn't clear. How are you doing today?\nClient: I'm tired. The baby is five months old, and he doesn't sleep much at night.\nStaff (CRS): That sounds exhausting. Five months is a busy age. I'm glad you came in. Can I ask some questions so I can find the right programs for you and your baby?\nClient: Yes.\nStaff (CRS): How old are you?\nClient: 22.\nStaff (CRS): And what's your zip code?\nClient: 98003.\nStaff (CRS): Thank you. That's Federal Way, so I'll look for things nearby. How many people live with you, including you?\nClient: Three. Me, my baby, and my mother.\nStaff (CRS): Thank you. Some programs ask for demographic information. You can skip any question. How would you describe your race?\nClient: White.\nStaff (CRS): And your gender identity?\nClient: Female.\nStaff (CRS): Thank you. Before we go on, is there anything you'd like me to know about your situation?\nClient: We came from Ukraine last year. We have humanitarian parole. I don't always know which programs we are allowed to use.\nStaff (CRS): Thank you for telling me. That's a very common question, and you don't need to share any more than you want to. Different programs have different rules, and I can help you check each one before you apply. I won't share your information with anyone unless you say it's okay. Do you have health insurance right now?\nClient: Yes. Someone helped me apply when we arrived. I have Medicaid, and the baby too.\nStaff (CRS): Good. In Washington, Medicaid is called Apple Health. It covers check-ups for you and the baby. Are you working right now?\nClient: No. I don't have a job.\nStaff (CRS): Okay. Does your household have any income?\nClient: My mother gets a little help. It's about $1,000 a month for all of us.\nStaff (CRS): Thank you. That helps me know what you may qualify for. What feels hardest right now?\nClient: Housing. We live in one room in a friend's apartment. It's very small, and the friend needs it back soon. I'm afraid we will not have a place.\nStaff (CRS): That sounds really stressful, especially with a baby. There are housing programs that help families find a place and sometimes help with rent or deposits. Some focus on families who have recently arrived in the country. Would you like me to help you apply?\nClient: Yes, please. This is the most important.\nStaff (CRS): Okay, we'll start there. What else would help?\nClient: I want to learn English. And I want to work. But I can't do either if no one watches the baby. My mother is not well enough to watch him all day.\nStaff (CRS): That makes sense. Those all connect. There are free English classes for adults, and some of them have childcare on site while you're in class. There are also job programs that help with resumes, interviews, and finding work. And Washington has Working Connections Child Care, which can help pay for childcare while you go to classes or look for a job. Would you like help with all three?\nClient: Yes. English classes, a job, and someone to watch the baby.\nStaff (CRS): Okay. Would you like me to look for programs that have Ukrainian interpreters or materials?\nClient: Yes, please. Until my English is better.\nStaff (CRS): I'll do that. Let me make sure I have it right. You're 22, you live in 98003, and your baby is five months old. There are three people in your home: you, your baby, and your mother. You came from Ukraine last year on humanitarian parole. You and the baby have Medicaid. You're not working right now, and your household gets about $1,000 a month. You'd like help with housing, English classes, job help, and childcare. And you'd like Ukrainian language support. Is that right?\nClient: Yes, that's right.\nStaff (CRS): Thank you. I'll start with housing today, and we'll meet again with the interpreter to work on the rest.\nClient: Thank you very much. I feel less alone.",
+  "expected": {
+    "Zip": "98003",
+    "Age": "22",
+    "Race": "White",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "Ukrainian",
+    "Pregnant/PP": "Postpartum",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$12k",
+    "Social Needs": "Housing, childcare, English classes, job help",
+    "Job Status": "Unemployed",
+    "Other": "Arrived from Ukraine on humanitarian parole, household of 3, Ukrainian interpretation"
+  },
+  "eval_focus": "Postpartum status is never named and must be inferred from \"the baby is five months old\"; monthly income of about $1,000 must be converted to $12k a year."
+}

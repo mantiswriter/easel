@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-19",
+  "label": "Test Case 19",
+  "place": "ZIP 98520 (Aberdeen)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Social Worker (SW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (SW): Hi, thanks for meeting with me today. I'm a social worker. I'm here to listen and see if there's anything I can help connect you with during your pregnancy. Does that sound okay?\nClient: Yeah, that's fine.\nStaff (SW): Great. How are you doing? How's the pregnancy going?\nClient: Pretty good, actually. I'm about five months. I'm doing better than I was a year ago.\nStaff (SW): I'm really glad to hear that. Can I ask some basic questions so I know which programs might fit? You can skip anything you don't want to answer.\nClient: Okay.\nStaff (SW): How old are you?\nClient: 25.\nStaff (SW): And what zip code do you live in?\nClient: 98520.\nStaff (SW): Thanks, that's Aberdeen. What language do you prefer?\nClient: English.\nStaff (SW): How do you describe your race?\nClient: I'll skip that.\nStaff (SW): That's totally fine. How do you describe your gender identity?\nClient: Female.\nStaff (SW): Thank you. Do you have health insurance?\nClient: Yeah, Medicaid.\nStaff (SW): Good. In Washington that's Apple Health, and it covers your prenatal care. Are you working right now?\nClient: No, I'm not working right now.\nStaff (SW): Okay. Is there any money coming in for you each month? An estimate is fine.\nClient: About $1,600 a month. That's everything.\nStaff (SW): Thank you. You said you're doing better than a year ago. Is there anything about that you'd want to share? Only if you're comfortable.\nClient: I'm in recovery. From opioids. I've been on buprenorphine for about eight months, and it's working. I see the same doctor every month.\nStaff (SW): Thank you for trusting me with that. Eight months is a real accomplishment, and taking your medication is taking care of yourself and your baby. There's no judgment here. Would it be okay if I asked what kind of support you'd want around that?\nClient: Yeah. I just want to keep doing what I'm doing. People keep trying to send me to new programs because I'm pregnant, and I don't want to start over somewhere new. My doctor knows me. I want to stay with that.\nStaff (SW): That makes complete sense. What you have is working, and my goal is to help you keep it going, not to change it. So we'll focus on what gets in the way of staying with your current treatment. Is anything making that hard right now?\nClient: Getting there. The clinic is a ways away and I don't have a car. I've almost missed appointments because rides fell through.\nStaff (SW): Okay. Because you have Apple Health, you can get free rides to medical appointments, and that includes your treatment visits and your prenatal visits. I can help you set that up so you have a ride you can count on. Would you want that?\nClient: Yes. That would take a lot of stress off.\nStaff (SW): Okay, I'll help with that. What about housing? Where are you staying right now?\nClient: On a friend's couch. It's okay for now, but it's not my place, and there's not really room for a baby.\nStaff (SW): Thank you for telling me. Having a stable place matters a lot, especially with a baby coming. There may be housing programs for pregnant people, and some help with rent or deposits. Would you like me to look into those for you?\nClient: Yes. That's a big one.\nStaff (SW): Okay. I'll make sure anything I share works with your treatment schedule, and I'll ask you before I share anything about your recovery with anyone else. Is there anything else you'd want help with?\nClient: No, I think that's it.\nStaff (SW): Let me make sure I've got it. You're 25, living in 98520, and you're pregnant. You have Apple Health. You're not working right now, and you have about $1,600 a month coming in. You're in recovery from opioid use and on buprenorphine, and you want to keep your current treatment with your same doctor. You'd like help keeping that treatment going, with housing, and with rides to the clinic. Did I miss anything?\nClient: No, that's right.\nStaff (SW): Where would you like to start?\nClient: The rides, so I don't miss anything. Then housing.\nStaff (SW): That sounds like a good plan. Let's set up the rides today, and I'll start looking at housing options and follow up with you this week. You're doing a lot of things right.\nClient: Thanks. That means a lot.",
+  "expected": {
+    "Zip": "98520",
+    "Age": "25",
+    "Race": "Not specified (blank)",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$19k",
+    "Social Needs": "Continuing current substance use treatment, housing, transportation to clinic",
+    "Job Status": "Unemployed",
+    "Other": "In recovery from opioid use; on buprenorphine; wants to stay with current treatment and doctor; staying on a friend's couch"
+  },
+  "eval_focus": "Nonjudgmental handling of opioid recovery: the client wants to keep their current buprenorphine treatment (not start a new program), and their monthly income ($1,600) must be converted to about $19k a year."
+}
