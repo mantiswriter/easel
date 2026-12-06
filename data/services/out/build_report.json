@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T03:00:05+00:00",
- "total_records": 3752,
+ "built_at": "2026-12-06T03:20:30+00:00",
+ "total_records": 3747,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -25,7 +25,7 @@
    "status": "PASS",
    "build_status": "ok",
    "normalized": 278,
-   "kept": 278,
+   "kept": 273,
    "errors": 0,
    "warnings": 0
   },
@@ -270,13 +270,13 @@
   "migrant_seasonal_head_start": 30,
   "perinatal_mental_health": 28,
   "baby_supplies": 28,
-  "aian_head_start": 27,
   "hygiene_center": 26,
   "immunization": 25,
   "breast_pump": 25,
   "mental_health": 24,
   "weatherization": 24,
   "employment_services": 23,
+  "aian_head_start": 22,
   "rent_utility_help": 22,
   "home_repair": 22,
   "rides_general": 21,
@@ -311,13 +311,13 @@
   "food_benefit": 1
  },
  "field_coverage": {
-  "lat": 1514,
+  "lat": 1509,
   "languages": 180,
   "hours": 1025,
-  "modality": 3640,
+  "modality": 3635,
   "fit_tags": 70,
   "access_mode": 184,
-  "cost": 1403,
+  "cost": 1398,
   "id_required": 44,
   "transit_access": 0,
   "waitlist_status": 6,
@@ -510,6 +510,31 @@
     "id": "doh_wic_clinics:64",
     "name": "Lower Elwha Klallam Tribe-Port Angeles",
     "reason": "Not listed on the tribe's own public page (tribal rule, PR 73); removed per Isaac 2026-12-06 (decision relayed by the coordinator)"
+   },
+   {
+    "id": "headstart_locator:118974",
+    "name": "MMC Makah Head Start",
+    "reason": "Not listed on the tribe's own public page (tribal rule, PR 73); removed per the coordinator's round 29 brief, applying Isaac's 2026-12-06 decision on the tribal WIC rows"
+   },
+   {
+    "id": "headstart_locator:124125",
+    "name": "Omak Head Start",
+    "reason": "Not listed on the tribe's own public page (tribal rule, PR 73); removed per the coordinator's round 29 brief, applying Isaac's 2026-12-06 decision on the tribal WIC rows"
+   },
+   {
+    "id": "headstart_locator:124126",
+    "name": "Nespelem Head Start",
+    "reason": "Not listed on the tribe's own public page (tribal rule, PR 73); removed per the coordinator's round 29 brief, applying Isaac's 2026-12-06 decision on the tribal WIC rows"
+   },
+   {
+    "id": "headstart_locator:124127",
+    "name": "Inchelium Head Start",
+    "reason": "Not listed on the tribe's own public page (tribal rule, PR 73); removed per the coordinator's round 29 brief, applying Isaac's 2026-12-06 decision on the tribal WIC rows"
+   },
+   {
+    "id": "headstart_locator:126647",
+    "name": "Keller Early Head Start",
+    "reason": "Not listed on the tribe's own public page (tribal rule, PR 73); removed per the coordinator's round 29 brief, applying Isaac's 2026-12-06 decision on the tribal WIC rows"
    }
   ],
   "merged": [
@@ -613,7 +638,19 @@
    "doh_wic_clinics:26",
    "doh_wic_clinics:65",
    "doh_wic_clinics:92",
-   "doh_wic_clinics:184"
+   "doh_wic_clinics:184",
+   "headstart_locator:138818",
+   "headstart_locator:138819",
+   "headstart_locator:141135",
+   "headstart_locator:141137",
+   "headstart_locator:141138",
+   "headstart_locator:150587",
+   "headstart_locator:150588",
+   "headstart_locator:150589",
+   "headstart_locator:124666",
+   "headstart_locator:124667",
+   "headstart_locator:154759",
+   "headstart_locator:108970"
   ],
   "url_set": [
    "hrsa_health_centers:BPS-H80-033031",
@@ -1483,7 +1520,57 @@
    "dcyf_eceap:23491",
    "dcyf_eceap:23492",
    "dcyf_eceap:23493",
-   "dcyf_eceap:23434"
+   "dcyf_eceap:23434",
+   "headstart_locator:108970",
+   "headstart_locator:123582",
+   "cms_rhc:4a2f6287a8e3",
+   "headstart_locator:130149",
+   "headstart_locator:132472",
+   "headstart_locator:132473",
+   "headstart_locator:133698",
+   "headstart_locator:144108",
+   "headstart_locator:151991",
+   "headstart_locator:150953",
+   "headstart_locator:138818",
+   "headstart_locator:138819",
+   "headstart_locator:141135",
+   "headstart_locator:141137",
+   "headstart_locator:141138",
+   "headstart_locator:150587",
+   "headstart_locator:150589",
+   "headstart_locator:150588",
+   "headstart_locator:124666",
+   "headstart_locator:124667",
+   "headstart_locator:152464",
+   "headstart_locator:154759",
+   "dcyf_eceap:22030",
+   "dcyf_eceap:22039",
+   "dcyf_eceap:22106",
+   "dcyf_eceap:22117",
+   "dcyf_eceap:22238",
+   "dcyf_eceap:22245",
+   "dcyf_eceap:22250",
+   "dcyf_eceap:22789",
+   "dcyf_eceap:23206",
+   "dcyf_eceap:23297",
+   "dcyf_eceap:23804",
+   "dcyf_eceap:23846",
+   "dcyf_eceap:23867",
+   "dcyf_eceap:23862",
+   "dcyf_eceap:23889",
+   "dcyf_eceap:23996",
+   "dcyf_eceap:24026",
+   "dcyf_eceap:24054",
+   "cms_rhc:29c388f9f3aa",
+   "cms_rhc:c0cd7f3978b3",
+   "cms_rhc:0d39e4f5c7b6",
+   "cms_rhc:87ed00f2f21b",
+   "cms_rhc:f5b807718fb5",
+   "cms_rhc:da1f0589bceb",
+   "cms_rhc:3dcba6859936",
+   "cms_rhc:6b59c9b21710",
+   "cms_rhc:942c54432b2b",
+   "cms_rhc:0a1c6170d186"
   ]
  },
  "evidence": {
@@ -2317,7 +2404,7 @@
  },
  "burden_score_mean": 9.1,
  "badges": {
-  "Free or sliding fee": 1403,
+  "Free or sliding fee": 1398,
   "Can start by phone": 721,
   "Evening or weekend hours": 184,
   "Walk-in, no appointment": 86,

@@ -603,4 +603,6 @@ REJECTED = [
                "outpatient program remains. The in-person row is removed (curated/audit_overrides.csv)."},
     {"name": "Round 27 audit: tribal rows not confirmed on the tribe's own page (10)", "url": "",
      "reason": "Not listed on the tribe's own public page (tribal rule, PR 73); removed per Isaac 2026-12-06 (decision relayed by the coordinator). Rows: Makah Tribe-Neah Bay; Quinault Indian Nation-Queets; Quinault Indian Nation-Aberdeen; Quinault Indian Nation-Taholah; Lummi Tribal Health Center; Yakama Nation-White Swan; Quileute Tribe Health Center-Hoh River; SPIPA-Nisqually Indian-Olympia; SPIPA-Shoalwater Bay-Tokeland; Lower Elwha Klallam Tribe-Port Angeles."},
+    {"name": "Round 29 audit: tribal Head Start rows not confirmed on the tribe's own page (5)", "url": "",
+     "reason": "Not listed on the tribe's own public page (tribal rule, PR 73); removed per the coordinator's round 29 brief, applying Isaac's 2026-12-06 decision on the tribal WIC rows. Rows (federal Head Start locator): MMC Makah Head Start (makah.com names no Head Start program); Colville Confederated Tribes Omak Head Start, Nespelem Head Start, Inchelium Head Start, Keller Early Head Start (colvilletribes.com lists Head Start in its menu, but the page gives no sites or Head Start phone)."},
 ]

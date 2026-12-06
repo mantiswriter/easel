@@ -56358,9 +56358,9 @@
   "service_area": [],
   "lat": 47.8884532379124,
   "lon": -117.987236752184,
-  "phone": "(509) 258-4315",
+  "phone": "(509) 258-7229",
   "email": null,
-  "url": null,
+  "url": "https://www.spokanetribe.com/government/tanf/headstart/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -56371,7 +56371,8 @@
     5
    ],
    "status": "Open",
-   "center_phone": "(509) 258-7229"
+   "center_phone": "(509) 258-7229",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -56432,107 +56433,6 @@
   "source_name": "Head Start Center Locator (WA)",
   "source_publisher": "Office of Head Start, ACF (U.S. Dept. of Health and Human Services)",
   "source_record_id": "108970",
-  "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
-  "retrieved_at": "2026-12-04T22:30:52+00:00",
-  "source_updated_at": null,
-  "license": "Public domain (U.S. federal government work)"
- },
- {
-  "id": "headstart_locator:118974",
-  "name": "MMC Makah Head Start",
-  "org": "Makah Head Start",
-  "sector": null,
-  "service_tags": [
-   "aian_head_start"
-  ],
-  "programs": [],
-  "address": "151 Sail River Heights Dr",
-  "city": "Neah Bay",
-  "state": "WA",
-  "zip": "98357",
-  "county": "Clallam",
-  "county_inferred": false,
-  "service_area": [],
-  "lat": 48.3530858,
-  "lon": -124.5827647,
-  "phone": "(360) 645-2336",
-  "email": null,
-  "url": null,
-  "languages": [],
-  "hours": null,
-  "eligibility_notes": null,
-  "attributes": {
-   "slots": 78,
-   "grant_number": "90CI010086",
-   "locator_types": [
-    5,
-    6
-   ],
-   "status": "Open",
-   "center_phone": "(360) 645-2336",
-   "merged_cids": [
-    "118975"
-   ]
-  },
-  "modality": [
-   "in_person"
-  ],
-  "fit_tags": [],
-  "culturally_specific_for": [],
-  "access_mode": null,
-  "cost": "free",
-  "id_required": null,
-  "transit_access": null,
-  "waitlist_status": null,
-  "accepts_apple_health": null,
-  "access_basis": "Source lists a street address for the site | 45 CFR 1302.18(a): 'A program must not charge eligible families a fee to participate in Head Start' (https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XIII/subchapter-B/part-1302/subpart-A/section-1302.18). Child care partnership sites may charge for extra hours (1302.18(b))",
-  "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [
-   "Free or sliding fee"
-  ],
-  "burden_score": 14,
-  "burden_inputs": {
-   "walk_in": {
-    "value": "unknown",
-    "based_on": "access_mode"
-   },
-   "no_id": {
-    "value": "unknown",
-    "based_on": "id_required"
-   },
-   "free_or_sliding": {
-    "value": "yes",
-    "based_on": "cost"
-   },
-   "near_transit": {
-    "value": "unknown",
-    "based_on": "transit_access"
-   },
-   "evening_weekend": {
-    "value": "unknown",
-    "based_on": "no hours listed"
-   },
-   "no_waitlist": {
-    "value": "unknown",
-    "based_on": "waitlist_status"
-   },
-   "phone_option": {
-    "value": "unknown",
-    "based_on": "modality"
-   }
-  },
-  "review_links": {
-   "google_maps": "https://www.google.com/maps/search/?api=1&query=MMC+Makah+Head+Start+Neah+Bay+WA",
-   "yelp": "https://www.yelp.com/search?find_desc=MMC+Makah+Head+Start&find_loc=Neah+Bay%2C+WA",
-   "reddit": "https://www.reddit.com/search/?q=%22MMC+Makah+Head+Start%22+Neah+Bay"
-  },
-  "community_feedback": null,
-  "source_id": "headstart_locator",
-  "source_name": "Head Start Center Locator (WA)",
-  "source_publisher": "Office of Head Start, ACF (U.S. Dept. of Health and Human Services)",
-  "source_record_id": "118974",
   "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
   "retrieved_at": "2026-12-04T22:30:52+00:00",
   "source_updated_at": null,
@@ -57267,7 +57167,7 @@
   "lon": -122.283345,
   "phone": "(360) 716-4250",
   "email": null,
-  "url": null,
+  "url": "https://www.tulaliptribes-nsn.gov/Education/BJTELA",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -57278,7 +57178,8 @@
     6
    ],
    "status": "Open",
-   "center_phone": "(360) 716-4253"
+   "center_phone": "(360) 716-4253",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -57345,305 +57246,6 @@
   "license": "Public domain (U.S. federal government work)"
  },
  {
-  "id": "headstart_locator:124125",
-  "name": "Omak Head Start",
-  "org": "Colville Confederated Tribes",
-  "sector": null,
-  "service_tags": [
-   "aian_head_start"
-  ],
-  "programs": [],
-  "address": "13 Siya Rd",
-  "city": "Omak",
-  "state": "WA",
-  "zip": "98841",
-  "county": "Okanogan",
-  "county_inferred": false,
-  "service_area": [],
-  "lat": 48.4109853,
-  "lon": -119.5275506,
-  "phone": "(509) 634-2760",
-  "email": null,
-  "url": null,
-  "languages": [],
-  "hours": null,
-  "eligibility_notes": null,
-  "attributes": {
-   "slots": 102,
-   "grant_number": "90CI010123",
-   "locator_types": [
-    5,
-    6
-   ],
-   "status": "Open",
-   "center_phone": "(509) 422-7707",
-   "merged_cids": [
-    "126645"
-   ]
-  },
-  "modality": [
-   "in_person"
-  ],
-  "fit_tags": [],
-  "culturally_specific_for": [],
-  "access_mode": null,
-  "cost": "free",
-  "id_required": null,
-  "transit_access": null,
-  "waitlist_status": null,
-  "accepts_apple_health": null,
-  "access_basis": "Source lists a street address for the site | 45 CFR 1302.18(a): 'A program must not charge eligible families a fee to participate in Head Start' (https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XIII/subchapter-B/part-1302/subpart-A/section-1302.18). Child care partnership sites may charge for extra hours (1302.18(b))",
-  "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [
-   "Free or sliding fee"
-  ],
-  "burden_score": 14,
-  "burden_inputs": {
-   "walk_in": {
-    "value": "unknown",
-    "based_on": "access_mode"
-   },
-   "no_id": {
-    "value": "unknown",
-    "based_on": "id_required"
-   },
-   "free_or_sliding": {
-    "value": "yes",
-    "based_on": "cost"
-   },
-   "near_transit": {
-    "value": "unknown",
-    "based_on": "transit_access"
-   },
-   "evening_weekend": {
-    "value": "unknown",
-    "based_on": "no hours listed"
-   },
-   "no_waitlist": {
-    "value": "unknown",
-    "based_on": "waitlist_status"
-   },
-   "phone_option": {
-    "value": "unknown",
-    "based_on": "modality"
-   }
-  },
-  "review_links": {
-   "google_maps": "https://www.google.com/maps/search/?api=1&query=Omak+Head+Start+Omak+WA",
-   "yelp": "https://www.yelp.com/search?find_desc=Omak+Head+Start&find_loc=Omak%2C+WA",
-   "reddit": "https://www.reddit.com/search/?q=%22Omak+Head+Start%22+Omak"
-  },
-  "community_feedback": null,
-  "source_id": "headstart_locator",
-  "source_name": "Head Start Center Locator (WA)",
-  "source_publisher": "Office of Head Start, ACF (U.S. Dept. of Health and Human Services)",
-  "source_record_id": "124125",
-  "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
-  "retrieved_at": "2026-12-04T22:30:52+00:00",
-  "source_updated_at": null,
-  "license": "Public domain (U.S. federal government work)"
- },
- {
-  "id": "headstart_locator:124126",
-  "name": "Nespelem Head Start",
-  "org": "Colville Confederated Tribes",
-  "sector": null,
-  "service_tags": [
-   "aian_head_start"
-  ],
-  "programs": [],
-  "address": "19 Wenatchi Street",
-  "city": "Nespelem",
-  "state": "WA",
-  "zip": "99155",
-  "county": "Okanogan",
-  "county_inferred": false,
-  "service_area": [],
-  "lat": 48.1329851,
-  "lon": -118.971612,
-  "phone": "(509) 634-2760",
-  "email": null,
-  "url": null,
-  "languages": [],
-  "hours": null,
-  "eligibility_notes": null,
-  "attributes": {
-   "slots": 57,
-   "grant_number": "90CI010123",
-   "locator_types": [
-    5
-   ],
-   "status": "Open",
-   "center_phone": "(509) 634-2299"
-  },
-  "modality": [
-   "in_person"
-  ],
-  "fit_tags": [],
-  "culturally_specific_for": [],
-  "access_mode": null,
-  "cost": "free",
-  "id_required": null,
-  "transit_access": null,
-  "waitlist_status": null,
-  "accepts_apple_health": null,
-  "access_basis": "Source lists a street address for the site | 45 CFR 1302.18(a): 'A program must not charge eligible families a fee to participate in Head Start' (https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XIII/subchapter-B/part-1302/subpart-A/section-1302.18). Child care partnership sites may charge for extra hours (1302.18(b))",
-  "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [
-   "Free or sliding fee"
-  ],
-  "burden_score": 14,
-  "burden_inputs": {
-   "walk_in": {
-    "value": "unknown",
-    "based_on": "access_mode"
-   },
-   "no_id": {
-    "value": "unknown",
-    "based_on": "id_required"
-   },
-   "free_or_sliding": {
-    "value": "yes",
-    "based_on": "cost"
-   },
-   "near_transit": {
-    "value": "unknown",
-    "based_on": "transit_access"
-   },
-   "evening_weekend": {
-    "value": "unknown",
-    "based_on": "no hours listed"
-   },
-   "no_waitlist": {
-    "value": "unknown",
-    "based_on": "waitlist_status"
-   },
-   "phone_option": {
-    "value": "unknown",
-    "based_on": "modality"
-   }
-  },
-  "review_links": {
-   "google_maps": "https://www.google.com/maps/search/?api=1&query=Nespelem+Head+Start+Nespelem+WA",
-   "yelp": "https://www.yelp.com/search?find_desc=Nespelem+Head+Start&find_loc=Nespelem%2C+WA",
-   "reddit": "https://www.reddit.com/search/?q=%22Nespelem+Head+Start%22+Nespelem"
-  },
-  "community_feedback": null,
-  "source_id": "headstart_locator",
-  "source_name": "Head Start Center Locator (WA)",
-  "source_publisher": "Office of Head Start, ACF (U.S. Dept. of Health and Human Services)",
-  "source_record_id": "124126",
-  "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
-  "retrieved_at": "2026-12-04T22:30:52+00:00",
-  "source_updated_at": null,
-  "license": "Public domain (U.S. federal government work)"
- },
- {
-  "id": "headstart_locator:124127",
-  "name": "Inchelium Head Start",
-  "org": "Colville Confederated Tribes",
-  "sector": null,
-  "service_tags": [
-   "aian_head_start"
-  ],
-  "programs": [],
-  "address": "219 Moccasin Rst",
-  "city": "Inchelium",
-  "state": "WA",
-  "zip": "99138",
-  "county": "Ferry",
-  "county_inferred": false,
-  "service_area": [],
-  "lat": 48.3008176,
-  "lon": -118.2000999,
-  "phone": "(509) 634-2760",
-  "email": null,
-  "url": null,
-  "languages": [],
-  "hours": null,
-  "eligibility_notes": null,
-  "attributes": {
-   "slots": 22,
-   "grant_number": "90CI010123",
-   "locator_types": [
-    5,
-    6
-   ],
-   "status": "Open",
-   "center_phone": "(509) 722-7051",
-   "merged_cids": [
-    "126646"
-   ]
-  },
-  "modality": [
-   "in_person"
-  ],
-  "fit_tags": [],
-  "culturally_specific_for": [],
-  "access_mode": null,
-  "cost": "free",
-  "id_required": null,
-  "transit_access": null,
-  "waitlist_status": null,
-  "accepts_apple_health": null,
-  "access_basis": "Source lists a street address for the site | 45 CFR 1302.18(a): 'A program must not charge eligible families a fee to participate in Head Start' (https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XIII/subchapter-B/part-1302/subpart-A/section-1302.18). Child care partnership sites may charge for extra hours (1302.18(b))",
-  "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [
-   "Free or sliding fee"
-  ],
-  "burden_score": 14,
-  "burden_inputs": {
-   "walk_in": {
-    "value": "unknown",
-    "based_on": "access_mode"
-   },
-   "no_id": {
-    "value": "unknown",
-    "based_on": "id_required"
-   },
-   "free_or_sliding": {
-    "value": "yes",
-    "based_on": "cost"
-   },
-   "near_transit": {
-    "value": "unknown",
-    "based_on": "transit_access"
-   },
-   "evening_weekend": {
-    "value": "unknown",
-    "based_on": "no hours listed"
-   },
-   "no_waitlist": {
-    "value": "unknown",
-    "based_on": "waitlist_status"
-   },
-   "phone_option": {
-    "value": "unknown",
-    "based_on": "modality"
-   }
-  },
-  "review_links": {
-   "google_maps": "https://www.google.com/maps/search/?api=1&query=Inchelium+Head+Start+Inchelium+WA",
-   "yelp": "https://www.yelp.com/search?find_desc=Inchelium+Head+Start&find_loc=Inchelium%2C+WA",
-   "reddit": "https://www.reddit.com/search/?q=%22Inchelium+Head+Start%22+Inchelium"
-  },
-  "community_feedback": null,
-  "source_id": "headstart_locator",
-  "source_name": "Head Start Center Locator (WA)",
-  "source_publisher": "Office of Head Start, ACF (U.S. Dept. of Health and Human Services)",
-  "source_record_id": "124127",
-  "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
-  "retrieved_at": "2026-12-04T22:30:52+00:00",
-  "source_updated_at": null,
-  "license": "Public domain (U.S. federal government work)"
- },
- {
   "id": "headstart_locator:124666",
   "name": "Wapato Head Start",
   "org": "Yakama Nation Head Start",
@@ -57661,9 +57263,9 @@
   "service_area": [],
   "lat": 46.438269,
   "lon": -120.4165688,
-  "phone": "(509) 985-3465",
+  "phone": "(509) 985-8137",
   "email": null,
-  "url": null,
+  "url": "https://yakama.com/programs/head-start/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -57674,7 +57276,8 @@
     5
    ],
    "status": "Open",
-   "center_phone": "(509) 985-3414"
+   "center_phone": "(509) 985-3414",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -57758,9 +57361,9 @@
   "service_area": [],
   "lat": 46.3757032392107,
   "lon": -120.720814525656,
-  "phone": "(509) 985-3465",
+  "phone": "(509) 985-8137",
   "email": null,
-  "url": null,
+  "url": "https://yakama.com/programs/head-start/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -57771,7 +57374,8 @@
     5
    ],
    "status": "Open",
-   "center_phone": "(509) 985-6079"
+   "center_phone": "(509) 985-6079",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -57832,103 +57436,6 @@
   "source_name": "Head Start Center Locator (WA)",
   "source_publisher": "Office of Head Start, ACF (U.S. Dept. of Health and Human Services)",
   "source_record_id": "124667",
-  "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
-  "retrieved_at": "2026-12-04T22:30:52+00:00",
-  "source_updated_at": null,
-  "license": "Public domain (U.S. federal government work)"
- },
- {
-  "id": "headstart_locator:126647",
-  "name": "Keller Early Head Start",
-  "org": "Colville Confederated Tribes",
-  "sector": null,
-  "service_tags": [
-   "aian_head_start"
-  ],
-  "programs": [],
-  "address": "4 Jim James Rd",
-  "city": "Keller",
-  "state": "WA",
-  "zip": "99140",
-  "county": "Ferry",
-  "county_inferred": false,
-  "service_area": [],
-  "lat": 48.0985328,
-  "lon": -118.6930195,
-  "phone": "(509) 634-2760",
-  "email": null,
-  "url": null,
-  "languages": [],
-  "hours": null,
-  "eligibility_notes": null,
-  "attributes": {
-   "slots": 10,
-   "grant_number": "90CI010123",
-   "locator_types": [
-    6
-   ],
-   "status": "Open",
-   "center_phone": "(509) 634-7318"
-  },
-  "modality": [
-   "in_person"
-  ],
-  "fit_tags": [],
-  "culturally_specific_for": [],
-  "access_mode": null,
-  "cost": "free",
-  "id_required": null,
-  "transit_access": null,
-  "waitlist_status": null,
-  "accepts_apple_health": null,
-  "access_basis": "Source lists a street address for the site | 45 CFR 1302.18(a): 'A program must not charge eligible families a fee to participate in Head Start' (https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XIII/subchapter-B/part-1302/subpart-A/section-1302.18). Child care partnership sites may charge for extra hours (1302.18(b))",
-  "populations_served": [],
-  "eligibility_requirements": null,
-  "evidence": {},
-  "access_badges": [
-   "Free or sliding fee"
-  ],
-  "burden_score": 14,
-  "burden_inputs": {
-   "walk_in": {
-    "value": "unknown",
-    "based_on": "access_mode"
-   },
-   "no_id": {
-    "value": "unknown",
-    "based_on": "id_required"
-   },
-   "free_or_sliding": {
-    "value": "yes",
-    "based_on": "cost"
-   },
-   "near_transit": {
-    "value": "unknown",
-    "based_on": "transit_access"
-   },
-   "evening_weekend": {
-    "value": "unknown",
-    "based_on": "no hours listed"
-   },
-   "no_waitlist": {
-    "value": "unknown",
-    "based_on": "waitlist_status"
-   },
-   "phone_option": {
-    "value": "unknown",
-    "based_on": "modality"
-   }
-  },
-  "review_links": {
-   "google_maps": "https://www.google.com/maps/search/?api=1&query=Keller+Early+Head+Start+Keller+WA",
-   "yelp": "https://www.yelp.com/search?find_desc=Keller+Early+Head+Start&find_loc=Keller%2C+WA",
-   "reddit": "https://www.reddit.com/search/?q=%22Keller+Early+Head+Start%22+Keller"
-  },
-  "community_feedback": null,
-  "source_id": "headstart_locator",
-  "source_name": "Head Start Center Locator (WA)",
-  "source_publisher": "Office of Head Start, ACF (U.S. Dept. of Health and Human Services)",
-  "source_record_id": "126647",
   "source_url": "https://headstart.gov/eclkc-apis/locator/center?state=WA",
   "retrieved_at": "2026-12-04T22:30:52+00:00",
   "source_updated_at": null,
@@ -58153,7 +57660,7 @@
   "lon": -123.173832070459,
   "phone": "(360) 273-5514",
   "email": null,
-  "url": null,
+  "url": "https://www.chehalistribe.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -58168,7 +57675,8 @@
    "center_phone": "(360) 273-5514",
    "merged_cids": [
     "130150"
-   ]
+   ],
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -59625,7 +59133,7 @@
   "lon": -122.3526729,
   "phone": "(360) 592-0141",
   "email": null,
-  "url": null,
+  "url": "https://nooksacktribe.org/early-childhood-education/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -59636,7 +59144,8 @@
     5
    ],
    "status": "Open",
-   "center_phone": "(360) 966-0523"
+   "center_phone": "(360) 966-0523",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -59722,7 +59231,7 @@
   "lon": -122.21649010423,
   "phone": "(360) 592-0141",
   "email": null,
-  "url": null,
+  "url": "https://nooksacktribe.org/early-childhood-education/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -59733,7 +59242,8 @@
     5
    ],
    "status": "Open",
-   "center_phone": "(360) 592-0141"
+   "center_phone": "(360) 592-0141",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -60927,7 +60437,7 @@
   "lon": -123.0982024,
   "phone": "(360) 426-1390",
   "email": null,
-  "url": null,
+  "url": "https://squaxinisland.org/community/child-development-center/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -60938,7 +60448,8 @@
     6
    ],
    "status": "Not Reported",
-   "center_phone": "(360) 426-1390"
+   "center_phone": "(360) 426-1390",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -63837,9 +63348,9 @@
   "service_area": [],
   "lat": 47.2647102,
   "lon": -122.1326055,
-  "phone": "(253) 876-3156",
+  "phone": "(253) 876-3056",
   "email": null,
-  "url": null,
+  "url": "https://www.muckleshoottribalschool.org/o/mecp/page/headstart-mela",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -63850,7 +63361,8 @@
     5
    ],
    "status": "Open",
-   "center_phone": "(253) 876-3156"
+   "center_phone": "(253) 876-3156",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -63934,9 +63446,9 @@
   "service_area": [],
   "lat": 47.2870388,
   "lon": -122.1980378,
-  "phone": "(253) 876-3156",
+  "phone": "(253) 288-2044",
   "email": null,
-  "url": null,
+  "url": "https://www.muckleshoot.nsn.us/services/child-development-center",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -63947,7 +63459,8 @@
     5
    ],
    "status": "Open",
-   "center_phone": "(253) 288-2044"
+   "center_phone": "(253) 288-2044",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -66613,9 +66126,9 @@
   "service_area": [],
   "lat": 48.7934077,
   "lon": -122.62614840000003,
-  "phone": "(360) 312-2447",
+  "phone": "(360) 312-2444",
   "email": null,
-  "url": null,
+  "url": "https://www.libc-earlylearning.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -66630,7 +66143,8 @@
    "center_phone": "(360) 312-2444",
    "merged_cids": [
     "141136"
-   ]
+   ],
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -66714,9 +66228,9 @@
   "service_area": [],
   "lat": 48.7262131,
   "lon": -122.65917059999998,
-  "phone": "(360) 312-2445",
+  "phone": "(360) 312-2444",
   "email": null,
-  "url": null,
+  "url": "https://www.libc-earlylearning.org/general-5-1",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -66727,7 +66241,8 @@
     6
    ],
    "status": "Not Reported",
-   "center_phone": "(360) 758-9912"
+   "center_phone": "(360) 758-9912",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -66811,9 +66326,9 @@
   "service_area": [],
   "lat": 48.794582,
   "lon": -122.617344,
-  "phone": "(360) 312-2445",
+  "phone": "(360) 312-2444",
   "email": null,
-  "url": null,
+  "url": "https://www.libc-earlylearning.org/general-5-1",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -66824,7 +66339,8 @@
     6
    ],
    "status": "Not Reported",
-   "center_phone": "(360) 312-6649"
+   "center_phone": "(360) 312-6649",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -71291,7 +70807,7 @@
   "lon": -123.5393741,
   "phone": "(360) 452-8471",
   "email": null,
-  "url": null,
+  "url": "https://www.elwha.org/departments/childrens-house-of-learning/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -71306,7 +70822,8 @@
    "center_phone": "(360) 452-2587",
    "merged_cids": [
     "144109"
-   ]
+   ],
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -76631,9 +76148,9 @@
   "service_area": [],
   "lat": 47.3387792537645,
   "lon": -124.279617718524,
-  "phone": "(360) 276-8211",
+  "phone": "(360) 276-8211 ext. 4320",
   "email": null,
-  "url": null,
+  "url": "https://www.quinaultindiannation.com/m/directory/department?did=64",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -76644,7 +76161,8 @@
     5
    ],
    "status": "Not Reported",
-   "center_phone": "(360) 360-8211"
+   "center_phone": "(360) 360-8211",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -76728,9 +76246,9 @@
   "service_area": [],
   "lat": 47.5401362331893,
   "lon": -124.332296880554,
-  "phone": "(360) 276-8211",
+  "phone": "(360) 276-8211 ext. 4320",
   "email": null,
-  "url": null,
+  "url": "https://www.quinaultindiannation.com/402/Queets-Offices",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -76741,7 +76259,8 @@
     5
    ],
    "status": "Not Reported",
-   "center_phone": "(360) 276-8211"
+   "center_phone": "(360) 276-8211",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -76825,9 +76344,9 @@
   "service_area": [],
   "lat": 47.3387719832383,
   "lon": -124.279606989688,
-  "phone": "(360) 276-8211",
+  "phone": "(360) 276-8211 ext. 4320",
   "email": null,
-  "url": null,
+  "url": "https://www.quinaultindiannation.com/m/directory/department?did=64",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -76838,7 +76357,8 @@
     6
    ],
    "status": "Not Reported",
-   "center_phone": "(360) 360-8211"
+   "center_phone": "(360) 360-8211",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -78586,7 +78106,7 @@
   "lon": -122.6701908,
   "phone": "(360) 456-5221",
   "email": null,
-  "url": null,
+  "url": "https://www.nisqually-nsn.gov/tribal-services/community-services/head-start",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -78601,7 +78121,8 @@
    "center_phone": "(360) 456-5221",
    "merged_cids": [
     "150954"
-   ]
+   ],
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -78891,7 +78412,7 @@
   "lon": -124.61735481880191,
   "phone": "(360) 374-2631",
   "email": null,
-  "url": null,
+  "url": "https://quileutetribe.com/government/education-department/early-childhood-education/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -78902,7 +78423,8 @@
     5
    ],
    "status": "Not Reported",
-   "center_phone": "(360) 374-2631"
+   "center_phone": "(360) 374-2631",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -79090,7 +78612,7 @@
   "lon": -122.5691189,
   "phone": "(360) 297-6262",
   "email": null,
-  "url": null,
+  "url": "https://pgst.nsn.us/early-childhood-education/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -79105,7 +78627,8 @@
    "center_phone": "(360) 297-6300",
    "merged_cids": [
     "152465"
-   ]
+   ],
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -81078,9 +80601,9 @@
   "service_area": [],
   "lat": 47.721841,
   "lon": -122.577685,
-  "phone": "(360) 394-8579",
+  "phone": "(360) 394-8578",
   "email": null,
-  "url": null,
+  "url": "https://suquamish.nsn.us/home/contact/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -81095,7 +80618,8 @@
    "center_phone": "(360) 394-8578",
    "merged_cids": [
     "154760"
-   ]
+   ],
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -103783,7 +103307,7 @@
   "lon": -123.265481,
   "phone": "(360) 495-3204",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.mccleary.wednet.edu/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -103791,7 +103315,8 @@
    "slots": "6",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "Aberdeen School District"
+   "contractor": "Aberdeen School District",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -104243,7 +103768,7 @@
   "lon": -117.368826,
   "phone": "(509) 523-3061",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.rosaliaschools.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -104251,7 +103776,8 @@
    "slots": "4",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "Community Child Care Center"
+   "contractor": "Community Child Care Center",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -106829,7 +106355,7 @@
   "lon": -122.04506,
   "phone": "(425) 413-3290",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.tahomasd.us/academic-programs-services/early-learning/preschool",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -106837,7 +106363,8 @@
    "slots": "18",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "ESD 121 - Puget Sound ESD"
+   "contractor": "ESD 121 - Puget Sound ESD",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -107565,7 +107092,7 @@
   "lon": -122.906694,
   "phone": "(360) 370-0593",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.orcasmontessori.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -107573,7 +107100,8 @@
    "slots": "7",
    "school_year": "2026-2027",
    "facility_type": "Child Care Center Including Campus Child Care",
-   "contractor": "San Juan County ECEAP"
+   "contractor": "San Juan County ECEAP",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -111439,7 +110967,7 @@
   "lon": -123.89,
   "phone": "(360) 288-2414",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.lakequinaultschools.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -111447,7 +110975,8 @@
    "slots": "19",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "Lake Quinault School District"
+   "contractor": "Lake Quinault School District",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -111715,7 +111244,7 @@
   "lon": -120.151211,
   "phone": "(509) 888-4890",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.manson.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -111723,7 +111252,8 @@
    "slots": "16",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "Manson School District"
+   "contractor": "Manson School District",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -111991,7 +111521,7 @@
   "lon": -119.5174,
   "phone": "(509) 826-2380",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.omaksd.org/o/noe/page/eceap-preschool/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -111999,7 +111529,8 @@
    "slots": "60",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "Omak School District"
+   "contractor": "Omak School District",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -115962,7 +115493,7 @@
   "lon": -117.193457,
   "phone": "(509) 924-2850",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.spokanechilddevelopmentcenter.com/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -115970,7 +115501,8 @@
    "slots": "18",
    "school_year": "2026-2027",
    "facility_type": "Child Care Center Including Campus Child Care",
-   "contractor": "Community Colleges of Spokane"
+   "contractor": "Community Colleges of Spokane",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -123246,7 +122778,7 @@
   "lon": -122.232437,
   "phone": "(425) 353-5656",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://childstrive.org/contact-us/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -123254,7 +122786,8 @@
    "slots": "20",
    "school_year": "2026-2027",
    "facility_type": "Non-Profit Organization Building",
-   "contractor": "Snohomish County"
+   "contractor": "Snohomish County",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -124907,7 +124440,7 @@
   "lon": -121.362026,
   "phone": "(360) 677-2623",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.skykomish.wednet.edu/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -124915,7 +124448,8 @@
    "slots": "4",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "ESD 121 - Puget Sound ESD"
+   "contractor": "ESD 121 - Puget Sound ESD",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -137746,7 +137280,7 @@
   "lon": -122.448494,
   "phone": "(360) 299-4483",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.bellinghamschools.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -137754,7 +137288,8 @@
    "slots": "30",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "ESD 189 - Northwest ESD"
+   "contractor": "ESD 189 - Northwest ESD",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -138574,7 +138109,7 @@
   "lon": -122.315674,
   "phone": "(206) 957-4637",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.elcentrodelaraza.org/contact-us/directory/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -138582,7 +138117,8 @@
    "slots": "11",
    "school_year": "2026-2027",
    "facility_type": "Child Care Center Including Campus Child Care",
-   "contractor": "City of Seattle"
+   "contractor": "City of Seattle",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -139126,7 +138662,7 @@
   "lon": -122.49226,
   "phone": "(360) 734-8396",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.meridian.wednet.edu/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -139134,7 +138670,8 @@
    "slots": "60",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "Opportunity Council"
+   "contractor": "Opportunity Council",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -139310,7 +138847,7 @@
   "lon": -117.678702,
   "phone": "(509) 565-3400",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://medicallake.org/directory/hallett-elementary/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -139318,7 +138855,8 @@
    "slots": "10",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "Community Colleges of Spokane"
+   "contractor": "Community Colleges of Spokane",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -140417,7 +139955,7 @@
   "lon": -122.485373,
   "phone": "(360) 983-3184",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.mossyrockschools.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -140425,7 +139963,8 @@
    "slots": "14",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "Centralia College"
+   "contractor": "Centralia College",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -143460,7 +142999,7 @@
   "lon": -122.512801,
   "phone": "(253) 302-3904",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.justlikehomedaycarecenter.com/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -143468,7 +143007,8 @@
    "slots": "40",
    "school_year": "2026-2027",
    "facility_type": "Child Care Center Including Campus Child Care",
-   "contractor": "Voices of Tomorrow"
+   "contractor": "Voices of Tomorrow",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -144936,7 +144476,7 @@
   "lon": -122.387636,
   "phone": "(253) 927-2026",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://birthtofive.org/contact/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -144944,7 +144484,8 @@
    "slots": "40",
    "school_year": "2026-2027",
    "facility_type": "Child Care Center Including Campus Child Care",
-   "contractor": "ESD 121 - Puget Sound ESD"
+   "contractor": "ESD 121 - Puget Sound ESD",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -146595,7 +146136,7 @@
   "lon": -123.801765,
   "phone": "(360) 484-7121",
   "email": null,
-  "url": "https://www.dcyf.wa.gov/services/early-learning-providers/eceap",
+  "url": "https://www.naselle.wednet.edu/",
   "languages": [],
   "hours": null,
   "eligibility_notes": null,
@@ -146603,7 +146144,8 @@
    "slots": "17",
    "school_year": "2026-2027",
    "facility_type": "Public school or school district building",
-   "contractor": "South Bend School District"
+   "contractor": "South Bend School District",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -226767,7 +226309,7 @@
   "lon": null,
   "phone": "(509) 633-6229",
   "email": null,
-  "url": null,
+  "url": "https://cmccares.org/locations/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "Medicare-certified rural health clinic (primary care in a rural area). Call to ask about pediatric care, new patients and which insurance it takes.",
@@ -226775,7 +226317,8 @@
    "ccn": "508535",
    "npi": "1720169048",
    "rhc_enrollment_id": "O20030717000035",
-   "county_basis": "Census 2020 ZCTA-county relationship: >=90% of the ZIP's land area"
+   "county_basis": "Census 2020 ZCTA-county relationship: >=90% of the ZIP's land area",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -227239,7 +226782,7 @@
   "lon": null,
   "phone": "(360) 716-4511",
   "email": null,
-  "url": null,
+  "url": "https://tulaliphealthsystem.com/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "Medicare-certified rural health clinic (primary care in a rural area). Call to ask about pediatric care, new patients and which insurance it takes.",
@@ -227247,7 +226790,8 @@
    "ccn": "503809",
    "npi": "1770531501",
    "rhc_enrollment_id": "O20040325000954",
-   "county_basis": "Census 2020 ZCTA-county relationship: >=90% of the ZIP's land area"
+   "county_basis": "Census 2020 ZCTA-county relationship: >=90% of the ZIP's land area",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -227711,7 +227255,7 @@
   "lon": null,
   "phone": "(509) 982-2614",
   "email": null,
-  "url": null,
+  "url": "https://www.omhc.org/contact-us",
   "languages": [],
   "hours": null,
   "eligibility_notes": "Medicare-certified rural health clinic (primary care in a rural area). Call to ask about pediatric care, new patients and which insurance it takes.",
@@ -227719,7 +227263,8 @@
    "ccn": "508501",
    "npi": "1023122520",
    "rhc_enrollment_id": "O20041221000415",
-   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file"
+   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -228281,7 +227826,7 @@
   "lon": null,
   "phone": "(509) 633-1911",
   "email": null,
-  "url": null,
+  "url": "https://cmccares.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "Medicare-certified rural health clinic (primary care in a rural area). Call to ask about pediatric care, new patients and which insurance it takes.",
@@ -228289,7 +227834,8 @@
    "ccn": "503981",
    "npi": "1457420218",
    "rhc_enrollment_id": "O20050713000325",
-   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file"
+   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -229038,7 +228584,7 @@
   "lon": null,
   "phone": "(509) 843-1491",
   "email": null,
-  "url": null,
+  "url": "https://www.garfieldcountyhospital.com/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "Medicare-certified rural health clinic (primary care in a rural area). Call to ask about pediatric care, new patients and which insurance it takes.",
@@ -229046,7 +228592,8 @@
    "ccn": "503982",
    "npi": "1114028693",
    "rhc_enrollment_id": "O20060505000211",
-   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file"
+   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -230745,7 +230292,7 @@
   "lon": null,
   "phone": "(360) 346-2222",
   "email": null,
-  "url": null,
+  "url": "https://summitpacificmedicalcenter.org/contact-us/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "Medicare-certified rural health clinic (primary care in a rural area). Call to ask about pediatric care, new patients and which insurance it takes.",
@@ -230753,7 +230300,8 @@
    "ccn": "503998",
    "npi": "1255401683",
    "rhc_enrollment_id": "O20100802000472",
-   "county_basis": "Census 2020 ZCTA-county relationship: >=90% of the ZIP's land area"
+   "county_basis": "Census 2020 ZCTA-county relationship: >=90% of the ZIP's land area",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -231502,7 +231050,7 @@
   "lon": null,
   "phone": "(509) 787-3531",
   "email": null,
-  "url": null,
+  "url": "https://quincyhospital.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "Medicare-certified rural health clinic (primary care in a rural area). Call to ask about pediatric care, new patients and which insurance it takes.",
@@ -231510,7 +231058,8 @@
    "ccn": "503976",
    "npi": "1407920218",
    "rhc_enrollment_id": "O20110513000133",
-   "county_basis": "Census 2020 ZCTA-county relationship: >=90% of the ZIP's land area"
+   "county_basis": "Census 2020 ZCTA-county relationship: >=90% of the ZIP's land area",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -231691,7 +231240,7 @@
   "lon": null,
   "phone": "(360) 346-2222",
   "email": null,
-  "url": null,
+  "url": "https://summitpacificmedicalcenter.org/contact-us/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "Medicare-certified rural health clinic (primary care in a rural area). Call to ask about pediatric care, new patients and which insurance it takes.",
@@ -231699,7 +231248,8 @@
    "ccn": "508560",
    "npi": "1942554183",
    "rhc_enrollment_id": "O20130215000030",
-   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file"
+   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -232257,7 +231807,7 @@
   "lon": null,
   "phone": "(360) 875-5579",
   "email": null,
-  "url": null,
+  "url": "https://willapaharborhospital.com/clinics/willapa-medical-clinic/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "Medicare-certified rural health clinic (primary care in a rural area). Call to ask about pediatric care, new patients and which insurance it takes.",
@@ -232265,7 +231815,8 @@
    "ccn": "508562",
    "npi": "1760582522",
    "rhc_enrollment_id": "O20130816000302",
-   "county_basis": "Census 2020 ZCTA-county relationship: >=90% of the ZIP's land area"
+   "county_basis": "Census 2020 ZCTA-county relationship: >=90% of the ZIP's land area",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -234905,7 +234456,7 @@
   "lon": null,
   "phone": "(509) 689-3749",
   "email": null,
-  "url": null,
+  "url": "https://brewsterclinic.org/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "Medicare-certified rural health clinic (primary care in a rural area). Call to ask about pediatric care, new patients and which insurance it takes.",
@@ -234913,7 +234464,8 @@
    "ccn": "508589",
    "npi": "1891347696",
    "rhc_enrollment_id": "O20190925001756",
-   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file"
+   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
@@ -235283,7 +234835,7 @@
   "lon": null,
   "phone": "(360) 346-2222",
   "email": null,
-  "url": null,
+  "url": "https://summitpacificmedicalcenter.org/contact-us/",
   "languages": [],
   "hours": null,
   "eligibility_notes": "Medicare-certified rural health clinic (primary care in a rural area). Call to ask about pediatric care, new patients and which insurance it takes.",
@@ -235291,7 +234843,8 @@
    "ccn": "508596",
    "npi": "1083202907",
    "rhc_enrollment_id": "O20210316001628",
-   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file"
+   "county_basis": "ZIP spans several counties (Census 2020 ZCTA-county relationship, >=10% of land area each); clinic county not stated in the CMS file",
+   "own_page_checked": "2026-12-06"
   },
   "modality": [
    "in_person"
