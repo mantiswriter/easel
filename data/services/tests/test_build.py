@@ -344,6 +344,16 @@ class TestAuditOverrides(unittest.TestCase):
         self.assertIsNone(r["address"])
         self.assertEqual(rep["org_renamed"], ["a"])
 
+    def test_clear_url(self):
+        from lib import audit
+        recs = [self.rec("a")]
+        recs[0]["url"] = "https://lapsed.example.org/"
+        rep = audit.apply(recs, [{"id": "a", "action": "clear_url", "into": "", "reason": "domain redirects away",
+                                  "checked_on": "2026-12-06"}])
+        self.assertIsNone(recs[0]["url"])
+        self.assertEqual(recs[0]["attributes"]["url_cleared"], "domain redirects away")
+        self.assertEqual(rep["url_cleared"], ["a"])
+
 
 class TestOrgEmail(unittest.TestCase):
     """Round 24: an optional org mailbox; a person's address is never stored."""
