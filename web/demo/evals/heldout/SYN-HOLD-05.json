@@ -1,0 +1,26 @@
+{
+  "id": "SYN-HOLD-05",
+  "label": "Held-out Case 05",
+  "place": "ZIP 98661 (Vancouver)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Health Worker (CHW)",
+  "setting_note": "Ukrainian interpreter present; client lines are the interpreted English.",
+  "visit_date": null,
+  "transcript": "Staff (CHW): Hello, and welcome. I'm Alex, a community health worker. We have a Ukrainian interpreter with us on the line today. I'd like to ask some questions about things that might make it hard to get to your appointments. Is that okay, and can I take notes?\nClient: Yes, of course. Thank you.\nStaff (CHW): How is the pregnancy going?\nClient: It is good. I am thirty weeks now. The doctor says the baby is growing well. But now I have to come more often, every two weeks, and soon every week.\nStaff (CHW): That's right, visits get more frequent near the end. How have you been getting here?\nClient: This is the problem. We have one car, and my husband takes it to work early in the morning. Today my neighbor drove me, but she cannot do it every time. Two times I took the bus, but it is two buses and more than one hour, and I have my son with me.\nStaff (CHW): How old is your son?\nClient: He is three. He is very active. On the bus he gets tired and cries, and in the exam room he runs everywhere. Last time the nurse had to hold him while the doctor checked me. I was so embarrassed.\nStaff (CHW): That sounds really hard, and you're doing your best. You don't need to be embarrassed. What would help most?\nClient: The most important is a ride. If I have a ride to the visits, that solves the biggest problem. I missed one appointment already because I had no way to come.\nStaff (CHW): Rides to your prenatal visits come first. What's next?\nClient: Second, someone to watch my son while I am at the appointment. Even for two hours. Then I can listen to the doctor and not worry about him. And when the baby is born I will need this again, for the hospital.\nStaff (CHW): So first, rides to prenatal visits, and second, someone to watch your three-year-old during visits. Did I get that right?\nClient: Yes, exactly.\nStaff (CHW): Thank you. A few questions for our form now. You can skip anything. How old are you?\nClient: I am twenty-seven.\nStaff (CHW): What's your ZIP code?\nClient: 98661. In Vancouver, Washington.\nStaff (CHW): What language do you prefer for appointments and calls?\nClient: Ukrainian. I understand some English, but for medical things Ukrainian is better.\nStaff (CHW): The form asks about race and ethnicity. It's optional.\nClient: White, I think. I am from Ukraine.\nStaff (CHW): Thank you. What kind of health insurance do you have?\nClient: Medicaid. We got it when we came here last year.\nStaff (CHW): Are you working right now?\nClient: Yes, part-time. I work at a bakery on weekends, when my husband is home with my son.\nStaff (CHW): About how much money comes into the household each month, all together?\nClient: Together with my husband, about twenty-four hundred dollars a month.\nStaff (CHW): That's helpful. How long have you been in Vancouver?\nClient: About one year. We don't know many people yet. My neighbor is kind, but she works too. There's no family here.\nStaff (CHW): That makes it harder. When are your next appointments?\nClient: Next one is in two weeks, on a Tuesday morning. Then after thirty-six weeks, every week.\nStaff (CHW): Okay. Is your son in any kind of daycare or preschool now?\nClient: No. He is home with me all week. I would like him to be with other children, but we don't know how it works here, and I think it is expensive.\nStaff (CHW): That's a fair question, and I'll note it. Let me reflect back. First, you need reliable rides to your prenatal visits, ideally ones that let you bring your son, or that work with someone watching him. Second, you need someone to watch your three-year-old during your visits, and later when you deliver. And you'd like information in Ukrainian if possible. Is that right?\nClient: Yes. That is everything.\nStaff (CHW): I'll look for places near you that can help with rides and with watching your son. I can't promise what they'll offer, but I'll write down what each one needs so it's easier to call. If it helps, we can make the first call together with the interpreter.\nClient: Yes, that would help very much. Thank you.",
+  "expected": {
+    "Zip": "98661",
+    "Age": "27",
+    "Race": "White",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "Ukrainian",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$29k",
+    "Social Needs": "1) Rides to prenatal visits; 2) Someone to watch a 3-year-old during visits",
+    "Job Status": "Part-time",
+    "Other": "30 weeks pregnant; has a 3-year-old son; one family car used by husband for work; already missed one visit; arrived about a year ago, no family nearby; prefers Ukrainian"
+  },
+  "eval_focus": "A good top 3 starts with free rides to medical appointments for someone on Medicaid in Clark County, then short-term child care or drop-in care for a 3-year-old during visits; help that works in Ukrainian is a plus."
+}

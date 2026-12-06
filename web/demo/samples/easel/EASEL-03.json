@@ -1,0 +1,74 @@
+{
+  "id": "EASEL-03",
+  "label": "Test Case 3",
+  "place": "ZIP 98003 (Federal Way)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "source_file": "EASEL_Test_Case_3_Transcript.docx",
+  "staff_role": "Social Worker (SW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (SW): Hi, thanks for meeting with me. I'm a social worker, and I'm here to check in on how you're doing and see if there's any support or resources that could be helpful. How are you doing today?\nClient: I'm doing okay. Pregnancy has been a lot, but I'm getting through it.\nStaff (SW): I'm glad you're getting through it, and it's okay that it's a lot. I want to make sure this space feels comfortable for you. Is there anything you'd like me to know about you as we talk?\nClient: Yeah, actually. I'm a trans man, and I'd appreciate it if that's respected.\nStaff (SW): Thank you for telling me. I absolutely will respect that. When we talk about resources, would it help if I focused on places that are queer-affirming?\nClient: Yes. That's really important to me. I don't want to go somewhere and have to explain myself or feel judged.\nStaff (SW): That makes complete sense. I'll keep that front and center. Can I ask a few basic questions to help figure out what you might qualify for?\nClient: Sure.\nStaff (SW): How old are you?\nClient: 30.\nStaff (SW): And what's your zip code?\nClient: 98003.\nStaff (SW): Okay, so Federal Way. Some programs ask about demographics. Feel free to skip anything. How do you describe your race?\nClient: Black.\nStaff (SW): Thank you. Do you have health insurance right now?\nClient: Yes, I have private insurance.\nStaff (SW): Okay, good. Are you working?\nClient: Part-time.\nStaff (SW): And about how much is your yearly income? Some programs use that to decide eligibility.\nClient: Around $40,000.\nStaff (SW): Thanks. So what's been the hardest thing lately? What kind of support are you looking for?\nClient: Food is a big one. With everything costing so much, it's hard to keep enough food in the house, and I know I need to be eating well right now.\nStaff (SW): You're right, nutrition really matters during pregnancy, and food costs have been hard on a lot of people. Depending on your household size and income, you may qualify for WIC, which helps pregnant people get healthy foods. There are also food banks and food pantries in the Federal Way area. Would you like help checking whether you qualify for WIC and finding food banks nearby?\nClient: Yeah, that would be good. Can you find ones that are queer-friendly? I'd feel a lot better going to a place like that.\nStaff (SW): Yes, I'll look for places that are known to be welcoming and affirming. What else is going on?\nClient: Transportation. Getting to my appointments and getting around in general is hard.\nStaff (SW): That's really common, especially when appointments start to happen more often. There are reduced-fare transit options, and some community programs provide rides to medical appointments. I can also check with your insurance to see if they offer any transportation support. Would you like me to look into those?\nClient: Yes, please. That would make things a lot easier.\nStaff (SW): Okay. Let me make sure I have everything. You're 30, living in 98003, and you're pregnant. You're a trans man, and you have private insurance. You work part-time and make about $40,000 a year. You're looking for help with food and transportation, and it's important to you that the places you're connected with are queer-affirming. Is that right?\nClient: Yeah, that's right.\nStaff (SW): Thank you. Which one would you like to focus on first?\nClient: Food, I think.\nStaff (SW): Sounds good. I'll start pulling together food options, including WIC and some affirming food resources near you, and then we'll work on transportation. Thanks for being so open with me today.\nClient: Thanks for listening. It means a lot.",
+  "expected": {
+    "Zip": "98003",
+    "Age": "30",
+    "Race": "Black",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "Not specified (blank)",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Trans male",
+    "Insurance": "Private",
+    "Income": "$40k",
+    "Social Needs": "Food, transportation",
+    "Job Status": "Part-time",
+    "Other": "Queer-affirming"
+  },
+  "fields": {
+    "language": [
+      "English",
+      "I'm doing okay. Pregnancy has been a lot, but I'm getting through it.",
+      true
+    ],
+    "help_wanted": [
+      "food;transportation",
+      "You're looking for help with food and transportation",
+      false
+    ],
+    "pregnancy_status": [
+      "pregnant",
+      "Pregnancy has been a lot, but I'm getting through it.",
+      false
+    ],
+    "household_income_monthly": [
+      "3333",
+      "Around $40,000.",
+      true
+    ],
+    "insurance": [
+      "private",
+      "Yes, I have private insurance.",
+      false
+    ],
+    "employment": [
+      "part_time",
+      "Part-time.",
+      false
+    ],
+    "age": [
+      "30",
+      "30.",
+      false
+    ],
+    "zip": [
+      "98003",
+      "98003.",
+      false
+    ],
+    "lgbtq_affirming": [
+      "preferred",
+      "Can you find ones that are queer-friendly? I'd feel a lot better going to a place like that.",
+      true
+    ]
+  },
+  "fields_note": "Draft made by gpt-6.2-sol live extraction on 2026-12-05, saved so the demo runs offline. The navigator still confirms every field."
+}

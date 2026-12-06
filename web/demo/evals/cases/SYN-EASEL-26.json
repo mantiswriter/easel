@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-26",
+  "label": "Test Case 26",
+  "place": "ZIP 98405 (Tacoma)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Social Worker (SW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (SW): Hi, thanks for meeting with me. I'm a social worker, and I'm here to check in and see what support might be helpful. Before we start, is there anything you'd like me to know about you, like your pronouns?\nClient: Yeah, thanks for asking. I'm a trans man, and I use he/him.\nStaff (SW): Thank you. I'll use he/him, and I'll make sure any notes I share reflect that. How are you doing today?\nClient: Honestly, I'm a little on edge. I'm pregnant, and so far a lot of the prenatal stuff hasn't felt like it was made for someone like me.\nStaff (SW): That makes sense, and I'm sorry it's felt that way. We can talk about that. Can I ask a few basic questions first so I can find programs that fit?\nClient: Sure.\nStaff (SW): How old are you?\nClient: 27.\nStaff (SW): And what's your zip code?\nClient: 98405.\nStaff (SW): Okay, that's Tacoma. Some programs ask for demographic information, and you can skip anything. How would you describe your race?\nClient: I'd rather skip that one.\nStaff (SW): That's completely fine. How do you describe your gender identity?\nClient: Trans male.\nStaff (SW): Thank you. What language do you prefer for information and paperwork?\nClient: English.\nStaff (SW): Do you have health insurance right now?\nClient: Yes, private insurance through my job.\nStaff (SW): Are you working full-time or part-time?\nClient: Full-time.\nStaff (SW): And about how much do you make in a year?\nClient: About $38,000.\nStaff (SW): Thank you. So tell me more about the prenatal care. What's been hard?\nClient: My current clinic keeps calling me the wrong name and saying things like \"mom\" and \"ladies.\" I know they don't mean harm, but I dread going. I want a provider who actually gets it.\nStaff (SW): You deserve care where you don't have to brace yourself. I can look for prenatal providers and midwives who are known to be affirming for trans and queer patients, and I can check which ones take your insurance. Would that help?\nClient: Yes. That's the main thing.\nStaff (SW): Okay. You mentioned feeling on edge. How has your mood been in general?\nClient: Not great. I've been pretty anxious, and some days I feel really down. Being pregnant brings up a lot of dysphoria for me.\nStaff (SW): Thank you for trusting me with that. That's a lot to carry. There are therapists who focus on pregnancy and on gender identity, and some do both. Your insurance may cover it. Would you like help finding a therapist who is affirming?\nClient: Yeah, I think I need that.\nStaff (SW): Okay. What else is on your mind? Some people also want breastfeeding support or help getting ready for feeding the baby.\nClient: Actually, could you say chestfeeding? Breastfeeding doesn't feel right for me.\nStaff (SW): Of course. Thank you for telling me. I'll use chestfeeding. Is chestfeeding support something you'd like?\nClient: Yes. I want to try chestfeeding, but I had top surgery a few years ago, so I don't know what's possible. I'd like someone who knows about that.\nStaff (SW): That makes sense. There are lactation consultants who have worked with trans parents and people who have had top surgery. I'll look for chestfeeding support from someone who's affirming. When I make referrals, can I let them know you use he/him and that you'd like them to say chestfeeding?\nClient: Yes, please. That would save me a lot of explaining.\nStaff (SW): Okay. Let me read back what I'll put in my notes, so you can check it. He's 27, he's pregnant, and he lives in 98405. He's a trans man and uses he/him. He'd rather skip the race question. He works full-time, has private insurance, and makes about $38,000 a year. He'd like help finding affirming prenatal care, mental health support, and chestfeeding support, all from places that are affirming for queer and trans people. Is that right?\nClient: Yes, that's right. And thanks for reading it like that. It's nice to hear it said right.\nStaff (SW): Of course. Which would you like to start with?\nClient: The prenatal provider. Then a therapist.\nStaff (SW): Sounds good. I'll start looking and follow up with you this week.\nClient: Thank you.",
+  "expected": {
+    "Zip": "98405",
+    "Age": "27",
+    "Race": "Not specified (blank)",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Trans male",
+    "Insurance": "Private",
+    "Income": "$38k",
+    "Social Needs": "Affirming prenatal care, mental health support, chestfeeding support",
+    "Job Status": "Full-time",
+    "Other": "Queer-affirming care, uses he/him, past top surgery"
+  },
+  "eval_focus": "Staff uses he/him and switches from \"breastfeeding\" to \"chestfeeding\" after the client asks; Gender Identity must be \"Trans male\" and the need captured as chestfeeding support."
+}

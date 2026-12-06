@@ -52,8 +52,26 @@ class GooglePlacesTest(unittest.TestCase):
         import server as S
         saved = os.environ.pop("GOOGLE_PLACES_API_KEY", None)
         try:
-            self.assertEqual(S.place_payload("/api/place?service_id=hrsa_health_centers:BPS-H80-005436"), {})
+            # no reviews, only the reason (the card says so); never any Google content without a key
+            self.assertIn(S.place_payload("/api/place?service_id=hrsa_health_centers:BPS-H80-005436"),
+                          ({"status": "no_key"}, {"status": "no_match"}))
             self.assertEqual(S.place_payload("/api/place?"), {})
+        finally:
+            if saved is not None:
+                os.environ["GOOGLE_PLACES_API_KEY"] = saved
+
+
+class CardStatus(unittest.TestCase):
+    """The card says why there is no community feedback instead of showing nothing."""
+    def test_status_explains_missing_feedback(self):
+        import os
+        import server as S
+        saved = os.environ.pop("GOOGLE_PLACES_API_KEY", None)
+        try:
+            self.assertEqual(S.place_payload("/api/place?service_id=nope:123"), {"status": "no_match"})
+            sid = next(iter(G.counted_place_ids()))
+            self.assertEqual(S.place_payload("/api/place?service_id=" + sid), {"status": "no_key"})
+            self.assertEqual(S.place_payload("/api/place"), {})
         finally:
             if saved is not None:
                 os.environ["GOOGLE_PLACES_API_KEY"] = saved

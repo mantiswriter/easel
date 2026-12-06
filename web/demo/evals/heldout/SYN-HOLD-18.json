@@ -1,0 +1,26 @@
+{
+  "id": "SYN-HOLD-18",
+  "label": "Held-out Case 18",
+  "place": "ZIP 98632 (Longview)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Health Worker (CHW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CHW): Hi, I'm a community health worker here. Thanks for coming in. Before we start, I want you to know you can skip any question, and this is about helping you find support. Is it okay if I ask some questions and take notes?\nClient: Yeah, okay.\nStaff (CHW): Thanks. Is anyone here with you today?\nClient: No. My mom dropped me off but she went to the store. She knows I'm pregnant, it's just kind of awkward to talk in front of her.\nStaff (CHW): That's okay. We can talk just the two of us. How old are you?\nClient: Sixteen.\nStaff (CHW): And where do you live? What's your ZIP code?\nClient: Longview. 98632.\nStaff (CHW): What language do you like to use for appointments?\nClient: English. My parents speak Spanish at home, but I'm fine in English.\nStaff (CHW): Some forms ask about ethnicity and race. You can skip it if you want.\nClient: I'm Hispanic. I don't really know what to put for race, so you can leave that.\nStaff (CHW): That's fine, I'll leave it blank. Do you have health insurance?\nClient: Yeah, I'm on the state Medicaid through my family. I have a card.\nStaff (CHW): Good. Do you know roughly how much money your household makes each month?\nClient: No, I have no idea. My parents handle all that. I live with them.\nStaff (CHW): That's totally okay, I'll leave it blank. Are you in school right now?\nClient: Yeah, I'm a sophomore in high school. I don't have a job.\nStaff (CHW): And how far along are you?\nClient: Fourteen weeks. I found out kind of late.\nStaff (CHW): Okay, thank you. How are you feeling about everything?\nClient: Scared, I guess. But I'm keeping the baby. My mom was upset at first, but she's okay now. My boyfriend says he'll help but he's sixteen too, so I don't know.\nStaff (CHW): That's a lot to figure out. What's on your mind most right now?\nClient: School. The most important thing for me is staying in school. I want to graduate. I'm actually doing pretty good, I have mostly Bs. But I'm already getting sick in the mornings and missing first period, and I'm worried they're going to push me out or I'll fall too far behind.\nStaff (CHW): So staying in school and graduating matters a lot to you.\nClient: Yeah. I don't want to be the girl who dropped out. My older cousin did and she says she regrets it.\nStaff (CHW): That makes sense. Is there anything else you're worried about?\nClient: The second thing is who's going to watch the baby after it's born. My mom works and my dad works. If I'm going to stay in school, somebody has to watch the baby during the day, and we can't pay a lot.\nStaff (CHW): So, first, staying in school, and second, child care after the baby is born so you can keep going. Is that the right order?\nClient: Yeah. School first. Then someone to watch the baby.\nStaff (CHW): Got it. Does anyone at your school know you're pregnant?\nClient: Just my best friend. I haven't told any teachers or the counselor. I don't know if I'm supposed to.\nStaff (CHW): That's your choice to make, and you can take your time. Do you feel safe at home?\nClient: Yeah. My parents are strict but they're not mean. I'm safe.\nStaff (CHW): I'm glad. And with your boyfriend?\nClient: Yeah, he's nice. He's just a kid like me.\nStaff (CHW): Okay. Do you have enough to eat and a place to sleep that feels okay?\nClient: Yeah, I'm fine with that. My mom cooks every night.\nStaff (CHW): Good. How about your prenatal appointments? Are you able to get to those?\nClient: My mom takes me. That part's okay.\nStaff (CHW): Alright. I'm going to look for places that might be able to help you stay in school and plan for child care. I can't promise what each place can do, but I'll find some options for you to look at. Would you like your mom to be part of that, or would you rather go over it yourself first?\nClient: Can I see it first? Then I'll show her.\nStaff (CHW): Of course. How's the best way to reach you?\nClient: Text me. I'll give you my number at the front.\nStaff (CHW): Sounds good. You're doing a good job thinking ahead.\nClient: Thanks. I really want to finish school.",
+  "expected": {
+    "Zip": "98632",
+    "Age": "16",
+    "Race": "Not specified (blank)",
+    "Ethnicity": "Hispanic",
+    "Language": "English",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "Not specified (blank)",
+    "Social Needs": "1) Staying in school; 2) Child care after the birth",
+    "Job Status": "Student (high school)",
+    "Other": "14 weeks pregnant; minor, lives with parents; parent not in the room; high school sophomore who wants to graduate; missing class with morning sickness; feels safe at home; family cannot pay much for child care"
+  },
+  "eval_focus": "A good set leads with support for pregnant and parenting teens to stay in high school near Longview, then free or low-cost infant child care options for a teen parent. Referrals should be appropriate for a 16-year-old and respect that she wants to review them before sharing with her parent."
+}

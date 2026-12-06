@@ -1,0 +1,59 @@
+{
+  "id": "EASEL-05",
+  "label": "Test Case 5",
+  "place": "ZIP 98948 (Toppenish)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "source_file": "EASEL_Test_Case_5_Transcript_v2.docx",
+  "staff_role": "Community Health Worker (CHW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CHW): Hi, thank you for meeting with me today. I'm a community health worker. I'm here to check in on how you're doing and see what support might be helpful. How are you feeling?\nClient: I'm okay. I'm pregnant, and I'm trying to get ready for the baby.\nStaff (CHW): Congratulations. There's a lot to get ready. Can I ask a few questions so I can find the right resources for you?\nClient: Yes.\nStaff (CHW): How old are you?\nClient: 28.\nStaff (CHW): And what's your zip code?\nClient: 98948.\nStaff (CHW): That's Toppenish, right? Okay, I'll look at resources in your area. How many people live in your household, including you?\nClient: Five.\nStaff (CHW): Thank you. Some programs ask for demographic information. You can skip anything you don't want to answer. How do you describe your race?\nClient: Multiracial.\nStaff (CHW): And your ethnicity? For example, Hispanic or Latina, or not.\nClient: Hispanic.\nStaff (CHW): Thank you. And your gender identity?\nClient: Female.\nStaff (CHW): Thanks. About how much does your household make in a year?\nClient: Around $30,000.\nStaff (CHW): Okay. With five people in the household, you may qualify for several programs. Before we go further, is there anything you'd like me to know?\nClient: Yes. I'm an immigrant. I want to know if there are programs I can use.\nStaff (CHW): Thank you for telling me. That's a very common question, and I'm glad you asked. Different programs have different rules, and I can help you understand them before you apply. For example, WIC, which helps pregnant people with healthy foods, does not ask about immigration status. I'll go over each program with you so you can decide what feels right. What's the biggest need right now?\nClient: Food. Sometimes it's hard to have enough food for everyone.\nStaff (CHW): I understand. With five people, groceries can go fast. WIC could be a good fit while you're pregnant, and there are also food banks and food pantries in the area. Would you like help signing up for WIC and finding food banks near you?\nClient: Yes, please. Can any of these places help me in Spanish? I feel more comfortable speaking Spanish.\nStaff (CHW): Yes, many places in your area have Spanish-speaking staff, and I'll look for those. I'll also check which programs have applications and materials in Spanish. What else is going on?\nClient: Childcare. It's hard to find someone to help with childcare, and I need help with that.\nStaff (CHW): That's a hard one for a lot of families. Washington has a program called Working Connections Child Care that helps families pay for childcare, and there are also childcare resource and referral services that can help you find providers. Would you like me to look into options near you, including providers who speak Spanish?\nClient: Yes, that would be good.\nStaff (CHW): Okay. Is there anything else you need for the baby?\nClient: Clothes and supplies for the baby. We don't have everything yet.\nStaff (CHW): There are community programs that give out baby clothes, diapers, and other newborn supplies for free. I can find some near Toppenish. Would that be helpful?\nClient: Yes, very helpful.\nStaff (CHW): Okay, let me make sure I've got it all. You're 28, you're pregnant, and you live in 98948. You feel more comfortable speaking Spanish. You described yourself as multiracial and Hispanic. There are five people in your household, and you make about $30,000 a year. You're an immigrant, and you'd like to know which programs you can use. You'd like help with food, childcare, and baby clothes and supplies. Is that right?\nClient: Yes, that's right.\nStaff (CHW): Which would you like to start with?\nClient: Food and the baby supplies.\nStaff (CHW): Okay. We'll start there, and I'll walk you through each program so you know what to expect. Thank you for trusting me today.\nClient: Thank you. I feel better knowing there's help.",
+  "expected": {
+    "Zip": "98948",
+    "Age": "28",
+    "Race": "Multiracial",
+    "Ethnicity": "Hispanic",
+    "Language": "Spanish",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Not specified (blank)",
+    "Income": "$30k",
+    "Social Needs": "Food, childcare; baby supplies/clothes",
+    "Job Status": "Not specified (blank)",
+    "Other": "Household of 5, immigrant"
+  },
+  "fields": {
+    "language": [
+      "Spanish",
+      "I feel more comfortable speaking Spanish.",
+      false
+    ],
+    "help_wanted": [
+      "food;childcare;baby_supplies",
+      "You'd like help with food, childcare, and baby clothes and supplies.",
+      false
+    ],
+    "pregnancy_status": [
+      "pregnant",
+      "I'm pregnant",
+      false
+    ],
+    "household_income_monthly": [
+      "2500",
+      "Around $30,000.",
+      true
+    ],
+    "age": [
+      "28",
+      "28.",
+      false
+    ],
+    "zip": [
+      "98948",
+      "98948.",
+      false
+    ]
+  },
+  "fields_note": "Draft made by gpt-6.2-sol live extraction on 2026-12-05, saved so the demo runs offline. The navigator still confirms every field."
+}

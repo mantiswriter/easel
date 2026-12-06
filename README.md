@@ -1,118 +1,122 @@
-# Washington Perinatal Benefits Navigator
+# Easel: Washington perinatal benefits and services navigator
 
-A 3-day women's health hackathon project (December 4 to 6, 2026). It helps **care navigators** (clinicians, social
-workers, community health workers) working with a pregnant or postpartum person in Washington State answer two
-questions: *what can this person get, now and later?* and *where should they go first?*
+Built in 3 days for the Women's Health Research Acceleration Challenge (December 4–6, 2026).
 
-1. A clinic visit is recorded. Claude drafts the intake form from the transcript, quoting the exact words behind
-   every answer (a quote that is not an exact substring of the transcript is thrown away).
-2. The navigator confirms or fixes each answer.
-3. A **deterministic rules engine** (plain Python, no AI) screens the person for **19 WA programs** (Apple Health,
-   WIC, Basic Food, Paid Leave, First Steps, Early Head Start and more) and says *eligible now*, *eligible later
-   (from a date)*, *likely fit*, *missing info*, *needs review* or *not eligible*, with the rule and the official
-   source behind each answer.
-4. A deterministic recommender picks the **top 3 nearby places** to go, from a checked database of **3,746 WA
-   services in all 39 counties**.
-5. The tool writes a dated **follow-up plan** for the navigator (ask the missing questions, file the paid leave
-   claim 30 days before the due date, add the baby to Apple Health, a 7-day "did they reach it?" call).
+**For** clinicians and social workers (care navigators) working with a pregnant or postpartum client in Washington
+State. **The bottleneck:** a client may qualify for a dozen programs (Apple Health, WIC, Basic Food, paid leave,
+home visiting, child care subsidy, housing help), each with its own rules, and resource directories list places
+near you without saying whether **this person** qualifies or which place fits what they asked for.
 
-**Every person in this repo is synthetic** (ids start with `SYN`, `AMB-`, `EDGE-`, `DEMO-` or `NEW-`). No real
-patient, transcript or interview note is stored here.
+**Easel** turns a visit transcript into a checked intake, an eligibility screen for 19 WA programs, the top 3
+nearby places for the needs the client asked for, and a dated follow-up plan.
 
-## For judges: where to look
+- **Live demo:** https://easel-wa.vercel.app (password-protected; ask the team). Its code is in `web/demo/`.
+- All data in this repo is **synthetic**. Never paste a real visit into the demo.
+
+## How it works
+
+```
+visit transcript ─► model drafts the intake, every answer quoted word for word from the transcript
+                 ─► navigator confirms or edits (estimated or sensitive answers must be ticked)
+                 ─► deterministic rules engine: 19 programs → eligible now / later / missing info / not eligible,
+                    each with rule ids and the official source it cites (no AI decides eligibility)
+                 ─► recommender: top 3 nearby places for the client's needs, in their order of priority
+                 ─► follow-up plan: dated navigator tasks and a plain-text message for the client
+```
+
+**Where AI is used:** only the intake draft. The model (Claude `claude-opus-5-5` or OpenAI `gpt-6.2-sol`; the live
+demo uses OpenAI) reads the transcript and returns each answer with its exact quote; a quote that isn't a word-for-word
+substring of the transcript is dropped and the field flagged. Eligibility, ranking and the follow-up plan are plain
+Python with no model call. The team built it with Claude Code; working rules are in [`CLAUDE.md`](CLAUDE.md) and repeatable workflows in [`.claude/skills/`](.claude/skills/).
+
+## Run it
+
+Stdlib Python 3.8+, no install.
+
+```bash
+python3 web/demo/server.py                            # demo at http://localhost:8765
+python3 -m unittest discover web/demo/tests           # demo tests
+python3 -m unittest discover -s data/services/tests   # services database tests
+python3 evals/site_recs/edge_cases/run.py             # 306 synthetic edge-case profiles, all 39 counties
+```
+
+Without an API key the demo runs on its saved sample extractions. For live extraction set `OPENAI_API_KEY` or
+`ANTHROPIC_API_KEY`. More (Codespaces, hosting): [`web/demo/README.md`](web/demo/README.md).
+
+## Example input and output
+
+**Input** (`web/demo/samples/DEMO-01.json`, synthetic): a prenatal visit in Tacoma (ZIP 98405) with a Spanish
+interpreter. The client is 24 weeks pregnant, uninsured, lives with a partner and a 3-year-old, household income
+about $4,000 a month, and asks for help with health coverage, food, child care and time off work.
+
+**Output:**
+- **Programs:** 7 eligible now (Apple Health pregnancy, Apple Health for Kids, WIC, Perinatal Support Washington,
+  WA Diaper Program, Working Connections Child Care, county housing coordinated entry), 3 later, 3 missing info,
+  6 not eligible. Each with the reason, e.g. "Income $4000 <= $5913 for 4 (unborn counted). Immigration status not
+  required.", and the rule's official source.
+- **Top 3 places:** Child Care Aware of Washington Family Center (child care), Sea Mar CHC Tacoma S. Cushman Ave.
+  (health coverage), Sea Mar CHC Tacoma (food).
+- **Follow-up:** "Call client: did they reach Child Care Aware…?" on 2026-12-12, and one question still to ask
+  (immigration status, which decides Basic Food and TANF).
+
+## Evaluation
+
+All cases are synthetic. Details and caveats: [`docs/results.md`](docs/results.md).
+
+| Test | Cases | Baseline | Result |
+|---|---|---|---|
+| Benchmark vs Unite Us (Kaiser's public directory), v7 | 26 visits, written by the team | Unite Us first result; a navigator picking from its top 8 | Core fit 8.22 /10 vs 6.40 as-is and 6.87 navigator-picked; asked needs covered 98% vs 52% / 83%. Unite Us wins on direct need match (88% vs 77%). |
+| Top 3 fits the client's priorities (DeepEval G-Eval, judge `gpt-5.4`, pass ≥ 0.6) | 25 (`web/demo/evals/cases/`) | Kaiser's directory searched by hand for the right needs | Easel mean 0.40, 5/25 pass; Kaiser 0.21, 1/25 |
+| Same, **held out** | 25 (`web/demo/evals/heldout/`) | Kaiser not run yet on this set | Easel mean 0.31, 4/25 pass. Intake matched the answer sheet in 23/25. |
+
+**Read these with care:** the first two sets were also used to improve Easel (each version re-scored the same
+cases), so they are not held out. The held-out set was written blind to Easel's code and data, sealed with sha256
+hashes before any run (`heldout/SEALS.txt`), and never tuned on. Easel scores lower there (0.31 vs 0.40), which is
+the honest number: many held-out needs (eviction legal help, dental care, debt, grief support) are outside what a
+perinatal services database covers well. One rater (a model) judged both tools; a blind
+human re-score is pending.
+
+### A failure case
+
+- **Input:** `SYN-EASEL-15`, Olympia. The client is 5 months pregnant, discloses intimate partner violence, and
+  needs safety, a confidential place to stay with a 4-year-old, and help getting a protection order.
+- **Output:** a utility voucher (counted as "housing"), an eviction defense line, and a prevention education
+  program. Judge score 0.10.
+- **Why:** the recommender's "housing" need covers rent and utility help as well as shelter, so a utility voucher
+  "covered" housing, and domestic violence shelters weren't ranked first for the safety need.
+- **How a user would notice:** the navigator sees the three places and the need each one covers before anything
+  is sent, and the "needs not covered" list. The fix is a separate DV-shelter need, not done yet.
+
+## Where to look
 
 | You want | Open |
 |---|---|
-| The submission write-up | [`docs/submission/writeup.pdf`](docs/submission/writeup.pdf) (source: `writeup.md` beside it) |
-| The pitch, users and what we built, in one page | [`docs/overview.md`](docs/overview.md) |
+| The submitted write-up | [`docs/submission/`](docs/submission/) |
+| The pitch, users and what we built | [`docs/overview.md`](docs/overview.md) |
 | Results and their caveats | [`docs/results.md`](docs/results.md) |
-| The demo, step by step with screenshots | [`web/demo/README.md`](web/demo/README.md), [`web/demo/screenshots/`](web/demo/screenshots/) |
-| How the pieces fit together | [`docs/architecture.md`](docs/architecture.md) |
 | Where every data source came from, and what we refused | [`docs/data-sources.md`](docs/data-sources.md), [`data/services/SOURCES.md`](data/services/SOURCES.md) |
 | The row-by-row data audit | [`data/services/AUDIT_SUMMARY.md`](data/services/AUDIT_SUMMARY.md) |
 | Why each decision was made | [`DECISIONS.md`](DECISIONS.md) |
 | What's unfinished | [`docs/status.md`](docs/status.md) |
-| How the team worked with Claude | [`docs/claude-work-summary.md`](docs/claude-work-summary.md), [`docs/working-with-claude.md`](docs/working-with-claude.md) |
-| Terms (FPL, MSS, NEMT, likely fit...) | [`docs/glossary.md`](docs/glossary.md) |
 
-## Run it (2 minutes)
+## Repo map
 
-Everything is standard-library Python 3.8 or newer. Nothing to install.
-
-```bash
-git clone https://github.com/mantiswriter/eligibility-navigator.git
-cd eligibility-navigator
-python3 web/demo/server.py          # then open http://localhost:8765 and pick DEMO-01
-```
-
-The demo runs offline on saved extractions of the bundled synthetic visits. Live extraction from a pasted
-transcript needs `pip install anthropic` and an Anthropic API key (see [`web/demo/README.md`](web/demo/README.md)).
-
-Tests and evaluations (all pass on `main` as of 2026-12-06):
-
-```bash
-python3 -m unittest discover -s data/services/tests       # services database and recommender (90 tests)
-python3 -m unittest discover web/demo/tests               # demo, end to end on every sample (23 tests)
-python3 evals/site_recs/edge_cases/run.py                 # 306 synthetic edge-case profiles, all 39 counties
-python3 -m unittest discover -s evals/transcript_tests/tests
-python3 -m unittest discover -s data/services/places/tests
-python3 -m unittest discover -s data/services/ratings/tests
-```
-
-## Headline results
-
-On 26 synthetic clinic visits, our top 3 against **Unite Us** (the directory behind Kaiser Permanente's public
-resource hub), benchmark version 7:
-
-| | Ours | Unite Us, first result | Unite Us, navigator-picked |
-|---|---|---|---|
-| Core fit per pick (out of 10) | **8.22** | 6.40 | 6.87 |
-| Needs the person asked for that the top 3 covers | **98%** | 52% | 83% |
-| Picks the person clearly can't use | **1%** | 41% | 3% |
-| Picks that directly match an asked need | 77% | 42% | **88%** |
-
-**Caveats, every time these are quoted:** Claude ran the searches and scored both tools from a label-shuffled
-sheet; a human blind re-score is still pending. The team wrote the cases and tuned the tool on them. Version 7 was
-scored on 2026-12-05, before the data audit (rounds 24 to 33) that brought the database to 3,746 checked rows; it
-has not been re-scored since. Details: [`docs/results.md`](docs/results.md) and
-[`evals/benchmark_unite_us/README.md`](evals/benchmark_unite_us/README.md).
-
-Also: 306 of 306 edge-case profiles pass ([`RESULTS.md`](evals/site_recs/edge_cases/RESULTS.md)), three persona
-runs of 100 ([`FINDINGS.md`](evals/persona_experiment/FINDINGS.md)), and 47 transcript extraction tests with
-expected answers ([`evals/transcript_tests/`](evals/transcript_tests/)).
-
-## Where the code is
-
-The day-1 plan split the work into four lanes (A extraction, B engine and API, C web, D data and evals). Lane D's
-prototype became the working end-to-end system, so the working code lives in `data/`, `evals/` and `web/demo/`.
-The `extraction/`, `engine/` and `api/` folders hold only a README describing the planned version.
-
-| Piece | Where |
+| Piece | Where it is |
 |---|---|
-| Rules engine (19 programs, deterministic, each rule cites a source id) | [`evals/persona_experiment/v3/engine_v3.py`](evals/persona_experiment/v3/engine_v3.py) |
-| Intake survey (needs-first, about grade 3 reading level) | [`survey_v3.json`](evals/persona_experiment/v3/survey_v3.json), readable as [`SURVEY_V3.md`](evals/persona_experiment/v3/SURVEY_V3.md); printable [`intake-form.pdf`](summaries/intake-form/intake-form.pdf) |
-| Program rule sources (WAC, HCA, DOH, DSHS, DCYF, eCFR...) | [`data/SOURCES.md`](data/SOURCES.md), [`data/VERIFICATION.md`](data/VERIFICATION.md), [`SOURCES_RUN3.md`](evals/persona_experiment/v3/SOURCES_RUN3.md) |
-| Services database (3,746 sites, 79 resource types, rebuildable) | [`data/services/`](data/services/README.md): `build.py`, `sources/`, `curated/`, `manual/`, built output in `out/` |
-| Top-3 recommender | [`data/services/recommend.py`](data/services/recommend.py) |
-| Demo app (transcript → intake → eligibility → top 3 → follow-up) | [`web/demo/`](web/demo/README.md) |
-| Benchmark against Unite Us | [`evals/benchmark_unite_us/`](evals/benchmark_unite_us/README.md) |
-| Edge cases, persona runs, transcript tests | [`evals/`](evals/README.md) |
-| Plain-language summaries and figures | [`summaries/`](summaries/README.md) |
-| Repeatable workflows (add a resource, rebuild, run evals, re-score) | [`.claude/skills/`](.claude/skills/) |
+| Demo web app (transcript → intake → eligibility → top 3 → follow-up) | `web/demo/` |
+| Rules engine, 19 programs | `evals/persona_experiment/v3/engine_v3.py` |
+| Intake survey (v3) | `evals/persona_experiment/v3/survey_v3.json`, contract in `docs/intake-fields.md` |
+| WA services database (3,746 sites, 79 resource types, all 39 counties; no 211 data) | `data/services/` |
+| Top 3 recommender | `data/services/recommend.py` |
+| Evals: Unite Us benchmark, persona runs, edge cases | `evals/` |
+| Demo evals: 25 cases, 25 held-out cases, DeepEval runner | `web/demo/evals/` |
+| Docs hub: overview, architecture, data sources, results, status | `docs/README.md` |
+| Decisions and why | `DECISIONS.md` |
 
-## Rules we held to
+`extraction/`, `engine/` and `api/` hold only READMEs: the planned production pieces. The working code is in the
+places above.
 
-- **No AI at decision time.** Claude only drafts the intake; a person confirms it; eligibility and ranking are code.
-- **Every data source is checked before it goes in:** official (from the publisher), current, publicly usable under
-  its terms, and saying what we claim. Rejected sources are listed with the reason. We use no WA 211 data (its terms
-  forbid reuse), no copied reviews, and Unite Us only for evaluation.
-- **Never guess a fact about a service.** Unknown stays blank, and blank never lowers a site's rank.
-- **Tribal programs only from the tribe's own public page.** No individual people as service rows.
+## Contributing
 
-The full working rules for the team and their Claude sessions are in [`CLAUDE.md`](CLAUDE.md).
-
-## Team
-
-Isaac led the build with Claude sessions. Meagan added Google place matching and live ratings and hand-checked the
-matches. Venkat owned the web demo: key-question nudges and the visit summary, then the Easel rework on branch
-`web/openai-extraction` (not merged yet). Contributions are credited in the submission write-up.
+Read [`CLAUDE.md`](CLAUDE.md) first (lanes, data rules, the hard "no" list). Branch as `<lane>/<short-task>`, keep
+PRs small, never push to `main`.

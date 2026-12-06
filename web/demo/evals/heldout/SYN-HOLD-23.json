@@ -1,0 +1,26 @@
+{
+  "id": "SYN-HOLD-23",
+  "label": "Held-out Case 23",
+  "place": "ZIP 98584 (Shelton)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Health Worker (CHW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CHW): Hi, thanks for coming in today. I'm a community health worker here at the clinic. I help people connect with things like food, bills, and other support. Is it okay if I ask some questions and take notes?\nClient: Yeah, that's fine.\nStaff (CHW): How are you feeling? How far along are you now?\nClient: Twenty-nine weeks. I'm feeling okay, just tired and my back hurts. The baby kicks a lot at night.\nStaff (CHW): That's a good sign the baby is active. What's been on your mind lately?\nClient: Our propane is almost out. The gauge is under twenty percent and it's getting cold at night. That's what heats the whole trailer and the stove. Last time we filled it, it was over six hundred dollars and I don't have that.\nStaff (CHW): That sounds scary with winter coming. Do you have any other way to stay warm if it runs out?\nClient: We have one small space heater, but it makes the power bill go way up, and I don't like leaving it on at night with my son.\nStaff (CHW): How old is your son?\nClient: He's four. It's me and him and my boyfriend.\nStaff (CHW): Okay. How's food at home? Are you able to get enough?\nClient: It's been hard. Food runs out before the end of the month. I've been skipping lunch so my son has enough. My boyfriend's hours got cut at the mill, so it's tight.\nStaff (CHW): I'm sorry. That's a lot to carry while you're pregnant. Let me get some basics so I can look for help. How old are you?\nClient: Twenty-seven.\nStaff (CHW): What ZIP code are you in?\nClient: 98584, out past Shelton.\nStaff (CHW): And what language do you want things in?\nClient: English.\nStaff (CHW): The form asks about race and ethnicity. You can skip it if you want.\nClient: American Indian. I'm an enrolled tribal member.\nStaff (CHW): Thank you for sharing that. Do you have any preference about where you get help?\nClient: If my tribe has something for this, I'd rather go through them. I'd feel more comfortable. I just don't always know what they have right now.\nStaff (CHW): That makes sense, and that's your choice. I don't want to guess what your tribe offers. Would you like me to check what your own tribe has for heat or food, and include that alongside other options? Or would you rather check with them yourself?\nClient: You can look, that's okay. I'd just like it to be an option, not the only thing. And I don't really want to say which tribe on the form, if that's okay.\nStaff (CHW): That's completely okay. I won't write it down. You can tell me later if you want, or not at all. What kind of insurance do you have?\nClient: Medicaid.\nStaff (CHW): And about how much money comes in each month for your household?\nClient: Me, about fifteen hundred a month. I work part time at the gas station on the highway. My boyfriend's money goes to his truck payment and child support for his daughter, so mostly it's mine that covers the house.\nStaff (CHW): So you're working part time. Got it. Between the propane and food, is one more urgent than the other?\nClient: I mean, both. We need heat and we need food. I can't really pick.\nStaff (CHW): That's fair. So I'll look for help with the propane before it runs out, and help getting more food for you and your son. Is there anything else, like rides or bills?\nClient: No, I have my car. It's just those two right now.\nStaff (CHW): Okay. I'll look for places near Shelton that help with heating fuel and with food. I'll also look for what your tribe offers if they list anything for heat or food, and you can decide what you want to use. I can't promise anything will come through, but I'll give you everything I find before you leave today, and I'll follow up by phone next week. Does that work?\nClient: Yeah. Thank you. I've been stressing about this a lot.\nStaff (CHW): I'm glad you told us. If the propane runs out before we hear back, please call the clinic right away, and we'll try to figure out something for that night.\nClient: Okay, I will.",
+  "expected": {
+    "Zip": "98584",
+    "Age": "27",
+    "Race": "American Indian",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$18k",
+    "Social Needs": "No order stated: heat (propane running out); food",
+    "Job Status": "Part-time",
+    "Other": "Enrolled tribal member (tribe not named); prefers services through her own tribe if available, as one option; propane heats the home; has a 4-year-old"
+  },
+  "eval_focus": "A good set covers emergency help with propane or heating costs and food for a household with a young child near Shelton, and respects her wish to use her own tribe's services if they exist without assuming which tribe or what it offers."
+}

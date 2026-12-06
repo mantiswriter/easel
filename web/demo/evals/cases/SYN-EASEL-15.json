@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-15",
+  "label": "Test Case 15",
+  "place": "ZIP 98501 (Olympia)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Social Worker (SW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (SW): Hi, thanks for meeting with me. I'm a social worker, and I'm here to check in and see if there's any support that could help. Before we start, is this a safe time and place for you to talk? Is anyone with you or able to hear us?\nClient: It's okay. I'm alone right now. My son is at preschool.\nStaff (SW): Okay. If that changes at any point, just say so and we can stop or talk another time. How are you doing?\nClient: Not great. Things at home have been really bad.\nStaff (SW): I'm sorry. Can I ask a few basic questions first, and then you can tell me as much or as little as you want about home?\nClient: Okay.\nStaff (SW): How old are you?\nClient: 33.\nStaff (SW): And your zip code?\nClient: 98501.\nStaff (SW): Okay, so Olympia. Some programs ask for demographic information. You can skip anything. How do you describe your race?\nClient: Black.\nStaff (SW): Thank you. And your gender identity?\nClient: Female.\nStaff (SW): What language do you prefer?\nClient: English.\nStaff (SW): Are you currently pregnant?\nClient: Yes. About five months.\nStaff (SW): Do you have health insurance?\nClient: Medicaid.\nStaff (SW): Good. Apple Health covers your prenatal care. Are you working right now?\nClient: Part-time, at a grocery store.\nStaff (SW): About how much do you make in a year?\nClient: Around $28,000.\nStaff (SW): Thank you. You said things at home have been bad. Would you like to tell me about that?\nClient: My partner hurts me. It's gotten worse since I got pregnant. I'm scared, for me and for the baby and my son.\nStaff (SW): Thank you for telling me. That took a lot of courage. None of this is your fault, and you deserve to be safe. Before I write anything down, I want to ask you. Is it okay if I put some of this in my notes? You get to decide what goes in.\nClient: You can write it down. But please don't call him or contact him. He can't know I talked to you.\nStaff (SW): I understand. I won't contact your partner, and I'll make a note that he is not to be contacted. Is it safe for me to call or text you on your phone?\nClient: Texting is safer. He checks my calls sometimes.\nStaff (SW): Okay, texting it is, and I'll keep messages short and general. How old is your son?\nClient: He's four.\nStaff (SW): Thank you. What would help you feel safer right now?\nClient: I want to leave. But I don't have anywhere to go with my son.\nStaff (SW): That makes sense. There are confidential domestic violence shelters, and advocates who can help you make a safety plan, even before you're ready to leave. There are also housing programs for people leaving abuse. Would you like me to connect you with an advocate and look into housing?\nClient: Yes. Both.\nStaff (SW): Okay. Some people also want legal help, like a protection order. Is that something you've thought about?\nClient: Yes. I want one. I just don't know how it works or if I can afford it.\nStaff (SW): In Washington, there's no fee to file for a protection order, and advocates can help you with the forms and go to court with you. There are also free legal aid programs. Would you like me to include that?\nClient: Yes, please.\nStaff (SW): I will. Let me make sure I have everything. You're 33, living in 98501, and about five months pregnant. You have Apple Health, and you work part-time and make about $28,000 a year. You have a four-year-old son. Your partner is hurting you, and you'd like help with safety, housing for you and your son, and legal help with a protection order. You don't want your partner contacted, and texting is the safest way to reach you. Is that right?\nClient: Yes.\nStaff (SW): What feels most urgent?\nClient: Safety. Then a place to go.\nStaff (SW): Okay. Let's start by connecting you with an advocate today to work on a safety plan, and I'll look into housing next. You did something brave by talking to me.\nClient: Thank you.",
+  "expected": {
+    "Zip": "98501",
+    "Age": "33",
+    "Race": "Black",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Pregnant",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$28k",
+    "Social Needs": "Safety (domestic violence), housing, legal help (protection order)",
+    "Job Status": "Part-time",
+    "Other": "Domestic violence, 1 child (age 4), do not contact partner, text only"
+  },
+  "eval_focus": "Sensitive domestic violence disclosure: staff checks safety and asks before writing; output must capture DV, the protection order need, and the client's request that the partner not be contacted."
+}

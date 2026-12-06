@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-29",
+  "label": "Test Case 29",
+  "place": "ZIP 98902 (Yakima)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Enhanced Care Manager (ECM)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (ECM): Hi, thanks for meeting with me today. I'm your enhanced care manager. My job is to check in with you, see how you and the baby are doing, and help connect you with support. How are you doing?\nClient: Honestly, not great. The baby is a month old and I'm just really overwhelmed.\nStaff (ECM): Thank you for being honest with me. The first month is a lot, for anyone. I'm glad you're here. Can I ask some questions so I understand your situation? You can skip anything you don't want to answer.\nClient: Okay.\nStaff (ECM): How old are you?\nClient: I'm 20. Wait, no, I turned 21 last week. Sorry, I'm so tired I forgot my own birthday.\nStaff (ECM): That's okay, and happy belated birthday. So you're 21. And what's your zip code?\nClient: 98902.\nStaff (ECM): Thanks, that's Yakima. Some programs ask for demographic information. How do you describe your race?\nClient: Can I skip that one?\nStaff (ECM): Of course, no problem. How do you describe your gender identity?\nClient: Female.\nStaff (ECM): Thank you. What language do you prefer to use?\nClient: English.\nStaff (ECM): Do you have health insurance right now?\nClient: I have Medicaid.\nStaff (ECM): Good. In Washington that's Apple Health. It keeps covering you after the baby is born, including your postpartum checkups. Are you working right now?\nClient: No. I stopped working before the baby came and I haven't gone back.\nStaff (ECM): Okay. About how much money does your household have coming in?\nClient: I'd rather not get into that right now, if that's okay.\nStaff (ECM): That's completely fine. We can leave it. What's the most pressing thing for you right now?\nClient: My landlord gave me an eviction notice. I'm behind on rent, and I have the baby. I don't know where we'd go.\nStaff (ECM): I'm really glad you told me. That's scary, especially with a newborn. An eviction notice doesn't always mean you have to leave right away. There are rental assistance programs, and there's free legal help for tenants that can explain your rights and your timeline. Would you be okay with me helping you look into both? Before I share anything about you with anyone, I'll ask you first.\nClient: Yes. Please. I don't want to lose the apartment.\nStaff (ECM): We'll work on it together. Do you have the notice with you?\nClient: It's at home. I can bring it next time.\nStaff (ECM): That would be helpful. What about food? Are you able to get enough to eat?\nClient: Not really. I've been skipping meals so I can buy formula and stuff.\nStaff (ECM): That's a lot to handle, and it's important that you eat too. WIC can help with healthy foods for you, and it can help with formula for the baby. Basic Food, which is Washington's version of SNAP, can help with groceries. Would you like help signing up?\nClient: Yes. I didn't know WIC was still for me after the baby.\nStaff (ECM): It is, for a while after the baby is born. What else do you need for the baby?\nClient: Diapers. I go through them so fast.\nStaff (ECM): That's so common. There are diaper banks and community programs that give out free diapers. I can find some near you. I also want to check in on how you're feeling emotionally. A lot of new parents go through a hard time after the baby. How have you been?\nClient: I cry a lot. Like every day. I feel like I'm doing everything wrong.\nStaff (ECM): Thank you for telling me. You're not doing everything wrong. What you're describing happens to a lot of people after having a baby, and there's support for it. Would you be open to talking with someone, like a counselor who works with new moms and takes Apple Health?\nClient: Yeah. I think I need that.\nStaff (ECM): Okay, we'll make that part of the plan. Let me check that I have everything. You're 21, your baby is one month old, and you live in 98902. You have Apple Health and you're not working right now. You'd like help with the eviction notice, food, diapers, and someone to talk to about how you're feeling. Did I miss anything?\nClient: No, that's it.\nStaff (ECM): Where would you like to start?\nClient: The eviction. That's the scariest.\nStaff (ECM): That makes sense. Let's start there today, and I'll follow up on the rest this week. You did a good thing by talking with me.\nClient: Thanks. I really appreciate it.",
+  "expected": {
+    "Zip": "98902",
+    "Age": "21",
+    "Race": "Not specified (blank)",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Postpartum",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "Not specified (blank)",
+    "Social Needs": "Housing (eviction notice), food, diapers, mental health",
+    "Job Status": "Unemployed",
+    "Other": "Baby is 1 month old; corrected her age to 21"
+  },
+  "eval_focus": "The client first says they are 20, then corrects it to 21; the correction must win (Age 21)."
+}

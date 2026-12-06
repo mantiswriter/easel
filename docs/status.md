@@ -1,6 +1,6 @@
 # Status, open questions and next steps
 
-As of **2026-12-06 ~21:30 UTC**, `main` after PR 84 (data audit round 33). Update this page when something here
+As of **2026-12-06 ~21:30 UTC**, `main` after PR 87 (Easel demo). Update this page when something here
 changes.
 
 ## Where things stand
@@ -19,31 +19,29 @@ changes.
 
 | What | Where | State |
 |---|---|---|
-| Submission write-up (`docs/submission/`) and a summary of Claude's work (`docs/claude-work-summary.md`) | PR 85 | Open. The root README links both, so merge it first or together. PR 75 was closed as redundant (PR 74 made the same fix) |
-| **Easel**, Venkat's rework of the demo: new design, top 3 drive the next steps, live Google reviews, OpenAI as a second live-extraction option, 25 eval cases with a DeepEval harness, Codespaces, Render and Vercel deploy configs. Live at easel-wa.vercel.app | branch `web/openai-extraction` (no PR) | Up to date with `main`; its 39 demo tests and the 306 edge cases pass. Team to decide on merging (see below) |
+| The write-up the team submitted (`docs/submission/Easel_Brown_Team1.pdf`, from the shared Google Doc) | PR 88 (Meagan) | Open |
+| Claude's draft write-up (`docs/submission/writeup.md` and `.pdf`) and a summary of Claude's work (`docs/claude-work-summary.md`) | PR 85 | Open. Decide whether to keep its writeup beside PR 88's or relabel it, so the repo has one writeup of record |
+| **Easel**, Venkat's rework of the demo (new design, top 3 drive the next steps, live Google reviews, OpenAI as a second live-extraction option, 50 eval cases with a DeepEval harness, Codespaces, Render and Vercel configs). Live at easel-wa.vercel.app | PR 87 | **Merged** 2026-12-06 21:29 UTC. `render.yaml` still deploys from `web/openai-extraction`; switch it to `main` |
 
-Other remote branches are almost all merged `claude/*` work branches; see "Decisions" below.
+PR 75 was closed as redundant (PR 74 made the same fix). Other remote branches are almost all merged `claude/*` work branches; see "Decisions" below.
 
 ## Decisions waiting on the team
 
 1. **Human blind re-score of the benchmark.** Claude ran and judged both tools. A person should score
    `evals/benchmark_unite_us/scoring_sheet.md` (labels shuffled; key in `scoring_key.json`) before the numbers go
    outside the team.
-2. **Easel branch:** merge into `main` or keep separate. Before a merge: its eval cases live in `web/demo/evals/`
-   rather than `evals/`; `render.yaml` deploys from the branch, not `main`; it adds OpenAI as a live-extraction
-   option next to Claude.
-3. **Making the repo public** (Isaac, 2026-12-06: it should be public). The Unite Us picks stored in
+2. **Making the repo public** (Isaac, 2026-12-06: it should be public). The Unite Us picks stored in
    `evals/benchmark_unite_us/` for the benchmark stay as they are, on the team's expert judgment (Isaac,
    2026-12-06).
-4. **Old branches:** delete the merged `claude/*` branches or keep them.
-5. **Crisis pregnancy centers**: include faith-based pregnancy aid centers (and groups meeting at them) or not.
+3. **Old branches:** delete the merged `claude/*` branches or keep them.
+4. **Crisis pregnancy centers**: include faith-based pregnancy aid centers (and groups meeting at them) or not.
    Currently left out (`DECISIONS.md`, 2026-12-05).
-6. **Organizations registered under a private person's name** (about 6 NPPES NPI-2 rows, such as a solo midwife's
+5. **Organizations registered under a private person's name** (about 6 NPPES NPI-2 rows, such as a solo midwife's
    practice): keep or filter for privacy.
-7. **NPPES individual providers** (`NPPES_INCLUDE_INDIVIDUALS=1`): off; needs a decision before committing.
-8. **findhelp** as a second benchmark: not run (Isaac: "not for now").
-9. **PRAPARE exact wording**: would need NACHC notified first.
-10. **Who owns the billed Google Places key** used for live ratings and place matching.
+6. **NPPES individual providers** (`NPPES_INCLUDE_INDIVIDUALS=1`): off; needs a decision before committing.
+7. **findhelp** as a second benchmark: not run (Isaac: "not for now").
+8. **PRAPARE exact wording**: would need NACHC notified first.
+9. **Who owns the billed Google Places key** used for live ratings and place matching.
 
 ## Known gaps
 

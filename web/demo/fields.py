@@ -49,6 +49,15 @@ FIELDS = {
         ("breast_pump", "Breast pump"),
         ("hygiene", "Showers, laundry or hygiene products"),
         ("diabetes", "Diabetes help or classes")]),
+    # Demo-only: the order of the client's own asked-for needs, most important first (codes from help_wanted, ";"-joined).
+    # The navigator asks this; it is never guessed. Used to order the top 3 and to make sure the #1 priority is covered.
+    "priority_needs": ("Most important to the client", "rank", None),
+    # Demo-only: a narrower kind of help the client named inside a broad help_wanted need. The broad need still
+    # decides coverage; this only lets the top 3 prefer a place that offers that exact thing (pipeline.SPECIFIC).
+    "specific_help": ("Specific help named", "many", [
+        ("prenatal_care", "A prenatal doctor, clinic or midwife"),
+        ("lactation", "Breastfeeding or pumping help"),
+        ("medical_rides", "Rides to medical appointments")]),
     "pregnancy_status": ("Pregnancy", "one", [("pregnant", "Pregnant now"), ("postpartum", "Had a baby in the last year"),
                                               ("pregnancy_ended_no_birth", "Pregnancy ended, no birth"),
                                               ("not_pregnant", "Not pregnant"), ("not_sure", "Not sure")]),
@@ -100,6 +109,7 @@ FIELDS = {
                            [("call", "Phone call"), ("text_or_online", "Text, email or online"), ("in_person", "In person")]),
     "safety": ("Safety needs", "many", [("confidential_address", "Confidential address"), ("women_only_staff", "Women staff")]),
 }
+EXTRA_QUESTIONS = {"priority_needs": "Of the things you asked for help with, which matters most to you right now? What comes next?"}
 SENSITIVE = {"community", "disability", "immigration_status", "risk_factors", "household_income_monthly", "housing_status"}
 
 
@@ -111,5 +121,6 @@ def catalog():
         for q in s.get("questions", []):
             if q.get("field"):
                 texts[q["field"]] = q.get("text", "")
+    texts.update(EXTRA_QUESTIONS)
     return [{"field": f, "label": lab, "kind": kind, "options": [{"value": v, "label": l} for v, l in (opts or [])],
              "question": texts.get(f, ""), "sensitive": f in SENSITIVE} for f, (lab, kind, opts) in FIELDS.items()]

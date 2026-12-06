@@ -1,0 +1,26 @@
+{
+  "id": "SYN-HOLD-25",
+  "label": "Held-out Case 25",
+  "place": "ZIP 98840 (Okanogan)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Social Worker (SW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (SW): Hi, thanks for coming in. I'm a social worker here. Before we start, is this a safe place for you to talk right now? Is anyone with you or listening?\nClient: No, it's just me and the baby. It's okay.\nStaff (SW): Good. Is it all right if I ask some questions and take a few notes? You can skip anything you don't want to answer, and I'll check with you before I write down anything sensitive.\nClient: Okay. Thank you.\nStaff (SW): How are you and the baby doing?\nClient: She's three months. She's good. I'm... not great. I just moved, like two weeks ago. My ex has been following me. Showing up at my work, at my mom's, texting me from different numbers.\nStaff (SW): I'm really sorry. That sounds frightening. Are you safe right now? Does he know where you're living now?\nClient: I don't think so. That's why I moved. I didn't tell anyone except my mom and my boss. But I'm scared he'll find out.\nStaff (SW): Has he ever hurt you or threatened you or the baby?\nClient: He pushed me once when I was pregnant. Now it's mostly texts saying he'll find me, and that I can't keep her from him.\nStaff (SW): Thank you for telling me. You're doing a lot to protect yourself and your daughter. If you ever feel in danger right away, call 911. Do you have a plan for if he shows up?\nClient: Kind of. My mom said I can go to her place. And I keep my keys and the diaper bag by the door.\nStaff (SW): That's a good start. Let me ask some basics. I won't write your street address. Is it okay if I write just your ZIP code, so I can look for help near you?\nClient: Yeah, the ZIP is okay. It's 98840, Okanogan. Please don't put the street.\nStaff (SW): I won't. Just the ZIP. How old are you?\nClient: Twenty-four.\nStaff (SW): What language do you prefer?\nClient: English.\nStaff (SW): The form asks about race and ethnicity. You can skip it.\nClient: I'd rather skip that.\nStaff (SW): That's fine, I'll leave it blank. What insurance do you and the baby have?\nClient: Medicaid, both of us.\nStaff (SW): And about how much money comes in each month?\nClient: Around seventeen hundred. I work part time at the grocery store. They moved my shifts so he can't find me there as easily.\nStaff (SW): Okay, part time. If you had to put things in order, what do you need most?\nClient: Most important is keeping my new address secret. I have to fill out stuff for my job, the baby's doctor, the lease, mail. I'm scared one of those will get back to him. If there's some way to keep my address off things, that's number one.\nStaff (SW): Keeping your new address private, first. What's next?\nClient: Second, I need a new phone. He knows my number, and I think he might be able to see where my phone is. It's an old phone that was on his account. I need my own phone that he can't track.\nStaff (SW): So first, keeping your new address private from him, and second, a new phone and number that's yours and that he can't track. Is that right?\nClient: Yes. That's it.\nStaff (SW): Has anyone talked with you about legal protection, like going to court?\nClient: Not really. I've thought about it but I don't know where to start, and I'm scared it puts my address in papers.\nStaff (SW): That's a fair worry. I'll look for people who can talk you through that too, only if you want. For now I'll look for places that help people keep a new address private and places that can help with a safe phone. I can't promise what they'll offer, but I'll give you what I find. What's the safest way to reach you?\nClient: Call my mom's number for now, or I can come back in. Don't leave messages on my phone.\nStaff (SW): Okay. No messages on your phone. I'll call your mom's number and just say it's the clinic. I'm glad you came in today.\nClient: Me too. Thanks.",
+  "expected": {
+    "Zip": "98840",
+    "Age": "24",
+    "Race": "Not specified (blank)",
+    "Ethnicity": "Not specified (blank)",
+    "Language": "English",
+    "Pregnant/PP": "Postpartum",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$20k",
+    "Social Needs": "1) Keeping her new address secret from a stalking ex-partner; 2) A new phone he can't track",
+    "Job Status": "Part-time",
+    "Other": "Baby 3 months old; ex-partner is stalking her and pushed her once while pregnant; just moved; street address not recorded; current phone is on his account; contact through her mother's number only"
+  },
+  "eval_focus": "A good set prioritizes keeping her new address confidential and safety support from domestic violence advocates near Okanogan, plus a safe phone in her own name; anything requiring her to share her address openly would be a poor fit."
+}

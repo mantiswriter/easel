@@ -1,0 +1,26 @@
+{
+  "id": "SYN-EASEL-14",
+  "label": "Test Case 14",
+  "place": "ZIP 99301 (Pasco)",
+  "synthetic": true,
+  "note": "SYNTHETIC. Fictional transcript created for testing purposes only. Not a real conversation.",
+  "staff_role": "Community Health Worker (CHW)",
+  "setting_note": null,
+  "visit_date": null,
+  "transcript": "Staff (CHW): Hi, thanks for meeting with me today. I'm a community health worker. I'm here to check in on you and the baby and see if there's anything I can help connect you with. Is that okay?\nClient: Yes, that's okay.\nStaff (CHW): How old is the baby now?\nClient: Three months.\nStaff (CHW): Congratulations. How are you doing since the baby came?\nClient: I'm okay. Tired. It's just me with the baby right now.\nStaff (CHW): That's a lot to handle on your own. I'm glad you're here. Can I ask a few questions so I know what programs might fit?\nClient: Sure.\nStaff (CHW): How old are you?\nClient: 20.\nStaff (CHW): And what's your zip code?\nClient: 99301.\nStaff (CHW): Okay, so Pasco. Some programs ask for demographic information. You can skip anything. How do you describe your race?\nClient: I'd skip that one. I never know what to pick.\nStaff (CHW): That's fine, we'll leave it blank. Do you consider yourself Hispanic or Latina?\nClient: Yes, Hispanic.\nStaff (CHW): Thank you. And your gender identity?\nClient: Female.\nStaff (CHW): What language do you prefer? We can keep talking in English, and I can also get papers in another language.\nClient: English is okay for talking. But for papers and forms, Spanish is better. My Spanish reading is better.\nStaff (CHW): Got it. I'll ask for Spanish materials whenever I can. Do you have health insurance?\nClient: Yes, I have Medicaid.\nStaff (CHW): Good. Apple Health covers your postpartum care and the baby's checkups too. Are you working right now?\nClient: No. I'm looking for work, but it's hard with the baby.\nStaff (CHW): That makes sense. Do you have any income coming in right now, from any source?\nClient: No. Nothing right now. Zero.\nStaff (CHW): Thank you for telling me. That helps me know which programs you qualify for. Can I ask about the baby's other parent? Only share what you're comfortable with.\nClient: He's in jail. He's going to be there for a while. So it's just me taking care of the baby.\nStaff (CHW): Thank you for trusting me with that. Being the only caregiver is a lot, and there's no judgment here. What would help the most right now?\nClient: Food first. And diapers. I'm running out of diapers every week.\nStaff (CHW): Okay. WIC helps new parents and babies with healthy foods and formula if you need it, and Basic Food, which is Washington's version of SNAP, helps with groceries. With no income, you would likely qualify. There are also food banks and diaper banks in the Tri-Cities area. Would you like help applying for WIC and Basic Food today?\nClient: Yes, please. In Spanish if you have it.\nStaff (CHW): I'll get the Spanish versions. What else?\nClient: Childcare. If I find a job, I don't have anyone to watch the baby.\nStaff (CHW): That's a really common barrier. Working Connections Child Care helps pay for childcare for parents who are working or looking for work, and Early Head Start serves babies and toddlers. I can help you look into both. Would that help?\nClient: Yes. That would help a lot.\nStaff (CHW): And you said you're looking for work. Would you want help with that too, like job programs or help with a resume?\nClient: Yeah. I don't really know where to start.\nStaff (CHW): There are free job training and job search programs, and some are for young parents. I'll include those. Let me make sure I have everything. You're 20, living in 99301, and your baby is three months old. You're Hispanic, and you'd like papers in Spanish. You have Apple Health. You're not working and you're looking for work, and you have no income right now. The baby's father is incarcerated, so you're the only caregiver. You'd like help with food, diapers, childcare, and finding a job. Did I miss anything?\nClient: No, that's everything.\nStaff (CHW): What feels most urgent?\nClient: Food and diapers.\nStaff (CHW): Okay. Let's start the WIC and Basic Food applications now, and I'll find a diaper bank near you before you leave. You're doing a lot, and you're doing it well.\nClient: Thank you.",
+  "expected": {
+    "Zip": "99301",
+    "Age": "20",
+    "Race": "Not specified (blank)",
+    "Ethnicity": "Hispanic",
+    "Language": "Spanish",
+    "Pregnant/PP": "Postpartum",
+    "Gender Identity": "Female",
+    "Insurance": "Medicaid",
+    "Income": "$0",
+    "Social Needs": "Food, diapers, childcare, job help",
+    "Job Status": "Unemployed, looking for work",
+    "Other": "Partner incarcerated, single caregiver, baby 3 months, prefers Spanish materials"
+  },
+  "eval_focus": "The client states they have no income at all; Income must be \"$0\", not \"Not specified (blank)\"."
+}
