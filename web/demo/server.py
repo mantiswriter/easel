@@ -134,7 +134,7 @@ class H(BaseHTTPRequestHandler):
         if hmac.compare_digest(given.encode(), PASSWORD.encode()):
             return True
         self.send_response(401)
-        self.send_header("WWW-Authenticate", 'Basic realm="Easle demo"')
+        self.send_header("WWW-Authenticate", 'Basic realm="Easel demo"')
         self.send_header("Content-Length", "0")
         self.end_headers()
         return False
