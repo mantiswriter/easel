@@ -322,6 +322,15 @@ class TestAuditOverrides(unittest.TestCase):
         self.assertIsNone(by["e"]["address"])
         self.assertEqual(rep["missing"], ["zz"])
 
+    def test_set_address_with_town(self):
+        from lib import audit
+        recs = [self.rec("a", city="Suquamish", zip="98392")]
+        audit.apply(recs, [{"id": "a", "action": "set_address", "into": "19950 Seventh Ave NE | Poulsbo | 98370",
+                            "reason": "own page", "checked_on": "2026-12-06"}])
+        r = recs[0]
+        self.assertEqual((r["address"], r["city"], r["zip"], r["lat"], r["lon"]),
+                         ("19950 Seventh Ave NE", "Poulsbo", "98370", None, None))
+
 
 class TestOrgEmail(unittest.TestCase):
     """Round 24: an optional org mailbox; a person's address is never stored."""

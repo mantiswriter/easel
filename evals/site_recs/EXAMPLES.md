@@ -34,7 +34,7 @@ Not covered by these 3: home repair safety (no site they qualify for in our data
 
 Clearly not eligible (sites hidden):
 
-- wic: Income $8440 > $5964 for 5. Rules: cfr-7-246-7, doh-wic-eligibility. 21 nearby sites hidden.
+- wic: Income $8440 > $5964 for 5. Rules: cfr-7-246-7, doh-wic-eligibility. 20 nearby sites hidden.
 - basic food: Income $8440 > $5500 for SNAP household of 4 (unborn not counted). Rules: wac-388-414-0001, dshs-eaz-basic-food-ce, dshs-hr1-impact-2025. 12 nearby sites hidden.
 - early head start: Income $8440 > 130% FPL $4190. Rules: dcyf-head-start. 12 nearby sites hidden.
 - working connections child care: Income $8440 > 60% SMI $7340 for family of 4. Rules: dcyf-wccc, dcyf-wccc-copay-2026.
@@ -51,8 +51,8 @@ Not covered by these 3: housing.
 
 Clearly not eligible (sites hidden):
 
-- wic: Income $6430 > $5088 for 4. Rules: cfr-7-246-7, doh-wic-eligibility. 4 nearby sites hidden.
 - housing coordinated entry: No housing crisis reported. Rules: commerce-coordinated-entry, wa-gov-housing. 3 nearby sites hidden.
+- wic: Income $6430 > $5088 for 4. Rules: cfr-7-246-7, doh-wic-eligibility. 3 nearby sites hidden.
 - diaper program: Distributors prioritize low-income families; income above 200% FPL. Rules: commerce-diaper-program.
 - liheap: Gross $6430 > $3415; net income might still qualify. Rules: commerce-liheap.
 
