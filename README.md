@@ -14,7 +14,7 @@ near you without saying whether **this person** qualifies or which place fits wh
 **Easel** turns a visit transcript into a checked intake, an eligibility screen for 19 WA programs, the top 3
 nearby places for the needs the client asked for, and a dated follow-up plan.
 
-- **Live demo:** https://easel-wa.vercel.app (password-protected; ask the team). Its code is in `web/demo/`.
+- **Live demo:** https://easel-wa.vercel.app (login in [`web/demo/README.md`](web/demo/README.md)). Its code is in `web/demo/`.
 - All data in this repo is **synthetic**. Never paste a real visit into the demo.
 
 ## How it works

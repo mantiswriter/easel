@@ -2,6 +2,10 @@
 
 **Synthetic data only.** Every transcript here is fictional. Never paste a real visit into this demo.
 
+**Live demo:** https://easel-wa.vercel.app
+- Username: anything can be typed
+- Password: `Easel@2026`
+
 ```
 python3 web/demo/server.py                # open http://localhost:8765
 python3 web/demo/server.py --follow-main  # same, and pull new data from origin/main every 10 minutes
