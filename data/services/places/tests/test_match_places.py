@@ -160,6 +160,30 @@ class MatchPlacesTest(unittest.TestCase):
         self.assertEqual((rows["s4"]["status"], rows["s4"]["review_note"]), ("confirmed", "open on weekends"))
         self.assertEqual(rows["s5"]["status"], "needs_review")   # "9" is not a choice: nothing saved
 
+    def test_redo_drops_only_the_chosen_answers(self):
+        mk = lambda sid, st, by: {"service_id": sid, "zip": "98118", "place_id": "P" if st == "confirmed" else "",  # noqa: E731
+                                  "name_score": "1", "distance_m": "", "shared_count": "", "status": st,
+                                  "matched_on": "2026-12-05", "reviewed_by": by, "review_note": ""}
+        sites = [{"id": f"s{i}", "name": f"Clinic {c}", "address": "1 Main St"} for i, c in enumerate("ABCD", 1)]
+
+        def run():
+            M.write_matches({"s1": mk("s1", "confirmed", "MB"), "s2": mk("s2", "rejected", "MB"),
+                             "s3": mk("s3", "confirmed", "IS"), "s4": mk("s4", "auto", "")})
+            saved = (M.load_services, M.SERVICES_JSON)
+            tmp = Path(tempfile.mkdtemp()) / "services.json"
+            tmp.write_text(M.json.dumps(sites))
+            M.load_services, M.SERVICES_JSON = (lambda *a: sites), tmp
+            import builtins
+            real_input, builtins.input = builtins.input, lambda *a: "2"
+            try:
+                M.main(["redo", "--by", "MB"])   # lists Clinic A (1) and Clinic B (2); only MB's answers
+                return M.read_matches()
+            finally:
+                builtins.input = real_input
+                M.load_services, M.SERVICES_JSON = saved
+        rows = self._with_tmp_out(run)
+        self.assertEqual(sorted(rows), ["s1", "s3", "s4"])
+
     def test_refresh_keeps_a_persons_answers(self):
         sites = [{"id": k} for k in ("a", "b", "c", "d")]
         rows = {"a": {"status": "confirmed"}, "b": {"status": "rejected"}, "c": {"status": "needs_review"}}

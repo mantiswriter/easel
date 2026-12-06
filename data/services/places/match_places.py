@@ -14,6 +14,7 @@ The key comes only from the GOOGLE_PLACES_API_KEY environment variable. Never co
     python3 data/services/places/match_places.py match --zips 98118
     python3 data/services/places/match_places.py review --by MB     # check weak matches by hand
     python3 data/services/places/match_places.py coverage           # live review counts, printed only
+    python3 data/services/places/match_places.py redo --by MB --find ichs   # undo answers, ask again
     python3 data/services/places/match_places.py prune              # drop rows for deleted service ids (no key)
     python3 -m unittest discover -s data/services/places/tests      # no network
 
@@ -311,21 +312,23 @@ def review(args) -> None:
     for r in todo:   # one question per Google place: rows sharing a listing are answered together
         groups.setdefault(r["place_id"], []).append(r)
     for i, (pid, grp) in enumerate(groups.items(), 1):
-        print(f"[{i}/{len(groups)}]")
         g = details(key, pid, "displayName,formattedAddress,googleMapsUri")
-        print(f"GOOGLE: {(g.get('displayName') or {}).get('text')} | {g.get('formattedAddress')}")
-        print(f"        {g.get('googleMapsUri')}")
+        print(f"=== [{i}/{len(groups)}] GOOGLE LISTING: {(g.get('displayName') or {}).get('text')}")
+        print(f"    {g.get('formattedAddress')}")
+        print(f"    {g.get('googleMapsUri')}")
+        many = len(grp) > 1
+        print("    Which of OUR programs are at this listing?" if many else "    Is OUR program at this listing?")
         for j, r in enumerate(grp, 1):
             s = svc.get(r["service_id"], {})
-            tag = f"{j}. " if len(grp) > 1 else ""
             why = f"  [{r['review_note']}]" if r["review_note"] else ""
-            print(f"OURS:   {tag}{s.get('name')} | {s.get('address')}, {s.get('city')} {s.get('zip')}"
-                  f"  (name score {r['name_score']}, {r['distance_m'] or '?'} m){why}")
+            print(f"      {f'{j})' if many else '-'} {s.get('name')} | {s.get('address')}, {s.get('city')} "
+                  f"{s.get('zip')}  (name score {r['name_score']}, {r['distance_m'] or '?'} m){why}")
         others = int(grp[0]["shared_count"] or 0) - len(grp)
         if others > 0:
-            print(f"        ({others} other row(s) on this listing already answered or outside these ZIPs)")
-        ask = "y = all same site, n = none, or list the numbers that are (e.g. 1 3)" if len(grp) > 1 else "y/n"
-        a = input(f"Same site? {ask}, s skip, q quit. Add a note after it if you like: ").strip()
+            print(f"    ({others} other program(s) on this listing were answered earlier or are outside these ZIPs)")
+        ask = ("y = all of them, n = none, or the numbers of the ones that are (e.g. 1 3)" if many
+               else "y = yes, n = no")
+        a = input(f"    {ask}; s skip, q quit. A note can follow: ").strip()
         word, _, note = a.partition(" ")
         word = word.lower()
         if word == "q":
@@ -411,10 +414,41 @@ def prune(args) -> None:
     summary(rows, args)
 
 
+def redo(args) -> None:
+    """Undo answers so they are asked again: the chosen rows are dropped, `match` looks them up again
+    and `review` asks them again. Nothing else changes."""
+    rows = read_matches()
+    svc = {s["id"]: s for s in json.loads(SERVICES_JSON.read_text(encoding="utf-8"))}
+    scope = {s["id"] for s in load_services(args.zips, args.radius_mi)}
+    find = (args.find or "").lower()
+    mine = sorted((r for r in rows.values() if r["status"] in REVIEWED and r["service_id"] in scope
+                   and (not args.by or r["reviewed_by"] == args.by)
+                   and find in (svc.get(r["service_id"], {}).get("name") or "").lower()),
+                  key=lambda r: (svc.get(r["service_id"], {}).get("name") or "").lower())
+    if not mine:
+        sys.exit("No answers found for that search.")
+    for j, r in enumerate(mine, 1):
+        s = svc.get(r["service_id"], {})
+        ans = "YES" if r["status"] == "confirmed" else "no "
+        print(f"{j:>4}) {ans}  {s.get('name')} | {s.get('address')}")
+    a = input("\nNumbers to ask again (e.g. 3 17 40), or Enter for none: ").replace(",", " ").split()
+    try:
+        picks = {int(x) for x in a}
+    except ValueError:
+        sys.exit("Only numbers, please. Nothing changed.")
+    if not picks <= set(range(1, len(mine) + 1)):
+        sys.exit("A number is not on the list. Nothing changed.")
+    for j in picks:
+        del rows[mine[j - 1]["service_id"]]
+    write_matches(rows)
+    print(f"{len(picks)} answers undone. Now run `match` (same --zips/--radius-mi) and then `review`.")
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name, fn in (("match", match), ("review", review), ("coverage", coverage), ("prune", prune)):
+    for name, fn in (("match", match), ("review", review), ("coverage", coverage), ("prune", prune),
+                     ("redo", redo)):
         p = sub.add_parser(name)
         p.add_argument("--zips", type=lambda v: tuple(v.split(",")), default=FOCUS_ZIPS)
         p.add_argument("--radius-mi", type=float, default=None,
@@ -422,8 +456,10 @@ def main(argv=None) -> None:
         p.set_defaults(fn=fn)
         if name == "match":
             p.add_argument("--refresh", action="store_true", help="re-match rows already in the table")
-        if name == "review":
-            p.add_argument("--by", help="reviewer initials, recorded on each decision")
+        if name in ("review", "redo"):
+            p.add_argument("--by", help="reviewer initials (review: recorded on each answer; redo: only theirs)")
+        if name == "redo":
+            p.add_argument("--find", help="only programs whose name contains this text")
     args = ap.parse_args(argv)
     args.fn(args)
 
