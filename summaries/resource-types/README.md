@@ -1,10 +1,10 @@
 # Resource types in the services database
 
-As of 2026-12-06, counted from `data/services/out/services.json` on `main` (commit 36e5d75, after resource round 23, PR 69). Regenerate with `python3 summaries/resource-types/make_list.py`.
+As of 2026-12-06, counted from `data/services/out/services.json` on `main` (commit a0c313b, after data audit round 33, PR 84). Regenerate with `python3 summaries/resource-types/make_list.py`.
 
-The database holds **3,800 services**, each tagged with one or more of **79 resource types** in 10 groups. 59 of them are statewide services, mostly phone or online.
+The database holds **3,746 services**, each tagged with one or more of **79 resource types** in 10 groups. 59 of them are statewide services, mostly phone or online.
 
-Each type below has its code (as in `data/services/lib/taxonomy.py`), what it means, how many services carry it, how many of those are statewide, and how many have a site within 10 miles of the center of each focus ZIP: 98118 Rainier Valley (567 services in all), 98003 Federal Way (338) and 98948 Toppenish (62). Statewide services are not counted in the ZIP columns but serve all three. A service can have several types, so the counts add up to more than the total.
+Each type below has its code (as in `data/services/lib/taxonomy.py`), what it means, how many services carry it, how many of those are statewide, and how many have a site within 10 miles of the center of each focus ZIP: 98118 Rainier Valley (567 services in all), 98003 Federal Way (337) and 98948 Toppenish (62). Statewide services are not counted in the ZIP columns but serve all three. A service can have several types, so the counts add up to more than the total.
 
 Distances are straight-line from the ZIP's center to the site (or to its ZIP or city center when the site has no exact location), so a count near the 10-mile edge is approximate.
 
@@ -28,16 +28,16 @@ Distances are straight-line from the ZIP's center to the site (or to its ZIP or 
 
 | Type | Code | What it means | Services | Statewide | 98118 | 98003 | 98948 |
 |---|---|---|---:|---:|---:|---:|---:|
-| Primary care | `primary_care` | Primary medical care | 557 | 0 | 87 | 36 | 6 |
+| Primary care | `primary_care` | Primary medical care | 514 | 0 | 84 | 36 | 5 |
 | Community health center | `health_center` | Federally funded community health center (FQHC or look-alike) | 443 | 0 | 87 | 36 | 6 |
-| Prenatal care | `prenatal_care` | Prenatal care | 207 | 0 | 32 | 20 | 2 |
-| Midwife | `midwife` | Midwifery care | 129 | 0 | 23 | 13 | 0 |
+| Prenatal care | `prenatal_care` | Prenatal care | 175 | 0 | 31 | 19 | 2 |
+| Midwife | `midwife` | Midwifery care | 126 | 0 | 23 | 12 | 0 |
 | Family planning | `family_planning` | Birth control and reproductive health care | 102 | 2 | 12 | 12 | 1 |
+| Dental care | `dental_care` | Dental care, including Apple Health dental for young children (ABCD) | 92 | 0 | 13 | 10 | 3 |
 | Pregnancy testing | `pregnancy_testing` | Pregnancy testing | 89 | 0 | 8 | 6 | 1 |
 | Lactation | `lactation` | Lactation / breastfeeding support | 84 | 0 | 6 | 8 | 3 |
-| Birth center | `birth_center` | Licensed birth center | 69 | 0 | 5 | 1 | 0 |
 | Doula | `doula` | Doula support | 63 | 0 | 18 | 11 | 0 |
-| Dental care | `dental_care` | Dental care, including Apple Health dental for young children (ABCD) | 60 | 0 | 10 | 10 | 2 |
+| Birth center | `birth_center` | Licensed birth center | 44 | 0 | 5 | 1 | 0 |
 | Breast pump | `breast_pump` | Breast pump coverage or loans | 25 | 2 | 3 | 3 | 0 |
 | Immunization | `immunization` | Vaccines for children and adults | 25 | 1 | 4 | 9 | 1 |
 | Medication help | `medication_help` | Prescription drug discounts or help paying for medicines | 18 | 3 | 2 | 3 | 1 |
@@ -49,12 +49,12 @@ Distances are straight-line from the ZIP's center to the site (or to its ZIP or 
 
 | Type | Code | What it means | Services | Statewide | 98118 | 98003 | 98948 |
 |---|---|---|---:|---:|---:|---:|---:|
-| Program for pregnant or postpartum people | `pregnant_postpartum_program` | Program for pregnant/postpartum people | 249 | 0 | 25 | 29 | 3 |
+| Program for pregnant or postpartum people | `pregnant_postpartum_program` | Program for pregnant/postpartum people | 247 | 0 | 25 | 29 | 3 |
 | Peer support | `peer_support` | Peer support / warm line | 94 | 19 | 6 | 4 | 0 |
-| Substance use treatment | `substance_use_treatment` | Substance use treatment | 87 | 0 | 6 | 9 | 2 |
+| Substance use treatment | `substance_use_treatment` | Substance use treatment | 86 | 0 | 6 | 9 | 2 |
 | Naloxone (Narcan) | `naloxone` | Free naloxone (Narcan) to reverse an opioid overdose, from the DOH Naloxone Finder; offered only when substance use is mentioned | 57 | 0 | 37 | 14 | 4 |
 | Perinatal mental health | `perinatal_mental_health` | Perinatal mood and anxiety support | 28 | 9 | 1 | 0 | 0 |
-| Mental health | `mental_health` | Mental health treatment | 15 | 0 | 9 | 1 | 1 |
+| Mental health | `mental_health` | Mental health treatment | 24 | 0 | 9 | 1 | 1 |
 | Parent-Child Assistance Program (PCAP) | `pcap` | Parent-Child Assistance Program: case management for parents who used alcohol or drugs in pregnancy | 15 | 0 | 1 | 1 | 0 |
 | Recovery support | `recovery_support` | Recovery mutual aid helplines and meeting finders (AA, NA, SMART Recovery), offered only when substance use is mentioned | 12 | 1 | 2 | 0 | 0 |
 | Pregnancy loss support | `pregnancy_loss_support` | Support after miscarriage, stillbirth or infant death | 4 | 3 | 0 | 0 | 0 |
@@ -66,7 +66,7 @@ Distances are straight-line from the ZIP's center to the site (or to its ZIP or 
 | Type | Code | What it means | Services | Statewide | 98118 | 98003 | 98948 |
 |---|---|---|---:|---:|---:|---:|---:|
 | Food bank | `food_bank` | Food bank or food pantry | 212 | 0 | 34 | 6 | 6 |
-| WIC clinic | `wic_clinic` | WIC clinic | 207 | 0 | 22 | 16 | 4 |
+| WIC clinic | `wic_clinic` | WIC clinic | 198 | 0 | 22 | 16 | 4 |
 | Meal program | `meal_program` | Free hot meals | 39 | 0 | 15 | 3 | 1 |
 | Community fridge | `community_fridge` | Free community fridge, take what you need | 9 | 0 | 5 | 0 | 0 |
 | Food benefit | `food_benefit` | Extra food money on top of Basic Food/SNAP (e.g. SNAP Produce Match) | 1 | 1 | 0 | 0 | 0 |
@@ -86,11 +86,11 @@ Distances are straight-line from the ZIP's center to the site (or to its ZIP or 
 
 | Type | Code | What it means | Services | Statewide | 98118 | 98003 | 98948 |
 |---|---|---|---:|---:|---:|---:|---:|
-| ECEAP state preschool | `eceap` | ECEAP state preschool (ages 3-4) | 469 | 0 | 47 | 61 | 6 |
+| ECEAP state preschool | `eceap` | ECEAP state preschool (ages 3-4) | 468 | 0 | 47 | 61 | 6 |
 | Head Start | `head_start` | Head Start preschool | 174 | 0 | 21 | 18 | 2 |
 | Early Head Start | `early_head_start` | Early Head Start (pregnancy to age 3) | 106 | 0 | 11 | 4 | 3 |
 | Migrant and Seasonal Head Start | `migrant_seasonal_head_start` | Migrant and Seasonal Head Start | 30 | 0 | 0 | 0 | 4 |
-| Tribal Head Start (AI/AN) | `aian_head_start` | American Indian and Alaska Native Head Start | 27 | 0 | 0 | 2 | 1 |
+| Tribal Head Start (AI/AN) | `aian_head_start` | American Indian and Alaska Native Head Start | 22 | 0 | 0 | 2 | 1 |
 | Child care referral line | `child_care_referral` | Child care referral line (helps find care and check subsidy eligibility) | 1 | 1 | 0 | 0 | 0 |
 | Child care subsidy help | `child_care_subsidy` | Help applying for the state child care subsidy (Working Connections) | 1 | 1 | 0 | 0 | 0 |
 
@@ -98,8 +98,8 @@ Distances are straight-line from the ZIP's center to the site (or to its ZIP or 
 
 | Type | Code | What it means | Services | Statewide | 98118 | 98003 | 98948 |
 |---|---|---|---:|---:|---:|---:|---:|
-| Resource navigation | `resource_navigation` | Helps people find and apply for programs | 327 | 2 | 41 | 31 | 4 |
-| Parenting support | `parenting_support` | Parenting help line or classes | 316 | 3 | 73 | 28 | 4 |
+| Resource navigation | `resource_navigation` | Helps people find and apply for programs | 326 | 2 | 41 | 31 | 4 |
+| Parenting support | `parenting_support` | Parenting help line or classes | 315 | 3 | 73 | 28 | 4 |
 | Disability services | `disability_services` | Disability services: independent living centers, Parent to Parent, Deaf and Blind services, DDA intake, disability advocacy | 103 | 9 | 7 | 6 | 3 |
 | Social connection | `social_connection` | Groups, meetups and friendly contact for people who feel lonely or isolated (parent groups, peer friendship) | 96 | 9 | 36 | 7 | 0 |
 | Caregiver support | `caregiver_support` | Support for unpaid family caregivers: respite, training, counseling, kinship caregiver help | 37 | 0 | 2 | 1 | 0 |
@@ -109,7 +109,7 @@ Distances are straight-line from the ZIP's center to the site (or to its ZIP or 
 
 | Type | Code | What it means | Services | Statewide | 98118 | 98003 | 98948 |
 |---|---|---|---:|---:|---:|---:|---:|
-| Housing entry point | `coordinated_entry` | Housing coordinated entry access point | 96 | 0 | 7 | 9 | 1 |
+| Housing entry point | `coordinated_entry` | Housing coordinated entry access point | 90 | 0 | 7 | 9 | 1 |
 | Energy assistance | `energy_assistance` | Help paying heating and electric bills (LIHEAP, SHEAP, utility discounts) | 34 | 0 | 3 | 3 | 1 |
 | Weatherization | `weatherization` | Free weatherization: insulation, heating repair or replacement, energy upgrades | 24 | 0 | 2 | 2 | 1 |
 | Rent or utility help | `rent_utility_help` | Emergency rent or utility help | 22 | 0 | 7 | 3 | 1 |
@@ -123,7 +123,7 @@ Distances are straight-line from the ZIP's center to the site (or to its ZIP or 
 
 | Type | Code | What it means | Services | Statewide | 98118 | 98003 | 98948 |
 |---|---|---|---:|---:|---:|---:|---:|
-| Domestic violence | `domestic_violence` | Domestic violence advocacy, helpline or shelter (location kept confidential) | 72 | 0 | 19 | 7 | 1 |
+| Domestic violence | `domestic_violence` | Domestic violence advocacy, helpline or shelter (location kept confidential) | 73 | 0 | 20 | 7 | 1 |
 | ID documents | `id_documents` | Help getting a state ID card or other identity documents | 47 | 3 | 3 | 3 | 0 |
 | Sexual assault | `sexual_assault` | Sexual assault advocacy and support | 45 | 0 | 9 | 1 | 2 |
 | Legal aid | `legal_aid` | Free or low-cost civil legal help | 35 | 4 | 8 | 4 | 1 |

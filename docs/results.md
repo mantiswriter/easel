@@ -4,8 +4,9 @@ All numbers come from synthetic data. Source files are linked; quote from them, 
 
 ## 1. Benchmark: our top 3 vs. Unite Us (26 synthetic clinic visits)
 
-**Latest is v7 (after PR 23).** Round 4 (PR 25, 4 new resources) merged after it and has not been re-scored yet
-(a v8 would; use the `rescore-unite-us-benchmark` skill).
+**Latest is v7 (after PR 23, 2026-12-05).** Later resource rounds and the data audit (rounds 24 to 33, ending at
+3,746 checked rows) merged after it and have not been re-scored yet (a v8 would; use the
+`rescore-unite-us-benchmark` skill).
 
 Full write-up: [`evals/benchmark_unite_us/README.md`](../evals/benchmark_unite_us/README.md).
 
@@ -71,11 +72,12 @@ Full write-up: [`evals/persona_experiment/FINDINGS.md`](../evals/persona_experim
 
 - Run 3 personas ([`evals/site_recs/README.md`](../evals/site_recs/README.md)): 98 of 100 get 3 sites; asked needs met
   directly 87%, met at all 94%; 130 exclusions, each with rule ids.
-- **100 edge-case profiles** ([`evals/site_recs/edge_cases/RESULTS.md`](../evals/site_recs/edge_cases/RESULTS.md)), at
+- **306 edge-case profiles** ([`evals/site_recs/edge_cases/RESULTS.md`](../evals/site_recs/edge_cases/RESULTS.md)), at
   least one in each of the 39 counties; EDGE-51 to 100 (PR 25) spread closer to real users (King-heavy, 16
-  languages, many immigration and housing situations): **100 pass, 0 fail, 12 known gaps, 15 warnings** (re-run
-  2026-12-05 on main at PR 25). Most known gaps are languages no checked source lists staff for (e.g. Marshallese,
+  languages, many immigration and housing situations), and later profiles cover the optional questions and each resource round:
+  **306 pass, 0 fail, 12 known gaps, 17 warnings** (re-run 2026-12-06 on main after PR 84). Most known gaps are languages no checked source lists staff for (e.g. Marshallese,
   Mam, Mixteco).
 
-## 4. Tests (2026-12-05, main at PR 25)
-- `data/services/tests`: 55 tests OK. `web/demo/tests`: 4 tests OK (all 27 samples end to end).
+## 4. Tests (2026-12-06, main after PR 84)
+- `data/services/tests`: 90 tests OK. `web/demo/tests`: 23 tests OK (all 27 samples end to end).
+- `evals/transcript_tests/tests`, `data/services/places/tests`, `data/services/ratings/tests`: OK.

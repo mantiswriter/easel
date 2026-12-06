@@ -1,6 +1,6 @@
 # Architecture
 
-## Planned (from day 1) vs. built (end of day 2)
+## Planned (from day 1) vs. built (end of day 3)
 
 The original plan (README) was: program docs → LLM extraction to rule JSON → quote check → human review → rules
 store → deterministic engine → `POST /eligibility` → web UI. Lanes A (extraction), B (engine/API) and C (web) have
@@ -73,7 +73,7 @@ open sources ──► data/services/build.py ──► data/services/out/servic
 
 ### Evals (`evals/`)
 - `persona_experiment/`: runs 1–3, 100 synthetic personas each, seeded. Findings in `FINDINGS.md`.
-- `site_recs/`: top 3 for the run 3 personas; `edge_cases/` has 100 profiles covering all 39 counties with checks.
+- `site_recs/`: top 3 for the run 3 personas; `edge_cases/` has 306 profiles covering all 39 counties with checks.
 - `benchmark_unite_us/`: 26 synthetic visits, our top 3 vs. Unite Us, versions v1–v7.
 
 ## Shared contracts

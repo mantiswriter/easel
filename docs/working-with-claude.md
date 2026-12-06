@@ -21,7 +21,7 @@ up as `/data-check`, `/add-service-resource`, `/rebuild-services-db`, `/run-eval
 - "Run the demo and walk me through DEMO-01."
 - "Use /data-check on https://example.org/program-page and tell me if it passes."
 - "Add <organization> to the services database using /add-service-resource."
-- "Round 4 (PR 25) merged after v7: re-score the benchmark as v8 with /rescore-unite-us-benchmark."
+- "The data audit merged after v7: re-score the benchmark as v8 with /rescore-unite-us-benchmark."
 - "Port engine_v3.py into /engine behind POST /eligibility per docs/api.md." (Lane B)
 
 ## Habits that keep four Claude sessions from colliding

@@ -1,33 +1,33 @@
 {
 "rows": [
 {
-"need": "Child care",
-"code": "childcare",
-"services": 1998,
-"statewide": 1,
-"gap_n": 1,
-"gap_counties": "Garfield"
-},
-{
 "need": "Pregnancy and parenting support",
 "code": "pregnancy_and_parenting_support",
-"services": 812,
-"statewide": 27,
+"services": 829,
+"statewide": 40,
 "gap_n": 1,
 "gap_counties": "Lincoln"
 },
 {
 "need": "Health coverage help",
 "code": "health_coverage",
-"services": 755,
-"statewide": 16,
+"services": 769,
+"statewide": 17,
 "gap_n": 0,
 "gap_counties": "none"
 },
 {
+"need": "Child care",
+"code": "childcare",
+"services": 695,
+"statewide": 3,
+"gap_n": 1,
+"gap_counties": "Garfield"
+},
+{
 "need": "Child health",
 "code": "child_health",
-"services": 592,
+"services": 594,
 "statewide": 36,
 "gap_n": 0,
 "gap_counties": "none"
@@ -35,23 +35,31 @@
 {
 "need": "Food",
 "code": "food",
-"services": 366,
-"statewide": 6,
+"services": 506,
+"statewide": 7,
 "gap_n": 0,
 "gap_counties": "none"
 },
 {
 "need": "Baby supplies",
 "code": "baby_supplies",
-"services": 256,
-"statewide": 4,
+"services": 260,
+"statewide": 5,
 "gap_n": 0,
 "gap_counties": "none"
 },
 {
+"need": "substance_use_support",
+"code": "substance_use_support",
+"services": 170,
+"statewide": 3,
+"gap_n": 9,
+"gap_counties": "9 counties"
+},
+{
 "need": "School and training",
 "code": "education",
-"services": 162,
+"services": 168,
 "statewide": 0,
 "gap_n": 7,
 "gap_counties": "Adams, Columbia, Douglas, Garfield, Lincoln, Skamania, Whitman"
@@ -59,55 +67,71 @@
 {
 "need": "Jobs",
 "code": "employment",
-"services": 129,
+"services": 135,
 "statewide": 1,
 "gap_n": 7,
 "gap_counties": "Adams, Columbia, Douglas, Garfield, Lincoln, Skamania, Whitman"
 },
 {
-"need": "Safety (DV, sexual assault)",
-"code": "safety",
-"services": 117,
-"statewide": 7,
+"need": "Housing",
+"code": "housing",
+"services": 119,
+"statewide": 4,
 "gap_n": 0,
 "gap_counties": "none"
 },
 {
-"need": "Housing",
-"code": "housing",
-"services": 114,
-"statewide": 4,
+"need": "Safety (DV, sexual assault)",
+"code": "safety",
+"services": 118,
+"statewide": 7,
 "gap_n": 0,
 "gap_counties": "none"
 },
 {
 "need": "Disability support",
 "code": "disability_support",
-"services": 101,
+"services": 103,
 "statewide": 8,
 "gap_n": 0,
 "gap_counties": "none"
 },
 {
-"need": "Emotional support",
-"code": "emotional_support",
-"services": 82,
-"statewide": 6,
-"gap_n": 1,
-"gap_counties": "Lincoln"
+"need": "Family planning",
+"code": "family_planning",
+"services": 102,
+"statewide": 2,
+"gap_n": 11,
+"gap_counties": "11 counties"
 },
 {
 "need": "Social connection",
 "code": "social_connection",
-"services": 80,
+"services": 95,
+"statewide": 8,
+"gap_n": 23,
+"gap_counties": "23 counties"
+},
+{
+"need": "Emotional support",
+"code": "emotional_support",
+"services": 94,
+"statewide": 18,
+"gap_n": 1,
+"gap_counties": "Lincoln"
+},
+{
+"need": "Dental care",
+"code": "dental",
+"services": 91,
 "statewide": 0,
-"gap_n": 24,
-"gap_counties": "24 counties"
+"gap_n": 18,
+"gap_counties": "18 counties"
 },
 {
 "need": "Transportation",
 "code": "transportation",
-"services": 70,
+"services": 77,
 "statewide": 2,
 "gap_n": 0,
 "gap_counties": "none"
@@ -115,39 +139,39 @@
 {
 "need": "Money (cash help)",
 "code": "money",
-"services": 62,
+"services": 73,
 "statewide": 7,
 "gap_n": 8,
 "gap_counties": "Adams, Columbia, Douglas, Franklin, Garfield, Lincoln, San Juan, Wahkiakum"
 },
 {
-"need": "Family planning",
-"code": "family_planning",
-"services": 51,
-"statewide": 0,
-"gap_n": 12,
-"gap_counties": "12 counties"
-},
-{
-"need": "Home repair and safety",
-"code": "home_repair_safety",
-"services": 46,
-"statewide": 0,
-"gap_n": 0,
-"gap_counties": "none"
-},
-{
 "need": "Utilities",
 "code": "utilities",
-"services": 37,
+"services": 52,
 "statewide": 4,
 "gap_n": 2,
 "gap_counties": "Klickitat, Skamania"
 },
 {
+"need": "Home repair and safety",
+"code": "home_repair_safety",
+"services": 47,
+"statewide": 0,
+"gap_n": 0,
+"gap_counties": "none"
+},
+{
+"need": "Getting an ID",
+"code": "id_documents",
+"services": 47,
+"statewide": 3,
+"gap_n": 11,
+"gap_counties": "11 counties"
+},
+{
 "need": "Caregiver support",
 "code": "caregiver_support",
-"services": 36,
+"services": 37,
 "statewide": 0,
 "gap_n": 0,
 "gap_counties": "none"
@@ -155,72 +179,104 @@
 {
 "need": "Legal help",
 "code": "legal_help",
-"services": 33,
+"services": 36,
 "statewide": 7,
 "gap_n": 0,
 "gap_counties": "none"
 },
 {
+"need": "Hygiene (showers, laundry)",
+"code": "hygiene",
+"services": 26,
+"statewide": 0,
+"gap_n": 30,
+"gap_counties": "30 counties"
+},
+{
+"need": "Breast pump",
+"code": "breast_pump",
+"services": 25,
+"statewide": 2,
+"gap_n": 30,
+"gap_counties": "30 counties"
+},
+{
+"need": "Vaccines",
+"code": "immunizations",
+"services": 23,
+"statewide": 1,
+"gap_n": 32,
+"gap_counties": "32 counties"
+},
+{
+"need": "Paying for prescriptions",
+"code": "medications",
+"services": 17,
+"statewide": 3,
+"gap_n": 33,
+"gap_counties": "33 counties"
+},
+{
+"need": "Clothing and household",
+"code": "clothing_household",
+"services": 16,
+"statewide": 0,
+"gap_n": 31,
+"gap_counties": "31 counties"
+},
+{
 "need": "Pet care",
 "code": "pet_care",
-"services": 11,
+"services": 15,
 "statewide": 0,
 "gap_n": 27,
 "gap_counties": "27 counties"
 },
 {
-"need": "Clothing and household",
-"code": "clothing_household",
-"services": 8,
-"statewide": 0,
-"gap_n": 34,
-"gap_counties": "34 counties"
+"need": "Child support",
+"code": "child_support",
+"services": 15,
+"statewide": 1,
+"gap_n": 28,
+"gap_counties": "28 counties"
 },
 {
 "need": "Money strain",
 "code": "financial_strain",
-"services": 4,
+"services": 8,
 "statewide": 3,
-"gap_n": 38,
-"gap_counties": "38 counties"
-},
-{
-"need": "Phone and internet",
-"code": "phone_internet",
-"services": 2,
-"statewide": 2,
-"gap_n": 39,
-"gap_counties": "statewide lines only"
-},
-{
-"need": "Paying for prescriptions",
-"code": "medications",
-"services": 2,
-"statewide": 2,
-"gap_n": 39,
-"gap_counties": "statewide lines only"
-},
-{
-"need": "Dental care",
-"code": "dental",
-"services": 2,
-"statewide": 0,
 "gap_n": 36,
 "gap_counties": "36 counties"
 },
 {
-"need": "Getting an ID",
-"code": "id_documents",
-"services": 2,
+"need": "Car seat",
+"code": "car_seat",
+"services": 8,
 "statewide": 2,
-"gap_n": 39,
-"gap_counties": "statewide lines only"
+"gap_n": 34,
+"gap_counties": "34 counties"
 },
 {
-"need": "Hygiene (showers, laundry)",
-"code": "hygiene",
+"need": "Diabetes",
+"code": "diabetes",
+"services": 6,
+"statewide": 1,
+"gap_n": 34,
+"gap_counties": "34 counties"
+},
+{
+"need": "Phone and internet",
+"code": "phone_internet",
+"services": 5,
+"statewide": 2,
+"gap_n": 36,
+"gap_counties": "36 counties"
+},
+{
+"need": "Quitting tobacco",
+"code": "quit_tobacco",
 "services": 2,
-"statewide": 0,
+"statewide": 1,
 "gap_n": 38,
 "gap_counties": "38 counties"
 },
@@ -231,54 +287,6 @@
 "statewide": 1,
 "gap_n": 39,
 "gap_counties": "statewide lines only"
-},
-{
-"need": "Quitting tobacco",
-"code": "quit_tobacco",
-"services": 1,
-"statewide": 1,
-"gap_n": 39,
-"gap_counties": "statewide lines only"
-},
-{
-"need": "Vaccines",
-"code": "immunizations",
-"services": 1,
-"statewide": 1,
-"gap_n": 39,
-"gap_counties": "statewide lines only"
-},
-{
-"need": "Child support",
-"code": "child_support",
-"services": 1,
-"statewide": 1,
-"gap_n": 39,
-"gap_counties": "statewide lines only"
-},
-{
-"need": "Car seat",
-"code": "car_seat",
-"services": 1,
-"statewide": 1,
-"gap_n": 39,
-"gap_counties": "statewide lines only"
-},
-{
-"need": "Breast pump",
-"code": "breast_pump",
-"services": 1,
-"statewide": 1,
-"gap_n": 39,
-"gap_counties": "statewide lines only"
-},
-{
-"need": "Diabetes",
-"code": "diabetes",
-"services": 1,
-"statewide": 0,
-"gap_n": 38,
-"gap_counties": "38 counties"
 }
 ],
 "meta": [
@@ -290,7 +298,7 @@
 },
 {
 "label": "Input",
-"value": "data/services/out/services.json on main (build 2026-12-05 19:27 UTC)"
+"value": "data/services/out/services.json on main (build 2026-12-06 07:10 UTC)"
 },
 {
 "label": "What",

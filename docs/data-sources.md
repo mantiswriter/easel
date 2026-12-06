@@ -20,7 +20,7 @@ step-by-step recipe is `.claude/skills/data-check/SKILL.md`.
 
 | What | List |
 |---|---|
-| Program rules (the 18 engine programs) | `evals/persona_experiment/v2/SOURCES_RUN2.md`, `v3/SOURCES_RUN3.md`; PR 5 added `data/SOURCES.md`, `data/VERIFICATION.md` and `data/reference/wa_income_limits.json` |
+| Program rules (the 19 engine programs) | `evals/persona_experiment/v2/SOURCES_RUN2.md`, `v3/SOURCES_RUN3.md`; PR 5 added `data/SOURCES.md`, `data/VERIFICATION.md` and `data/reference/wa_income_limits.json` |
 | Services database (every source, its checks, and every rejection) | `data/services/SOURCES.md`, generated from `data/services/sources/*.py` (`SOURCE`) and `REJECTED` in `sources/__init__.py` |
 | Quote-backed facts from org websites | `data/services/evidence/characteristics.jsonl` (each with verbatim quote + URL) |
 | Benchmark sources | `evals/benchmark_unite_us/README.md` § Sources |

@@ -149,7 +149,7 @@ The web demo form (`web/demo/fields.py`) uses a few different codes for the same
 
 ## Services database columns
 
-One row per service location or line: 4,584 rows on main. "% filled" is counted from `data/services/out/services.json` on main (build of 2026-12-05). A blank means unknown, never "no". About half the rows are child care centers, whose source has no phones or hours, which pulls some percentages down.
+One row per service location or line: 3,746 rows on main. "% filled" is counted from `data/services/out/services.json` on main (build of 2026-12-06 07:10 UTC, after the data audit). A blank means unknown, never "no".
 
 ### What and who runs it
 
@@ -157,44 +157,44 @@ One row per service location or line: 4,584 rows on main. "% filled" is counted 
 | --- | --- | --- | --- |
 | `id` | Unique id: source plus the source's own id | text | 100% |
 | `name` | Name of the site or program | text | 100% |
-| `org` | Organization that runs it | text | 86% |
-| `sector` | Who operates it (blank for government directories that mix operators) | nonprofit, government, mutual_aid, tribal | 5% |
+| `org` | Organization that runs it | text | 83% |
+| `sector` | Who operates it (blank for government directories that mix operators) | nonprofit, government, mutual_aid, tribal | 29% |
 | `service_tags` | What it offers | 45 tags, e.g. child_care_center, health_center, wic_clinic, prenatal_care, midwife, doula, lactation, food_bank, diaper_bank, domestic_violence, coordinated_entry, benefits_office, resource_navigation (full list in `data/services/lib/taxonomy.py`) | 100% |
-| `programs` | Programs it delivers or helps with, and how | program: apple_health_pregnancy, apple_health_kids, wic, basic_food, paid_family_leave, first_steps, pregnant_women_assistance, tanf, lifeline, liheap, early_head_start, nurse_family_partnership, perinatal_support_wa, diaper_program, working_connections_child_care, apple_health_rides, housing_coordinated_entry, cyshcn. Relation: delivers, enrollment_help, ask_about_subsidy, refers | 67% |
+| `programs` | Programs it delivers or helps with, and how | program: apple_health_pregnancy, apple_health_kids, wic, basic_food, paid_family_leave, first_steps, pregnant_women_assistance, tanf, lifeline, liheap, early_head_start, nurse_family_partnership, perinatal_support_wa, diaper_program, working_connections_child_care, apple_health_rides, housing_coordinated_entry, cyshcn. Relation: delivers, enrollment_help, ask_about_subsidy, refers | 31% |
 
 ### Where and how to reach it
 
 | Column | Meaning | Allowed values | % filled |
 | --- | --- | --- | --- |
-| `address`, `city`, `zip` | Street address | text; ZIP 98xxx or 99xxx | 93%, 95%, 91% |
+| `address`, `city`, `zip` | Street address | text; ZIP 98xxx or 99xxx | 84%, 91%, 77% |
 | `state` | State | WA | 100% |
-| `county` | County it sits in | one of 39 WA counties | 98% |
-| `county_inferred` | County was worked out from the ZIP | true, false | 100% (449 true) |
-| `service_area` | Counties served when not just its own (phone lines, county programs) | WA counties, or statewide | 19% |
-| `lat`, `lon` | Map coordinates | decimal degrees | 64% |
-| `phone` | Phone number | text | 57% (96% outside child care) |
-| `url` | Website | https link | 81% |
-| `modality` | How people get the service | in_person, phone, virtual, home_visit | 98% |
-| `hours` | Opening hours as published | text | 14% (4% are real opening times; HRSA gives only hours per week) |
+| `county` | County it sits in | one of 39 WA counties | 96% |
+| `county_inferred` | County was worked out from the ZIP | true, false | 100% (379 true) |
+| `service_area` | Counties served when not just its own (phone lines, county programs) | WA counties, or statewide | 52% |
+| `lat`, `lon` | Map coordinates | decimal degrees | 40% |
+| `phone` | Phone number | text | 91% |
+| `url` | Website | https link | 85% |
+| `modality` | How people get the service | in_person, phone, virtual, home_visit | 97% |
+| `hours` | Opening hours as published | text | 27% (16% are real opening times; HRSA gives only hours per week) |
 | `review_links` | Search links to Google Maps, Yelp, Reddit reviews (links only, no review text) | links | 100% |
 
 ### Who can use it and what it costs
 
 | Column | Meaning | Allowed values | % filled |
 | --- | --- | --- | --- |
-| `eligibility_notes` | Who it serves, from the source or a program rule | text | 27% |
-| `eligibility_requirements` | Eligibility rules in the organization's own words, with a checked quote | text | 5% |
-| `populations_served` | Groups it says it serves, in its own words | list of text | 1% |
-| `cost` | What it costs | free, sliding_scale | 19% |
-| `accepts_apple_health` | Takes Apple Health (Medicaid) | yes | 5% |
-| `access_mode` | Appointment needed or not | walk_in, appointment, walk_in_or_appointment, referral_only | 1% |
+| `eligibility_notes` | Who it serves, from the source or a program rule | text | 63% |
+| `eligibility_requirements` | Eligibility rules in the organization's own words, with a checked quote | text | 7% |
+| `populations_served` | Groups it says it serves, in its own words | list of text | 2% |
+| `cost` | What it costs | free, sliding_scale | 37% |
+| `accepts_apple_health` | Takes Apple Health (Medicaid) | yes | 6% |
+| `access_mode` | Appointment needed or not | walk_in, appointment, walk_in_or_appointment, referral_only | 5% |
 | `id_required` | ID needed | yes, no | 1% |
 | `waitlist_status` | Waitlist or closed intake | waitlist, closed | under 1% |
 | `transit_access` | Near public transit | not filled yet | 0% |
-| `languages` | Languages offered | list, e.g. Spanish, Sign language, Russian, Marshallese | 3% |
-| `fit_tags` | Identity fit, only when the organization says so | lgbtq_affirming, culturally_specific, faith_based | 1% |
+| `languages` | Languages offered | list, e.g. Spanish, Sign language, Russian, Marshallese | 5% |
+| `fit_tags` | Identity fit, only when the organization says so | lgbtq_affirming, culturally_specific, faith_based | 2% |
 | `culturally_specific_for` | Community it is built for, in its own words | list of text | under 1% |
-| `access_badges` | Plain-language badges shown to clients, built from the fields above | Free or sliding fee, Can start by phone, Evening or weekend hours, Walk-in no appointment, No ID needed | 25% |
+| `access_badges` | Plain-language badges shown to clients, built from the fields above | Free or sliding fee, Can start by phone, Evening or weekend hours, Walk-in no appointment, No ID needed | 53% |
 | `burden_score`, `burden_inputs` | How hard it is likely to be to get help, from the access fields above | number, and which fields it used | 100% |
 
 ### Where each row came from
@@ -202,12 +202,12 @@ One row per service location or line: 4,584 rows on main. "% filled" is counted 
 | Column | Meaning | Allowed values | % filled |
 | --- | --- | --- | --- |
 | `source_id`, `source_name`, `source_publisher` | Which dataset or page it came from | 22 sources, e.g. hrsa_health_centers, doh_wic_clinics, curated | 100% |
-| `source_url`, `source_record_id` | Link to the source and its own id | text | 100%, 79% |
-| `retrieved_at`, `source_updated_at` | When we read it, and when the source last changed it | ISO date-time | 100%, 23% |
+| `source_url`, `source_record_id` | Link to the source and its own id | text | 100%, 45% |
+| `retrieved_at`, `source_updated_at` | When we read it, and when the source last changed it | ISO date-time | 100%, 27% |
 | `license` | Reuse terms | text | 100% |
-| `access_basis` | Which source or rule each access field came from | text | 93% |
-| `evidence` | Each fact's verbatim quote, URL and check result | object | 9% |
-| `attributes` | Source-specific extras, e.g. child care capacity and ages, Head Start slots, NPI numbers, crisis hotline | object | 95% |
+| `access_basis` | Which source or rule each access field came from | text | 92% |
+| `evidence` | Each fact's verbatim quote, URL and check result | object | 42% |
+| `attributes` | Source-specific extras, e.g. child care capacity and ages, Head Start slots, NPI numbers, crisis hotline | object | 73% |
 | `community_feedback` | Navigator notes from referrals (synthetic only; real ones stay out of git) | text | 0% |
 
 PR 29 adds no new columns. It adds 42 rows and `attributes.disabilities_served` (which disabilities a site serves, in the source's words).
