@@ -201,7 +201,12 @@ rows stay, and unknown facts stay blank rather than guessed.
 no ranking prompt: ranking is code in `data/services/recommend.py`.
 
 **A7. Team.** Isaac led the work with Claude sessions (74 merged PRs). Meagan added Google place matching and live
-ratings and hand-checked the matches; a teammate added key-question nudges and the visit summary to the demo.
+ratings and hand-checked the matches; Venkat owned the web demo (lane C): he added key-question nudges and the visit summary (PR 43), then
+reworked it as Easle (branch `web/openai-extraction`, not yet merged): the top 3 places drive the next steps,
+follow-up plan and client message; follow-ups add the top 3 questions, an offer to call a place with the client and a
+preview of agent-made calls; sources are shown in plain language ("Based on: HCA income standards, April 2026");
+live Google reviews with a "Has reviews, fits priorities" filter; the data date and count in the header; and
+pronoun-neutral wording. He also raised ambient listening as a data source in the team's discussion.
 
 **A9. Teammate pipeline (King and Yakima counties).** As described in the team's draft: 44 resource records with
 Claude-extracted rules, each quoting its source; five verdicts (eligible now, likely eligible, eligible later, needs

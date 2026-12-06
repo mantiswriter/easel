@@ -114,9 +114,30 @@ website. Full table by source: [`AUDIT_SUMMARY.md`](../data/services/AUDIT_SUMMA
 
 ## Who did what
 
-Isaac's Claude sessions opened and merged 74 PRs. Teammates' PRs: Meagan (`megcbrown-kp219`) added Google place IDs
-and live ratings (PRs 48 and 59) and reviewed the hand matches; `UXVnkd` added key-question nudges and the visit
+Isaac's Claude sessions opened and merged 74 PRs. Teammates' merged PRs: Meagan (`megcbrown-kp219`) added Google place IDs
+and live ratings (PRs 48 and 59) and reviewed the hand matches; Venkat (`UXVnkd`) added key-question nudges and the visit
 summary to the demo (PR 43).
+
+**Venkat (web demo, lane C).** Venkat reworked the demo, renamed Easle, on the branch `web/openai-extraction`
+(two commits, no PR yet, so not on main). From his commit messages and the branch's
+[`web/demo/README.md`](https://github.com/mantiswriter/eligibility-navigator/blob/web/openai-extraction/web/demo/README.md):
+
+- **Navigator flow:** the top 3 places drive the next steps, the follow-up plan and the client message. More places,
+  grouped by need, open on request, and the message to the client ticks the top 3 with the rest behind "Add more to
+  the message".
+- **Follow-up plan:** the top 3 follow-up questions, a prompt to offer to call a place with the client, and a
+  preview of agent-made calls as a future direction.
+- **Plain-language sources:** program cards say "Based on: HCA income standards, April 2026" with a link, not rule ids.
+- **Community feedback:** shows the live Google ratings and reviews for places matched in Meagan's work (604 matched
+  sites, never stored), plus a "Has reviews, fits priorities" filter.
+- **Current data:** the header shows the data date and count ("Data: 3,746 services, updated Dec 5"), and the server
+  restarts itself when the data or code changes (`--follow-main` pulls new data from main).
+- **Polish:** the Easle logo, pronoun-neutral wording, and layout and mobile fixes.
+- **Also on the branch:** an optional OpenAI model for the intake draft (same verbatim-quote check), Codespaces and
+  Render hosting with an optional password, and the team's 6 EASEL synthetic test cases.
+
+In his summary Venkat also says he brought ambient listening (the conversation captured during the visit) into the
+discussion as a data source; `docs/research.md` records the product framing as Isaac's.
 
 ## What's still open
 
