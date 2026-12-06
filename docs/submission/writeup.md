@@ -51,6 +51,11 @@ database of 3,746 sites; recommender; demo app from transcript to follow-up plan
 row-by-row audit against each organization's own site (47 phone numbers fixed, 25 private addresses withheld,
 43 rows removed, 1,047 rows linked to the organization's own page for that site).
 
+**A second, smaller pipeline.** A teammate built a complementary prototype for King and Yakima counties: Claude
+extracts eligibility rules and fit from the sources of 44 resources, each rule with a quoted passage, then ranks
+eligible resources and explains why, using Google reviews as a fit signal. It explores letting the model extract
+and rank where our main build uses hand-coded rules and code; details are in A9.
+
 # 3. Evaluation and results
 
 **Test design.** 26 synthetic clinic visits (AMB-01 to AMB-26) across Washington: 10 languages, ages 19 to 41,
@@ -173,6 +178,13 @@ no ranking prompt: ranking is code in `data/services/recommend.py`.
 
 **A7. Team.** Isaac led the work with Claude sessions (74 merged PRs). Meagan added Google place matching and live
 ratings and hand-checked the matches; a teammate added key-question nudges and the visit summary to the demo.
+
+**A9. Teammate pipeline (King and Yakima counties).** As described in the team's draft: 44 resource records with
+Claude-extracted rules, each quoting its source; five verdicts (eligible now, likely eligible, eligible later, needs
+human review, not eligible); Claude ranks and explains; Google reviews through the Places API; 25 development
+patients (355 patient-resource matches) plus held-out cases written by team members who had not seen the catalog.
+Its failure case: a two-spirit patient was marked not eligible for the Ingersoll Gender Center. Its numbers are in
+the teammate's files, not this repository, and are not repeated here.
 
 **A8. Supporting material.** Repository `mantiswriter/eligibility-navigator` (docs hub: `docs/README.md`; full
 summary: `docs/claude-work-summary.md`), results deck `docs/presentation/navigator_results_2026-12-05.pptx`, printable
