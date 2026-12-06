@@ -4,6 +4,7 @@
     python3 web/demo/server.py                 # http://localhost:8765
     python3 web/demo/server.py --port 9000
     python3 web/demo/server.py --follow-main   # also pull new data from origin/main every 10 minutes
+    DEMO_PASSWORD=... python3 web/demo/server.py --host 0.0.0.0   # hosted: ask visitors for a password
 
 The server restarts itself when the services database, the recommender, the engine or the demo's own code
 changes on disk, so it always serves the data in the checkout. --follow-main keeps the checkout current: it
@@ -16,6 +17,8 @@ without them the bundled synthetic transcripts use their saved extractions.
 from __future__ import annotations
 
 import argparse
+import base64
+import hmac
 import json
 import os
 import subprocess
@@ -107,7 +110,28 @@ def place_payload(path: str) -> dict:
     return dict(g, status="ok") if g else {"status": "unreachable"}
 
 
+# Hosted copies: set DEMO_PASSWORD so only people with the password can use it (and spend the API keys).
+# The browser asks once; any username works. /api/status stays open for the host's health check.
+PASSWORD = os.environ.get("DEMO_PASSWORD", "").strip()
+
+
 class H(BaseHTTPRequestHandler):
+    def _authed(self) -> bool:
+        if not PASSWORD or self.path == "/api/status":
+            return True
+        h = self.headers.get("Authorization", "")
+        try:
+            given = base64.b64decode(h[6:]).decode().split(":", 1)[1] if h.startswith("Basic ") else ""
+        except Exception:
+            given = ""
+        if hmac.compare_digest(given.encode(), PASSWORD.encode()):
+            return True
+        self.send_response(401)
+        self.send_header("WWW-Authenticate", 'Basic realm="Easle demo"')
+        self.send_header("Content-Length", "0")
+        self.end_headers()
+        return False
+
     def _send(self, code, body, ctype="application/json"):
         data = body if isinstance(body, bytes) else json.dumps(body, ensure_ascii=False).encode()
         self.send_response(code)
@@ -117,6 +141,8 @@ class H(BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def do_GET(self):
+        if not self._authed():
+            return
         if self.path in ("/", "/index.html"):
             return self._send(200, (STATIC / "index.html").read_bytes(), "text/html")
         if self.path.startswith("/brand/"):  # logo images only; the name must be a plain file in static/brand
@@ -137,6 +163,8 @@ class H(BaseHTTPRequestHandler):
         self._send(404, {"error": "not found"})
 
     def do_POST(self):
+        if not self._authed():
+            return
         try:
             body = json.loads(self.rfile.read(int(self.headers.get("Content-Length") or 0)) or b"{}")
             if self.path == "/api/extract":
@@ -165,7 +193,7 @@ class H(BaseHTTPRequestHandler):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--port", type=int, default=8765)
+    ap.add_argument("--port", type=int, default=int(os.environ.get("PORT") or 8765))
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--follow-main", action="store_true", help="fast-forward to origin/main every --every seconds")
     ap.add_argument("--every", type=int, default=600)

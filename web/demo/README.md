@@ -15,6 +15,10 @@ extraction and Google reviews, add `OPENAI_API_KEY` and `GOOGLE_PLACES_API_KEY` 
 To share it, set port 8765's visibility to your organization or public in the Ports tab; it stays up only while the
 codespace runs. Log: `/tmp/demo.log`.
 
+**Always-on hosting (Render):** `render.yaml` at the repo root deploys this branch as a web service. In Render,
+**New → Blueprint**, pick this repo, and fill in `DEMO_PASSWORD` (visitors type it once, any username) plus the
+optional API keys. Every push to the branch redeploys, so new data goes live on its own.
+
 The server restarts itself when the services database, the recommender, the engine or the demo's code changes
 on disk, so it always serves what is in the checkout. `--follow-main` keeps the checkout current: every 10 minutes
 (`--every` seconds) it fetches `origin/main` and fast-forwards only, so it never merges or touches local edits.
