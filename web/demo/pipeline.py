@@ -267,6 +267,84 @@ def _honor_priorities(top: list, extras: list, pr: list):
     return top, extras
 
 
+# specific_help code -> (broad needs it narrows, service tags that offer exactly that). Tags are the services
+# database's own (data/services/lib/taxonomy); a place counts only if its record carries the tag.
+SPECIFIC = {
+    "prenatal_care": ({"pregnancy_and_parenting_support"}, {"prenatal_care", "midwife", "birth_center"}),
+    "lactation": ({"pregnancy_and_parenting_support", "breast_pump"}, {"lactation", "breast_pump"}),
+    "medical_rides": ({"transportation"}, {"nemt_broker"}),
+}
+SPECIFIC_BROAD = {"prenatal_care": "pregnancy_and_parenting_support", "lactation": "pregnancy_and_parenting_support",
+                  "medical_rides": "transportation"}  # added to help_wanted when the model left the broad need out
+SPECIFIC_POOL_N = 60  # places like a lactation clinic often rank 10th-40th in the recommender's greedy order
+
+
+def _tags(t: dict) -> set:
+    return set((BY_ID.get(t.get("service_id")) or {}).get("service_tags") or [])
+
+
+def specific_asks(p: dict) -> list:
+    return [c for c in str(p.get("specific_help") or "").split(";") if c in SPECIFIC]
+
+
+def _refine(top: list, extras: list, pr: list, specific: list, asked: set = frozenset()):
+    """Two swaps inside the recommender's own pool, after _honor_priorities (nothing outside the pool is added):
+    1. A pick that only repeats needs other picks already cover gives its slot to a second place for the client's
+       #1 priority (two food banks while the prenatal ask has one place is the wrong use of three slots).
+    2. When the client named a specific kind of help (a prenatal clinic, lactation help, medical rides) and no pick
+       offers it, the place that does replaces the general pick for that same need.
+    Order follows the client's priorities again afterwards."""
+    rank = {n: i for i, n in enumerate(pr)}
+    tagset = lambda need: set().union(*[tg for c in specific for nd, tg in [SPECIFIC[c]] if need in nd]) if specific else set()
+
+    def better(c, need):  # prefer the exact kind of help asked for, then the recommender's order
+        return bool(_tags(c) & tagset(need))
+
+    if pr and len(top) >= 2:
+        first = pr[0]
+        for j in range(len(top) - 1, -1, -1):
+            others = {n for k, t in enumerate(top) if k != j for n in t["needs_met"]}
+            if not top[j]["needs_met"] or set(top[j]["needs_met"]) - others or first in top[j]["needs_met"]:
+                continue
+            alts = [c for c in extras if first in c["needs_met"] and not any(_same_site(c, t) for t in top)]
+            if not alts:
+                break
+            alt = max(alts, key=lambda c: (better(c, first), -alts.index(c)))
+            extras = [top[j]] + [c for c in extras if c is not alt]
+            top = top[:j] + top[j + 1:] + [dict(alt, priority_swap=True)]
+            break
+
+    for code in sorted(specific, key=lambda c: min((rank.get(n, 50) for n in SPECIFIC[c][0]), default=50)):
+        needs, tags = SPECIFIC[code]
+        if any(_tags(t) & tags for t in top):
+            continue
+        alt = next((c for c in extras if _tags(c) & tags and set(c["needs_met"]) & needs
+                    and not any(_same_site(c, t) for t in top)), None)
+        if not alt:
+            continue
+        # The general pick for the same need, whose other asked-for needs (if any) are covered by the rest or by the
+        # new place. Needs the client didn't ask for (a parent group that also counts as emotional support) don't hold it.
+        def replaceable(j):
+            others = {n for k, t in enumerate(top) if k != j for n in t["needs_met"]} | set(alt["needs_met"])
+            return set(top[j]["needs_met"]) & needs and not (set(top[j]["needs_met"]) - others) & asked
+        js = [j for j in range(len(top)) if replaceable(j)]
+        if not js:
+            continue
+        j = js[-1]
+        extras = [top[j]] + [c for c in extras if c is not alt]
+        top = top[:j] + [dict(alt, specific_match=code)] + top[j + 1:]
+
+    for t in top:
+        best = min((rank[n] for n in t["needs_met"] if n in rank), default=None)
+        t["priority_rank"] = best + 1 if best is not None else None
+    top = sorted(top, key=lambda t: t["priority_rank"] or 99)
+    return top, extras
+
+
+def _same_site(a: dict, b: dict) -> bool:
+    return a.get("service_id") == b.get("service_id") or (a.get("name"), a.get("address")) == (b.get("name"), b.get("address"))
+
+
 def _steps_by_priority(p: dict, results: list, pr: list, top_n: int = 3) -> list:
     """Top next steps in the client's order, the same ranking the places follow: for each priority, the engine's
     best-scored program for that need. Needs no program covers (pet care, say) are skipped. Slots left over
@@ -344,8 +422,19 @@ def run(fields: dict, visit_date: str | None = None) -> dict:
     p = to_row(fields)
     if "children_ages" in p:
         p["children_ages"] = clean_ages(p["children_ages"])
+    specific = specific_asks(p)
+    # A specific ask is also its broad need: a prenatal clinic request is support during pregnancy.
+    hw = [x for x in str(p.get("help_wanted") or "").split(";") if x]
+    for code in specific:
+        if not set(hw) & SPECIFIC[code][0]:
+            hw.append(SPECIFIC_BROAD[code])
+    if hw:
+        p["help_wanted"] = ";".join(hw)
     # People say their ZIP far more often than their county. Without a county, the area check lets through places
     # with no county of their own (e.g. a Chelan-only bus service for a Federal Way client), so fill it from the ZIP.
+    # The database names counties bare ("Whatcom"); a draft that says "Whatcom County" would fail every area check.
+    if p.get("county"):
+        p["county"] = re.sub(r"\s+county\s*$", "", p["county"].strip(), flags=re.I)
     county_filled = None
     if not p.get("county") and p.get("zip"):
         county_filled = county_from_zip(p["zip"])
@@ -374,13 +463,15 @@ def run(fields: dict, visit_date: str | None = None) -> dict:
         k = REC.PREFIX[r["program"]]
         wide[f"{k}_status"], wide[f"{k}_starts"], wide[f"{k}_note"] = r["status"], r["starts"], r["note"]
         wide[f"{k}_sources"] = r["rule_ids"]
-    sites = REC.recommend(wide, SERVICES, PLACES, top_n=POOL_N)
+    sites = REC.recommend(wide, SERVICES, PLACES, top_n=SPECIFIC_POOL_N if specific else POOL_N)
     pool = [_locate(t) for t in sites["top"]]
     sites["top"], extras = pool[:TOP_N], pool[TOP_N:]
     pr = priorities(p, asked)
     if pr:
         sites["top"], extras = _honor_priorities(sites["top"], extras, pr)
         top_steps = _steps_by_priority(p, results, pr)
+    if pr or specific:
+        sites["top"], extras = _refine(sites["top"], extras, pr, specific, set(asked))
     sites["priorities"] = pr
     next_steps = _next_steps_from_places(sites["top"], E.ranked_steps(p, results), top_steps, pr, asked | screened)
     rank = {n: i for i, n in enumerate(pr)}

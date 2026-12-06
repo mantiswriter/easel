@@ -52,6 +52,12 @@ FIELDS = {
     # Demo-only: the order of the client's own asked-for needs, most important first (codes from help_wanted, ";"-joined).
     # The navigator asks this; it is never guessed. Used to order the top 3 and to make sure the #1 priority is covered.
     "priority_needs": ("Most important to the client", "rank", None),
+    # Demo-only: a narrower kind of help the client named inside a broad help_wanted need. The broad need still
+    # decides coverage; this only lets the top 3 prefer a place that offers that exact thing (pipeline.SPECIFIC).
+    "specific_help": ("Specific help named", "many", [
+        ("prenatal_care", "A prenatal doctor, clinic or midwife"),
+        ("lactation", "Breastfeeding or pumping help"),
+        ("medical_rides", "Rides to medical appointments")]),
     "pregnancy_status": ("Pregnancy", "one", [("pregnant", "Pregnant now"), ("postpartum", "Had a baby in the last year"),
                                               ("pregnancy_ended_no_birth", "Pregnancy ended, no birth"),
                                               ("not_pregnant", "Not pregnant"), ("not_sure", "Not sure")]),

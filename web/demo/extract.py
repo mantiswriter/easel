@@ -133,6 +133,12 @@ substring match; anything paraphrased is thrown away.
 YYYY-MM-DD; compute due_date from gestational weeks and the visit date if needed.
 - adults_in_household counts the client. children_ages excludes a baby not yet born.
 - help_wanted lists only what the client asked for; needs you only infer go in the screening fields instead.
+- specific_help: fill when the client asks, in their own words, for a prenatal doctor, clinic or midwife \
+(prenatal_care), breastfeeding, pumping or milk supply help (lactation), or rides to medical appointments \
+(medical_rides). Also put the broad code in help_wanted: pregnancy_and_parenting_support for prenatal_care and \
+lactation, transportation for medical_rides.
+- priority_needs: if the client says one thing comes first and others next, list all of them in that order, not \
+only the first.
 - community: fill only if the client says they want services for a specific community, in their own words. Never \
 infer it from language, name, country, religion or immigration status.
 - disability: fill only if the client says they have a disability or are neurodivergent, in their own words. Never \

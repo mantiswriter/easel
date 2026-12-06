@@ -12,7 +12,7 @@ import nudges as N
 SECTIONS = [
     ("summary", "Summary", ["pregnancy_status", "due_date", "birth_date", "expected_babies", "first_pregnancy", "age",
                             "language", "breastfeeding", "risk_factors", "child_special_health_needs"]),
-    ("asked", "What the client asked for", ["help_wanted", "priority_needs"]),
+    ("asked", "What the client asked for", ["help_wanted", "priority_needs", "specific_help"]),
     ("home", "Home and household", ["adults_in_household", "children_ages", "housing_status", "hvs_worried_food",
                                     "hvs_food_ran_out", "transport", "zip", "county", "minor_lives_with_parents"]),
     ("work", "Work and money", ["employment", "household_income_monthly"]),
