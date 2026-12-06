@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T02:07:22+00:00",
- "total_records": 3763,
+ "built_at": "2026-12-06T02:21:51+00:00",
+ "total_records": 3762,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -16,7 +16,7 @@
    "status": "PASS",
    "build_status": "ok",
    "normalized": 84,
-   "kept": 84,
+   "kept": 83,
    "errors": 0,
    "warnings": 6
   },
@@ -235,7 +235,7 @@
   "health_center": 443,
   "resource_navigation": 327,
   "parenting_support": 316,
-  "pregnant_postpartum_program": 249,
+  "pregnant_postpartum_program": 248,
   "food_bank": 212,
   "wic_clinic": 207,
   "prenatal_care": 175,
@@ -250,7 +250,7 @@
   "dental_care": 92,
   "coordinated_entry": 90,
   "pregnancy_testing": 89,
-  "substance_use_treatment": 87,
+  "substance_use_treatment": 86,
   "lactation": 84,
   "domestic_violence": 73,
   "doula": 63,
@@ -311,17 +311,17 @@
   "food_benefit": 1
  },
  "field_coverage": {
-  "lat": 1525,
+  "lat": 1524,
   "languages": 180,
   "hours": 1025,
-  "modality": 3651,
+  "modality": 3650,
   "fit_tags": 70,
   "access_mode": 184,
   "cost": 1403,
   "id_required": 44,
   "transit_access": 0,
   "waitlist_status": 6,
-  "accepts_apple_health": 212,
+  "accepts_apple_health": 211,
   "community_feedback": 0
  },
  "audit_overrides": {
@@ -455,6 +455,11 @@
     "id": "nppes_perinatal:1316056096",
     "name": "Skokomish Tribal Council",
     "reason": "Tribal program: tribal programs stay link-only (data sovereignty), not rows."
+   },
+   {
+    "id": "samhsa_findtreatment:9f00aaf570e1",
+    "name": "EvergreenHealth Monroe Recovery Center",
+    "reason": "EvergreenHealth's own page (read in Chrome 2026-12-06): Monroe 'has closed Recovery Center operations at this facility and ended its detox and residential treatment programs'; only a virtual outpatient program remains"
    }
   ],
   "merged": [
@@ -547,7 +552,17 @@
    "hca_first_steps_mss:ab2a0f692e48"
   ],
   "phone_fixed": [
-   "commerce_coordinated_entry:ac16e34b2027"
+   "commerce_coordinated_entry:ac16e34b2027",
+   "doh_wic_clinics:202",
+   "doh_wic_clinics:140",
+   "doh_wic_clinics:22",
+   "doh_wic_clinics:23",
+   "doh_wic_clinics:24",
+   "doh_wic_clinics:25",
+   "doh_wic_clinics:26",
+   "doh_wic_clinics:65",
+   "doh_wic_clinics:92",
+   "doh_wic_clinics:184"
   ],
   "url_set": [
    "hrsa_health_centers:BPS-H80-033031",
@@ -954,11 +969,55 @@
    "doh_wic_clinics:140",
    "doh_wic_clinics:175",
    "doh_wic_clinics:170",
-   "doh_wic_clinics:174"
+   "doh_wic_clinics:174",
+   "doh_wic_clinics:22",
+   "doh_wic_clinics:23",
+   "doh_wic_clinics:24",
+   "doh_wic_clinics:25",
+   "doh_wic_clinics:26",
+   "hrsa_health_centers:BPS-H80-000316",
+   "hrsa_health_centers:BPS-H80-006012",
+   "doh_wic_clinics:65",
+   "doh_wic_clinics:88",
+   "doh_wic_clinics:92",
+   "doh_wic_clinics:138",
+   "doh_wic_clinics:183",
+   "doh_wic_clinics:182",
+   "doh_wic_clinics:184",
+   "doh_wic_clinics:188",
+   "samhsa_findtreatment:305432b76904",
+   "samhsa_findtreatment:0c6e11f01c5d",
+   "samhsa_findtreatment:1e41084f47d2",
+   "samhsa_findtreatment:0aac201c1818",
+   "samhsa_findtreatment:06aa1527b483",
+   "samhsa_findtreatment:164f71794e70",
+   "samhsa_findtreatment:6e2cd9e18156",
+   "samhsa_findtreatment:e2e678fd0af3",
+   "samhsa_findtreatment:5a3cb74d24fc",
+   "samhsa_findtreatment:1de48c508f33",
+   "commerce_coordinated_entry:6855ab4b532c",
+   "commerce_coordinated_entry:694712c3d21b",
+   "commerce_coordinated_entry:6c704142934e",
+   "commerce_coordinated_entry:8aa8e9fc5dea",
+   "commerce_coordinated_entry:22f26132e0eb",
+   "commerce_coordinated_entry:ba87944bd605",
+   "commerce_coordinated_entry:05199cf0b6f6",
+   "commerce_coordinated_entry:fc2e1318aba9",
+   "curated:3ddacb6b89f7",
+   "curated:5c03f634997d",
+   "curated:64c00773d13f",
+   "curated:a639097ef1c7",
+   "curated:2010136a1678",
+   "curated:d7848d906abf",
+   "curated:c750f4924b22",
+   "curated:c989e68af584",
+   "curated:e156c49ffbb7",
+   "curated:d586cf2a7ece",
+   "samhsa_findtreatment:4387b8777662"
   ]
  },
  "evidence": {
-  "accepted": 2791,
+  "accepted": 2797,
   "pending_review": 3,
   "rejected": [
    {
@@ -1780,7 +1839,7 @@
    "id_required": 44,
    "languages": 180,
    "populations_served": 68,
-   "eligibility_requirements": 261,
+   "eligibility_requirements": 267,
    "hours": 1025,
    "fit_tags": 70,
    "waitlist_status": 6
