@@ -68,8 +68,9 @@ then added each from its own website (17 orgs at first, more later). To import i
 - Organizations and public sites only. No personal names, emails or personal phones.
 - NPPES individuals (NPI-1) excluded unless `NPPES_INCLUDE_INDIVIDUALS=1`, and that output must not be committed
   without a team decision.
-- Tribal programs are link-level only (data sovereignty). Tribal-hosted DSHS outstations and tribal DV/SA programs
-  are left out on purpose.
+- Tribal programs (2026-12-06): a row only from the tribe's own public page, quoting who it serves (members only or
+  open to all), nothing beyond that page. State and other lists of tribal programs (DSHS outstations, the DSHS DV
+  directory's tribal category, AOC sexual assault programs) are discovery only, so those filters stay.
 - Confidential DV shelter locations are never listed (city and phone only).
 - Referrals with real people never go in git. `referrals.py` accepts only synthetic `SYN...` ids.
 

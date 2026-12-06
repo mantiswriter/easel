@@ -121,7 +121,7 @@ SECTORS = {
     "nonprofit": "Nonprofit organization (501(c)(3) or similar)",
     "mutual_aid": "Volunteer mutual aid group (may be informal or a 501(c)(4))",
     "government": "Public agency",
-    "tribal": "Tribal government or tribal organization (link-level only)",
+    "tribal": "Tribal government or tribal organization (row only from the tribe's own public page)",
 }
 
 MODALITIES = {"in_person": "Go to a site", "phone": "Call or text", "virtual": "Online or video",

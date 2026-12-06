@@ -34,8 +34,7 @@ Deterministic, no LLM. Program eligibility comes from the rules engine output; t
 
 **Excluded** means clearly ineligible: every program a site exists for (WIC clinic, Early Head Start, ride broker,
 coordinated entry) is `not_eligible` for this person. The engine's note and rule ids come along. Tribal and
-migrant/seasonal Head Start are never recommended: we don't screen for those statuses, and tribal data stays
-link-level.
+migrant/seasonal Head Start are never recommended: we don't screen for those statuses.
 
 ## Results (run 3, 100 personas)
 

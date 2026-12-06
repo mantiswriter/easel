@@ -19,7 +19,7 @@ SOURCE = {
     "checked_on": "2026-12-05",
     "check_notes": "62 offices listed. Coordinates and 'Service hours' are taken from each office's own page (the map pins on "
                    "the list page are not in row order). 11 outstations hosted at tribal facilities or the American Indian "
-                   "Community Center are left out, following our link-only rule for tribal services. DSHS cash program pages "
+                   "Community Center are left out, since a state list is not the tribe's own page (tribal rule of 2026-12-06). DSHS cash program pages "
                    "say: apply online, by phone at 877-501-2233, or at your local Community Services Office.",
     "status": "PASS",
 }

@@ -165,7 +165,7 @@ These kinds of resources are not in the database, by team decision (see `DECISIO
 - **Private child care centers and preschools.** All 1,892 DCYF licensed child care centers were removed on 2026-12-05, and the `child_care_center` and `infant_care` types are retired. Child care needs are met by Early Head Start, Head Start, ECEAP, the Child Care Aware referral line and Working Connections subsidy help.
 - **Free theatre, dance, arts and recreation.** Removed on 2026-12-05 (`free_recreation` is retired). The YMCA of Greater Seattle financial assistance row was kept, as social connection.
 - **Crisis pregnancy centers** and groups meeting at them: left out pending a team decision.
-- **Tribal programs:** link-level only (data sovereignty), not imported as rows.
+- **Tribal programs:** rows only from the tribe's own public page, quoting who they serve (rule changed 2026-12-06 from link-level only). State and other lists of tribal programs are discovery only.
 - **Individual providers** (solo midwives or doulas registered as individuals, often at home addresses).
 - **WA 211 and directories licensed from it** (terms forbid reuse), and copied reviews from Google, Yelp or Reddit.
 - **Recovery meetings** are listed only as helplines and meeting finders, never as individual meetings.

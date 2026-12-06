@@ -56,7 +56,7 @@ These fields are filled only from a source dataset or a verbatim quote on the or
 - **Languages:** 168 services list a language. Most come from SAMHSA treatment programs (63), hand-curated rows (58) and HRSA health centers (40). King has 46, Yakima 10.
 - **Disability-specific:** 140 services say which disabilities they serve.
 - **LGBTQ+ affirming:** 29. **Culturally specific:** 26 (20 serve King, 1 serves Yakima).
-- **Tribal:** no tribal-run rows by design. Tribal programs stay link-level only (data sovereignty).
+- **Tribal:** since 2026-12-06 a tribal program can be a row, but only from the tribe's own public page, quoting who it serves. None has been added yet.
 
 ## Quality ratings
 

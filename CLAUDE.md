@@ -81,7 +81,10 @@ Shared contracts: `/schema`, `/docs`, `DECISIONS.md`, this file, and `.claude/sk
 - **No WA 211 data**, not even through a browser: wa211.org/policies forbids scraping, reuse and redistribution. The DOH resource search (pprs/ccwa) is licensed from 211, so it is out too. Linking people to wa211.org is fine.
 - **Emerald City Resource Guide**: discovery only (King County 2-1-1 helped build it). Add an org only from its own site.
 - **No copied reviews** from Google, Yelp or Reddit. Store search links only (`review_links`).
-- **Tribal programs stay link-level only** (data sovereignty); they are not imported as rows.
+- **Tribal programs only from the tribe's own public page** (data sovereignty; team decision 2026-12-06, replacing
+  link-level only). Add one as a row only when the tribe's own page lists it, quote who it serves (members only or
+  open to all), and add nothing beyond that page. State, federal or third-party lists of tribal programs are
+  discovery only. Tribal and migrant/seasonal Head Start are still never recommended (we don't screen those statuses).
 - **No individual people as service rows**: NPPES individual providers (NPI-1, often home addresses) are excluded
   by default, and contact names, personal phones and emails are dropped. Organizations registered under a
   person's own name (about 6 NPI-2 rows, e.g. a solo midwife's LLC) are an **open team decision** (`docs/status.md`).

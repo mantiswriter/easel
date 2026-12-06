@@ -21,7 +21,7 @@ SOURCE = {
                "when a new bench guide edition is posted.",
     "checked_on": "2026-12-05",
     "check_notes": "Tribal programs (Jamestown S'Klallam, Cowlitz Indian Tribe, Tulalip, Kalispel, Sauk-Suiattle, Lummi) are "
-                   "left out (link-only). Oasis Youth Center and Pizza Klatch (youth programs with no stated age range) are "
+                   "left out (a state list, not the tribes' own pages). Oasis Youth Center and Pizza Klatch (youth programs with no stated age range) are "
                    "left out. The Skamania program's listed website is a WCSAP page and wcsap.org now serves unrelated "
                    "content, so no website is kept for it. Attorney General's office: CSAPs serve every county and offer "
                    "free, confidential advocacy.",

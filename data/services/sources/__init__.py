@@ -103,7 +103,7 @@ REJECTED = [
                "banks but runs none, and searches found only directories and 211 entries. Share Vancouver (meals and shelter, not "
                "a pantry) skipped. Nourish Pierce County hours are only in a PDF/script, so hours left blank. Marysville hours "
                "are in a column layout that does not read reliably, so left blank. Yakima County's list: Northwest Harvest "
-               "(terms forbid automated collection), McKinley Indian Mission and Yakama Nation (tribal, link-only) and veterans-, "
+               "(terms forbid automated collection), McKinley Indian Mission and Yakama Nation (tribal: add only from the tribe's own page) and veterans-, "
                "student- and 60+-only programs not added. Head Start / ECEAP hours: none filled; grantee pages (EOCF, Spokane "
                "Public Schools, Inspire Development Centers) give no per-site hours; the hours found online were on directories, "
                "211 and ccwa.doh.wa.gov (same record ids as WA 211), which are not used."},
@@ -121,7 +121,7 @@ REJECTED = [
                "disallows), CISC and Tukwila Pantry (no readable text), UW Medicine maternity page (fetch failed)."},
     {"name": "PantryMap (UW research map of community fridges and micro-pantries)", "url": "https://www.pantrymap.org/map",
      "reason": "Official and current (UW researchers, KUOW May 2026), but no export, API or reuse terms, and many "
-               "micro-pantries sit at private homes; it also lists a site on the Port Madison Reservation (tribal, link-only). "
+               "micro-pantries sit at private homes; it also lists a site on the Port Madison Reservation (tribal: add only from the tribe's own page). "
                "Link out for navigators. To import, ask the UW team for a data agreement and drop home-hosted sites."},
     {"name": "Little Free Pantries (thelittlefreepantries.org)", "url": "https://www.thelittlefreepantries.org",
      "reason": "Site says it is no longer actively maintained; many hosts are private homes. Not listed."},
@@ -132,7 +132,7 @@ REJECTED = [
      "reason": "Pending: both sites refused automated reads on 2026-12-04, so the facts could not be checked."},
     {"name": "WA Diaper Program 2026-2027 grantees (Commerce)", "url": "https://www.commerce.wa.gov/community-initiatives/wa-diaper-program/",
      "reason": "Pending: the Commerce page gives names and links only. Add each grantee from its own site; "
-               "Port Gamble S'Klallam Tribe stays link-only (tribal data sovereignty)."},
+               "Port Gamble S'Klallam Tribe: add only from the tribe's own page."},
     {"name": "WA DOH Health Care Provider Credential Data (data.wa.gov qxh8-f4bd)", "url": "https://data.wa.gov/d/qxh8-f4bd",
      "reason": "Individual licensees (names, credential status), not service locations. Privacy risk, little value."},
     {"name": "Weatherization-only rows in Commerce's LIHEAP county table (King County Housing Authority, Seattle Office of "
@@ -150,7 +150,7 @@ REJECTED = [
      "reason": "Pending: the program page link found (dshs.wa.gov/node/6310) now opens an unrelated letter after the DSHS site "
                "move; add from ODHH's current page once found."},
     {"name": "DSHS Community Services Office outstations at tribal facilities (11 of 62 offices)", "url": "https://www.dshs.wa.gov/office-locations",
-     "reason": "Left out to follow our link-only rule for tribal services; DSHS's own locator lists them."},
+     "reason": "Left out: a state list, not the tribe's own page (tribal rule of 2026-12-06); DSHS's own locator lists them."},
     {"name": "More-resources pass 2026-12-05: 211-derived listings", "url": "https://ccwa.doh.wa.gov/",
      "reason": "ccwa.doh.wa.gov, pprs.doh.wa.gov and search.wa211.org listings share WA 211 record ids (211-derived); "
                "used for none of the new rows, not even as discovery."},
@@ -162,7 +162,7 @@ REJECTED = [
                "parenting org. OCLA's foreclosure line number is cut off on the page, so it was not added."},
     {"name": "More-resources pass 2026-12-05: not added by our rules", "url": "",
      "reason": "Tribal: Spokane Tribal Network, Port Gamble S'Klallam diaper program, and the Cowlitz, Lummi, Suquamish, "
-               "Tulalip and Nisqually rows of the DCYF home visiting list (link-only rule). Individual practitioners: "
+               "Tulalip and Nisqually rows of the DCYF home visiting list (state list, not the tribes' own pages). Individual practitioners: "
                "I Hear You Sis (one doula's paid service, no service area stated). Thurston 'Together We Parent' "
                "(postponed on the county page). Seattle Conservation Corps (job training) left out of the WSCAP list. Oasis Youth Center (LGBTQ+ youth center) not added: its page states no age range, so recommend.py could not keep it from adults."},
     {"name": "More-resources pass 2026-12-05: could not be read", "url": "",
@@ -333,9 +333,9 @@ REJECTED = [
     {"name": "Commerce Home Rehabilitation Grant agency contacts", "url": "https://www.commerce.wa.gov/weatherization/hrgp/",
      "reason": "Contacts are named staff lines and emails; the program is added to the same agencies' weatherization rows, which use the agency line."},
     {"name": "Tribal weatherization and home repair programs (Spokane Indian, Yakama Nation, Lummi, Skokomish housing)", "url": "https://www.commerce.wa.gov/weatherization/",
-     "reason": "Tribal programs are link-only."},
+     "reason": "Tribal: listed by a third party; add only from the tribe's own page (rule of 2026-12-06)."},
     {"name": "DDA office serving the Colville Reservation; Northwest Indian College and Inchelium BFET sites", "url": "https://washingtoncommunitylivingconnections.org/consumersite/connect/",
-     "reason": "Tribal programs are link-only."},
+     "reason": "Tribal: listed by a third party; add only from the tribe's own page (rule of 2026-12-06)."},
     {"name": "Disability Action Center - NW (Moscow and Lewiston, Idaho)", "url": "https://washingtoncommunitylivingconnections.org/consumersite/connect/",
      "reason": "Offices are in Idaho; left out."},
     {"name": "WSDOT statewide public transportation directory (PDF)", "url": "https://wsdot.wa.gov/business-wsdot/grants/public-transportation-grants/public-transportation-contacts",
@@ -422,7 +422,7 @@ REJECTED = [
     {"name": "SUN Bucks (Summer EBT)", "url": "",
      "reason": "Seasonal and applications closed now; would need school-age child gating."},
     {"name": "Kalispel Kupboard, Colville Tribes meal sites, Shoalwater, Quinault, Queets, Taholah, Squaxin and Nespelem food banks", "url": "",
-     "reason": "Tribal programs are link-only (data sovereignty)."},
+     "reason": "Tribal: listed by a third party; add only from the tribe's own page (rule of 2026-12-06)."},
     {"name": "Rock Island and Waterville food bank phones; Harvest Celebration Church dinner", "url": "",
      "reason": "Contacts look like personal cell or home lines; dropped (rows kept without phone where an address and hours exist)."},
     {"name": "Trinity UMC Second Helping (Colville)", "url": "",
@@ -446,7 +446,7 @@ REJECTED = [
     {"name": "Astria Toppenish Hospital maternity", "url": "https://www.astria.health/",
      "reason": "Labor and delivery closed in January 2023; no current prenatal, lactation or birth class page for Toppenish. Nearest birth center is Sunnyside (about 28 km), outside the 10-mile check."},
     {"name": "Pahto Public Passage (Yakama Nation transit) and Yakama Nation food distribution", "url": "",
-     "reason": "Tribal programs are link-only (data sovereignty); the transit contact page also returned 404."},
+     "reason": "Tribal: listed by a third party; add only from the tribe's own page (rule of 2026-12-06); the transit contact page also returned 404."},
     {"name": "Noah's Ark shelter address (Wapato) and Iniitnu't winter shelter (Toppenish)", "url": "",
      "reason": "No shelter addresses; Noah's Ark day services kept without an address."},
     {"name": "Lower Valley Community Resource Guide (YVCC PDF)", "url": "https://www.yvcc.edu/",
@@ -562,7 +562,7 @@ REJECTED = [
     {"name": "Round 22: pharmacist-prescribed birth control (retry)", "url": "https://doh.wa.gov/you-and-your-family/sexual-and-reproductive-health/birth-control",
      "reason": "Retried. Washington pharmacists may prescribe only under a collaborative drug therapy agreement (WAC 246-945-350), but no current DOH or Pharmacy Commission page lists which pharmacies do, the Commission FAQ link now returns 404, and Fred Meyer's former birth control service page no longer exists. No pharmacy or chain page that says it prescribes birth control in Washington was found. Not added."},
     {"name": "Round 22: DOH Naloxone Finder sites left out", "url": "https://doh.wa.gov/you-and-your-family/drug-user-health/naloxone-finder",
-     "reason": "Of the finder's sites within 10 miles of 98118, 98003 and 98948, left out: Yakamart (Yakama Nation business) and Yakama Nation Public Community Health (tribal, link only), Project Nightlight (no street address), Steam Works (adult venue). The Little Free Failure of Capitalism box is added from its own page instead."},
+     "reason": "Of the finder's sites within 10 miles of 98118, 98003 and 98948, left out: Yakamart (Yakama Nation business) and Yakama Nation Public Community Health (tribal: add only from the tribe's own page), Project Nightlight (no street address), Steam Works (adult venue). The Little Free Failure of Capitalism box is added from its own page instead."},
     {"name": "Round 22: Federal Way baby supplies (Multi-Service Center Baby Cupboard, Wellspring Baby Boutique)", "url": "https://mschelps.org/resource_categories/food/",
      "reason": "Known only from 211 listings; MSC's own food pages describe the Redondo Heights food bank (already in) and no baby cupboard, and Wellspring's baby boutique page returns 404. Not added; 98003 still has no baby supplies site within 10 miles."},
     {"name": "Round 22: Federal Way Community Center warming center", "url": "https://www.federalwaywa.gov/page/federal-way-community-center-warming-center-open-during-daytime-hours",
@@ -578,7 +578,7 @@ REJECTED = [
     {"name": "Round 23: Multi-Service Center Baby Cupboard (Federal Way, 98003)", "url": "https://mschelps.org/resource_categories/food/",
      "reason": "Retry of the round 22 Federal Way baby supplies lead. MSC's own food page lists its food bank market, Basic Food help, Food Bridge, home delivery and weekend meals, but no diapers, formula or baby cupboard; the baby cupboard appears only on King County's 211-based directory, which we do not use. Not added; 98003 baby supplies stays empty."},
     {"name": "Round 23: winter warming centers 2026-27 (Seattle, Federal Way, Yakima County)", "url": "https://www.federalwaywa.gov/page/federal-way-community-center-warming-center-open-during-daytime-hours",
-     "reason": "No current 2026-27 notice found on an official page: Federal Way's warming center notices are from earlier winters; Seattle's severe weather page did not load; Westside Neighbors (West Seattle) says it closed temporarily in June 2026. Yakima County's 2026 winter page lists Yakima city sites (beyond 10 miles of Toppenish) and the Yakama Nation Iniitnu't shelter (tribal, link-only, no shelter addresses). Activation-only lines are not added as year-round rows (see the round 22 KCRHA entry)."},
+     "reason": "No current 2026-27 notice found on an official page: Federal Way's warming center notices are from earlier winters; Seattle's severe weather page did not load; Westside Neighbors (West Seattle) says it closed temporarily in June 2026. Yakima County's 2026 winter page lists Yakima city sites (beyond 10 miles of Toppenish) and the Yakama Nation Iniitnu't shelter (tribal, from the county's list, not the tribe's own page; no shelter addresses). Activation-only lines are not added as year-round rows (see the round 22 KCRHA entry)."},
     {"name": "Round 23: cribs and formula", "url": "https://safestartnw.org/class/safe-sleep-101/",
      "reason": "Cribs: Safe Start's portable crib program is already in the data (round 22 row). Formula: WIC covers it; no organization page found offering free formula near 98003 or 98948. Nothing new added."},
     {"name": "Round 23: Bank On certified accounts and Bank On Seattle-King County", "url": "https://joinbankon.org/accounts/",
@@ -592,7 +592,7 @@ REJECTED = [
     {"name": "Round 24 audit: Columbia Birth Center at 424 S Washington St, Kennewick (NPPES)", "url": "https://www.birthcenters.org/find-a-birth-center/columbia-birth-center",
      "reason": "Moved to 948 Stevens Dr, Richland in 2022; the old Kennewick NPPES record was removed and the Richland record kept."},
     {"name": "Round 24 audit: Skokomish Tribal Council (NPPES)", "url": "",
-     "reason": "Tribal program: tribal programs stay link-only (data sovereignty), so the registry row was removed."},
+     "reason": "Tribal program from a federal registry, not the tribe's own page, so the row was removed (rule of 2026-12-06 allows it only from the tribe's own page)."},
     {"name": "Round 24 audit: DSHS domestic violence program list refresh", "url": "https://www.domesticviolenceinforeferral.org/domestic-violence-programs",
      "reason": "The live DSHS list no longer names Atlantic Street Center, New Beginnings, Somali Family Safety Task Force or Interim Community Development Association as DV programs, so those 4 rows left with the refresh (ADWAS was renamed, not dropped). The refresh brought in API Chaya, Refugee Women's Alliance, Multi-Communities, Consejo and the Salvation Army DV programs from the same official list."},
 ]
