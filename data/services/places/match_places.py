@@ -155,6 +155,9 @@ def _call(req: urllib.request.Request) -> dict:
         body = e.read().decode(errors="replace")
         body = body.replace(req.get_header("X-goog-api-key") or "\0", "[key]")
         sys.exit(f"Google refused the request (HTTP {e.code}): {body[:1500]}")
+    except (urllib.error.URLError, OSError) as e:
+        sys.exit(f"Could not reach Google ({getattr(e, 'reason', e)}). Check your internet connection and run "
+                 "the same command again; every answer and lookup so far is saved.")
 
 
 def search(key: str, query: str, lat=None, lon=None) -> dict | None:
