@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Deploy the demo to Vercel (team vk-0d0f, project easle-demo) from this checkout.
+# Deploy the demo to Vercel (team vk-0d0f, project easle-demo; live at https://easel-wa.vercel.app) from this checkout.
 #   bash web/demo/deploy_vercel.sh
 # Copies only what the demo reads into web/demo/.vercel-bundle/ (synthetic samples, the services database, the
 # recommender, the rules engine; no benchmark or Unite Us files), then deploys that folder to production.

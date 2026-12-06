@@ -255,7 +255,7 @@ def scorecard(meta: dict, rows: list) -> str:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--base", default="https://easle-demo.vercel.app")
+    ap.add_argument("--base", default="https://easel-wa.vercel.app")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--only", default="", help="comma-separated case ids")
     a = ap.parse_args()
