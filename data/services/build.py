@@ -35,6 +35,7 @@ from lib import referrals as referrals_lib  # noqa: E402
 from lib import burden as burden_lib  # noqa: E402
 from lib import evidence as evidence_lib  # noqa: E402
 from lib.enrich import enrich  # noqa: E402
+from lib import audit as audit_lib  # noqa: E402
 from lib.schema import FIELDS, make_record  # noqa: E402
 from lib.taxonomy import PROGRAM_IDS, PROGRAM_RELATIONS, SERVICE_TAGS  # noqa: E402
 from lib.validate import find_possible_duplicates, infer_counties, validate  # noqa: E402
@@ -239,6 +240,7 @@ def main(argv=None):
     cov_before = {f: sum(1 for r in records if r.get(f)) for f in COVER}
     ev_report = evidence_lib.apply(records, evidence_lib.load(a.evidence))
     cov_after = {f: sum(1 for r in records if r.get(f)) for f in COVER}
+    audit_report = audit_lib.apply(records)  # round 24: closed sites removed, true duplicates merged
     for r in records:
         burden_lib.apply(r)
 
@@ -271,6 +273,7 @@ def main(argv=None):
         "field_coverage": {f: sum(1 for r in kept if r.get(f)) for f in
                            ("lat", "languages", "hours", "modality", "fit_tags", "access_mode", "cost", "id_required",
                             "transit_access", "waitlist_status", "accepts_apple_health", "community_feedback")},
+        "audit_overrides": audit_report,
         "evidence": {**{k: v for k, v in ev_report.items() if k != "rejected"}, "rejected": ev_report["rejected"][:100],
                      "rejected_count": len(ev_report["rejected"]),
                      "coverage_before": cov_before, "coverage_after": cov_after},

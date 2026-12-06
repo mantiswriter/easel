@@ -29,6 +29,8 @@ FIELDS = {
     "waitlist_status": {"open", "waitlist", "closed"}, "modality": set(MODALITIES), "fit_tags": set(FIT_TAGS),
     "languages": None, "populations_served": None, "culturally_specific_for": None,
     "eligibility_requirements": None, "hours": None,
+    # An organization mailbox (info@, intake@...) shown on the org's own page; never a person's address.
+    "email": None,
     # A service the organization says, on its own site, that it offers (one tag per claim). Used where the source
     # list gives only a generic tag, e.g. a community action agency that states it gives rental assistance.
     "service_tags": set(SERVICE_TAGS),
@@ -85,6 +87,12 @@ def problems(c: dict, rec: dict | None) -> list[str]:
         p.append(f"field {f!r} not allowed")
     elif FIELDS[f] is not None and c.get("value") not in FIELDS[f]:
         p.append(f"value {c.get('value')!r} not allowed for {f}")
+    if f == "email":
+        from lib.common import is_org_mailbox
+        if not is_org_mailbox(c.get("value")):
+            p.append("email must be an organization mailbox (info@, intake@...), never a person's address")
+        elif str(c.get("value")).lower() not in (c.get("quote") or "").lower():
+            p.append("email not in the quote")
     if not (c.get("quote") or "").strip():
         p.append("no quote")
     if c.get("confidence") not in CONF:

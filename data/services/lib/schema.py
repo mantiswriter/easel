@@ -20,6 +20,8 @@ FIELDS = {
     "lat": ("float", False, "WGS84"),
     "lon": ("float", False, "WGS84"),
     "phone": ("str", False, "(XXX) XXX-XXXX"),
+    "email": ("str", False, "Organization mailbox only (info@, intake@, office@...), from the org's own page via an "
+                            "evidence claim. Never a named person's address (lib/common.py is_org_mailbox)"),
     "url": ("str", False, ""),
     "languages": ("list[str]", False, "Languages other than English, if the source lists them"),
     "hours": ("str", False, "Free text, only if the source gives it"),

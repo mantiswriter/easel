@@ -5,7 +5,7 @@ import datetime as dt
 import re
 from collections import Counter, defaultdict
 
-from lib.common import WA_BBOX, WA_COUNTIES
+from lib.common import WA_BBOX, WA_COUNTIES, is_org_mailbox
 from lib.schema import REQUIRED
 from lib.taxonomy import (RETIRED_TAGS, ACCESS_MODES, COSTS, FIT_TAGS, MODALITIES, PROGRAM_IDS, PROGRAM_RELATIONS, SECTORS,
                           SERVICE_TAGS)
@@ -70,6 +70,8 @@ def validate(records, today=None):
             _issue(issues, r, "warning", "no_county", "no county or service area")
         if not (r["phone"] or r["url"] or r["address"]):
             _issue(issues, r, "error", "no_contact", "no phone, url or address")
+        if r.get("email") and not is_org_mailbox(r["email"]):
+            _issue(issues, r, "error", "personal_email", "email is not an organization mailbox")
         if r.get("sector") and r["sector"] not in SECTORS:
             _issue(issues, r, "error", "unknown_sector", r["sector"])
         for field, vocab in (("modality", MODALITIES), ("fit_tags", FIT_TAGS)):

@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T00:23:51+00:00",
- "total_records": 3800,
+ "built_at": "2026-12-06T00:42:28+00:00",
+ "total_records": 3763,
  "per_source": [
   {
    "id": "hrsa_health_centers",
@@ -52,18 +52,18 @@
    "status": "PASS (caveat)",
    "build_status": "ok",
    "normalized": 295,
-   "kept": 295,
+   "kept": 263,
    "errors": 0,
-   "warnings": 554
+   "warnings": 467
   },
   {
    "id": "commerce_coordinated_entry",
    "status": "PASS (caveat)",
    "build_status": "ok",
    "normalized": 96,
-   "kept": 96,
+   "kept": 90,
    "errors": 0,
-   "warnings": 96
+   "warnings": 90
   },
   {
    "id": "hca_nemt_brokers",
@@ -123,8 +123,8 @@
    "id": "dshs_dv_programs",
    "status": "PASS",
    "build_status": "ok",
-   "normalized": 63,
-   "kept": 63,
+   "normalized": 64,
+   "kept": 64,
    "errors": 0,
    "warnings": 0
   },
@@ -202,19 +202,19 @@
   }
  ],
  "issue_counts": {
-  "warning:no_coords": 1712,
-  "warning:no_county": 24,
-  "warning:stale_source": 466
+  "warning:no_coords": 1656,
+  "warning:no_county": 19,
+  "warning:stale_source": 434
  },
  "fetch_errors": {},
- "possible_duplicates": 822,
+ "possible_duplicates": 795,
  "per_program": {
   "apple_health_pregnancy": 447,
   "apple_health_kids": 447,
   "wic": 210,
   "first_steps": 132,
   "early_head_start": 106,
-  "housing_coordinated_entry": 96,
+  "housing_coordinated_entry": 90,
   "basic_food": 54,
   "tanf": 51,
   "pregnant_women_assistance": 51,
@@ -230,38 +230,38 @@
   "diaper_program": 1
  },
  "per_tag": {
-  "primary_care": 557,
+  "primary_care": 514,
   "eceap": 469,
   "health_center": 443,
   "resource_navigation": 327,
   "parenting_support": 316,
   "pregnant_postpartum_program": 249,
   "food_bank": 212,
-  "prenatal_care": 207,
   "wic_clinic": 207,
+  "prenatal_care": 175,
   "head_start": 174,
-  "midwife": 129,
+  "midwife": 126,
   "bfet": 112,
   "early_head_start": 106,
   "disability_services": 103,
   "family_planning": 102,
-  "coordinated_entry": 96,
   "social_connection": 96,
   "peer_support": 94,
+  "dental_care": 92,
+  "coordinated_entry": 90,
   "pregnancy_testing": 89,
   "substance_use_treatment": 87,
   "lactation": 84,
-  "domestic_violence": 72,
-  "birth_center": 69,
+  "domestic_violence": 73,
   "doula": 63,
   "benefits_office": 63,
-  "dental_care": 60,
   "statewide": 59,
   "naloxone": 57,
   "adult_education": 56,
   "diaper_bank": 51,
   "id_documents": 47,
   "sexual_assault": 45,
+  "birth_center": 44,
   "nemt_broker": 39,
   "meal_program": 39,
   "caregiver_support": 37,
@@ -274,6 +274,7 @@
   "hygiene_center": 26,
   "immunization": 25,
   "breast_pump": 25,
+  "mental_health": 24,
   "weatherization": 24,
   "employment_services": 23,
   "rent_utility_help": 22,
@@ -283,7 +284,6 @@
   "transit_fare_help": 19,
   "medication_help": 18,
   "tax_prep": 17,
-  "mental_health": 15,
   "mutual_aid": 15,
   "pet_care": 15,
   "smoke_alarm": 15,
@@ -314,7 +314,7 @@
   "lat": 1525,
   "languages": 180,
   "hours": 1025,
-  "modality": 3688,
+  "modality": 3651,
   "fit_tags": 70,
   "access_mode": 184,
   "cost": 1403,
@@ -324,8 +324,232 @@
   "accepts_apple_health": 212,
   "community_feedback": 0
  },
+ "audit_overrides": {
+  "removed": [
+   {
+    "id": "nppes_perinatal:1235883745",
+    "name": "Community Birth Group",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1033869789",
+    "name": "Community Birth Group",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1952279515",
+    "name": "Community Birth Group",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1801624713",
+    "name": "Edge Medical Services",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1376262584",
+    "name": "Edge Medical Services",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1790655660",
+    "name": "Edge Medical Services",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1205704863",
+    "name": "Edge Medical Services",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1578431136",
+    "name": "National Birth Centers Inc",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1487304135",
+    "name": "National Birth Centers, Inc.",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1205352507",
+    "name": "National Birth Centers, Inc.",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1093478562",
+    "name": "National Birth Centers, Inc.",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1992465355",
+    "name": "National Birth Centers, Inc.",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1831827328",
+    "name": "National Birth Centers, Inc.",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1114671625",
+    "name": "National Birth Centers, Inc.",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1134715170",
+    "name": "Private Healthcare Facilities",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1710647177",
+    "name": "Private Healthcare Facilities",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1932859683",
+    "name": "Private Healthcare Facilities",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1295489706",
+    "name": "Private Healthcare Facilities",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1417516857",
+    "name": "Private Healthcare Facilities",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1730718438",
+    "name": "Private Healthcare Facilities",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1023986684",
+    "name": "Private Healthcare Facilities",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1043789613",
+    "name": "Private Healthcare Facilities",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1215502901",
+    "name": "Private Healthcare Facilities",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1821726316",
+    "name": "Private Healthcare Facilities",
+    "reason": "Registry-only birthing-center NPI: no own website found; the same name is registered at many unrelated WA addresses (often another practice's office) with a shared toll-free or out-of-state number, so it is not a place a family can be referred to."
+   },
+   {
+    "id": "nppes_perinatal:1871573055",
+    "name": "Columbia Birth Center",
+    "reason": "Moved: Columbia Birth Center left 424 S Washington St, Kennewick for 948 Stevens Dr, Richland in 2022 (its Richland NPPES record stays)."
+   },
+   {
+    "id": "nppes_perinatal:1316056096",
+    "name": "Skokomish Tribal Council",
+    "reason": "Tribal program: tribal programs stay link-only (data sovereignty), not rows."
+   }
+  ],
+  "merged": [
+   {
+    "id": "nppes_perinatal:1518294636",
+    "into": "nppes_perinatal:1972974798",
+    "reason": "Same practice at the same address and phone, registered twice in NPPES (e.g. once as a birth center, once as a midwife practice)."
+   },
+   {
+    "id": "nppes_perinatal:1467994707",
+    "into": "nppes_perinatal:1366927550",
+    "reason": "Same practice at the same address and phone, registered twice in NPPES (e.g. once as a birth center, once as a midwife practice)."
+   },
+   {
+    "id": "nppes_perinatal:1740678598",
+    "into": "nppes_perinatal:1225478746",
+    "reason": "Same practice at the same address and phone, registered twice in NPPES (e.g. once as a birth center, once as a midwife practice)."
+   },
+   {
+    "id": "nppes_perinatal:1245605757",
+    "into": "nppes_perinatal:1174657811",
+    "reason": "Same practice at the same address and phone, registered twice in NPPES (e.g. once as a birth center, once as a midwife practice)."
+   },
+   {
+    "id": "nppes_perinatal:1235206715",
+    "into": "nppes_perinatal:1013772839",
+    "reason": "Same practice at the same address and phone, registered twice in NPPES (e.g. once as a birth center, once as a midwife practice)."
+   },
+   {
+    "id": "nppes_perinatal:1770827099",
+    "into": "nppes_perinatal:1770880429",
+    "reason": "Same practice at the same address and phone, registered twice in NPPES (e.g. once as a birth center, once as a midwife practice)."
+   },
+   {
+    "id": "commerce_coordinated_entry:dfc31d7912d8",
+    "into": "commerce_coordinated_entry:cf64db3b9dc7",
+    "reason": "Same coordinated entry site listed once per county it serves; merged into one row covering both counties."
+   },
+   {
+    "id": "commerce_coordinated_entry:a1fb62d32d2d",
+    "into": "commerce_coordinated_entry:14f1a2b6e98b",
+    "reason": "Same coordinated entry site listed once per county it serves; merged into one row covering both counties."
+   },
+   {
+    "id": "commerce_coordinated_entry:b0ab357f0e91",
+    "into": "commerce_coordinated_entry:42c0047d5d2d",
+    "reason": "Same coordinated entry site listed once per county it serves; merged into one row covering both counties."
+   },
+   {
+    "id": "commerce_coordinated_entry:80b4174d84d7",
+    "into": "commerce_coordinated_entry:08fd8ff21ce7",
+    "reason": "Same coordinated entry site listed once per county it serves; merged into one row covering both counties."
+   },
+   {
+    "id": "commerce_coordinated_entry:6181eb6965ed",
+    "into": "commerce_coordinated_entry:e544ecbdcf90",
+    "reason": "Same coordinated entry site listed once per county it serves; merged into one row covering both counties."
+   },
+   {
+    "id": "commerce_coordinated_entry:8cf1d48b1cc9",
+    "into": "commerce_coordinated_entry:f6fff486adb3",
+    "reason": "Same Volunteers of America centralized intake line listed per county; merged into one row covering both counties."
+   }
+  ],
+  "missing": [],
+  "address_withheld": [
+   "nppes_perinatal:1962114058",
+   "nppes_perinatal:1083419204",
+   "nppes_perinatal:1114840576",
+   "nppes_perinatal:1285553024",
+   "nppes_perinatal:1275329757",
+   "nppes_perinatal:1053240200",
+   "nppes_perinatal:1265349526",
+   "nppes_perinatal:1720578933",
+   "nppes_perinatal:1053030957",
+   "nppes_perinatal:1003799529",
+   "nppes_perinatal:1518815588",
+   "nppes_perinatal:1881558674",
+   "nppes_perinatal:1285164020",
+   "nppes_perinatal:1245049634",
+   "nppes_perinatal:1912790700",
+   "nppes_perinatal:1073057089",
+   "nppes_perinatal:1366923120",
+   "nppes_perinatal:1609392216"
+  ],
+  "address_fixed": [
+   "hrsa_health_centers:BPS-H80-001577",
+   "doh_wic_clinics:16"
+  ],
+  "phone_fixed": [
+   "commerce_coordinated_entry:ac16e34b2027"
+  ]
+ },
  "evidence": {
-  "accepted": 2713,
+  "accepted": 2791,
   "pending_review": 3,
   "rejected": [
    {
@@ -1153,10 +1377,10 @@
    "waitlist_status": 6
   }
  },
- "burden_score_mean": 9.0,
+ "burden_score_mean": 9.1,
  "badges": {
   "Free or sliding fee": 1403,
-  "Can start by phone": 720,
+  "Can start by phone": 721,
   "Evening or weekend hours": 184,
   "Walk-in, no appointment": 86,
   "No ID needed": 29

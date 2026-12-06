@@ -587,4 +587,12 @@ REJECTED = [
      "reason": "For homeless, justice-involved African American fathers, funded by a federal recovery (SLFRF) award with no current date on the page, and its only contact is a named coordinator's email. Not added; ICCFS's Father Engagement Training and Parents as Teachers were added from their own pages."},
     {"name": "Round 23: Working Families Tax Credit partners beyond PIM Savvy", "url": "https://workingfamiliescredit.wa.gov/node/208",
      "reason": "DOR's partner list for King County also names United Way of King County (already in the data) and Making A Difference Foundation (Tacoma address, no King County site on the list); no Yakima County partner is listed. DOR field offices are already rows. Heritage University VITA (Toppenish) has no 2027-season page yet (round 22)."},
+    {"name": "Round 24 audit: NPPES registry-only birthing-center NPIs (National Birth Centers, Private Healthcare Facilities, Edge Medical Services, Community Birth Group)", "url": "https://npiregistry.cms.hhs.gov/api-page",
+     "reason": "24 rows removed (see curated/audit_overrides.csv). No own website found; each name is registered at many unrelated WA addresses, often another practice's office, with a shared toll-free or out-of-state number, and several NPIs date from late 2025. They look like billing registrations, not places a family can be referred to."},
+    {"name": "Round 24 audit: Columbia Birth Center at 424 S Washington St, Kennewick (NPPES)", "url": "https://www.birthcenters.org/find-a-birth-center/columbia-birth-center",
+     "reason": "Moved to 948 Stevens Dr, Richland in 2022; the old Kennewick NPPES record was removed and the Richland record kept."},
+    {"name": "Round 24 audit: Skokomish Tribal Council (NPPES)", "url": "",
+     "reason": "Tribal program: tribal programs stay link-only (data sovereignty), so the registry row was removed."},
+    {"name": "Round 24 audit: DSHS domestic violence program list refresh", "url": "https://www.domesticviolenceinforeferral.org/domestic-violence-programs",
+     "reason": "The live DSHS list no longer names Atlantic Street Center, New Beginnings, Somali Family Safety Task Force or Interim Community Development Association as DV programs, so those 4 rows left with the refresh (ADWAS was renamed, not dropped). The refresh brought in API Chaya, Refugee Women's Alliance, Multi-Communities, Consejo and the Salvation Army DV programs from the same official list."},
 ]
